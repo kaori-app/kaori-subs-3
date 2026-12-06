@@ -1,0 +1,394 @@
+[Script Info]
+Title: Crunchyroll
+Original Script: aniplex  [http://www.crunchyroll.com/user/aniplex]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+LayoutResX: 640
+LayoutResY: 360
+YCbCr Matrix: TV.709
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,22,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,20,20,20,0
+Style: TypePlaceholder,Arial Bold,19,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,0,0,8,10,10,20,1
+Style: CARTELLI,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:06.61,0:01:08.28,TypePlaceholder,Logo,0,0,0,,{\fad(1200,0)\fnGeorgia\b1\c&HF9FFEA&\3c&HFCDBAB&\fs26\bord0.8\blur1.8\frz18.17\pos(455.5,52)}Blue Exorcist
+Dialogue: 0,0:01:08.28,0:01:12.56,TypePlaceholder,Logo,0,0,0,,{\fnGeorgia\b1\c&HF9FFEA&\3c&HFCDBAB&\fs26\bord0.8\blur1.8\frz18.17\pos(455.5,52)\t(0,320,\c&H4C4D4C&\3c&HFFFFFF&)}Blue Exorcist
+Dialogue: 0,0:01:08.39,0:01:12.56,TypePlaceholder,Logo,0,0,0,,{\fad(1000,0)\fnGeorgia\c&HA5886F&\b1\3c&HFFFFFF&\fs17\pos(355,302)}Beyond the Snow Saga
+Dialogue: 0,0:01:32.07,0:01:38.06,CARTELLI,SIGN,0,0,0,,{\blur2\fs16\fsp-1.3\bord0.5\shad1\3c&H0B0B0C&\fad(1001,992)\fnTimes New Roman\4c&H333333&\c&HFFFFFF&\1a&H00&\b0\4a&H5D&\pos(467.879,318.616)}Episode 7
+Dialogue: 0,0:01:32.07,0:01:38.06,CARTELLI,SIGN,0,0,0,,{\blur2\an1\fs20\fscx90\fsp-1\fad(1001,992)\fnTimes New Roman\bord0.5\shad1\3c&H000000&\4c&H45454A&\c&HFFFFFF&\1a&H00&\b0\pos(506.691,311.416)}"Variant Leaves"
+Dialogue: 0,0:01:33.13,0:01:38.71,Default,NTP,0,0,0,,{\an8}We're seeking interviews with those who've left\Nthe Japan Branch since the Blue Night.
+Dialogue: 0,0:01:39.29,0:01:44.17,Default,NTP,0,0,0,,Mr. Nagatomo and Mr. Kyodo, you were both\Nexorcists before the Blue Night, correct?
+Dialogue: 0,0:01:44.18,0:01:44.97,Default,NTP,0,0,0,,Yes.
+Dialogue: 0,0:01:45.51,0:01:46.59,Default,NTP,0,0,0,,Mr. Misumi...
+Dialogue: 0,0:01:46.59,0:01:47.47,Default,NTP,0,0,0,,Y-Yes?
+Dialogue: 0,0:01:48.06,0:01:51.72,Default,NTP,0,0,0,,Prior to the Blue Night, you were a security guard\Nat True Cross Academy's Eastern Gate...
+Dialogue: 0,0:01:52.11,0:01:57.40,Default,NTP,0,0,0,,but I hear you were once the leading authority\Non genome drug research at True Cross University.
+Dialogue: 0,0:01:57.99,0:02:02.73,Default,NTP,0,0,0,,{\an8}Someone with such an illustrious background\Nsuddenly becomes a security guard for 22 years?
+Dialogue: 0,0:02:03.27,0:02:07.99,Default,NTP,0,0,0,,On top of that, you've been a monk for 16 years.\NTruly, your life has been full of twists and turns!
+Dialogue: 0,0:02:07.99,0:02:12.49,Default,NTP,0,0,0,,I'd really love to hear\Nwhat on earth happened to you!
+Dialogue: 0,0:02:12.92,0:02:14.04,Default,NTP,0,0,0,,Mr. Misumi...
+Dialogue: 0,0:02:14.49,0:02:17.66,Default,NTP,0,0,0,,As he doesn't seem well,\Nwe're very sorry, but...
+Dialogue: 0,0:02:18.13,0:02:20.29,Default,NTP,0,0,0,,{\an8}- Kyodo, please see them off.\N- Right.
+Dialogue: 0,0:02:23.47,0:02:28.26,Default,NTP,0,0,0,,All three of you have a lot of nerve,\Nhiding under the mask of holy men.
+Dialogue: 0,0:02:29.19,0:02:32.02,Default,NTP,0,0,0,,If you're going to snivel,\Nthen tell me the truth.
+Dialogue: 0,0:02:32.76,0:02:34.76,Default,NTP,0,0,0,,I-I'll be killed if I speak!
+Dialogue: 0,0:02:34.77,0:02:36.64,Default,NTP,0,0,0,,Not just me! All of us!
+Dialogue: 0,0:02:36.90,0:02:38.43,Default,NTP,0,0,0,,Come forth, Slyvestre.
+Dialogue: 0,0:02:38.43,0:02:39.60,Default,NTP,0,0,0,,And so on.
+Dialogue: 0,0:02:40.19,0:02:41.69,Default,NTP,0,0,0,,{\i1}Circular Saw.{\i0}
+Dialogue: 0,0:02:43.70,0:02:45.45,Default,NTP,0,0,0,,{\an8}- I think you've lived long enough.\N- Stop it!
+Dialogue: 0,0:02:46.19,0:02:48.69,Default,NTP,0,0,0,,At least, let your final act\Nbe something useful to the world—
+Dialogue: 0,0:02:51.33,0:02:52.95,Default,NTP,0,0,0,,You can't go any further!
+Dialogue: 0,0:02:52.95,0:02:54.20,Default,NTP,0,0,0,,He's a human being!
+Dialogue: 0,0:02:56.67,0:02:57.95,Default,NTP,0,0,0,,Thanks.
+Dialogue: 0,0:02:57.95,0:02:59.87,Default,NTP,0,0,0,,I forgot myself and went overboard.
+Dialogue: 0,0:02:59.88,0:03:01.12,Default,NTP,0,0,0,,Sorry about that.
+Dialogue: 0,0:03:01.50,0:03:02.33,Default,NTP,0,0,0,,Forget it.
+Dialogue: 0,0:03:03.96,0:03:05.63,Default,NTP,0,0,0,,H-Hold on a second!
+Dialogue: 0,0:03:06.06,0:03:07.80,Default,NTP,0,0,0,,You're absolutely right!
+Dialogue: 0,0:03:08.18,0:03:11.01,Default,NTP,0,0,0,,I'd like to confess to everything before I die!
+Dialogue: 0,0:03:11.01,0:03:12.51,Default,NTP,0,0,0,,Mr. Misumi, you can't do that!
+Dialogue: 0,0:03:14.22,0:03:15.18,Default,NTP,0,0,0,,I...
+Dialogue: 0,0:03:15.51,0:03:16.76,Default,NTP,0,0,0,,I was...
+Dialogue: 0,0:03:17.22,0:03:19.52,Default,NTP,0,0,0,,at Section 13!
+Dialogue: 0,0:03:19.89,0:03:20.73,Default,NTP,0,0,0,,E...
+Dialogue: 0,0:03:21.94,0:03:23.85,Default,NTP,0,0,0,,E-Elixir!
+Dialogue: 0,0:03:32.57,0:03:33.78,Default,NTP,0,0,0,,Death.
+Dialogue: 0,0:03:34.11,0:03:35.99,Default,NTP,0,0,0,,Related to the King of Time, huh?
+Dialogue: 0,0:03:43.87,0:03:44.92,Default,NTP,0,0,0,,Mr. Misumi...
+Dialogue: 0,0:03:47.85,0:03:50.42,Default,NTP,0,0,0,,Just as I thought, a Morinath Contract, huh?
+Dialogue: 0,0:03:52.31,0:03:54.13,Default,NTP,0,0,0,,Thanks, Mr. Misumi.
+Dialogue: 0,0:03:54.14,0:03:56.80,Default,NTP,0,0,0,,I'll make sure that you didn't die in vain.
+Dialogue: 0,0:03:59.89,0:04:04.94,Default,NTP,0,0,0,,Section 13 is a complete mystery,\Nbut the Elixir is a miracle drug for eternal youth.
+Dialogue: 0,0:04:05.36,0:04:07.99,Default,NTP,0,0,0,,{\an8}We have our link\Nto the Illuminati at last.
+Dialogue: 0,0:04:09.16,0:04:12.32,Default,NTP,0,0,0,,This just won't do!\NThe master is currently bathing!
+Dialogue: 0,0:04:12.32,0:04:13.61,Default,NTP,0,0,0,,Oh!
+Dialogue: 0,0:04:13.62,0:04:14.95,Default,NTP,0,0,0,,P-P-P-P-Pervert!
+Dialogue: 0,0:04:15.33,0:04:17.58,Default,NTP,0,0,0,,Belial! How did this sicko get in—
+Dialogue: 0,0:04:17.95,0:04:21.79,Default,NTP,0,0,0,,This is the seal that appeared on the nape\Nof the neck of a man who died this morning.
+Dialogue: 0,0:04:21.79,0:04:23.83,Default,NTP,0,0,0,,But it's not recorded in any logs.
+Dialogue: 0,0:04:24.26,0:04:27.00,Default,NTP,0,0,0,,Death is your kin, King of Time.
+Dialogue: 0,0:04:27.01,0:04:30.96,Default,NTP,0,0,0,,An unofficial Morinath Contract would be\Nin violation of the laws of the Order.
+Dialogue: 0,0:04:30.96,0:04:33.84,Default,NTP,0,0,0,,{\an8}Well, I'm going to sue you for lewd conduct!
+Dialogue: 0,0:04:31.10,0:04:33.85,TypePlaceholder,Text,0,0,0,,{\fnTrebuchet MS\fs20\b1\bord2\pos(320,240)\c&H191B18&\3c&HF5F6F4&}I'm going to sue you for Lewd Conduct!
+Dialogue: 0,0:04:34.13,0:04:35.89,Default,NTP,0,0,0,,What's Section 13?
+Dialogue: 0,0:04:36.26,0:04:40.10,Default,NTP,0,0,0,,Were you carrying out research on the Elixir?\NOr are you still engaged in that now?
+Dialogue: 0,0:04:41.35,0:04:45.06,Default,NTP,0,0,0,,After all, I'm sure that with a body like that,\Nyou'd love to have eternal youth.
+Dialogue: 0,0:04:46.78,0:04:48.82,Default,NTP,0,0,0,,Your false accusations are beyond wild.
+Dialogue: 0,0:04:48.82,0:04:50.77,Default,NTP,0,0,0,,Oh, so that's your reaction?
+Dialogue: 0,0:04:50.77,0:04:53.19,Default,NTP,0,0,0,,Then, you won't mind being hauled into court?
+Dialogue: 0,0:04:55.20,0:04:56.11,Default,NTP,0,0,0,,Very well.
+Dialogue: 0,0:04:56.79,0:04:59.45,Default,NTP,0,0,0,,I can't have any disruptions right now...
+Dialogue: 0,0:04:59.46,0:05:03.04,Default,NTP,0,0,0,,so I'm going to point you\Ntoward the treasure you're seeking.
+Dialogue: 0,0:05:03.75,0:05:06.62,Default,NTP,0,0,0,,All you need to do\Nis clasp the key in the hand.
+Dialogue: 0,0:05:06.97,0:05:07.88,Default,NTP,0,0,0,,That said...
+Dialogue: 0,0:05:08.17,0:05:12.21,Default,NTP,0,0,0,,I would urge you to do it covertly\Nunder cover of darkness.
+Dialogue: 0,0:05:14.56,0:05:18.01,Default,NTP,0,0,0,,He said to clasp the key in the hand.
+Dialogue: 0,0:05:18.01,0:05:20.14,Default,NTP,0,0,0,,What exactly does that mean?
+Dialogue: 0,0:05:20.15,0:05:21.60,Default,NTP,0,0,0,,The Exorcism Cram School...
+Dialogue: 0,0:05:21.60,0:05:26.60,Default,NTP,0,0,0,,makes liberal use of the designs\Nfound at the Alhambra in Granada, Spain...
+Dialogue: 0,0:05:26.99,0:05:29.36,Default,NTP,0,0,0,,and that palace features a certain legend.
+Dialogue: 0,0:05:30.48,0:05:33.61,Default,NTP,0,0,0,,The Moorish king who built the palace...
+Dialogue: 0,0:05:33.61,0:05:35.53,Default,NTP,0,0,0,,made a pact with the devil...
+Dialogue: 0,0:05:35.53,0:05:38.91,Default,NTP,0,0,0,,and used the magical power\Nhe'd gained to hide his treasure.
+Dialogue: 0,0:05:40.58,0:05:43.54,Default,NTP,0,0,0,,When that pact expires...
+Dialogue: 0,0:05:45.38,0:05:48.17,Default,NTP,0,0,0,,{\an8}the hand engraved\Non the Judgment Gate will emerge...
+Dialogue: 0,0:05:48.17,0:05:49.54,Default,NTP,0,0,0,,{\an8}and clasp the key.
+Dialogue: 0,0:05:50.58,0:05:51.71,Default,NTP,0,0,0,,At that moment...
+Dialogue: 0,0:05:53.55,0:05:55.21,Default,NTP,0,0,0,,the palace will crumble...
+Dialogue: 0,0:05:55.68,0:05:58.97,Default,NTP,0,0,0,,and the Moorish king's treasure will appear.
+Dialogue: 0,0:05:59.27,0:06:00.09,Default,NTP,0,0,0,,That's it!
+Dialogue: 0,0:06:01.51,0:06:02.81,Default,NTP,0,0,0,,A key in the hand!
+Dialogue: 0,0:06:10.57,0:06:14.08,Default,NTP,0,0,0,,But the souls of the righteous\Nare in the hand of God...
+Dialogue: 0,0:06:14.74,0:06:17.70,Default,NTP,0,0,0,,and the torment of suffering\Nshall not touch them.
+Dialogue: 0,0:06:18.32,0:06:20.45,Default,NTP,0,0,0,,{\an8}He does not treat us\Nas our sins deserve...
+Dialogue: 0,0:06:18.32,0:06:22.16,Default,NTP,0,0,0,,It hasn't even been a year yet\Nsince the old man died.
+Dialogue: 0,0:06:20.45,0:06:23.41,Default,NTP,0,0,0,,{\an8}and the mercy of the Lord is everlasting\Nas a father to his children.
+Dialogue: 0,0:06:24.24,0:06:27.08,Default,NTP,0,0,0,,Come to think of it,\Nwas it raining that day, too?
+Dialogue: 0,0:06:27.42,0:06:28.55,Default,NTP,0,0,0,,Yes, it was.
+Dialogue: 0,0:06:34.67,0:06:35.55,Default,NTP,0,0,0,,Dammit!
+Dialogue: 0,0:06:35.93,0:06:38.05,Default,NTP,0,0,0,,It won't do any good to say anything now.
+Dialogue: 0,0:06:38.06,0:06:39.88,Default,NTP,0,0,0,,Mr. Misumi knew what was coming.
+Dialogue: 0,0:06:39.89,0:06:43.18,Default,NTP,0,0,0,,Not only that, but he was up against\Nthat Arch Knight, Lightning.
+Dialogue: 0,0:06:43.55,0:06:45.35,Default,NTP,0,0,0,,{\an8}There's no way he could've said no.
+Dialogue: 0,0:06:49.10,0:06:50.27,Default,NTP,0,0,0,,Mother...
+Dialogue: 0,0:06:51.72,0:06:53.72,CARTELLI,SIGN,0,0,0,,{\an7\blur1\bord1\shad0\fscx100\fscy100\pos(12.076,105.575)\p1\c&HDBF6F8&\3c&H737373&\1a&H17&}m -6 -102 l 250 -102 250 4 -6 4
+Dialogue: 1,0:06:51.72,0:06:53.72,CARTELLI,SIGN,0,0,0,,{\fsp-1\an1\fnTimes New Roman\c&H486067&\b1\pos(11.818,102.994)}173rd Exorcist Certification Exam\N{\fscx80\b0\fs15\fsp-1}1. Do you want to take the exam?\NYes   No\N2. (Only for students who answered Yes to the previous one)\N Indicate the specialization\NKnight\h\h\h\h\hDragoon\h\h\h\h\hAria\h\h\h\h\hTamer\h\h\h\h\hDoctor
+Dialogue: 0,0:06:56.16,0:06:56.95,Default,NTP,0,0,0,,I...
+Dialogue: 0,0:06:57.29,0:06:59.40,Default,NTP,0,0,0,,have spent all this time in a cramped world...
+Dialogue: 0,0:06:59.41,0:07:03.79,Default,NTP,0,0,0,,being helped out by Grandma, you and Yuki...
+Dialogue: 0,0:07:03.79,0:07:05.58,Default,NTP,0,0,0,,being protected all my life.
+Dialogue: 0,0:07:05.96,0:07:09.21,Default,NTP,0,0,0,,I've been so at peace and happy until now.
+Dialogue: 0,0:07:09.62,0:07:12.88,Default,NTP,0,0,0,,But then I started going to cram school\Nand after I'd made some friends,
+Dialogue: 0,0:07:12.88,0:07:16.96,Default,NTP,0,0,0,,I learned that there are\Nlots of happy things and sad things,
+Dialogue: 0,0:07:16.96,0:07:19.67,Default,NTP,0,0,0,,that there are fun things\Nand painful things,
+Dialogue: 0,0:07:19.67,0:07:22.93,Default,NTP,0,0,0,,that the world is vast,\Nand there's so much out there.
+Dialogue: 0,0:07:22.93,0:07:24.60,Default,NTP,0,0,0,,That's what everyone taught me.
+Dialogue: 0,0:07:26.22,0:07:29.02,Default,NTP,0,0,0,,I've been consumed by all that\Nfor the last nine months!
+Dialogue: 0,0:07:32.02,0:07:33.15,Default,NTP,0,0,0,,I...
+Dialogue: 0,0:07:33.16,0:07:35.02,Default,NTP,0,0,0,,want to live in this world!
+Dialogue: 0,0:07:36.86,0:07:38.11,Default,NTP,0,0,0,,Please...
+Dialogue: 0,0:07:38.12,0:07:41.28,Default,NTP,0,0,0,,allow me to take\Nthe Exorcist Certification Exam!
+Dialogue: 0,0:07:45.63,0:07:47.00,Default,NTP,0,0,0,,I see.
+Dialogue: 0,0:07:47.96,0:07:49.67,Default,NTP,0,0,0,,You've become so strong.
+Dialogue: 0,0:07:51.08,0:07:53.87,Default,NTP,0,0,0,,All right. If you have\Nthat kind of resolve,
+Dialogue: 0,0:07:53.88,0:07:56.04,Default,NTP,0,0,0,,there's something\NI'd like to tell you, too.
+Dialogue: 0,0:07:57.00,0:08:00.80,Default,NTP,0,0,0,,I'm sure that right now,\Nyou can handle it.
+Dialogue: 0,0:08:01.18,0:08:02.42,Default,NTP,0,0,0,,Listen to what I have to say.
+Dialogue: 0,0:08:02.43,0:08:06.89,Default,NTP,0,0,0,,If you still want to take that exam,\Nthen I won't stop you.
+Dialogue: 0,0:08:16.03,0:08:17.20,Default,NTP,0,0,0,,{\an8}Where are we?
+Dialogue: 0,0:08:17.69,0:08:19.23,Default,NTP,0,0,0,,The Exorcism Cram School?
+Dialogue: 0,0:08:22.29,0:08:23.95,Default,NTP,0,0,0,,Wow!
+Dialogue: 0,0:08:23.95,0:08:28.49,Default,NTP,0,0,0,,This is probably the cram school's previous\Nincarnation, the Exorcism Training School...
+Dialogue: 0,0:08:28.50,0:08:30.70,Default,NTP,0,0,0,,commonly known as "The Asylum."
+Dialogue: 0,0:08:34.58,0:08:36.04,Default,NTP,0,0,0,,{\an8}The Asylum.
+Dialogue: 0,0:08:36.04,0:08:39.96,Default,NTP,0,0,0,,{\an8}Both Shiro Fujimoto and the current Paladin,\NArthur, hail from here.
+Dialogue: 0,0:08:40.60,0:08:42.97,Default,NTP,0,0,0,,But it was shut down 16 years ago.
+Dialogue: 0,0:08:43.31,0:08:45.80,Default,NTP,0,0,0,,Because it became ground zero\Nfor the Blue Night.
+Dialogue: 0,0:08:46.81,0:08:49.47,Default,NTP,0,0,0,,But really, how amazing is that Lord Pheles?
+Dialogue: 0,0:08:49.86,0:08:55.85,Default,NTP,0,0,0,,Right after the Blue Night, he must've saved\Nthe Asylum as is in some other dimension, right?
+Dialogue: 0,0:08:56.44,0:08:57.27,Default,NTP,0,0,0,,Huh?
+Dialogue: 0,0:08:57.27,0:09:00.73,Default,NTP,0,0,0,,Doesn't it... bother you at all?
+Dialogue: 0,0:09:01.08,0:09:04.78,Default,NTP,0,0,0,,I know I really did that old man wrong.
+Dialogue: 0,0:09:04.78,0:09:07.36,Default,NTP,0,0,0,,I have a grandfather myself, so it pains me.
+Dialogue: 0,0:09:07.36,0:09:08.37,Default,NTP,0,0,0,,You're lying.
+Dialogue: 0,0:09:09.00,0:09:13.25,Default,NTP,0,0,0,,Correct! I'm the type of person\Nwho can't empathize with others.
+Dialogue: 0,0:09:14.21,0:09:16.50,Default,NTP,0,0,0,,I've been lacking in emotion since birth.
+Dialogue: 0,0:09:16.92,0:09:19.38,Default,NTP,0,0,0,,Believe it or not, I've actually improved.
+Dialogue: 0,0:09:19.39,0:09:23.67,Default,NTP,0,0,0,,When I was a kid, I was so immersed\Nin my demon research and I was violent,
+Dialogue: 0,0:09:23.67,0:09:26.88,Default,NTP,0,0,0,,so the people around me feared me,\Nthinking that I was a demon.
+Dialogue: 0,0:09:27.59,0:09:33.43,Default,NTP,0,0,0,,But I like humans even more than demons,\Nand I like everything about this world.
+Dialogue: 0,0:09:33.43,0:09:37.39,Default,NTP,0,0,0,,I'll do anything to protect this world.
+Dialogue: 0,0:09:38.19,0:09:39.94,Default,NTP,0,0,0,,One of the reasons\Nthat I made you my apprentice...
+Dialogue: 0,0:09:39.94,0:09:44.32,Default,NTP,0,0,0,,was because I thought you were a decent\Nhuman being with common sense.
+Dialogue: 0,0:09:44.62,0:09:47.50,Default,NTP,0,0,0,,And because I get anxious\Nif I don't have someone along...
+Dialogue: 0,0:09:47.50,0:09:49.70,Default,NTP,0,0,0,,to set a normal criteria\Nfor decision making.
+Dialogue: 0,0:09:50.42,0:09:54.83,Default,NTP,0,0,0,,{\an8}But if we keep going forward, we probably won't be\Nable to turn back in more ways than none.
+Dialogue: 0,0:09:54.83,0:09:57.41,Default,NTP,0,0,0,,{\an8}If you want to resign as my apprentice,\Nnow's your chance.
+Dialogue: 0,0:09:57.41,0:09:59.96,Default,NTP,0,0,0,,{\an8}That's your master's final warning.
+Dialogue: 0,0:10:02.21,0:10:04.00,Default,NTP,0,0,0,,I'll be your brakes!
+Dialogue: 0,0:10:04.35,0:10:06.98,Default,NTP,0,0,0,,{\an8}Now that it's come to this,\NI can't leave you on your own!
+Dialogue: 0,0:10:06.98,0:10:09.13,Default,NTP,0,0,0,,{\an8}I'm going to follow you until the end!
+Dialogue: 0,0:10:13.10,0:10:16.06,Default,NTP,0,0,0,,You really are one mind-blowing\Nmasochist, huh?
+Dialogue: 0,0:10:16.06,0:10:19.77,Default,NTP,0,0,0,,Is that what you call "the samurai spirit"?\NYou know, like committing hara-kiri?
+Dialogue: 0,0:10:19.78,0:10:21.11,Default,NTP,0,0,0,,You're laughing like a madman!
+Dialogue: 0,0:10:21.73,0:10:22.61,Default,NTP,0,0,0,,But thanks.
+Dialogue: 0,0:10:24.49,0:10:25.86,Default,NTP,0,0,0,,That will be an enormous help.
+Dialogue: 0,0:10:28.04,0:10:29.03,Default,NTP,0,0,0,,Let's go!
+Dialogue: 0,0:10:40.18,0:10:43.67,Default,NTP,0,0,0,,This is where they sheltered\Norphaned children afflicted with Temptaints...
+Dialogue: 0,0:10:43.67,0:10:45.88,Default,NTP,0,0,0,,and those related to demons by blood.
+Dialogue: 0,0:10:45.89,0:10:49.14,Default,NTP,0,0,0,,It's where they trained the promising ones\Nto become exorcists.
+Dialogue: 0,0:10:50.31,0:10:52.90,Default,NTP,0,0,0,,But that was just their cover story.
+Dialogue: 0,0:10:57.36,0:10:59.11,Default,NTP,0,0,0,,An examination table...
+Dialogue: 0,0:10:59.11,0:11:02.07,Default,NTP,0,0,0,,So, it was just a medical facility?
+Dialogue: 0,0:11:02.07,0:11:03.48,Default,NTP,0,0,0,,Take a good look.
+Dialogue: 0,0:11:03.48,0:11:05.32,Default,NTP,0,0,0,,They're all delivery tables.
+Dialogue: 0,0:11:06.79,0:11:08.24,Default,NTP,0,0,0,,It's abnormal.
+Dialogue: 0,0:11:10.20,0:11:11.95,Default,NTP,0,0,0,,Are these the archives?
+Dialogue: 0,0:11:11.95,0:11:14.58,Default,NTP,0,0,0,,Serum Drug Experiment Logs...
+Dialogue: 0,0:11:15.83,0:11:18.08,CARTELLI,OS,0,0,0,,{\an9\b1\bord3}INJECTED WITH THE P-07 SERUM\NAND APPLIED ELECTRIC SHOCK\NOF 10-100 mA, BUT NO RESPONSE.\NP-07 IS CONSIDERED A FAILURE.{\b0}
+Dialogue: 0,0:11:15.83,0:11:20.33,CARTELLI,OS,0,0,0,,{\an7\b1\bord3}EXPERIMENT\NSUBJECT{\b0}
+Dialogue: 0,0:11:17.12,0:11:18.08,Default,NTP,0,0,0,,What the...
+Dialogue: 0,0:11:18.09,0:11:19.33,CARTELLI,OS,0,0,0,,{\an3\b0\bord3}INJECTED WITH\NTHE P-07 SERUM{\b1}
+Dialogue: 0,0:11:19.34,0:11:20.33,CARTELLI,OS,0,0,0,,{\an6\b0\bord3}E.R (AMPUTATED AT ELBOW){\b1}
+Dialogue: 0,0:11:22.26,0:11:27.34,Default,NTP,0,0,0,,Looks like they were experimenting on humans\Nwith a serum drug for reviving life functions.
+Dialogue: 0,0:11:27.64,0:11:32.60,Default,NTP,0,0,0,,{\an8}Meaning this might just be what leads\Nto the Elixir of Immortality experiments.
+Dialogue: 0,0:11:37.11,0:11:39.12,TypePlaceholder,Text,0,0,0,,{\fnGeorgia\fs20\b1\frz25.09\c&HA6B2A2&\blur0.4\pos(188,43)}Nr. 13\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\N\N\N\NHuman Reinforcement Experiments
+Dialogue: 0,0:11:37.11,0:11:39.12,TypePlaceholder,Text,0,0,0,,{\fnGeorgia\fs24\b0\frz25.09\c&HA6B2A2&\blur0.4\pos(415.5,326.5)}Lucifer Group
+Dialogue: 0,0:11:39.74,0:11:40.86,Default,NTP,0,0,0,,Lucifer?
+Dialogue: 0,0:11:51.79,0:11:53.25,Default,NTP,0,0,0,,You've got to be kidding me!
+Dialogue: 0,0:11:53.25,0:11:54.32,Default,NTP,0,0,0,,Lightning!
+Dialogue: 0,0:11:55.53,0:11:56.62,Default,NTP,0,0,0,,What's wrong, Ryuji?
+Dialogue: 0,0:12:06.93,0:12:08.13,Default,NTP,0,0,0,,Let's sum this up.
+Dialogue: 0,0:12:08.64,0:12:12.59,Default,NTP,0,0,0,,In short, until the Asylum was destroyed\Nduring the Blue Night,
+Dialogue: 0,0:12:12.60,0:12:16.65,Default,NTP,0,0,0,,it was the front for the research lab\Ncalled "Section 13."
+Dialogue: 0,0:12:17.23,0:12:19.01,Default,NTP,0,0,0,,There, they conducted...
+Dialogue: 0,0:12:19.02,0:12:21.02,Default,NTP,0,0,0,,illegal human experiments...
+Dialogue: 0,0:12:21.64,0:12:25.44,Default,NTP,0,0,0,,and mass-produced\Nclones of the Demon Kings.
+Dialogue: 0,0:12:28.24,0:12:30.32,Default,NTP,0,0,0,,Wh-What exactly does that mean?
+Dialogue: 0,0:12:30.33,0:12:31.82,Default,NTP,0,0,0,,The Demon Kings?
+Dialogue: 0,0:12:32.41,0:12:34.12,Default,NTP,0,0,0,,Lu...
+Dialogue: 0,0:12:34.12,0:12:35.53,Default,NTP,0,0,0,,Lucifer...
+Dialogue: 0,0:12:35.96,0:12:38.37,Default,NTP,0,0,0,,Lu, Lu...
+Dialogue: 0,0:12:38.38,0:12:39.55,Default,NTP,0,0,0,,Lu...
+Dialogue: 0,0:12:40.58,0:12:41.79,Default,NTP,0,0,0,,Sm...
+Dialogue: 0,0:12:42.87,0:12:43.79,Default,NTP,0,0,0,,Samael!
+Dialogue: 0,0:12:44.22,0:12:48.21,Default,NTP,0,0,0,,Sm, Sm, Sm, Sm...
+Dialogue: 0,0:12:49.34,0:12:50.96,Default,NTP,0,0,0,,Az...
+Dialogue: 0,0:12:56.60,0:12:58.22,Default,NTP,0,0,0,,Ryuji, give me some light.
+Dialogue: 0,0:12:58.60,0:12:59.47,Default,NTP,0,0,0,,What is it?
+Dialogue: 0,0:12:59.49,0:13:03.75,CARTELLI,SIGN,0,0,0,,{\fay.21\fax-.15\an1\fsp4\c&HB3BCB0&\fnTimes New Roman\frx4\fry8\frz12.57\pos(385.386,161.54)}Azazel Group
+Dialogue: 0,0:13:00.27,0:13:03.74,Default,NTP,0,0,0,,{\an8}These are the records\Nfor the experiments on the clones.
+Dialogue: 0,0:13:04.07,0:13:04.98,Default,NTP,0,0,0,,Most likely...
+Dialogue: 0,0:13:05.94,0:13:06.85,Default,NTP,0,0,0,,Hold up!
+Dialogue: 0,0:13:06.85,0:13:10.23,CARTELLI,OS,0,0,0,,{\an9\b1\bord3}SUCCESS{\b0}
+Dialogue: 0,0:13:07.66,0:13:08.82,Default,NTP,0,0,0,,Amaimon?
+Dialogue: 0,0:13:09.16,0:13:10.24,Default,NTP,0,0,0,,You're sure about that?
+Dialogue: 0,0:13:10.24,0:13:11.82,Default,NTP,0,0,0,,He's the spitting image!
+Dialogue: 0,0:13:11.83,0:13:15.62,Default,NTP,0,0,0,,Does this mean that the True Cross Order\Nwas creating a vessel for Baal?
+Dialogue: 0,0:13:16.21,0:13:17.53,Default,NTP,0,0,0,,No way!
+Dialogue: 0,0:13:18.63,0:13:21.17,Default,NTP,0,0,0,,I-Is it possible that Lord Pheles\Nwas just acting on his own...
+Dialogue: 0,0:13:21.17,0:13:25.04,Default,NTP,0,0,0,,and the Order's higher-ups\Nhad nothing to do with it?
+Dialogue: 0,0:13:26.96,0:13:32.42,Default,NTP,0,0,0,,If that's the case, then it means you and I\Nhave been working for one evil organization!
+Dialogue: 0,0:13:33.55,0:13:35.76,Default,NTP,0,0,0,,But it's too soon to draw\Nthat kind of conclusion.
+Dialogue: 0,0:13:36.18,0:13:38.30,Default,NTP,0,0,0,,The possibilities are relentlessly dark, but...
+Dialogue: 0,0:13:39.72,0:13:41.06,Default,NTP,0,0,0,,Gramps...
+Dialogue: 0,0:13:41.40,0:13:43.56,Default,NTP,0,0,0,,No, the real issue here is...
+Dialogue: 0,0:13:46.65,0:13:47.90,Default,NTP,0,0,0,,Come forth, Set...
+Dialogue: 0,0:13:48.49,0:13:49.15,Default,NTP,0,0,0,,Amshir...
+Dialogue: 0,0:13:49.41,0:13:50.78,Default,NTP,0,0,0,,And so on!
+Dialogue: 0,0:13:57.45,0:13:59.07,Default,NTP,0,0,0,,Seriously...
+Dialogue: 0,0:13:59.53,0:14:00.66,Default,NTP,0,0,0,,Mephisto!
+Dialogue: 0,0:14:00.67,0:14:03.50,Default,NTP,0,0,0,,They were sleeping so peacefully.
+Dialogue: 0,0:14:03.84,0:14:06.33,Default,NTP,0,0,0,,This is all because you were making\Nsuch a commotion.
+Dialogue: 0,0:14:06.66,0:14:08.83,Default,NTP,0,0,0,,But how disheveled you are...
+Dialogue: 0,0:14:09.22,0:14:11.88,Default,NTP,0,0,0,,Perhaps you should take a bath?
+Dialogue: 0,0:14:16.31,0:14:19.23,Default,NTP,0,0,0,,What's the big idea? We were in the middle\Nof rifling through the records!
+Dialogue: 0,0:14:19.23,0:14:20.69,Default,NTP,0,0,0,,And I hate baths!
+Dialogue: 0,0:14:21.80,0:14:24.68,Default,NTP,0,0,0,,For once, you've lost all composure, huh?
+Dialogue: 0,0:14:24.68,0:14:28.44,Default,NTP,0,0,0,,I'm not averse, you know.\NTo this human-ish you.
+Dialogue: 0,0:14:29.52,0:14:32.15,Default,NTP,0,0,0,,That space is now a free-for-all.
+Dialogue: 0,0:14:32.15,0:14:34.19,Default,NTP,0,0,0,,Go ahead and explore all you want.
+Dialogue: 0,0:14:34.19,0:14:37.78,Default,NTP,0,0,0,,What is it that you want?\NWhy would you show that to us?
+Dialogue: 0,0:14:37.78,0:14:41.70,TypePlaceholder,Text,0,0,0,,{\fad(450,0)\frz13.19\frx4\fry22\fnComic Sans MS\fs22\b1\c&H6B588C&\pos(77.5,236.5)}Strawberry\N\N\N\h\h{\b0\fs16\c&H8878A4&}Milk
+Dialogue: 0,0:14:38.70,0:14:40.49,Default,NTP,0,0,0,,In order to explain myself.
+Dialogue: 0,0:14:40.50,0:14:42.37,Default,NTP,0,0,0,,Since you're such a pest.
+Dialogue: 0,0:14:41.71,0:14:41.83,TypePlaceholder,Text,0,0,0,,{=0}{\fade(255,0,255,0,0,380,380)\frx4\fry22\fnComic Sans MS\fs22\b1\c&H6B588C&\pos(110,243)\frz11.4}Strawberry\N\N\N\h\h{\b0\fs16\c&H8878A4&}Milk
+Dialogue: 0,0:14:41.83,0:14:41.95,TypePlaceholder,Text,0,0,0,,{=0}{\fade(255,0,255,-170,-170,210,210)\frx4\fry22\fnComic Sans MS\fs22\b1\c&H6B588C&\pos(126.58,245.38)\frz10.97}Strawberry\N\N\N\h\h{\b0\fs16\c&H8878A4&}Milk\h
+Dialogue: 0,0:14:41.95,0:14:42.08,TypePlaceholder,Text,0,0,0,,{=0}{\fade(255,0,255,-250,-250,130,130)\frx4\fry22\fnComic Sans MS\fs22\b1\c&H6B588C&\pos(135.12,246.94)\frz10.11}Strawberry\N\N\N\h\h{\b0\fs16\c&H8878A4&}Milk\h
+Dialogue: 0,0:14:42.09,0:14:48.60,TypePlaceholder,Text,0,0,0,,{\fad(0,0)\fnComic Sans MS\fs22\b1\c&H6B588C&\frx4\fry18\frz11.09\pos(142.5,249)}Strawberry\N\N\N\h{\b0\fs16\c&H8878A4&}Milk
+Dialogue: 0,0:14:42.38,0:14:45.45,Default,NTP,0,0,0,,I have nothing to do\Nwith either the Order or the Illuminati.
+Dialogue: 0,0:14:45.45,0:14:48.58,Default,NTP,0,0,0,,Neither is it a fact\Nthat I'm in cahoots with Lucifer.
+Dialogue: 0,0:14:49.17,0:14:51.76,Default,NTP,0,0,0,,The power structure involving Gehenna is simple.
+Dialogue: 0,0:14:51.76,0:14:54.30,Default,NTP,0,0,0,,Lucifer's faction, which is hostile\Ntoward humans,
+Dialogue: 0,0:14:54.30,0:14:58.72,Default,NTP,0,0,0,,and the Order's faction, which works\Nwith the humans, have been at odds for a long time.
+Dialogue: 0,0:14:58.72,0:15:01.18,Default,NTP,0,0,0,,Naturally, I'm with the Order's faction.
+Dialogue: 0,0:15:01.47,0:15:03.68,Default,NTP,0,0,0,,I can't trust you\Nafter seeing what you showed me!
+Dialogue: 0,0:15:04.19,0:15:08.18,Default,NTP,0,0,0,,Then, let me tell you a tale from the past.
+Dialogue: 0,0:15:10.45,0:15:12.27,Default,NTP,0,0,0,,In ancient times...
+Dialogue: 0,0:15:12.28,0:15:14.94,Default,NTP,0,0,0,,we Baal were conceptual existences.
+Dialogue: 0,0:15:15.78,0:15:18.90,Default,NTP,0,0,0,,But as human culture made advances...
+Dialogue: 0,0:15:18.90,0:15:22.32,Default,NTP,0,0,0,,we began to take on clear forms...
+Dialogue: 0,0:15:23.03,0:15:26.33,Default,NTP,0,0,0,,and some began to be incarnated\Nas flesh and blood.
+Dialogue: 0,0:15:26.71,0:15:30.75,Default,NTP,0,0,0,,For those like you who have their own\Nphysical bodies, it must be hard to fathom...
+Dialogue: 0,0:15:31.08,0:15:35.50,Default,NTP,0,0,0,,but gaining a physical body\Nwas a shocking stimulation.
+Dialogue: 0,0:15:37.43,0:15:40.13,Default,NTP,0,0,0,,Having awoken to one's self\Nand indulged in the five senses,
+Dialogue: 0,0:15:40.13,0:15:42.05,Default,NTP,0,0,0,,once we experienced a physical body\Nfor the first time,
+Dialogue: 0,0:15:42.06,0:15:44.05,Default,NTP,0,0,0,,we could no longer imagine\Never being deprived of one.
+Dialogue: 0,0:15:44.44,0:15:47.77,Default,NTP,0,0,0,,But flesh doesn't last forever.
+Dialogue: 0,0:15:49.78,0:15:54.10,Default,NTP,0,0,0,,Though we can regenerate cells faster\Nthan humans can, thanks to our magical power,
+Dialogue: 0,0:15:54.10,0:15:57.23,Default,NTP,0,0,0,,the more exalted the King,\Nthe faster the degradation of his body.
+Dialogue: 0,0:15:57.24,0:15:59.78,Default,NTP,0,0,0,,And yet, we Baal cannot die.
+Dialogue: 0,0:16:00.25,0:16:04.99,Default,NTP,0,0,0,,Though our bodies may be destroyed,\Nwe live on forever as concepts.
+Dialogue: 0,0:16:04.99,0:16:07.95,Default,NTP,0,0,0,,That was altogether too cruel.
+Dialogue: 0,0:16:08.80,0:16:14.83,Default,NTP,0,0,0,,In particular, Lucifer's body deteriorates the fastest\Nof all the Baal, not even lasting ten years.
+Dialogue: 0,0:16:15.64,0:16:18.56,Default,NTP,0,0,0,,His outlet for that stress\Nbecame aimed at humans,
+Dialogue: 0,0:16:18.56,0:16:23.13,Default,NTP,0,0,0,,and he persuaded his siblings,\Nthe other Kings, to start attacking humans.
+Dialogue: 0,0:16:23.47,0:16:28.47,Default,NTP,0,0,0,,Long years of war, flood\Nand epidemics ensued.
+Dialogue: 0,0:16:31.35,0:16:36.11,Default,NTP,0,0,0,,{\an8}Some of the Baal, including myself, decided that\Nif we did nothing, humans would become extinct...
+Dialogue: 0,0:16:36.11,0:16:39.98,Default,NTP,0,0,0,,{\an8}so we gave humans the knowledge\Nthey needed to battle the demons.
+Dialogue: 0,0:16:39.98,0:16:43.20,Default,NTP,0,0,0,,{\an8}That's how the Knights\Nof the True Cross began.
+Dialogue: 0,0:16:45.61,0:16:48.37,Default,NTP,0,0,0,,And then, was it\Njust a hundred years or so ago?
+Dialogue: 0,0:16:48.71,0:16:50.95,Default,NTP,0,0,0,,My elder brother, Lucifer, snapped.
+Dialogue: 0,0:16:53.80,0:16:55.88,Default,NTP,0,0,0,,{\i1}I cannot go on any longer.{\i0}
+Dialogue: 0,0:16:56.39,0:16:59.38,Default,NTP,0,0,0,,{\i1}It is time to return everything\Nto nothingness.{\i0}
+Dialogue: 0,0:16:59.72,0:17:02.13,Default,NTP,0,0,0,,{\i1}Please calm down, Elder Brother.{\i0}
+Dialogue: 0,0:17:02.55,0:17:04.72,Default,NTP,0,0,0,,{\i1}I'm sure you don't understand.{\i0}
+Dialogue: 0,0:17:05.06,0:17:09.15,Default,NTP,0,0,0,,{\i1}Being that you can live longer than I\Nwith your power of Time.{\i0}
+Dialogue: 0,0:17:11.53,0:17:13.28,Default,NTP,0,0,0,,{\i1}It pains me...{\i0}
+Dialogue: 0,0:17:14.94,0:17:16.52,Default,NTP,0,0,0,,{\i1}my body!{\i0}
+Dialogue: 0,0:17:18.15,0:17:23.53,Default,NTP,0,0,0,,{\i1}Why is this world so cruel and unfair?{\i0}
+Dialogue: 0,0:17:24.32,0:17:27.03,Default,NTP,0,0,0,,{\i1}It should be more equal.{\i0}
+Dialogue: 0,0:17:28.42,0:17:30.53,Default,NTP,0,0,0,,{\i1}So, what are you going to do?{\i0}
+Dialogue: 0,0:17:30.95,0:17:32.29,Default,NTP,0,0,0,,{\i1}I shall take my own life.{\i0}
+Dialogue: 0,0:17:34.55,0:17:37.88,Default,NTP,0,0,0,,{\i1}I shall release all of my powers...{\i0}
+Dialogue: 0,0:17:38.22,0:17:40.42,Default,NTP,0,0,0,,{\i1}and destroy this planet.{\i0}
+Dialogue: 0,0:17:41.14,0:17:44.72,Default,NTP,0,0,0,,{\i1}That way, everyone can return\Nto being concepts on equal footing.{\i0}
+Dialogue: 0,0:17:44.73,0:17:48.56,Default,NTP,0,0,0,,{\i1}We shall return to a world that's fair\Nand where there is no suffering.{\i0}
+Dialogue: 0,0:17:48.56,0:17:49.30,Default,NTP,0,0,0,,{\i1}Lucifer!{\i0}
+Dialogue: 0,0:17:49.77,0:17:54.69,Default,NTP,0,0,0,,{\i1}While I do feel for you, you shouldn't force\Nthe world that you see onto others!{\i0}
+Dialogue: 0,0:17:54.69,0:17:56.56,Default,NTP,0,0,0,,{\i1}Please wait.{\i0}
+Dialogue: 0,0:17:57.02,0:18:00.81,Default,NTP,0,0,0,,{\i1}Elder Brother, have you ever heard\Nof "biological clones"?{\i0}
+Dialogue: 0,0:18:02.27,0:18:03.57,Default,NTP,0,0,0,,{\i1}What is that?{\i0}
+Dialogue: 0,0:18:03.82,0:18:05.86,Default,NTP,0,0,0,,{\an8}{\i1}If you could easily acquire a new vessel...{\i0}
+Dialogue: 0,0:18:05.86,0:18:09.28,Default,NTP,0,0,0,,{\an8}{\i1}even if your body degrades...{\i0}
+Dialogue: 0,0:18:09.70,0:18:10.99,Default,NTP,0,0,0,,{\an8}{\i1}humans...{\i0}
+Dialogue: 0,0:18:11.34,0:18:12.83,Default,NTP,0,0,0,,{\an8}{\i1}this world...{\i0}
+Dialogue: 0,0:18:12.84,0:18:15.46,Default,NTP,0,0,0,,{\an8}{\i1}would be worth\Nallowing to survive, wouldn't it?{\i0}
+Dialogue: 0,0:18:15.96,0:18:18.21,Default,NTP,0,0,0,,{\i1}I will set up a research lab\Nwithin the Japan Branch...{\i0}
+Dialogue: 0,0:18:18.21,0:18:20.58,Default,NTP,0,0,0,,{\i1}that I control with utmost secrecy.{\i0}
+Dialogue: 0,0:18:20.96,0:18:24.34,Default,NTP,0,0,0,,{\i1}We should be able to eliminate\Nyour pain, Elder Brother.{\i0}
+Dialogue: 0,0:18:27.06,0:18:32.27,Default,NTP,0,0,0,,This is how Section 13 was built,\Nwith the Asylum as its hideout.
+Dialogue: 0,0:18:32.27,0:18:36.98,Default,NTP,0,0,0,,And the best and brightest of the world's researchers\Nwere summoned to launch our clone research.
+Dialogue: 0,0:18:37.77,0:18:43.23,Default,NTP,0,0,0,,But only after creating them did we realize\Nthat the clones were not complete copies.
+Dialogue: 0,0:18:43.77,0:18:46.65,Default,NTP,0,0,0,,Most of all, the spirit inside was separate.
+Dialogue: 0,0:18:47.16,0:18:52.66,Default,NTP,0,0,0,,No matter how magnificent the physical body,\Nthey couldn't possibly all become vessels.
+Dialogue: 0,0:18:53.24,0:18:57.66,Default,NTP,0,0,0,,In order to appease Lucifer,\Nwe needed to find a new method.
+Dialogue: 0,0:18:58.92,0:19:01.04,Default,NTP,0,0,0,,{\an8}{\i1}Let us study the Elixir.{\i0}
+Dialogue: 0,0:19:01.50,0:19:06.09,Default,NTP,0,0,0,,In other words, we would create\Nan enhanced human being who was immortal.
+Dialogue: 0,0:19:07.22,0:19:10.18,Default,NTP,0,0,0,,The Elixir experiments were horrific.
+Dialogue: 0,0:19:10.85,0:19:14.36,Default,NTP,0,0,0,,Miraculously, Amaimon's vessel\Ndid come into being...
+Dialogue: 0,0:19:14.36,0:19:17.81,Default,NTP,0,0,0,,but we were unable to create Lucifer's.
+Dialogue: 0,0:19:19.31,0:19:23.56,Default,NTP,0,0,0,,One day, the most powerful\Nenhanced human being was born.
+Dialogue: 0,0:19:23.87,0:19:28.32,Default,NTP,0,0,0,,But it was not Lucifer who possessed it.
+Dialogue: 0,0:19:32.17,0:19:35.58,Default,NTP,0,0,0,,You could call it Gehenna itself,\Nthe realm which produced all of us.
+Dialogue: 0,0:19:36.04,0:19:38.50,Default,NTP,0,0,0,,{\an8}By the time we determined it\Nto be a giant concept...
+Dialogue: 0,0:19:38.83,0:19:41.83,Default,NTP,0,0,0,,{\an8}it was already far too late\Nfor everything.
+Dialogue: 0,0:19:41.84,0:19:42.92,Default,NTP,0,0,0,,{\an8}Satan...
+Dialogue: 0,0:19:42.92,0:19:47.59,Default,NTP,0,0,0,,Yes. In other words, the entity\Nwho fathered the Okumura Brothers...
+Dialogue: 0,0:19:47.59,0:19:50.01,Default,NTP,0,0,0,,appeared at that moment.
+Dialogue: 0,0:19:50.55,0:19:54.64,Default,NTP,0,0,0,,And after it acquired an ego,\Nthe Blue Night occurred.
+Dialogue: 0,0:19:55.01,0:19:57.01,Default,NTP,0,0,0,,The research lab was destroyed.
+Dialogue: 0,0:19:57.02,0:20:00.64,Default,NTP,0,0,0,,Almost everyone involved died that day.
+Dialogue: 0,0:20:04.56,0:20:06.90,Default,NTP,0,0,0,,{\i1}I thought I understood all of this.{\i0}
+Dialogue: 0,0:20:07.41,0:20:09.32,Default,NTP,0,0,0,,{\i1}But now, I can't believe...{\i0}
+Dialogue: 0,0:20:08.58,0:20:11.50,CARTELLI,OS,0,0,0,,{\an4\b1\fad(500,1000)\bord2}REVISED\NEDITION
+Dialogue: 0,0:20:09.66,0:20:11.78,Default,NTP,0,0,0,,{\i1}what kind of fate that is!{\i0}
+Dialogue: 0,0:20:10.58,0:20:13.53,CARTELLI,OS,0,0,0,,{\an4\b1\fad(1000,2000)\pos(171.56,90.67)\bord2}MATHEMATICS I{\b0}
+Dialogue: 0,0:20:15.63,0:20:18.55,Default,NTP,0,0,0,,{\i1}They're in such a gigantic maelstrom.{\i0}
+Dialogue: 0,0:20:19.46,0:20:21.54,Default,NTP,0,0,0,,{\an8}{\i1}Those two.{\i0}
+Dialogue: 0,0:20:22.00,0:20:24.42,Default,NTP,0,0,0,,We have awakened from our dream.
+Dialogue: 0,0:20:24.92,0:20:27.96,Default,NTP,0,0,0,,{\an8}We were sure all of our research\Nhad been buried in the darkness.
+Dialogue: 0,0:20:27.96,0:20:30.67,Default,NTP,0,0,0,,{\an8}But my brother had never given up.
+Dialogue: 0,0:20:31.10,0:20:35.19,Default,NTP,0,0,0,,He had extracted the Elixir research\Nand has been carrying it on in secret.
+Dialogue: 0,0:20:35.55,0:20:39.39,Default,NTP,0,0,0,,Still, it's unlikely that\Nmy brother himself took the research.
+Dialogue: 0,0:20:39.39,0:20:43.73,Default,NTP,0,0,0,,There is, beyond a doubt, a traitor\Nwithin the Order who aided him.
+Dialogue: 0,0:20:43.74,0:20:46.90,Default,NTP,0,0,0,,Well, that's probably true.\NBut wouldn't that actually...
+Dialogue: 0,0:20:47.19,0:20:48.15,Default,NTP,0,0,0,,be you, man?
+Dialogue: 0,0:20:48.16,0:20:51.61,Default,NTP,0,0,0,,When did you start\Nspeaking to me in that rude tone?
+Dialogue: 0,0:20:51.61,0:20:54.66,Default,NTP,0,0,0,,Then, I'll ask you another way.\NThe Arch Knight and the Paladin...
+Dialogue: 0,0:20:54.67,0:20:58.50,Default,NTP,0,0,0,,How many of the higher-ups\Nknow about Section 13?
+Dialogue: 0,0:20:58.50,0:21:01.58,Default,NTP,0,0,0,,Well, the Blue Night left Arthur\Nwith amnesia, you know.
+Dialogue: 0,0:21:01.59,0:21:03.05,Default,NTP,0,0,0,,{\an8}Amnesia...
+Dialogue: 0,0:21:03.05,0:21:06.63,Default,NTP,0,0,0,,{\an8}Yes. We did have him sign\Na Morinath Contract just in case,
+Dialogue: 0,0:21:06.63,0:21:09.59,Default,NTP,0,0,0,,{\an8}but he has virtually no memories\Ndating back before the Blue Night.
+Dialogue: 0,0:21:10.21,0:21:14.84,Default,NTP,0,0,0,,The only Arch Knight who was involved\Nis Dr. Drac Drăgulescu.
+Dialogue: 0,0:21:16.43,0:21:21.06,Default,NTP,0,0,0,,If I remember correctly, he'd been declared dead\Nunder the alias "Nicolae Eminescu."
+Dialogue: 0,0:21:21.07,0:21:25.10,Default,NTP,0,0,0,,At the time, he was the leader\Nof the Elixir research after all.
+Dialogue: 0,0:21:25.45,0:21:29.61,Default,NTP,0,0,0,,But he, too, signed a Morinath Contract.
+Dialogue: 0,0:21:30.07,0:21:32.90,Default,NTP,0,0,0,,There's no way to invalidate the contract,
+Dialogue: 0,0:21:32.91,0:21:37.99,Default,NTP,0,0,0,,and it would be extremely difficult to work\Nwith the Illuminati while under contract.
+Dialogue: 0,0:21:39.62,0:21:40.87,Default,NTP,0,0,0,,Time's up.
+Dialogue: 0,0:21:41.46,0:21:47.64,Default,NTP,0,0,0,,Use this information to make your deductions,\Nand find a way to unmask the traitor, Mr. Detective.
+Dialogue: 0,0:21:48.08,0:21:49.75,Default,NTP,0,0,0,,That goes without saying.
+Dialogue: 0,0:21:53.27,0:21:54.38,Default,NTP,0,0,0,,W-Wait up!
+Dialogue: 0,0:21:55.14,0:21:56.52,Default,NTP,0,0,0,,Where is this place?
+Dialogue: 0,0:21:56.52,0:21:58.14,Default,NTP,0,0,0,,Lightning!
+Dialogue: 0,0:21:58.43,0:21:59.76,Default,NTP,0,0,0,,What are you doing here?
+Dialogue: 0,0:23:34.92,0:23:39.92,CARTELLI,SIGN,0,0,0,,{\blur1.3\fs16\fsp-1.3\bord0.1\shad1\fnTimes New Roman\3c&H000000&\4c&H000000&\c&HFFFFFF&\1a&H17&\b0\pos(320,150.616)}Next Time
+Dialogue: 0,0:23:34.92,0:23:39.92,CARTELLI,SIGN,0,0,0,,{\blur1.3\an2\fs21\fsp3\bord0.1\shad1\fnTimes New Roman\3c&H000000&\4c&H000000&\c&HFFFFFF&\1a&H17&\b0\pos(320,230.083)}"Happy (Merry Christmas) Birthday!"
+

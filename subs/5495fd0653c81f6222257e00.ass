@@ -1,0 +1,316 @@
+[Script Info]
+Title: English (US)
+Original Script: Showgate  [http://www.crunchyroll.com/user/Showgate]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+YCbCr Matrix: TV.709
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Main - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback_Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Sign_Basic,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.89,0:00:03.18,Narration,NA,0000,0000,0000,,Previously on Teogonia.
+Dialogue: 0,0:00:04.37,0:00:07.39,Flashback,KAI,0000,0000,0000,,So magic can heal injuries, too.
+Dialogue: 0,0:00:10.46,0:00:12.59,Flashback,OLHA,0000,0000,0000,,He's still just a commoner.
+Dialogue: 0,0:00:12.59,0:00:16.59,Flashback,KAI,0000,0000,0000,,Compared to the baron and Lady Jose, \NI still have a lot to learn.
+Dialogue: 0,0:00:16.94,0:00:18.85,Flashback,KAI,0000,0000,0000,,I need to become stronger.
+Dialogue: 0,0:00:28.95,0:00:33.49,Flashback,NADA,0000,0000,0000,,It's so close... Ispi Rio...
+Dialogue: 0,0:00:38.16,0:00:42.06,Flashback,OLHA,0000,0000,0000,,Akui, bring me a change \Nof clothes and my sword.
+Dialogue: 0,0:00:42.06,0:00:45.66,Flashback,OLHA,0000,0000,0000,,I'll show them the might of \Nthe Moloch family. Hurry!
+Dialogue: 0,0:00:46.29,0:00:47.67,Flashback,AKUI,0000,0000,0000,,Very well.
+Dialogue: 0,0:00:47.67,0:00:51.17,Flashback,AKUI,0000,0000,0000,,I, Akui, shall do everything \Nin my power to support you.
+Dialogue: 0,0:00:51.17,0:00:52.66,Flashback,GANDAL,0000,0000,0000,,Come here!
+Dialogue: 0,0:00:56.48,0:00:57.66,Flashback,VEZIN,0000,0000,0000,,The main gate?
+Dialogue: 0,0:00:57.66,0:00:59.80,Flashback,MANSO,0000,0000,0000,,That froggy bastard opened it?!
+Dialogue: 0,0:02:50.31,0:02:54.04,Sign_Basic,EPTITLE,0000,0000,0000,,{\fad(725,0)\fnTimes New Roman\b1\c&H4BEAE3&\shad0\blur2\bord3}The Power of God
+Dialogue: 0,0:02:51.56,0:02:53.20,Narration,NA,0000,0000,0000,,"The Power of God".
+Dialogue: 0,0:02:58.05,0:03:00.53,Main,MANSO,0000,0000,0000,,Wasn't that a girl from the village?
+Dialogue: 0,0:03:00.53,0:03:03.05,Main,AKIZA,0000,0000,0000,,She was in the inspector's carriage.
+Dialogue: 0,0:03:03.05,0:03:04.83,Main,BASCO,0000,0000,0000,,The main gate has been breached!
+Dialogue: 0,0:03:04.83,0:03:07.94,Main,BASCO,0000,0000,0000,,Come, Manso and Akiza!
+Dialogue: 0,0:03:08.33,0:03:10.81,Main,MANSO,0000,0000,0000,,It's because that froggy bastard opened it!
+Dialogue: 0,0:03:14.68,0:03:16.58,Main,GUARD A,0000,0000,0000,,The macaques are inside!
+Dialogue: 0,0:03:16.58,0:03:19.57,Main,GUARD B,0000,0000,0000,,Be brave! We'll stop them!
+Dialogue: 0,0:03:34.07,0:03:35.31,Main,GUARD B,0000,0000,0000,,Lord Vezin!
+Dialogue: 0,0:03:35.31,0:03:37.00,Main,VEZIN,0000,0000,0000,,Watch my back.
+Dialogue: 0,0:03:37.00,0:03:38.26,Main,GUARD B,0000,0000,0000,,Y-Yes, sir!
+Dialogue: 0,0:03:38.26,0:03:42.54,Main,VEZIN,0000,0000,0000,,Don't think you can leave this place alive!
+Dialogue: 0,0:03:45.30,0:03:51.26,Italics,KAI/ID,0000,0000,0000,,Lord Vezin and the village's current \Nforces aren't enough to defend it.
+Dialogue: 0,0:03:51.65,0:03:53.85,Italics,KAI/ID,0000,0000,0000,,I have to make it back in time.
+Dialogue: 0,0:03:54.48,0:03:59.21,Italics,KAI/ID,0000,0000,0000,,I don't know how I should use \Nthe god's power I was given,
+Dialogue: 0,0:03:59.65,0:04:05.11,Italics,KAI/ID,0000,0000,0000,,but even so, \NI'll use it to protect Lag Village.
+Dialogue: 0,0:04:05.47,0:04:07.45,Main,FLYNN,0000,0000,0000,,The main gate was opened?
+Dialogue: 0,0:04:07.45,0:04:08.31,Main,MESSENGER,0000,0000,0000,,Yes, sir.
+Dialogue: 0,0:04:08.31,0:04:10.87,Main,OFFICER A,0000,0000,0000,,That's bad news. \NThey'll use it to breach our defenses.
+Dialogue: 0,0:04:10.87,0:04:15.49,Main,MESSENGER,0000,0000,0000,,But the guards and baron\Nare holding them off.
+Dialogue: 0,0:04:15.49,0:04:18.69,Main,FLYNN,0000,0000,0000,,What? The baron is at the main gate, too?
+Dialogue: 0,0:04:19.25,0:04:20.16,Main,FLYNN,0000,0000,0000,,That's not good.
+Dialogue: 0,0:04:20.16,0:04:20.88,Main,MESSENGER & OFFICER A,0000,0000,0000,,What?
+Dialogue: 0,0:04:20.88,0:04:24.56,Main,FLYNN,0000,0000,0000,,They're after the baron's godstone.
+Dialogue: 0,0:04:27.99,0:04:30.64,Main,GANDAL,0000,0000,0000,,We managed to escape somehow.
+Dialogue: 0,0:04:30.64,0:04:33.13,Main,GANDAL,0000,0000,0000,,This will be the end of that village.
+Dialogue: 0,0:04:35.14,0:04:39.65,Main,GANDAL,0000,0000,0000,,I saved you, you know. \NYou should be grateful.
+Dialogue: 0,0:04:44.40,0:04:45.90,Main,VEZIN,0000,0000,0000,,Where are the rest?
+Dialogue: 0,0:04:46.41,0:04:47.91,Main,MACAQUE A,0000,0000,0000,,Godstone!
+Dialogue: 0,0:04:49.38,0:04:51.52,Main,BASCO,0000,0000,0000,,There are more guardian bearers right here!
+Dialogue: 0,0:04:55.71,0:04:56.97,Main,VEZIN,0000,0000,0000,,You guys...
+Dialogue: 0,0:04:57.91,0:04:59.79,Main,MACAQUE A,0000,0000,0000,,Shingezecchiga?
+Dialogue: 0,0:04:59.79,0:05:03.91,Main,AKIZA,0000,0000,0000,,All we did was paint Divine Crests \Non our faces, but they're scared.
+Dialogue: 0,0:05:03.91,0:05:04.92,Main,MANSO,0000,0000,0000,,Let's go!
+Dialogue: 0,0:05:04.92,0:05:07.30,Main,ALL,0000,0000,0000,,Yeah!
+Dialogue: 0,0:05:07.62,0:05:09.39,Main,FLYNN,0000,0000,0000,,Close the gate while we have the chance!
+Dialogue: 0,0:05:09.39,0:05:10.22,Main,SOLDIER,0000,0000,0000,,Yes, sir!
+Dialogue: 0,0:05:10.22,0:05:12.18,Main,FLYNN,0000,0000,0000,,Don't let any more inside!
+Dialogue: 0,0:05:13.93,0:05:15.60,Main,LAG SOLDIER,0000,0000,0000,,Brace it shut!
+Dialogue: 0,0:05:16.81,0:05:19.25,Main,CARICK,0000,0000,0000,,Now we can hold out.
+Dialogue: 0,0:05:23.55,0:05:25.24,Main,CARICK,0000,0000,0000,,It'll open again!
+Dialogue: 0,0:05:25.24,0:05:27.57,Main,CARICK,0000,0000,0000,,We can't allow them to get inside!
+Dialogue: 0,0:05:27.57,0:05:28.32,Main,GUARD,0000,0000,0000,,Yeah.
+Dialogue: 0,0:05:28.69,0:05:33.45,Main,WATCHMAN,0000,0000,0000,,The macaque reinforcements have \Ngathered in front of the main gate!
+Dialogue: 0,0:05:36.21,0:05:37.25,Main,VEZIN,0000,0000,0000,,What?
+Dialogue: 0,0:05:37.25,0:05:39.26,Main,FLYNN,0000,0000,0000,,We'll defend this area.
+Dialogue: 0,0:05:39.26,0:05:41.63,Main,FLYNN,0000,0000,0000,,You should go, sir.
+Dialogue: 0,0:05:41.63,0:05:43.96,Main,VEZIN,0000,0000,0000,,Are you telling me to run away?
+Dialogue: 0,0:05:43.96,0:05:47.48,Main,FLYNN,0000,0000,0000,,You and the land god are one and the same.
+Dialogue: 0,0:05:47.48,0:05:51.54,Main,FLYNN,0000,0000,0000,,As long as you're safe, \Nthe village can be rebuilt.
+Dialogue: 0,0:05:51.92,0:05:53.47,Main,FLYNN,0000,0000,0000,,Please let us handle this.
+Dialogue: 0,0:05:53.91,0:05:56.09,Main,BASCO,0000,0000,0000,,We'll serve as decoys.
+Dialogue: 0,0:05:56.09,0:05:59.27,Main,MANSO,0000,0000,0000,,As far as they can tell, \Nwe're guardian bearers, too.
+Dialogue: 0,0:06:01.29,0:06:02.74,Italics,KAI/ID,0000,0000,0000,,Let me make it in time.
+Dialogue: 0,0:06:08.26,0:06:10.61,Italics,KAI/ID,0000,0000,0000,,There are so many macaques.
+Dialogue: 0,0:06:10.85,0:06:12.44,Main,MACAQUE,0000,0000,0000,,Beijinen!
+Dialogue: 0,0:06:17.02,0:06:21.11,Main,VEZIN,0000,0000,0000,,The members of Lag Village, \Nincluding the soldiers here
+Dialogue: 0,0:06:22.12,0:06:24.13,Main,VEZIN,0000,0000,0000,,and those people,
+Dialogue: 0,0:06:24.70,0:06:27.12,Main,VEZIN,0000,0000,0000,,are all children of Moloch.
+Dialogue: 0,0:06:28.01,0:06:30.77,Main,VEZIN,0000,0000,0000,,Flynn, look after Olha and Jose.
+Dialogue: 0,0:06:31.37,0:06:34.67,Main,VEZIN,0000,0000,0000,,We can't allow their gods be taken, too.
+Dialogue: 0,0:06:34.67,0:06:35.98,Main,FLYNN,0000,0000,0000,,What will you do?
+Dialogue: 0,0:06:36.48,0:06:38.87,Main,VEZIN,0000,0000,0000,,I will remain here.
+Dialogue: 0,0:06:38.87,0:06:43.52,Main,VEZIN,0000,0000,0000,,I can't abandon the children of \NMoloch still inside the castle.
+Dialogue: 0,0:06:43.52,0:06:44.85,Main,VEZIN,0000,0000,0000,,Don't worry.
+Dialogue: 0,0:06:44.85,0:06:48.90,Main,VEZIN,0000,0000,0000,,If the battle looks like it's over, \NI'll find a way to escape.
+Dialogue: 0,0:06:51.03,0:06:52.51,Main,CARICK,0000,0000,0000,,They're going to break through!
+Dialogue: 0,0:06:52.51,0:06:54.28,Main,CARICK,0000,0000,0000,,Bring more logs!
+Dialogue: 0,0:06:58.79,0:07:00.54,Main,LEAD MACAQUE,0000,0000,0000,,Gochunryobi!
+Dialogue: 0,0:07:00.93,0:07:02.93,Main,MACAQUE A,0000,0000,0000,,Guardian bearer!
+Dialogue: 0,0:07:03.79,0:07:04.89,Italics,VEZIN/ID,0000,0000,0000,,They're here.
+Dialogue: 0,0:07:08.96,0:07:11.38,Main,MANSO,0000,0000,0000,,Lord Vezin never fails to impress.
+Dialogue: 0,0:07:11.38,0:07:13.97,Main,BASCO,0000,0000,0000,,That's the real power of a god.
+Dialogue: 0,0:07:14.85,0:07:17.85,Main,MANSO,0000,0000,0000,,Guardian bearers, charge!
+Dialogue: 0,0:07:24.48,0:07:27.73,Main,MACAQUE,0000,0000,0000,,Your godstone is mine!
+Dialogue: 0,0:07:30.88,0:07:32.61,Main,OLHA,0000,0000,0000,,F-Father!
+Dialogue: 0,0:07:32.95,0:07:35.42,Main,OLHA,0000,0000,0000,,I'm on my way!
+Dialogue: 0,0:07:35.88,0:07:38.21,Main,YOUNG SOLDIER,0000,0000,0000,,You mustn't strain yourself.
+Dialogue: 0,0:07:38.21,0:07:39.79,Main,AKUI,0000,0000,0000,,The young master is fine.
+Dialogue: 0,0:07:40.15,0:07:42.37,Main,AKUI,0000,0000,0000,,This is his will.
+Dialogue: 0,0:07:42.37,0:07:45.11,Main,OLHA,0000,0000,0000,,Akui, you needn't take me further.
+Dialogue: 0,0:07:46.62,0:07:48.97,Main,OLHA,0000,0000,0000,,Go back inside the castle.
+Dialogue: 0,0:07:49.88,0:07:55.01,Main,OLHA,0000,0000,0000,,Now is the time to show the central plain \Nthat the family of Moloch is here!
+Dialogue: 0,0:07:59.52,0:08:04.39,Italics,JOSE/ID,0000,0000,0000,,I've only just recovered. \NCan I even fight properly?
+Dialogue: 0,0:08:06.52,0:08:09.50,Main,JOSE,0000,0000,0000,,This is the uzelle's spear.
+Dialogue: 0,0:08:10.52,0:08:16.02,Main,JOSE,0000,0000,0000,,The uzelle baron risked her life to \Ndefend her people despite being a woman.
+Dialogue: 0,0:08:17.98,0:08:19.93,Main,JOSE,0000,0000,0000,,I'll fight, too.
+Dialogue: 0,0:08:28.32,0:08:30.89,Main,TURAL,0000,0000,0000,,Lord Olha has arrived!
+Dialogue: 0,0:08:30.89,0:08:32.38,Main,FLYNN,0000,0000,0000,,Lord Olha?
+Dialogue: 0,0:08:36.39,0:08:39.37,Main,AKIZA,0000,0000,0000,,Lord Olha has recovered from his illness.
+Dialogue: 0,0:08:39.37,0:08:41.14,Main,RAHAT,0000,0000,0000,,We're saved!
+Dialogue: 0,0:08:41.14,0:08:43.70,Main,FLYNN,0000,0000,0000,,We have two guardian bearers on our side.
+Dialogue: 0,0:08:43.70,0:08:47.27,Main,BASCO,0000,0000,0000,,Then we may be able to fend off the macaques.
+Dialogue: 0,0:08:47.27,0:08:50.38,Main,VEZIN,0000,0000,0000,,No! He's still recovering!
+Dialogue: 0,0:08:50.38,0:08:52.03,Main,MACAQUE,0000,0000,0000,,I'll take you on!
+Dialogue: 0,0:08:56.95,0:08:58.07,Main,MACAQUE B,0000,0000,0000,,Die!
+Dialogue: 0,0:08:58.07,0:08:59.53,Main,VEZIN,0000,0000,0000,,Olha!
+Dialogue: 0,0:09:08.67,0:09:11.80,Main,JOSE,0000,0000,0000,,I will protect Lag Village, too!
+Dialogue: 0,0:09:12.80,0:09:14.05,Main,VEZIN,0000,0000,0000,,Jose?
+Dialogue: 0,0:09:16.55,0:09:18.05,Main,MACAQUE B,0000,0000,0000,,A female guardian bearer?
+Dialogue: 0,0:09:18.30,0:09:20.15,Main,MACAQUE B,0000,0000,0000,,Not a male?
+Dialogue: 0,0:09:20.15,0:09:21.28,Main,JOSE,0000,0000,0000,,It hurts.
+Dialogue: 0,0:09:21.67,0:09:23.56,Main,JOSE,0000,0000,0000,,My heart's going to burst out of my chest.
+Dialogue: 0,0:09:28.33,0:09:31.99,Main,AKIZA,0000,0000,0000,,Look at Lady Jose fight.
+Dialogue: 0,0:09:31.99,0:09:33.32,Main,MANSO,0000,0000,0000,,She's fast.
+Dialogue: 0,0:09:42.56,0:09:44.95,Main,JOSE,0000,0000,0000,,I did it, too.
+Dialogue: 0,0:09:44.95,0:09:47.56,Main,MANSO,0000,0000,0000,,Follow Lady Jose and Lord Olha's lead!
+Dialogue: 0,0:09:47.56,0:09:48.21,Main,ALL,0000,0000,0000,,Yeah!
+Dialogue: 0,0:09:59.21,0:10:02.22,Main,OLHA,0000,0000,0000,,Let go of me! I can still fight!
+Dialogue: 0,0:10:13.19,0:10:18.53,Main,OLHA,0000,0000,0000,,Don't think I'll accept \Nyour curse without a fight!
+Dialogue: 0,0:10:31.13,0:10:32.16,Main,VEZIN,0000,0000,0000,,Jose...
+Dialogue: 0,0:10:32.48,0:10:36.31,Main,VEZIN,0000,0000,0000,,I underestimated you because you're a woman.
+Dialogue: 0,0:10:36.76,0:10:39.84,Main,VEZIN,0000,0000,0000,,I had no idea you'd become \Nsuch a competent fighter.
+Dialogue: 0,0:10:40.96,0:10:44.10,Main,MACAQUE,0000,0000,0000,,One more female guardian \Nbearer won't help you.
+Dialogue: 0,0:10:45.85,0:10:50.06,Main,MACAQUE,0000,0000,0000,,Our kin are just outside the village.
+Dialogue: 0,0:10:52.10,0:10:54.36,Main,LAG SOLDIERS,0000,0000,0000,,What's wrong? Close the gate!
+Dialogue: 0,0:10:54.36,0:10:55.82,Main,LAG SOLDIERS,0000,0000,0000,,What are you doing?
+Dialogue: 0,0:10:56.36,0:10:58.61,Main,VEZIN,0000,0000,0000,,The rest aren't coming?
+Dialogue: 0,0:10:58.83,0:11:00.24,Main,VEZIN,0000,0000,0000,,What happened?
+Dialogue: 0,0:11:06.12,0:11:12.12,Main,LILISA,0000,0000,0000,,Please, land god. \NSave Lag Village and its people.
+Dialogue: 0,0:11:15.13,0:11:16.72,Main,BASCO,0000,0000,0000,,What in the world is that?
+Dialogue: 0,0:11:16.72,0:11:17.95,Main,FLYNN,0000,0000,0000,,It's getting closer.
+Dialogue: 0,0:11:22.59,0:11:25.10,Main,VEZIN,0000,0000,0000,,Kai! You're back!
+Dialogue: 0,0:11:25.10,0:11:26.60,Main,VEZIN,0000,0000,0000,,Use this!
+Dialogue: 0,0:11:28.10,0:11:28.90,Main,KAI,0000,0000,0000,,Yes, sir!
+Dialogue: 0,0:11:31.85,0:11:35.49,Main,KAI,0000,0000,0000,,Sorry, but I'm not letting \Nyou get inside the castle.
+Dialogue: 0,0:11:47.37,0:11:48.91,Main,ATTENDANT,0000,0000,0000,,Who is that?
+Dialogue: 0,0:11:48.91,0:11:50.87,Main,ATTENDANT,0000,0000,0000,,He'll pay for doing that to our kin!
+Dialogue: 0,0:11:52.12,0:11:53.62,Main,CHIEF MACAQUE,0000,0000,0000,,That's...
+Dialogue: 0,0:11:54.88,0:11:57.47,Main,RAHAT,0000,0000,0000,,Is that really Kai?
+Dialogue: 0,0:11:57.47,0:12:01.63,Main,AKIZA,0000,0000,0000,,How strong do you have to \Nbe to fight like that?
+Dialogue: 0,0:12:01.63,0:12:05.99,Main,RAHAT,0000,0000,0000,,Even stuffing yourself with godstones \Nwouldn't make you that strong.
+Dialogue: 0,0:12:05.99,0:12:08.64,Main,MANSO,0000,0000,0000,,It's like he's an actual guardian bearer.
+Dialogue: 0,0:12:08.64,0:12:09.89,Main,MANSO,0000,0000,0000,,Like he has the power of a god.
+Dialogue: 0,0:12:11.64,0:12:17.92,Main,VEZIN,0000,0000,0000,,Flynn, it looks like the strength \Nwe lacked has been compensated for.
+Dialogue: 0,0:12:47.05,0:12:49.33,Main,LAG SOLDIER A,0000,0000,0000,,The macaques are fleeing!
+Dialogue: 0,0:12:49.33,0:12:51.68,Main,LAG SOLDIER B,0000,0000,0000,,We defended Lag Village!
+Dialogue: 0,0:13:02.80,0:13:04.78,Main,OLHA,0000,0000,0000,,This blade is too badly chipped.
+Dialogue: 0,0:13:06.94,0:13:10.08,Main,OLHA,0000,0000,0000,,Didn't I fight well, Akui?
+Dialogue: 0,0:13:10.08,0:13:13.70,Main,AKUI,0000,0000,0000,,Yes. Thanks to you, \Nthe village was successfully defended.
+Dialogue: 0,0:13:16.31,0:13:21.69,Main,OLHA,0000,0000,0000,,It was the boy I called a mere \Ncommoner who saved the village.
+Dialogue: 0,0:13:25.04,0:13:26.97,Main,KAI,0000,0000,0000,,Is it still on my face?
+Dialogue: 0,0:13:26.97,0:13:29.72,Main,JOSE,0000,0000,0000,,You painted your face, too?
+Dialogue: 0,0:13:29.72,0:13:32.85,Main,KAI,0000,0000,0000,,Even this is enough to fool them.
+Dialogue: 0,0:13:33.29,0:13:37.98,Main,JOSE,0000,0000,0000,,I doubt you need such tricks \Nwhen you can fight so well.
+Dialogue: 0,0:13:37.98,0:13:39.75,Main,KAI,0000,0000,0000,,I wouldn't say that...
+Dialogue: 0,0:13:39.75,0:13:42.73,Main,VEZIN,0000,0000,0000,,Kai, what happened to Sir Nada?
+Dialogue: 0,0:13:43.89,0:13:48.11,Main,KAI,0000,0000,0000,,After dispelling the curse in Eda Village,
+Dialogue: 0,0:13:48.59,0:13:50.99,Main,KAI,0000,0000,0000,,the priest fought and died against macaques.
+Dialogue: 0,0:13:50.99,0:13:52.37,Main,VEZIN,0000,0000,0000,,What?
+Dialogue: 0,0:13:53.00,0:13:55.15,Main,KAI,0000,0000,0000,,We faced three guardian bearers.
+Dialogue: 0,0:13:55.77,0:13:59.00,Main,KAI,0000,0000,0000,,It was all I could do to defend myself.
+Dialogue: 0,0:13:59.00,0:14:04.99,Main,VEZIN,0000,0000,0000,,Sir Nada, who was strong enough to manifest \Na Divine Crest without a god's blessing...
+Dialogue: 0,0:14:04.99,0:14:10.37,Main,KAI,0000,0000,0000,,But he fought just as well as them.
+Dialogue: 0,0:14:10.85,0:14:14.01,Main,KAI,0000,0000,0000,,I couldn't give him a proper burial, though.
+Dialogue: 0,0:14:14.01,0:14:16.36,Main,VEZIN,0000,0000,0000,,I'll send soldiers to recover his body later.
+Dialogue: 0,0:14:17.24,0:14:19.43,Main,ADELIA,0000,0000,0000,,Kai, Lilisa has something to say.
+Dialogue: 0,0:14:19.43,0:14:21.26,Main,LILISA,0000,0000,0000,,My sister hasn't come back.
+Dialogue: 0,0:14:21.26,0:14:22.28,Main,KAI,0000,0000,0000,,You mean Elsa?
+Dialogue: 0,0:14:22.66,0:14:25.03,Main,KAI,0000,0000,0000,,I thought she evacuated.
+Dialogue: 0,0:14:25.29,0:14:28.70,Main,LILISA,0000,0000,0000,,She hasn't been back since \Nshe left to deliver food.
+Dialogue: 0,0:14:28.70,0:14:34.70,Main,MANSO,0000,0000,0000,,We saw a girl from the village being taken \Naway in the inspector's fleeing carriage.
+Dialogue: 0,0:14:34.70,0:14:36.40,Main,VEZIN,0000,0000,0000,,Is that true?
+Dialogue: 0,0:14:36.40,0:14:38.33,Main,MANSO,0000,0000,0000,,Yes, I'm sure of it.
+Dialogue: 0,0:14:38.87,0:14:39.83,Main,VEZIN,0000,0000,0000,,Kai!
+Dialogue: 0,0:14:39.83,0:14:42.33,Main,MANSO,0000,0000,0000,,Hey! What do you intend to do?
+Dialogue: 0,0:14:42.33,0:14:44.59,Main,KAI,0000,0000,0000,,Go after her and bring her back!
+Dialogue: 0,0:14:45.55,0:14:48.59,Main,VEZIN,0000,0000,0000,,What can he do against an inspector?
+Dialogue: 0,0:14:50.23,0:14:53.76,Main,MANSO,0000,0000,0000,,How's he going to catch up to a carriage?
+Dialogue: 0,0:14:57.81,0:15:00.02,Main,OFFICIAL A,0000,0000,0000,,We should be safe here.
+Dialogue: 0,0:15:00.02,0:15:02.52,Main,GANDAL,0000,0000,0000,,How far to the capital?
+Dialogue: 0,0:15:02.80,0:15:04.77,Main,OFFICIAL A,0000,0000,0000,,About a thousand yulds.
+Dialogue: 0,0:15:05.00,0:15:07.03,Main,GANDAL,0000,0000,0000,,We still have a long way to go.
+Dialogue: 0,0:15:09.37,0:15:13.53,Main,GANDAL,0000,0000,0000,,I'm just trying to show some \Nlove to a country girl.
+Dialogue: 0,0:15:14.97,0:15:16.14,Main,OFFICIAL A,0000,0000,0000,,What is it?
+Dialogue: 0,0:15:19.01,0:15:20.20,Main,GANDAL,0000,0000,0000,,Is it a macaque?
+Dialogue: 0,0:15:20.79,0:15:26.38,Main,GANDAL,0000,0000,0000,,No, it's something more savage!
+Dialogue: 0,0:15:31.68,0:15:32.55,Main,ELSA,0000,0000,0000,,Kai!
+Dialogue: 0,0:15:35.26,0:15:39.58,Main,GANDAL,0000,0000,0000,,I am a noble of the central plain!
+Dialogue: 0,0:15:39.58,0:15:40.56,Main,ELSA,0000,0000,0000,,Don't!
+Dialogue: 0,0:15:42.94,0:15:44.56,Main,GANDAL,0000,0000,0000,,Damn you, woman!
+Dialogue: 0,0:15:48.01,0:15:49.45,Main,DRIVER,0000,0000,0000,,What are you afraid of?
+Dialogue: 0,0:15:55.82,0:15:56.83,Main,KAI,0000,0000,0000,,What?
+Dialogue: 0,0:16:00.17,0:16:01.71,Main,DRIVER,0000,0000,0000,,Wait, horses!
+Dialogue: 0,0:16:03.00,0:16:03.96,Main,OFFICIAL A,0000,0000,0000,,Driver!
+Dialogue: 0,0:16:03.96,0:16:08.96,Main,GANDAL,0000,0000,0000,,Don't go! Don't leave me in this remote place!
+Dialogue: 0,0:16:08.96,0:16:11.21,Main,KAI,0000,0000,0000,,Elsa! Are you there?
+Dialogue: 0,0:16:14.22,0:16:17.97,Main,GANDAL,0000,0000,0000,,How could this happen to me?
+Dialogue: 0,0:16:19.82,0:16:20.80,Main,ELSA,0000,0000,0000,,Kai...
+Dialogue: 0,0:16:21.47,0:16:23.91,Main,KAI,0000,0000,0000,,Hold on. I'll save you.
+Dialogue: 0,0:16:24.97,0:16:26.48,Main,KAI,0000,0000,0000,,I'll use my magic...
+Dialogue: 0,0:16:27.19,0:16:30.70,Main,KAI,0000,0000,0000,,to "revitalize" your "cells".
+Dialogue: 0,0:16:35.26,0:16:38.03,Main,KAI,0000,0000,0000,,Why? Why isn't it working?
+Dialogue: 0,0:16:38.69,0:16:42.60,Main,KAI,0000,0000,0000,,Can it not keep up because she \Nhas too many serious wounds?
+Dialogue: 0,0:16:43.56,0:16:45.34,Main,KAI,0000,0000,0000,,What am I supposed to do?
+Dialogue: 0,0:16:46.50,0:16:48.99,Main,GANDAL,0000,0000,0000,,I refuse to die!
+Dialogue: 0,0:17:00.98,0:17:02.71,Main,KAI,0000,0000,0000,,Did you stab Elsa?
+Dialogue: 0,0:17:03.30,0:17:05.19,Main,GANDAL,0000,0000,0000,,That light earlier...
+Dialogue: 0,0:17:05.19,0:17:07.65,Main,GANDAL,0000,0000,0000,,Are you from the village?
+Dialogue: 0,0:17:07.65,0:17:10.40,Main,KAI,0000,0000,0000,,Because of you, Elsa is...
+Dialogue: 0,0:17:11.21,0:17:13.15,Main,GANDAL,0000,0000,0000,,It wasn't my fault.
+Dialogue: 0,0:17:13.54,0:17:17.66,Main,GANDAL,0000,0000,0000,,It's your fault that she'll die.
+Dialogue: 0,0:17:18.12,0:17:19.66,Main,KAI,0000,0000,0000,,What?
+Dialogue: 0,0:17:19.66,0:17:25.41,Main,GANDAL,0000,0000,0000,,Your power spooked the horses! \NIf that hadn't happened...
+Dialogue: 0,0:17:25.41,0:17:27.67,Main,KAI,0000,0000,0000,,That's absurd!
+Dialogue: 0,0:17:27.91,0:17:31.29,Main,GANDAL,0000,0000,0000,,The horses just ran off! You saw it, too!
+Dialogue: 0,0:17:31.29,0:17:33.68,Main,KAI,0000,0000,0000,,It's my fault?
+Dialogue: 0,0:17:34.65,0:17:37.38,Main,GANDAL,0000,0000,0000,,You'd be wrong to resent me.
+Dialogue: 0,0:17:37.38,0:17:43.31,Main,GANDAL,0000,0000,0000,,You're going to kill her because you \Ngained more power than you deserve.
+Dialogue: 0,0:17:43.31,0:17:46.06,Main,KAI,0000,0000,0000,,No! You're wrong!
+Dialogue: 0,0:17:47.26,0:17:50.46,Main,GANDAL,0000,0000,0000,,Lag Village should only have \Nthree guardian bearers.
+Dialogue: 0,0:17:50.93,0:17:55.58,Main,GANDAL,0000,0000,0000,,I don't know who you are, but you won't\Nget away with attacking an inspector
+Dialogue: 0,0:17:55.58,0:17:57.20,Main,GANDAL,0000,0000,0000,,acting under the king's authority.
+Dialogue: 0,0:17:57.20,0:17:59.53,Main,KAI,0000,0000,0000,,You're still going on about that?
+Dialogue: 0,0:18:03.71,0:18:06.58,Main,GANDAL,0000,0000,0000,,Those with the power of gods kill the weak.
+Dialogue: 0,0:18:06.58,0:18:10.83,Main,GANDAL,0000,0000,0000,,That's the way of the world.
+Dialogue: 0,0:18:10.83,0:18:15.34,Main,GANDAL,0000,0000,0000,,Only the nobles should possess it.
+Dialogue: 0,0:18:15.98,0:18:17.34,Main,KAI,0000,0000,0000,,Is that right?
+Dialogue: 0,0:18:17.34,0:18:22.46,Main,GANDAL,0000,0000,0000,,A lowly fool like you\Nwill lose himself in the power
+Dialogue: 0,0:18:22.46,0:18:25.94,Main,GANDAL,0000,0000,0000,,and bring about even more death—
+Dialogue: 0,0:18:38.71,0:18:41.12,Main,KAI,0000,0000,0000,,That's it. With this...
+Dialogue: 0,0:18:50.84,0:18:53.32,Main,KAI,0000,0000,0000,,Elsa. Elsa, can you hear me?
+Dialogue: 0,0:18:54.05,0:18:55.22,Main,ELSA,0000,0000,0000,,Kai...
+Dialogue: 0,0:18:56.63,0:19:00.51,Main,ELSA,0000,0000,0000,,I'm sorry, but I can't...
+Dialogue: 0,0:19:00.51,0:19:04.51,Main,KAI,0000,0000,0000,,No, you're wrong.\NWe'll always be together.
+Dialogue: 0,0:19:04.88,0:19:07.54,Main,KAI,0000,0000,0000,,If you drink this, you'll get better.
+Dialogue: 0,0:19:08.18,0:19:12.56,Main,ELSA,0000,0000,0000,,We'll always be together?
+Dialogue: 0,0:19:13.38,0:19:17.46,Italics,KAI/ID,0000,0000,0000,,Drinking the pith of a godstone will \Nincrease her physical and spiritual energy.
+Dialogue: 0,0:19:17.94,0:19:20.37,Italics,KAI/ID,0000,0000,0000,,Not only that, but it's a \Nguardian bearer's stone.
+Dialogue: 0,0:19:20.37,0:19:22.53,Italics,KAI/ID,0000,0000,0000,,She should recover instantly.
+Dialogue: 0,0:19:25.67,0:19:27.04,Flashback,ELSA,0000,0000,0000,,Kai...
+Dialogue: 0,0:19:29.34,0:19:31.29,Flashback,ELSA,0000,0000,0000,,Thank you...
+Dialogue: 0,0:19:43.07,0:19:45.80,Flashback,KAI,0000,0000,0000,,Elsa? Elsa!
+Dialogue: 0,0:19:46.40,0:19:51.56,Italics,KAI/ID,0000,0000,0000,,I don't know what happened, \Nbut Porek is my only hope.
+Dialogue: 0,0:20:02.01,0:20:05.82,Main,POREK,0000,0000,0000,,You gave this girl his godstone?
+Dialogue: 0,0:20:05.82,0:20:07.65,Main,KAI,0000,0000,0000,,Yeah, that's right.
+Dialogue: 0,0:20:07.98,0:20:10.20,Main,POREK,0000,0000,0000,,That was not a wise move.
+Dialogue: 0,0:20:10.55,0:20:15.21,Main,KAI,0000,0000,0000,,Why not? I fed her the godstone \Nto heal her injuries.
+Dialogue: 0,0:20:16.19,0:20:19.93,Main,POREK,0000,0000,0000,,The problem is that it came from \Na member of the same race.
+Dialogue: 0,0:20:20.35,0:20:26.36,Main,POREK,0000,0000,0000,,Consuming another human's godstone \Nwithout taking proper precautions
+Dialogue: 0,0:20:26.36,0:20:30.72,Main,POREK,0000,0000,0000,,caused severe poisoning.
+Dialogue: 0,0:20:30.72,0:20:34.48,Main,POREK,0000,0000,0000,,Worst case, she could die.
+Dialogue: 0,0:20:34.81,0:20:37.73,Main,KAI,0000,0000,0000,,What? Elsa is going to die?
+Dialogue: 0,0:20:37.73,0:20:40.66,Main,KAI,0000,0000,0000,,Is there any way to save her?
+Dialogue: 0,0:20:41.83,0:20:50.14,Main,POREK,0000,0000,0000,,There is a way, but I don't \Nknow if we have enough time.
+Dialogue: 0,0:20:50.14,0:20:53.12,Main,KAI,0000,0000,0000,,Please! Whatever it is, do it!
+Dialogue: 0,0:20:53.44,0:20:57.94,Main,POREK,0000,0000,0000,,Very well. We'll take it from here.
+Dialogue: 0,0:21:00.42,0:21:03.23,Main,POREK,0000,0000,0000,,First, we'll make her \Nvomit up the pith she ate.
+Dialogue: 0,0:21:03.23,0:21:06.82,Main,POREK,0000,0000,0000,,Boil some detoxifying yurak for the girl.
+Dialogue: 0,0:21:07.46,0:21:11.02,Italics,KAI/ID,0000,0000,0000,,This wouldn't have happened \Nif I hadn't gone after Elsa.
+Dialogue: 0,0:21:11.68,0:21:14.43,Italics,KAI/ID,0000,0000,0000,,Does my power only cause death?
+Dialogue: 0,0:21:15.21,0:21:19.27,Italics,KAI/ID,0000,0000,0000,,How am I supposed to use a power like that?
+Dialogue: 0,0:21:21.13,0:21:22.15,Main,KAI,0000,0000,0000,,Macaques!
+Dialogue: 0,0:21:22.15,0:21:24.77,Main,KAI,0000,0000,0000,,You followed me all the way here?
+Dialogue: 0,0:21:25.21,0:21:27.79,Main,KAI,0000,0000,0000,,Are you going to attack my valley this time?
+Dialogue: 0,0:21:29.66,0:21:32.79,Main,CHIEF MACAQUE,0000,0000,0000,,We thank the ancestral \Nspirits for their guidance.
+Dialogue: 0,0:21:32.79,0:21:33.79,Main,KAI,0000,0000,0000,,What?
+Dialogue: 0,0:21:34.64,0:21:40.07,Main,CHIEF MACAQUE,0000,0000,0000,,That noble crest is the \Ncrest of the great god Kanae.
+Dialogue: 0,0:21:40.65,0:21:43.15,Main,KAI,0000,0000,0000,,The great god Kanae?
+Dialogue: 0,0:21:43.55,0:21:51.18,Main,CHIEF MACAQUE,0000,0000,0000,,We petition the great god to \Nplease come to our fiefdom.
+Dialogue: 0,0:21:51.89,0:21:52.98,Main,KAI,0000,0000,0000,,What?
+Dialogue: 0,0:23:24.94,0:23:36.33,Sign_Basic,SIGN,0000,0000,0000,,{\fnTimes New Roman\b1\c&HFFFFFF&\shad0\fs20\blur2\bord1\pos(112,55)}Next Time
+Dialogue: 0,0:23:26.19,0:23:29.32,Narration,NA,0000,0000,0000,,Can he forgive the atrocities \Ncommitted against his kin?
+Dialogue: 0,0:23:30.03,0:23:32.62,Narration,NA,0000,0000,0000,,Can he forgive his own \Ndestiny that consumed Elsa?
+Dialogue: 0,0:23:33.58,0:23:35.95,Narration,NA,0000,0000,0000,,Next time, "The Great God Kanae".
+Dialogue: 0,0:23:36.33,0:23:38.82,Narration,NA,0000,0000,0000,,Only that can transcend the conflict.
+Dialogue: 0,0:23:37.47,0:23:40.27,Sign_Basic,SIGN,0000,0000,0000,,{\fad(725,0)\fnTimes New Roman\b1\c&H4BEAE3&\shad0\blur2\bord3}The Great God Kanae
+

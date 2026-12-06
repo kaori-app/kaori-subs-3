@@ -1,0 +1,560 @@
+[Script Info]
+Title: Crunchyroll
+Original Script: aniplex  [http://www.crunchyroll.com/user/aniplex]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+LayoutResX: 640
+LayoutResY: 360
+YCbCr Matrix: TV.709
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,22,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,20,20,20,0
+Style: TypePlaceholder,Arial Bold,19,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,0,0,8,10,10,20,1
+Style: CARTELLI,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.00,0:00:03.95,Default,NTP,0,0,0,,I couldn't be happier that you returned safely...
+Dialogue: 0,0:00:04.28,0:00:05.57,Default,NTP,0,0,0,,Ms. Kirigakure.
+Dialogue: 0,0:00:05.58,0:00:06.46,Default,NTP,0,0,0,,Don't give me that.
+Dialogue: 0,0:00:06.64,0:00:12.60,CARTELLI,SIGN,0,0,0,,{\blur2\fs16\fsp-1.3\bord0.5\shad1\3c&H0B0B0C&\fad(1001,992)\fnTimes New Roman\4c&H333333&\c&HFFFFFF&\1a&H00&\b0\4a&H5D&\pos(492.45,318.616)}Episode 6
+Dialogue: 0,0:00:06.64,0:00:12.60,CARTELLI,SIGN,0,0,0,,{\blur2\an1\fs20\fscx90\fsp-1\fad(1001,992)\fnTimes New Roman\bord0.5\shad1\3c&H000000&\4c&H45454A&\c&HFFFFFF&\1a&H00&\b0\pos(528.119,311.416)}"Awakening"
+Dialogue: 0,0:00:07.04,0:00:09.49,Default,NTP,0,0,0,,{\an8}You knew all along, right?
+Dialogue: 0,0:00:09.49,0:00:10.66,Default,NTP,0,0,0,,{\an8}Of course not.
+Dialogue: 0,0:00:10.67,0:00:12.72,Default,NTP,0,0,0,,{\an8}I'm not perfect by any means.
+Dialogue: 0,0:00:13.12,0:00:16.46,Default,NTP,0,0,0,,I must say, that Fang of Hachirotaro's...
+Dialogue: 0,0:00:16.47,0:00:20.34,Default,NTP,0,0,0,,To think that even with its protection\Nremoved, it retains its sword form.
+Dialogue: 0,0:00:20.35,0:00:21.71,Default,NTP,0,0,0,,Magnificent!
+Dialogue: 0,0:00:21.71,0:00:25.18,Default,NTP,0,0,0,,It's nothing but a shell of itself,\Nstripped of its magical power.
+Dialogue: 0,0:00:25.18,0:00:28.51,Default,NTP,0,0,0,,No way can I claim Senior Exorcist First Class\Nstatus with this sword.
+Dialogue: 0,0:00:28.51,0:00:30.60,Default,NTP,0,0,0,,Just demote me already.
+Dialogue: 0,0:00:31.18,0:00:34.81,Default,NTP,0,0,0,,I'm certain that many demons\Nwould like to possess that sword.
+Dialogue: 0,0:00:34.82,0:00:37.35,Default,NTP,0,0,0,,Would you like me\Nto make something else possess it?
+Dialogue: 0,0:00:37.98,0:00:41.98,Default,NTP,0,0,0,,Like I made Okumura's heart\Npossess the Koma Sword.
+Dialogue: 0,0:00:42.36,0:00:44.70,Default,NTP,0,0,0,,Nah, I'm good for now.
+Dialogue: 0,0:00:44.71,0:00:45.61,Default,NTP,0,0,0,,Oh?
+Dialogue: 0,0:00:45.91,0:00:47.91,Default,NTP,0,0,0,,Have you found Hachiro?
+Dialogue: 0,0:00:47.92,0:00:49.63,Default,NTP,0,0,0,,About that...
+Dialogue: 0,0:00:49.63,0:00:52.70,Default,NTP,0,0,0,,it seems as though the Illuminati\Nbeat us to the punch.
+Dialogue: 0,0:00:52.70,0:00:55.62,Default,NTP,0,0,0,,But Hachiro shouldn't be able\Nto leave that region!
+Dialogue: 0,0:00:55.93,0:00:59.14,Default,NTP,0,0,0,,Because he had been weakened\Nby Okumura's power,
+Dialogue: 0,0:00:59.14,0:01:01.13,Default,NTP,0,0,0,,he must've slipped through his seal.
+Dialogue: 0,0:01:02.84,0:01:09.14,Default,NTP,0,0,0,,A large-scale transport helicopter bearing\Nthe Illuminati emblem was seen during our search.
+Dialogue: 0,0:01:09.44,0:01:11.14,Default,NTP,0,0,0,,I'm having it tracked down...
+Dialogue: 0,0:01:11.43,0:01:14.02,Default,NTP,0,0,0,,but apparently, it's equipped\Nwith stealth technology.
+Dialogue: 0,0:01:14.02,0:01:16.23,Default,NTP,0,0,0,,The power of science is frightening.
+Dialogue: 0,0:01:16.23,0:01:16.94,Default,NTP,0,0,0,,Hey...
+Dialogue: 0,0:01:17.31,0:01:19.73,Default,NTP,0,0,0,,Shima better not be involved in that, is he?
+Dialogue: 0,0:01:20.20,0:01:21.73,Default,NTP,0,0,0,,Your guess is as good as mine.
+Dialogue: 0,0:01:22.11,0:01:23.94,Default,NTP,0,0,0,,He's a double agent.
+Dialogue: 0,0:01:23.95,0:01:27.99,Default,NTP,0,0,0,,It goes without saying that he needs\Nto do their bidding, as well.
+Dialogue: 0,0:01:28.53,0:01:32.99,Default,NTP,0,0,0,,You're pretty unfazed, aren't you?\NIs this part of your grand scheme, too?
+Dialogue: 0,0:01:34.67,0:01:36.46,Default,NTP,0,0,0,,Yukio's in critical condition!
+Dialogue: 0,0:01:36.47,0:01:39.72,Default,NTP,0,0,0,,Rin's getting used to using his flames\Nin massive amounts!
+Dialogue: 0,0:01:39.72,0:01:41.96,Default,NTP,0,0,0,,Is all that according to your plan?
+Dialogue: 0,0:01:43.46,0:01:46.55,Default,NTP,0,0,0,,So, you no longer hide\Nyour concern for others, I see!
+Dialogue: 0,0:01:46.56,0:01:49.05,Default,NTP,0,0,0,,Your lifespan has been extended,\Nand there are changes in your emotions—
+Dialogue: 0,0:01:50.06,0:01:54.48,Default,NTP,0,0,0,,To be honest, I have zero interest\Nin what becomes of the Order or this world.
+Dialogue: 0,0:01:54.73,0:01:56.23,Default,NTP,0,0,0,,If anything should happen to them...
+Dialogue: 0,0:01:56.73,0:01:58.98,Default,NTP,0,0,0,,next time I'll slam this\Nright into your face!
+Dialogue: 0,0:02:00.74,0:02:03.40,Default,NTP,0,0,0,,I see that you've changed after all.
+Dialogue: 0,0:02:03.41,0:02:04.48,Default,NTP,0,0,0,,I guess so.
+Dialogue: 0,0:02:04.73,0:02:06.03,Default,NTP,0,0,0,,Even I'm surprised...
+Dialogue: 0,0:02:06.44,0:02:07.99,Default,NTP,0,0,0,,to be feeling this way.
+Dialogue: 0,0:02:08.82,0:02:11.07,Default,NTP,0,0,0,,It's not something a demon would understand.
+Dialogue: 0,0:03:19.61,0:03:21.27,TypePlaceholder,Logo,0,0,0,,{\fad(1200,0)\fnGeorgia\b1\c&HF9FFEA&\3c&HFCDBAB&\fs26\bord0.8\blur1.8\frz18.17\pos(455.5,52)}Blue Exorcist
+Dialogue: 0,0:03:21.28,0:03:25.57,TypePlaceholder,Logo,0,0,0,,{\fnGeorgia\b1\c&HF9FFEA&\3c&HFCDBAB&\fs26\bord0.8\blur1.8\frz18.17\pos(455.5,52)\t(0,320,\c&H4C4D4C&\3c&HFFFFFF&)}Blue Exorcist
+Dialogue: 0,0:03:21.40,0:03:25.57,TypePlaceholder,Logo,0,0,0,,{\fad(1000,0)\fnGeorgia\c&HA5886F&\b1\3c&HFFFFFF&\fs17\pos(355,302)}Beyond the Snow Saga
+Dialogue: 0,0:03:43.84,0:03:46.01,TypePlaceholder,Text,0,0,0,,{\fax0.1\frx20\fry4\fnComic Sans MS\fs12\b1\c&H666666&\blur8\frz14.08\pos(267,265.5)\t(18,644,\blur0.3)}Mephisto Pheles\N\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h{\fnTimes New Roman\fs10\c&H6A658F&}True Cross\N\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\hKnights Order
+Dialogue: 0,0:03:44.12,0:03:46.02,CARTELLI,SIGN,0,0,0,,{\blur3\t(0,375,\blur0)\fsp-1\fscx91\fay-.23\fax.4\fs10\c&HB9B9B9&\fnTimes New Roman\b1\pos(173.027,102.696)}Entry Permit
+Dialogue: 0,0:03:46.79,0:03:47.96,Default,NTP,0,0,0,,Where are we?
+Dialogue: 0,0:03:48.51,0:03:52.17,Default,NTP,0,0,0,,The pride of the Japan Branch of the Knights\Nof the True Cross, the Underground Library.
+Dialogue: 0,0:03:52.64,0:03:55.89,Default,NTP,0,0,0,,The entire history of the Japan Branch\Nis stored here.
+Dialogue: 0,0:03:55.90,0:03:57.10,Default,NTP,0,0,0,,At least it should be.
+Dialogue: 0,0:03:59.27,0:03:59.97,Default,NTP,0,0,0,,Whoa!
+Dialogue: 0,0:04:00.57,0:04:04.27,Default,NTP,0,0,0,,{\an8}Our viewing privileges are only for five days,\Nso we need to hurry.
+Dialogue: 0,0:04:04.27,0:04:07.44,Default,NTP,0,0,0,,{\an8}U-Uh, what are you planning to do?
+Dialogue: 0,0:04:07.82,0:04:08.98,Default,NTP,0,0,0,,{\an8}Hmm...
+Dialogue: 0,0:04:08.98,0:04:10.23,Default,NTP,0,0,0,,Let's see.
+Dialogue: 0,0:04:11.00,0:04:12.45,Default,NTP,0,0,0,,Some detective work, I guess.
+Dialogue: 0,0:04:12.45,0:04:13.24,Default,NTP,0,0,0,,Huh?
+Dialogue: 0,0:04:13.58,0:04:17.45,Default,NTP,0,0,0,,I didn't only come here\Nas a cram school instructor.
+Dialogue: 0,0:04:17.46,0:04:19.99,Default,NTP,0,0,0,,I'm here to look into the Illuminati.
+Dialogue: 0,0:04:19.99,0:04:20.62,Default,NTP,0,0,0,,What?
+Dialogue: 0,0:04:21.09,0:04:24.17,Default,NTP,0,0,0,,What does the Japan Branch\Nhave to do with the Illuminati?
+Dialogue: 0,0:04:25.22,0:04:27.13,Default,NTP,0,0,0,,So, this is about Shima?
+Dialogue: 0,0:04:27.13,0:04:30.13,Default,NTP,0,0,0,,That's not why you made me\Nyour apprentice, is it?
+Dialogue: 0,0:04:30.14,0:04:34.27,Default,NTP,0,0,0,,I'm not going to help you\Ndo anything that would undermine him!
+Dialogue: 0,0:04:34.69,0:04:36.44,Default,NTP,0,0,0,,No matter how suspicious he is.
+Dialogue: 0,0:04:36.84,0:04:38.14,Default,NTP,0,0,0,,Even if he betrays us.
+Dialogue: 0,0:04:38.81,0:04:40.14,Default,NTP,0,0,0,,He's family!
+Dialogue: 0,0:04:40.43,0:04:44.27,Default,NTP,0,0,0,,I'm amazed that you can get so fired up\Nby jumping to conclusions! Good work!
+Dialogue: 0,0:04:44.27,0:04:45.77,Default,NTP,0,0,0,,Deny it, for crying out loud!
+Dialogue: 0,0:04:46.24,0:04:49.20,Default,NTP,0,0,0,,I admit that Shima\Nis a vital key person in this.
+Dialogue: 0,0:04:49.78,0:04:55.33,Default,NTP,0,0,0,,But it's not like the Illuminati trusts him just yet,\Nso it's in our best interest to leave him at large.
+Dialogue: 0,0:04:56.11,0:05:00.99,Default,NTP,0,0,0,,Personally, I think Lord Pheles knows\Nsomething about the Illuminati.
+Dialogue: 0,0:05:01.00,0:05:03.70,Default,NTP,0,0,0,,That's why I came to the Japan Branch.
+Dialogue: 0,0:05:03.72,0:05:06.60,TypePlaceholder,Text,0,0,0,,{\frx4\fry4\fax0.02\fnGeorgia\fs16\b1\c&H00060D&\blur0.3\frz2.2\move(344.5,67,344.5,82,20,2856)}Exorcist Dictionary
+Dialogue: 0,0:05:03.72,0:05:06.60,TypePlaceholder,Text,0,0,0,,{\frx4\fry4\fax0.02\fnGeorgia\fs13\b1\c&H00060D&\blur0.3\move(369,289,369,304,20,2856)\frz1.48}Knights of the True Cross\NJapan Branch
+Dialogue: 0,0:05:04.12,0:05:05.12,Default,NTP,0,0,0,,Now listen.
+Dialogue: 0,0:05:05.13,0:05:07.29,Default,NTP,0,0,0,,Didn't Lord Pheles say...
+Dialogue: 0,0:05:07.02,0:05:07.06,CARTELLI,SIGN,0,0,0,,{\fax-.03\fay-.05\fs27\an1\fnTimes New Roman\c&H040D12&\b1\frz14.88\frx16\fry314\pos(233.457,28.236)}Exorcist Dictionary
+Dialogue: 0,0:05:07.06,0:05:07.19,CARTELLI,SIGN,0,0,0,,{\fax-.2\fay.02\fsp-0.6\fs27\an1\fnTimes New Roman\c&H040D12&\b1\frz7.303\pos(240.056,45.926)}Exorcist Dictionary
+Dialogue: 0,0:05:07.20,0:05:07.29,CARTELLI,SIGN,0,0,0,,{\fax-.03\fay-.03\fs27\an1\fnTimes New Roman\c&H040D12&\b1\pos(240.251,56.399)}Exorcist Dictionary
+Dialogue: 0,0:05:07.29,0:05:09.92,Default,NTP,0,0,0,,he was using you all\Nas pawns to defeat Lucifer?
+Dialogue: 0,0:05:07.31,0:05:11.23,CARTELLI,SIGN,0,0,0,,{\fax-.03\fay.05\fs27\an1\fnTimes New Roman\c&H040D12&\b1\pos(243.729,71.703)}Exorcist Dictionary
+Dialogue: 0,0:05:09.93,0:05:11.21,Default,NTP,0,0,0,,Y-Yes.
+Dialogue: 0,0:05:11.50,0:05:15.34,Default,NTP,0,0,0,,{\i1}You're my precious pieces,\Nevery one of whom is indispensable.{\i0}
+Dialogue: 0,0:05:15.34,0:05:18.97,Default,NTP,0,0,0,,{\i1}And I am the player who controls these pieces.{\i0}
+Dialogue: 0,0:05:19.27,0:05:21.60,Default,NTP,0,0,0,,That goes for the Okumura Brothers, too.
+Dialogue: 0,0:05:22.61,0:05:25.35,Default,NTP,0,0,0,,{\an8}As for why he went so far\Nas to raise them in secret...
+Dialogue: 0,0:05:25.35,0:05:28.02,Default,NTP,0,0,0,,{\an8}after they were born\Nclose to the Blue Night...
+Dialogue: 0,0:05:28.60,0:05:33.32,Default,NTP,0,0,0,,he was getting them ready\Nbefore Lucifer declared war on us.
+Dialogue: 0,0:05:33.87,0:05:38.16,Default,NTP,0,0,0,,Since it was only after the Blue Night\Nthat we heard the name "Illuminati."
+Dialogue: 0,0:05:38.62,0:05:42.75,Default,NTP,0,0,0,,And that's not all. This is a list of people\Nwho left the Japan Branch after the Blue Night.
+Dialogue: 0,0:05:43.25,0:05:45.12,Default,NTP,0,0,0,,It's way more than any other branch.
+Dialogue: 0,0:05:45.13,0:05:48.88,Default,NTP,0,0,0,,Since the Blue Night, nearly 100 people\Nhave either quit or transferred out.
+Dialogue: 0,0:05:49.47,0:05:54.63,Default,NTP,0,0,0,,Something happened here that has a connection\Nto the Blue Night. I'm just guessing, but...
+Dialogue: 0,0:05:55.72,0:05:58.64,Default,NTP,0,0,0,,everything started with the Blue Night.
+Dialogue: 0,0:06:00.59,0:06:03.64,Default,NTP,0,0,0,,But there are still so many mysteries\Nsurrounding the Blue Night.
+Dialogue: 0,0:06:03.98,0:06:08.81,Default,NTP,0,0,0,,All we have is a generic report on it,\Nand even the reason it occurred is ambiguous.
+Dialogue: 0,0:06:08.82,0:06:11.94,Default,NTP,0,0,0,,I've been digging into it all this time,\Nbut I have yet to come up with anything.
+Dialogue: 0,0:06:11.94,0:06:14.69,Default,NTP,0,0,0,,The truth must've been erased.
+Dialogue: 0,0:06:15.19,0:06:19.95,Default,NTP,0,0,0,,There's no question that Lord Pheles knows\Nthe truth about the Okumura Brothers, as well.
+Dialogue: 0,0:06:21.95,0:06:24.66,Default,NTP,0,0,0,,I'm going to make him talk\Nif it's the last thing I do.
+Dialogue: 0,0:06:25.09,0:06:27.91,Default,NTP,0,0,0,,During the five days that we have viewing privileges,\Nthe current addresses of those who quit,
+Dialogue: 0,0:06:27.91,0:06:30.04,Default,NTP,0,0,0,,their contact info,\Nwhat they've been up to since quitting...
+Dialogue: 0,0:06:31.38,0:06:33.75,Default,NTP,0,0,0,,{\an8}We're going to get to the bottom of it all!
+Dialogue: 0,0:06:33.75,0:06:34.63,Default,NTP,0,0,0,,{\an8}{\i1}Did I just...{\i0}
+Dialogue: 0,0:06:36.02,0:06:40.14,Default,NTP,0,0,0,,{\i1}become the apprentice\Nto someone completely messed up?{\i0}
+Dialogue: 0,0:06:43.22,0:06:45.22,Default,NTP,0,0,0,,All right, now that\Nwe've pinned some down...
+Dialogue: 0,0:06:45.23,0:06:48.74,Default,NTP,0,0,0,,why don't we go see\Nthe former exorcists living nearby?
+Dialogue: 0,0:06:48.74,0:06:50.15,Default,NTP,0,0,0,,You mean now?
+Dialogue: 0,0:06:50.15,0:06:51.48,Default,NTP,0,0,0,,That's right, now!
+Dialogue: 0,0:06:51.90,0:06:54.90,Default,NTP,0,0,0,,Oh man, I left my bag\Nof hamburgers behind!
+Dialogue: 0,0:06:54.91,0:06:56.44,Default,NTP,0,0,0,,All right!
+Dialogue: 0,0:06:56.45,0:06:58.99,Default,NTP,0,0,0,,I'm going to go back for it,\Nso please wait here.
+Dialogue: 0,0:07:03.66,0:07:05.24,Default,NTP,0,0,0,,What do you want?
+Dialogue: 0,0:07:05.25,0:07:08.00,Default,NTP,0,0,0,,Shima, don't tell me you're stalking me!
+Dialogue: 0,0:07:09.76,0:07:11.76,Default,NTP,0,0,0,,Are you kidding?
+Dialogue: 0,0:07:11.76,0:07:15.25,Default,NTP,0,0,0,,Hey, how did my cover get blown?\NWhat a shock!
+Dialogue: 0,0:07:15.60,0:07:18.13,Default,NTP,0,0,0,,- Marker Embryo.\N- I thought I was good at hiding—
+Dialogue: 0,0:07:18.64,0:07:21.38,Default,NTP,0,0,0,,I've placed a Sylph Bell on you.
+Dialogue: 0,0:07:21.38,0:07:24.01,Default,NTP,0,0,0,,I always have a grasp\Non your general location.
+Dialogue: 0,0:07:24.77,0:07:27.85,Default,NTP,0,0,0,,If you would only return to the Illuminati\Nwith that bell on you,
+Dialogue: 0,0:07:27.86,0:07:31.19,Default,NTP,0,0,0,,it would help me to pinpoint\Nthe Illuminati's base.
+Dialogue: 0,0:07:31.19,0:07:33.52,Default,NTP,0,0,0,,If that ever happened, I'd get killed!
+Dialogue: 0,0:07:33.95,0:07:37.94,Default,NTP,0,0,0,,Huh? Don't tell me you've gotten\Nyourself involved in spying...
+Dialogue: 0,0:07:37.94,0:07:40.40,Default,NTP,0,0,0,,but believe that you'll die\Na peaceful death!
+Dialogue: 0,0:07:40.40,0:07:41.78,Default,NTP,0,0,0,,{\i1}Scary!{\i0}
+Dialogue: 0,0:07:42.11,0:07:44.11,Default,NTP,0,0,0,,No, I don't believe that.
+Dialogue: 0,0:07:44.45,0:07:49.50,Default,NTP,0,0,0,,If possible, I'd like to die in the arms of\Nor in the lap of a beautiful woman!
+Dialogue: 0,0:07:50.66,0:07:52.75,Default,NTP,0,0,0,,You're actually pretty honest, huh?
+Dialogue: 0,0:07:53.84,0:07:55.17,Default,NTP,0,0,0,,Listen...
+Dialogue: 0,0:07:55.17,0:07:58.30,Default,NTP,0,0,0,,what are you planning to do, using Bon?
+Dialogue: 0,0:07:58.31,0:08:02.10,Default,NTP,0,0,0,,If you're using him to investigate me...
+Dialogue: 0,0:08:02.43,0:08:06.27,Default,NTP,0,0,0,,since our Bon is a pure-blooded\Nstraight arrow...
+Dialogue: 0,0:08:06.65,0:08:09.01,Default,NTP,0,0,0,,would you mind\Nnot teasing him too much?
+Dialogue: 0,0:08:11.10,0:08:14.06,Default,NTP,0,0,0,,You guys really are tight, aren't you?
+Dialogue: 0,0:08:15.94,0:08:16.90,Default,NTP,0,0,0,,Huh?
+Dialogue: 0,0:08:16.91,0:08:18.82,Default,NTP,0,0,0,,No need to worry!
+Dialogue: 0,0:08:18.82,0:08:22.03,Default,NTP,0,0,0,,It may not seem like it, but I actually have\Na high regard for his talents.
+Dialogue: 0,0:08:22.04,0:08:25.29,Default,NTP,0,0,0,,I thought I was keeping you in check,\Nbut oh well...
+Dialogue: 0,0:08:25.70,0:08:30.20,Default,NTP,0,0,0,,{\an8}If it looks like you're going to get in the way,\NI'm going to tattle on you to Lord Pheles.
+Dialogue: 0,0:08:31.38,0:08:34.29,Default,NTP,0,0,0,,- Sorry to keep you waiting!\N- No, thanks for your hard work!
+Dialogue: 0,0:08:34.31,0:08:39.69,CARTELLI,SIGN,0,0,0,,{\bord2\blur4\fsp-1\fay.34\an1\fs11\pos(194.294,82.644)\c&H1E2F68&\b1\3c&H4CA0D7&}True Cross General Hospital
+Dialogue: 0,0:08:36.14,0:08:39.68,Default,NTP,0,0,0,,Hey, Yukio, here's another\Nof your favorite mackerel sandwiches!
+Dialogue: 0,0:08:40.01,0:08:40.67,Default,NTP,0,0,0,,Thanks.
+Dialogue: 0,0:08:41.01,0:08:43.47,Default,NTP,0,0,0,,But that's enough for me.\NI've already had three of them.
+Dialogue: 0,0:08:43.47,0:08:44.30,Default,NTP,0,0,0,,Oh, really?
+Dialogue: 0,0:08:44.69,0:08:47.47,Default,NTP,0,0,0,,I'm amazed that you're already back at work!
+Dialogue: 0,0:08:47.48,0:08:51.82,Default,NTP,0,0,0,,Aside from my broken bones, I'm healthy,\Nso it looks like I'll be discharged soon.
+Dialogue: 0,0:08:51.82,0:08:53.31,Default,NTP,0,0,0,,Just don't push yourself, okay?
+Dialogue: 0,0:08:54.53,0:08:55.77,Default,NTP,0,0,0,,It's from the master.
+Dialogue: 0,0:08:55.78,0:08:58.32,Default,NTP,0,0,0,,He's got me doing\Nsome important work right now.
+Dialogue: 0,0:08:58.62,0:09:00.23,Default,NTP,0,0,0,,If you'll excuse me...
+Dialogue: 0,0:09:00.23,0:09:01.40,Default,NTP,0,0,0,,That's fine.
+Dialogue: 0,0:09:01.41,0:09:03.82,Default,NTP,0,0,0,,Thank you for taking the time to see me.
+Dialogue: 0,0:09:04.20,0:09:06.45,Default,NTP,0,0,0,,I think we should excuse ourselves, as well.
+Dialogue: 0,0:09:06.45,0:09:07.95,Default,NTP,0,0,0,,Please take care of yourself.
+Dialogue: 0,0:09:07.95,0:09:09.83,Default,NTP,0,0,0,,- Take care!\N- See you later!
+Dialogue: 0,0:09:10.12,0:09:12.79,Default,NTP,0,0,0,,All right, we'll see you\Nwhen you get discharged.
+Dialogue: 0,0:09:12.79,0:09:14.46,Default,NTP,0,0,0,,Oh, wait, Shiemi.
+Dialogue: 0,0:09:14.46,0:09:17.21,Default,NTP,0,0,0,,Your application\Nfor the Exorcist Certification Exam...
+Dialogue: 0,0:09:17.21,0:09:19.71,Default,NTP,0,0,0,,It seems like you haven't turned it in yet.
+Dialogue: 0,0:09:19.72,0:09:22.97,Default,NTP,0,0,0,,As you can see, the work\Nof an exorcist can be dangerous.
+Dialogue: 0,0:09:22.97,0:09:25.13,Default,NTP,0,0,0,,Please carefully think it over hard\Nbefore deciding.
+Dialogue: 0,0:09:25.13,0:09:26.47,Default,NTP,0,0,0,,Oh, right!
+Dialogue: 0,0:09:28.97,0:09:32.68,Default,NTP,0,0,0,,{\i1}Listen, do you really want\Nto become an exorcist?{\i0}
+Dialogue: 0,0:09:33.97,0:09:38.23,Default,NTP,0,0,0,,All right, we've been summoned\Nto join Mr. Yunokawa's mission, so...
+Dialogue: 0,0:09:38.23,0:09:39.23,Default,NTP,0,0,0,,Watch your backs!
+Dialogue: 0,0:09:44.58,0:09:46.65,Default,NTP,0,0,0,,Where are Nori and Ms. Kamiki?
+Dialogue: 0,0:09:47.07,0:09:49.45,Default,NTP,0,0,0,,I don't know. The restroom maybe.
+Dialogue: 0,0:09:51.49,0:09:53.29,Default,NTP,0,0,0,,This is awkward! I'm heading on home!
+Dialogue: 0,0:09:53.29,0:09:54.70,Default,NTP,0,0,0,,R-Rin!
+Dialogue: 0,0:09:55.29,0:09:57.00,Default,NTP,0,0,0,,Thanks for the other day!
+Dialogue: 0,0:09:57.34,0:09:58.33,Default,NTP,0,0,0,,I...
+Dialogue: 0,0:09:58.33,0:09:59.46,Default,NTP,0,0,0,,like you, too!
+Dialogue: 0,0:10:00.01,0:10:01.25,Default,NTP,0,0,0,,Huh? Then...
+Dialogue: 0,0:10:01.25,0:10:02.21,Default,NTP,0,0,0,,But...
+Dialogue: 0,0:10:02.56,0:10:06.39,Default,NTP,0,0,0,,what's the difference between\Nromantic love and friendship love?
+Dialogue: 0,0:10:06.92,0:10:07.80,Default,NTP,0,0,0,,Huh?
+Dialogue: 0,0:10:07.80,0:10:10.05,Default,NTP,0,0,0,,What makes it romantic love?
+Dialogue: 0,0:10:10.47,0:10:13.64,Default,NTP,0,0,0,,You've got to be kidding me!\NWhen did this happen to those two?
+Dialogue: 0,0:10:13.64,0:10:15.56,Default,NTP,0,0,0,,Izumo, this is the juicy part, so shh!
+Dialogue: 0,0:10:15.86,0:10:19.44,Default,NTP,0,0,0,,Uh, I'm not really sure about that.
+Dialogue: 0,0:10:20.44,0:10:23.57,Default,NTP,0,0,0,,But if you don't hate me, you know...
+Dialogue: 0,0:10:23.91,0:10:26.07,Default,NTP,0,0,0,,l-let's go out.
+Dialogue: 0,0:10:27.61,0:10:29.24,Default,NTP,0,0,0,,- Is he a moron or what?\N- Shh!
+Dialogue: 0,0:10:29.66,0:10:31.32,Default,NTP,0,0,0,,Go out?
+Dialogue: 0,0:10:31.70,0:10:34.20,Default,NTP,0,0,0,,That would make us\Nboyfriend and girlfriend, right?
+Dialogue: 0,0:10:34.84,0:10:38.29,Default,NTP,0,0,0,,So, what would we do, then, Rin?
+Dialogue: 0,0:10:38.79,0:10:42.42,Default,NTP,0,0,0,,What would we do?\NOh, jeez, what a hassle!
+Dialogue: 0,0:10:42.71,0:10:45.63,Default,NTP,0,0,0,,W-We'd kiss and do all kinds of stuff!
+Dialogue: 0,0:10:46.06,0:10:48.88,Default,NTP,0,0,0,,We'd make out like crazy!
+Dialogue: 0,0:10:50.47,0:10:52.39,Default,NTP,0,0,0,,Huh? Shiemi?
+Dialogue: 0,0:10:55.07,0:10:57.56,Default,NTP,0,0,0,,Wow, I feel so refreshed!\NTotal elimination!
+Dialogue: 0,0:10:57.56,0:11:00.77,Default,NTP,0,0,0,,That's right! Izumo, you totally\Neliminated everything that time!
+Dialogue: 0,0:11:00.77,0:11:01.69,Default,NTP,0,0,0,,Whoa! You two!
+Dialogue: 0,0:11:02.23,0:11:03.44,Default,NTP,0,0,0,,Uh, um...
+Dialogue: 0,0:11:03.44,0:11:04.86,Default,NTP,0,0,0,,Okay, I'm out of here!
+Dialogue: 0,0:11:05.44,0:11:08.15,Default,NTP,0,0,0,,Get a grip, Shiemi Moriyama!
+Dialogue: 0,0:11:08.15,0:11:08.94,Default,NTP,0,0,0,,Oh!
+Dialogue: 0,0:11:10.92,0:11:12.16,Default,NTP,0,0,0,,{\an8}Where's Nori?
+Dialogue: 0,0:11:12.17,0:11:13.95,Default,NTP,0,0,0,,{\an8}She has a date, she says.
+Dialogue: 0,0:11:13.96,0:11:16.88,Default,NTP,0,0,0,,{\an8}Looks like that girl's going to start\Ngoing out with the senpai...
+Dialogue: 0,0:11:16.88,0:11:19.22,Default,NTP,0,0,0,,{\an8}who invited her to the school festival.
+Dialogue: 0,0:11:19.22,0:11:20.92,Default,NTP,0,0,0,,Go out with someone...
+Dialogue: 0,0:11:21.54,0:11:23.71,Default,NTP,0,0,0,,Everyone's so mature!
+Dialogue: 0,0:11:23.72,0:11:26.71,Default,NTP,0,0,0,,I have no idea what romance is...
+Dialogue: 0,0:11:27.13,0:11:30.13,Default,NTP,0,0,0,,and my mom's against me\Nbecoming an exorcist.
+Dialogue: 0,0:11:30.13,0:11:32.34,Default,NTP,0,0,0,,I haven't been able to convince her.
+Dialogue: 0,0:11:33.26,0:11:36.60,Default,NTP,0,0,0,,- I just want to become a normal human being!\N- What are you, a monster?
+Dialogue: 0,0:11:38.35,0:11:41.94,Default,NTP,0,0,0,,Don't we have a Demon\NPharmaceutics exam on Monday?
+Dialogue: 0,0:11:42.44,0:11:43.35,Default,NTP,0,0,0,,Yes.
+Dialogue: 0,0:11:43.35,0:11:45.69,Default,NTP,0,0,0,,Then, let's have a serious study group for it!
+Dialogue: 0,0:11:45.69,0:11:46.86,Default,NTP,0,0,0,,At your house!
+Dialogue: 0,0:11:47.19,0:11:49.11,Default,NTP,0,0,0,,What? My house?
+Dialogue: 0,0:11:49.12,0:11:50.29,Default,NTP,0,0,0,,You, Ms. Kamiki?
+Dialogue: 0,0:11:50.29,0:11:52.53,Default,NTP,0,0,0,,- You'd come to my house, Ms. Kamiki?\N- That's right!
+Dialogue: 0,0:11:57.17,0:11:58.83,Default,NTP,0,0,0,,What kind of reaction is that?
+Dialogue: 0,0:12:03.93,0:12:06.96,Default,NTP,0,0,0,,{\i1}S-So adorable!{\i0}
+Dialogue: 0,0:12:09.71,0:12:13.13,Default,NTP,0,0,0,,{\i1}I mean, this is the ideal room for a girl!{\i0}
+Dialogue: 0,0:12:18.93,0:12:20.56,Default,NTP,0,0,0,,It's like a dream!
+Dialogue: 0,0:12:20.57,0:12:23.56,Default,NTP,0,0,0,,For Ms. Kamiki to be in my house!
+Dialogue: 0,0:12:24.52,0:12:27.44,Default,NTP,0,0,0,,Is that right? We're going to get on\Nwith studying now!
+Dialogue: 0,0:12:27.44,0:12:29.07,Default,NTP,0,0,0,,Oh, good idea!
+Dialogue: 0,0:12:30.78,0:12:31.69,Default,NTP,0,0,0,,What's this?
+Dialogue: 0,0:12:31.69,0:12:36.57,Default,NTP,0,0,0,,It's "Kimi Monogatari," currently the most popular\Nmanga among junior high and high school girls!
+Dialogue: 0,0:12:36.58,0:12:39.99,Default,NTP,0,0,0,,The first thing you do will be to learn\Nabout romance by reading this manga!
+Dialogue: 0,0:12:39.99,0:12:40.66,Default,NTP,0,0,0,,Huh?
+Dialogue: 0,0:12:40.67,0:12:43.66,Default,NTP,0,0,0,,If you read this, you'll learn\Nmore or less what romance is.
+Dialogue: 0,0:12:44.51,0:12:45.50,Default,NTP,0,0,0,,More or less?
+Dialogue: 0,0:12:45.92,0:12:48.34,Default,NTP,0,0,0,,Not understanding romance\Njust isn't possible, okay?
+Dialogue: 0,0:12:50.10,0:12:50.13,TypePlaceholder,Text,0,0,0,,{=11}{\fnGeorgia\fs12\b1\frx356\fry356\frz356.6\fax0.02\pos(315.5,264)\c&H6970C0&\blur0.2}Love
+Dialogue: 0,0:12:50.10,0:12:50.13,TypePlaceholder,Text,0,0,0,,{=10}{\an7\fnTimes New Roman\fs16\b1\bord1.5\frx356\fry0\pos(118,201)\frz6.66\c&HB6D6E3&\3c&H4A40BF&\blur0.2}Kimi-\N{\3c&H2F5693&}Monogatari
+Dialogue: 0,0:12:50.10,0:12:50.13,TypePlaceholder,Text,0,0,0,,{=9}{\an7\fnTimes New Roman\fs16\b1\bord0\c&H796A4C&\3c&H4A40BF&\frz16.25\frx348\fry46\pos(346.5,298)\blur0.2}Kimi-\NMonogatari
+Dialogue: 0,0:12:50.14,0:12:50.17,TypePlaceholder,Text,0,0,0,,{=11}{\fnGeorgia\fs12\b1\frx356\fry356\frz356.6\fax0.02\pos(315.5,254.01)\c&H6970C0&\blur0.2}Love
+Dialogue: 0,0:12:50.14,0:12:50.17,TypePlaceholder,Text,0,0,0,,{=10}{\an7\fnTimes New Roman\fs16\b1\bord1.5\frx356\fry0\pos(118,191.01)\frz6.66\c&HB6D6E3&\3c&H4A40BF&\blur0.2}Kimi-\N{\3c&H2F5693&}Monogatari
+Dialogue: 0,0:12:50.14,0:12:50.17,TypePlaceholder,Text,0,0,0,,{=9}{\an7\fnTimes New Roman\fs16\b1\bord0\c&H796A4C&\3c&H4A40BF&\frz16.25\frx348\fry46\pos(346.5,288.01)\blur0.2}Kimi-\NMonogatari
+Dialogue: 0,0:12:50.18,0:12:50.21,TypePlaceholder,Text,0,0,0,,{=11}{\fnGeorgia\fs12\b1\frx356\fry356\frz356.6\fax0.02\pos(315.5,242.93)\c&H6970C0&\blur0.2}Love
+Dialogue: 0,0:12:50.18,0:12:50.21,TypePlaceholder,Text,0,0,0,,{=10}{\an7\fnTimes New Roman\fs16\b1\bord1.5\frx356\fry0\pos(118,179.93)\frz6.66\c&HB6D6E3&\3c&H4A40BF&\blur0.2}Kimi-\N{\3c&H2F5693&}Monogatari
+Dialogue: 0,0:12:50.18,0:12:50.21,TypePlaceholder,Text,0,0,0,,{=9}{\an7\fnTimes New Roman\fs16\b1\bord0\c&H796A4C&\3c&H4A40BF&\frz16.25\frx348\fry46\pos(346.5,276.93)\blur0.2}Kimi-\NMonogatari
+Dialogue: 0,0:12:50.22,0:12:50.25,TypePlaceholder,Text,0,0,0,,{=11}{\fnGeorgia\fs12\b1\frx356\fry356\frz356.6\fax0.02\pos(315.5,231.22)\c&H6970C0&\blur0.2}Love
+Dialogue: 0,0:12:50.22,0:12:50.25,TypePlaceholder,Text,0,0,0,,{=10}{\an7\fnTimes New Roman\fs16\b1\bord1.5\frx356\fry0\pos(118,168.22)\frz6.66\c&HB6D6E3&\3c&H4A40BF&\blur0.2}Kimi-\N{\3c&H2F5693&}Monogatari
+Dialogue: 0,0:12:50.22,0:12:50.25,TypePlaceholder,Text,0,0,0,,{=9}{\an7\fnTimes New Roman\fs16\b1\bord0\c&H796A4C&\3c&H4A40BF&\frz16.25\frx348\fry46\pos(346.5,265.22)\blur0.2}Kimi-\NMonogatari
+Dialogue: 0,0:12:50.25,0:12:50.30,TypePlaceholder,Text,0,0,0,,{=11}{\fnGeorgia\fs12\b1\frx356\fry356\frz356.6\fax0.02\pos(315.5,219.31)\c&H6970C0&\blur0.2}Love
+Dialogue: 0,0:12:50.25,0:12:50.30,TypePlaceholder,Text,0,0,0,,{=10}{\an7\fnTimes New Roman\fs16\b1\bord1.5\frx356\fry0\pos(118,156.31)\frz6.66\c&HB6D6E3&\3c&H4A40BF&\blur0.2}Kimi-\N{\3c&H2F5693&}Monogatari
+Dialogue: 0,0:12:50.25,0:12:50.30,TypePlaceholder,Text,0,0,0,,{=9}{\an7\fnTimes New Roman\fs16\b1\bord0\c&H796A4C&\3c&H4A40BF&\frz16.25\frx348\fry46\pos(346.5,253.31)\blur0.2}Kimi-\NMonogatari
+Dialogue: 0,0:12:50.30,0:12:50.34,TypePlaceholder,Text,0,0,0,,{=11}{\fnGeorgia\fs12\b1\frx356\fry356\frz356.6\fax0.02\pos(315.5,207.36)\c&H6970C0&\blur0.2}Love
+Dialogue: 0,0:12:50.30,0:12:50.34,TypePlaceholder,Text,0,0,0,,{=10}{\an7\fnTimes New Roman\fs16\b1\bord1.5\frx356\fry0\pos(118,144.36)\frz6.66\c&HB6D6E3&\3c&H4A40BF&\blur0.2}Kimi-\N{\3c&H2F5693&}Monogatari
+Dialogue: 0,0:12:50.30,0:12:50.34,TypePlaceholder,Text,0,0,0,,{=9}{\an7\fnTimes New Roman\fs16\b1\bord0\c&H796A4C&\3c&H4A40BF&\frz16.25\frx348\fry46\pos(346.5,241.36)\blur0.2}Kimi-\NMonogatari
+Dialogue: 0,0:12:50.34,0:12:50.38,TypePlaceholder,Text,0,0,0,,{=11}{\fnGeorgia\fs12\b1\frx356\fry356\frz356.6\fax0.02\pos(315.5,195.46)\c&H6970C0&\blur0.2}Love
+Dialogue: 0,0:12:50.34,0:12:50.38,TypePlaceholder,Text,0,0,0,,{=10}{\an7\fnTimes New Roman\fs16\b1\bord1.5\frx356\fry0\pos(118,132.46)\frz6.66\c&HB6D6E3&\3c&H4A40BF&\blur0.2}Kimi-\N{\3c&H2F5693&}Monogatari
+Dialogue: 0,0:12:50.34,0:12:50.38,TypePlaceholder,Text,0,0,0,,{=9}{\an7\fnTimes New Roman\fs16\b1\bord0\c&H796A4C&\3c&H4A40BF&\frz16.25\frx348\fry46\pos(346.5,229.46)\blur0.2}Kimi-\NMonogatari
+Dialogue: 0,0:12:50.39,0:12:50.42,TypePlaceholder,Text,0,0,0,,{=11}{\fnGeorgia\fs12\b1\frx356\fry356\frz356.6\fax0.02\pos(315.49,183.78)\c&H6970C0&\blur0.2}Love
+Dialogue: 0,0:12:50.39,0:12:50.42,TypePlaceholder,Text,0,0,0,,{=10}{\an7\fnTimes New Roman\fs16\b1\bord1.5\frx356\fry0\pos(117.99,120.78)\frz6.66\c&HB6D6E3&\3c&H4A40BF&\blur0.2}Kimi-\N{\3c&H2F5693&}Monogatari
+Dialogue: 0,0:12:50.39,0:12:50.42,TypePlaceholder,Text,0,0,0,,{=9}{\an7\fnTimes New Roman\fs16\b1\bord0\c&H796A4C&\3c&H4A40BF&\frz16.25\frx348\fry46\pos(346.49,217.78)\blur0.2}Kimi-\NMonogatari
+Dialogue: 0,0:12:50.43,0:12:50.46,TypePlaceholder,Text,0,0,0,,{=11}{\fnGeorgia\fs12\b1\frx356\fry356\frz356.6\fax0.02\pos(315.49,172.22)\c&H6970C0&\blur0.2}Love
+Dialogue: 0,0:12:50.43,0:12:50.46,TypePlaceholder,Text,0,0,0,,{=10}{\an7\fnTimes New Roman\fs16\b1\bord1.5\frx356\fry0\pos(117.99,109.22)\frz6.66\c&HB6D6E3&\3c&H4A40BF&\blur0.2}Kimi-\N{\3c&H2F5693&}Monogatari
+Dialogue: 0,0:12:50.43,0:12:50.46,TypePlaceholder,Text,0,0,0,,{=9}{\an7\fnTimes New Roman\fs16\b1\bord0\c&H796A4C&\3c&H4A40BF&\frz16.25\frx348\fry46\pos(346.49,206.22)\blur0.2}Kimi-\NMonogatari
+Dialogue: 0,0:12:50.47,0:12:50.50,TypePlaceholder,Text,0,0,0,,{=11}{\fnGeorgia\fs12\b1\frx356\fry356\frz356.6\fax0.02\pos(315.49,160.84)\c&H6970C0&\blur0.2}Love
+Dialogue: 0,0:12:50.47,0:12:50.50,TypePlaceholder,Text,0,0,0,,{=10}{\an7\fnTimes New Roman\fs16\b1\bord1.5\frx356\fry0\pos(117.99,97.84)\frz6.66\c&HB6D6E3&\3c&H4A40BF&\blur0.2}Kimi-\N{\3c&H2F5693&}Monogatari
+Dialogue: 0,0:12:50.47,0:12:50.50,TypePlaceholder,Text,0,0,0,,{=9}{\an7\fnTimes New Roman\fs16\b1\bord0\c&H796A4C&\3c&H4A40BF&\frz16.25\frx348\fry46\pos(346.49,194.84)\blur0.2}Kimi-\NMonogatari
+Dialogue: 0,0:12:50.51,0:12:50.55,TypePlaceholder,Text,0,0,0,,{=11}{\fnGeorgia\fs12\b1\frx356\fry356\frz356.6\fax0.02\pos(315.5,149.85)\c&H6970C0&\blur0.2}Love
+Dialogue: 0,0:12:50.51,0:12:50.55,TypePlaceholder,Text,0,0,0,,{=10}{\an7\fnTimes New Roman\fs16\b1\bord1.5\frx356\fry0\pos(118,86.85)\frz6.66\c&HB6D6E3&\3c&H4A40BF&\blur0.2}Kimi-\N{\3c&H2F5693&}Monogatari
+Dialogue: 0,0:12:50.51,0:12:50.55,TypePlaceholder,Text,0,0,0,,{=9}{\an7\fnTimes New Roman\fs16\b1\bord0\c&H796A4C&\3c&H4A40BF&\frz16.25\frx348\fry46\pos(346.5,183.85)\blur0.2}Kimi-\NMonogatari
+Dialogue: 0,0:12:50.55,0:12:50.59,TypePlaceholder,Text,0,0,0,,{=11}{\fnGeorgia\fs12\b1\frx356\fry356\frz356.6\fax0.02\pos(315.49,139.18)\c&H6970C0&\blur0.2}Love
+Dialogue: 0,0:12:50.55,0:12:50.59,TypePlaceholder,Text,0,0,0,,{=10}{\an7\fnTimes New Roman\fs16\b1\bord1.5\frx356\fry0\pos(117.99,76.18)\frz6.66\c&HB6D6E3&\3c&H4A40BF&\blur0.2}Kimi-\N{\3c&H2F5693&}Monogatari
+Dialogue: 0,0:12:50.55,0:12:50.59,TypePlaceholder,Text,0,0,0,,{=9}{\an7\fnTimes New Roman\fs16\b1\bord0\c&H796A4C&\3c&H4A40BF&\frz16.25\frx348\fry46\pos(346.49,173.18)\blur0.2}Kimi-\NMonogatari
+Dialogue: 0,0:12:50.59,0:12:50.63,TypePlaceholder,Text,0,0,0,,{=11}{\fnGeorgia\fs12\b1\frx356\fry356\frz356.6\fax0.02\pos(315.5,128.82)\c&H6970C0&\blur0.2}Love
+Dialogue: 0,0:12:50.59,0:12:50.63,TypePlaceholder,Text,0,0,0,,{=10}{\an7\fnTimes New Roman\fs16\b1\bord1.5\frx356\fry0\pos(118,65.82)\frz6.66\c&HB6D6E3&\3c&H4A40BF&\blur0.2}Kimi-\N{\3c&H2F5693&}Monogatari
+Dialogue: 0,0:12:50.59,0:12:50.63,TypePlaceholder,Text,0,0,0,,{=9}{\an7\fnTimes New Roman\fs16\b1\bord0\c&H796A4C&\3c&H4A40BF&\frz16.25\frx348\fry46\pos(346.5,162.82)\blur0.2}Kimi-\NMonogatari
+Dialogue: 0,0:12:50.63,0:12:50.67,TypePlaceholder,Text,0,0,0,,{=11}{\fnGeorgia\fs12\b1\frx356\fry356\frz356.6\fax0.02\pos(315.5,118.92)\c&H6970C0&\blur0.2}Love
+Dialogue: 0,0:12:50.63,0:12:50.67,TypePlaceholder,Text,0,0,0,,{=10}{\an7\fnTimes New Roman\fs16\b1\bord1.5\frx356\fry0\pos(118,55.92)\frz6.66\c&HB6D6E3&\3c&H4A40BF&\blur0.2}Kimi-\N{\3c&H2F5693&}Monogatari
+Dialogue: 0,0:12:50.63,0:12:50.67,TypePlaceholder,Text,0,0,0,,{=9}{\an7\fnTimes New Roman\fs16\b1\bord0\c&H796A4C&\3c&H4A40BF&\frz16.25\frx348\fry46\pos(346.5,152.92)\blur0.2}Kimi-\NMonogatari
+Dialogue: 0,0:12:50.68,0:12:50.71,TypePlaceholder,Text,0,0,0,,{=11}{\fnGeorgia\fs12\b1\frx356\fry356\frz356.6\fax0.02\pos(315.5,109.53)\c&H6970C0&\blur0.2}Love
+Dialogue: 0,0:12:50.68,0:12:50.71,TypePlaceholder,Text,0,0,0,,{=10}{\an7\fnTimes New Roman\fs16\b1\bord1.5\frx356\fry0\pos(118,46.53)\frz6.66\c&HB6D6E3&\3c&H4A40BF&\blur0.2}Kimi-\N{\3c&H2F5693&}Monogatari
+Dialogue: 0,0:12:50.68,0:12:50.71,TypePlaceholder,Text,0,0,0,,{=9}{\an7\fnTimes New Roman\fs16\b1\bord0\c&H796A4C&\3c&H4A40BF&\frz16.25\frx348\fry46\pos(346.5,143.53)\blur0.2}Kimi-\NMonogatari
+Dialogue: 0,0:12:50.72,0:12:50.75,TypePlaceholder,Text,0,0,0,,{=11}{\fnGeorgia\fs12\b1\frx356\fry356\frz356.6\fax0.02\pos(315.5,100.64)\c&H6970C0&\blur0.2}Love
+Dialogue: 0,0:12:50.72,0:12:50.75,TypePlaceholder,Text,0,0,0,,{=10}{\an7\fnTimes New Roman\fs16\b1\bord1.5\frx356\fry0\pos(118,37.64)\frz6.66\c&HB6D6E3&\3c&H4A40BF&\blur0.2}Kimi-\N{\3c&H2F5693&}Monogatari
+Dialogue: 0,0:12:50.72,0:12:50.75,TypePlaceholder,Text,0,0,0,,{=9}{\an7\fnTimes New Roman\fs16\b1\bord0\c&H796A4C&\3c&H4A40BF&\frz16.25\frx348\fry46\pos(346.5,134.64)\blur0.2}Kimi-\NMonogatari
+Dialogue: 0,0:12:50.76,0:12:50.80,TypePlaceholder,Text,0,0,0,,{=11}{\fnGeorgia\fs12\b1\frx356\fry356\frz356.6\fax0.02\pos(315.49,92.44)\c&H6970C0&\blur0.2}Love
+Dialogue: 0,0:12:50.76,0:12:50.80,TypePlaceholder,Text,0,0,0,,{=10}{\an7\fnTimes New Roman\fs16\b1\bord1.5\frx356\fry0\pos(117.99,29.44)\frz6.66\c&HB6D6E3&\3c&H4A40BF&\blur0.2}Kimi-\N{\3c&H2F5693&}Monogatari
+Dialogue: 0,0:12:50.76,0:12:50.80,TypePlaceholder,Text,0,0,0,,{=9}{\an7\fnTimes New Roman\fs16\b1\bord0\c&H796A4C&\3c&H4A40BF&\frz16.25\frx348\fry46\pos(346.49,126.44)\blur0.2}Kimi-\NMonogatari
+Dialogue: 0,0:12:50.81,0:12:50.84,TypePlaceholder,Text,0,0,0,,{=11}{\fnGeorgia\fs12\b1\frx356\fry356\frz356.6\fax0.02\pos(315.49,84.87)\c&H6970C0&\blur0.2}Love
+Dialogue: 0,0:12:50.81,0:12:50.84,TypePlaceholder,Text,0,0,0,,{=10}{\an7\fnTimes New Roman\fs16\b1\bord1.5\frx356\fry0\pos(117.99,21.87)\frz6.66\c&HB6D6E3&\3c&H4A40BF&\blur0.2}Kimi-\N{\3c&H2F5693&}Monogatari
+Dialogue: 0,0:12:50.81,0:12:50.84,TypePlaceholder,Text,0,0,0,,{=9}{\an7\fnTimes New Roman\fs16\b1\bord0\c&H796A4C&\3c&H4A40BF&\frz16.25\frx348\fry46\pos(346.49,118.87)\blur0.2}Kimi-\NMonogatari
+Dialogue: 0,0:12:50.84,0:12:50.88,TypePlaceholder,Text,0,0,0,,{=11}{\fnGeorgia\fs12\b1\frx356\fry356\frz356.6\fax0.02\pos(315.49,77.96)\c&H6970C0&\blur0.2}Love
+Dialogue: 0,0:12:50.84,0:12:50.88,TypePlaceholder,Text,0,0,0,,{=10}{\an7\fnTimes New Roman\fs16\b1\bord1.5\frx356\fry0\pos(117.99,14.96)\frz6.66\c&HB6D6E3&\3c&H4A40BF&\blur0.2}Kimi-\N{\3c&H2F5693&}Monogatari
+Dialogue: 0,0:12:50.84,0:12:50.88,TypePlaceholder,Text,0,0,0,,{=9}{\an7\fnTimes New Roman\fs16\b1\bord0\c&H796A4C&\3c&H4A40BF&\frz16.25\frx348\fry46\pos(346.49,111.96)\blur0.2}Kimi-\NMonogatari
+Dialogue: 0,0:12:50.88,0:12:50.92,TypePlaceholder,Text,0,0,0,,{=11}{\fnGeorgia\fs12\b1\frx356\fry356\frz356.6\fax0.02\pos(315.49,72.99)\c&H6970C0&\blur0.2}Love
+Dialogue: 0,0:12:50.88,0:12:50.92,TypePlaceholder,Text,0,0,0,,{=10}{\an7\fnTimes New Roman\fs16\b1\bord1.5\frx356\fry0\pos(117.99,9.99)\frz6.66\c&HB6D6E3&\3c&H4A40BF&\blur0.2}Kimi-\N{\3c&H2F5693&}Monogatari
+Dialogue: 0,0:12:50.88,0:12:50.92,TypePlaceholder,Text,0,0,0,,{=9}{\an7\fnTimes New Roman\fs16\b1\bord0\c&H796A4C&\3c&H4A40BF&\frz16.25\frx348\fry46\pos(346.49,106.99)\blur0.2}Kimi-\NMonogatari
+Dialogue: 0,0:12:50.92,0:12:50.96,TypePlaceholder,Text,0,0,0,,{=11}{\fnGeorgia\fs12\b1\frx356\fry356\frz356.6\fax0.02\pos(315.49,70.77)\c&H6970C0&\blur0.2}Love
+Dialogue: 0,0:12:50.92,0:12:50.96,TypePlaceholder,Text,0,0,0,,{=10}{\an7\fnTimes New Roman\fs16\b1\bord1.5\frx356\fry0\pos(117.99,7.77)\frz6.66\c&HB6D6E3&\3c&H4A40BF&\blur0.2}Kimi-\N{\3c&H2F5693&}Monogatari
+Dialogue: 0,0:12:50.92,0:12:50.96,TypePlaceholder,Text,0,0,0,,{=9}{\an7\fnTimes New Roman\fs16\b1\bord0\c&H796A4C&\3c&H4A40BF&\frz16.25\frx348\fry46\pos(346.49,104.77)\blur0.2}Kimi-\NMonogatari
+Dialogue: 0,0:12:50.97,0:12:51.00,TypePlaceholder,Text,0,0,0,,{=11}{\fnGeorgia\fs12\b1\frx356\fry356\frz356.6\fax0.02\pos(315.49,70.89)\c&H6970C0&\blur0.2}Love
+Dialogue: 0,0:12:50.97,0:12:51.00,TypePlaceholder,Text,0,0,0,,{=10}{\an7\fnTimes New Roman\fs16\b1\bord1.5\frx356\fry0\pos(117.99,7.89)\frz6.66\c&HB6D6E3&\3c&H4A40BF&\blur0.2}Kimi-\N{\3c&H2F5693&}Monogatari
+Dialogue: 0,0:12:50.97,0:12:51.00,TypePlaceholder,Text,0,0,0,,{=9}{\an7\fnTimes New Roman\fs16\b1\bord0\c&H796A4C&\3c&H4A40BF&\frz16.25\frx348\fry46\pos(346.49,104.89)\blur0.2}Kimi-\NMonogatari
+Dialogue: 0,0:12:51.01,0:12:51.05,TypePlaceholder,Text,0,0,0,,{=11}{\fnGeorgia\fs12\b1\frx356\fry356\frz356.6\fax0.02\pos(315.49,73.52)\c&H6970C0&\blur0.2}Love
+Dialogue: 0,0:12:51.01,0:12:51.05,TypePlaceholder,Text,0,0,0,,{=10}{\an7\fnTimes New Roman\fs16\b1\bord1.5\frx356\fry0\pos(117.99,10.52)\frz6.66\c&HB6D6E3&\3c&H4A40BF&\blur0.2}Kimi-\N{\3c&H2F5693&}Monogatari
+Dialogue: 0,0:12:51.01,0:12:51.05,TypePlaceholder,Text,0,0,0,,{=9}{\an7\fnTimes New Roman\fs16\b1\bord0\c&H796A4C&\3c&H4A40BF&\frz16.25\frx348\fry46\pos(346.49,107.52)\blur0.2}Kimi-\NMonogatari
+Dialogue: 0,0:12:51.06,0:12:51.09,TypePlaceholder,Text,0,0,0,,{=11}{\fnGeorgia\fs12\b1\frx356\fry356\frz356.6\fax0.02\pos(315.49,78.67)\c&H6970C0&\blur0.2}Love
+Dialogue: 0,0:12:51.06,0:12:51.09,TypePlaceholder,Text,0,0,0,,{=10}{\an7\fnTimes New Roman\fs16\b1\bord1.5\frx356\fry0\pos(117.99,15.67)\frz6.66\c&HB6D6E3&\3c&H4A40BF&\blur0.2}Kimi-\N{\3c&H2F5693&}Monogatari
+Dialogue: 0,0:12:51.06,0:12:51.09,TypePlaceholder,Text,0,0,0,,{=9}{\an7\fnTimes New Roman\fs16\b1\bord0\c&H796A4C&\3c&H4A40BF&\frz16.25\frx348\fry46\pos(346.49,112.67)\blur0.2}Kimi-\NMonogatari
+Dialogue: 0,0:12:51.10,0:12:51.13,TypePlaceholder,Text,0,0,0,,{=11}{\fnGeorgia\fs12\b1\frx356\fry356\frz356.6\fax0.02\pos(315.49,85.61)\c&H6970C0&\blur0.2}Love
+Dialogue: 0,0:12:51.10,0:12:51.13,TypePlaceholder,Text,0,0,0,,{=10}{\an7\fnTimes New Roman\fs16\b1\bord1.5\frx356\fry0\pos(117.99,22.61)\frz6.66\c&HB6D6E3&\3c&H4A40BF&\blur0.2}Kimi-\N{\3c&H2F5693&}Monogatari
+Dialogue: 0,0:12:51.10,0:12:51.13,TypePlaceholder,Text,0,0,0,,{=9}{\an7\fnTimes New Roman\fs16\b1\bord0\c&H796A4C&\3c&H4A40BF&\frz16.25\frx348\fry46\pos(346.49,119.61)\blur0.2}Kimi-\NMonogatari
+Dialogue: 0,0:12:51.13,0:12:51.17,TypePlaceholder,Text,0,0,0,,{=11}{\fnGeorgia\fs12\b1\frx356\fry356\frz356.6\fax0.02\pos(315.49,93.1)\c&H6970C0&\blur0.2}Love
+Dialogue: 0,0:12:51.13,0:12:51.17,TypePlaceholder,Text,0,0,0,,{=10}{\an7\fnTimes New Roman\fs16\b1\bord1.5\frx356\fry0\pos(117.99,30.1)\frz6.66\c&HB6D6E3&\3c&H4A40BF&\blur0.2}Kimi-\N{\3c&H2F5693&}Monogatari
+Dialogue: 0,0:12:51.13,0:12:51.17,TypePlaceholder,Text,0,0,0,,{=9}{\an7\fnTimes New Roman\fs16\b1\bord0\c&H796A4C&\3c&H4A40BF&\frz16.25\frx348\fry46\pos(346.49,127.1)\blur0.2}Kimi-\NMonogatari
+Dialogue: 0,0:12:51.17,0:12:51.21,TypePlaceholder,Text,0,0,0,,{=11}{\fnGeorgia\fs12\b1\frx356\fry356\frz356.6\fax0.02\pos(315.49,101.14)\c&H6970C0&\blur0.2}Love
+Dialogue: 0,0:12:51.17,0:12:51.21,TypePlaceholder,Text,0,0,0,,{=10}{\an7\fnTimes New Roman\fs16\b1\bord1.5\frx356\fry0\pos(117.99,38.14)\frz6.66\c&HB6D6E3&\3c&H4A40BF&\blur0.2}Kimi-\N{\3c&H2F5693&}Monogatari
+Dialogue: 0,0:12:51.17,0:12:51.21,TypePlaceholder,Text,0,0,0,,{=9}{\an7\fnTimes New Roman\fs16\b1\bord0\c&H796A4C&\3c&H4A40BF&\frz16.25\frx348\fry46\pos(346.49,135.14)\blur0.2}Kimi-\NMonogatari
+Dialogue: 0,0:12:51.21,0:12:51.25,TypePlaceholder,Text,0,0,0,,{=11}{\fnGeorgia\fs12\b1\frx356\fry356\frz356.6\fax0.02\pos(315.49,109.73)\c&H6970C0&\blur0.2}Love
+Dialogue: 0,0:12:51.21,0:12:51.25,TypePlaceholder,Text,0,0,0,,{=10}{\an7\fnTimes New Roman\fs16\b1\bord1.5\frx356\fry0\pos(117.99,46.73)\frz6.66\c&HB6D6E3&\3c&H4A40BF&\blur0.2}Kimi-\N{\3c&H2F5693&}Monogatari
+Dialogue: 0,0:12:51.21,0:12:51.25,TypePlaceholder,Text,0,0,0,,{=9}{\an7\fnTimes New Roman\fs16\b1\bord0\c&H796A4C&\3c&H4A40BF&\frz16.25\frx348\fry46\pos(346.49,143.73)\blur0.2}Kimi-\NMonogatari
+Dialogue: 0,0:12:51.25,0:12:51.30,TypePlaceholder,Text,0,0,0,,{=11}{\fnGeorgia\fs12\b1\frx356\fry356\frz356.6\fax0.02\pos(315.5,118.72)\c&H6970C0&\blur0.2}Love
+Dialogue: 0,0:12:51.25,0:12:51.30,TypePlaceholder,Text,0,0,0,,{=10}{\an7\fnTimes New Roman\fs16\b1\bord1.5\frx356\fry0\pos(118,55.72)\frz6.66\c&HB6D6E3&\3c&H4A40BF&\blur0.2}Kimi-\N{\3c&H2F5693&}Monogatari
+Dialogue: 0,0:12:51.25,0:12:51.30,TypePlaceholder,Text,0,0,0,,{=9}{\an7\fnTimes New Roman\fs16\b1\bord0\c&H796A4C&\3c&H4A40BF&\frz16.25\frx348\fry46\pos(346.5,152.72)\blur0.2}Kimi-\NMonogatari
+Dialogue: 0,0:12:51.31,0:12:51.34,TypePlaceholder,Text,0,0,0,,{=11}{\fnGeorgia\fs12\b1\frx356\fry356\frz356.6\fax0.02\pos(315.5,128.13)\c&H6970C0&\blur0.2}Love
+Dialogue: 0,0:12:51.31,0:12:51.34,TypePlaceholder,Text,0,0,0,,{=10}{\an7\fnTimes New Roman\fs16\b1\bord1.5\frx356\fry0\pos(118,65.13)\frz6.66\c&HB6D6E3&\3c&H4A40BF&\blur0.2}Kimi-\N{\3c&H2F5693&}Monogatari
+Dialogue: 0,0:12:51.31,0:12:51.34,TypePlaceholder,Text,0,0,0,,{=9}{\an7\fnTimes New Roman\fs16\b1\bord0\c&H796A4C&\3c&H4A40BF&\frz16.25\frx348\fry46\pos(346.5,162.13)\blur0.2}Kimi-\NMonogatari
+Dialogue: 0,0:12:51.35,0:12:51.38,TypePlaceholder,Text,0,0,0,,{=11}{\fnGeorgia\fs12\b1\frx356\fry356\frz356.6\fax0.02\pos(315.5,137.72)\c&H6970C0&\blur0.2}Love
+Dialogue: 0,0:12:51.35,0:12:51.38,TypePlaceholder,Text,0,0,0,,{=10}{\an7\fnTimes New Roman\fs16\b1\bord1.5\frx356\fry0\pos(118,74.72)\frz6.66\c&HB6D6E3&\3c&H4A40BF&\blur0.2}Kimi-\N{\3c&H2F5693&}Monogatari
+Dialogue: 0,0:12:51.35,0:12:51.38,TypePlaceholder,Text,0,0,0,,{=9}{\an7\fnTimes New Roman\fs16\b1\bord0\c&H796A4C&\3c&H4A40BF&\frz16.25\frx348\fry46\pos(346.5,171.72)\blur0.2}Kimi-\NMonogatari
+Dialogue: 0,0:12:51.39,0:12:51.42,TypePlaceholder,Text,0,0,0,,{=11}{\fnGeorgia\fs12\b1\frx356\fry356\frz356.6\fax0.02\pos(315.5,147.61)\c&H6970C0&\blur0.2}Love
+Dialogue: 0,0:12:51.39,0:12:51.42,TypePlaceholder,Text,0,0,0,,{=10}{\an7\fnTimes New Roman\fs16\b1\bord1.5\frx356\fry0\pos(118,84.61)\frz6.66\c&HB6D6E3&\3c&H4A40BF&\blur0.2}Kimi-\N{\3c&H2F5693&}Monogatari
+Dialogue: 0,0:12:51.39,0:12:51.42,TypePlaceholder,Text,0,0,0,,{=9}{\an7\fnTimes New Roman\fs16\b1\bord0\c&H796A4C&\3c&H4A40BF&\frz16.25\frx348\fry46\pos(346.5,181.61)\blur0.2}Kimi-\NMonogatari
+Dialogue: 0,0:12:51.42,0:12:51.46,TypePlaceholder,Text,0,0,0,,{=11}{\fnGeorgia\fs12\b1\frx356\fry356\frz356.6\fax0.02\pos(315.5,157.54)\c&H6970C0&\blur0.2}Love
+Dialogue: 0,0:12:51.42,0:12:51.46,TypePlaceholder,Text,0,0,0,,{=10}{\an7\fnTimes New Roman\fs16\b1\bord1.5\frx356\fry0\pos(118,94.54)\frz6.66\c&HB6D6E3&\3c&H4A40BF&\blur0.2}Kimi-\N{\3c&H2F5693&}Monogatari
+Dialogue: 0,0:12:51.42,0:12:51.46,TypePlaceholder,Text,0,0,0,,{=9}{\an7\fnTimes New Roman\fs16\b1\bord0\c&H796A4C&\3c&H4A40BF&\frz16.25\frx348\fry46\pos(346.5,191.54)\blur0.2}Kimi-\NMonogatari
+Dialogue: 0,0:12:51.46,0:12:51.51,TypePlaceholder,Text,0,0,0,,{=11}{\fnGeorgia\fs12\b1\frx356\fry356\frz356.6\fax0.02\pos(315.5,167.42)\c&H6970C0&\blur0.2}Love
+Dialogue: 0,0:12:51.46,0:12:51.51,TypePlaceholder,Text,0,0,0,,{=10}{\an7\fnTimes New Roman\fs16\b1\bord1.5\frx356\fry0\pos(118,104.42)\frz6.66\c&HB6D6E3&\3c&H4A40BF&\blur0.2}Kimi-\N{\3c&H2F5693&}Monogatari
+Dialogue: 0,0:12:51.46,0:12:51.51,TypePlaceholder,Text,0,0,0,,{=9}{\an7\fnTimes New Roman\fs16\b1\bord0\c&H796A4C&\3c&H4A40BF&\frz16.25\frx348\fry46\pos(346.5,201.42)\blur0.2}Kimi-\NMonogatari
+Dialogue: 0,0:12:51.51,0:12:51.55,TypePlaceholder,Text,0,0,0,,{=11}{\fnGeorgia\fs12\b1\frx356\fry356\frz356.6\fax0.02\pos(315.49,176.91)\c&H6970C0&\blur0.2}Love
+Dialogue: 0,0:12:51.51,0:12:51.55,TypePlaceholder,Text,0,0,0,,{=10}{\an7\fnTimes New Roman\fs16\b1\bord1.5\frx356\fry0\pos(117.99,113.91)\frz6.66\c&HB6D6E3&\3c&H4A40BF&\blur0.2}Kimi-\N{\3c&H2F5693&}Monogatari
+Dialogue: 0,0:12:51.51,0:12:51.55,TypePlaceholder,Text,0,0,0,,{=9}{\an7\fnTimes New Roman\fs16\b1\bord0\c&H796A4C&\3c&H4A40BF&\frz16.25\frx348\fry46\pos(346.49,210.91)\blur0.2}Kimi-\NMonogatari
+Dialogue: 0,0:12:51.56,0:12:51.59,TypePlaceholder,Text,0,0,0,,{=11}{\fnGeorgia\fs12\b1\frx356\fry356\frz356.6\fax0.02\pos(315.49,185.4)\c&H6970C0&\blur0.2}Love
+Dialogue: 0,0:12:51.56,0:12:51.59,TypePlaceholder,Text,0,0,0,,{=10}{\an7\fnTimes New Roman\fs16\b1\bord1.5\frx356\fry0\pos(117.99,122.4)\frz6.66\c&HB6D6E3&\3c&H4A40BF&\blur0.2}Kimi-\N{\3c&H2F5693&}Monogatari
+Dialogue: 0,0:12:51.56,0:12:51.59,TypePlaceholder,Text,0,0,0,,{=9}{\an7\fnTimes New Roman\fs16\b1\bord0\c&H796A4C&\3c&H4A40BF&\frz16.25\frx348\fry46\pos(346.49,219.4)\blur0.2}Kimi-\NMonogatari
+Dialogue: 0,0:12:54.09,0:12:56.22,Default,NTP,0,0,0,,- Which way do I start reading?\N- That's your first question?
+Dialogue: 0,0:13:12.74,0:13:13.82,Default,NTP,0,0,0,,{\an8}{\i1}I...{\i0}
+Dialogue: 0,0:13:13.83,0:13:15.99,Default,NTP,0,0,0,,{\an8}{\i1}can't stop thinking about you, Hayato!{\i0}
+Dialogue: 0,0:13:17.63,0:13:19.53,Default,NTP,0,0,0,,{\i1}I like you, Hayato!{\i0}
+Dialogue: 0,0:13:21.04,0:13:22.08,Default,NTP,0,0,0,,{\i1}Would you mind...{\i0}
+Dialogue: 0,0:13:22.09,0:13:23.33,Default,NTP,0,0,0,,{\i1}waiting for me?{\i0}
+Dialogue: 0,0:13:24.66,0:13:27.12,Default,NTP,0,0,0,,{\i1}I can't just yet right now.{\i0}
+Dialogue: 0,0:13:27.51,0:13:28.83,Default,NTP,0,0,0,,{\i1}No way!{\i0}
+Dialogue: 0,0:13:28.83,0:13:30.38,Default,NTP,0,0,0,,{\i1}You want me to wait?{\i0}
+Dialogue: 0,0:13:32.77,0:13:35.43,Default,NTP,0,0,0,,{\an8}It's not what you think, Kimi!
+Dialogue: 0,0:13:35.81,0:13:37.34,Default,NTP,0,0,0,,{\an8}It's a misunderstanding!
+Dialogue: 0,0:13:37.34,0:13:40.76,Default,NTP,0,0,0,,{\an8}The truth is, Hayato cares about you!
+Dialogue: 0,0:13:38.89,0:13:40.18,Default,NTP,0,0,0,,Hey, you two!
+Dialogue: 0,0:13:40.19,0:13:41.36,Default,NTP,0,0,0,,It's getting late...
+Dialogue: 0,0:13:41.36,0:13:42.85,Default,NTP,0,0,0,,so you should take your baths now!
+Dialogue: 0,0:13:42.86,0:13:45.35,Default,NTP,0,0,0,,{\i1}Was it too strong a stimulation?{\i0}
+Dialogue: 0,0:13:46.03,0:13:49.36,Default,NTP,0,0,0,,Shiemi Moriyama, I'm out now.
+Dialogue: 0,0:14:00.96,0:14:02.79,Default,NTP,0,0,0,,Oh, hi, Izumo.
+Dialogue: 0,0:14:04.25,0:14:05.87,Default,NTP,0,0,0,,Good evening.
+Dialogue: 0,0:14:05.88,0:14:09.63,Default,NTP,0,0,0,,This is milk with sake lees.\NIt has ginger in it, so it will warm you up.
+Dialogue: 0,0:14:11.92,0:14:13.21,Default,NTP,0,0,0,,It's delicious.
+Dialogue: 0,0:14:13.93,0:14:18.84,Default,NTP,0,0,0,,This is the first time\Nthat Shiemi's brought a female friend home.
+Dialogue: 0,0:14:19.19,0:14:21.68,Default,NTP,0,0,0,,She's a strange girl, isn't she?
+Dialogue: 0,0:14:22.39,0:14:25.06,Default,NTP,0,0,0,,Is she handling school\Nand cram school all right?
+Dialogue: 0,0:14:25.06,0:14:25.89,Default,NTP,0,0,0,,Yes.
+Dialogue: 0,0:14:26.28,0:14:29.69,Default,NTP,0,0,0,,She started speaking later than other kids,
+Dialogue: 0,0:14:29.69,0:14:32.57,Default,NTP,0,0,0,,and when she was little,\Nshe got bullied a lot.
+Dialogue: 0,0:14:33.23,0:14:37.19,Default,NTP,0,0,0,,Until Mr. Okumura started\Ncoming around as her tutor,
+Dialogue: 0,0:14:37.19,0:14:39.91,Default,NTP,0,0,0,,she didn't have a single friend.
+Dialogue: 0,0:14:41.24,0:14:45.54,Default,NTP,0,0,0,,Is that why you're worried\Nand against her becoming an exorcist?
+Dialogue: 0,0:14:46.33,0:14:50.92,Default,NTP,0,0,0,,It's true that she's strange, but she has\Nboth talent and the desire to improve,
+Dialogue: 0,0:14:50.93,0:14:54.30,Default,NTP,0,0,0,,and she can go all out\Neven when it's someone else's problem.
+Dialogue: 0,0:14:54.63,0:14:59.30,Default,NTP,0,0,0,,She's cut out to become an exorcist!\NShe's helped me so many times, too!
+Dialogue: 0,0:15:00.44,0:15:02.01,Default,NTP,0,0,0,,Is that right?
+Dialogue: 0,0:15:02.01,0:15:04.68,Default,NTP,0,0,0,,I-I'm sorry! That was insolent of me!
+Dialogue: 0,0:15:04.68,0:15:08.31,Default,NTP,0,0,0,,You're just as nice a girl as Shiemi said.
+Dialogue: 0,0:15:10.45,0:15:12.86,Default,NTP,0,0,0,,I-I think I'll go to bed now!
+Dialogue: 0,0:15:12.87,0:15:14.15,Default,NTP,0,0,0,,Good night!
+Dialogue: 0,0:15:17.79,0:15:21.36,Default,NTP,0,0,0,,I want her to become what she wants, too.
+Dialogue: 0,0:15:21.75,0:15:23.79,Default,NTP,0,0,0,,If she can, that is.
+Dialogue: 0,0:15:27.59,0:15:29.63,Default,NTP,0,0,0,,{\i1}People sure are scary!{\i0}
+Dialogue: 0,0:15:30.08,0:15:32.75,Default,NTP,0,0,0,,{\i1}It feels so cozy, being in the garden!{\i0}
+Dialogue: 0,0:15:32.75,0:15:36.34,Default,NTP,0,0,0,,{\i1}Sure, it's a little lonely,\Nbut it's perfect for me!{\i0}
+Dialogue: 0,0:15:36.34,0:15:37.17,Default,NTP,0,0,0,,{\i1}Hello!{\i0}
+Dialogue: 0,0:15:38.13,0:15:40.30,Default,NTP,0,0,0,,{\i1}I'm going to be your tutor, starting today.{\i0}
+Dialogue: 0,0:15:40.31,0:15:42.09,Default,NTP,0,0,0,,{\i1}Nice to meet you.{\i0}
+Dialogue: 0,0:15:42.10,0:15:44.68,Default,NTP,0,0,0,,{\i1}N-Nice to meet you!{\i0}
+Dialogue: 0,0:15:46.10,0:15:47.14,Default,NTP,0,0,0,,{\i1}Awesome!{\i0}
+Dialogue: 0,0:15:47.78,0:15:49.64,Default,NTP,0,0,0,,{\i1}Even though he's the same age as me,{\i0}
+Dialogue: 0,0:15:49.64,0:15:54.44,Default,NTP,0,0,0,,{\i1}not only is he going to school,\Nbut he can teach, as well!{\i0}
+Dialogue: 0,0:15:54.44,0:16:00.07,Default,NTP,0,0,0,,{\i1}He knows all about plants and magic,\Nand he's fighting demons for everyone's sake!{\i0}
+Dialogue: 0,0:16:00.54,0:16:02.61,Default,NTP,0,0,0,,{\i1}He's so cool!{\i0}
+Dialogue: 0,0:16:02.62,0:16:05.62,Default,NTP,0,0,0,,{\i1}I-I wish I could be like that, too!{\i0}
+Dialogue: 0,0:16:06.71,0:16:08.04,Default,NTP,0,0,0,,{\i1}Just kidding!{\i0}
+Dialogue: 0,0:16:08.04,0:16:11.21,Default,NTP,0,0,0,,{\i1}I-I could never do anything\Nas ambitious as that!{\i0}
+Dialogue: 0,0:16:11.62,0:16:14.67,Default,NTP,0,0,0,,{\i1}Being in the garden\Nis the perfect fit for me!{\i0}
+Dialogue: 0,0:16:15.71,0:16:16.63,Default,NTP,0,0,0,,{\i1}Hey!{\i0}
+Dialogue: 0,0:16:16.92,0:16:19.38,Default,NTP,0,0,0,,{\i1}What is it that you really want to do?{\i0}
+Dialogue: 0,0:16:19.88,0:16:20.88,Default,NTP,0,0,0,,{\i1}This root...{\i0}
+Dialogue: 0,0:16:21.18,0:16:23.09,Default,NTP,0,0,0,,{\i1}I'll chop it off for you!{\i0}
+Dialogue: 0,0:16:24.73,0:16:25.93,Default,NTP,0,0,0,,{\i1}See you!{\i0}
+Dialogue: 0,0:16:27.30,0:16:28.64,Default,NTP,0,0,0,,{\i1}Wait!{\i0}
+Dialogue: 0,0:16:29.23,0:16:30.36,Default,NTP,0,0,0,,{\i1}Wait!{\i0}
+Dialogue: 0,0:16:30.99,0:16:33.57,Default,NTP,0,0,0,,{\i1}I... I want...{\i0}
+Dialogue: 0,0:16:34.65,0:16:36.56,Default,NTP,0,0,0,,{\i1}to be like all of you, too!{\i0}
+Dialogue: 0,0:16:36.95,0:16:38.86,Default,NTP,0,0,0,,{\i1}I'm going to give it my all to catch up!{\i0}
+Dialogue: 0,0:16:38.86,0:16:39.86,Default,NTP,0,0,0,,{\i1}So...{\i0}
+Dialogue: 0,0:16:40.37,0:16:41.57,Default,NTP,0,0,0,,{\i1}So...{\i0}
+Dialogue: 0,0:16:43.08,0:16:44.66,Default,NTP,0,0,0,,wait!
+Dialogue: 0,0:16:51.34,0:16:54.21,TypePlaceholder,Text,0,0,0,,{\fad(400,0)\an8\fnTimes New Roman\fs14\b1\bord1.5\c&HD8EBE9&\3c&H6E67C6&\blur0.2\fax0.12\frx12\fry4\frz16.65\pos(206,23.5)}Kimi-\N{\3c&H5CA8D8&}Monogatari
+Dialogue: 0,0:16:52.30,0:16:54.21,Default,NTP,0,0,0,,{\i1}Thanks, Ms. Kamiki!{\i0}
+Dialogue: 0,0:16:54.50,0:16:58.21,Default,NTP,0,0,0,,{\i1}I think I understand romance now a little!{\i0}
+Dialogue: 0,0:16:59.17,0:17:00.84,Default,NTP,0,0,0,,{\i1}I've got to tell Rin!{\i0}
+Dialogue: 0,0:17:00.85,0:17:03.59,Default,NTP,0,0,0,,You guys! Good morning!
+Dialogue: 0,0:17:03.60,0:17:06.01,Default,NTP,0,0,0,,H-Hey, Shiemi, morning!
+Dialogue: 0,0:17:06.01,0:17:06.93,Default,NTP,0,0,0,,Morning!
+Dialogue: 0,0:17:06.93,0:17:08.14,Default,NTP,0,0,0,,You're pretty chipper!
+Dialogue: 0,0:17:08.14,0:17:09.35,Default,NTP,0,0,0,,Hey, morning!
+Dialogue: 0,0:17:09.35,0:17:12.35,Default,NTP,0,0,0,,- Um, you know what, Rin?\N- Huh?
+Dialogue: 0,0:17:12.36,0:17:15.10,Default,NTP,0,0,0,,A-A-About going out with you!
+Dialogue: 0,0:17:15.11,0:17:15.85,Default,NTP,0,0,0,,Hey!
+Dialogue: 0,0:17:16.40,0:17:18.06,Default,NTP,0,0,0,,Look, not in front of everybody!
+Dialogue: 0,0:17:18.07,0:17:20.61,Default,NTP,0,0,0,,Oh! Th-Th-That's right! Sorry, sorry!
+Dialogue: 0,0:17:21.40,0:17:22.32,Default,NTP,0,0,0,,Huh?
+Dialogue: 0,0:17:22.32,0:17:24.11,Default,NTP,0,0,0,,Huh? Where'd everyone go?
+Dialogue: 0,0:17:24.11,0:17:27.95,Default,NTP,0,0,0,,Hey, what's going on between\Nthose two is beyond fascinating!
+Dialogue: 0,0:17:27.95,0:17:30.37,Default,NTP,0,0,0,,Since when do they have\Nthat kind of relationship?
+Dialogue: 0,0:17:30.37,0:17:32.24,Default,NTP,0,0,0,,Shhh! Be quiet!
+Dialogue: 0,0:17:32.25,0:17:33.54,Default,NTP,0,0,0,,Rin...
+Dialogue: 0,0:17:35.66,0:17:38.04,Default,NTP,0,0,0,,Wh-What is it? Spit it out, will you?
+Dialogue: 0,0:17:38.63,0:17:40.17,Default,NTP,0,0,0,,I'm so sorry!
+Dialogue: 0,0:17:44.02,0:17:45.30,Default,NTP,0,0,0,,You see...
+Dialogue: 0,0:17:45.31,0:17:48.30,Default,NTP,0,0,0,,I'm not in a place yet\Nwhere I can be in love.
+Dialogue: 0,0:17:48.30,0:17:50.55,Default,NTP,0,0,0,,And I'm way slower than everyone else!
+Dialogue: 0,0:17:50.56,0:17:52.93,Default,NTP,0,0,0,,And I'm hopelessly lacking!
+Dialogue: 0,0:17:53.90,0:17:55.18,Default,NTP,0,0,0,,So...
+Dialogue: 0,0:17:56.15,0:17:58.06,Default,NTP,0,0,0,,{\i1}Telling me to wait...{\i0}
+Dialogue: 0,0:17:58.48,0:17:59.94,Default,NTP,0,0,0,,{\i1}That's so cruel!{\i0}
+Dialogue: 0,0:17:59.94,0:18:01.69,Default,NTP,0,0,0,,{\i1}How can we just stay friends?{\i0}
+Dialogue: 0,0:18:04.16,0:18:05.82,Default,NTP,0,0,0,,I can't say it.
+Dialogue: 0,0:18:07.21,0:18:08.37,Default,NTP,0,0,0,,So...
+Dialogue: 0,0:18:08.74,0:18:10.12,Default,NTP,0,0,0,,I'm sorry!
+Dialogue: 0,0:18:13.42,0:18:15.62,Default,NTP,0,0,0,,I'll make a reservation at Pon-chan's, okay?
+Dialogue: 0,0:18:16.30,0:18:19.00,Default,NTP,0,0,0,,Well, well! Who do I see there\Nbut Rin Okumura...
+Dialogue: 0,0:18:19.75,0:18:22.00,Default,NTP,0,0,0,,and my bride?
+Dialogue: 0,0:18:22.26,0:18:23.50,Default,NTP,0,0,0,,Long time no see!
+Dialogue: 0,0:18:25.09,0:18:26.30,Default,NTP,0,0,0,,Out of my way.
+Dialogue: 0,0:18:26.59,0:18:28.05,Default,NTP,0,0,0,,Hey, why are you ignoring me?
+Dialogue: 0,0:18:28.05,0:18:30.22,Default,NTP,0,0,0,,How about looking at me\Nand saying something?
+Dialogue: 0,0:18:31.19,0:18:33.19,Default,NTP,0,0,0,,Aha, so you are ignoring me!
+Dialogue: 0,0:18:33.68,0:18:35.60,Default,NTP,0,0,0,,I hate being ignored!
+Dialogue: 0,0:18:35.98,0:18:38.27,Default,NTP,0,0,0,,What's Amaimon doing here at school?
+Dialogue: 0,0:18:43.83,0:18:45.15,Default,NTP,0,0,0,,Did you just push me?
+Dialogue: 0,0:18:45.73,0:18:48.20,Default,NTP,0,0,0,,I'm not that person anymore!
+Dialogue: 0,0:18:48.20,0:18:51.99,Default,NTP,0,0,0,,S-S-Stay away from my friends!
+Dialogue: 0,0:18:52.37,0:18:54.29,Default,NTP,0,0,0,,M-Moriyama...
+Dialogue: 0,0:18:57.72,0:18:59.29,Default,NTP,0,0,0,,Interesting.
+Dialogue: 0,0:18:59.30,0:19:01.38,Default,NTP,0,0,0,,Out of respect\Nfor your sense of humor,
+Dialogue: 0,0:19:01.39,0:19:05.51,Default,NTP,0,0,0,,if you flee by crawling on all fours\Nclose to the ground, I'll be happy to let this go.
+Dialogue: 0,0:19:05.51,0:19:08.26,Default,NTP,0,0,0,,- M-Ms. Moriyama, run!\N- Let us handle this!
+Dialogue: 0,0:19:08.98,0:19:10.09,Default,NTP,0,0,0,,I'm not...
+Dialogue: 0,0:19:10.72,0:19:12.05,Default,NTP,0,0,0,,going to run.
+Dialogue: 0,0:19:12.61,0:19:13.60,Default,NTP,0,0,0,,Because...
+Dialogue: 0,0:19:14.36,0:19:15.52,Default,NTP,0,0,0,,I'm...
+Dialogue: 0,0:19:15.93,0:19:17.73,Default,NTP,0,0,0,,going to become an exorcist after all!
+Dialogue: 0,0:19:19.19,0:19:19.98,Default,NTP,0,0,0,,Nee!
+Dialogue: 0,0:19:19.99,0:19:21.60,Default,NTP,0,0,0,,In that case, die!
+Dialogue: 0,0:19:25.23,0:19:27.61,Default,NTP,0,0,0,,You haven't changed at all, huh, Umaimon?
+Dialogue: 0,0:19:27.62,0:19:29.82,Default,NTP,0,0,0,,Don't you dare go on a rampage here!
+Dialogue: 0,0:19:30.82,0:19:32.95,Default,NTP,0,0,0,,It's "Amaimon"!
+Dialogue: 0,0:19:39.84,0:19:40.97,Default,NTP,0,0,0,,Damn.
+Dialogue: 0,0:19:40.97,0:19:44.29,Default,NTP,0,0,0,,If I had my way,\NI'd annihilate you right now,
+Dialogue: 0,0:19:44.30,0:19:50.14,Default,NTP,0,0,0,,but my elder brother only granted me my freedom\Nas long as I led a rule-abiding student life.
+Dialogue: 0,0:19:50.48,0:19:52.23,Default,NTP,0,0,0,,You sure dodged a bullet now.
+Dialogue: 0,0:19:54.40,0:19:56.31,Default,NTP,0,0,0,,I nearly had a heart attack!
+Dialogue: 0,0:19:56.31,0:19:58.14,Default,NTP,0,0,0,,What's going on, exactly?
+Dialogue: 0,0:19:58.15,0:20:00.39,Default,NTP,0,0,0,,Shiemi... Thanks.
+Dialogue: 0,0:20:00.82,0:20:02.02,Default,NTP,0,0,0,,Not at all.
+Dialogue: 0,0:20:03.82,0:20:05.65,Default,NTP,0,0,0,,Homeroom's about to start.
+Dialogue: 0,0:20:05.98,0:20:07.65,Default,NTP,0,0,0,,I'll be going on ahead, okay?
+Dialogue: 0,0:20:07.66,0:20:08.65,Default,NTP,0,0,0,,Shiemi!
+Dialogue: 0,0:20:11.07,0:20:13.41,Default,NTP,0,0,0,,You and I are friends\Nlike we've always been!
+Dialogue: 0,0:20:15.16,0:20:17.16,Default,NTP,0,0,0,,Let's try to become exorcists together!
+Dialogue: 0,0:20:20.34,0:20:21.46,Default,NTP,0,0,0,,Okay!
+Dialogue: 0,0:20:21.80,0:20:23.42,Default,NTP,0,0,0,,Let's give it our all!
+Dialogue: 0,0:20:27.29,0:20:29.92,Default,NTP,0,0,0,,Well, this is how it should be.
+Dialogue: 0,0:20:30.72,0:20:33.43,Default,NTP,0,0,0,,{\i1}Not like I want to fight with Yukio.{\i0}
+Dialogue: 0,0:20:33.44,0:20:35.89,Default,NTP,0,0,0,,- You're a real man, Okumura.\N- Yeah!
+Dialogue: 0,0:20:35.89,0:20:38.68,Default,NTP,0,0,0,,- My opinion of you has changed!\N- Come on, he was acting too cool!
+Dialogue: 0,0:20:38.69,0:20:40.73,Default,NTP,0,0,0,,Let's go to Pon-chan's after school, okay?
+Dialogue: 0,0:20:41.69,0:20:47.65,Default,NTP,0,0,0,,Konekomaru! Treat me! My bosom buddy!
+Dialogue: 0,0:20:41.99,0:20:44.61,Default,NTP,0,0,0,,{\an8}It must've been hard!
+Dialogue: 0,0:20:44.61,0:20:47.27,Default,NTP,0,0,0,,{\an8}Sure, sure. It'll be my treat.
+Dialogue: 0,0:20:47.28,0:20:49.48,Default,NTP,0,0,0,,{\an8}It's okay. It's okay.
+Dialogue: 0,0:20:49.48,0:20:53.74,CARTELLI,OS,0,0,0,,{\an7\b1\bord3}SOUTHERN CROSS PHARMACY\NINSURANCE PRESCRIPTION{\b0}
+Dialogue: 0,0:20:50.58,0:20:54.32,Default,NTP,0,0,0,,It was hectic this morning\Nwith Amaimon showing up at school.
+Dialogue: 0,0:20:54.32,0:20:55.87,Default,NTP,0,0,0,,What? For real?
+Dialogue: 0,0:20:55.88,0:20:59.20,Default,NTP,0,0,0,,He was wearing our uniform,\Nso he might be transferring in.
+Dialogue: 0,0:20:59.21,0:21:02.25,Default,NTP,0,0,0,,Lucky him! Student life\Nsure sounds like fun!
+Dialogue: 0,0:21:03.01,0:21:06.92,Default,NTP,0,0,0,,{\an8}But still, for Amaimon to show up\Nat a time like this... Damn that Lord Pheles.
+Dialogue: 0,0:21:06.92,0:21:09.00,Default,NTP,0,0,0,,{\an8}I wonder if it's meaningful somehow.
+Dialogue: 0,0:21:09.42,0:21:11.84,Default,NTP,0,0,0,,Anyway, where are we going?
+Dialogue: 0,0:21:11.85,0:21:14.01,Default,NTP,0,0,0,,An interesting name popped up.
+Dialogue: 0,0:21:14.34,0:21:16.14,Default,NTP,0,0,0,,Interesting name?
+Dialogue: 0,0:21:18.36,0:21:20.26,Default,NTP,0,0,0,,Igor Noihaus?
+Dialogue: 0,0:21:20.64,0:21:22.52,Default,NTP,0,0,0,,Don't tell me we're going to see him now!
+Dialogue: 0,0:21:22.82,0:21:27.35,Default,NTP,0,0,0,,I'd love to see him if it were at all possible,\Nbut unfortunately, he's missing.
+Dialogue: 0,0:21:27.35,0:21:31.07,Default,NTP,0,0,0,,It's not him. It's the names\Nthat I drew a blue box around.
+Dialogue: 0,0:21:31.08,0:21:32.03,Default,NTP,0,0,0,,Huh?
+Dialogue: 0,0:21:32.06,0:21:36.26,CARTELLI,SIGN,0,0,0,,{\bord4\blur4\fs25\t(\fs29)\fax.1\fay.01\fnTimes New Roman\c&H4C5A5F&\frz10.53\3c&HCADDE2&\move(165.032,53.998,176.4,54.419,0,4171)\b0}Naoya Kyodo
+Dialogue: 0,0:21:32.06,0:21:36.26,CARTELLI,SIGN,0,0,0,,{\fsp-1.4\bord4\blur4\fs25\t(\fs28)\fax.1\fay-.02\fnTimes New Roman\c&H4C5A5F&\frz10.53\3c&HCADDE2&\move(224.91,214.871,240.822,236.253,0,4171)}Seishiro Nagatomo
+Dialogue: 0,0:21:32.33,0:21:35.15,Default,NTP,0,0,0,,Those three are all living in the same place.
+Dialogue: 0,0:21:35.15,0:21:38.03,Default,NTP,0,0,0,,Not to mention, the place\Nthey're living in has some significance.
+Dialogue: 0,0:21:36.26,0:21:37.51,CARTELLI,SIGN,0,0,0,,{\fs20\fax.12\fnTimes New Roman\c&H4C5A5F&\3c&HCADDE2&\b1\pos(277.969,214.089)\frz19.42}Naoya\N\h\hKyodo
+Dialogue: 0,0:21:37.51,0:21:40.51,CARTELLI,SIGN,0,0,0,,{\fs32\fax.03\fnTimes New Roman\c&H4C5A5F&\3c&HCADDE2&\b1\frz8.502\move(429.969,214.816,352.151,215.543,4,2965)}Tadashi\N \hMisumi
+Dialogue: 0,0:21:38.03,0:21:39.83,Default,NTP,0,0,0,,Could be intriguing, right?
+Dialogue: 1,0:21:40.49,0:21:44.50,TypePlaceholder,Text,0,0,0,,{\bord0\frx16\fry0\fax0\c&H494EB7&\3c&HF0F1EA&\fnTimes New Roman\fs22\b1\shad0.1\move(304.5,158,304.5,-50,27,3989)\frz1.59\4c&H14142C&}Southern Juji Street
+Dialogue: 0,0:21:40.49,0:21:44.50,TypePlaceholder,Text,0,0,0,,{\p1\frx16\fry0\fax0\frz1.59\blur1\bord2\c&HEFF0ED&\3c&H2F322F&\fscx226\fscy48\move(303,146.5,303,-61.5,27,3989)}m 0 0 s 100 0 100 100 0 100 c
+Dialogue: 0,0:21:42.24,0:21:43.75,Default,NTP,0,0,0,,{\i1}For the last three days,...{\i0}
+Dialogue: 0,0:21:44.29,0:21:46.75,Default,NTP,0,0,0,,{\i1}I've accompanied this man\Non his investigations...{\i0}
+Dialogue: 0,0:21:47.76,0:21:50.25,Default,NTP,0,0,0,,{\i1}but his extreme methods\Nare rough to say the least.{\i0}
+Dialogue: 0,0:21:51.09,0:21:54.26,Default,NTP,0,0,0,,{\i1}I'd rather not interfere\Nwith what my master says.{\i0}
+Dialogue: 0,0:21:54.56,0:21:55.76,Default,NTP,0,0,0,,Hey, this is it!
+Dialogue: 0,0:21:56.72,0:21:59.30,Default,NTP,0,0,0,,{\an8}The Southern Cross Boys' Monastery.
+Dialogue: 0,0:22:00.36,0:22:03.02,Default,NTP,0,0,0,,This is where the Okumura Brothers grew up.
+Dialogue: 0,0:23:35.00,0:23:40.00,CARTELLI,SIGN,0,0,0,,{\fs16\fsp-1.3\bord0.1\shad1\fnTimes New Roman\3c&H000000&\4c&H000000&\c&HFFFFFF&\1a&H17&\b0\pos(320,150.616)}Next Time
+Dialogue: 0,0:23:35.00,0:23:40.00,CARTELLI,SIGN,0,0,0,,{\an2\fs21\fsp-1\fscx80\bord0.1\shad1\fnTimes New Roman\3c&H000000&\4c&H000000&\c&HFFFFFF&\1a&H17&\b0\pos(320,230.083)}"Variant Leaves"
+

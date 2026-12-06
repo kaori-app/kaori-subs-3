@@ -1,0 +1,408 @@
+[Script Info]
+Title: Crunchyroll
+Original Script: aniplex  [http://www.crunchyroll.com/user/aniplex]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+LayoutResX: 640
+LayoutResY: 360
+YCbCr Matrix: TV.709
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,22,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,20,20,20,0
+Style: TypePlaceholder,Arial Bold,19,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,0,0,8,10,10,20,1
+Style: CARTELLI,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,10,10,10,1
+Style: TypePlaceholder 2,Verdana,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,20,20,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.54,0:00:08.60,CARTELLI,SIGN,0,0,0,,{\blur2\fs16\fsp-1.3\bord0.5\shad1\3c&H0B0B0C&\fad(1001,992)\fnTimes New Roman\4c&H333333&\c&HFFFFFF&\1a&H00&\b0\pos(368.006,318.616)\4a&H5D&}Episode 5
+Dialogue: 0,0:00:02.54,0:00:08.60,CARTELLI,SIGN,0,0,0,,{\blur2\an1\fs20\fscx100\fsp-0.3\fad(1001,992)\fnTimes New Roman\bord0.5\shad1\3c&H000000&\\4c&H45454A&\c&HFFFFFF&\1a&H00&\b0\pos(416.675,311.416)}"As if Begging for Tears"
+Dialogue: 0,0:00:06.66,0:00:09.74,Default,NTP,0,0,0,,{\an8}{\i1}All I've known is that I wanted\Nto become stronger...{\i0}
+Dialogue: 0,0:00:09.75,0:00:12.75,Default,NTP,0,0,0,,{\an8}{\i1}and that I was going to die\Nafter giving birth.{\i0}
+Dialogue: 0,0:00:13.96,0:00:16.25,Default,NTP,0,0,0,,{\i1}I don't know any other way to live.{\i0}
+Dialogue: 0,0:00:17.25,0:00:20.96,Default,NTP,0,0,0,,{\i1}I have no idea how I should live my life now!{\i0}
+Dialogue: 0,0:00:22.47,0:00:23.67,Default,NTP,0,0,0,,{\i1}So...{\i0}
+Dialogue: 0,0:00:24.27,0:00:25.64,Default,NTP,0,0,0,,{\i1}I'm okay with this.{\i0}
+Dialogue: 0,0:00:26.06,0:00:27.09,Default,NTP,0,0,0,,{\i1}Damn!{\i0}
+Dialogue: 0,0:00:27.09,0:00:29.93,Default,NTP,0,0,0,,{\i1}I was going to toss you\Ninto an orphanage.{\i0}
+Dialogue: 0,0:00:29.93,0:00:31.47,Default,NTP,0,0,0,,{\i1}That bastard, Mephisto...{\i0}
+Dialogue: 0,0:00:31.86,0:00:35.19,Default,NTP,0,0,0,,{\i1}"Take care of her until a spot opens up."\NWhat the hell am I supposed to do?{\i0}
+Dialogue: 0,0:00:36.48,0:00:39.52,Default,NTP,0,0,0,,{\i1}So, you and I can be together for always?{\i0}
+Dialogue: 0,0:00:40.27,0:00:41.90,Default,NTP,0,0,0,,{\i1}Only until a spot\Nin the orphanage opens up!{\i0}
+Dialogue: 0,0:00:43.07,0:00:45.15,Default,NTP,0,0,0,,{\i1}I'm going to pass you off as my apprentice.{\i0}
+Dialogue: 0,0:00:45.61,0:00:48.16,Default,NTP,0,0,0,,{\i1}Make sure you stay out of my way!{\i0}
+Dialogue: 0,0:00:48.57,0:00:49.70,Default,NTP,0,0,0,,{\i1}Sure...{\i0}
+Dialogue: 0,0:00:50.04,0:00:53.17,Default,NTP,0,0,0,,{\i1}my dear husband.{\i0}
+Dialogue: 0,0:00:53.62,0:00:54.29,Default,NTP,0,0,0,,{\i1}Oh!{\i0}
+Dialogue: 0,0:01:13.56,0:01:15.73,Default,NTP,0,0,0,,{\i1}I may be free now...{\i0}
+Dialogue: 0,0:01:16.44,0:01:18.81,Default,NTP,0,0,0,,{\i1}but how am I supposed to live?{\i0}
+Dialogue: 0,0:01:18.81,0:01:20.15,Default,NTP,0,0,0,,{\i1}Shiro!{\i0}
+Dialogue: 0,0:01:23.61,0:01:24.53,Default,NTP,0,0,0,,{\i1}Shura...{\i0}
+Dialogue: 0,0:01:24.87,0:01:26.49,Default,NTP,0,0,0,,{\i1}Father is calling for you.{\i0}
+Dialogue: 0,0:01:27.04,0:01:27.87,Default,NTP,0,0,0,,{\i1}Huh?{\i0}
+Dialogue: 0,0:01:28.46,0:01:29.49,Default,NTP,0,0,0,,{\i1}What?{\i0}
+Dialogue: 0,0:01:29.49,0:01:31.37,Default,NTP,0,0,0,,{\i1}But I'm busy right now.{\i0}
+Dialogue: 0,0:01:31.87,0:01:35.00,Default,NTP,0,0,0,,{\i1}I think it would be better\Nfor you if you went.{\i0}
+Dialogue: 0,0:01:35.01,0:01:36.13,Default,NTP,0,0,0,,{\i1}Excuse me.{\i0}
+Dialogue: 0,0:01:37.63,0:01:40.38,Default,NTP,0,0,0,,{\i1}Not an ounce of charm, huh, little twerp?{\i0}
+Dialogue: 0,0:01:40.89,0:01:42.38,Default,NTP,0,0,0,,{\i1}Look...{\i0}
+Dialogue: 0,0:01:43.01,0:01:46.38,Default,NTP,0,0,0,,{\i1}I hear that you've been going out\Nwith one brawny guy after another.{\i0}
+Dialogue: 0,0:01:47.06,0:01:49.34,Default,NTP,0,0,0,,{\i1}At least try to look out for yourself.{\i0}
+Dialogue: 0,0:01:49.34,0:01:50.76,Default,NTP,0,0,0,,{\i1}The rumors are flying.{\i0}
+Dialogue: 0,0:01:50.76,0:01:54.27,Default,NTP,0,0,0,,{\i1}Huh? Well, that's because\Nyou won't go out with me, Shiro!{\i0}
+Dialogue: 0,0:01:54.68,0:01:57.81,Default,NTP,0,0,0,,{\i1}Jeez, not that topic again!\NWhat a pain!{\i0}
+Dialogue: 0,0:01:58.65,0:02:00.86,Default,NTP,0,0,0,,{\i1}Oh, listen to you.{\i0}
+Dialogue: 0,0:02:00.86,0:02:04.36,Default,NTP,0,0,0,,{\i1}Come on now, I'll let you touch them!{\i0}
+Dialogue: 0,0:02:04.36,0:02:05.82,Default,NTP,0,0,0,,{\i1}Hey, cut it out.{\i0}
+Dialogue: 0,0:02:06.29,0:02:11.74,Default,NTP,0,0,0,,{\i1}That woman's not around anymore,\Nso can't you humor me a little?{\i0}
+Dialogue: 0,0:02:13.09,0:02:16.00,Default,NTP,0,0,0,,{\i1}Shura, live your life right.{\i0}
+Dialogue: 0,0:02:16.76,0:02:20.75,Default,NTP,0,0,0,,{\i1}I mean, you're going to live\Nfor at least another ten years.{\i0}
+Dialogue: 0,0:02:20.75,0:02:23.34,Default,NTP,0,0,0,,{\i1}Become an exorcist so you can earn a living.{\i0}
+Dialogue: 0,0:02:23.34,0:02:24.46,Default,NTP,0,0,0,,{\i1}You're at the age...{\i0}
+Dialogue: 0,0:02:24.47,0:02:27.51,Default,NTP,0,0,0,,{\i1}when you're finally about to be kicked\Nout of the cram school and dorm, right?{\i0}
+Dialogue: 0,0:02:28.89,0:02:30.35,Default,NTP,0,0,0,,{\i1}What's up with that?{\i0}
+Dialogue: 0,0:02:30.35,0:02:33.81,Default,NTP,0,0,0,,{\i1}I don't need to hear a lecture from you,\Nacting like my mentor, got that?{\i0}
+Dialogue: 0,0:02:35.47,0:02:37.39,Default,NTP,0,0,0,,{\i1}You've changed, Shiro.{\i0}
+Dialogue: 0,0:02:37.78,0:02:40.81,Default,NTP,0,0,0,,{\i1}Since you started raising\Nthat woman's kids, I guess.{\i0}
+Dialogue: 0,0:02:40.81,0:02:42.35,Default,NTP,0,0,0,,{\i1}That's not why!{\i0}
+Dialogue: 0,0:02:42.35,0:02:44.02,Default,NTP,0,0,0,,{\i1}It's because I got old and feeble!{\i0}
+Dialogue: 0,0:02:45.74,0:02:49.95,Default,NTP,0,0,0,,{\i1}When you're an old fart,\Nyou start lecturing youngsters!{\i0}
+Dialogue: 0,0:02:52.32,0:02:54.16,Default,NTP,0,0,0,,{\i1}But you abandoned me!{\i0}
+Dialogue: 0,0:02:54.49,0:02:58.16,Default,NTP,0,0,0,,{\i1}Stop it! I don't want to see you\Nold, feeble and all weak!{\i0}
+Dialogue: 0,0:02:58.17,0:03:00.17,Default,NTP,0,0,0,,{\i1}"Live your life right"?\NDon't make me laugh!{\i0}
+Dialogue: 0,0:03:00.58,0:03:03.79,Default,NTP,0,0,0,,{\i1}I'm going to die anyway,\Nso what's the point in living my life right?{\i0}
+Dialogue: 0,0:03:03.80,0:03:06.14,Default,NTP,0,0,0,,{\i1}That's why I'm doing\Nwhatever I damn please!{\i0}
+Dialogue: 0,0:03:08.52,0:03:12.09,Default,NTP,0,0,0,,{\i1}In the first place,\NI don't even know why I'm alive.{\i0}
+Dialogue: 0,0:03:13.31,0:03:15.39,Default,NTP,0,0,0,,{\i1}Don't say complex things like that.{\i0}
+Dialogue: 0,0:03:17.47,0:03:19.64,Default,NTP,0,0,0,,{\i1}Don't make it complex.{\i0}
+Dialogue: 0,0:03:21.78,0:03:26.78,Default,NTP,0,0,0,,{\i1}Eat, sleep, work,\Nmake friends, start a family...{\i0}
+Dialogue: 0,0:03:27.23,0:03:29.78,Default,NTP,0,0,0,,{\i1}raise kids, get old...{\i0}
+Dialogue: 0,0:03:30.28,0:03:32.20,Default,NTP,0,0,0,,{\i1}Fear death.{\i0}
+Dialogue: 0,0:03:32.54,0:03:35.79,Default,NTP,0,0,0,,{\i1}That's how... you should just live\Nuntil the day you die.{\i0}
+Dialogue: 0,0:03:39.59,0:03:41.79,Default,NTP,0,0,0,,{\i1}Live, Shura.{\i0}
+Dialogue: 0,0:03:45.18,0:03:47.84,Default,NTP,0,0,0,,{\i1}All you have to do is just live.{\i0}
+Dialogue: 0,0:03:51.14,0:03:52.42,Default,NTP,0,0,0,,{\i1}Is it all right...{\i0}
+Dialogue: 0,0:03:53.19,0:03:56.22,Default,NTP,0,0,0,,{\i1}for me to just live, too?{\i0}
+Dialogue: 0,0:04:00.98,0:04:03.19,Default,NTP,0,0,0,,Th-These flames!
+Dialogue: 0,0:04:03.53,0:04:04.14,Default,NTP,0,0,0,,{\i1}Rin!{\i0}
+Dialogue: 0,0:05:13.59,0:05:15.26,TypePlaceholder,Logo,0,0,0,,{\fad(1200,0)\fnGeorgia\b1\c&HF9FFEA&\3c&HFCDBAB&\fs26\bord0.8\blur1.8\frz18.17\pos(455.5,52)}Blue Exorcist
+Dialogue: 0,0:05:15.26,0:05:19.56,TypePlaceholder,Logo,0,0,0,,{\fnGeorgia\b1\c&HF9FFEA&\3c&HFCDBAB&\fs26\bord0.8\blur1.8\frz18.17\pos(455.5,52)\t(0,320,\c&H4C4D4C&\3c&HFFFFFF&)}Blue Exorcist
+Dialogue: 0,0:05:15.39,0:05:19.56,TypePlaceholder,Logo,0,0,0,,{\fad(1000,0)\fnGeorgia\c&HA5886F&\b1\3c&HFFFFFF&\fs17\pos(355,302)}Beyond the Snow Saga
+Dialogue: 0,0:05:40.92,0:05:43.66,Default,NTP,0,0,0,,The Exorcist Brothers, Rin and Yukio...
+Dialogue: 0,0:05:43.67,0:05:45.00,Default,NTP,0,0,0,,have arrived!
+Dialogue: 0,0:05:45.38,0:05:48.17,Default,NTP,0,0,0,,To be honest, I don't know\Nif I can take on this giant thing,
+Dialogue: 0,0:05:48.17,0:05:50.75,Default,NTP,0,0,0,,but I'm going to push myself\Nto the limit and try!
+Dialogue: 0,0:05:50.76,0:05:53.50,Default,NTP,0,0,0,,So, Shura, come back\Nunder your own power!
+Dialogue: 0,0:05:53.50,0:05:55.17,Default,NTP,0,0,0,,{\i1}Satan Bomb!{\i0}
+Dialogue: 0,0:05:58.84,0:06:00.05,Default,NTP,0,0,0,,Curses!
+Dialogue: 0,0:06:00.05,0:06:01.76,Default,NTP,0,0,0,,You little brats!
+Dialogue: 0,0:06:05.39,0:06:08.64,Default,NTP,0,0,0,,{\i1}Campfire!{\i0}
+Dialogue: 0,0:06:14.12,0:06:15.83,Default,NTP,0,0,0,,{\i1}So warm.{\i0}
+Dialogue: 0,0:06:16.28,0:06:19.07,Default,NTP,0,0,0,,{\i1}His control of the burn is perfect.{\i0}
+Dialogue: 0,0:06:20.25,0:06:22.12,Default,NTP,0,0,0,,{\i1}You've come a long way...{\i0}
+Dialogue: 0,0:06:22.13,0:06:23.33,Default,NTP,0,0,0,,{\i1}Rin.{\i0}
+Dialogue: 0,0:06:23.74,0:06:26.12,Default,NTP,0,0,0,,As usual, what a horrendous name\Nfor an attack!
+Dialogue: 0,0:06:26.12,0:06:28.21,Default,NTP,0,0,0,,Shura was the one who thought of it.
+Dialogue: 0,0:06:28.59,0:06:29.92,Default,NTP,0,0,0,,Shura!
+Dialogue: 0,0:06:30.75,0:06:32.96,Default,NTP,0,0,0,,{\i1}Next, do the one\Nthat makes things explode.{\i0}
+Dialogue: 0,0:06:34.92,0:06:35.84,Default,NTP,0,0,0,,{\i1}Hmm...{\i0}
+Dialogue: 0,0:06:36.21,0:06:37.88,Default,NTP,0,0,0,,{\i1}"Satan Bomb," I guess.{\i0}
+Dialogue: 0,0:06:38.47,0:06:39.72,Default,NTP,0,0,0,,{\i1}Totally lame!{\i0}
+Dialogue: 0,0:06:39.72,0:06:42.43,Default,NTP,0,0,0,,{\i1}Next! The one where you stab\Nyour sword and burn 'em up.{\i0}
+Dialogue: 0,0:06:42.44,0:06:44.97,Default,NTP,0,0,0,,{\i1}Come on, give me a break!{\i0}
+Dialogue: 0,0:06:44.97,0:06:47.39,Default,NTP,0,0,0,,{\i1}Hey, I got a rare flash of intuition.{\i0}
+Dialogue: 0,0:06:47.39,0:06:49.89,Default,NTP,0,0,0,,{\i1}"Satan... Campfire."{\i0}
+Dialogue: 0,0:06:49.90,0:06:50.85,Default,NTP,0,0,0,,{\i1}Enough already!{\i0}
+Dialogue: 0,0:06:50.86,0:06:54.28,Default,NTP,0,0,0,,{\i1}It's embarrassing enough to have to come up\Nwith attacks, but you're giving them random names!{\i0}
+Dialogue: 0,0:06:54.28,0:06:57.48,Default,NTP,0,0,0,,{\i1}At least give me some names\Nthat use kanji characters and sound cool!{\i0}
+Dialogue: 0,0:06:57.48,0:07:00.07,Default,NTP,0,0,0,,{\i1}Huh? But you can't read kanji, remember?{\i0}
+Dialogue: 0,0:07:00.07,0:07:01.28,Default,NTP,0,0,0,,{\i1}I sure as hell can!{\i0}
+Dialogue: 0,0:07:01.28,0:07:03.91,Default,NTP,0,0,0,,{\i1}Oh, but please make sure\Nthey're not complicated.{\i0}
+Dialogue: 0,0:07:04.20,0:07:05.70,Default,NTP,0,0,0,,{\i1}You know what?{\i0}
+Dialogue: 0,0:07:05.70,0:07:08.66,Default,NTP,0,0,0,,{\i1}There's actually a point\Nto thinking up attack names.{\i0}
+Dialogue: 0,0:07:08.66,0:07:12.67,Default,NTP,0,0,0,,{\i1}To name each and every move\Nyou found effective in all your battles until now...{\i0}
+Dialogue: 0,0:07:12.68,0:07:14.67,Default,NTP,0,0,0,,{\i1}and to call for them\Nby their proper names.{\i0}
+Dialogue: 0,0:07:14.67,0:07:16.63,Default,NTP,0,0,0,,{\i1}That's what an attack name is.{\i0}
+Dialogue: 0,0:07:16.63,0:07:21.01,Default,NTP,0,0,0,,{\i1}If you can link the moves and the names\Nin your head and manage them...{\i0}
+Dialogue: 0,0:07:21.52,0:07:24.30,Default,NTP,0,0,0,,{\i1}you'll find yourself at the mercy\Nof your flames a lot less.{\i0}
+Dialogue: 0,0:07:24.31,0:07:25.01,Default,NTP,0,0,0,,{\i1}Oh...{\i0}
+Dialogue: 0,0:07:25.02,0:07:29.27,TypePlaceholder,Text,0,0,0,,{\frz7.5\fnComic Sans MS\fs30\b0\c&H94968F&\move(295.5,16,242,16,17,4230)}Satan
+Dialogue: 0,0:07:25.02,0:07:29.27,TypePlaceholder,Text,0,0,0,,{\fnComic Sans MS\fs30\b0\c&H696963&\frz10.02\move(424,78.5,370.5,78.5,17,4230)}Campfire
+Dialogue: 0,0:07:25.02,0:07:29.27,TypePlaceholder,Text,0,0,0,,{\move(420,200,366.5,200,17,4230)\frz11.41\fnComic Sans MS\fs30\b0\c&H4C493E&}Satan
+Dialogue: 0,0:07:25.02,0:07:29.27,TypePlaceholder,Text,0,0,0,,{\fnComic Sans MS\fs30\b0\c&H3F3E33&\move(471.5,278,418,278,17,4230)\frz13.82}Bomb
+Dialogue: 0,0:07:25.30,0:07:26.72,Default,NTP,0,0,0,,{\an8}{\i1}Attack names are...{\i0}
+Dialogue: 0,0:07:26.72,0:07:29.27,Default,NTP,0,0,0,,{\an8}{\i1}the same as the Death Verses that Arias chant.{\i0}
+Dialogue: 0,0:07:29.90,0:07:34.69,Default,NTP,0,0,0,,{\i1}By chanting a Death Verse, an Aria can focus\Non how he's going to kill a demon.{\i0}
+Dialogue: 0,0:07:34.69,0:07:37.90,Default,NTP,0,0,0,,{\i1}And ideally, those names\Nshould be simple and easy to remember.{\i0}
+Dialogue: 0,0:07:38.23,0:07:40.53,Default,NTP,0,0,0,,{\i1}Especially for guys like you.{\i0}
+Dialogue: 0,0:07:41.49,0:07:43.86,Default,NTP,0,0,0,,{\i1}Sorry for saying you were being random.{\i0}
+Dialogue: 0,0:07:43.86,0:07:46.03,Default,NTP,0,0,0,,{\i1}You were giving it a lot of thought, huh?{\i0}
+Dialogue: 0,0:07:46.03,0:07:48.66,Default,NTP,0,0,0,,{\i1}Huh? The attack names are random.{\i0}
+Dialogue: 0,0:07:48.66,0:07:49.91,Default,NTP,0,0,0,,{\i1}I knew it!{\i0}
+Dialogue: 0,0:07:51.00,0:07:52.62,Default,NTP,0,0,0,,{\i1}Never mind that, okay?{\i0}
+Dialogue: 0,0:07:52.63,0:07:55.67,Default,NTP,0,0,0,,{\i1}I'm going to drill you\Nuntil your body learns those attacks.{\i0}
+Dialogue: 0,0:07:57.10,0:07:58.42,Default,NTP,0,0,0,,{\i1}Shura...{\i0}
+Dialogue: 0,0:07:59.43,0:08:00.42,Default,NTP,0,0,0,,{\i1}Shura!{\i0}
+Dialogue: 0,0:08:00.80,0:08:02.17,Default,NTP,0,0,0,,{\i1}Come back!{\i0}
+Dialogue: 0,0:08:08.51,0:08:09.68,Default,NTP,0,0,0,,Tatsuko?
+Dialogue: 0,0:08:10.52,0:08:12.06,Default,NTP,0,0,0,,Where are you going?
+Dialogue: 0,0:08:12.06,0:08:13.69,Default,NTP,0,0,0,,Tatsuko!
+Dialogue: 0,0:08:14.57,0:08:15.86,Default,NTP,0,0,0,,{\i1}Hachiro...{\i0}
+Dialogue: 0,0:08:16.44,0:08:18.69,Default,NTP,0,0,0,,{\i1}I'm sorry. I...{\i0}
+Dialogue: 0,0:08:19.48,0:08:20.82,Default,NTP,0,0,0,,{\i1}The truth is...{\i0}
+Dialogue: 0,0:08:21.24,0:08:22.95,Default,NTP,0,0,0,,Tatsuko!
+Dialogue: 0,0:08:22.95,0:08:25.07,Default,NTP,0,0,0,,Are you betraying us?
+Dialogue: 0,0:08:25.07,0:08:27.32,Default,NTP,0,0,0,,Tatsuko!
+Dialogue: 0,0:08:27.33,0:08:29.83,Default,NTP,0,0,0,,We'll never forgive you!
+Dialogue: 0,0:08:29.83,0:08:31.41,Default,NTP,0,0,0,,This hair of yours...
+Dialogue: 0,0:08:31.42,0:08:32.66,Default,NTP,0,0,0,,and your torso...
+Dialogue: 0,0:08:33.26,0:08:37.01,Default,NTP,0,0,0,,and your arms, your legs, your teeth,\Nyour eyeballs and your nails...
+Dialogue: 0,0:08:37.01,0:08:38.67,Default,NTP,0,0,0,,Every part of you...
+Dialogue: 0,0:08:38.67,0:08:41.13,Default,NTP,0,0,0,,belongs to us!
+Dialogue: 0,0:09:00.02,0:09:02.28,Default,NTP,0,0,0,,{\an8}Hachirotaro's regenerative power...
+Dialogue: 0,0:09:02.29,0:09:04.33,Default,NTP,0,0,0,,{\an8}is about to overpower your flames?
+Dialogue: 0,0:09:06.12,0:09:07.00,Default,NTP,0,0,0,,Rin!
+Dialogue: 0,0:09:07.36,0:09:11.58,Default,NTP,0,0,0,,I-It's no good! Just as I thought,\Nit's not enough firepower!
+Dialogue: 0,0:09:13.29,0:09:14.21,Default,NTP,0,0,0,,Shura!
+Dialogue: 0,0:09:15.59,0:09:16.72,Default,NTP,0,0,0,,There she is!
+Dialogue: 0,0:09:16.72,0:09:20.42,Default,NTP,0,0,0,,Oh no, Ms. Kirigakure!\NLook what's become of her!
+Dialogue: 0,0:09:20.42,0:09:22.13,Default,NTP,0,0,0,,Shima! Now that it's come to this,
+Dialogue: 0,0:09:22.13,0:09:25.84,Default,NTP,0,0,0,,we're going to rescue Shura before Rin's power\Nis depleted, and get away from here!
+Dialogue: 0,0:09:26.19,0:09:26.93,Default,NTP,0,0,0,,Huh?
+Dialogue: 0,0:09:26.93,0:09:31.51,Default,NTP,0,0,0,,I'd like you to summon Yamantaka and sever\Nthat tongue that's got Shura in its clutches!
+Dialogue: 0,0:09:31.52,0:09:34.77,Default,NTP,0,0,0,,What? That's going to be so much work for me!\NWhat about you, Mr. Okumura?
+Dialogue: 0,0:09:35.32,0:09:37.73,Default,NTP,0,0,0,,I'm going to catch Shura when she falls.
+Dialogue: 0,0:09:37.74,0:09:39.40,Default,NTP,0,0,0,,What's up with that? No fair!
+Dialogue: 0,0:09:39.40,0:09:41.44,Default,NTP,0,0,0,,I'd rather do that myself!
+Dialogue: 0,0:09:41.44,0:09:44.44,Default,NTP,0,0,0,,Unlike you and Rin,\NI don't have your physical abilities.
+Dialogue: 0,0:09:44.44,0:09:46.57,Default,NTP,0,0,0,,And I don't have a pact with a demon.
+Dialogue: 0,0:09:46.58,0:09:47.61,Default,NTP,0,0,0,,But to make up for that...
+Dialogue: 0,0:09:47.95,0:09:48.95,Default,NTP,0,0,0,,I'll cover you!
+Dialogue: 0,0:09:49.25,0:09:50.16,Default,NTP,0,0,0,,Rin!
+Dialogue: 0,0:09:50.17,0:09:51.70,Default,NTP,0,0,0,,Hang on just a little longer!
+Dialogue: 0,0:09:52.03,0:09:53.12,Default,NTP,0,0,0,,Right.
+Dialogue: 0,0:09:53.13,0:09:54.33,Default,NTP,0,0,0,,Watch your backs!
+Dialogue: 0,0:09:54.70,0:09:58.08,Default,NTP,0,0,0,,Mr. Okumura, don't you think\Nyou're being more aggressive than usual?
+Dialogue: 0,0:09:58.62,0:10:02.59,Default,NTP,0,0,0,,I thought you were against reckless adventures!
+Dialogue: 0,0:10:04.14,0:10:04.84,Default,NTP,0,0,0,,{\i1}I...{\i0}
+Dialogue: 0,0:10:05.17,0:10:06.72,Default,NTP,0,0,0,,{\i1}don't like that person!{\i0}
+Dialogue: 0,0:10:08.23,0:10:11.89,Default,NTP,0,0,0,,{\i1}She has talent, but she's so flaky\Nand never takes things seriously!{\i0}
+Dialogue: 0,0:10:12.22,0:10:14.81,Default,NTP,0,0,0,,{\i1}Hey, don't be so narrow-minded about her.{\i0}
+Dialogue: 0,0:10:14.82,0:10:18.62,TypePlaceholder,Text,0,0,0,,{\fnGeorgia\fs14\b1\pos(91,62.5)\c&H202A17&\blur0.5}in it's all Glory
+Dialogue: 0,0:10:15.28,0:10:19.81,Default,NTP,0,0,0,,{\i1}She may seem flaky, but she could actually\Nbe thinking about all sorts of things, you know.{\i0}
+Dialogue: 0,0:10:23.40,0:10:25.32,Default,NTP,0,0,0,,{\an8}{\i1}No way am I going to let you die!{\i0}
+Dialogue: 0,0:10:26.00,0:10:29.21,Default,NTP,0,0,0,,What are those guys doing? Morons!
+Dialogue: 0,0:10:29.21,0:10:30.57,Default,NTP,0,0,0,,Stay away!
+Dialogue: 0,0:10:31.41,0:10:33.20,Default,NTP,0,0,0,,You care about them?
+Dialogue: 0,0:10:35.46,0:10:36.75,Default,NTP,0,0,0,,Hachiro...
+Dialogue: 0,0:10:36.75,0:10:37.96,Default,NTP,0,0,0,,D-Don't do it!
+Dialogue: 0,0:10:39.97,0:10:41.34,Default,NTP,0,0,0,,Shima! Behind you!
+Dialogue: 0,0:10:41.68,0:10:42.51,Default,NTP,0,0,0,,Shima!
+Dialogue: 0,0:10:44.21,0:10:45.88,Default,NTP,0,0,0,,Yukio! Shima!
+Dialogue: 0,0:10:46.18,0:10:48.55,Default,NTP,0,0,0,,Hachiro! Don't lay a hand on those kids!
+Dialogue: 0,0:10:49.06,0:10:51.30,Default,NTP,0,0,0,,I owe this one some payback!
+Dialogue: 0,0:10:51.30,0:10:54.18,Default,NTP,0,0,0,,I'm going to kill him before your eyes!
+Dialogue: 0,0:11:10.41,0:11:12.03,Default,NTP,0,0,0,,Wha...
+Dialogue: 0,0:11:16.00,0:11:17.12,Default,NTP,0,0,0,,Yukio!
+Dialogue: 0,0:11:23.04,0:11:24.25,Default,NTP,0,0,0,,Hachiro...
+Dialogue: 0,0:11:25.26,0:11:26.68,Default,NTP,0,0,0,,I've made up my mind.
+Dialogue: 0,0:11:26.68,0:11:28.72,Default,NTP,0,0,0,,I don't need you anymore!
+Dialogue: 0,0:11:30.67,0:11:32.38,Default,NTP,0,0,0,,I'm going to live!
+Dialogue: 0,0:11:32.72,0:11:34.97,Default,NTP,0,0,0,,Living my life as if I were already dead!
+Dialogue: 0,0:11:35.27,0:11:36.69,Default,NTP,0,0,0,,Today's the last day for that!
+Dialogue: 0,0:11:38.19,0:11:39.43,Default,NTP,0,0,0,,That's right.
+Dialogue: 0,0:11:41.31,0:11:42.65,Default,NTP,0,0,0,,It's over...
+Dialogue: 0,0:11:43.32,0:11:44.94,Default,NTP,0,0,0,,Hachiro!
+Dialogue: 0,0:11:45.44,0:11:48.44,Default,NTP,0,0,0,,N-N-No!
+Dialogue: 0,0:11:48.44,0:11:50.49,Default,NTP,0,0,0,,T-Tatsuko!
+Dialogue: 0,0:11:50.49,0:11:54.03,Default,NTP,0,0,0,,Tatsuko!
+Dialogue: 0,0:11:54.62,0:11:56.33,Default,NTP,0,0,0,,In the first place...
+Dialogue: 0,0:11:56.34,0:11:58.41,Default,NTP,0,0,0,,she's not Tatsuko!
+Dialogue: 0,0:11:58.83,0:11:59.79,Default,NTP,0,0,0,,What?
+Dialogue: 0,0:11:59.80,0:12:01.66,Default,NTP,0,0,0,,{\an8}She's Shura...
+Dialogue: 0,0:12:01.67,0:12:03.13,Default,NTP,0,0,0,,{\an8}Kirigakure!
+Dialogue: 0,0:12:12.17,0:12:13.88,Default,NTP,0,0,0,,As if anyone could...
+Dialogue: 0,0:12:13.88,0:12:16.43,Default,NTP,0,0,0,,ever understand...
+Dialogue: 0,0:12:16.44,0:12:18.97,Default,NTP,0,0,0,,this suffering!
+Dialogue: 0,0:12:19.65,0:12:23.23,Default,NTP,0,0,0,,How those in the eternal world\Nyearn for the mortal world!
+Dialogue: 0,0:12:23.74,0:12:25.56,Default,NTP,0,0,0,,Though we yearn for it...
+Dialogue: 0,0:12:25.91,0:12:28.32,Default,NTP,0,0,0,,we can never have it!
+Dialogue: 0,0:12:28.32,0:12:31.53,Default,NTP,0,0,0,,This suffering!
+Dialogue: 0,0:12:33.78,0:12:36.87,Default,NTP,0,0,0,,No, one day you'll understand.
+Dialogue: 0,0:12:42.66,0:12:44.46,Default,NTP,0,0,0,,Even the one...
+Dialogue: 0,0:12:45.33,0:12:48.09,Default,NTP,0,0,0,,who exists between the eternal world...
+Dialogue: 0,0:12:48.64,0:12:50.59,Default,NTP,0,0,0,,and the mortal world!
+Dialogue: 0,0:12:52.81,0:12:55.34,Default,NTP,0,0,0,,It's inevitable!
+Dialogue: 0,0:13:02.86,0:13:04.06,Default,NTP,0,0,0,,{\an8}Rin!
+Dialogue: 0,0:13:06.66,0:13:07.86,Default,NTP,0,0,0,,What happened...
+Dialogue: 0,0:13:07.87,0:13:09.27,Default,NTP,0,0,0,,to the snake?
+Dialogue: 0,0:13:10.24,0:13:10.86,Default,NTP,0,0,0,,Huh?
+Dialogue: 0,0:13:15.78,0:13:17.49,Default,NTP,0,0,0,,Hachiro...
+Dialogue: 0,0:13:29.76,0:13:31.55,Default,NTP,0,0,0,,{\an8}He fled?
+Dialogue: 0,0:13:32.00,0:13:34.92,Default,NTP,0,0,0,,{\an8}After having repeated the cycle\Nof physical destruction and regeneration,
+Dialogue: 0,0:13:34.92,0:13:37.43,Default,NTP,0,0,0,,{\an8}his mind might've also regressed.
+Dialogue: 0,0:13:37.44,0:13:38.68,Default,NTP,0,0,0,,{\an8}I see.
+Dialogue: 0,0:13:40.05,0:13:41.35,Default,NTP,0,0,0,,Hey...
+Dialogue: 0,0:13:41.36,0:13:43.81,Default,NTP,0,0,0,,Would you mind letting him get away?
+Dialogue: 0,0:13:43.81,0:13:44.68,Default,NTP,0,0,0,,What?
+Dialogue: 0,0:13:45.35,0:13:49.73,Default,NTP,0,0,0,,It's going to take a long time for him\Nto regain his previous form...
+Dialogue: 0,0:13:50.31,0:13:53.19,Default,NTP,0,0,0,,and they're going to start\Nsurveilling him right away.
+Dialogue: 0,0:13:53.65,0:13:55.69,Default,NTP,0,0,0,,It can be just for a little while.
+Dialogue: 0,0:13:57.62,0:13:58.79,Default,NTP,0,0,0,,{\i1}Hachiro...{\i0}
+Dialogue: 0,0:14:00.67,0:14:02.83,Default,NTP,0,0,0,,{\i1}Right now, it's still cold...{\i0}
+Dialogue: 0,0:14:04.38,0:14:05.70,Default,NTP,0,0,0,,{\i1}but...{\i0}
+Dialogue: 0,0:14:05.70,0:14:07.21,Default,NTP,0,0,0,,{\i1}spring is sure to come.{\i0}
+Dialogue: 0,0:14:11.63,0:14:13.38,Default,NTP,0,0,0,,{\an8}{\i1}And now...{\i0}
+Dialogue: 0,0:14:15.84,0:14:17.17,Default,NTP,0,0,0,,{\i1}you, too...{\i0}
+Dialogue: 0,0:14:22.48,0:14:24.14,Default,NTP,0,0,0,,{\i1}can finally be free.{\i0}
+Dialogue: 0,0:14:37.44,0:14:42.20,Default,NTP,0,0,0,,Oh, I got blasted away midway through,\Nso I was out cold for a while.
+Dialogue: 0,0:14:42.96,0:14:44.29,Default,NTP,0,0,0,,Sorry about that.
+Dialogue: 0,0:14:44.91,0:14:45.79,Default,NTP,0,0,0,,Yes.
+Dialogue: 0,0:14:46.13,0:14:47.12,Default,NTP,0,0,0,,Yes.
+Dialogue: 0,0:14:47.13,0:14:48.66,Default,NTP,0,0,0,,Right, talk to you later!
+Dialogue: 0,0:14:48.66,0:14:49.42,Default,NTP,0,0,0,,Huh?
+Dialogue: 0,0:14:49.76,0:14:51.42,Default,NTP,0,0,0,,You guys!
+Dialogue: 0,0:14:52.59,0:14:54.21,Default,NTP,0,0,0,,Shima! So, you're okay?
+Dialogue: 0,0:14:54.59,0:14:56.38,Default,NTP,0,0,0,,Yes, somehow!
+Dialogue: 0,0:14:56.38,0:14:58.34,Default,NTP,0,0,0,,So, where's Hachirotaro?
+Dialogue: 0,0:14:58.35,0:14:59.97,Default,NTP,0,0,0,,Oh, we let him get away.
+Dialogue: 0,0:14:59.97,0:15:00.68,Default,NTP,0,0,0,,Huh?
+Dialogue: 0,0:15:00.69,0:15:03.51,Default,NTP,0,0,0,,Well, it's just for a short time,\Nso no biggie.
+Dialogue: 0,0:15:03.51,0:15:06.22,Default,NTP,0,0,0,,I mean, he's just going to get found\Nand put under surveillance, right?
+Dialogue: 0,0:15:06.22,0:15:07.89,Default,NTP,0,0,0,,And he's pretty tiny now, too.
+Dialogue: 0,0:15:07.89,0:15:10.14,Default,NTP,0,0,0,,Searching for tiny things is a lot of work!
+Dialogue: 0,0:15:10.78,0:15:14.58,Default,NTP,0,0,0,,Hey, by the way, where's Ms. Kirigakure?
+Dialogue: 0,0:15:14.91,0:15:15.52,Default,NTP,0,0,0,,Huh?
+Dialogue: 0,0:15:15.83,0:15:18.19,Default,NTP,0,0,0,,Ms. Kirigakure's hair!\NShe's the second one after Bon!
+Dialogue: 0,0:15:18.79,0:15:20.28,Default,NTP,0,0,0,,What happened, exactly?
+Dialogue: 0,0:15:20.29,0:15:22.58,Default,NTP,0,0,0,,Please let her be for a while.
+Dialogue: 0,0:15:23.25,0:15:28.76,Default,NTP,0,0,0,,So much happened to her at once\Nthat I think she's still in turmoil.
+Dialogue: 0,0:15:29.34,0:15:31.42,Default,NTP,0,0,0,,Ms. Kirigakure...
+Dialogue: 0,0:15:37.39,0:15:39.30,Default,NTP,0,0,0,,Man, what a relief!
+Dialogue: 0,0:15:39.30,0:15:39.88,Default,NTP,0,0,0,,- Huh?\N- Huh?
+Dialogue: 0,0:15:40.17,0:15:43.14,Default,NTP,0,0,0,,Now there's nothing that can bind me!
+Dialogue: 0,0:15:43.14,0:15:46.01,Default,NTP,0,0,0,,Clean slate! I'm going to start fresh!
+Dialogue: 0,0:15:46.86,0:15:49.52,Default,NTP,0,0,0,,My hair's nice and cropped,\Nwhich is perfect, huh?
+Dialogue: 0,0:15:50.02,0:15:52.23,Default,NTP,0,0,0,,That hairstyle looks good on you.
+Dialogue: 0,0:15:52.65,0:15:54.77,Default,NTP,0,0,0,,You think it makes me\Nlook like a boy, don't you?
+Dialogue: 0,0:15:55.12,0:15:56.65,Default,NTP,0,0,0,,No, it looks fine.
+Dialogue: 0,0:15:58.32,0:16:00.40,Default,NTP,0,0,0,,You seducing me? Huh! Damn you!
+Dialogue: 0,0:16:02.03,0:16:06.16,Default,NTP,0,0,0,,Come to think of it, what did you say?\N"I'll be kind to you," was it?
+Dialogue: 0,0:16:06.53,0:16:07.62,Default,NTP,0,0,0,,Come on, that was just—
+Dialogue: 0,0:16:07.63,0:16:10.75,Default,NTP,0,0,0,,I'll bet you're no stranger\Nto that kind of thing, huh?
+Dialogue: 0,0:16:10.75,0:16:15.29,Default,NTP,0,0,0,,I would love to go up against you,\Nmy playboy four-eyed teacher!
+Dialogue: 0,0:16:15.30,0:16:16.54,Default,NTP,0,0,0,,Come on, come on, come on!
+Dialogue: 0,0:16:16.54,0:16:20.30,Default,NTP,0,0,0,,I told you, that was just me acting!\NDidn't I already apologize to you?
+Dialogue: 0,0:16:20.80,0:16:22.30,Default,NTP,0,0,0,,Also, I'm injured, okay?
+Dialogue: 0,0:16:22.30,0:16:25.05,Default,NTP,0,0,0,,Oh, sorry, Mr. Playboy Four-Eyes!
+Dialogue: 0,0:16:25.43,0:16:26.55,Default,NTP,0,0,0,,Cut it out!
+Dialogue: 0,0:16:27.69,0:16:29.56,Default,NTP,0,0,0,,Hey, can you really afford to laugh?
+Dialogue: 0,0:16:29.56,0:16:31.39,Default,NTP,0,0,0,,You said you were going to become\Na Paladin, right?
+Dialogue: 0,0:16:31.73,0:16:32.43,Default,NTP,0,0,0,,Uh...
+Dialogue: 0,0:16:32.44,0:16:34.65,Default,NTP,0,0,0,,You can bet I'm going to see that\Nthrough to the end!
+Dialogue: 0,0:16:35.19,0:16:37.52,Default,NTP,0,0,0,,Oh my, what's the matter?
+Dialogue: 0,0:16:37.53,0:16:41.49,Default,NTP,0,0,0,,After that huge show of bravado,\Nare you regretting it now?
+Dialogue: 0,0:16:41.49,0:16:42.24,Default,NTP,0,0,0,,Nope.
+Dialogue: 0,0:16:42.83,0:16:44.25,Default,NTP,0,0,0,,Bring it on!
+Dialogue: 0,0:16:48.91,0:16:49.87,Default,NTP,0,0,0,,Rin...
+Dialogue: 0,0:16:51.58,0:16:52.54,Default,NTP,0,0,0,,Yukio...
+Dialogue: 0,0:16:53.58,0:16:55.00,Default,NTP,0,0,0,,Thanks, guys.
+Dialogue: 0,0:16:56.25,0:16:58.63,Default,NTP,0,0,0,,{\an8}I never thought this day would come.
+Dialogue: 0,0:16:58.63,0:17:01.26,Default,NTP,0,0,0,,{\an8}It's all thanks to you two.
+Dialogue: 0,0:17:03.13,0:17:04.51,Default,NTP,0,0,0,,I'm so glad for you.
+Dialogue: 0,0:17:04.94,0:17:08.26,Default,NTP,0,0,0,,It was our mission,\Nso we did our jobs, nothing more.
+Dialogue: 0,0:17:11.10,0:17:12.47,Default,NTP,0,0,0,,{\an8}{\i1}Shiro...{\i0}
+Dialogue: 0,0:17:14.82,0:17:17.06,Default,NTP,0,0,0,,{\i1}If something happens to me,{\i0}
+Dialogue: 0,0:17:17.06,0:17:21.65,Default,NTP,0,0,0,,{\i1}could you teach those kids under\Nmy guardianship how to wield a sword?{\i0}
+Dialogue: 0,0:17:21.95,0:17:23.66,Default,NTP,0,0,0,,{\i1}You're the only one I can ask.{\i0}
+Dialogue: 0,0:17:25.24,0:17:27.28,Default,NTP,0,0,0,,{\i1}But you abandoned me!{\i0}
+Dialogue: 0,0:17:27.75,0:17:30.16,Default,NTP,0,0,0,,{\i1}You've always been so cruel!{\i0}
+Dialogue: 0,0:17:31.71,0:17:33.79,Default,NTP,0,0,0,,{\i1}This is Yukio.{\i0}
+Dialogue: 0,0:17:33.79,0:17:36.54,Default,NTP,0,0,0,,{\i1}I-I'm Yukio Okumura.{\i0}
+Dialogue: 0,0:17:36.93,0:17:40.42,Default,NTP,0,0,0,,{\i1}He's starting the Exorcism Cram School today.\NLook after him, will you?{\i0}
+Dialogue: 0,0:17:40.42,0:17:41.21,Default,NTP,0,0,0,,{\i1}Huh?{\i0}
+Dialogue: 0,0:17:41.21,0:17:42.05,Default,NTP,0,0,0,,{\i1}I'm counting on you!{\i0}
+Dialogue: 0,0:17:42.06,0:17:43.92,Default,NTP,0,0,0,,{\i1}Why should I have to?{\i0}
+Dialogue: 0,0:17:43.92,0:17:45.93,Default,NTP,0,0,0,,{\i1}As if I'd look after him!{\i0}
+Dialogue: 0,0:17:45.93,0:17:48.55,Default,NTP,0,0,0,,{\i1}You know what kind of person\NI am, don't you?{\i0}
+Dialogue: 0,0:17:48.93,0:17:50.14,Default,NTP,0,0,0,,{\i1}Right.{\i0}
+Dialogue: 0,0:17:51.06,0:17:52.93,Default,NTP,0,0,0,,{\i1}I know that very well.{\i0}
+Dialogue: 0,0:17:54.93,0:18:00.06,Default,NTP,0,0,0,,{\an8}{\i1}Always looking at me as if he could see\Nright through me about everything.{\i0}
+Dialogue: 0,0:18:00.91,0:18:02.32,Default,NTP,0,0,0,,{\i1}Surely...{\i0}
+Dialogue: 0,0:18:02.32,0:18:05.32,Default,NTP,0,0,0,,{\i1}he didn't see through this, too, did he?{\i0}
+Dialogue: 0,0:18:07.36,0:18:08.82,Default,NTP,0,0,0,,{\an8}{\i1}So annoying.{\i0}
+Dialogue: 0,0:18:09.25,0:18:12.83,Default,NTP,0,0,0,,No fair! Hug me, too, Ms. Kirigakure!
+Dialogue: 0,0:18:15.00,0:18:16.83,Default,NTP,0,0,0,,It's the backup unit!
+Dialogue: 0,0:18:18.97,0:18:21.96,Default,NTP,0,0,0,,Most likely, there's no damage\Nto the organs...
+Dialogue: 0,0:18:21.97,0:18:25.38,Default,NTP,0,0,0,,but your upper left chest and forearm,\Nas well as your ribs, are broken.
+Dialogue: 0,0:18:26.10,0:18:28.38,Default,NTP,0,0,0,,Please undergo surgery\Nat the hospital right away.
+Dialogue: 0,0:18:28.77,0:18:30.26,Default,NTP,0,0,0,,Thank you very much.
+Dialogue: 0,0:18:35.47,0:18:37.14,Default,NTP,0,0,0,,Are you disappointed?
+Dialogue: 0,0:18:38.32,0:18:42.37,Default,NTP,0,0,0,,If only Rin had stabbed\NHachiro's stomach a little later...
+Dialogue: 0,0:18:42.62,0:18:47.70,Default,NTP,0,0,0,,{\an8}you would've acquired an immortal body\Nand Hachirotaro's divine powers, right?
+Dialogue: 0,0:18:49.11,0:18:50.99,Default,NTP,0,0,0,,{\an8}How long have you been watching me?
+Dialogue: 0,0:18:51.37,0:18:53.87,Default,NTP,0,0,0,,For quite a while, you know.
+Dialogue: 0,0:18:53.88,0:18:56.00,Default,NTP,0,0,0,,Being that I'm a spy.
+Dialogue: 0,0:18:56.01,0:19:01.42,Default,NTP,0,0,0,,Really, that "I will do all that I can to make sure\Nshe's impregnated" was such a masterpiece!
+Dialogue: 0,0:19:02.26,0:19:05.67,Default,NTP,0,0,0,,I came this close to laughing\Nand blowing my cover!
+Dialogue: 0,0:19:05.67,0:19:07.55,Default,NTP,0,0,0,,Like I said, that was just me acting.
+Dialogue: 0,0:19:07.56,0:19:09.18,Default,NTP,0,0,0,,Oh, you don't say?
+Dialogue: 0,0:19:09.60,0:19:12.60,Default,NTP,0,0,0,,{\an8}When you lie, you base it on truth.
+Dialogue: 0,0:19:12.61,0:19:14.36,Default,NTP,0,0,0,,{\an8}Isn't that how the theory goes?
+Dialogue: 0,0:19:16.19,0:19:17.86,Default,NTP,0,0,0,,What are you trying to say?
+Dialogue: 0,0:19:18.15,0:19:20.10,Default,NTP,0,0,0,,Whoa, so scary!
+Dialogue: 0,0:19:20.10,0:19:26.07,Default,NTP,0,0,0,,Either way, in the shape you're in now, you can't\Nengage in that dangerous, suicidal training, right?
+Dialogue: 0,0:19:27.53,0:19:29.49,Default,NTP,0,0,0,,{\i1}So, he's the informant?{\i0}
+Dialogue: 0,0:19:30.66,0:19:34.70,Default,NTP,0,0,0,,I warned you before,\Nbut if you're going to do something like that,
+Dialogue: 0,0:19:34.70,0:19:38.29,Default,NTP,0,0,0,,it'd be in your own best interest\Nto get on with it and consult somebody.
+Dialogue: 0,0:19:38.54,0:19:41.17,Default,NTP,0,0,0,,Or would you like to come? To the Illuminati?
+Dialogue: 0,0:19:43.72,0:19:46.93,Default,NTP,0,0,0,,All right, Mr. Okumura, for now, take care!
+Dialogue: 0,0:20:05.40,0:20:06.61,Default,NTP,0,0,0,,Yukio!
+Dialogue: 0,0:21:44.04,0:21:46.55,TypePlaceholder,Text,0,0,0,,{\fnComic Sans MS\fs24\b1\frz1.79\c&H6C6DA6&\pos(414,266)\blur0.2}Aomori
+Dialogue: 0,0:21:44.04,0:21:46.55,TypePlaceholder,Text,0,0,0,,{\fnComic Sans MS\fs15\b1\frz1.79\c&H5E5C8B&\pos(525.5,305)\blur0.2}Yummy
+Dialogue: 0,0:21:47.72,0:21:50.35,Default,NTP,0,0,0,,What happened?
+Dialogue: 0,0:21:50.35,0:21:51.88,Default,NTP,0,0,0,,Hey! Yukio's awake!
+Dialogue: 0,0:21:52.25,0:21:53.01,Default,NTP,0,0,0,,Rin...
+Dialogue: 0,0:21:53.60,0:21:56.38,Default,NTP,0,0,0,,This is True Cross General Hospital.
+Dialogue: 0,0:21:56.38,0:21:59.18,Default,NTP,0,0,0,,We used the key to come back right after.
+Dialogue: 0,0:22:00.40,0:22:02.06,Default,NTP,0,0,0,,They've already operated on you.
+Dialogue: 0,0:22:02.48,0:22:05.94,Default,NTP,0,0,0,,They say that along with rehab, it'll take\Ntwo months for you to make a full recovery.
+Dialogue: 0,0:22:07.20,0:22:08.60,Default,NTP,0,0,0,,Two months...
+Dialogue: 0,0:22:09.03,0:22:11.73,Default,NTP,0,0,0,,Just think of it as a break and take it easy.
+Dialogue: 0,0:22:12.20,0:22:15.86,Default,NTP,0,0,0,,{\an8}Once you're well again, you can train\Nor test your strength or whatever.
+Dialogue: 0,0:22:19.67,0:22:22.16,Default,NTP,0,0,0,,There you go!\NHave some apples from Aomori!
+Dialogue: 0,0:22:22.63,0:22:24.16,Default,NTP,0,0,0,,Hang in there, Yukio!
+Dialogue: 0,0:22:27.83,0:22:28.67,Default,NTP,0,0,0,,Right.
+Dialogue: 0,0:22:32.41,0:22:34.65,CARTELLI,Sign,0,0,0,,{\fs11\fsp-1\c&H888888&\fnGeorgia\frz0.01694\pos(505.178,38.023)}Yukio \N{\c&H747477&}Okumura
+Dialogue: 0,0:22:33.09,0:22:35.55,Default,NTP,0,0,0,,I'm gonna email everyone that Yukio's alive!
+Dialogue: 0,0:22:38.76,0:22:39.72,Default,NTP,0,0,0,,Rin...
+Dialogue: 0,0:22:39.73,0:22:40.34,Default,NTP,0,0,0,,Huh?
+Dialogue: 0,0:22:41.02,0:22:44.01,Default,NTP,0,0,0,,Did you see Yukio that day when...
+Dialogue: 0,0:22:44.01,0:22:47.10,Default,NTP,0,0,0,,What is it? Is something\Nthe matter with Yukio?
+Dialogue: 0,0:22:47.89,0:22:48.85,Default,NTP,0,0,0,,No.
+Dialogue: 0,0:22:49.20,0:22:50.60,Default,NTP,0,0,0,,Never mind.
+Dialogue: 0,0:22:52.06,0:22:56.49,Default,NTP,0,0,0,,Oh man, I wish I could've had\Nmore time to enjoy Aomori!
+Dialogue: 0,0:23:00.70,0:23:02.20,Default,NTP,0,0,0,,{\i1}I guess there's no need to...{\i0}
+Dialogue: 0,0:23:02.54,0:23:03.66,Default,NTP,0,0,0,,{\i1}just yet.{\i0}
+Dialogue: 0,0:23:04.67,0:23:07.20,TypePlaceholder 2,CARTEL,0,0,0,,{\c&H8D978B&\fax0.4\blur1\bord1\xshad-2\frz339.8\pos(23.08,-4)\3c&H474747&}True Cross General Hospital
+Dialogue: 0,0:23:09.97,0:23:11.50,Default,NTP,0,0,0,,{\i1}I'm no good.{\i0}
+Dialogue: 0,0:23:13.26,0:23:16.59,Default,NTP,0,0,0,,{\i1}I just don't have time\Nfor anything but myself,{\i0}
+Dialogue: 0,0:23:16.59,0:23:18.55,Default,NTP,0,0,0,,{\i1}so I can't see\Nwhat's around me!{\i0}
+Dialogue: 0,0:23:19.69,0:23:21.09,Default,NTP,0,0,0,,{\i1}You are weak.{\i0}
+Dialogue: 0,0:23:21.72,0:23:25.35,Default,NTP,0,0,0,,{\i1}Your soul isn't that strong, either.{\i0}
+Dialogue: 0,0:23:26.64,0:23:28.35,Default,NTP,0,0,0,,{\i1}I can't go on like this!{\i0}
+Dialogue: 0,0:23:30.45,0:23:32.31,Default,NTP,0,0,0,,{\i1}I need a broader vision!{\i0}
+Dialogue: 0,0:23:35.04,0:23:40.04,CARTELLI,SIGN,0,0,0,,{\fs16\fsp-1.3\bord0.1\shad1\fnTimes New Roman\3c&H000000&\4c&H000000&\c&HFFFFFF&\1a&H17&\b0\pos(320,150.616)}Next Time
+Dialogue: 0,0:23:35.04,0:23:40.04,CARTELLI,Sign,0,0,0,,{\an2\fs21\fsp-1.8\bord0.1\shad1\fnTimes New Roman\3c&H000000&\4c&H000000&\c&HFFFFFF&\1a&H17&\b0\pos(320,230.083)}"Awakening"
+

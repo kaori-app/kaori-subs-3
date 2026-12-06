@@ -1,0 +1,664 @@
+[Script Info]
+Title: Crunchyroll
+Original Script: aniplex  [http://www.crunchyroll.com/user/aniplex]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+LayoutResX: 640
+LayoutResY: 360
+YCbCr Matrix: TV.709
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,22,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,20,20,20,0
+Style: TypePlaceholder,Arial Bold,19,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,0,0,8,10,10,20,1
+Style: CARTELLI,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.10,0:00:06.80,CARTELLI,SIGN,0,0,0,,{\blur1\fs16\fsp-1.3\bord0.5\shad1\3c&H07090C&\fad(1001,992)\fnTimes New Roman\4c&H333333&\c&HFFFFFF&\1a&H00&\b0\4a&H5D&\pos(509.11,318.616)}Episode 9
+Dialogue: 0,0:00:01.10,0:00:06.80,CARTELLI,SIGN,0,0,0,,{\blur1\an1\fs20\fsp-1\fscx70\fad(1001,992)\fnTimes New Roman\bord0.5\shad1\3c&H0A0D10&\4c&H45454A&\c&HFFFFFF&\1a&H00&\b0\pos(534.922,311.416)}"Congratulations"
+Dialogue: 0,0:00:05.00,0:00:06.79,TypePlaceholder,Text,0,0,0,,{\fnGeorgia\fs14\b1\bord1.5\c&H5F564F&\3c&H3C372A&\blur0.5\pos(320,153)}Toraya
+Dialogue: 0,0:00:07.83,0:00:09.66,Default,NTP,0,0,0,,Mom, I'm home!
+Dialogue: 0,0:00:10.00,0:00:11.70,Default,NTP,0,0,0,,Welcome home, Ryuji!
+Dialogue: 0,0:00:11.70,0:00:12.41,Default,NTP,0,0,0,,Oh!
+Dialogue: 0,0:00:15.63,0:00:19.04,Default,NTP,0,0,0,,Y-Yes! That's all it was, right, Ryuji?
+Dialogue: 0,0:00:19.04,0:00:20.63,Default,NTP,0,0,0,,What are you talking about?
+Dialogue: 0,0:00:20.93,0:00:22.98,Default,NTP,0,0,0,,{\an8}It's been a long time, ma'am!
+Dialogue: 0,0:00:22.98,0:00:25.05,Default,NTP,0,0,0,,{\an8}All of you, welcome!
+Dialogue: 0,0:00:25.06,0:00:27.89,Default,NTP,0,0,0,,{\an8}I'm going to show you to your rooms,\Nso please follow me!
+Dialogue: 0,0:00:27.89,0:00:29.51,Default,NTP,0,0,0,,{\an8}You reserved the whole place for us again?
+Dialogue: 0,0:00:29.52,0:00:33.65,Default,NTP,0,0,0,,{\an8}That's right. Since all of the relatives\Nfrom both families are here.
+Dialogue: 0,0:00:38.41,0:00:40.16,Default,NTP,0,0,0,,Hey, Renzo! Glad you're here!
+Dialogue: 0,0:00:40.16,0:00:41.53,Default,NTP,0,0,0,,Come give us a hand!
+Dialogue: 0,0:00:42.48,0:00:46.07,Default,NTP,0,0,0,,Kinzo! You're hitting it too hard!\NYou're gonna break the stick, moron!
+Dialogue: 0,0:00:44.41,0:00:46.08,Default,NTP,0,0,0,,{\an8}Uh, I think I'll pass!
+Dialogue: 0,0:00:48.87,0:00:51.41,Default,NTP,0,0,0,,Hey, Ten! How could you do that to Uncle Ren?
+Dialogue: 0,0:00:51.75,0:00:54.12,Default,NTP,0,0,0,,Big Sis Jun! And Big Bro Rokusuke!
+Dialogue: 0,0:00:54.13,0:00:55.37,Default,NTP,0,0,0,,Long time no see!
+Dialogue: 0,0:00:55.88,0:00:58.29,Default,NTP,0,0,0,,Kensuke! Look how big you've gotten!
+Dialogue: 0,0:00:56.76,0:00:57.93,Default,NTP,0,0,0,,{\an8}It's mochi!
+Dialogue: 0,0:00:57.93,0:01:00.13,Default,NTP,0,0,0,,{\an8}I wanna pound some mochi!
+Dialogue: 0,0:00:58.63,0:01:00.13,Default,NTP,0,0,0,,- Who are those people?\N- Uh...
+Dialogue: 0,0:01:00.13,0:01:02.30,Default,NTP,0,0,0,,My oldest sister and...
+Dialogue: 0,0:01:02.30,0:01:05.30,Default,NTP,0,0,0,,her husband Rokusuke and my niece and nephew.
+Dialogue: 0,0:01:05.31,0:01:09.18,Default,NTP,0,0,0,,Ten and Ken, you're both so big now!
+Dialogue: 0,0:01:05.84,0:01:07.64,Default,NTP,0,0,0,,{\an8}So, you're already an uncle, huh?
+Dialogue: 0,0:01:07.64,0:01:09.18,Default,NTP,0,0,0,,{\an8}Give me a break!
+Dialogue: 0,0:01:10.15,0:01:12.31,Default,NTP,0,0,0,,K-K-Ko...
+Dialogue: 0,0:01:12.31,0:01:13.81,Default,NTP,0,0,0,,Koneko!
+Dialogue: 0,0:01:14.64,0:01:17.39,Default,NTP,0,0,0,,You sure haven't changed, huh, Yumi?
+Dialogue: 0,0:01:17.39,0:01:21.73,Default,NTP,0,0,0,,Why didn't you tell me you were home\Nthis summer? I wanted to see you!
+Dialogue: 0,0:01:17.98,0:01:19.02,Default,NTP,0,0,0,,{\an8}Who's that girl?
+Dialogue: 0,0:01:19.03,0:01:20.81,Default,NTP,0,0,0,,{\an8}My youngest sister.
+Dialogue: 0,0:01:22.20,0:01:24.83,Default,NTP,0,0,0,,{\an8}She's totally gunning for Koneko.
+Dialogue: 0,0:01:22.83,0:01:24.83,Default,NTP,0,0,0,,It's the first time\NI've smelled you in nine months!
+Dialogue: 0,0:01:24.83,0:01:26.82,Default,NTP,0,0,0,,You're such a funny girl, Yumi!
+Dialogue: 0,0:01:24.83,0:01:26.82,Default,NTP,0,0,0,,{\an8}Konekomaru sure is popular.
+Dialogue: 0,0:01:27.15,0:01:28.28,Default,NTP,0,0,0,,I'm home!
+Dialogue: 0,0:01:28.28,0:01:29.70,Default,NTP,0,0,0,,- Big Bro Go!\N- He's huge!
+Dialogue: 0,0:01:30.00,0:01:31.17,Default,NTP,0,0,0,,Gozo!
+Dialogue: 0,0:01:31.17,0:01:33.58,Default,NTP,0,0,0,,Big Bro Go? Big Bro Go!
+Dialogue: 0,0:01:33.58,0:01:36.16,Default,NTP,0,0,0,,Outta my way, Renzo! Big Bro Go!
+Dialogue: 0,0:01:34.58,0:01:35.87,Default,NTP,0,0,0,,{\an8}Why the hell?
+Dialogue: 0,0:01:36.17,0:01:39.13,Default,NTP,0,0,0,,I really missed you! You're so cool!
+Dialogue: 0,0:01:37.54,0:01:39.12,Default,NTP,0,0,0,,{\an8}Jeez, that's harsh!
+Dialogue: 0,0:01:39.79,0:01:40.79,Default,NTP,0,0,0,,And who's that?
+Dialogue: 0,0:01:40.79,0:01:42.84,Default,NTP,0,0,0,,My brother, who's two years older.
+Dialogue: 0,0:01:42.84,0:01:46.88,Default,NTP,0,0,0,,He's an exorcist, and he's been away\Non business at some overseas branch.
+Dialogue: 0,0:01:46.88,0:01:48.59,Default,NTP,0,0,0,,{\an8}Congrats, Big Bro Ju!
+Dialogue: 0,0:01:46.88,0:01:49.93,Default,NTP,0,0,0,,So, Shima, you've got one huge family, huh?
+Dialogue: 0,0:01:48.60,0:01:49.93,Default,NTP,0,0,0,,{\an8}Hey, thanks, man!
+Dialogue: 0,0:01:50.26,0:01:51.55,Default,NTP,0,0,0,,{\an8}Bon! I'm home!
+Dialogue: 0,0:01:51.31,0:01:54.48,Default,NTP,0,0,0,,I've only been home for ten minutes,\Nbut I wanna leave already.
+Dialogue: 0,0:01:51.56,0:01:52.98,Default,NTP,0,0,0,,{\an8}- Gozo!\N- Bon!
+Dialogue: 0,0:01:52.98,0:01:55.94,Default,NTP,0,0,0,,{\an8}Uncle Kin, I wanna do it, too!\NPound some mochi!
+Dialogue: 0,0:01:54.48,0:01:56.56,Default,NTP,0,0,0,,But this is great! It's so lively!
+Dialogue: 0,0:01:55.94,0:01:58.44,Default,NTP,0,0,0,,{\an8}We can talk about it again\Nwhen you turn 20!
+Dialogue: 0,0:01:56.57,0:01:58.44,Default,NTP,0,0,0,,I wanna pound some mochi!
+Dialogue: 0,0:01:58.95,0:02:03.52,Default,NTP,0,0,0,,Juzo, thank you so much\Nfor inviting us to your wedding.
+Dialogue: 0,0:02:03.52,0:02:05.86,Default,NTP,0,0,0,,Hey there, Four-Eyes, no problem!
+Dialogue: 0,0:02:05.86,0:02:09.24,Default,NTP,0,0,0,,I should be thanking you,\Nsince I'm sure we'll be needing your help here.
+Dialogue: 0,0:02:09.25,0:02:11.20,Default,NTP,0,0,0,,Is there something I can do now?
+Dialogue: 0,0:02:11.20,0:02:14.16,Default,NTP,0,0,0,,Well then, can you give us a hand\Nrolling some mochi?
+Dialogue: 0,0:02:14.16,0:02:15.08,Default,NTP,0,0,0,,Sure.
+Dialogue: 0,0:02:15.08,0:02:17.33,Default,NTP,0,0,0,,We're not pounding it? Damn.
+Dialogue: 0,0:02:17.71,0:02:20.33,Default,NTP,0,0,0,,Rolling it can be fun, too!
+Dialogue: 0,0:02:20.33,0:02:21.33,Default,NTP,0,0,0,,Suguro's dad?
+Dialogue: 0,0:02:21.68,0:02:23.00,Default,NTP,0,0,0,,Hey, Dad, I'm home.
+Dialogue: 0,0:02:23.00,0:02:24.21,Default,NTP,0,0,0,,Welcome back!
+Dialogue: 0,0:02:24.21,0:02:25.84,Default,NTP,0,0,0,,All right, give me a hand!
+Dialogue: 0,0:02:25.85,0:02:28.67,Default,NTP,0,0,0,,Make sure there's plenty of rice powder on it...
+Dialogue: 0,0:02:28.67,0:02:31.51,Default,NTP,0,0,0,,and squeeze it like this!
+Dialogue: 0,0:02:31.52,0:02:32.85,Default,NTP,0,0,0,,Then, you tear it off!
+Dialogue: 0,0:02:32.85,0:02:35.47,Default,NTP,0,0,0,,Hey, it's so warm and soft!
+Dialogue: 0,0:02:35.47,0:02:38.52,Default,NTP,0,0,0,,I've never touched\Nfreshly-pounded mochi before.
+Dialogue: 0,0:02:39.10,0:02:40.98,Default,NTP,0,0,0,,Whoa! Mr. Okumura!
+Dialogue: 0,0:02:40.99,0:02:43.77,Default,NTP,0,0,0,,You're only using one hand,\Nso please don't overdo it!
+Dialogue: 0,0:02:45.27,0:02:48.65,Default,NTP,0,0,0,,Forgive me. I don't think\NI'll be of much use.
+Dialogue: 0,0:02:50.86,0:02:52.16,Default,NTP,0,0,0,,{\an8}{\i1}Don't give me that crap!{\i0}
+Dialogue: 0,0:02:52.54,0:02:55.75,Default,NTP,0,0,0,,{\i1}Normally, you just charge ahead\Nwithout thinking! So, why...{\i0}
+Dialogue: 0,0:02:55.75,0:02:58.12,Default,NTP,0,0,0,,{\i1}Why is that the one thing\Nyou're passive about?{\i0}
+Dialogue: 0,0:02:58.13,0:03:00.17,Default,NTP,0,0,0,,{\i1}Which one of us is the real wimp?{\i0}
+Dialogue: 0,0:03:00.17,0:03:01.37,Default,NTP,0,0,0,,{\i1}What the hell?{\i0}
+Dialogue: 0,0:03:01.38,0:03:03.29,Default,NTP,0,0,0,,{\i1}Why are you so mad?{\i0}
+Dialogue: 0,0:03:05.38,0:03:08.92,Default,NTP,0,0,0,,{\i1}No, actually, what good\Nwould it do to know?{\i0}
+Dialogue: 0,0:03:08.92,0:03:10.93,Default,NTP,0,0,0,,{\i1}Why are you so bent on finding out?{\i0}
+Dialogue: 0,0:03:23.10,0:03:25.15,Default,NTP,0,0,0,,{\i1}Why?{\i0}
+Dialogue: 0,0:03:30.16,0:03:31.15,Default,NTP,0,0,0,,{\i1}Hey...{\i0}
+Dialogue: 0,0:03:47.60,0:03:49.42,Default,NTP,0,0,0,,{\i1}Sorry! It's true, isn't it?{\i0}
+Dialogue: 0,0:03:50.13,0:03:52.17,Default,NTP,0,0,0,,{\i1}It's not as if you can change\Nyour way of thinking!{\i0}
+Dialogue: 0,0:03:52.85,0:03:55.64,Default,NTP,0,0,0,,{\i1}We're both right and both wrong!{\i0}
+Dialogue: 0,0:03:56.11,0:03:59.72,Default,NTP,0,0,0,,{\i1}We never did get along as brothers, did we?{\i0}
+Dialogue: 0,0:04:00.03,0:04:01.49,Default,NTP,0,0,0,,{\i1}I'd forgotten that.{\i0}
+Dialogue: 0,0:04:02.03,0:04:03.94,Default,NTP,0,0,0,,{\i1}Sorry for yelling.{\i0}
+Dialogue: 0,0:04:05.11,0:04:06.53,Default,NTP,0,0,0,,{\i1}Good night, Rin.{\i0}
+Dialogue: 0,0:04:07.77,0:04:09.07,Default,NTP,0,0,0,,{\i1}Forget about this.{\i0}
+Dialogue: 0,0:04:11.25,0:04:13.11,Default,NTP,0,0,0,,{\i1}Since then, until today...{\i0}
+Dialogue: 0,0:04:13.11,0:04:14.99,Default,NTP,0,0,0,,{\i1}he's been like that.{\i0}
+Dialogue: 0,0:04:14.99,0:04:18.12,Default,NTP,0,0,0,,{\an8}{\i1}It looks like his usual salesman's smile, but...{\i0}
+Dialogue: 0,0:04:18.45,0:04:19.49,Default,NTP,0,0,0,,{\an8}{\i1}it's weird.{\i0}
+Dialogue: 0,0:04:20.91,0:04:23.00,Default,NTP,0,0,0,,{\i1}Something about him seems different.{\i0}
+Dialogue: 0,0:05:31.61,0:05:33.28,TypePlaceholder,Logo,0,0,0,,{\fad(1200,0)\fnGeorgia\b1\c&HF9FFEA&\3c&HFCDBAB&\fs26\bord0.8\blur1.8\frz18.17\pos(455.5,52)}Blue Exorcist
+Dialogue: 0,0:05:33.29,0:05:37.58,TypePlaceholder,Logo,0,0,0,,{\fnGeorgia\b1\c&HF9FFEA&\3c&HFCDBAB&\fs26\bord0.8\blur1.8\frz18.17\pos(455.5,52)\t(0,320,\c&H4C4D4C&\3c&HFFFFFF&)}Blue Exorcist
+Dialogue: 0,0:05:33.41,0:05:37.58,TypePlaceholder,Logo,0,0,0,,{\fad(1000,0)\fnGeorgia\c&HA5886F&\b1\3c&HFFFFFF&\fs17\pos(355,302)}Beyond the Snow Saga
+Dialogue: 0,0:05:56.32,0:05:58.99,TypePlaceholder,Text,0,0,0,,{\fnGeorgia\fs13\b1\bord1.5\c&H281410&\3c&H0D0101&\blur0.5\frx2\fry330\fax-0.03\frz4.48\pos(198.5,99.5)}Toraya
+Dialogue: 0,0:05:57.13,0:05:59.01,Default,NTP,0,0,0,,Yes. It's that USB drive.
+Dialogue: 0,0:05:59.56,0:06:02.85,Default,NTP,0,0,0,,I digitized all of the documents\Nand copied them to it.
+Dialogue: 0,0:06:03.85,0:06:06.14,Default,NTP,0,0,0,,Try not to sleep all the time.
+Dialogue: 0,0:06:06.15,0:06:08.52,Default,NTP,0,0,0,,At least, during New Year's,\Nget some decent food in you.
+Dialogue: 0,0:06:08.53,0:06:10.54,TypePlaceholder,Text,0,0,0,,{\fnTrebuchet MS\fs7\c&H717473&\pos(488,263.5)\frz301.1}Ryūji Suguro
+Dialogue: 0,0:06:08.85,0:06:10.52,Default,NTP,0,0,0,,Yes, Mom!
+Dialogue: 0,0:06:11.07,0:06:14.28,Default,NTP,0,0,0,,{\i1}I'm going to go over\Nthe documents again myself.{\i0}
+Dialogue: 0,0:06:14.28,0:06:16.82,Default,NTP,0,0,0,,Gotcha, Ryuji. Happy New Year!
+Dialogue: 0,0:06:16.83,0:06:18.29,Default,NTP,0,0,0,,{\i1}Happy New Year!{\i0}
+Dialogue: 0,0:06:19.42,0:06:20.54,Default,NTP,0,0,0,,Now then...
+Dialogue: 0,0:06:21.28,0:06:23.28,Default,NTP,0,0,0,,time to make my move?
+Dialogue: 0,0:06:24.50,0:06:26.91,Default,NTP,0,0,0,,Hello? This is the Arch Knight, Lightning.
+Dialogue: 0,0:06:26.91,0:06:31.17,Default,NTP,0,0,0,,Could you tell me Dr. Drac Drăgulescu's schedule\Nfor the New Year's holiday season?
+Dialogue: 0,0:06:33.93,0:06:35.35,Default,NTP,0,0,0,,Are you on a job?
+Dialogue: 0,0:06:35.64,0:06:36.92,Default,NTP,0,0,0,,Thanks for your hard work.
+Dialogue: 0,0:06:36.93,0:06:38.35,Default,NTP,0,0,0,,No, I'm done now.
+Dialogue: 0,0:06:38.98,0:06:40.63,Default,NTP,0,0,0,,I'm going to take a little break.
+Dialogue: 0,0:06:49.07,0:06:50.78,Default,NTP,0,0,0,,I'm so cold!
+Dialogue: 0,0:06:50.78,0:06:55.02,Default,NTP,0,0,0,,If they're making a commotion like this on the 30th,\Nwhat the hell is New Year's Day going to be like?
+Dialogue: 0,0:06:55.94,0:06:58.61,Default,NTP,0,0,0,,{\i1}I've placed a Sylph Bell on you.{\i0}
+Dialogue: 0,0:06:59.71,0:07:02.67,Default,NTP,0,0,0,,Dammit! When did he put it on me?
+Dialogue: 0,0:07:02.67,0:07:04.33,Default,NTP,0,0,0,,Now I can't go back!
+Dialogue: 0,0:07:04.71,0:07:07.70,Default,NTP,0,0,0,,Yamantaka, can't you do anything about this?
+Dialogue: 0,0:07:08.84,0:07:12.93,Default,NTP,0,0,0,,I could burn away that specter on your neck,\Nbut you'd be facing retaliation.
+Dialogue: 0,0:07:12.93,0:07:15.63,Default,NTP,0,0,0,,The person controlling it is superior to you.
+Dialogue: 0,0:07:16.05,0:07:18.63,Default,NTP,0,0,0,,Well, I'm sure he is.
+Dialogue: 0,0:07:18.64,0:07:21.81,Default,NTP,0,0,0,,Anyway, since you've summoned me,\Nlet me wreak some havoc!
+Dialogue: 0,0:07:21.81,0:07:23.59,Default,NTP,0,0,0,,Come on, don't be unreasonable!
+Dialogue: 0,0:07:24.02,0:07:26.61,Default,NTP,0,0,0,,You have no right to deny me.
+Dialogue: 0,0:07:26.94,0:07:30.27,Default,NTP,0,0,0,,I have protected you\Nin your immaturity all this time.
+Dialogue: 0,0:07:30.27,0:07:31.73,Default,NTP,0,0,0,,If it's power you desire...
+Dialogue: 0,0:07:32.31,0:07:34.31,Default,NTP,0,0,0,,you should do as I say.
+Dialogue: 0,0:07:35.31,0:07:36.57,Default,NTP,0,0,0,,{\i1}Oh, crap!{\i0}
+Dialogue: 0,0:07:38.32,0:07:39.36,Default,NTP,0,0,0,,Shima...
+Dialogue: 0,0:07:39.37,0:07:41.86,Default,NTP,0,0,0,,You've learned to handle Yamantaka, I see.
+Dialogue: 0,0:07:41.86,0:07:43.03,Default,NTP,0,0,0,,Koneko...
+Dialogue: 0,0:07:43.57,0:07:45.12,Default,NTP,0,0,0,,I've been wondering about that.
+Dialogue: 0,0:07:45.12,0:07:47.08,Default,NTP,0,0,0,,Since when have you been able to use him?
+Dialogue: 0,0:07:47.09,0:07:49.16,Default,NTP,0,0,0,,Well, recently.
+Dialogue: 0,0:07:49.17,0:07:51.58,Default,NTP,0,0,0,,I'm still not even close\Nto being able to control him.
+Dialogue: 0,0:07:51.58,0:07:55.17,Default,NTP,0,0,0,,I've been ditching training all this time,\Nso I have no stamina.
+Dialogue: 0,0:07:55.17,0:07:56.67,Default,NTP,0,0,0,,That's the truth.
+Dialogue: 0,0:07:56.67,0:08:00.51,Default,NTP,0,0,0,,Shima, since that day\Nthat you fainted during our first drill,
+Dialogue: 0,0:08:00.51,0:08:03.55,Default,NTP,0,0,0,,you've been running away from training\Nlike your life depended on it, huh?
+Dialogue: 0,0:08:03.56,0:08:05.09,Default,NTP,0,0,0,,Well, because...
+Dialogue: 0,0:08:05.10,0:08:08.22,Default,NTP,0,0,0,,the reason I inherited this power at all\Nwas because when Big Bro Take died,
+Dialogue: 0,0:08:08.22,0:08:11.31,Default,NTP,0,0,0,,I just happened to be the one\Nwho was born next, remember?
+Dialogue: 0,0:08:11.68,0:08:16.31,Default,NTP,0,0,0,,Is that how the succession rights\Nfor the Shima Family's principal deity work?
+Dialogue: 0,0:08:16.32,0:08:19.19,Default,NTP,0,0,0,,That's right! Who'd want to be shackled\Nfor a reason like that?
+Dialogue: 0,0:08:19.98,0:08:24.11,Default,NTP,0,0,0,,But... I admit that it's thanks to Yamantaka\Nthat I have a sturdy body...
+Dialogue: 0,0:08:24.11,0:08:28.45,Default,NTP,0,0,0,,and that the Illuminati hired me,\Nso I have to master him whether I like it or not.
+Dialogue: 0,0:08:30.70,0:08:31.79,Default,NTP,0,0,0,,{\an8}I...
+Dialogue: 0,0:08:32.09,0:08:35.59,Default,NTP,0,0,0,,was envious of you\Nwhen we were kids, Koneko.
+Dialogue: 0,0:08:35.59,0:08:36.38,Default,NTP,0,0,0,,Huh?
+Dialogue: 0,0:08:36.38,0:08:42.92,Default,NTP,0,0,0,,I thought, "If I were Koneko, I'd leave\Nthis troublesome place and live free on my own."
+Dialogue: 0,0:08:44.73,0:08:47.72,Default,NTP,0,0,0,,How can you say that\Nwhen you're so privileged?
+Dialogue: 0,0:08:48.02,0:08:49.77,Default,NTP,0,0,0,,You sure don't appreciate\Nwhat you've got!
+Dialogue: 0,0:08:49.77,0:08:50.56,Default,NTP,0,0,0,,What?
+Dialogue: 0,0:08:50.89,0:08:53.81,Default,NTP,0,0,0,,I was envious of you myself.
+Dialogue: 0,0:08:53.81,0:08:57.06,Default,NTP,0,0,0,,For having a big family\Nand all that talent...
+Dialogue: 0,0:08:58.27,0:09:00.65,Default,NTP,0,0,0,,{\an8}If I were you, Shima...
+Dialogue: 0,0:09:01.44,0:09:04.36,Default,NTP,0,0,0,,I would've inherited Shima Family's\Nprincipal deity, Daiitoku Myo-o...
+Dialogue: 0,0:09:04.37,0:09:07.70,Default,NTP,0,0,0,,Yamantaka! And become\Nunbelievably powerful!
+Dialogue: 0,0:09:07.70,0:09:09.58,Default,NTP,0,0,0,,And protect everyone\Nin the Myodha Sect!
+Dialogue: 0,0:09:09.59,0:09:10.33,Default,NTP,0,0,0,,Uh...
+Dialogue: 0,0:09:10.91,0:09:14.16,Default,NTP,0,0,0,,Maybe you and I were born\Ninto the wrong families.
+Dialogue: 0,0:09:14.16,0:09:15.87,Default,NTP,0,0,0,,I think you're right.
+Dialogue: 0,0:09:17.71,0:09:20.09,Default,NTP,0,0,0,,We're going to throw\NBig Bro Ju's baccarat party now!
+Dialogue: 0,0:09:20.09,0:09:21.84,Default,NTP,0,0,0,,Huh? What's that, Big Bro Kin?
+Dialogue: 0,0:09:21.84,0:09:23.17,Default,NTP,0,0,0,,Bachelor party, he means!
+Dialogue: 0,0:09:24.06,0:09:25.17,Default,NTP,0,0,0,,Huh? Big Bro Ju?
+Dialogue: 0,0:09:25.94,0:09:27.72,Default,NTP,0,0,0,,This is my last night as a single man!
+Dialogue: 0,0:09:27.73,0:09:29.48,Default,NTP,0,0,0,,Take me on!
+Dialogue: 0,0:09:29.48,0:09:31.06,Default,NTP,0,0,0,,What's up with that?
+Dialogue: 0,0:09:31.06,0:09:32.81,Default,NTP,0,0,0,,Losing just like that, dammit!
+Dialogue: 0,0:09:34.19,0:09:37.15,Default,NTP,0,0,0,,What, you can't even fight\Nunless you use Yamantaka?
+Dialogue: 0,0:09:37.15,0:09:39.16,Default,NTP,0,0,0,,Renzo's so physically weak, isn't he?
+Dialogue: 0,0:09:39.16,0:09:41.23,Default,NTP,0,0,0,,Huh? What's going on?
+Dialogue: 0,0:09:39.49,0:09:40.56,Default,NTP,0,0,0,,{\an8}Renzo!
+Dialogue: 0,0:09:40.56,0:09:43.40,Default,NTP,0,0,0,,{\an8}You call yourself a Shima man? You dumbass!
+Dialogue: 0,0:09:41.24,0:09:43.40,Default,NTP,0,0,0,,It's the Shimas' family tradition.
+Dialogue: 0,0:09:48.53,0:09:51.12,Default,NTP,0,0,0,,Renzo, you need to double down\Non your training.
+Dialogue: 0,0:09:51.53,0:09:53.58,Default,NTP,0,0,0,,If you don't want to die, that is.
+Dialogue: 0,0:09:55.84,0:09:57.30,Default,NTP,0,0,0,,Koneko...
+Dialogue: 0,0:09:57.30,0:09:59.59,Default,NTP,0,0,0,,Are you still envious of me?
+Dialogue: 0,0:09:59.59,0:10:00.50,Default,NTP,0,0,0,,Yeah!
+Dialogue: 0,0:10:00.51,0:10:02.09,Default,NTP,0,0,0,,Big Bro Ju! I'm next!
+Dialogue: 0,0:10:02.09,0:10:05.01,Default,NTP,0,0,0,,I was right, you're no fluke, Shima!
+Dialogue: 0,0:10:02.09,0:10:06.09,Default,NTP,0,0,0,,{\an8}Nope, Gozo! It's been a while! Let's do it!
+Dialogue: 0,0:10:05.02,0:10:06.10,Default,NTP,0,0,0,,You're special!
+Dialogue: 0,0:10:06.10,0:10:08.22,Default,NTP,0,0,0,,{\an8}Big Bro Ju and Big Bro Go?
+Dialogue: 0,0:10:08.60,0:10:10.02,Default,NTP,0,0,0,,What about me is special?
+Dialogue: 0,0:10:10.60,0:10:13.06,Default,NTP,0,0,0,,Well, if anything\Nwere to happen to you, Shima...
+Dialogue: 0,0:10:13.06,0:10:15.68,Default,NTP,0,0,0,,I'll be sure to collect\Nyour bones and leave, okay?
+Dialogue: 0,0:10:15.69,0:10:18.82,Default,NTP,0,0,0,,Please don't assume\NI'm going to be killed on the job!
+Dialogue: 0,0:10:19.47,0:10:22.34,CARTELLI,SIGN,0,0,0,,{\fad(500,0)\an1\blur0\fs18\fsp3.3\bord0\shad0\3c&H1A314C&\fnTimes New Roman\4c&H000000&\c&HD2D2D2&\1a&H00&\b0\4a&H5D&\3a&H52&\pos(274.788,318.616)}New Year
+Dialogue: 0,0:10:22.31,0:10:27.11,TypePlaceholder,Text,0,0,0,,{\fnGeorgia\fs14\b1\bord3\c&H274BA4&\3c&H67B893&\frz14.95\fax-0.02\move(81.5,258.5,81.5,291,30,4784)\blur0.5}Roasted\NChestnuts
+Dialogue: 0,0:10:22.31,0:10:27.11,TypePlaceholder,Text,0,0,0,,{\fnGeorgia\fs14\b1\bord3\c&H2E67CB&\3c&H24BFE6&\fax0.02\frz348.4\move(543,256,543,288.5,30,4784)\blur0.5}Grilled\NTree Sparrow
+Dialogue: 0,0:10:24.87,0:10:27.12,Default,NTP,0,0,0,,{\an8}Don't wander off now! Roll call!
+Dialogue: 0,0:10:27.12,0:10:28.11,Default,NTP,0,0,0,,- Bon!\N- Here.
+Dialogue: 0,0:10:28.12,0:10:29.11,Default,NTP,0,0,0,,- Renzo!\N- Yeah.
+Dialogue: 0,0:10:29.11,0:10:30.11,Default,NTP,0,0,0,,- Neko!\N- Here.
+Dialogue: 0,0:10:30.12,0:10:31.16,Default,NTP,0,0,0,,- Yumi!\N- Here!
+Dialogue: 0,0:10:31.16,0:10:32.07,Default,NTP,0,0,0,,- Four-Eyes!\N- Here.
+Dialogue: 0,0:10:32.07,0:10:33.49,Default,NTP,0,0,0,,And, uh, Kumo?
+Dialogue: 0,0:10:33.49,0:10:35.58,Default,NTP,0,0,0,,It's Izumo. Not that I really care.
+Dialogue: 0,0:10:35.58,0:10:37.16,Default,NTP,0,0,0,,- Shiromi!\N- It's Shiemi.
+Dialogue: 0,0:10:38.00,0:10:39.79,Default,NTP,0,0,0,,Huh? Where's Shiromi?
+Dialogue: 0,0:10:39.79,0:10:40.67,Default,NTP,0,0,0,,Huh?
+Dialogue: 0,0:10:40.67,0:10:43.42,Default,NTP,0,0,0,,Whaaat? That Satan guy's not here, either?
+Dialogue: 0,0:10:43.43,0:10:46.42,Default,NTP,0,0,0,,Oh, crap! Big Bro Ju\Nis gonna split my head into two!
+Dialogue: 0,0:10:46.84,0:10:50.05,Default,NTP,0,0,0,,Rin! There's nobody behind us!\NWe've been separated!
+Dialogue: 0,0:10:50.05,0:10:50.68,Default,NTP,0,0,0,,Huh?
+Dialogue: 0,0:10:51.01,0:10:53.30,Default,NTP,0,0,0,,Oh, crap, I forgot my cell phone!
+Dialogue: 0,0:10:53.72,0:10:55.06,Default,NTP,0,0,0,,Me, too!
+Dialogue: 0,0:10:55.07,0:10:57.14,Default,NTP,0,0,0,,I'll have Mom buy me a cell phone.
+Dialogue: 0,0:10:57.15,0:10:58.86,Default,NTP,0,0,0,,Why don't we just line up for now?
+Dialogue: 0,0:10:58.86,0:11:00.32,Default,NTP,0,0,0,,G-Good idea!
+Dialogue: 0,0:11:01.31,0:11:03.40,Default,NTP,0,0,0,,Hey, so the sun came up, huh?
+Dialogue: 0,0:11:04.02,0:11:05.44,Default,NTP,0,0,0,,Yes, it came up!
+Dialogue: 0,0:11:05.82,0:11:09.07,Default,NTP,0,0,0,,Man, so much happened this past year, huh?
+Dialogue: 0,0:11:09.07,0:11:10.40,Default,NTP,0,0,0,,You're right!
+Dialogue: 0,0:11:10.41,0:11:12.71,Default,NTP,0,0,0,,Although it hasn't been a year yet!
+Dialogue: 0,0:11:13.13,0:11:17.50,Default,NTP,0,0,0,,When we came to Kyoto last summer,\NI thought you all hated me.
+Dialogue: 0,0:11:17.84,0:11:19.37,Default,NTP,0,0,0,,Y-You're wrong about that!
+Dialogue: 0,0:11:19.37,0:11:20.71,Default,NTP,0,0,0,,I know that!
+Dialogue: 0,0:11:21.12,0:11:25.09,Default,NTP,0,0,0,,Like when you and Suguro got mad at me\Nfor being standoffish.
+Dialogue: 0,0:11:25.09,0:11:26.71,Default,NTP,0,0,0,,I get that now.
+Dialogue: 0,0:11:27.09,0:11:29.55,Default,NTP,0,0,0,,Not like you ever tell me that now.
+Dialogue: 0,0:11:29.55,0:11:31.22,Default,NTP,0,0,0,,S-Sorry!
+Dialogue: 0,0:11:32.31,0:11:34.97,Default,NTP,0,0,0,,I'm making you feel the same way.
+Dialogue: 0,0:11:37.22,0:11:38.60,Default,NTP,0,0,0,,Yukio, too.
+Dialogue: 0,0:11:39.81,0:11:40.73,Default,NTP,0,0,0,,Rin...
+Dialogue: 0,0:11:41.06,0:11:42.23,Default,NTP,0,0,0,,Did something happen?
+Dialogue: 0,0:11:44.37,0:11:45.73,Default,NTP,0,0,0,,I...
+Dialogue: 0,0:11:46.02,0:11:48.48,Default,NTP,0,0,0,,I don't get Yukio anymore.
+Dialogue: 0,0:11:50.57,0:11:52.95,Default,NTP,0,0,0,,What's he supposed to do?
+Dialogue: 0,0:11:52.96,0:11:56.45,Default,NTP,0,0,0,,I have no clue what he's thinking!
+Dialogue: 0,0:12:00.33,0:12:02.08,Default,NTP,0,0,0,,{\an8}Even though he's my younger brother.
+Dialogue: 0,0:12:05.59,0:12:13.29,TypePlaceholder,Text,0,0,0,,{\fad(500,0)\fnGeorgia\fs22\b1\bord1.5\c&H2551AF&\3c&HB0D7FB&\frz334.3\pos(154.5,150.5)\blur0.5}Fried Chicken
+Dialogue: 0,0:12:05.59,0:12:13.29,TypePlaceholder,Text,0,0,0,,{\fad(500,0)\fnTahoma\fs22\b1\bord1.5\c&H375FD5&\3c&H25D5EA&\pos(429,279)\frz334.3\blur0.5}Bananas
+Dialogue: 0,0:12:05.92,0:12:08.55,Default,NTP,0,0,0,,{\an8}Hey! There they are! Satan and Shiromi!
+Dialogue: 0,0:12:08.55,0:12:12.17,Default,NTP,0,0,0,,{\an8}What were you thinking, straying away like that?\NI'm the one who's gonna get busted!
+Dialogue: 0,0:12:12.17,0:12:13.30,Default,NTP,0,0,0,,{\an8}Can he just shut up?
+Dialogue: 0,0:12:13.73,0:12:15.26,Default,NTP,0,0,0,,I'm not Satan!
+Dialogue: 0,0:12:15.27,0:12:16.89,Default,NTP,0,0,0,,And her name's not Shiromi, either!
+Dialogue: 0,0:12:16.89,0:12:18.51,Default,NTP,0,0,0,,Huh? Then, what is she?
+Dialogue: 0,0:12:18.52,0:12:19.40,Default,NTP,0,0,0,,Kimi?
+Dialogue: 0,0:12:19.40,0:12:20.06,Default,NTP,0,0,0,,Huh?
+Dialogue: 0,0:12:25.95,0:12:27.70,Default,NTP,0,0,0,,All right, all done now.
+Dialogue: 0,0:12:27.70,0:12:30.07,Default,NTP,0,0,0,,Big Sis Mamushi, you're so pretty!
+Dialogue: 0,0:12:30.69,0:12:32.74,Default,NTP,0,0,0,,You really are beautiful...
+Dialogue: 0,0:12:34.16,0:12:35.58,Default,NTP,0,0,0,,Mamushi!
+Dialogue: 0,0:12:37.13,0:12:38.95,Default,NTP,0,0,0,,Look how pretty she is.
+Dialogue: 0,0:12:38.96,0:12:40.96,Default,NTP,0,0,0,,They say, "Clothes make the man."
+Dialogue: 0,0:12:39.99,0:12:42.54,Default,NTP,0,0,0,,{\an8}You know, I really like that!
+Dialogue: 0,0:12:42.54,0:12:44.58,Default,NTP,0,0,0,,{\an8}You get a real family vibe!
+Dialogue: 0,0:12:44.59,0:12:45.58,Default,NTP,0,0,0,,{\an8}Right, Yukio?
+Dialogue: 0,0:12:46.50,0:12:47.84,Default,NTP,0,0,0,,Who knows?
+Dialogue: 0,0:12:58.98,0:13:02.06,Default,NTP,0,0,0,,Oh my, the time has come!
+Dialogue: 0,0:13:02.06,0:13:06.31,Default,NTP,0,0,0,,It's been so long, I wonder\Nif I can handle presiding over a wedding!
+Dialogue: 0,0:13:06.31,0:13:08.65,Default,NTP,0,0,0,,We need you to get your act together\Nat least just for today.
+Dialogue: 0,0:13:09.86,0:13:13.69,Default,NTP,0,0,0,,You seem a little less stern today, huh?
+Dialogue: 0,0:13:13.69,0:13:15.28,Default,NTP,0,0,0,,You think so?
+Dialogue: 0,0:13:15.29,0:13:17.07,Default,NTP,0,0,0,,Isn't it just my hair?
+Dialogue: 0,0:13:17.08,0:13:19.91,Default,NTP,0,0,0,,No, that's not it. There's no question.
+Dialogue: 0,0:13:20.38,0:13:21.66,Default,NTP,0,0,0,,Is that right?
+Dialogue: 0,0:13:21.66,0:13:27.33,Default,NTP,0,0,0,,You've been apprenticed to an elite exorcist\Nfrom the Knights of the True Cross, right?
+Dialogue: 0,0:13:27.33,0:13:29.88,Default,NTP,0,0,0,,I think his name's Lightning.
+Dialogue: 0,0:13:29.89,0:13:31.06,Default,NTP,0,0,0,,You knew about that?
+Dialogue: 0,0:13:31.06,0:13:35.93,Default,NTP,0,0,0,,I heard about it from the Shima kids.\NThey made a huge commotion at first!
+Dialogue: 0,0:13:36.39,0:13:38.84,Default,NTP,0,0,0,,{\i1}Huh? Did you say Bon apprenticed himself?{\i0}
+Dialogue: 0,0:13:38.84,0:13:42.60,Default,NTP,0,0,0,,{\i1}Who the hell is the idiot who dared\Nto treat our Bon like an apprentice?{\i0}
+Dialogue: 0,0:13:42.61,0:13:44.03,Default,NTP,0,0,0,,{\i1}What? Lightning?{\i0}
+Dialogue: 0,0:13:44.03,0:13:45.02,Default,NTP,0,0,0,,{\i1}Wow!{\i0}
+Dialogue: 0,0:13:45.02,0:13:46.44,Default,NTP,0,0,0,,{\i1}That's our Bon!{\i0}
+Dialogue: 0,0:13:46.95,0:13:49.44,Default,NTP,0,0,0,,But once they heard\Nhis name, they calmed down!
+Dialogue: 0,0:13:49.44,0:13:50.69,Default,NTP,0,0,0,,Damn those guys!
+Dialogue: 0,0:13:50.98,0:13:54.82,Default,NTP,0,0,0,,He must be a fine master!\NThat's what they thought!
+Dialogue: 0,0:13:54.82,0:13:57.07,Default,NTP,0,0,0,,- I-I guess so.\N- Huh?
+Dialogue: 0,0:13:58.03,0:13:58.95,Default,NTP,0,0,0,,Dad...
+Dialogue: 0,0:13:59.49,0:14:02.33,Default,NTP,0,0,0,,You knew Shiro Fujimoto, didn't you?
+Dialogue: 0,0:14:02.71,0:14:03.95,Default,NTP,0,0,0,,Is something the matter?
+Dialogue: 0,0:14:04.95,0:14:07.00,Default,NTP,0,0,0,,N-No, sorry!
+Dialogue: 0,0:14:07.00,0:14:08.46,Default,NTP,0,0,0,,It's nothing!
+Dialogue: 0,0:14:09.51,0:14:10.50,Default,NTP,0,0,0,,Suguro...
+Dialogue: 0,0:14:10.50,0:14:12.34,Default,NTP,0,0,0,,The mistress is calling for you.
+Dialogue: 0,0:14:12.34,0:14:15.34,Default,NTP,0,0,0,,Oh, sorry about that.\NI was just helping my dad—
+Dialogue: 0,0:14:15.68,0:14:17.55,Default,NTP,0,0,0,,Bon, let me take over.
+Dialogue: 0,0:14:17.55,0:14:18.97,Default,NTP,0,0,0,,Gozo!
+Dialogue: 0,0:14:19.77,0:14:21.72,Default,NTP,0,0,0,,Thanks, Gozo!
+Dialogue: 0,0:14:21.72,0:14:23.72,Default,NTP,0,0,0,,- You must be busy now!\N- Yes.
+Dialogue: 0,0:14:24.18,0:14:27.39,Default,NTP,0,0,0,,I'll be heading back to work\Nafter the ceremony.
+Dialogue: 0,0:14:27.39,0:14:28.52,Default,NTP,0,0,0,,So...
+Dialogue: 0,0:14:28.52,0:14:31.73,Default,NTP,0,0,0,,about that other thing,\Nexcuse me for bringing it up here.
+Dialogue: 0,0:14:32.44,0:14:35.36,Default,NTP,0,0,0,,Were you able to find out anything since then?
+Dialogue: 0,0:14:35.36,0:14:38.74,Default,NTP,0,0,0,,No. I've been doing research\Nat the India Branch's underground library,
+Dialogue: 0,0:14:38.75,0:14:40.82,Default,NTP,0,0,0,,but I have yet to find any way\Nto forcefully summon Karura...
+Dialogue: 0,0:14:40.83,0:14:43.37,Default,NTP,0,0,0,,now that it's possessing another human.
+Dialogue: 0,0:14:43.75,0:14:45.20,Default,NTP,0,0,0,,I see.
+Dialogue: 0,0:14:45.20,0:14:49.92,Default,NTP,0,0,0,,Then, our only option is to resummon it\Nafter we've exorcised it from Todo, huh?
+Dialogue: 0,0:14:49.92,0:14:53.63,Default,NTP,0,0,0,,But... in the secret report Renzo submitted\Nto the Order's higher-ups...
+Dialogue: 0,0:14:54.55,0:14:57.30,Default,NTP,0,0,0,,he said that Karura seemed\Nto have bonded quite well...
+Dialogue: 0,0:14:57.30,0:15:01.14,Default,NTP,0,0,0,,to the body of Saburota Todo\Nwhen he appeared in Aomori.
+Dialogue: 0,0:15:01.56,0:15:02.89,Default,NTP,0,0,0,,What's that?
+Dialogue: 0,0:15:02.89,0:15:06.47,Default,NTP,0,0,0,,And if Karura is too acclimated\Nto the vessel, then during exorcism,
+Dialogue: 0,0:15:06.47,0:15:09.39,Default,NTP,0,0,0,,there's a possibility\Nthings may not go as well as hoped.
+Dialogue: 0,0:15:09.98,0:15:11.40,Default,NTP,0,0,0,,We need to move quickly!
+Dialogue: 0,0:15:19.78,0:15:22.07,Default,NTP,0,0,0,,Thanks for your hard work.\NWhere are the others?
+Dialogue: 0,0:15:22.07,0:15:25.20,Default,NTP,0,0,0,,I have no idea. My mom\Nmight still be running them ragged.
+Dialogue: 0,0:15:25.74,0:15:28.79,Default,NTP,0,0,0,,I was told that I could just sit here.
+Dialogue: 0,0:15:28.80,0:15:31.76,Default,NTP,0,0,0,,Well, even my mom has some restraint.
+Dialogue: 0,0:15:31.76,0:15:33.71,Default,NTP,0,0,0,,You're our teacher after all.
+Dialogue: 0,0:15:36.09,0:15:37.30,Default,NTP,0,0,0,,Suguro...
+Dialogue: 0,0:15:37.30,0:15:38.26,Default,NTP,0,0,0,,Yes?
+Dialogue: 0,0:15:39.10,0:15:43.22,Default,NTP,0,0,0,,Is there something you want to know\Nabout our father?
+Dialogue: 0,0:15:43.60,0:15:48.61,Default,NTP,0,0,0,,A few weeks ago, you visited the monastery\Nwhere my brother and I were raised, didn't you?
+Dialogue: 0,0:15:49.68,0:15:52.98,Default,NTP,0,0,0,,{\an8}What kind of research is Lightning conducting?
+Dialogue: 0,0:15:59.51,0:16:02.51,CARTELLI,SIGN,0,0,0,,{\fad(0,0)\an1\blur4\fs18\fsp-1\bord1\shad1\3c&H010309&\fnTimes New Roman\4c&H010309&\c&HD2D2D2&\1a&H00&\b0\4a&H8B&\3a&H00&\pos(133.25,318.616)}Knights of the True Cross\h\h\h\h\h\hRomania Branch K.R.C Laboratory
+Dialogue: 0,0:16:04.67,0:16:07.74,Default,NTP,0,0,0,,Happy New Year, Dr. Drăgulescu!
+Dialogue: 0,0:16:15.17,0:16:18.88,Default,NTP,0,0,0,,I was waiting for you\Nto arrive at work alone.
+Dialogue: 0,0:16:18.89,0:16:21.59,Default,NTP,0,0,0,,It's the new year,\Nand you're already hard at work.
+Dialogue: 0,0:16:21.59,0:16:23.18,Default,NTP,0,0,0,,Well, so am I.
+Dialogue: 0,0:16:23.52,0:16:24.51,Default,NTP,0,0,0,,Lightning?
+Dialogue: 0,0:16:26.97,0:16:28.56,Default,NTP,0,0,0,,{\an8}What do you intend to do?
+Dialogue: 0,0:16:28.57,0:16:30.03,Default,NTP,0,0,0,,{\an8}As if you don't know.
+Dialogue: 0,0:16:30.65,0:16:33.35,Default,NTP,0,0,0,,You have a connection\Nwith the Illuminati, don't you?
+Dialogue: 0,0:16:33.36,0:16:34.90,Default,NTP,0,0,0,,Are you out of your mind?
+Dialogue: 0,0:16:34.90,0:16:37.61,Default,NTP,0,0,0,,You're not going to drop the act, then?
+Dialogue: 0,0:16:38.03,0:16:40.73,Default,NTP,0,0,0,,I don't know where you got\Nyour information...
+Dialogue: 0,0:16:40.74,0:16:46.37,Default,NTP,0,0,0,,but if you're basing that on the fact that I was\Nthe chief of Section 13, you've got the wrong idea!
+Dialogue: 0,0:16:46.38,0:16:49.25,Default,NTP,0,0,0,,I'm bound by the Morinath Contract!
+Dialogue: 0,0:16:49.25,0:16:51.87,Default,NTP,0,0,0,,How could I possibly be connected\Nto the Illuminati?
+Dialogue: 0,0:16:51.87,0:16:54.46,Default,NTP,0,0,0,,Right! That's just it, you know!
+Dialogue: 0,0:16:54.46,0:16:57.79,Default,NTP,0,0,0,,If I could only solve\Nthat riddle, I'd be all set!
+Dialogue: 0,0:16:57.79,0:17:02.76,Default,NTP,0,0,0,,Not to mention, you come very close\Nto what I imagine a traitor is like.
+Dialogue: 0,0:17:03.27,0:17:09.26,Default,NTP,0,0,0,,Not many men could kill scores of people,\Nthen continue the same work for over ten years.
+Dialogue: 0,0:17:09.26,0:17:12.35,Default,NTP,0,0,0,,Making that assumption\Nbased on such a vague reason...
+Dialogue: 0,0:17:12.36,0:17:14.48,Default,NTP,0,0,0,,You don't think that I've been suffering?
+Dialogue: 0,0:17:14.49,0:17:16.69,Default,NTP,0,0,0,,Well, talk is cheap, you know.
+Dialogue: 0,0:17:16.69,0:17:21.28,Default,NTP,0,0,0,,Still, I admit that I'll need proof\Nin order to convince everyone.
+Dialogue: 0,0:17:22.12,0:17:23.07,Default,NTP,0,0,0,,Wh-What are you—
+Dialogue: 0,0:17:23.08,0:17:24.07,Default,NTP,0,0,0,,{\i1}Teyonebuse...{\i0}
+Dialogue: 0,0:17:24.07,0:17:25.61,Default,NTP,0,0,0,,{\an8}And so on!
+Dialogue: 0,0:17:29.07,0:17:31.66,Default,NTP,0,0,0,,You know my other alias, don't you?
+Dialogue: 0,0:17:31.67,0:17:32.62,Default,NTP,0,0,0,,Stop it!
+Dialogue: 0,0:17:32.62,0:17:34.33,Default,NTP,0,0,0,,The Torturer.
+Dialogue: 0,0:17:35.29,0:17:36.17,Default,NTP,0,0,0,,Mortem!
+Dialogue: 0,0:17:39.75,0:17:41.00,Default,NTP,0,0,0,,Ah...
+Dialogue: 0,0:17:41.00,0:17:43.01,Default,NTP,0,0,0,,{\an8}Just as I suspected.
+Dialogue: 0,0:17:43.30,0:17:46.22,Default,NTP,0,0,0,,I'll be leaving now.\NSince I've achieved my goal.
+Dialogue: 0,0:17:46.63,0:17:49.47,Default,NTP,0,0,0,,Y-You won't get away\Nafter pulling a stunt like this!
+Dialogue: 0,0:17:50.06,0:17:51.97,Default,NTP,0,0,0,,I'm going to report this to the higher-ups!
+Dialogue: 0,0:17:51.97,0:17:53.68,Default,NTP,0,0,0,,I'll have them lock you up, Lightning!
+Dialogue: 0,0:17:53.68,0:17:54.93,Default,NTP,0,0,0,,You're dangerous!
+Dialogue: 0,0:17:55.32,0:17:57.02,Default,NTP,0,0,0,,Then, you'd better hurry!
+Dialogue: 0,0:17:57.40,0:18:00.19,Default,NTP,0,0,0,,I'm going to report you, too!
+Dialogue: 0,0:18:00.19,0:18:05.70,TypePlaceholder,Text,0,0,0,,{\fnGeorgia\fs13\b1\bord1.5\c&HAAC7DA&\3c&H587181&\blur0.5\frx2\fry330\fax-0.03\pos(201,99.5)\frz3.94}Toraya
+Dialogue: 0,0:18:01.91,0:18:05.70,Default,NTP,0,0,0,,A priest, an old man named Mr. Misumi,\Npassed away.
+Dialogue: 0,0:18:06.25,0:18:08.58,Default,NTP,0,0,0,,Right after Lightning paid him a visit.
+Dialogue: 0,0:18:10.79,0:18:12.46,Default,NTP,0,0,0,,Surely...
+Dialogue: 0,0:18:14.84,0:18:17.21,Default,NTP,0,0,0,,{\an8}that had nothing to do with it, did it?
+Dialogue: 0,0:18:19.08,0:18:20.92,Default,NTP,0,0,0,,{\an8}There's nothing...
+Dialogue: 0,0:18:21.39,0:18:23.72,Default,NTP,0,0,0,,{\an8}that I can tell you about that!
+Dialogue: 0,0:18:24.10,0:18:25.71,Default,NTP,0,0,0,,{\an8}I'm sorry!
+Dialogue: 0,0:18:28.85,0:18:29.84,Default,NTP,0,0,0,,{\an8}No.
+Dialogue: 0,0:18:30.27,0:18:33.60,Default,NTP,0,0,0,,I'm the one who should be sorry\Nfor putting you on the spot.
+Dialogue: 0,0:18:33.60,0:18:35.35,Default,NTP,0,0,0,,Yes, that's right.
+Dialogue: 0,0:18:35.36,0:18:39.85,Default,NTP,0,0,0,,Of course you can't just casually talk\Nabout a confidential investigation to others.
+Dialogue: 0,0:19:14.22,0:19:16.49,TypePlaceholder,Text,0,0,0,,{\fnTimes New Roman\fs16\frz328.7\blur0.4\c&H9A9F9E&\move(204.5,327,227.5,327,26,2236)}Vows
+Dialogue: 0,0:19:23.73,0:19:27.75,TypePlaceholder,Text,0,0,0,,{\fnTimes New Roman\fs14\blur0.4\c&H85887D&\frz284.8\move(203.5,248,203.5,293.5,25,3988)}Vows
+Dialogue: 0,0:19:33.04,0:19:36.99,Default,NTP,0,0,0,,{\an8}And now, let's raise a glass\Nto celebrate this day!
+Dialogue: 0,0:19:36.99,0:19:38.25,Default,NTP,0,0,0,,{\an8}Cheers!
+Dialogue: 0,0:19:38.92,0:19:40.75,Default,NTP,0,0,0,,How many times have we raised our glasses?
+Dialogue: 0,0:19:41.05,0:19:43.75,Default,NTP,0,0,0,,Cheers!
+Dialogue: 0,0:19:44.04,0:19:47.46,Default,NTP,0,0,0,,{\an8}- Kiss! Kiss! Kiss!\N- What, in public?
+Dialogue: 0,0:19:48.97,0:19:49.85,Default,NTP,0,0,0,,Ow!
+Dialogue: 0,0:19:49.85,0:19:52.89,Default,NTP,0,0,0,,How dare you embarrass me, moron!\NWe're not a spectacle!
+Dialogue: 0,0:19:53.93,0:19:55.72,Default,NTP,0,0,0,,What? Tomorrow?
+Dialogue: 0,0:19:55.72,0:19:58.81,Default,NTP,0,0,0,,{\i1}Sorry for the short notice! I'd like you\Nto summarize it by tomorrow morning.{\i0}
+Dialogue: 0,0:19:58.82,0:20:00.53,Default,NTP,0,0,0,,{\i1}I've emailed you a rough draft.{\i0}
+Dialogue: 0,0:20:00.53,0:20:03.31,Default,NTP,0,0,0,,{\i1}It's all in English,\Nbut you can handle it, right?{\i0}
+Dialogue: 0,0:20:03.65,0:20:04.81,Default,NTP,0,0,0,,Hey!
+Dialogue: 0,0:20:05.28,0:20:06.82,Default,NTP,0,0,0,,What the hell?
+Dialogue: 0,0:20:06.83,0:20:10.37,Default,NTP,0,0,0,,What is that guy up to now?
+Dialogue: 0,0:20:16.66,0:20:17.79,Default,NTP,0,0,0,,I'm sorry.
+Dialogue: 0,0:20:18.12,0:20:19.25,Default,NTP,0,0,0,,Please tell me about it.
+Dialogue: 0,0:20:19.26,0:20:21.01,Default,NTP,0,0,0,,M-Mr. Oku—
+Dialogue: 0,0:20:21.55,0:20:24.00,Default,NTP,0,0,0,,About my brother's and my birth...
+Dialogue: 0,0:20:24.33,0:20:25.96,Default,NTP,0,0,0,,{\an8}What is it that you know?
+Dialogue: 0,0:20:26.96,0:20:28.13,Default,NTP,0,0,0,,{\an8}{\i1}This guy...{\i0}
+Dialogue: 0,0:20:29.05,0:20:30.97,Default,NTP,0,0,0,,{\i1}Has he always had this look on his face?{\i0}
+Dialogue: 0,0:20:32.09,0:20:34.39,Default,NTP,0,0,0,,I want you to tell me what you know.
+Dialogue: 0,0:20:35.40,0:20:37.76,Default,NTP,0,0,0,,So, you're going to shoot me?
+Dialogue: 0,0:20:44.11,0:20:45.73,Default,NTP,0,0,0,,What's gotten into me?
+Dialogue: 0,0:20:46.74,0:20:47.91,Default,NTP,0,0,0,,I'm sorry.
+Dialogue: 0,0:20:48.27,0:20:50.99,Default,NTP,0,0,0,,I may have had some alcohol by mistake.
+Dialogue: 0,0:20:50.99,0:20:53.15,Default,NTP,0,0,0,,- Please forget that this happened.\N- Hey, hold up!
+Dialogue: 0,0:20:53.16,0:20:55.49,Default,NTP,0,0,0,,- What happened?\N- I'm very sorry.
+Dialogue: 0,0:20:55.49,0:20:57.91,Default,NTP,0,0,0,,You don't have to apologize! Just tell me why!
+Dialogue: 0,0:20:57.92,0:20:59.91,Default,NTP,0,0,0,,I'm your boss, remember?
+Dialogue: 0,0:21:00.49,0:21:02.16,Default,NTP,0,0,0,,Please take your hands off me.
+Dialogue: 0,0:21:12.63,0:21:14.93,Default,NTP,0,0,0,,You'd better cut it out already.
+Dialogue: 0,0:21:14.93,0:21:18.80,Default,NTP,0,0,0,,I told you to consult someone.\NI never told you to threaten folks.
+Dialogue: 0,0:21:19.57,0:21:20.51,Default,NTP,0,0,0,,Consult...
+Dialogue: 0,0:21:21.03,0:21:21.81,Default,NTP,0,0,0,,{\an8}whom?
+Dialogue: 0,0:21:23.27,0:21:24.31,Default,NTP,0,0,0,,Suguro?
+Dialogue: 0,0:21:24.77,0:21:25.90,Default,NTP,0,0,0,,You?
+Dialogue: 0,0:21:25.90,0:21:27.56,Default,NTP,0,0,0,,Surely not Rin?
+Dialogue: 0,0:21:30.98,0:21:33.57,Default,NTP,0,0,0,,Even if I did consult you all,\Nit wouldn't solve a thing!
+Dialogue: 0,0:21:33.86,0:21:35.07,Default,NTP,0,0,0,,Because we're all...
+Dialogue: 0,0:21:35.45,0:21:37.49,Default,NTP,0,0,0,,different people.
+Dialogue: 0,0:21:42.16,0:21:42.87,Default,NTP,0,0,0,,Yes?
+Dialogue: 0,0:21:42.87,0:21:45.75,Default,NTP,0,0,0,,{\i1}Yukio, get back to the academy right now!\NWe're shorthanded here!{\i0}
+Dialogue: 0,0:21:45.75,0:21:48.25,Default,NTP,0,0,0,,Huh? Is that right? A Cyclops?
+Dialogue: 0,0:21:48.26,0:21:49.46,Default,NTP,0,0,0,,Turn on the TV!
+Dialogue: 0,0:21:49.80,0:21:51.26,Default,NTP,0,0,0,,What's this? What's going on?
+Dialogue: 0,0:21:52.00,0:21:53.76,Default,NTP,0,0,0,,- We have to evacuate everyone now!\N- Are you kidding me?
+Dialogue: 0,0:21:53.76,0:21:54.84,Default,NTP,0,0,0,,Yuki!
+Dialogue: 0,0:21:55.35,0:21:57.80,Default,NTP,0,0,0,,Pull yourselves together,\NTrue Cross Order Headquarters!
+Dialogue: 0,0:21:57.81,0:21:57.84,TypePlaceholder,Text,0,0,0,,{=2}{\q2\fnTrebuchet MS\fs22\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(340,231)}Ikebukuro Station is{\c&H4434A1&\3c&HDFEEED&} locked down {\c&HEBF3F8&\3c&H555C5D&}until invesigation\N\N\N\N\N\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\hService interruption has affected 70,000 people
+Dialogue: 0,0:21:57.84,0:21:57.88,TypePlaceholder,Text,0,0,0,,{=2}{\q2\fnTrebuchet MS\fs22\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(339.89,231.35)}Ikebukuro Station is{\c&H4434A1&\3c&HDFEEED&} locked down {\c&HEBF3F8&\3c&H555C5D&}until invesigation\N\N\N\N\N\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\hService interruption has affected 70,000 people
+Dialogue: 0,0:21:57.88,0:21:57.93,TypePlaceholder,Text,0,0,0,,{=2}{\q2\fnTrebuchet MS\fs22\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(339.55,231.7)}Ikebukuro Station is{\c&H4434A1&\3c&HDFEEED&} locked down {\c&HEBF3F8&\3c&H555C5D&}until invesigation\N\N\N\N\N\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\hService interruption has affected 70,000 people
+Dialogue: 0,0:21:57.93,0:21:57.97,TypePlaceholder,Text,0,0,0,,{=2}{\q2\fnTrebuchet MS\fs22\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(339.08,232.14)}Ikebukuro Station is{\c&H4434A1&\3c&HDFEEED&} locked down {\c&HEBF3F8&\3c&H555C5D&}until invesigation\N\N\N\N\N\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\hService interruption has affected 70,000 people
+Dialogue: 0,0:21:57.97,0:21:58.01,TypePlaceholder,Text,0,0,0,,{=2}{\q2\fnTrebuchet MS\fs22\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(338.52,232.61)}Ikebukuro Station is{\c&H4434A1&\3c&HDFEEED&} locked down {\c&HEBF3F8&\3c&H555C5D&}until invesigation\N\N\N\N\N\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\hService interruption has affected 70,000 people
+Dialogue: 0,0:21:58.02,0:21:58.05,TypePlaceholder,Text,0,0,0,,{=2}{\q2\fnTrebuchet MS\fs22\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(337.76,233.1)}Ikebukuro Station is{\c&H4434A1&\3c&HDFEEED&} locked down {\c&HEBF3F8&\3c&H555C5D&}until invesigation\N\N\N\N\N\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\hService interruption has affected 70,000 people
+Dialogue: 0,0:21:58.06,0:21:58.09,TypePlaceholder,Text,0,0,0,,{=2}{\q2\fnTrebuchet MS\fs22\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(336.88,233.62)}Ikebukuro Station is{\c&H4434A1&\3c&HDFEEED&} locked down {\c&HEBF3F8&\3c&H555C5D&}until invesigation\N\N\N\N\N\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\hService interruption has affected 70,000 people
+Dialogue: 0,0:21:58.10,0:21:58.13,TypePlaceholder,Text,0,0,0,,{=2}{\q2\fnTrebuchet MS\fs22\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(335.9,234.15)}Ikebukuro Station is{\c&H4434A1&\3c&HDFEEED&} locked down {\c&HEBF3F8&\3c&H555C5D&}until invesigation\N\N\N\N\N\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\hService interruption has affected 70,000 people
+Dialogue: 0,0:21:58.10,0:21:58.82,Default,NTP,0,0,0,,{\an8}Has a high-level demon like this\Never shown up in the city before?
+Dialogue: 0,0:21:58.13,0:21:58.18,TypePlaceholder,Text,0,0,0,,{=2}{\q2\fnTrebuchet MS\fs22\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(334.89,234.71)}Ikebukuro Station is{\c&H4434A1&\3c&HDFEEED&} locked down {\c&HEBF3F8&\3c&H555C5D&}until invesigation\N\N\N\N\N\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\hService interruption has affected 70,000 people
+Dialogue: 0,0:21:58.18,0:21:58.22,TypePlaceholder,Text,0,0,0,,{=2}{\q2\fnTrebuchet MS\fs22\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(333.75,235.29)}Ikebukuro Station is{\c&H4434A1&\3c&HDFEEED&} locked down {\c&HEBF3F8&\3c&H555C5D&}until invesigation\N\N\N\N\N\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\hService interruption has affected 70,000 people
+Dialogue: 0,0:21:58.22,0:21:58.26,TypePlaceholder,Text,0,0,0,,{=2}{\q2\fnTrebuchet MS\fs22\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(332.57,235.87)}Ikebukuro Station is{\c&H4434A1&\3c&HDFEEED&} locked down {\c&HEBF3F8&\3c&H555C5D&}until invesigation\N\N\N\N\N\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\hService interruption has affected 70,000 people
+Dialogue: 0,0:21:58.26,0:21:58.30,TypePlaceholder,Text,0,0,0,,{=2}{\q2\fnTrebuchet MS\fs22\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(331.35,236.42)}Ikebukuro Station is{\c&H4434A1&\3c&HDFEEED&} locked down {\c&HEBF3F8&\3c&H555C5D&}until invesigation\N\N\N\N\N\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\hService interruption has affected 70,000 people
+Dialogue: 0,0:21:58.31,0:21:58.34,TypePlaceholder,Text,0,0,0,,{=2}{\q2\fnTrebuchet MS\fs22\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(330.12,236.96)}Ikebukuro Station is{\c&H4434A1&\3c&HDFEEED&} locked down {\c&HEBF3F8&\3c&H555C5D&}until invesigation\N\N\N\N\N\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\hService interruption has affected 70,000 people
+Dialogue: 0,0:21:58.35,0:21:58.38,TypePlaceholder,Text,0,0,0,,{=2}{\q2\fnTrebuchet MS\fs22\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(328.95,237.45)}Ikebukuro Station is{\c&H4434A1&\3c&HDFEEED&} locked down {\c&HEBF3F8&\3c&H555C5D&}until invesigation\N\N\N\N\N\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\hService interruption has affected 70,000 people
+Dialogue: 0,0:21:58.39,0:21:58.43,TypePlaceholder,Text,0,0,0,,{=2}{\q2\fnTrebuchet MS\fs22\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(327.8,237.94)}Ikebukuro Station is{\c&H4434A1&\3c&HDFEEED&} locked down {\c&HEBF3F8&\3c&H555C5D&}until invesigation\N\N\N\N\N\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\hService interruption has affected 70,000 people
+Dialogue: 0,0:21:58.43,0:21:58.47,TypePlaceholder,Text,0,0,0,,{=2}{\q2\fnTrebuchet MS\fs22\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(326.76,238.36)}Ikebukuro Station is{\c&H4434A1&\3c&HDFEEED&} locked down {\c&HEBF3F8&\3c&H555C5D&}until invesigation\N\N\N\N\N\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\hService interruption has affected 70,000 people
+Dialogue: 0,0:21:58.47,0:21:58.51,TypePlaceholder,Text,0,0,0,,{=2}{\q2\fnTrebuchet MS\fs22\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(325.79,238.7)}Ikebukuro Station is{\c&H4434A1&\3c&HDFEEED&} locked down {\c&HEBF3F8&\3c&H555C5D&}until invesigation\N\N\N\N\N\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\hService interruption has affected 70,000 people
+Dialogue: 0,0:21:58.51,0:21:58.55,TypePlaceholder,Text,0,0,0,,{=2}{\q2\fnTrebuchet MS\fs22\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(325.07,238.91)}Ikebukuro Station is{\c&H4434A1&\3c&HDFEEED&} locked down {\c&HEBF3F8&\3c&H555C5D&}until invesigation\N\N\N\N\N\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\hService interruption has affected 70,000 people
+Dialogue: 0,0:21:58.55,0:21:58.59,TypePlaceholder,Text,0,0,0,,{=2}{\q2\fnTrebuchet MS\fs22\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(324.54,239.07)}Ikebukuro Station is{\c&H4434A1&\3c&HDFEEED&} locked down {\c&HEBF3F8&\3c&H555C5D&}until invesigation\N\N\N\N\N\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\hService interruption has affected 70,000 people
+Dialogue: 0,0:21:58.60,0:21:58.63,TypePlaceholder,Text,0,0,0,,{=2}{\q2\fnTrebuchet MS\fs22\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(324.24,239.25)}Ikebukuro Station is{\c&H4434A1&\3c&HDFEEED&} locked down {\c&HEBF3F8&\3c&H555C5D&}until invesigation\N\N\N\N\N\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\hService interruption has affected 70,000 people
+Dialogue: 0,0:21:58.64,0:21:58.68,TypePlaceholder,Text,0,0,0,,{=2}{\q2\fnTrebuchet MS\fs22\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(324.18,239.43)}Ikebukuro Station is{\c&H4434A1&\3c&HDFEEED&} locked down {\c&HEBF3F8&\3c&H555C5D&}until invesigation\N\N\N\N\N\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\hService interruption has affected 70,000 people
+Dialogue: 0,0:21:58.69,0:21:58.72,TypePlaceholder,Text,0,0,0,,{=2}{\q2\fnTrebuchet MS\fs22\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(324.23,239.64)}Ikebukuro Station is{\c&H4434A1&\3c&HDFEEED&} locked down {\c&HEBF3F8&\3c&H555C5D&}until invesigation\N\N\N\N\N\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\hService interruption has affected 70,000 people
+Dialogue: 0,0:21:58.72,0:21:58.76,TypePlaceholder,Text,0,0,0,,{=2}{\q2\fnTrebuchet MS\fs22\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(324.48,239.83)}Ikebukuro Station is{\c&H4434A1&\3c&HDFEEED&} locked down {\c&HEBF3F8&\3c&H555C5D&}until invesigation\N\N\N\N\N\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\hService interruption has affected 70,000 people
+Dialogue: 0,0:21:58.76,0:21:58.80,TypePlaceholder,Text,0,0,0,,{=2}{\q2\fnTrebuchet MS\fs22\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(324.9,239.99)}Ikebukuro Station is{\c&H4434A1&\3c&HDFEEED&} locked down {\c&HEBF3F8&\3c&H555C5D&}until invesigation\N\N\N\N\N\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\hService interruption has affected 70,000 people
+Dialogue: 0,0:21:58.80,0:21:58.84,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(251.5,97.5)}Breaking
+Dialogue: 0,0:21:58.80,0:21:58.84,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(478,75)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:21:58.80,0:21:58.84,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(473.5,126.5)}Was it a collision with a large animal?
+Dialogue: 0,0:21:58.82,0:22:01.32,Default,NTP,0,0,0,,Has a high-level demon like this\Never shown up in the city before?
+Dialogue: 0,0:21:58.84,0:21:58.89,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(252.08,97.58)}Breaking
+Dialogue: 0,0:21:58.84,0:21:58.89,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(478.58,75.08)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:21:58.84,0:21:58.89,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(474.08,126.58)}Was it a collision with a large animal?
+Dialogue: 0,0:21:58.90,0:21:58.93,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(252.76,97.7)}Breaking
+Dialogue: 0,0:21:58.90,0:21:58.93,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(479.26,75.2)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:21:58.90,0:21:58.93,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(474.76,126.7)}Was it a collision with a large animal?
+Dialogue: 0,0:21:58.94,0:21:58.97,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(253.5,97.78)}Breaking
+Dialogue: 0,0:21:58.94,0:21:58.97,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(480,75.28)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:21:58.94,0:21:58.97,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(475.5,126.78)}Was it a collision with a large animal?
+Dialogue: 0,0:21:58.98,0:21:59.01,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(254.28,97.83)}Breaking
+Dialogue: 0,0:21:58.98,0:21:59.01,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(480.78,75.33)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:21:58.98,0:21:59.01,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(476.28,126.83)}Was it a collision with a large animal?
+Dialogue: 0,0:21:59.01,0:21:59.05,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(255.04,97.84)}Breaking
+Dialogue: 0,0:21:59.01,0:21:59.05,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(481.54,75.34)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:21:59.01,0:21:59.05,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(477.04,126.84)}Was it a collision with a large animal?
+Dialogue: 0,0:21:59.05,0:21:59.09,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(255.79,97.85)}Breaking
+Dialogue: 0,0:21:59.05,0:21:59.09,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(482.29,75.35)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:21:59.05,0:21:59.09,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(477.79,126.85)}Was it a collision with a large animal?
+Dialogue: 0,0:21:59.09,0:21:59.14,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(256.49,97.83)}Breaking
+Dialogue: 0,0:21:59.09,0:21:59.14,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(482.99,75.33)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:21:59.09,0:21:59.14,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(478.49,126.83)}Was it a collision with a large animal?
+Dialogue: 0,0:21:59.14,0:21:59.18,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(257.16,97.77)}Breaking
+Dialogue: 0,0:21:59.14,0:21:59.18,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(483.66,75.27)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:21:59.14,0:21:59.18,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(479.16,126.77)}Was it a collision with a large animal?
+Dialogue: 0,0:21:59.19,0:21:59.22,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(257.77,97.66)}Breaking
+Dialogue: 0,0:21:59.19,0:21:59.22,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(484.27,75.16)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:21:59.19,0:21:59.22,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(479.77,126.66)}Was it a collision with a large animal?
+Dialogue: 0,0:21:59.23,0:21:59.26,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(258.3,97.53)}Breaking
+Dialogue: 0,0:21:59.23,0:21:59.26,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(484.8,75.03)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:21:59.23,0:21:59.26,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(480.3,126.53)}Was it a collision with a large animal?
+Dialogue: 0,0:21:59.27,0:21:59.30,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(258.78,97.38)}Breaking
+Dialogue: 0,0:21:59.27,0:21:59.30,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(485.28,74.88)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:21:59.27,0:21:59.30,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(480.78,126.38)}Was it a collision with a large animal?
+Dialogue: 0,0:21:59.31,0:21:59.34,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(259.14,97.2)}Breaking
+Dialogue: 0,0:21:59.31,0:21:59.34,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(485.64,74.69)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:21:59.31,0:21:59.34,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(481.14,126.2)}Was it a collision with a large animal?
+Dialogue: 0,0:21:59.34,0:21:59.39,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(259.34,97)}Breaking
+Dialogue: 0,0:21:59.34,0:21:59.39,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(485.84,74.5)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:21:59.34,0:21:59.39,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(481.34,126)}Was it a collision with a large animal?
+Dialogue: 0,0:21:59.39,0:21:59.43,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(259.41,96.83)}Breaking
+Dialogue: 0,0:21:59.39,0:21:59.43,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(485.91,74.33)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:21:59.39,0:21:59.43,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(481.41,125.83)}Was it a collision with a large animal?
+Dialogue: 0,0:21:59.43,0:21:59.47,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(259.44,96.63)}Breaking
+Dialogue: 0,0:21:59.43,0:21:59.47,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(485.94,74.13)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:21:59.43,0:21:59.47,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(481.44,125.63)}Was it a collision with a large animal?
+Dialogue: 0,0:21:59.48,0:21:59.51,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(259.31,96.44)}Breaking
+Dialogue: 0,0:21:59.48,0:21:59.51,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(485.81,73.94)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:21:59.48,0:21:59.51,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(481.31,125.44)}Was it a collision with a large animal?
+Dialogue: 0,0:21:59.52,0:21:59.55,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(258.98,96.28)}Breaking
+Dialogue: 0,0:21:59.52,0:21:59.55,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(485.48,73.78)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:21:59.52,0:21:59.55,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(480.98,125.28)}Was it a collision with a large animal?
+Dialogue: 0,0:21:59.56,0:21:59.59,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(258.54,96.17)}Breaking
+Dialogue: 0,0:21:59.56,0:21:59.59,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(485.04,73.67)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:21:59.56,0:21:59.59,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(480.54,125.17)}Was it a collision with a large animal?
+Dialogue: 0,0:21:59.60,0:21:59.64,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(258.07,96.04)}Breaking
+Dialogue: 0,0:21:59.60,0:21:59.64,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(484.57,73.54)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:21:59.60,0:21:59.64,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(480.07,125.04)}Was it a collision with a large animal?
+Dialogue: 0,0:21:59.64,0:21:59.68,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(257.63,95.91)}Breaking
+Dialogue: 0,0:21:59.64,0:21:59.68,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(484.13,73.41)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:21:59.64,0:21:59.68,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(479.63,124.91)}Was it a collision with a large animal?
+Dialogue: 0,0:21:59.68,0:21:59.72,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(257.2,95.81)}Breaking
+Dialogue: 0,0:21:59.68,0:21:59.72,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(483.7,73.31)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:21:59.68,0:21:59.72,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(479.2,124.81)}Was it a collision with a large animal?
+Dialogue: 0,0:21:59.72,0:21:59.76,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(256.81,95.71)}Breaking
+Dialogue: 0,0:21:59.72,0:21:59.76,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(483.31,73.21)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:21:59.72,0:21:59.76,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(478.81,124.71)}Was it a collision with a large animal?
+Dialogue: 0,0:21:59.77,0:21:59.80,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(256.47,95.64)}Breaking
+Dialogue: 0,0:21:59.77,0:21:59.80,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(482.97,73.14)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:21:59.77,0:21:59.80,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(478.47,124.64)}Was it a collision with a large animal?
+Dialogue: 0,0:21:59.81,0:21:59.84,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(256.18,95.59)}Breaking
+Dialogue: 0,0:21:59.81,0:21:59.84,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(482.68,73.09)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:21:59.81,0:21:59.84,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(478.18,124.59)}Was it a collision with a large animal?
+Dialogue: 0,0:21:59.85,0:21:59.89,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(255.94,95.56)}Breaking
+Dialogue: 0,0:21:59.85,0:21:59.89,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(482.44,73.06)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:21:59.85,0:21:59.89,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(477.94,124.56)}Was it a collision with a large animal?
+Dialogue: 0,0:21:59.90,0:21:59.93,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(255.74,95.56)}Breaking
+Dialogue: 0,0:21:59.90,0:21:59.93,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(482.24,73.06)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:21:59.90,0:21:59.93,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(477.74,124.56)}Was it a collision with a large animal?
+Dialogue: 0,0:21:59.93,0:21:59.97,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(255.57,95.58)}Breaking
+Dialogue: 0,0:21:59.93,0:21:59.97,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(482.07,73.08)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:21:59.93,0:21:59.97,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(477.57,124.58)}Was it a collision with a large animal?
+Dialogue: 0,0:21:59.97,0:22:00.01,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(255.47,95.64)}Breaking
+Dialogue: 0,0:21:59.97,0:22:00.01,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(481.97,73.14)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:21:59.97,0:22:00.01,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(477.47,124.64)}Was it a collision with a large animal?
+Dialogue: 0,0:22:00.01,0:22:00.05,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(255.37,95.72)}Breaking
+Dialogue: 0,0:22:00.01,0:22:00.05,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(481.87,73.22)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:22:00.01,0:22:00.05,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(477.37,124.72)}Was it a collision with a large animal?
+Dialogue: 0,0:22:00.06,0:22:00.09,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(255.32,95.84)}Breaking
+Dialogue: 0,0:22:00.06,0:22:00.09,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(481.82,73.34)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:22:00.06,0:22:00.09,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(477.32,124.84)}Was it a collision with a large animal?
+Dialogue: 0,0:22:00.10,0:22:00.14,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(255.3,96.01)}Breaking
+Dialogue: 0,0:22:00.10,0:22:00.14,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(481.8,73.51)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:22:00.10,0:22:00.14,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(477.3,125.01)}Was it a collision with a large animal?
+Dialogue: 0,0:22:00.15,0:22:00.18,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(255.3,96.19)}Breaking
+Dialogue: 0,0:22:00.15,0:22:00.18,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(481.8,73.69)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:22:00.15,0:22:00.18,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(477.3,125.19)}Was it a collision with a large animal?
+Dialogue: 0,0:22:00.19,0:22:00.22,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(255.3,96.47)}Breaking
+Dialogue: 0,0:22:00.19,0:22:00.22,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(481.8,73.97)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:22:00.19,0:22:00.22,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(477.3,125.47)}Was it a collision with a large animal?
+Dialogue: 0,0:22:00.22,0:22:00.26,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(255.31,96.68)}Breaking
+Dialogue: 0,0:22:00.22,0:22:00.26,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(481.81,74.18)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:22:00.22,0:22:00.26,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(477.31,125.68)}Was it a collision with a large animal?
+Dialogue: 0,0:22:00.26,0:22:00.30,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(255.33,96.95)}Breaking
+Dialogue: 0,0:22:00.26,0:22:00.30,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(481.84,74.45)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:22:00.26,0:22:00.30,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(477.34,125.95)}Was it a collision with a large animal?
+Dialogue: 0,0:22:00.30,0:22:00.35,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(255.37,97.19)}Breaking
+Dialogue: 0,0:22:00.30,0:22:00.35,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(481.87,74.69)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:22:00.30,0:22:00.35,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(477.37,126.19)}Was it a collision with a large animal?
+Dialogue: 0,0:22:00.36,0:22:00.39,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(255.45,97.47)}Breaking
+Dialogue: 0,0:22:00.36,0:22:00.39,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(481.95,74.97)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:22:00.36,0:22:00.39,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(477.45,126.47)}Was it a collision with a large animal?
+Dialogue: 0,0:22:00.40,0:22:00.43,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(255.56,97.72)}Breaking
+Dialogue: 0,0:22:00.40,0:22:00.43,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(482.06,75.22)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:22:00.40,0:22:00.43,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(477.56,126.72)}Was it a collision with a large animal?
+Dialogue: 0,0:22:00.44,0:22:00.47,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(482.24,75.44)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:22:00.44,0:22:00.47,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(477.74,126.94)}Was it a collision with a large animal?
+Dialogue: 0,0:22:00.44,0:22:00.47,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(255.74,97.94)}Breaking
+Dialogue: 0,0:22:00.48,0:22:00.51,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(255.94,98.14)}Breaking
+Dialogue: 0,0:22:00.48,0:22:00.51,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(482.44,75.64)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:22:00.48,0:22:00.51,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(477.94,127.14)}Was it a collision with a large animal?
+Dialogue: 0,0:22:00.51,0:22:00.55,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(256.14,98.28)}Breaking
+Dialogue: 0,0:22:00.51,0:22:00.55,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(482.64,75.78)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:22:00.51,0:22:00.55,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(478.14,127.28)}Was it a collision with a large animal?
+Dialogue: 0,0:22:00.55,0:22:00.60,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(256.33,98.41)}Breaking
+Dialogue: 0,0:22:00.55,0:22:00.60,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(482.83,75.91)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:22:00.55,0:22:00.60,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(478.33,127.41)}Was it a collision with a large animal?
+Dialogue: 0,0:22:00.60,0:22:00.64,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(256.65,98.44)}Breaking
+Dialogue: 0,0:22:00.60,0:22:00.64,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(483.16,75.94)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:22:00.60,0:22:00.64,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(478.66,127.44)}Was it a collision with a large animal?
+Dialogue: 0,0:22:00.65,0:22:00.68,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(257.06,98.43)}Breaking
+Dialogue: 0,0:22:00.65,0:22:00.68,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(483.56,75.93)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:22:00.65,0:22:00.68,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(479.06,127.43)}Was it a collision with a large animal?
+Dialogue: 0,0:22:00.69,0:22:00.72,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(257.55,98.36)}Breaking
+Dialogue: 0,0:22:00.69,0:22:00.72,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(484.05,75.86)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:22:00.69,0:22:00.72,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(479.55,127.36)}Was it a collision with a large animal?
+Dialogue: 0,0:22:00.73,0:22:00.76,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(258.15,98.17)}Breaking
+Dialogue: 0,0:22:00.73,0:22:00.76,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(484.65,75.67)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:22:00.73,0:22:00.76,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(480.15,127.17)}Was it a collision with a large animal?
+Dialogue: 0,0:22:00.77,0:22:00.80,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(258.9,97.91)}Breaking
+Dialogue: 0,0:22:00.77,0:22:00.80,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(485.4,75.41)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:22:00.77,0:22:00.80,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(480.9,126.91)}Was it a collision with a large animal?
+Dialogue: 0,0:22:00.80,0:22:00.85,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(259.73,97.61)}Breaking
+Dialogue: 0,0:22:00.80,0:22:00.85,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(486.23,75.11)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:22:00.80,0:22:00.85,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(481.73,126.61)}Was it a collision with a large animal?
+Dialogue: 0,0:22:00.85,0:22:00.89,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(260.65,97.27)}Breaking
+Dialogue: 0,0:22:00.85,0:22:00.89,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(487.15,74.77)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:22:00.85,0:22:00.89,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(482.65,126.27)}Was it a collision with a large animal?
+Dialogue: 0,0:22:00.89,0:22:00.93,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(261.63,96.89)}Breaking
+Dialogue: 0,0:22:00.89,0:22:00.93,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(488.13,74.39)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:22:00.89,0:22:00.93,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(483.63,125.89)}Was it a collision with a large animal?
+Dialogue: 0,0:22:00.93,0:22:00.97,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(262.65,96.5)}Breaking
+Dialogue: 0,0:22:00.93,0:22:00.97,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(489.15,74)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:22:00.93,0:22:00.97,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(484.65,125.5)}Was it a collision with a large animal?
+Dialogue: 0,0:22:00.98,0:22:01.01,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(263.75,96.1)}Breaking
+Dialogue: 0,0:22:00.98,0:22:01.01,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(490.25,73.6)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:22:00.98,0:22:01.01,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(485.75,125.1)}Was it a collision with a large animal?
+Dialogue: 0,0:22:01.02,0:22:01.05,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(264.91,95.69)}Breaking
+Dialogue: 0,0:22:01.02,0:22:01.05,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(491.41,73.19)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:22:01.02,0:22:01.05,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(486.91,124.69)}Was it a collision with a large animal?
+Dialogue: 0,0:22:01.06,0:22:01.10,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(266.1,95.27)}Breaking
+Dialogue: 0,0:22:01.06,0:22:01.10,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(492.6,72.77)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:22:01.06,0:22:01.10,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(488.1,124.27)}Was it a collision with a large animal?
+Dialogue: 0,0:22:01.10,0:22:01.14,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(267.3,94.86)}Breaking
+Dialogue: 0,0:22:01.10,0:22:01.14,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(493.8,72.36)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:22:01.10,0:22:01.14,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(489.3,123.86)}Was it a collision with a large animal?
+Dialogue: 0,0:22:01.14,0:22:01.18,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(268.51,94.46)}Breaking
+Dialogue: 0,0:22:01.14,0:22:01.18,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(495.01,71.96)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:22:01.14,0:22:01.18,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(490.51,123.46)}Was it a collision with a large animal?
+Dialogue: 0,0:22:01.18,0:22:01.22,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(269.69,94.08)}Breaking
+Dialogue: 0,0:22:01.18,0:22:01.22,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(496.19,71.58)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:22:01.18,0:22:01.22,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(491.69,123.08)}Was it a collision with a large animal?
+Dialogue: 0,0:22:01.22,0:22:01.26,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(270.83,93.75)}Breaking
+Dialogue: 0,0:22:01.22,0:22:01.26,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(497.33,71.25)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:22:01.22,0:22:01.26,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(492.83,122.75)}Was it a collision with a large animal?
+Dialogue: 0,0:22:01.27,0:22:01.30,TypePlaceholder,Text,0,0,0,,{=5}{\fnArial\fs18\b1\bord0\c&HE2EEF2&\3c&H555C5D&\pos(271.93,93.44)}Breaking
+Dialogue: 0,0:22:01.27,0:22:01.30,TypePlaceholder,Text,0,0,0,,{=4}{\fnTrebuchet MS\fs14.3\b1\bord1.5\c&H5049BE&\3c&HE6F1F1&\pos(498.43,70.94)}Collision {\c&H606A6B&\fnTrebuchet MS}on the Yamanote Line at Ikebukuro Station
+Dialogue: 0,0:22:01.27,0:22:01.30,TypePlaceholder,Text,0,0,0,,{=3}{\fnTrebuchet MS\fs16.5\b1\bord1.8\c&HEBF3F8&\3c&H555C5D&\pos(493.93,122.44)}Was it a collision with a large animal?
+Dialogue: 0,0:22:01.32,0:22:03.27,Default,NTP,0,0,0,,{\an8}Not that I remember!
+Dialogue: 0,0:23:35.10,0:23:40.09,CARTELLI,SIGN,0,0,0,,{\blur1.3\fs16\fsp-1.3\bord0.1\shad1\fnTimes New Roman\3c&H000000&\4c&H000000&\c&HFFFFFF&\1a&H17&\b0\pos(320,150.616)}Next Time
+Dialogue: 0,0:23:35.10,0:23:40.09,CARTELLI,SIGN,0,0,0,,{\blur1.3\an2\fs21\fsp-0.8\bord0.1\shad1\fnTimes New Roman\3c&H000000&\4c&H000000&\c&HFFFFFF&\1a&H17&\b0\pos(320,230.083)}"In the Falling Snow"
+
