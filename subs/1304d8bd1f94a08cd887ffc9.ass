@@ -1,0 +1,346 @@
+[Script Info]
+Title: English (US)
+Original Script: kodansha  [http://www.crunchyroll.com/user/kodansha]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+YCbCr Matrix: TV.709
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: italicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashback italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashbacktop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0018,0
+Style: flashbackitalicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: overlaptop,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap italics,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: sign_Arial,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_ArialBlack,Arial Black,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_CourierNew,Courier New,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_ComicSansMS,Comic Sans MS,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_Georgia,Georgia,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_Impact,Impact,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_TimesNewRoman,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_TrebuchetMS,Trebuchet MS,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_Verdana,Verdana,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.74,0:00:04.49,main,ZAMDO,0000,0000,0000,,Playtime is over.
+Dialogue: 0,0:00:04.49,0:00:06.91,main,ZAMDO,0000,0000,0000,,Show yourself, Jubatus.
+Dialogue: 0,0:00:07.75,0:00:09.46,sign_TimesNewRoman,SIGN,0000,0000,0000,,{\b0\c&H262112&\3c&HF3F3F1&\shad0\bord4\fs16\pos(321,262)\fad(271,1)}<<Jubatus>>
+Dialogue: 0,0:00:09.99,0:00:11.21,main,LIGHT,0000,0000,0000,,Gale Flash!
+Dialogue: 0,0:00:15.79,0:00:18.72,italics,LIGHT/ID,0000,0000,0000,,I'll force it back before it breaks!
+Dialogue: 0,0:00:20.90,0:00:22.73,main,LIGHT,0000,0000,0000,,He's using a sword at the same time?
+Dialogue: 0,0:00:30.81,0:00:34.84,main,ZAMDO,0000,0000,0000,,Not so spirited anymore, huh?
+Dialogue: 0,0:00:38.82,0:00:41.20,main,AYLA,0000,0000,0000,,What are you going to do, Ms. Monica?
+Dialogue: 0,0:00:42.20,0:00:44.78,main,MONICA,0000,0000,0000,,Rescue my dad and the others,
+Dialogue: 0,0:00:44.78,0:00:46.75,main,MONICA,0000,0000,0000,,and make a sword for Light.
+Dialogue: 0,0:00:46.75,0:00:47.78,main,AYLA,0000,0000,0000,,What?!
+Dialogue: 0,0:01:08.43,0:01:09.77,main,NOA,0000,0000,0000,,What happened?
+Dialogue: 0,0:01:10.35,0:01:13.53,main,HOLY SISTER,0000,0000,0000,,Everything is going according to plan.
+Dialogue: 0,0:02:50.41,0:02:54.42,sign_TimesNewRoman,EPTITLE,0000,0000,0000,,{\b0\an8\fs16\c&H262112&\3c&HFFFFFF&\shad0\bord3\blur1\fad(525,437)\pos(115,20)}Episode 8\N{\fs15\fscx75}The Indomitable Torch Flame
+Dialogue: 0,0:02:52.28,0:02:54.42,main,IVAL,0000,0000,0000,,Damn it. I can't move.
+Dialogue: 0,0:02:55.42,0:02:59.67,main,DOUG,0000,0000,0000,,Sit tight until Zamdo comes back.
+Dialogue: 0,0:03:03.29,0:03:05.86,main,AYLA,0000,0000,0000,,Everyone's tied up inside.
+Dialogue: 0,0:03:05.86,0:03:09.18,main,MONICA,0000,0000,0000,,It's a good thing we never fixed this wall.
+Dialogue: 0,0:03:11.95,0:03:13.78,main,MONICA,0000,0000,0000,,We've gotta rescue them quick.
+Dialogue: 0,0:03:13.78,0:03:15.64,main,AYLA,0000,0000,0000,,But how?
+Dialogue: 0,0:03:15.64,0:03:17.55,main,AYLA,0000,0000,0000,,There are guards at the door.
+Dialogue: 0,0:03:18.43,0:03:19.49,main,MONICA,0000,0000,0000,,Ayla...
+Dialogue: 0,0:03:20.87,0:03:23.57,main,MONICA,0000,0000,0000,,You got that thing I gave you yesterday?
+Dialogue: 0,0:03:24.20,0:03:25.16,main,AYLA,0000,0000,0000,,What thing?
+Dialogue: 0,0:03:26.12,0:03:27.55,main,AYLA,0000,0000,0000,,Oh, that thing.
+Dialogue: 0,0:03:28.33,0:03:29.58,main,AYLA,0000,0000,0000,,Yes.
+Dialogue: 0,0:03:33.93,0:03:36.79,main,MONICA,0000,0000,0000,,Hey, you scoundrels!
+Dialogue: 0,0:03:36.79,0:03:37.71,main,MERCHANT 1,0000,0000,0000,,What?
+Dialogue: 0,0:03:37.71,0:03:39.84,main,MONICA,0000,0000,0000,,I'm over here!
+Dialogue: 0,0:03:39.84,0:03:41.19,main,MONICA,0000,0000,0000,,Catch me if you can!
+Dialogue: 0,0:03:41.19,0:03:42.82,main,MERCHANT 2,0000,0000,0000,,It's that girl!
+Dialogue: 0,0:03:42.82,0:03:44.34,main,MERCHANT 1,0000,0000,0000,,After her! Get her!
+Dialogue: 0,0:03:47.04,0:03:48.85,main,AYLA,0000,0000,0000,,Now's my chance.
+Dialogue: 0,0:03:50.42,0:03:53.35,main,IVAL,0000,0000,0000,,Damn. If I could just move my arms...
+Dialogue: 0,0:03:54.17,0:03:56.03,main,AYLA,0000,0000,0000,,Hold still, please.
+Dialogue: 0,0:03:57.58,0:03:58.98,main,IVAL,0000,0000,0000,,Where'd you come from?
+Dialogue: 0,0:03:58.98,0:04:00.98,main,AYLA,0000,0000,0000,,Is everyone all right?
+Dialogue: 0,0:04:00.98,0:04:01.92,main,IVAL,0000,0000,0000,,Yeah.
+Dialogue: 0,0:04:01.92,0:04:03.84,main,AYLA,0000,0000,0000,,I'll cut those chains right away.
+Dialogue: 0,0:04:03.84,0:04:04.65,main,IVAR,0000,0000,0000,,What?
+Dialogue: 0,0:04:04.65,0:04:06.12,main,CAIN,0000,0000,0000,,Cut chains?
+Dialogue: 0,0:04:06.12,0:04:08.99,main,CAIN,0000,0000,0000,,Does this little girl have a skill?
+Dialogue: 0,0:04:10.83,0:04:12.05,main,IVAL,0000,0000,0000,,What's that?
+Dialogue: 0,0:04:17.22,0:04:19.96,main,AYLA,0000,0000,0000,,Ms. Monica's special scissors.
+Dialogue: 0,0:04:22.19,0:04:23.22,main,MONICA,0000,0000,0000,,All right.
+Dialogue: 0,0:04:24.64,0:04:25.59,main,MONICA,0000,0000,0000,,These will do.
+Dialogue: 0,0:04:27.62,0:04:29.10,main,MERCHANT 1,0000,0000,0000,,Stop!
+Dialogue: 0,0:04:29.93,0:04:31.39,main,MONICA,0000,0000,0000,,How's this?
+Dialogue: 0,0:04:32.07,0:04:33.39,main,MONICA,0000,0000,0000,,Super Forge!
+Dialogue: 0,0:04:35.39,0:04:36.81,main,MERCHANT 1,0000,0000,0000,,Give yourself up!
+Dialogue: 0,0:04:36.81,0:04:38.52,main,MERCHANT 2,0000,0000,0000,,You brat!
+Dialogue: 0,0:04:40.77,0:04:42.18,main,MERCHANT 2,0000,0000,0000,,What the heck is this?
+Dialogue: 0,0:04:43.53,0:04:46.66,main,MONICA,0000,0000,0000,,I used my skill to make \Nthose copper plates soft.
+Dialogue: 0,0:04:50.16,0:04:52.36,main,MERCHANT 1,0000,0000,0000,,Now it's hard!
+Dialogue: 0,0:04:52.36,0:04:54.79,main,MERCHANT 2,0000,0000,0000,,We can't move like this!
+Dialogue: 0,0:04:56.02,0:04:59.67,main,MONICA,0000,0000,0000,,Once it hardens, you'll have \Na hard time getting out.
+Dialogue: 0,0:04:59.67,0:05:01.60,main,MONICA,0000,0000,0000,,How do you like me now?
+Dialogue: 0,0:05:02.28,0:05:04.80,main,MONICA,0000,0000,0000,,Anyway, bye!
+Dialogue: 0,0:05:04.80,0:05:08.05,main,MERCHANT 1,0000,0000,0000,,Hey, wait! You brat!
+Dialogue: 0,0:05:08.56,0:05:10.05,main,MERCHANT 2,0000,0000,0000,,Damn it!
+Dialogue: 0,0:05:14.38,0:05:15.43,main,MONICA,0000,0000,0000,,Okay.
+Dialogue: 0,0:05:17.19,0:05:19.54,main,MONICA,0000,0000,0000,,Huh? Ayla!
+Dialogue: 0,0:05:19.54,0:05:21.56,main,AYLA,0000,0000,0000,,I got caught.
+Dialogue: 0,0:05:22.75,0:05:26.20,main,DOUG,0000,0000,0000,,You know what'll happen \Nto this kid if you move?
+Dialogue: 0,0:05:32.66,0:05:34.19,italics,MONICA/ID,0000,0000,0000,,With this, we could...
+Dialogue: 0,0:05:41.95,0:05:43.00,italics,AYLA/ID,0000,0000,0000,,That's...
+Dialogue: 0,0:05:49.67,0:05:50.89,main,MONICA,0000,0000,0000,,Here we go!
+Dialogue: 0,0:05:59.03,0:06:00.23,main,DOUG,0000,0000,0000,,So bright!
+Dialogue: 0,0:06:00.50,0:06:01.73,main,IVAL,0000,0000,0000,,Now!
+Dialogue: 0,0:06:03.98,0:06:05.09,main,DOUG,0000,0000,0000,,Ow, ow!
+Dialogue: 0,0:06:05.09,0:06:06.35,main,IVAL,0000,0000,0000,,Tie him up!
+Dialogue: 0,0:06:06.35,0:06:07.24,main,CAIN,0000,0000,0000,,Yes, boss!
+Dialogue: 0,0:06:09.75,0:06:11.86,main,MONICA,0000,0000,0000,,Nice work, Ayla.
+Dialogue: 0,0:06:11.86,0:06:14.87,main,MONICA,0000,0000,0000,,You knew what that rock was for \Nbecause of your Appraisal skill.
+Dialogue: 0,0:06:14.87,0:06:21.28,main,AYLA,0000,0000,0000,,Yes. It's a Flash Stone that \Nshines brightly when struck.
+Dialogue: 0,0:06:21.28,0:06:22.75,main,MONICA,0000,0000,0000,,Exactly.
+Dialogue: 0,0:06:22.75,0:06:26.63,main,DOUG,0000,0000,0000,,Appraisal? Who is this kid?
+Dialogue: 0,0:06:27.95,0:06:31.64,main,AYLA,0000,0000,0000,,Underestimate children,\Nand you'll pay for it dearly.
+Dialogue: 0,0:06:33.43,0:06:34.55,main,IVAL,0000,0000,0000,,Honestly...
+Dialogue: 0,0:06:37.49,0:06:40.02,main,MONICA,0000,0000,0000,,Dad, let me use the workshop.
+Dialogue: 0,0:06:40.02,0:06:44.02,main,MONICA,0000,0000,0000,,Light's fighting Zamdo\Nand needs a sword from me.
+Dialogue: 0,0:06:50.63,0:06:52.16,main,IVAL,0000,0000,0000,,Do as you wish.
+Dialogue: 0,0:06:53.91,0:06:56.79,main,IVAL,0000,0000,0000,,You're one of our blacksmiths, too.
+Dialogue: 0,0:06:57.11,0:06:58.31,main,MONICA,0000,0000,0000,,Dad...
+Dialogue: 0,0:06:59.86,0:07:03.29,main,IVAL,0000,0000,0000,,The stretching will go faster \Nwith my Quick Work skill.
+Dialogue: 0,0:07:03.29,0:07:06.72,main,MONICA,0000,0000,0000,,Got it. Then I'll finish the blade.
+Dialogue: 0,0:07:08.16,0:07:09.30,main,MERCHANT 1,0000,0000,0000,,It won't open!
+Dialogue: 0,0:07:09.30,0:07:11.10,top,MERCHANT 2,0000,0000,0000,,Doug, what's going on in there?
+Dialogue: 0,0:07:09.30,0:07:12.80,main,CAIN,0000,0000,0000,,Boss, the Blackbird Merchant \NGroup guys are outside!
+Dialogue: 0,0:07:11.10,0:07:12.80,top,MERCHANT 1,0000,0000,0000,,Hey, open up!
+Dialogue: 0,0:07:12.80,0:07:15.01,main,IVAL,0000,0000,0000,,We'll barricade ourselves in if we have to!
+Dialogue: 0,0:07:15.01,0:07:17.43,main,IVAL,0000,0000,0000,,We'll protect this place with our lives!
+Dialogue: 0,0:07:17.43,0:07:20.43,main,IVAL,0000,0000,0000,,Let's show them how tough tradesmen can be!
+Dialogue: 0,0:07:20.43,0:07:22.44,main,ALL,0000,0000,0000,,Yeah!
+Dialogue: 0,0:07:42.21,0:07:44.30,main,MONICA,0000,0000,0000,,This brings back memories.
+Dialogue: 0,0:07:45.18,0:07:47.17,main,IVAL,0000,0000,0000,,There's no time to get nostalgic.
+Dialogue: 0,0:07:47.17,0:07:49.21,main,IVAL,0000,0000,0000,,We're making a sword for Light, right?
+Dialogue: 0,0:07:50.02,0:07:52.22,main,IVAL,0000,0000,0000,,The rest is up to you.
+Dialogue: 0,0:07:54.58,0:07:57.04,italics,MONICA/ID,0000,0000,0000,,It's been half a year since I made a sword.
+Dialogue: 0,0:07:59.99,0:08:07.44,italics,MONICA/ID,0000,0000,0000,,I don't know if swords \Nare good or bad, but...
+Dialogue: 0,0:08:09.23,0:08:10.93,italics,MONICA/ID,0000,0000,0000,,I won't hesitate anymore.
+Dialogue: 0,0:08:14.86,0:08:18.70,italics,MONICA/ID,0000,0000,0000,,This is my answer!
+Dialogue: 0,0:08:34.30,0:08:37.00,main,IVAL,0000,0000,0000,,I thought you were still just a kid.
+Dialogue: 0,0:08:42.34,0:08:44.75,main,IVAL,0000,0000,0000,,But you've learned to do \Nwhat needs to be done.
+Dialogue: 0,0:09:05.37,0:09:06.14,main,AYLA,0000,0000,0000,,Mr. Light!
+Dialogue: 0,0:09:06.14,0:09:07.14,main,MONICA,0000,0000,0000,,Light!
+Dialogue: 0,0:09:07.62,0:09:09.38,main,AYLA,0000,0000,0000,,Are you all right?
+Dialogue: 0,0:09:10.88,0:09:13.60,main,MONICA,0000,0000,0000,,Light, use this!
+Dialogue: 0,0:09:17.97,0:09:21.39,main,ZAMDO,0000,0000,0000,,There's no point in giving him a sword now.
+Dialogue: 0,0:09:21.39,0:09:22.97,main,ZAMDO,0000,0000,0000,,He's already taken a beating.
+Dialogue: 0,0:09:30.06,0:09:32.58,main,LIGHT,0000,0000,0000,,Well, this is a nice sword.
+Dialogue: 0,0:09:32.58,0:09:33.86,main,AYLA,0000,0000,0000,,Mr. Light!
+Dialogue: 0,0:09:33.86,0:09:35.05,main,ZAMDO,0000,0000,0000,,Oh?
+Dialogue: 0,0:09:38.29,0:09:42.37,main,LIGHT,0000,0000,0000,,Looks perfect for knocking \Nthis guy on his butt.
+Dialogue: 0,0:09:42.37,0:09:44.29,main,ZAMDO,0000,0000,0000,,Look who's talking.
+Dialogue: 0,0:09:44.29,0:09:46.62,main,ZAMDO,0000,0000,0000,,You can't even stand.
+Dialogue: 0,0:09:47.89,0:09:50.38,main,LIGHT,0000,0000,0000,,Ayla, toss me a skill fruit!
+Dialogue: 0,0:09:50.65,0:09:52.00,main,AYLA,0000,0000,0000,,Got it.
+Dialogue: 0,0:10:00.42,0:10:02.28,main,AYLA,0000,0000,0000,,It flew toward the enemy!
+Dialogue: 0,0:10:02.28,0:10:04.26,main,MONICA,0000,0000,0000,,That was wildly out of control!
+Dialogue: 0,0:10:04.26,0:10:07.91,main,ZAMDO,0000,0000,0000,,You'd throw a sacred skill fruit?
+Dialogue: 0,0:10:09.73,0:10:15.85,main,ZAMDO,0000,0000,0000,,Your skill is the sleeping \Npowder I nullified earlier.
+Dialogue: 0,0:10:15.85,0:10:17.65,main,ZAMDO,0000,0000,0000,,Don't you know?
+Dialogue: 0,0:10:17.93,0:10:22.42,main,ZAMDO,0000,0000,0000,,A person can eat a skill fruit \Nonly once in their life.
+Dialogue: 0,0:10:22.42,0:10:25.79,main,ZAMDO,0000,0000,0000,,Eating a second is guaranteed to \Nresult in death by poison.
+Dialogue: 0,0:10:25.79,0:10:28.66,main,ZAMDO,0000,0000,0000,,Everyone knows that's how the world works.
+Dialogue: 0,0:10:28.66,0:10:33.98,main,ZAMDO,0000,0000,0000,,I don't know what you intend to do,\Nbut you're out of options.
+Dialogue: 0,0:10:33.98,0:10:36.80,main,ZAMDO,0000,0000,0000,,Why not surrender gracefully?
+Dialogue: 0,0:10:36.80,0:10:40.21,main,LIGHT,0000,0000,0000,,Zamdo, I'll admit that you're strong.
+Dialogue: 0,0:10:40.21,0:10:44.35,main,LIGHT,0000,0000,0000,,But I'm going to become an adventurer \Nwho goes down in history.
+Dialogue: 0,0:10:45.22,0:10:48.73,main,LIGHT,0000,0000,0000,,I can't be beaten in a fight like this!
+Dialogue: 0,0:10:48.73,0:10:51.33,main,ZAMDO,0000,0000,0000,,"A fight like this?"
+Dialogue: 0,0:10:51.81,0:10:54.77,main,ZAMDO,0000,0000,0000,,You truly are an irritating brat!
+Dialogue: 0,0:10:59.37,0:11:01.38,main,ZAMDO,0000,0000,0000,,What will you do now?
+Dialogue: 0,0:11:02.53,0:11:06.03,main,ZAMDO,0000,0000,0000,,Bite into this fruit, and you'll \Ndie instantly from the poison.
+Dialogue: 0,0:11:06.03,0:11:08.90,main,ZAMDO,0000,0000,0000,,Don't bite it, and you'll suffocate to death.
+Dialogue: 0,0:11:09.83,0:11:12.22,main,ZAMDO,0000,0000,0000,,If you tap the ground and admit defeat,
+Dialogue: 0,0:11:12.22,0:11:15.22,main,ZAMDO,0000,0000,0000,,then I'll turn a blind eye to the workshop.
+Dialogue: 0,0:11:15.22,0:11:17.54,main,ZAMDO,0000,0000,0000,,I'll be capturing you, though.
+Dialogue: 0,0:11:17.54,0:11:19.80,main,ZAMDO,0000,0000,0000,,Surely that's better than dying.
+Dialogue: 0,0:11:19.80,0:11:20.83,main,MONICA,0000,0000,0000,,Light!
+Dialogue: 0,0:11:25.05,0:11:25.98,main,ZAMDO,0000,0000,0000,,What?
+Dialogue: 0,0:11:27.81,0:11:29.93,main,ZAMDO,0000,0000,0000,,I-Impossible!
+Dialogue: 0,0:11:38.98,0:11:40.32,main,MONICA & IVAL,0000,0000,0000,,Yeah!
+Dialogue: 0,0:11:41.26,0:11:42.74,main,ZAMDO,0000,0000,0000,,What did you do?
+Dialogue: 0,0:11:42.74,0:11:46.75,main,LIGHT,0000,0000,0000,,I am the Fruitmaster, Light Underwood.
+Dialogue: 0,0:11:46.75,0:11:49.75,main,LIGHT,0000,0000,0000,,I can eat as many skill fruits as I want.
+Dialogue: 0,0:11:50.36,0:11:52.25,main,ZAMDO,0000,0000,0000,,That's nonsense.
+Dialogue: 0,0:11:52.25,0:11:58.14,main,LIGHT,0000,0000,0000,,Now let's settle this just like \Nyou wanted, Mr. Evil Merchant.
+Dialogue: 0,0:12:03.01,0:12:06.51,main,LIGHT,0000,0000,0000,,Zamdo, I figured you would do that.
+Dialogue: 0,0:12:06.51,0:12:07.76,main,ZAMDO,0000,0000,0000,,What?
+Dialogue: 0,0:12:07.76,0:12:10.36,main,LIGHT,0000,0000,0000,,Shoving a skill fruit into someone's mouth
+Dialogue: 0,0:12:10.36,0:12:14.12,main,LIGHT,0000,0000,0000,,is something a guy who likes \Nto torture people would do.
+Dialogue: 0,0:12:14.12,0:12:17.48,main,ZAMDO,0000,0000,0000,,So you goaded me into doing it?
+Dialogue: 0,0:12:17.48,0:12:20.90,main,LIGHT,0000,0000,0000,,That throw had me worried, though.
+Dialogue: 0,0:12:21.22,0:12:23.21,main,LIGHT,0000,0000,0000,,Ayla, appraise me.
+Dialogue: 0,0:12:23.21,0:12:24.03,main,AYLA,0000,0000,0000,,Got it.
+Dialogue: 0,0:12:26.01,0:12:27.08,main,AYLA,0000,0000,0000,,"Torch Flame."
+Dialogue: 0,0:12:27.08,0:12:31.19,main,AYLA,0000,0000,0000,,This skill allows you to light your hands \Nor whatever you're holding on fire.
+Dialogue: 0,0:12:31.19,0:12:34.29,main,LIGHT,0000,0000,0000,,I see. It's a utility skill.
+Dialogue: 0,0:12:34.29,0:12:39.10,italics,ZAMDO/ID,0000,0000,0000,,Not only did he eat a fruit without dying,\Nbut he gained a new skill, too.
+Dialogue: 0,0:12:39.96,0:12:41.74,italics,ZAMDO/ID,0000,0000,0000,,Fruitmaster...
+Dialogue: 0,0:12:41.74,0:12:45.64,italics,ZAMDO/ID,0000,0000,0000,,I must admit that you defy common sense.
+Dialogue: 0,0:12:46.60,0:12:50.88,italics,ZAMDO/ID,0000,0000,0000,,No wonder the Holy Sister \Nis so interested in you.
+Dialogue: 0,0:13:07.92,0:13:09.72,main,HOLY SISTER,0000,0000,0000,,I didn't see that coming.
+Dialogue: 0,0:13:10.58,0:13:13.70,main,ZAMDO,0000,0000,0000,,I was ordered to capture you alive, but...
+Dialogue: 0,0:13:16.75,0:13:20.92,main,ZAMDO,0000,0000,0000,,I will risk everything \NI have to destroy you.
+Dialogue: 0,0:13:20.92,0:13:23.42,main,LIGHT,0000,0000,0000,,I'm glad you're taking me seriously.
+Dialogue: 0,0:13:23.42,0:13:25.76,main,LIGHT,0000,0000,0000,,I'll go all out, too.
+Dialogue: 0,0:13:28.02,0:13:30.80,main,LIGHT,0000,0000,0000,,No excuses, even if you lose.
+Dialogue: 0,0:13:31.07,0:13:33.06,main,IVAL,0000,0000,0000,,He enveloped his sword in fire!
+Dialogue: 0,0:13:33.46,0:13:34.31,main,ZAMDO,0000,0000,0000,,Go!
+Dialogue: 0,0:13:37.77,0:13:40.77,main,ZAMDO,0000,0000,0000,,Well, well. That's an interesting technique.
+Dialogue: 0,0:13:42.77,0:13:46.03,main,LIGHT,0000,0000,0000,,With this sword and these flames, \NI can even cut lightning!
+Dialogue: 0,0:13:46.03,0:13:47.28,main,LIGHT,0000,0000,0000,,Now then, Zamdo...
+Dialogue: 0,0:13:50.87,0:13:52.86,main,LIGHT,0000,0000,0000,,Let's settle this!
+Dialogue: 0,0:13:54.24,0:13:57.62,main,DOUG,0000,0000,0000,,How dare you slow us down!
+Dialogue: 0,0:13:58.34,0:14:00.38,main,DOUG,0000,0000,0000,,Boss, we'll assist you!
+Dialogue: 0,0:14:00.38,0:14:02.17,main,ZAMDO,0000,0000,0000,,Stay out of this!
+Dialogue: 0,0:14:02.17,0:14:05.17,main,DOUG,0000,0000,0000,,What? B-But boss...
+Dialogue: 0,0:14:05.17,0:14:07.58,main,ZAMDO,0000,0000,0000,,Don't ruin my fun.
+Dialogue: 0,0:14:08.55,0:14:12.01,main,LIGHT,0000,0000,0000,,Huh. So you're not just a \Ncommon bad guy after all.
+Dialogue: 0,0:14:12.01,0:14:17.79,main,ZAMDO,0000,0000,0000,,I won't be satisfied unless \NI destroy you myself.
+Dialogue: 0,0:14:19.19,0:14:21.60,main,LIGHT,0000,0000,0000,,This is my full power!
+Dialogue: 0,0:14:23.23,0:14:24.69,main,IVAL,0000,0000,0000,,What is that?!
+Dialogue: 0,0:14:25.90,0:14:27.69,main,CAIN,0000,0000,0000,,A lightning devil...
+Dialogue: 0,0:14:28.95,0:14:30.70,main,MONICA,0000,0000,0000,,And a fire beast?
+Dialogue: 0,0:14:30.70,0:14:32.20,main,MONICA,0000,0000,0000,,Light...
+Dialogue: 0,0:14:32.55,0:14:34.54,main,CAIN,0000,0000,0000,,That sword was made by Ms. Monica,
+Dialogue: 0,0:14:34.54,0:14:38.20,main,CAIN,0000,0000,0000,,but can it withstand the blazing temperature\Nof the fire and the power of the lightning?
+Dialogue: 0,0:14:38.20,0:14:42.08,main,ZAMDO,0000,0000,0000,,Looks like this will be the \Nlast attack for both of us.
+Dialogue: 0,0:14:42.08,0:14:43.19,main,LIGHT,0000,0000,0000,,Yeah.
+Dialogue: 0,0:14:43.59,0:14:45.99,italics,MONICA/ID,0000,0000,0000,,I poured my soul into that sword.
+Dialogue: 0,0:14:45.99,0:14:48.05,italics,MONICA/ID,0000,0000,0000,,Please don't let it break until it's over.
+Dialogue: 0,0:14:52.22,0:14:54.33,main,AYLA,0000,0000,0000,,Let's believe in Mr. Light.
+Dialogue: 0,0:14:54.33,0:14:56.60,main,AYLA,0000,0000,0000,,I'm sure he'll figure something out.
+Dialogue: 0,0:14:56.60,0:14:58.14,main,MONICA,0000,0000,0000,,Ayla...
+Dialogue: 0,0:14:58.14,0:15:00.35,main,LIGHT,0000,0000,0000,,Don't worry, Monica.
+Dialogue: 0,0:15:00.72,0:15:03.01,main,LIGHT,0000,0000,0000,,I promise I'll win with this sword.
+Dialogue: 0,0:15:05.94,0:15:06.82,main,MONICA,0000,0000,0000,,Okay.
+Dialogue: 0,0:15:09.27,0:15:11.74,main,MONICA,0000,0000,0000,,I choose to believe in you!
+Dialogue: 0,0:15:11.74,0:15:14.62,main,MONICA,0000,0000,0000,,Protect this workshop with that sword!
+Dialogue: 0,0:15:19.96,0:15:21.83,main,LIGHT,0000,0000,0000,,Blazing Lion Strike!
+Dialogue: 0,0:15:21.12,0:15:23.08,sign_TimesNewRoman,SIGN,0000,0000,0000,,{\clip(142,24,376,30)\pos(146,23)\an7\fs30\shad1\fad(107,1)\bord1\4c&H13436F&\3c&H0B3865&\c&H1A2AD4&}Blazing Lion Strike
+Dialogue: 0,0:15:21.12,0:15:23.08,sign_TimesNewRoman,SIGN,0000,0000,0000,,{\clip(142,30,376,36)\pos(146,23)\an7\fs30\shad1\fad(107,1)\bord1\4c&H13436F&\3c&H0B3865&\c&H1C33D3&}Blazing Lion Strike
+Dialogue: 0,0:15:21.12,0:15:23.08,sign_TimesNewRoman,SIGN,0000,0000,0000,,{\clip(142,36,376,42)\pos(146,23)\an7\fs30\shad1\fad(107,1)\bord1\4c&H13436F&\3c&H0B3865&\c&H1E3CD2&}Blazing Lion Strike
+Dialogue: 0,0:15:21.12,0:15:23.08,sign_TimesNewRoman,SIGN,0000,0000,0000,,{\clip(142,42,376,48)\pos(146,23)\an7\fs30\shad1\fad(107,1)\bord1\4c&H13436F&\3c&H0B3865&\c&H1F45D0&}Blazing Lion Strike
+Dialogue: 0,0:15:21.12,0:15:23.08,sign_TimesNewRoman,SIGN,0000,0000,0000,,{\clip(142,48,376,54)\pos(146,23)\an7\fs30\shad1\fad(107,1)\bord1\4c&H13436F&\3c&H0B3865&\c&H214ECF&}Blazing Lion Strike
+Dialogue: 0,0:15:21.12,0:15:23.08,sign_TimesNewRoman,SIGN,0000,0000,0000,,{\clip(142,54,376,60)\pos(146,23)\an7\fs30\shad1\fad(107,1)\bord1\4c&H13436F&\3c&H0B3865&\c&H2357CE&}Blazing Lion Strike
+Dialogue: 0,0:15:23.08,0:15:25.20,main,ZAMDO,0000,0000,0000,,Diabolos!
+Dialogue: 0,0:15:24.08,0:15:26.21,sign_TimesNewRoman,SIGN,0000,0000,0000,,{\clip(346,38,489,44)\pos(485,35)\an9\fs40\shad1\fad(107,1)\bord1\4c&H26303E&\3c&H0B3865&\c&H37BC4E&}Diabolos
+Dialogue: 0,0:15:24.08,0:15:26.21,sign_TimesNewRoman,SIGN,0000,0000,0000,,{\clip(346,44,489,50)\pos(485,35)\an9\fs40\shad1\fad(107,1)\bord1\4c&H26303E&\3c&H0B3865&\c&H3CC05C&}Diabolos
+Dialogue: 0,0:15:24.08,0:15:26.21,sign_TimesNewRoman,SIGN,0000,0000,0000,,{\clip(346,50,489,56)\pos(485,35)\an9\fs40\shad1\fad(107,1)\bord1\4c&H26303E&\3c&H0B3865&\c&H40C46A&}Diabolos
+Dialogue: 0,0:15:24.08,0:15:26.21,sign_TimesNewRoman,SIGN,0000,0000,0000,,{\clip(346,56,489,62)\pos(485,35)\an9\fs40\shad1\fad(107,1)\bord1\4c&H26303E&\3c&H0B3865&\c&H45C777&}Diabolos
+Dialogue: 0,0:15:24.08,0:15:26.21,sign_TimesNewRoman,SIGN,0000,0000,0000,,{\clip(346,62,489,68)\pos(485,35)\an9\fs40\shad1\fad(107,1)\bord1\4c&H26303E&\3c&H0B3865&\c&H49CB85&}Diabolos
+Dialogue: 0,0:15:24.08,0:15:26.21,sign_TimesNewRoman,SIGN,0000,0000,0000,,{\clip(346,68,489,74)\pos(485,35)\an9\fs40\shad1\fad(107,1)\bord1\4c&H26303E&\3c&H0B3865&\c&H4ECF93&}Diabolos
+Dialogue: 0,0:15:30.84,0:15:32.09,main,DOUG,0000,0000,0000,,Boss!
+Dialogue: 0,0:15:50.11,0:15:52.24,main,DOUG,0000,0000,0000,,Boss!
+Dialogue: 0,0:15:54.74,0:15:56.05,main,MONICA,0000,0000,0000,,Light!
+Dialogue: 0,0:16:37.03,0:16:39.78,main,IVAL,0000,0000,0000,,Did he win?
+Dialogue: 0,0:16:39.78,0:16:41.35,main,AYLA,0000,0000,0000,,He did it!
+Dialogue: 0,0:16:46.34,0:16:47.92,main,LIGHT,0000,0000,0000,,I broke another one?!
+Dialogue: 0,0:16:47.92,0:16:49.18,main,MONICA,0000,0000,0000,,Light!
+Dialogue: 0,0:16:49.18,0:16:50.42,main,LIGHT,0000,0000,0000,,Monica.
+Dialogue: 0,0:16:50.99,0:16:53.14,main,LIGHT,0000,0000,0000,,Thanks for this sword.
+Dialogue: 0,0:16:53.14,0:16:56.42,main,LIGHT,0000,0000,0000,,Sorry for breaking it \Nwhen you made it for me.
+Dialogue: 0,0:16:56.42,0:16:58.30,main,MONICA,0000,0000,0000,,I can just make another one.
+Dialogue: 0,0:16:58.69,0:17:01.93,main,MONICA,0000,0000,0000,,I'll make one that suits you even better.
+Dialogue: 0,0:17:01.93,0:17:03.12,main,LIGHT,0000,0000,0000,,Monica...
+Dialogue: 0,0:17:05.01,0:17:08.46,main,MONICA,0000,0000,0000,,Thank you for protecting this place.
+Dialogue: 0,0:17:15.95,0:17:19.45,main,DOUG,0000,0000,0000,,Y-You twerp! You'll pay for \Nwhat you did to the boss!
+Dialogue: 0,0:17:26.87,0:17:29.71,main,DOUG,0000,0000,0000,,What's this guy's deal? He's bad news!
+Dialogue: 0,0:17:31.03,0:17:33.46,main,TIGER BEARD,0000,0000,0000,,Stand down, Blackbird Merchant Group!
+Dialogue: 0,0:17:34.00,0:17:35.80,main,TIGER BEARD,0000,0000,0000,,Great Wind!
+Dialogue: 0,0:17:40.97,0:17:45.23,main,CAIN,0000,0000,0000,,That's... Head of Security Tiger Beard?
+Dialogue: 0,0:17:46.10,0:17:48.60,main,TIGER BEARD,0000,0000,0000,,Arrest them all!
+Dialogue: 0,0:17:49.64,0:17:51.02,main,SECURITY,0000,0000,0000,,This is the Security Bureau!
+Dialogue: 0,0:17:51.02,0:17:55.86,main,SECURITY,0000,0000,0000,,You're under arrest for kidnapping, \Nblackmail, and public disturbance!
+Dialogue: 0,0:18:01.74,0:18:05.50,main,DOUG,0000,0000,0000,,Chains of air? I can't move!
+Dialogue: 0,0:18:05.50,0:18:06.43,main,SECURITY,0000,0000,0000,,Come along quietly!
+Dialogue: 0,0:18:06.43,0:18:07.03,main,SECURITY,0000,0000,0000,,This way!
+Dialogue: 0,0:18:07.03,0:18:08.03,main,SECURITY,0000,0000,0000,,Walk!
+Dialogue: 0,0:18:08.03,0:18:08.98,main,SECURITY,0000,0000,0000,,Let's go!
+Dialogue: 0,0:18:14.54,0:18:18.17,main,TIGER BEARD,0000,0000,0000,,Someone prevented this \Nincident from being reported.
+Dialogue: 0,0:18:18.17,0:18:19.67,main,TIGER BEARD,0000,0000,0000,,It made us late.
+Dialogue: 0,0:18:19.67,0:18:21.64,main,TIGER BEARD,0000,0000,0000,,I'm sorry, Ival.
+Dialogue: 0,0:18:22.37,0:18:25.64,main,IVAL,0000,0000,0000,,Thanks to this guy,\Nthe matter's been settled.
+Dialogue: 0,0:18:25.64,0:18:28.64,main,TIGER BEARD,0000,0000,0000,,You were at the Wicked Dragon meeting...
+Dialogue: 0,0:18:31.70,0:18:32.65,main,TIGER BEARD,0000,0000,0000,,Whoa.
+Dialogue: 0,0:18:33.28,0:18:35.53,main,TIGER BEARD,0000,0000,0000,,Looks like you did some nice work.
+Dialogue: 0,0:18:35.53,0:18:38.91,main,TIGER BEARD,0000,0000,0000,,Rest for now, spirited rookie.
+Dialogue: 0,0:18:41.88,0:18:43.54,main,MONICA,0000,0000,0000,,I'm so glad.
+Dialogue: 0,0:18:43.54,0:18:44.69,main,AYLA,0000,0000,0000,,Ms. Monica,
+Dialogue: 0,0:18:45.29,0:18:49.16,main,AYLA,0000,0000,0000,,what properties did you give that sword?
+Dialogue: 0,0:18:49.16,0:18:51.53,main,MONICA,0000,0000,0000,,I didn't do anything special.
+Dialogue: 0,0:18:51.53,0:18:54.67,main,MONICA,0000,0000,0000,,I just made it as strong \Nand tough as I could.
+Dialogue: 0,0:18:54.97,0:18:57.35,main,MONICA,0000,0000,0000,,But it broke anyway.
+Dialogue: 0,0:18:57.35,0:19:00.30,main,MONICA,0000,0000,0000,,The only other thing I did \Nwas put a little charm on it
+Dialogue: 0,0:19:01.06,0:19:02.78,main,MONICA,0000,0000,0000,,so Light would win.
+Dialogue: 0,0:19:05.68,0:19:10.87,italics,AYLA/ID,0000,0000,0000,,Did that charm turn into that beast?
+Dialogue: 0,0:19:10.87,0:19:14.51,main,AYLA,0000,0000,0000,,Skills still hold so many \Nmore mysteries! Incredible!
+Dialogue: 0,0:19:16.48,0:19:17.57,main,IVAL,0000,0000,0000,,What's that?
+Dialogue: 0,0:19:17.57,0:19:18.99,main,IVAL,0000,0000,0000,,A messenger bird?
+Dialogue: 0,0:19:19.82,0:19:22.24,main,AYLA,0000,0000,0000,,What? For me?
+Dialogue: 0,0:19:22.24,0:19:24.59,main,AYLA,0000,0000,0000,,There's a letter on its leg.
+Dialogue: 0,0:19:24.59,0:19:26.62,main,AYLA,0000,0000,0000,,Who's it from?
+Dialogue: 0,0:19:27.35,0:19:28.63,main,AYLA,0000,0000,0000,,It's from Ms. Lena.
+Dialogue: 0,0:19:29.12,0:19:32.52,main,AYLA,0000,0000,0000,,"I should be arriving in Athena soon."
+Dialogue: 0,0:19:32.52,0:19:35.80,main,AYLA,0000,0000,0000,,Sounds like it's taking longer than expected.
+Dialogue: 0,0:19:35.80,0:19:38.81,main,MONICA,0000,0000,0000,,Lena? You mean the Sword Saint \Nwho's gotten so famous lately?
+Dialogue: 0,0:19:38.81,0:19:43.01,main,AYLA,0000,0000,0000,,Yes. She's in the same \Nparty as me and Mr. Light.
+Dialogue: 0,0:19:43.01,0:19:45.60,main,AYLA,0000,0000,0000,,She's a dependable member of Luxeria.
+Dialogue: 0,0:20:02.32,0:20:03.32,main,LENA,0000,0000,0000,,Okay.
+Dialogue: 0,0:20:05.78,0:20:09.96,italics,LENA/ID,0000,0000,0000,,One of Black Swan's members \Ntried to kill us.
+Dialogue: 0,0:20:11.55,0:20:14.69,italics,LENA/ID,0000,0000,0000,,She was probably acting on her orders.
+Dialogue: 0,0:20:16.15,0:20:18.56,italics,LENA/ID,0000,0000,0000,,In order to find evidence of that...
+Dialogue: 0,0:20:21.26,0:20:22.99,main,LENA,0000,0000,0000,,I can finally see it.
+Dialogue: 0,0:20:22.99,0:20:27.62,main,LENA,0000,0000,0000,,That's Athena, the lake capital.
+Dialogue: 0,0:20:30.31,0:20:34.20,italics,LENA/ID,0000,0000,0000,,I'll protect Luxeria my way.
+Dialogue: 0,0:20:36.31,0:20:38.28,italics,LENA/ID,0000,0000,0000,,I have just one lead.
+Dialogue: 0,0:20:38.87,0:20:44.48,italics,LENA/ID,0000,0000,0000,,One wing of Black Swan,\NDratena Belbury the necromancer.
+Dialogue: 0,0:22:21.62,0:22:23.02,main,IVAL,0000,0000,0000,,Drink up!
+Dialogue: 0,0:22:29.58,0:22:33.68,main,IVAL,0000,0000,0000,,I've never seen the Blackbird merchants\Nwith looks like those on their faces before!
+Dialogue: 0,0:22:34.99,0:22:36.28,main,LIGHT,0000,0000,0000,,Ow, ow...
+Dialogue: 0,0:22:36.28,0:22:38.68,main,AYLA,0000,0000,0000,,So springy and stretchy!
+Dialogue: 0,0:22:38.68,0:22:40.95,main,MONICA,0000,0000,0000,,Dad, haven't you had enough to drink?
+Dialogue: 0,0:22:40.95,0:22:42.48,main,IVAL,0000,0000,0000,,What are you talking about?
+Dialogue: 0,0:22:42.48,0:22:45.82,main,IVAL,0000,0000,0000,,Starting tomorrow,\NI'm whipping you back into shape!
+Dialogue: 0,0:22:45.82,0:22:47.35,main,MONICA,0000,0000,0000,,Bring it on!
+Dialogue: 0,0:22:47.35,0:22:51.45,main,IVAL,0000,0000,0000,,All right, boys! Don't let Monica beat you!
+Dialogue: 0,0:22:51.45,0:22:53.45,main,ALL,0000,0000,0000,,Yeah!
+Dialogue: 0,0:22:54.61,0:22:56.10,main,MONICA,0000,0000,0000,,Honestly...
+Dialogue: 0,0:22:56.10,0:22:57.21,main,IVAL,0000,0000,0000,,Drink up!
+Dialogue: 0,0:22:57.21,0:22:59.78,main,MONICA,0000,0000,0000,,You've had too much!
+Dialogue: 0,0:22:59.78,0:23:01.46,main,MONICA,0000,0000,0000,,So have the rest of you!
+Dialogue: 0,0:23:26.12,0:23:28.63,main,LENA,0000,0000,0000,,I'm finally up.
+Dialogue: 0,0:23:28.63,0:23:30.39,main,MONICA,0000,0000,0000,,Ms. Lena, good luck.
+Dialogue: 0,0:23:30.39,0:23:31.29,main,LENA,0000,0000,0000,,You can count on me.
+Dialogue: 0,0:23:31.29,0:23:33.15,main,LENA,0000,0000,0000,,I'll uncover the Holy Sister's secrets.
+Dialogue: 0,0:23:33.15,0:23:35.53,main,LIGHT,0000,0000,0000,,Don't forget about me!
+Dialogue: 0,0:23:36.02,0:23:38.96,main,LIGHT,0000,0000,0000,,Set your sights on becoming \Nthe greatest adventurer ever!
+

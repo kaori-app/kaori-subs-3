@@ -1,0 +1,370 @@
+[Script Info]
+Title: English (US)
+Original Script: Kitsune-HentaiBot [http://www.crunchyroll.com/user/HentaiBot]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+Timer: 0.0000
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,60,60,18,1
+Style: Flashback,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00013E12,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,60,60,18,1
+Style: Sign_Basic,Helvetica,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0.3,2,10,10,18,1
+Style: Next_Ep_Number,Helvetica,17,&H00000100,&H000000FF,&H00000000,&HA0FAFDFA,-1,0,0,0,120,120,0,0,1,0,0.3,2,10,10,250,1
+Style: Next_Ep_Title,Helvetica,21,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,120,120,0,0,1,1,0.3,5,10,10,0,1
+Style: Ep_Title,Helvetica,17,&H00000100,&H000000FF,&H00FFFFFF,&HA0FAFDFA,-1,0,0,0,120,120,0,0,1,1,0,2,10,10,250,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:06.24,0:00:07.45,Flashback,Crow,0,0,0,,Babylon...
+Dialogue: 0,0:00:08.20,0:00:10.88,Flashback,Crow,0,0,0,,Wake up. Wake up.
+Dialogue: 0,0:00:18.94,0:00:25.24,Flashback,Escher,0,0,0,,Please, let me heal Babylon... \Nlet me cast divine sorcery on him!
+Dialogue: 0,0:00:31.03,0:00:35.11,Flashback,Talia,0,0,0,,That's all right. \NGo get yourself some rest, miss.
+Dialogue: 0,0:00:35.35,0:00:38.25,Flashback,Escher,0,0,0,,Please! Let me sing!
+Dialogue: 0,0:00:38.25,0:00:39.61,Flashback,Talia,0,0,0,,Get a clue!
+Dialogue: 0,0:00:39.61,0:00:40.69,Flashback,Galilea,0,0,0,,Hey!
+Dialogue: 0,0:00:42.47,0:00:46.57,Flashback,Talia,0,0,0,,We were told Babylon was attacked \Nby someone dressed like a pastor.
+Dialogue: 0,0:00:47.31,0:00:49.78,Flashback,Talia,0,0,0,,We can't trust anyone from the church!
+Dialogue: 0,0:01:19.00,0:01:22.82,Sign_Basic,Sign,0,0,0,,{\fad(2225,925)\fnArial\be1\bord.5\c&H3902FC&\3c&HFDFDFC&\pos(320,0)\an8\b1\shad0}I Was Reincarnated as the {\fnVerdana}7th Prince
+Dialogue: 1,0:01:19.00,0:01:22.82,Sign_Basic,Sign,0,0,0,,{\q2\fad(2225,925)\fnTimes New Roman\b1\be1\bord.5\c&H060303&\3c&HFDFDFC&\pos(320,360)\shad0}so I Can Take My Time\N{\c&H3B03FF&\alpha&H00&}Perfecting {\c&H020204&}My Magical Ability {\c&H3500E0&\3c&H000000&\bord3}2nd {\c&HFFFFFF&}Season
+Dialogue: 0,0:02:39.58,0:02:43.58,Ep_Title,Eptitle Sign,0,0,0,,{\fad(425,0)\pos(36,310)\an1\fnArial}Episode 18: {\c&H412AF0&}Escher's Will
+Dialogue: 0,0:02:55.73,0:02:57.84,Default,Jihriel,0,0,0,,What blasphemy is this?!
+Dialogue: 0,0:03:07.14,0:03:09.52,Default,Escher,0,0,0,,I'm... sorry...
+Dialogue: 0,0:03:10.98,0:03:12.40,Default,Galilea,0,0,0,,Anyone have any ideas?
+Dialogue: 0,0:03:12.76,0:03:14.65,Default,Sylpha,0,0,0,,I'm not sure what you're asking, but...
+Dialogue: 0,0:03:15.26,0:03:17.73,Default,Sylpha,0,0,0,,These are monsters.
+Dialogue: 0,0:03:17.73,0:03:19.63,Default,Galilea,0,0,0,,There're humans, too.
+Dialogue: 0,0:03:21.70,0:03:26.31,Default,Sylpha,0,0,0,,You can hear what's going on up \Nin the church pretty clearly.
+Dialogue: 0,0:03:28.20,0:03:31.10,Default,Sylpha,0,0,0,,Considering he mentioned always \Nhearing Escher's singing,
+Dialogue: 0,0:03:31.10,0:03:33.53,Default,Sylpha,0,0,0,,and his desire to have more security...
+Dialogue: 0,0:03:33.94,0:03:38.30,Default,Sylpha,0,0,0,,I believe this is that man's hideout.
+Dialogue: 0,0:03:38.78,0:03:43.18,Default,Galilea,0,0,0,,He doesn't seem to be home, though. \NDo you think he'll be coming back?
+Dialogue: 0,0:03:43.18,0:03:47.68,Default,Sylpha,0,0,0,,I wouldn't count on it. \NNot after the scene he made above.
+Dialogue: 0,0:03:47.68,0:03:50.88,Default,Sylpha,0,0,0,,It's natural to assume this \Nplace would be discovered.
+Dialogue: 0,0:03:51.56,0:03:54.47,Default,Ren,0,0,0,,Sylpha! The way these are sewn together,
+Dialogue: 0,0:03:54.47,0:03:56.88,Default,Ren,0,0,0,,they look just like the ghouls \Nwe fought in the sewer!
+Dialogue: 0,0:03:56.88,0:03:58.19,Default,Sylpha,0,0,0,,You're right.
+Dialogue: 0,0:03:58.54,0:04:01.92,Default,Sylpha,0,0,0,,Then what happened in the \Nsewer was a part of it...
+Dialogue: 0,0:04:01.92,0:04:04.45,Default,Sylpha,0,0,0,,But what was he doing down here?
+Dialogue: 0,0:04:05.28,0:04:06.56,Default,Sylpha,0,0,0,,Look at that...
+Dialogue: 0,0:04:07.18,0:04:08.46,Default,Lloyd,0,0,0,,Synthesis.
+Dialogue: 0,0:04:08.81,0:04:12.44,Default,Lloyd,0,0,0,,This place has more of an \Nalchemical lab than a sorcerous one.
+Dialogue: 0,0:04:12.44,0:04:15.68,Default,Lloyd,0,0,0,,Taking the cells of living organisms \Nand then cultivating whole limbs,
+Dialogue: 0,0:04:15.68,0:04:16.97,Default,Lloyd,0,0,0,,before attaching them...
+Dialogue: 0,0:04:17.51,0:04:20.21,Default,Lloyd,0,0,0,,It looks like his attempts \Nto infuse wraiths into people
+Dialogue: 0,0:04:20.21,0:04:22.76,Default,Lloyd,0,0,0,,was a part of that research on synthesis.
+Dialogue: 0,0:04:23.40,0:04:26.98,Default,Escher,0,0,0,,All this was going on beneath the church?
+Dialogue: 0,0:04:26.98,0:04:32.22,Default,Sylpha,0,0,0,,This makes it questionable if what we \Nwere fighting were genuine ghouls.
+Dialogue: 0,0:04:32.92,0:04:35.62,Default,Sylpha,0,0,0,,Creatures cobbled together\Nfrom various sources...
+Dialogue: 0,0:04:35.62,0:04:38.17,Default,Sylpha,0,0,0,,In other words, chimeras.
+Dialogue: 0,0:04:39.60,0:04:42.28,Default,Ren,0,0,0,,This is... horrible!
+Dialogue: 0,0:04:42.28,0:04:46.36,Default,Ren,0,0,0,,Toying with lives like this? \NHe can't get away with it!
+Dialogue: 0,0:04:46.67,0:04:53.25,Default,Sylpha,0,0,0,,The real question being, what did he intend \Non doing with the chimeras he was producing?
+Dialogue: 0,0:04:53.25,0:04:55.84,Default,Galilea,0,0,0,,Well, whatever it is, \Nit's bound to be nasty.
+Dialogue: 0,0:04:55.84,0:04:59.52,Default,Lloyd,0,0,0,,Yeah. Honestly, it's just so...
+Dialogue: 0,0:04:59.87,0:05:01.19,Default,Lloyd,0,0,0,,Wepugnant!
+Dialogue: 0,0:05:01.38,0:05:01.88,Sign_Basic,Sign,0,0,0,,{\b1\frz302.6\c&HB496F0&\3c&H9D83E9&\shad0\pos(92.667,127.333)}Oh, ho...
+Dialogue: 0,0:05:03.02,0:05:04.14,Default,Sylpha,0,0,0,,Wepugnant?
+Dialogue: 0,0:05:03.02,0:05:04.14,Sign_Basic,Sign,0,0,0,,{\fad(275,0)\b1\c&H85FF93&\3c&H7DE4B2&\shad0\fs16\frz358.5\pos(426,87.334)}Wepugnant?
+Dialogue: 0,0:05:04.36,0:05:06.89,Default,Lloyd,0,0,0,,Oh man, this guy sure is awful! Yep!
+Dialogue: 0,0:05:07.43,0:05:09.46,Default,Lloyd,0,0,0,,{\i1}His sense of ethics might \Nwell be non-existent!
+Dialogue: 0,0:05:09.46,0:05:12.39,Default,Lloyd,0,0,0,,{\i1}Which makes it likely that he's \Nmodified his own body a lot!
+Dialogue: 0,0:05:12.65,0:05:17.64,Default,Lloyd,0,0,0,,{\i1}I want to see it. I'd wager his own \Nbody is the culmination of all his study!
+Dialogue: 0,0:05:17.64,0:05:20.69,Default,Sylpha,0,0,0,,Let's destroy this laboratory.
+Dialogue: 0,0:05:20.69,0:05:22.02,Default,Galilea,0,0,0,,Damn right.
+Dialogue: 0,0:05:23.24,0:05:24.52,Default,Galilea,0,0,0,,This place is a nightmare!
+Dialogue: 0,0:05:24.82,0:05:27.03,Default,Lloyd,0,0,0,,You're really gonna wreck it? All of it?
+Dialogue: 0,0:05:27.03,0:05:31.53,Default,Sylpha,0,0,0,,After a thorough search so we can inform \NPrince Albert of the details, of course.
+Dialogue: 0,0:05:31.89,0:05:35.79,Default,Sylpha,0,0,0,,I'm surprised to learn you know so much \Nabout alchemy as well, Prince Lloyd.
+Dialogue: 0,0:05:36.28,0:05:40.54,Default,Lloyd,0,0,0,,Nah! I just... read about it once...
+Dialogue: 0,0:05:39.34,0:05:40.55,Sign_Basic,Sign,0,0,0,,{\fad(875,0)\pos(543.333,280.667)\c&HF7C7F9&\3c&HD7A9E5&\blur2\fs16\b1\shad0}Slither...
+Dialogue: 0,0:05:44.04,0:05:45.31,Default,Crow,0,0,0,,Drop!
+Dialogue: 0,0:05:44.26,0:05:45.92,Sign_Basic,Sign,0,0,0,,{\move(182,195,242,215)\c&H05279A&\3c&HBCFFFE&\shad0\fnTimes New Roman\b1\frx340\fry34\frz19.49}Drop
+Dialogue: 0,0:05:55.73,0:05:57.63,Default,Sylpha,0,0,0,,Is that a lamia?!
+Dialogue: 0,0:05:57.63,0:06:00.68,Default,Galilea,0,0,0,,The bastard has monsters wandering \Nloose in this place?!
+Dialogue: 0,0:06:03.24,0:06:04.82,Default,Escher,0,0,0,,A... monster?
+Dialogue: 0,0:06:08.06,0:06:09.13,Default,Lloyd,0,0,0,,Don't kill her.
+Dialogue: 0,0:06:15.81,0:06:18.82,Default,Lloyd,0,0,0,,That's the Air-class spell, Ventercier.
+Dialogue: 0,0:06:19.25,0:06:20.34,Default,Lloyd,0,0,0,,Galilea.
+Dialogue: 0,0:06:20.34,0:06:21.09,Default,Galilea,0,0,0,,On it.
+Dialogue: 0,0:06:21.43,0:06:22.72,Default,Galilea,0,0,0,,Arachnid Cocoon!
+Dialogue: 0,0:06:23.59,0:06:24.59,Sign_Basic,Sign,0,0,0,,{\c&H0A4EED&\3c&H42DFFF&\shad0\fnTimes New Roman\b1\frz19.49\pos(124,326)\frx352\fry4}Swerve
+Dialogue: 0,0:06:23.59,0:06:24.59,Default,Crow,0,0,0,,Swerve!
+Dialogue: 0,0:06:25.70,0:06:26.91,Default,Crow,0,0,0,,Go, Ren.
+Dialogue: 0,0:06:26.91,0:06:27.46,Default,Ren,0,0,0,,Okay.
+Dialogue: 0,0:06:32.41,0:06:35.44,Default,Sylpha,0,0,0,,A magic barrier? She can use \Nthat kind of technique?
+Dialogue: 0,0:06:35.44,0:06:37.72,Default,Galilea,0,0,0,,This is gonna take a while.
+Dialogue: 0,0:06:37.72,0:06:38.73,Default,Lloyd,0,0,0,,{\i1}No.
+Dialogue: 0,0:06:40.22,0:06:42.85,Default,Crow,0,0,0,,Kneel! Kneel!
+Dialogue: 0,0:06:44.79,0:06:46.77,Default,Lloyd,0,0,0,,{\i1}He got the demons with this one.
+Dialogue: 0,0:06:47.91,0:06:50.62,Default,Crow,0,0,0,,Mana focus... Recitation Loop!
+Dialogue: 0,0:06:51.75,0:06:53.87,Default,Lloyd,0,0,0,,Kneel! Kneel! Kneel!
+Dialogue: 0,0:06:59.30,0:07:00.42,Default,Ren,0,0,0,,Wow!
+Dialogue: 0,0:07:04.16,0:07:06.12,Default,Sylpha,0,0,0,,With a single attack...
+Dialogue: 0,0:07:06.33,0:07:09.13,Default,Galilea,0,0,0,,With a power like that, \NI'm glad you're on our side.
+Dialogue: 0,0:07:09.13,0:07:14.13,Default,Ren,0,0,0,,Your cursed speech has gotten way stronger \Nsince you've gained control over it, Crow.
+Dialogue: 0,0:07:11.18,0:07:13.64,Sign_Basic,Sign,0,0,0,,{\fad(425,0)\pos(508.667,72)\fs14\b1\shad0\c&HEBA1EF&\bord1\3c&H968F93&}You used me as\Na {\c&HE17E3F&\3c&HC77033&}decoy{\c&HEBA1EF&\3c&H968F93&}, didn't you?
+Dialogue: 0,0:07:12.93,0:07:14.14,Sign_Basic,Sign,0,0,0,,{\fad(250,0)\fs14\b1\shad0\c&HB9EF5D&\bord1\3c&H7BCD4B&\pos(114.667,108)}Sorry
+Dialogue: 0,0:07:14.37,0:07:17.25,Default,Lloyd,0,0,0,,Now, take a closer look. \NIt's just like I thought.
+Dialogue: 0,0:07:17.65,0:07:21.57,Default,Lloyd,0,0,0,,She wasn't cultivated in here. She's human.
+Dialogue: 0,0:07:22.61,0:07:24.56,Default,Lloyd,0,0,0,,Even if half of her is a monster.
+Dialogue: 0,0:07:25.21,0:07:28.03,Default,Sylpha,0,0,0,,Synthesis experiments on living humans?
+Dialogue: 0,0:07:28.29,0:07:29.94,Default,Galilea,0,0,0,,Who's this guy think he is?!
+Dialogue: 0,0:07:30.47,0:07:37.25,Default,Ren,0,0,0,,What do we do? What can we do for her?
+Dialogue: 0,0:07:41.47,0:07:42.26,Default,Crow,0,0,0,,Kneel...
+Dialogue: 0,0:07:42.26,0:07:43.05,Default,Escher,0,0,0,,Wait!
+Dialogue: 0,0:07:46.14,0:07:47.57,Default,Escher,0,0,0,,Please, wait!
+Dialogue: 0,0:07:48.69,0:07:52.04,Default,Escher,0,0,0,,It's okay. You don't have to be afraid.
+Dialogue: 0,0:07:52.63,0:07:54.55,Default,Escher,0,0,0,,We're all here to help.
+Dialogue: 0,0:07:54.87,0:07:57.55,Default,Galilea,0,0,0,,Escher, watch out! If you get too close—
+Dialogue: 0,0:08:03.93,0:08:04.94,Default,Duo,0,0,0,,Escher!
+Dialogue: 0,0:08:06.75,0:08:08.56,Default,Escher,0,0,0,,{\i1}That makes sense.
+Dialogue: 0,0:08:09.35,0:08:10.70,Default,Escher,0,0,0,,{\i1}I'm sorry.
+Dialogue: 0,0:08:13.79,0:08:16.45,Default,Escher,0,0,0,,{\i1}It's only natural you'd be scared.
+Dialogue: 0,0:08:16.96,0:08:20.86,Default,Escher,0,0,0,,{\i1}I've been scared out of \Nmy mind this whole time.
+Dialogue: 0,0:08:21.32,0:08:22.74,Default,Escher,0,0,0,,{\i1}And feeling powerless.
+Dialogue: 0,0:08:23.33,0:08:28.75,Default,Escher,0,0,0,,{\i1}What can someone like me... even do?
+Dialogue: 0,0:08:55.20,0:08:57.28,Default,Sylpha,0,0,0,,This melody...
+Dialogue: 0,0:09:19.44,0:09:20.27,Flashback,Talia,0,0,0,,Hey.
+Dialogue: 0,0:09:21.41,0:09:24.32,Flashback,Talia,0,0,0,,How long has she been singing?
+Dialogue: 0,0:09:25.08,0:09:28.69,Flashback,Crow,0,0,0,,The entire time. It's been over twelve hours.
+Dialogue: 0,0:09:29.76,0:09:31.53,Flashback,Talia,0,0,0,,That's crazy!
+Dialogue: 0,0:09:31.94,0:09:35.36,Flashback,Talia,0,0,0,,She isn't even casting divine sorcery!
+Dialogue: 0,0:09:36.04,0:09:38.71,Flashback,Talia,0,0,0,,She's run through all of her mana already!
+Dialogue: 0,0:09:38.71,0:09:43.54,Flashback,Talia,0,0,0,,So how is she still upright? Still singing?
+Dialogue: 0,0:09:43.85,0:09:44.84,Flashback,Talia,0,0,0,,This girl...
+Dialogue: 0,0:09:45.64,0:09:49.08,Flashback,Crow,0,0,0,,{\i1}She's amazing.
+Dialogue: 0,0:09:49.91,0:09:51.84,Flashback,Crow,0,0,0,,{\i1}And her singing...
+Dialogue: 0,0:10:04.10,0:10:08.39,Default,Lamia,0,0,0,,{\i1}I remember. I could hear it all the time...
+Dialogue: 0,0:10:08.39,0:10:09.74,Default,Lamia,0,0,0,,{\i1}This singing.
+Dialogue: 0,0:10:11.21,0:10:14.06,Default,Lamia,0,0,0,,{\i1}Coming down from that pitch black ceiling...
+Dialogue: 0,0:10:14.06,0:10:15.39,Default,Lamia,0,0,0,,{\i1}The same song.
+Dialogue: 0,0:10:16.59,0:10:21.62,Default,Lamia,0,0,0,,{\i1}Even he would stop moving when he heard it.
+Dialogue: 0,0:10:22.87,0:10:24.00,Default,Lamia,0,0,0,,{\i1}I remember.
+Dialogue: 0,0:10:24.41,0:10:27.92,Default,Lamia,0,0,0,,{\i1}When it felt like the monster was \Ngoing to take over my mind...
+Dialogue: 0,0:10:28.35,0:10:30.18,Default,Lamia,0,0,0,,{\i1}I would hear this.
+Dialogue: 0,0:10:30.85,0:10:34.17,Default,Lamia,0,0,0,,{\i1}The voice of the person who\Nkept me from losing myself...
+Dialogue: 0,0:10:39.46,0:10:41.13,Default,Lamia,0,0,0,,I'm sorry.
+Dialogue: 0,0:10:42.52,0:10:45.17,Default,Lamia,0,0,0,,Um, I...
+Dialogue: 0,0:10:47.40,0:10:48.85,Default,Lamia,0,0,0,,I'm...
+Dialogue: 0,0:10:49.92,0:10:53.77,Default,Lamia,0,0,0,,I'm human! I'm sorry!
+Dialogue: 0,0:11:01.81,0:11:04.77,Default,Escher,0,0,0,,I'm sorry, too.
+Dialogue: 0,0:11:05.61,0:11:08.14,Default,Escher,0,0,0,,You were so close by...
+Dialogue: 0,0:11:09.99,0:11:12.46,Default,Escher,0,0,0,,but I never noticed.
+Dialogue: 0,0:11:30.15,0:11:32.98,Sign_Basic,Sign,0,0,0,,{\fad(825,0)\an2\fnArial\be1\bord.5\c&H3902FC&\3c&HFDFDFC&\pos(320,37.5)\b1\shad0}I Was Reincarnated as the {\fnVerdana}7th Prince
+Dialogue: 1,0:11:30.15,0:11:32.98,Sign_Basic,Sign,0,0,0,,{\q2\fad(825,0)\fnTimes New Roman\b1\be1\bord.5\c&H060303&\3c&HFDFDFC&\pos(320,360)\shad0}so I Can Take My Time\N{\c&H3B03FF&\alpha&H00&}Perfecting {\c&H020204&}My Magical Ability {\c&H3500E0&\3c&H000000&\bord3}2nd {\c&HFFFFFF&}Season
+Dialogue: 0,0:11:33.31,0:11:36.23,Default,Tao,0,0,0,,Prince Albert's here!
+Dialogue: 0,0:11:36.69,0:11:39.74,Default,Albert,0,0,0,,A chimera laboratory beneath the church.
+Dialogue: 0,0:11:40.06,0:11:44.46,Default,Albert,0,0,0,,As much as I'd like to hunt down \Nthe culprit as soon as possible...
+Dialogue: 0,0:11:45.24,0:11:48.53,Default,Lamia,0,0,0,,I'm sorry I couldn't be of more help.
+Dialogue: 0,0:11:48.88,0:11:52.25,Default,Lloyd,0,0,0,,Amnesia bad enough to make \Nyou forget your own name...
+Dialogue: 0,0:11:52.82,0:11:55.26,Default,Lloyd,0,0,0,,That sounds like a side-effect of \Nthe chimerization experiments.
+Dialogue: 0,0:11:55.26,0:11:59.41,Default,Lloyd,0,0,0,,I've got a good idea, though. \NYou probably used to be an adventurer!
+Dialogue: 0,0:11:59.41,0:12:02.25,Default,Galilea,0,0,0,,That makes sense, \Nsince she could use sorcery.
+Dialogue: 0,0:12:02.25,0:12:04.58,Default,Lamia,0,0,0,,But even if I knew my identity,
+Dialogue: 0,0:12:04.58,0:12:07.51,Default,Lamia,0,0,0,,with my body like this, living a normal \Nlife is out of the question...
+Dialogue: 0,0:12:07.90,0:12:13.74,Default,Galilea,0,0,0,,Relax! We're from Lordost Island, and it's a \Nplace where folks like you can live happy lives.
+Dialogue: 0,0:12:13.74,0:12:14.92,Default,Galilea,0,0,0,,Come on down!
+Dialogue: 0,0:12:14.92,0:12:16.77,Default,Crow,0,0,0,,We'll make a long skirt for you!
+Dialogue: 0,0:12:16.77,0:12:18.36,Default,Lamia,0,0,0,,Everyone...
+Dialogue: 0,0:12:20.02,0:12:24.03,Default,Lloyd,0,0,0,,Just who exactly is this \Nmysterious pastor, though?
+Dialogue: 0,0:12:24.28,0:12:27.78,Default,Lamia,0,0,0,,Oh, I found this in the laboratory.
+Dialogue: 0,0:12:27.78,0:12:30.41,Default,Lamia,0,0,0,,Do you think it'll be any help?
+Dialogue: 0,0:12:30.95,0:12:33.55,Default,Lloyd,0,0,0,,That's certainly an old-looking rosary.
+Dialogue: 0,0:12:33.91,0:12:38.00,Default,Lamia,0,0,0,,I'm not sure it belongs to the person you've \Nbeen calling the mysterious pastor,
+Dialogue: 0,0:12:38.00,0:12:40.17,Default,Lamia,0,0,0,,but I do have faint memories of him.
+Dialogue: 0,0:12:40.17,0:12:43.28,Default,Lamia,0,0,0,,I think he... hates the gods.
+Dialogue: 0,0:12:44.93,0:12:49.05,Default,Lloyd,0,0,0,,I've got something for you, \Nwhile we're on the subject.
+Dialogue: 0,0:12:50.78,0:12:53.56,Default,Escher,0,0,0,,Those are the notes from the lab...
+Dialogue: 0,0:12:53.56,0:12:55.49,Default,Lloyd,0,0,0,,With the research data!
+Dialogue: 0,0:12:55.49,0:12:59.06,Default,Galilea,0,0,0,,{\i1}He snatched them the second he heard \Nthe lab was going to be destroyed.
+Dialogue: 0,0:12:59.49,0:13:03.07,Default,Escher,0,0,0,,Lloyd, you can't! Having her look \Nthrough this sort of thing...
+Dialogue: 0,0:13:03.29,0:13:05.83,Default,Lloyd,0,0,0,,She can always burn it, if she wants to.
+Dialogue: 0,0:13:07.11,0:13:11.82,Default,Lloyd,0,0,0,,But this data is the only lead we have \Nin turning you fully human again.
+Dialogue: 0,0:13:12.47,0:13:15.61,Default,Lloyd,0,0,0,,Your body is functioning \Nthanks to a combination
+Dialogue: 0,0:13:15.61,0:13:19.28,Default,Lloyd,0,0,0,,of mana signatures too complex for \Neven me to grasp at a glance.
+Dialogue: 0,0:13:19.28,0:13:22.36,Default,Lloyd,0,0,0,,You're the only one who can learn this data,
+Dialogue: 0,0:13:22.36,0:13:25.85,Default,Lloyd,0,0,0,,compare it to your situation, and figure \Nout how to change your body back.
+Dialogue: 0,0:13:25.85,0:13:28.00,Default,Lloyd,0,0,0,,Dispose of it, and put it behind you,
+Dialogue: 0,0:13:28.00,0:13:30.72,Default,Lloyd,0,0,0,,or push forward, without looking \Naway from your trauma.
+Dialogue: 0,0:13:31.08,0:13:32.42,Default,Lloyd,0,0,0,,It's your choice.
+Dialogue: 0,0:13:38.77,0:13:42.99,Default,Lamia,0,0,0,,Thank you! I'll do what I can!
+Dialogue: 0,0:13:50.62,0:13:53.87,Default,Galilea,0,0,0,,All right, and we'll help however we can.
+Dialogue: 0,0:13:53.87,0:13:56.49,Default,Crow,0,0,0,,And that being the case, \Nlet's give you a name.
+Dialogue: 0,0:13:56.50,0:14:06.26,Sign_Basic,Sign,0,0,0,,{\fade(2500,0)\pos(106,72)\an8\fs14\3c&HAC4633&\bord3\shad0}Please enter a name.
+Dialogue: 0,0:13:56.50,0:14:06.26,Sign_Basic,Sign,0,0,0,,{\fade(2500,0)\pos(540,80)\an8\fs14\3c&HAC4633&\bord3\shad0}It can't be changed later.
+Dialogue: 0,0:13:56.50,0:14:06.26,Sign_Basic,Sign,0,0,0,,{\fade(2500,0)\fs14\3c&HAC4633&\bord3\shad0\pos(318.667,65.333)}Name
+Dialogue: 0,0:13:57.12,0:14:00.67,Default,Galilea,0,0,0,,Make it something auspicious \Nsounding, Prince Lloyd!
+Dialogue: 0,0:14:00.67,0:14:02.07,Default,Lamia,0,0,0,,P-Please.
+Dialogue: 0,0:14:02.07,0:14:06.25,Default,Crow,0,0,0,,A name full of hope that she'll \Nbe human again someday!
+Dialogue: 0,0:14:06.94,0:14:08.25,Default,Lloyd,0,0,0,,Then...
+Dialogue: 0,0:14:08.25,0:14:11.48,Default,Lloyd,0,0,0,,How about Lami? \NBecause it sounds like lamia.
+Dialogue: 0,0:14:08.80,0:14:12.39,Sign_Basic,Sign,0,0,0,,{\fad(475,0)\an8\fnArial\b1\c&H8FF7C8&\3c&H2EA13E&\4c&HFFFFFF&\shad2\frz349.5\pos(520.667,6.667)}Lami
+Dialogue: 0,0:14:13.35,0:14:16.65,Default,Escher,0,0,0,,{\i1}Did she go back to the castle already?
+Dialogue: 0,0:14:16.65,0:14:19.55,Default,Escher,0,0,0,,{\i1}Saria... Saria!
+Dialogue: 0,0:14:19.55,0:14:21.14,Default,Escher,0,0,0,,Saria!
+Dialogue: 0,0:14:21.43,0:14:22.40,Default,Saria,0,0,0,,What?
+Dialogue: 0,0:14:22.67,0:14:26.27,Default,Escher,0,0,0,,Saria?! What are you still \Ndoing at the church?
+Dialogue: 0,0:14:26.54,0:14:29.18,Default,Saria,0,0,0,,I was eating some of Macaron's babylons.
+Dialogue: 0,0:14:29.18,0:14:31.53,Default,Saria,0,0,0,,As a break from my recital practice.
+Dialogue: 0,0:14:33.29,0:14:36.28,Default,Babylon,0,0,0,,Would you like some, Escher? \NSome of {\i1}Babylon's macarons.{\i0}
+Dialogue: 0,0:14:37.79,0:14:39.63,Default,Escher,0,0,0,,I'm sorry, Saria.
+Dialogue: 0,0:14:40.35,0:14:43.59,Default,Escher,0,0,0,,Babylon... I'm going to sing after all.
+Dialogue: 0,0:14:44.26,0:14:45.91,Default,Escher,0,0,0,,I want to!
+Dialogue: 0,0:14:46.45,0:14:50.56,Default,Escher,0,0,0,,Because it's the only thing I'm good at!
+Dialogue: 0,0:14:51.05,0:14:54.02,Default,Saria,0,0,0,,Very good. Let's make it a big show.
+Dialogue: 0,0:14:55.41,0:14:57.24,Default,Saria,0,0,0,,For the Great Advent Festival...
+Dialogue: 0,0:14:58.06,0:15:00.57,Sign_Basic,SFX sign,0,0,0,,{\fad(0,1500)\b1\fnArial\c&H45C4E9&\3c&H3789CF&\shad0\pos(299.333,212.667)\frz297}Tousle Tousle
+Dialogue: 0,0:14:59.02,0:15:02.45,Default,Albert,0,0,0,,The Advent Festival must be canceled.
+Dialogue: 0,0:15:02.92,0:15:09.09,Default,Escher,0,0,0,,Whaaat?!
+Dialogue: 0,0:15:04.19,0:15:05.07,Default,Katarina,0,0,0,,{\an8}Good boy.
+Dialogue: 0,0:15:09.09,0:15:11.61,Default,Galilea,0,0,0,,Man, the gang's all here now, huh?
+Dialogue: 0,0:15:11.61,0:15:15.63,Default,Saria,0,0,0,,Albert, we can't cancel, no matter what!
+Dialogue: 0,0:15:15.63,0:15:18.48,Default,Albert,0,0,0,,Well, the thing is, Saria...
+Dialogue: 0,0:15:18.87,0:15:21.88,Default,Babylon,0,0,0,,{\i1}I notice she gets his name right.
+Dialogue: 0,0:15:22.15,0:15:26.23,Default,Albert,0,0,0,,After what Lami said about the \Nmysterious pastor having some grudge
+Dialogue: 0,0:15:26.23,0:15:27.99,Default,Albert,0,0,0,,against the Church and the gods...
+Dialogue: 0,0:15:27.99,0:15:28.76,Default,Lami,0,0,0,,Right!
+Dialogue: 0,0:15:28.76,0:15:31.26,Default,Katarina,0,0,0,,Everyone, this is incredible!
+Dialogue: 0,0:15:31.51,0:15:34.19,Default,Katarina,0,0,0,,Look how funny he looks after \NI put the necklace on him!
+Dialogue: 0,0:15:34.62,0:15:36.23,Default,Talia,0,0,0,,You're right!
+Dialogue: 0,0:15:39.39,0:15:41.39,Default,Katarina,0,0,0,,It won't come off!
+Dialogue: 0,0:15:42.81,0:15:43.52,Sign_Basic,Sign,0,0,0,,{\pos(550.667,14)\fnArial\b1\an8\c&HCEBDE8&\bord0\shad0}Bop
+Dialogue: 0,0:15:42.94,0:15:43.52,Sign_Basic,Sign,0,0,0,,{\fnArial\b1\an8\c&HBEE5EE&\bord0\shad0\pos(238,159.333)}Bop
+Dialogue: 0,0:15:43.10,0:15:43.52,Sign_Basic,Sign,0,0,0,,{\fnArial\b1\an8\c&HECE8F5&\bord0\shad0\pos(134.667,246)}Bop
+Dialogue: 0,0:15:43.52,0:15:50.15,Default,Sylpha,0,0,0,,We can assume he hates Escher's singing, \Nwhich is to say, hymns.
+Dialogue: 0,0:15:50.48,0:15:54.38,Default,Sylpha,0,0,0,,The real issue is what \Nexactly he intended to do,
+Dialogue: 0,0:15:54.38,0:15:56.70,Default,Sylpha,0,0,0,,considering the scale of the \Nlaboratory he had built.
+Dialogue: 0,0:15:57.14,0:16:00.66,Default,Tao,0,0,0,,I'd probably raise all kinds of \Nhell at the Great Advent Festival.
+Dialogue: 0,0:16:00.66,0:16:03.41,Default,Talia,0,0,0,,I think I'd try and kill the Pope.
+Dialogue: 0,0:16:04.79,0:16:06.05,Default,Tao/Talia,0,0,0,,Yay!
+Dialogue: 0,0:16:06.52,0:16:09.87,Default,Albert,0,0,0,,That sounds really likely... \Nwhich means we really ought to cancel...
+Dialogue: 0,0:16:09.87,0:16:11.74,Default,Albert,0,0,0,,But how do I make that kind of announcement?
+Dialogue: 0,0:16:11.74,0:16:14.55,Default,Albert,0,0,0,,There's going to be so much backlash, \Nno matter what I do...
+Dialogue: 0,0:16:15.82,0:16:18.80,Default,Sylpha,0,0,0,,There's an additional \Ncomplication to consider.
+Dialogue: 0,0:16:19.13,0:16:22.69,Default,Sylpha,0,0,0,,Regarding the rosary that Lami found...
+Dialogue: 0,0:16:22.69,0:16:24.30,Default,Sylpha,0,0,0,,Wait, where did it go?
+Dialogue: 0,0:16:24.30,0:16:26.82,Default,Tao,0,0,0,,Katarina had it a second ago.
+Dialogue: 0,0:16:26.86,0:16:28.82,Sign_Basic,Sign,0,0,0,,{\fad(375,0)\pos(88.667,95.333)\fnArial\fs16\b1\shad0\c&H9C6485&\3c&HBAA677&}Over here, woof...
+Dialogue: 0,0:16:27.19,0:16:28.57,Default,Shiro,0,0,0,,{\i1}Over here, woof.
+Dialogue: 0,0:16:28.93,0:16:33.06,Default,Sylpha,0,0,0,,If this actually did belong \Nto the mysterious pastor,
+Dialogue: 0,0:16:33.06,0:16:35.07,Default,Sylpha,0,0,0,,things are even worse than we imagined.
+Dialogue: 0,0:16:35.07,0:16:38.39,Default,Escher,0,0,0,,I have a silver rosary, too.
+Dialogue: 0,0:16:38.39,0:16:41.94,Default,Escher,0,0,0,,It... matches Babylon's.
+Dialogue: 0,0:16:42.27,0:16:45.47,Default,Babylon,0,0,0,,The one that I saw him with \Nwas practically brand new.
+Dialogue: 0,0:16:46.44,0:16:48.69,Default,Babylon,0,0,0,,Maybe he needed a new one, \Nafter losing the one she found.
+Dialogue: 0,0:16:48.69,0:16:51.83,Default,Galilea,0,0,0,,Even if that's the case, \NI'm not seeing the problem.
+Dialogue: 0,0:16:52.15,0:16:54.78,Default,Sylpha,0,0,0,,Most rosaries are made from silver.
+Dialogue: 0,0:16:54.78,0:16:58.15,Default,Sylpha,0,0,0,,But this one is solid gold.
+Dialogue: 0,0:16:58.15,0:17:00.77,Default,Harbal,0,0,0,,Right. A solid gold rosary.
+Dialogue: 0,0:17:00.77,0:17:04.34,Default,Harbal,0,0,0,,There are only twelve people \Nallowed to carry those...
+Dialogue: 0,0:17:04.34,0:17:09.76,Default,Harbal,0,0,0,,Including the Pope, the twelve bishops \Nwho oversee the central church.
+Dialogue: 0,0:17:10.01,0:17:13.24,Default,Ren,0,0,0,,You're saying one of the \Ntwelve bishops is the bad guy?!
+Dialogue: 0,0:17:14.04,0:17:15.69,Default,Harbal,0,0,0,,That's absurd!
+Dialogue: 0,0:17:15.69,0:17:19.16,Default,Harbal,0,0,0,,These are great holy people, \Nthey would never do such a thing!
+Dialogue: 0,0:17:19.16,0:17:20.51,Default,Albert,0,0,0,,Yeah, that's right...
+Dialogue: 0,0:17:19.16,0:17:20.92,Default,Harbal,0,0,0,,For one thing, none of them resemble him!
+Dialogue: 0,0:17:21.16,0:17:27.91,Default,Sylpha,0,0,0,,No. Based on Babylon's description, \Nhe can likely change his form freely.
+Dialogue: 0,0:17:29.29,0:17:34.40,Default,Harbal,0,0,0,,Th-Then suppose the rosary is a forgery, \Nor was stolen from one of the bishops...
+Dialogue: 0,0:17:34.40,0:17:38.44,Default,Harbal,0,0,0,,Whatever the case, there's no way that \None of them could be the culprit!
+Dialogue: 0,0:17:38.68,0:17:42.19,Default,Talia,0,0,0,,Oh, Babylon made Escher sad.
+Dialogue: 0,0:17:42.58,0:17:46.93,Default,Tao,0,0,0,,You suck! Go get your soul cleansed \Nwith some purification magic.
+Dialogue: 0,0:17:47.25,0:17:49.40,Default,Tao,0,0,0,,Then we'll have a nice Babylon!
+Dialogue: 0,0:17:51.23,0:17:52.36,Sign_Basic,SFX sign,0,0,0,,{\fad(175,0)\pos(332.667,45.333)\fnArial\b1\shad0\c&HF7FC7C&\3c&HA7B630&}Squeak{\c&H705FEE&\3c&H352BB7&}!!!
+Dialogue: 0,0:17:51.31,0:17:52.36,Default,Babylon,0,0,0,,Squeak!
+Dialogue: 0,0:17:52.57,0:17:54.06,Default,Escher,0,0,0,,I can sing!
+Dialogue: 0,0:17:54.06,0:17:57.31,Default,Babylon,0,0,0,,Don't! I don't need purification—
+Dialogue: 0,0:17:58.69,0:17:59.98,Flashback,Mysterious Pastor,0,0,0,,Luxa.
+Dialogue: 0,0:18:01.47,0:18:06.60,Default,Babylon,0,0,0,,He didn't need a ritual \Nto use divine sorcery.
+Dialogue: 0,0:18:07.13,0:18:08.45,Default,Babylon,0,0,0,,He had a pass.
+Dialogue: 0,0:18:11.54,0:18:16.57,Default,Babylon,0,0,0,,{\i1}Ever since Prince Lloyd arranged it for us, \Nwe've been taking it for granted...
+Dialogue: 0,0:18:17.10,0:18:20.28,Default,Babylon,0,0,0,,Usually, divine sorcery requires a ritual.
+Dialogue: 0,0:18:20.28,0:18:23.21,Default,Babylon,0,0,0,,Like Escher's singing, or dancing,
+Dialogue: 0,0:18:23.21,0:18:25.96,Default,Babylon,0,0,0,,which makes it magic that's a bit \Nmore complicated to execute.
+Dialogue: 0,0:18:28.92,0:18:31.48,Default,Harbal,0,0,0,,That makes it certain, then.
+Dialogue: 0,0:18:31.48,0:18:36.98,Default,Harbal,0,0,0,,Having a pass that makes divine \Nsorcery possible without a ritual...
+Dialogue: 0,0:18:41.44,0:18:44.24,Default,Harbal,0,0,0,,It could only be the 12 bishops.
+Dialogue: 0,0:18:54.44,0:18:56.01,Default,Tao,0,0,0,,I found a chess board!
+Dialogue: 0,0:18:56.01,0:18:57.36,Default,Katarina,0,0,0,,I wanna play!
+Dialogue: 0,0:18:57.36,0:18:59.99,Default,Talia,0,0,0,,Hey, I have one of those—
+Dialogue: 0,0:18:59.99,0:19:01.64,Default,Babylon,0,0,0,,Shut up before you complicate things.
+Dialogue: 0,0:19:03.05,0:19:04.48,Default,Grim,0,0,0,,Is that all true?
+Dialogue: 0,0:19:04.48,0:19:07.65,Default,Jihriel,0,0,0,,Broadly, but not quite.
+Dialogue: 0,0:19:07.65,0:19:11.96,Default,Jihriel,0,0,0,,I only gave access to a \Npass to the Pope, Guitane.
+Dialogue: 0,0:19:11.96,0:19:15.46,Default,Jihriel,0,0,0,,The other eleven individuals \Nare people he trusts.
+Dialogue: 0,0:19:16.67,0:19:20.70,Default,Jihriel,0,0,0,,Similar to the relationship between Prince \NLloyd and the Lordost Island people.
+Dialogue: 0,0:19:20.70,0:19:22.89,Default,Jihriel,0,0,0,,I trust you, Prince Lloyd!
+Dialogue: 0,0:19:22.89,0:19:25.08,Default,Lloyd,0,0,0,,I endorse these guys.
+Dialogue: 0,0:19:25.08,0:19:26.88,Default,Jihrel,0,0,0,,Then I trust them too!
+Dialogue: 0,0:19:28.10,0:19:30.91,Default,Grim,0,0,0,,Rare to hear you having anything \Ngood to say about a dude...
+Dialogue: 0,0:19:30.91,0:19:33.67,Default,Grim,0,0,0,,Then again, I guess Prince Lloyd is one, too.
+Dialogue: 0,0:19:34.15,0:19:37.04,Default,Jihriel,0,0,0,,And Guitane is a fair comparison.
+Dialogue: 0,0:19:39.93,0:19:44.24,Default,Albert,0,0,0,,Given the Church's total rejection \Nof Babylon's testimony,
+Dialogue: 0,0:19:44.24,0:19:49.76,Default,Albert,0,0,0,,I doubt they'll be willing to cancel the \NAdvent Festival no matter what we tell them.
+Dialogue: 0,0:19:49.76,0:19:50.65,Default,Katarina,0,0,0,,{\i1}Oute{\i0}!
+Dialogue: 0,0:19:50.65,0:19:52.20,Default,Tao,0,0,0,,Maybe if we were playing shogi!
+Dialogue: 0,0:19:52.20,0:19:55.96,Default,Albert,0,0,0,,And more importantly, if the enemy really \Nhas infiltrated the central church,
+Dialogue: 0,0:19:53.49,0:19:55.03,Default,Katarina,0,0,0,,{\an8}Good point...
+Dialogue: 0,0:19:55.96,0:20:00.82,Default,Albert,0,0,0,,then His Holiness' life would still be in \Ndanger regardless of any cancellation.
+Dialogue: 0,0:20:00.82,0:20:05.33,Default,Sylpha,0,0,0,,True. And most pressingly, there's very \Nlittle time left until the festival.
+Dialogue: 0,0:20:09.26,0:20:13.43,Default,Sylpha,0,0,0,,If the mysterious pastor is \Namong these eleven people...
+Dialogue: 0,0:20:13.43,0:20:17.31,Default,Sylpha,0,0,0,,We'll have to separate the Pope from \Nhis bishops on the day in question,
+Dialogue: 0,0:20:17.31,0:20:22.08,Default,Sylpha,0,0,0,,while we watch them closely, \Nunder the pretext of providing security.
+Dialogue: 0,0:20:25.22,0:20:28.96,Default,Sylpha,0,0,0,,That should at least allow us to \Nprevent the Pope's assassination
+Dialogue: 0,0:20:28.96,0:20:31.19,Default,Sylpha,0,0,0,,on the day of the Great Advent Festival.
+Dialogue: 0,0:20:31.69,0:20:34.64,Default,Albert,0,0,0,,That might be the only \Noption we really have.
+Dialogue: 0,0:20:35.23,0:20:40.40,Default,Albert,0,0,0,,I'll do what I can, but given the situation, \Nwe can't turn to the Adventurer's Guild.
+Dialogue: 0,0:20:40.82,0:20:43.23,Default,Albert,0,0,0,,Those of us here are the only \Nones we can really trust.
+Dialogue: 0,0:20:43.68,0:20:45.93,Default,Albert,0,0,0,,If you notice anything \Nsuspicious with the bishops,
+Dialogue: 0,0:20:45.93,0:20:48.17,Default,Albert,0,0,0,,use your own judgment to try and secure them.
+Dialogue: 0,0:20:48.17,0:20:51.22,Default,Albert,0,0,0,,We need to make sure the Great Advent \NFestival ends safely, no matter what!
+Dialogue: 0,0:20:57.29,0:20:58.17,Default,Anastasia,0,0,0,,Wait right there.
+Dialogue: 0,0:21:00.17,0:21:01.88,Default,Nun,0,0,0,,Bishop Anastasia.
+Dialogue: 0,0:21:02.75,0:21:05.33,Default,Anastasia,0,0,0,,What's that letter you have there?
+Dialogue: 0,0:21:05.33,0:21:10.23,Default,Nun,0,0,0,,Well, it's... a message from \Nthe second prince, Albert.
+Dialogue: 0,0:21:10.69,0:21:11.96,Default,Anastasia,0,0,0,,Let me see it.
+Dialogue: 0,0:21:11.96,0:21:16.09,Default,Nun,0,0,0,,But I was told to give it \Ndirectly to His Holiness...
+Dialogue: 0,0:21:23.75,0:21:26.07,Default,Nun,0,0,0,,B-Bishop Anastasia?
+Dialogue: 0,0:21:48.74,0:21:52.12,Default,Anastasia,0,0,0,,This is a letter sent from the \Nsecond prince to the pope.
+Dialogue: 0,0:21:53.47,0:21:57.35,Default,Anastasia,0,0,0,,{\an8}He wants to inspect the church's facilities,
+Dialogue: 0,0:21:57.35,0:22:00.22,Default,Anastasia,0,0,0,,{\an8}with the Pope and the bishops \Nin separate groups.
+Dialogue: 0,0:22:00.45,0:22:05.23,Default,Mysterious Pastor,0,0,0,,{\an8}I see. Intel gained from the \Nartificial lamia, I presume.
+Dialogue: 0,0:22:05.50,0:22:10.59,Default,Anastasia,0,0,0,,{\an8}Yes. It's likely that underground facility \Nwas destroyed by the second prince.
+Dialogue: 0,0:22:10.98,0:22:15.49,Default,Anastasia,0,0,0,,{\an8}But from the contents of the message, \Nit seems he didn't learn much—
+Dialogue: 0,0:22:16.96,0:22:22.08,Default,Mysterious Pastor,0,0,0,,There was nothing left of Civil War, \Napart from this arm.
+Dialogue: 0,0:22:22.63,0:22:27.29,Default,Mysterious Pastor,0,0,0,,Granted, his actual cause of death was \Nthe Luma Maxima I provided him with...
+Dialogue: 0,0:22:27.29,0:22:30.09,Default,Mysterious Pastor,0,0,0,,But his left arm had already been severed.
+Dialogue: 0,0:22:30.09,0:22:35.82,Default,Mysterious Pastor,0,0,0,,It's likely he was engaged in battle with \Nsomething even he couldn't react to.
+Dialogue: 0,0:22:35.82,0:22:38.14,Default,Mysterious Pastor,0,0,0,,{\an8}As for what that could be...
+Dialogue: 0,0:22:38.64,0:22:42.14,Default,Mysterious Pastor,0,0,0,,{\an8}I may have overlooked something \Nrather significant.
+Dialogue: 0,0:22:44.84,0:22:50.52,Default,Mysterious Pastor,0,0,0,,However, nothing the second prince \Ncould concoct at this point
+Dialogue: 0,0:22:50.52,0:22:53.15,Default,Mysterious Pastor,0,0,0,,should pose any kind of problem.
+Dialogue: 0,0:22:55.80,0:23:02.29,Default,Mysterious Pastor,0,0,0,,If he thinks that shutting down a mere branch \Nlaboratory could impede me even the slightest...
+Dialogue: 0,0:23:02.29,0:23:06.98,Default,Mysterious Pastor,0,0,0,,No. Even if he knows exactly \Nwhat I intend to do...
+Dialogue: 0,0:23:06.98,0:23:08.55,Default,Mysterious Pastor,0,0,0,,it won't matter.
+Dialogue: 0,0:23:12.81,0:23:15.29,Default,Mysterious Pastor,0,0,0,,{\an8}The time has come.
+Dialogue: 0,0:23:17.05,0:23:23.06,Default,Mysterious Pastor,0,0,0,,There is no one who can \Nstop us at this point.
+Dialogue: 0,0:23:26.14,0:23:27.27,Default,Mysterious Pastor,0,0,0,,Now...
+Dialogue: 0,0:23:27.75,0:23:29.35,Default,Mysterious Pastor/Lloyd,0,0,0,,Let the curtain rise...
+Dialogue: 0,0:23:30.63,0:23:32.96,Default,Mysterious Pastor/Lloyd,0,0,0,,on the Great Advent Festival.
+Dialogue: 0,0:23:35.65,0:23:39.05,Default,Harbal,0,0,0,,{\i1}The mastermind is among the twelve bishops?!
+Dialogue: 0,0:23:39.05,0:23:41.57,Default,Harbal,0,0,0,,{\i1}My vases... I need to polish \Nmy vases to calm down!
+Dialogue: 0,0:23:42.05,0:23:44.42,Default,Harbal,0,0,0,,{\i1}Next time, Episode 19:
+Dialogue: 0,0:23:44.42,0:23:46.19,Default,Harbal,0,0,0,,{\i1}"The Great Advent Festival."
+Dialogue: 0,0:23:44.42,0:23:50.01,Next_Ep_Number,Next eptitle sign,0,0,0,,{\xshad-1\yshad-.5}Episode 19
+Dialogue: 0,0:23:44.42,0:23:50.01,Sign_Basic,Next eptitle sign,0,0,0,,{\p1\bord0\yshad-1\xshad-1\c&H000000&\4c&HFFFFFF&\4a&HA0&\be1\pos(320,258.667)\fscx87}m 0 0 l 436 0 l 456 24 l 436 48 l 20 48 l 0 24 l 20 0
+Dialogue: 1,0:23:44.42,0:23:50.01,Next_Ep_Title,Next eptitle sign,0,0,0,,{\pos(320,234)}The Great Advent Festival
+Dialogue: 0,0:23:46.19,0:23:49.81,Default,Harbal,0,0,0,,{\i1}You will witness the depths of sorcery.
+
