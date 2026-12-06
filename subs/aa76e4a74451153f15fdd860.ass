@@ -1,0 +1,688 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0000
+Video Zoom: 4
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+Title: Moyashimon 01
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: DialogueB,laCartoonerie,65,&H00FFFFFF,&H0000F0FF,&H00022916,&H91000000,-1,0,0,0,100,105,0,0,1,3.75,0.5,2,30,30,55,0
+Style: DialogueH,LTFinnegan Medium,75,&H00FFFFFF,&H0000F0FF,&H00000000,&H85000000,0,0,0,0,100,100,0,0,1,3.4,0.8,2,220,220,55,0
+Style: note,Essai,60,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3,0,8,75,75,45,0
+Style: signs,laCartoonerie,78,&H00FFFFFF,&H0000F0FF,&H000E4B2C,&H00000000,0,0,0,0,100,100,0,0,1,0,0,8,15,15,15,0
+Style: bacteria,Corinthian Medium,98,&H00FFADFF,&H0000F0FF,&H00CF9CF5,&H00000000,0,0,0,0,100,100,0,0,1,0,0,8,15,15,15,0
+Style: titles,Alte Haas Grotesk,75,&H00F2F2F2,&H0000F0FF,&H00707370,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,15,15,405,0
+Style: titles bottom layer,Alte Haas Grotesk,75,&H80F2F2F2,&H0000F0FF,&H00707370,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,8,15,15,405,0
+Style: OP,Baqa,90,&H00609644,&H0000F0FF,&H00FFFFFF,&H00000000,-1,0,0,0,95,100,1.5,0,1,3.3,0,2,75,75,38,0
+Style: ED,Dion,83,&H00A89975,&H0000F0FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,3.3,0,2,75,75,38,0
+Style: episode number,Arial Rounded MT,68,&H005D5F5E,&H0000F0FF,&H000E4B2C,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,15,15,576,0
+Style: microbe,Go Boom!,90,&H005D5E5E,&H0000F0FF,&H00FDFDFD,&HAF000000,-1,0,0,0,100,100,0,0,1,6,6,8,15,15,15,0
+Style: moya,Brady Bunch Remastered,15,&H0012B2ED,&H0000F0FF,&H001114AA,&H00000000,0,0,0,0,1000,1000,0,0,1,7.5,0,5,15,15,15,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 10,0:00:06.67,0:00:10.47,DialogueH,,0,0,0,,Our grandsons should be in Tokyo by now, attending the opening ceremony.
+Dialogue: 10,0:00:10.72,0:00:14.22,DialogueH,,0,0,0,,Why are you so happy about it, don't you know that they're going to the rural edges of Tokyo?
+Dialogue: 10,0:00:14.85,0:00:17.14,DialogueH,,0,0,0,,Young boys love to play around,
+Dialogue: 10,0:00:17.14,0:00:18.69,DialogueH,,0,0,0,,so it's good for them, you know.
+Dialogue: 10,0:00:18.69,0:00:21.73,DialogueH,,0,0,0,,If he's with your grandson, Kei, he should be all right.
+Dialogue: 10,0:00:22.44,0:00:26.48,DialogueH,,0,0,0,,I wonder what sights and experiences await him in Tokyo...
+Dialogue: 10,0:00:27.86,0:00:31.99,DialogueH,,0,0,0,,Speaking of which, didn't he used to rant on about seeing microbes and what not?
+Dialogue: 10,0:00:31.99,0:00:33.37,DialogueH,,0,0,0,,Do you believe that?
+Dialogue: 10,0:00:33.83,0:00:38.37,DialogueH,,0,0,0,,If I don't believe in my own grandson, who else would?
+Dialogue: 10,0:00:39.62,0:00:43.33,DialogueH,,0,0,0,,Well, I've seen it with my own eyes...
+Dialogue: 10,0:00:44.09,0:00:45.50,DialogueH,,0,0,0,,Inside the garage...
+Dialogue: 10,0:00:45.50,0:00:48.51,DialogueH,,0,0,0,,Tadayasu was playing with "something,"
+Dialogue: 10,0:00:48.51,0:00:50.76,DialogueH,,0,0,0,,which I couldn't see.
+Dialogue: 10,0:02:19.01,0:02:23.18,DialogueH,,0,0,0,,Dedicate your youth to the world of acting!
+Dialogue: 10,0:02:23.18,0:02:24.10,DialogueH,,0,0,0,,You there!
+Dialogue: 10,0:02:24.10,0:02:25.85,DialogueH,,0,0,0,,Join the drama club!
+Dialogue: 10,0:02:25.85,0:02:28.19,DialogueH,,0,0,0,,{\an8}Wouldn't you want to act with us?
+Dialogue: 10,0:02:26.23,0:02:27.23,DialogueH,,0,0,0,,Kei...
+Dialogue: 10,0:02:27.23,0:02:30.15,DialogueH,,0,0,0,,Why are there police at an opening ceremony?
+Dialogue: 10,0:02:30.98,0:02:32.94,DialogueH,,0,0,0,,They seem to be handing out something...
+Dialogue: 10,0:02:37.91,0:02:40.24,DialogueH,,0,0,0,,To begin the ceremony,
+Dialogue: 10,0:02:40.24,0:02:42.75,DialogueH,,0,0,0,,I congratulate all of you new students on being accepted.
+Dialogue: 10,0:02:42.75,0:02:45.00,DialogueH,,0,0,0,,I am Goto, the president of this university.
+Dialogue: 10,0:02:45.00,0:02:46.17,DialogueH,,0,0,0,,Thanks to all of you,
+Dialogue: 10,0:02:46.17,0:02:50.42,DialogueH,,0,0,0,,the tradition of having an outdoor ceremony for the pursuit of practical science,
+Dialogue: 10,0:02:50.42,0:02:54.09,DialogueH,,0,0,0,,has now reached its 15th anniversary.
+Dialogue: 10,0:02:55.51,0:02:58.34,DialogueH,,0,0,0,,Agricultural studies are ways of expanding one's culture,
+Dialogue: 10,0:02:58.34,0:03:00.72,DialogueH,,0,0,0,,and for maintaining the environment, as well as the integrity of our country.
+Dialogue: 10,0:03:00.72,0:03:03.64,DialogueH,,0,0,0,,It is one of the very fundamentals of a nation.
+Dialogue: 10,0:03:01.18,0:03:03.64,DialogueH,,0,0,0,,{\an8}Tokyo's sky is so high...
+Dialogue: 10,0:03:03.64,0:03:06.31,DialogueH,,0,0,0,,Without the agriculture industry, no one would survive,
+Dialogue: 10,0:03:06.31,0:03:08.10,DialogueH,,0,0,0,,and the very foundation of this nation would crumble.
+Dialogue: 10,0:03:08.10,0:03:09.98,DialogueH,,0,0,0,,As long as people live,
+Dialogue: 10,0:03:09.98,0:03:12.15,DialogueH,,0,0,0,,agriculture industries will continue to exist...
+Dialogue: 10,0:03:14.53,0:03:16.90,DialogueH,,0,0,0,,Excuse me, this is an emergency announcement from the registrar.
+Dialogue: 10,0:03:17.11,0:03:21.95,DialogueH,,0,0,0,,I am sure that all of you have already received fliers from police officers and know about this.
+Dialogue: 10,0:03:21.95,0:03:26.37,DialogueH,,0,0,0,,One of this university's students, Hasegawa Haruka, has been missing
+Dialogue: 10,0:03:26.37,0:03:28.29,DialogueH,,0,0,0,,for over a month.
+Dialogue: 10,0:03:28.29,0:03:31.42,DialogueH,,0,0,0,,Therefore, as of today, we will now begin a public investigation.
+Dialogue: 10,0:03:32.04,0:03:34.76,DialogueH,,0,0,0,,I'm sorry to bring this up during such an auspicious occasion,
+Dialogue: 10,0:03:34.76,0:03:36.92,DialogueH,,0,0,0,,but our school is quite large.
+Dialogue: 10,0:03:37.13,0:03:39.84,DialogueH,,0,0,0,,She might be buried somewhere on campus.
+Dialogue: 10,0:03:39.84,0:03:40.80,DialogueH,,0,0,0,,So, if you do happen to find her,
+Dialogue: 10,0:03:41.26,0:03:44.31,DialogueH,,0,0,0,,please contact the police and the university registrar immediately, thank you.
+Dialogue: 10,0:03:46.18,0:03:47.39,DialogueH,,0,0,0,,{\an8}That's right.
+Dialogue: 10,0:03:47.39,0:03:50.19,DialogueH,,0,0,0,,{\an8}Our manager stopped working so it's really troublesome for us... {\i0}
+Dialogue: 10,0:03:49.19,0:03:51.56,DialogueH,,0,0,0,,Man... what kind of opening ceremony was that?
+Dialogue: 10,0:03:52.15,0:03:53.44,DialogueH,,0,0,0,,That person from the registrar,
+Dialogue: 10,0:03:53.44,0:03:56.07,DialogueH,,0,0,0,,did he think he was amusing or something?
+Dialogue: 10,0:03:56.07,0:03:57.99,DialogueH,,0,0,0,,Well, it did leave quite an impact.
+Dialogue: 10,0:03:57.99,0:04:01.07,DialogueH,,0,0,0,,That missing person story was the most memorable part though, I thought.
+Dialogue: 10,0:04:01.32,0:04:04.91,DialogueH,,0,0,0,,In any case, calling the police because you can't contact someone is an overreaction.
+Dialogue: 10,0:04:03.53,0:04:04.91,DialogueH,,0,0,0,,{\an8}Please have a look!
+Dialogue: 10,0:04:04.91,0:04:06.41,DialogueH,,0,0,0,,It's simply parents being over-protective.
+Dialogue: 10,0:04:06.41,0:04:08.29,DialogueH,,0,0,0,,She's probably at her boyfriend's place or something.
+Dialogue: 10,0:04:08.29,0:04:09.08,DialogueH,,0,0,0,,No.
+Dialogue: 10,0:04:09.08,0:04:10.67,DialogueH,,0,0,0,,This might look like a rural countryside school,
+Dialogue: 10,0:04:10.67,0:04:12.50,DialogueH,,0,0,0,,but it's still in Tokyo after all.
+Dialogue: 10,0:04:13.46,0:04:14.59,DialogueH,,0,0,0,,Oh... wait.
+Dialogue: 10,0:04:14.59,0:04:16.55,DialogueH,,0,0,0,,There was a person that grandpa wanted me to meet.
+Dialogue: 10,0:04:17.09,0:04:18.72,DialogueH,,0,0,0,,Professor Itsuki?
+Dialogue: 10,0:04:18.72,0:04:20.05,DialogueH,,0,0,0,,Is he your grandpa's friend?
+Dialogue: 10,0:04:20.47,0:04:21.55,DialogueH,,0,0,0,,No...
+Dialogue: 10,0:04:21.55,0:04:24.56,DialogueH,,0,0,0,,I never heard about grandpa having a friend in Tokyo.
+Dialogue: 10,0:04:24.56,0:04:26.97,DialogueH,,0,0,0,,Well then, shall we go visit him first?
+Dialogue: 10,0:04:26.97,0:04:28.31,DialogueH,,0,0,0,,{\an8}Come join the tennis club.
+Dialogue: 10,0:04:28.31,0:04:29.69,DialogueH,,0,0,0,,Oh...
+Dialogue: 10,0:04:28.31,0:04:30.56,DialogueH,,0,0,0,,{\an8}Wouldn't you like to experience sweating from hard work?
+Dialogue: 10,0:04:29.69,0:04:32.02,DialogueH,,0,0,0,,But I wanna go check out some clubs.
+Dialogue: 10,0:04:32.02,0:04:33.02,DialogueH,,0,0,0,,Excuse me.
+Dialogue: 10,0:04:33.02,0:04:35.40,DialogueH,,0,0,0,,Where can I find Professor Itsuki?
+Dialogue: 10,0:04:35.40,0:04:36.98,DialogueH,,0,0,0,,Wow, so fast.
+Dialogue: 10,0:04:39.45,0:04:41.24,DialogueH,,0,0,0,,This is so troublesome...
+Dialogue: 10,0:04:41.66,0:04:44.28,DialogueH,,0,0,0,,Just think of it as exploring the campus.
+Dialogue: 10,0:04:46.16,0:04:47.62,DialogueH,,0,0,0,,But still,
+Dialogue: 10,0:04:47.62,0:04:49.83,DialogueH,,0,0,0,,this is so hard that you can't even eat it.
+Dialogue: 10,0:04:49.83,0:04:52.50,DialogueH,,0,0,0,,It's just for showing the new students and surprising them.
+Dialogue: 10,0:04:53.00,0:04:54.21,DialogueH,,0,0,0,,So big...
+Dialogue: 10,0:04:53.29,0:04:54.67,DialogueH,,0,0,0,,{\an8}Well that's its only purpose.
+Dialogue: 10,0:04:54.67,0:04:56.38,DialogueH,,0,0,0,,Animals coming through!
+Dialogue: 10,0:04:56.63,0:04:58.38,DialogueH,,0,0,0,,Excuse us, please!
+Dialogue: 10,0:05:07.97,0:05:09.64,DialogueH,,0,0,0,,All right, good work.
+Dialogue: 10,0:05:09.64,0:05:11.98,DialogueH,,0,0,0,,I feel like I can scoop any type of dung now.
+Dialogue: 10,0:05:11.98,0:05:12.90,DialogueH,,0,0,0,,Yeah, let's pick up more!
+Dialogue: 10,0:05:12.90,0:05:13.60,DialogueH,,0,0,0,,All right! On to the next one!
+Dialogue: 10,0:05:15.19,0:05:17.82,DialogueH,,0,0,0,,It's so hot inside this protective suit.
+Dialogue: 10,0:05:18.57,0:05:19.82,DialogueH,,0,0,0,,It's all for good marks.
+Dialogue: 10,0:05:19.82,0:05:20.61,DialogueH,,0,0,0,,Let's do our best!
+Dialogue: 10,0:05:21.82,0:05:24.62,DialogueH,,0,0,0,,Are all university students like this?
+Dialogue: 10,0:05:24.62,0:05:27.37,DialogueH,,0,0,0,,I think you only see these in Agricultural Universities.
+Dialogue: 10,0:05:29.95,0:05:33.46,DialogueH,,0,0,0,,It feels like my image of Tokyo universities is crumbling...
+Dialogue: 10,0:05:33.96,0:05:37.71,DialogueH,,0,0,0,,But you know, I didn't expect you to enter an Agricultural University.
+Dialogue: 10,0:05:37.71,0:05:40.46,DialogueH,,0,0,0,,And you, Kei? Why did you choose to enter this university?
+Dialogue: 10,0:05:41.42,0:05:43.47,DialogueH,,0,0,0,,Well, I had my reasons.
+Dialogue: 10,0:05:43.88,0:05:45.55,DialogueH,,0,0,0,,You see...
+Dialogue: 10,0:05:45.55,0:05:48.22,DialogueH,,0,0,0,,My dad wouldn't allow me to go to Tokyo unless I attended this university
+Dialogue: 10,0:05:48.51,0:05:50.68,DialogueH,,0,0,0,,because my brother graduated from a university in Tokyo,
+Dialogue: 10,0:05:50.68,0:05:53.23,DialogueH,,0,0,0,,and got a job right after.
+Dialogue: 10,0:05:54.23,0:05:54.98,DialogueH,,0,0,0,,Huh?
+Dialogue: 10,0:05:56.19,0:05:56.98,DialogueH,,0,0,0,,What's wrong?
+Dialogue: 10,0:05:57.65,0:05:58.48,DialogueH,,0,0,0,,Nothing...
+Dialogue: 10,0:05:59.03,0:06:03.11,DialogueH,,0,0,0,,{\q2}Well, if you think about the situation Sawaki Yeast Shop is in, \Nyou have no choice but to inherit the business.
+Dialogue: 10,0:06:03.45,0:06:05.20,DialogueH,,0,0,0,,Don't joke with me!
+Dialogue: 10,0:06:05.20,0:06:07.99,DialogueH,,0,0,0,,Who the hell would want to inherit a shop full of microbes?
+Dialogue: 10,0:06:10.37,0:06:11.45,DialogueH,,0,0,0,,Hey, Kei.
+Dialogue: 10,0:06:12.12,0:06:13.71,DialogueH,,0,0,0,,Are we... going that way?
+Dialogue: 10,0:06:14.12,0:06:15.08,DialogueH,,0,0,0,,Yeah.
+Dialogue: 10,0:06:15.08,0:06:16.46,DialogueH,,0,0,0,,The map says it's a shortcut.
+Dialogue: 10,0:06:16.71,0:06:18.25,DialogueH,,0,0,0,,I'm pretty sure
+Dialogue: 10,0:06:18.25,0:06:21.05,DialogueH,,0,0,0,,that there'll be quite a large number of microbes floating around ahead.
+Dialogue: 10,0:06:21.05,0:06:23.22,DialogueH,,0,0,0,,They've been floating in the air since a while ago.
+Dialogue: 10,0:06:23.80,0:06:24.84,DialogueH,,0,0,0,,My apologies.
+Dialogue: 10,0:06:24.84,0:06:26.43,DialogueH,,0,0,0,,In that case, we should take another route.
+Dialogue: 10,0:06:26.43,0:06:29.85,DialogueH,,0,0,0,,You didn't talk about them recently, so I thought you couldn't see them anymore.
+Dialogue: 10,0:06:30.10,0:06:30.85,DialogueH,,0,0,0,,Well...
+Dialogue: 10,0:06:30.85,0:06:33.31,DialogueH,,0,0,0,,I don't see them as much as I used to.
+Dialogue: 10,0:06:33.31,0:06:35.27,DialogueH,,0,0,0,,But it's been a while since I've last seen this many.
+Dialogue: 10,0:06:35.69,0:06:36.35,DialogueH,,0,0,0,,I see...
+Dialogue: 10,0:06:38.40,0:06:40.40,DialogueH,,0,0,0,,Maybe there's a dead animal ahead?
+Dialogue: 10,0:06:40.40,0:06:41.65,DialogueH,,0,0,0,,In any case, it's nothing.
+Dialogue: 10,0:06:41.65,0:06:43.28,DialogueH,,0,0,0,,It doesn't bother me that much anyway.
+Dialogue: 10,0:06:44.36,0:06:46.70,DialogueH,,0,0,0,,But still, you have such a mysterious gift.
+Dialogue: 10,0:06:46.70,0:06:48.12,DialogueH,,0,0,0,,To see microbes, that is.
+Dialogue: 10,0:06:53.25,0:06:54.12,DialogueH,,0,0,0,,Sawaki?
+Dialogue: 10,0:06:54.79,0:06:56.50,DialogueH,,0,0,0,,W-What the hell is that?
+Dialogue: 10,0:06:56.50,0:06:57.38,DialogueH,,0,0,0,,What is it?
+Dialogue: 10,0:06:57.92,0:07:00.13,DialogueH,,0,0,0,,I just see a normal dirt mound.
+Dialogue: 10,0:07:00.67,0:07:01.67,DialogueH,,0,0,0,,Then that means...
+Dialogue: 10,0:07:02.30,0:07:03.76,DialogueH,,0,0,0,,There's definitely something buried underneath it.
+Dialogue: 10,0:07:04.26,0:07:05.17,DialogueH,,0,0,0,,I wonder what...
+Dialogue: 10,0:07:06.30,0:07:09.89,DialogueH,,0,0,0,,Judging from its size, it must be around one and a half to two meters in size.
+Dialogue: 10,0:07:10.93,0:07:13.02,DialogueH,,0,0,0,,That's just about the size of a human.
+Dialogue: 10,0:07:13.60,0:07:14.39,DialogueH,,0,0,0,,A human?
+Dialogue: 10,0:07:15.52,0:07:16.64,DialogueH,,0,0,0,,Something's written here.
+Dialogue: 10,0:07:17.85,0:07:19.73,DialogueH,,0,0,0,,Hasegawa...
+Dialogue: 10,0:07:21.52,0:07:23.11,DialogueH,,0,0,0,,Please, move back!
+Dialogue: 10,0:07:23.90,0:07:25.53,DialogueH,,0,0,0,,Students, please move back!
+Dialogue: 10,0:07:25.99,0:07:27.66,DialogueH,,0,0,0,,You there, bring a shovel.
+Dialogue: 10,0:07:27.66,0:07:28.99,DialogueH,,0,0,0,,What the hell is with this sign?
+Dialogue: 10,0:07:28.99,0:07:30.66,DialogueH,,0,0,0,,It's like a pet's grave.
+Dialogue: 10,0:07:30.95,0:07:31.95,DialogueH,,0,0,0,,What?
+Dialogue: 10,0:07:31.95,0:07:33.16,DialogueH,,0,0,0,,What about these microbes?
+Dialogue: 10,0:07:33.62,0:07:35.12,DialogueH,,0,0,0,,Well... like I said...
+Dialogue: 10,0:07:35.12,0:07:38.08,DialogueH,,0,0,0,,T-This guy's just got an amazing sense of smell.
+Dialogue: 10,0:07:38.08,0:07:40.00,DialogueH,,0,0,0,,He said something smelled rotten, so yeah...
+Dialogue: 10,0:07:41.88,0:07:45.76,DialogueH,,0,0,0,,If we find a body after digging it up, we'll be speaking with you again.
+Dialogue: 10,0:07:47.34,0:07:49.76,DialogueH,,0,0,0,,Tokyo police are scary.
+Dialogue: 10,0:07:50.09,0:07:52.76,DialogueH,,0,0,0,,Yeah, the police in our town just wore sweats.
+Dialogue: 10,0:07:53.56,0:07:54.97,DialogueH,,0,0,0,,By the way, Sawaki...
+Dialogue: 10,0:07:54.97,0:07:57.52,DialogueH,,0,0,0,,Even if you tell them that you see the microbes, no one will believe you.
+Dialogue: 10,0:07:57.89,0:07:59.65,DialogueH,,0,0,0,,I was just really nervous.
+Dialogue: 10,0:08:00.02,0:08:01.56,DialogueH,,0,0,0,,Good day, Professor Itsuki.
+Dialogue: 10,0:08:15.37,0:08:16.25,DialogueH,,0,0,0,,Hey, you!
+Dialogue: 10,0:08:17.79,0:08:18.50,DialogueH,,0,0,0,,Stinks!
+Dialogue: 10,0:08:18.96,0:08:20.33,DialogueH,,0,0,0,,What's with this smell?!
+Dialogue: 10,0:08:24.46,0:08:25.76,DialogueH,,0,0,0,,It's rushing out!
+Dialogue: 10,0:08:32.76,0:08:34.05,DialogueH,,0,0,0,,It stinks!
+Dialogue: 10,0:08:34.05,0:08:35.89,DialogueH,,0,0,0,,It smells like a rotten corpse!
+Dialogue: 10,0:08:38.43,0:08:41.06,DialogueH,,0,0,0,,Do you guys recognize what this is?
+Dialogue: 10,0:08:48.15,0:08:50.20,DialogueH,,0,0,0,,It's the corpse of a seal...
+Dialogue: 10,0:08:50.57,0:08:52.24,DialogueH,,0,0,0,,Well, that's a shame.
+Dialogue: 10,0:08:52.24,0:08:55.70,DialogueH,,0,0,0,,It seems like you can't distinguish between a fermenting smell and a rotting smell after all.
+Dialogue: 10,0:08:56.41,0:08:57.87,DialogueH,,0,0,0,,Fermenting?
+Dialogue: 10,0:08:57.87,0:08:59.96,DialogueH,,0,0,0,,Wait... you're supposed to eat this?
+Dialogue: 10,0:09:00.41,0:09:01.42,DialogueH,,0,0,0,,That reminds me,
+Dialogue: 10,0:09:01.42,0:09:03.67,DialogueH,,0,0,0,,I've read about this somewhere...
+Dialogue: 10,0:09:03.67,0:09:05.96,DialogueH,,0,0,0,,Is this that rumored pickled seal delicacy?
+Dialogue: 10,0:09:06.34,0:09:07.38,DialogueH,,0,0,0,,That is correct.
+Dialogue: 10,0:09:07.84,0:09:11.22,DialogueH,,0,0,0,,It is a Canadian Inuit fermented meal known as "Kiviak."
+Dialogue: 10,0:09:11.72,0:09:12.59,DialogueH,,0,0,0,,Just as I thought.
+Dialogue: 10,0:09:12.59,0:09:14.72,DialogueH,,0,0,0,,Um... are you supposed to eat this seal?
+Dialogue: 10,0:09:15.05,0:09:15.85,DialogueH,,0,0,0,,No.
+Dialogue: 10,0:09:15.85,0:09:19.10,DialogueH,,0,0,0,,You just fill its insides with about 70 to 80 seagulls.
+Dialogue: 10,0:09:19.31,0:09:21.69,DialogueH,,0,0,0,,And, you might not believe this...
+Dialogue: 10,0:09:21.69,0:09:24.86,DialogueH,,0,0,0,,But, you drink its intestinal fluids by sucking it out through their bowels.
+Dialogue: 10,0:09:29.61,0:09:32.66,DialogueH,,0,0,0,,{\i1}It feels like a rice bran or nattou bean paste,
+Dialogue: 10,0:09:32.66,0:09:36.74,DialogueH,,0,0,0,,{\i1}yet it has a unique and rich animal flavor, which is quite wonderful.
+Dialogue: 10,0:09:37.41,0:09:41.33,DialogueH,,0,0,0,,Its taste is like a blend of all fermented cuisine.
+Dialogue: 10,0:09:41.33,0:09:44.25,DialogueH,,0,0,0,,It is definitely a masterpiece created at the peak of mankind's wisdom!
+Dialogue: 10,0:09:44.71,0:09:50.76,DialogueH,,0,0,0,,Originally, the northern natives ate raw meats to compensate for their lack of vegetable consumption.
+Dialogue: 10,0:09:51.42,0:09:55.01,DialogueH,,0,0,0,,Once the practice of cooking meat had arrived,
+Dialogue: 10,0:09:55.01,0:09:58.51,DialogueH,,0,0,0,,they were not able to obtain enough vitamins from simply eating cooked meat.
+Dialogue: 10,0:09:59.27,0:10:04.44,DialogueH,,0,0,0,,That is why they used this Kiviak as a spread, putting it on top of their cooked meat
+Dialogue: 10,0:10:04.44,0:10:06.73,DialogueH,,0,0,0,,to help meet their daily nutritional needs.
+Dialogue: 10,0:10:07.15,0:10:08.65,DialogueH,,0,0,0,,In other words,
+Dialogue: 10,0:10:08.65,0:10:12.15,DialogueH,,0,0,0,,the northern natives obtained vitamins
+Dialogue: 10,0:10:12.15,0:10:16.41,DialogueH,,0,0,0,,from abundant nutrients created by the fermented bacteria.
+Dialogue: 10,0:10:16.78,0:10:18.66,DialogueH,,0,0,0,,Your breath stinks!
+Dialogue: 10,0:10:18.66,0:10:20.91,DialogueH,,0,0,0,,Sawaki Souemon Tadayasu.
+Dialogue: 10,0:10:23.41,0:10:25.17,DialogueH,,0,0,0,,I am Itsuki Keizou.
+Dialogue: 10,0:10:26.00,0:10:29.21,DialogueH,,0,0,0,,It has been 20 years since I first met your grandfather.
+Dialogue: 10,0:10:30.00,0:10:32.05,DialogueH,,0,0,0,,You must be Yuuki Kei, correct?
+Dialogue: 10,0:10:32.51,0:10:35.05,DialogueH,,0,0,0,,Starting today, both of you shall be my students.
+Dialogue: 10,0:10:36.22,0:10:37.55,DialogueH,,0,0,0,,Here, have some.
+Dialogue: 10,0:10:37.55,0:10:38.39,DialogueH,,0,0,0,,That's impossible!
+Dialogue: 10,0:10:38.39,0:10:39.60,DialogueH,,0,0,0,,You got that right!
+Dialogue: 10,0:10:39.60,0:10:41.43,DialogueH,,0,0,0,,I can't let them taste that.
+Dialogue: 10,0:10:47.10,0:10:51.19,DialogueH,,0,0,0,,That's {\i1}my{\i0} precious research project, Professor!
+Dialogue: 10,0:10:51.19,0:10:54.49,DialogueH,,0,0,0,,Oh, Hasegawa, welcome back.
+Dialogue: 10,0:10:54.49,0:10:55.57,DialogueH,,0,0,0,,Hasegawa?
+Dialogue: 10,0:10:55.57,0:10:56.66,DialogueH,,0,0,0,,Huh...?
+Dialogue: 10,0:11:02.37,0:11:03.54,DialogueH,,0,0,0,,Seriously...
+Dialogue: 10,0:11:03.54,0:11:06.21,DialogueH,,0,0,0,,Why did you dig up my Kiviak without waiting for me to return?
+Dialogue: 10,0:11:06.21,0:11:10.59,DialogueH,,0,0,0,,That's because once you leave for research, I can never contact you at all.
+Dialogue: 10,0:11:10.96,0:11:13.88,DialogueH,,0,0,0,,But this time, I was the one in charge of the experiment.
+Dialogue: 10,0:11:13.88,0:11:15.26,DialogueH,,0,0,0,,You should have waited for me.
+Dialogue: 10,0:11:15.80,0:11:16.93,DialogueH,,0,0,0,,I'm sorry.
+Dialogue: 10,0:11:17.18,0:11:20.55,DialogueH,,0,0,0,,In any case, it's a relief you've come back in time.
+Dialogue: 10,0:11:20.55,0:11:24.81,DialogueH,,0,0,0,,For the time being, let's all head to the lab.
+Dialogue: 10,0:11:25.31,0:11:26.69,DialogueH,,0,0,0,,Um... Hasegawa,
+Dialogue: 10,0:11:27.23,0:11:29.27,DialogueH,,0,0,0,,the police are looking for you.
+Dialogue: 10,0:11:30.15,0:11:31.57,DialogueH,,0,0,0,,It's because my parents are over-protective.
+Dialogue: 10,0:11:32.19,0:11:36.11,DialogueH,,0,0,0,,I've already visited home on the way, so it should be fine.
+Dialogue: 10,0:11:36.11,0:11:37.45,DialogueH,,0,0,0,,So, it's okay now?
+Dialogue: 10,0:11:37.45,0:11:38.57,DialogueH,,0,0,0,,I guess it is.
+Dialogue: 10,0:11:38.95,0:11:41.03,DialogueH,,0,0,0,,Oh, that's right, Hasegawa.
+Dialogue: 10,0:11:41.03,0:11:42.99,DialogueH,,0,0,0,,This person is the rumored Sawaki.
+Dialogue: 10,0:11:43.45,0:11:44.62,DialogueH,,0,0,0,,Is that so?
+Dialogue: 10,0:11:44.62,0:11:45.50,DialogueH,,0,0,0,,You're...
+Dialogue: 10,0:11:55.55,0:11:57.88,DialogueH,,0,0,0,,Welcome to my laboratory.
+Dialogue: 10,0:11:57.88,0:11:58.93,DialogueH,,0,0,0,,Um...
+Dialogue: 10,0:11:58.93,0:11:59.89,DialogueH,,0,0,0,,Thank you.
+Dialogue: 10,0:12:00.68,0:12:03.18,DialogueH,,0,0,0,,I'm sorry to ask this of you all of a sudden, Sawaki,
+Dialogue: 10,0:12:03.18,0:12:06.77,DialogueH,,0,0,0,,but Hasegawa would like to see your ability.
+Dialogue: 10,0:12:06.77,0:12:07.52,DialogueH,,0,0,0,,Eh?
+Dialogue: 10,0:12:09.27,0:12:11.65,DialogueH,,0,0,0,,So Grandpa mentioned that as well...
+Dialogue: 10,0:12:11.94,0:12:13.27,DialogueH,,0,0,0,,So, you admit it?
+Dialogue: 10,0:12:13.27,0:12:17.15,DialogueH,,0,0,0,,Naturally, you wouldn't believe someone could see microbes.
+Dialogue: 10,0:12:17.57,0:12:20.03,DialogueH,,0,0,0,,Don't you want to see it as well, Professor?
+Dialogue: 10,0:12:20.03,0:12:24.41,DialogueH,,0,0,0,,For me, "If it was real, that would be awesome!" \Nwould be my best reaction.
+Dialogue: 10,0:12:25.08,0:12:27.41,DialogueH,,0,0,0,,Could you take a look at a few things?
+Dialogue: 10,0:12:31.33,0:12:32.42,DialogueB,,0,0,0,,Oh! Tadayasu!
+Dialogue: 10,0:12:33.09,0:12:34.67,DialogueB,,0,0,23,,It's really him!
+Dialogue: 10,0:12:34.67,0:12:36.42,DialogueB,,0,0,23,,What the hell, it's just Tadayasu.
+Dialogue: 10,0:12:36.67,0:12:37.80,DialogueH,,0,0,0,,What's this...
+Dialogue: 10,0:12:37.80,0:12:39.68,DialogueH,,0,0,0,,It's just miso paste from our shop.
+Dialogue: 10,0:12:40.68,0:12:41.55,DialogueH,,0,0,0,,Man...
+Dialogue: 10,0:12:42.05,0:12:44.76,DialogueH,,0,0,0,,I came all the way to Tokyo because I hated this smell.
+Dialogue: 10,0:12:44.76,0:12:47.18,DialogueB,,0,0,0,,Tadayasu! Tadayasu! Tadaya{\fscx200}-
+Dialogue: 10,0:12:48.31,0:12:49.39,DialogueH,,0,0,0,,Hey!
+Dialogue: 10,0:12:49.39,0:12:51.56,DialogueH,,0,0,0,,How did you know it's the miso paste from your shop?
+Dialogue: 10,0:12:52.06,0:12:55.11,DialogueH,,0,0,0,,That's because they're yeast from my shop.
+Dialogue: 10,0:12:55.11,0:12:58.61,DialogueH,,0,0,0,,What, so you're going to keep saying you can see these microbes?
+Dialogue: 10,0:12:58.61,0:12:59.82,DialogueH,,0,0,0,,Because I {\i1}can{\i0} see them.
+Dialogue: 10,0:12:59.82,0:13:02.87,DialogueH,,0,0,0,,I get it, but if that's the case...
+Dialogue: 10,0:13:03.24,0:13:06.24,DialogueH,,0,0,0,,Professor, let's increase the difficulty of the test.
+Dialogue: 10,0:13:06.24,0:13:08.33,DialogueH,,0,0,0,,Ah, yes, that's a good idea.
+Dialogue: 10,0:13:08.33,0:13:10.46,DialogueH,,0,0,0,,They seem quite interested
+Dialogue: 10,0:13:10.46,0:13:11.96,DialogueH,,0,0,0,,in your ability, Sawaki.
+Dialogue: 10,0:13:13.33,0:13:15.54,DialogueH,,0,0,0,,I have mixed feelings about this...
+Dialogue: 10,0:13:17.92,0:13:19.88,DialogueH,,0,0,0,,And what would this be?
+Dialogue: 10,0:13:21.72,0:13:23.72,DialogueH,,0,0,0,,I see these guys quite often too.
+Dialogue: 10,0:13:24.05,0:13:26.10,DialogueH,,0,0,0,,They live in yogurt, right?
+Dialogue: 10,0:13:26.10,0:13:28.06,DialogueH,,0,0,0,,That is correct, it is yogurt.
+Dialogue: 10,0:13:28.52,0:13:31.35,DialogueH,,0,0,0,,Professor, anyone can tell that it's yogurt.
+Dialogue: 10,0:13:33.35,0:13:35.15,DialogueH,,0,0,0,,Now, let me ask you this, Sawaki.
+Dialogue: 10,0:13:35.15,0:13:36.61,DialogueH,,0,0,0,,This is also yogurt.
+Dialogue: 10,0:13:36.94,0:13:39.03,DialogueH,,0,0,0,,Even though they look the same,
+Dialogue: 10,0:13:39.03,0:13:40.36,DialogueH,,0,0,0,,they are made in different countries.
+Dialogue: 10,0:13:40.82,0:13:42.15,DialogueH,,0,0,0,,One's from Europe,
+Dialogue: 10,0:13:42.15,0:13:43.61,DialogueH,,0,0,0,,the other is from Japan.
+Dialogue: 10,0:13:43.99,0:13:45.70,DialogueH,,0,0,0,,Can you tell which one is from Japan?
+Dialogue: 10,0:13:49.33,0:13:50.83,DialogueH,,0,0,0,,How is it, Sawaki?
+Dialogue: 10,0:13:52.25,0:13:53.96,DialogueH,,0,0,0,,By looking at their characteristics...
+Dialogue: 10,0:13:53.96,0:13:55.88,DialogueH,,0,0,0,,This one was definitely made in Japan.
+Dialogue: 10,0:13:55.88,0:13:57.96,DialogueH,,0,0,0,,H-How did you know?
+Dialogue: 10,0:13:57.96,0:14:00.26,DialogueH,,0,0,0,,You distinguished them merely by lactobacillus?
+Dialogue: 10,0:14:00.26,0:14:01.01,DialogueH,,0,0,0,,Yeah.
+Dialogue: 10,0:14:01.38,0:14:05.05,DialogueH,,0,0,0,,Your eyes can even differentiate between the same type of microbe?
+Dialogue: 10,0:14:05.05,0:14:10.27,DialogueH,,0,0,0,,Well, I just thought these guys look more Japanese.
+Dialogue: 10,0:14:09.68,0:14:11.48,DialogueB,,0,0,0,,{\an8}That would be correct.
+Dialogue: 10,0:14:11.27,0:14:12.48,DialogueB,,0,0,0,,Oh, is that so?
+Dialogue: 10,0:14:12.48,0:14:13.39,DialogueB,,0,0,0,,It is so!
+Dialogue: 10,0:14:14.23,0:14:15.85,DialogueH,,0,0,0,,May I ask you something?
+Dialogue: 10,0:14:15.85,0:14:17.27,DialogueH,,0,0,0,,Oh, what is it?
+Dialogue: 10,0:14:17.82,0:14:19.19,DialogueH,,0,0,0,,Huh, you mean me?
+Dialogue: 10,0:14:19.82,0:14:21.44,DialogueH,,0,0,0,,Is it okay
+Dialogue: 10,0:14:21.44,0:14:23.61,DialogueH,,0,0,0,,to not wear protective shoes in a lab?
+Dialogue: 10,0:14:24.15,0:14:27.16,DialogueH,,0,0,0,,It doesn't really matter what shoes I wear.
+Dialogue: 10,0:14:27.37,0:14:29.66,DialogueH,,0,0,0,,Well, it just bothered me a bit.
+Dialogue: 10,0:14:31.54,0:14:34.67,DialogueH,,0,0,0,,But, you sure are something, Sawaki.
+Dialogue: 10,0:14:34.67,0:14:39.67,DialogueH,,0,0,0,,Perhaps you might have seen microbes that have not even been discovered yet.
+Dialogue: 10,0:14:39.67,0:14:41.42,DialogueH,,0,0,0,,If you study here,
+Dialogue: 10,0:14:41.42,0:14:44.42,DialogueH,,0,0,0,,even receiving the Nobel Prize is possible.
+Dialogue: 10,0:14:44.76,0:14:47.68,DialogueH,,0,0,0,,I still don't believe that crap.
+Dialogue: 10,0:14:48.10,0:14:50.47,DialogueH,,0,0,0,,Sawaki, take a look at this.
+Dialogue: 10,0:14:50.47,0:14:51.18,DialogueH,,0,0,0,,What's that?
+Dialogue: 10,0:14:51.68,0:14:52.77,DialogueH,,0,0,0,,This is actually
+Dialogue: 10,0:14:52.77,0:14:57.02,DialogueH,,0,0,0,,a vinegar undergoing fermentation which we've received from Hida's brewing factory.
+Dialogue: 10,0:14:57.02,0:14:57.81,DialogueH,,0,0,0,,Vinegar?
+Dialogue: 10,0:14:57.81,0:14:58.73,DialogueH,,0,0,0,,Yes.
+Dialogue: 10,0:14:59.77,0:15:00.52,DialogueH,,0,0,0,,Oh...
+Dialogue: 10,0:15:00.52,0:15:01.36,DialogueH,,0,0,0,,Here!
+Dialogue: 10,0:15:03.78,0:15:06.45,DialogueH,,0,0,0,,If it is vinegar, you should have this guy inside.
+Dialogue: 10,0:15:06.86,0:15:09.95,DialogueH,,0,0,0,,But, since it doesn't have them, it's probably rice wine.
+Dialogue: 10,0:15:09.95,0:15:10.62,DialogueH,,0,0,0,,Huh?!
+Dialogue: 10,0:15:11.62,0:15:13.62,DialogueH,,0,0,0,,Oh, it really is an acetobacter.
+Dialogue: 10,0:15:13.87,0:15:15.66,DialogueH,,0,0,0,,There's just no way I can believe it...
+Dialogue: 10,0:15:15.66,0:15:18.33,DialogueH,,0,0,0,,You can even grab a microbe floating in mid-air?
+Dialogue: 10,0:15:18.79,0:15:20.13,DialogueH,,0,0,0,,Well, I suppose...
+Dialogue: 10,0:15:21.34,0:15:23.13,DialogueH,,0,0,0,,What a fascinating ability though.
+Dialogue: 10,0:15:23.63,0:15:24.59,DialogueH,,0,0,0,,Ridiculous...
+Dialogue: 10,0:15:24.59,0:15:25.88,DialogueH,,0,0,0,,This must be a lie...
+Dialogue: 10,0:15:26.26,0:15:27.55,DialogueH,,0,0,0,,Seriously.
+Dialogue: 10,0:15:27.55,0:15:31.81,DialogueH,,0,0,0,,It was annoying seeing these microbes back home, \Nand now I've got to see more of them here?
+Dialogue: 10,0:15:31.81,0:15:33.89,DialogueH,,0,0,0,,Should we head back then?
+Dialogue: 10,0:15:34.81,0:15:36.02,DialogueH,,0,0,0,,Sawaki.
+Dialogue: 10,0:15:36.02,0:15:38.02,DialogueH,,0,0,0,,I'm sorry, but you've got to stay with me for a little longer.
+Dialogue: 10,0:15:39.61,0:15:41.02,DialogueH,,0,0,0,,We're doing more?
+Dialogue: 10,0:15:41.77,0:15:43.23,DialogueH,,0,0,0,,Now, take a look.
+Dialogue: 10,0:15:43.86,0:15:46.61,DialogueH,,0,0,0,,This is a picture of a yeast cell taken by an electron microscope.
+Dialogue: 10,0:15:47.20,0:15:49.74,DialogueH,,0,0,0,,Are you saying that you can see this with the naked eye?
+Dialogue: 10,0:15:49.74,0:15:50.53,DialogueH,,0,0,0,,Pretty much...
+Dialogue: 10,0:15:51.12,0:15:53.29,DialogueH,,0,0,0,,Although, they don't look like that at all.
+Dialogue: 10,0:15:53.29,0:15:56.08,DialogueH,,0,0,0,,Then make a drawing, so I can see.
+Dialogue: 10,0:15:59.17,0:16:01.00,DialogueH,,0,0,0,,It looks something like this.
+Dialogue: 10,0:16:01.42,0:16:02.96,DialogueH,,0,0,0,,What the hell is that?
+Dialogue: 10,0:16:03.50,0:16:05.76,DialogueH,,0,0,0,,{\i1}This{\i0} is a microbe? Don't joke around with me!
+Dialogue: 10,0:16:06.30,0:16:09.47,DialogueH,,0,0,0,,I'm sorry, but I really, really can't believe you.
+Dialogue: 10,0:16:09.47,0:16:12.26,DialogueH,,0,0,0,,Even if you try to make up some stuff, it won't work on me!
+Dialogue: 10,0:16:14.47,0:16:16.68,DialogueH,,0,0,0,,It's been cultivated in a chalet.
+Dialogue: 10,0:16:16.68,0:16:19.27,DialogueH,,0,0,0,,Can you tell me what kind of microbes these colonies are?
+Dialogue: 10,0:16:20.90,0:16:25.03,DialogueH,,0,0,0,,Since I never studied them before, I wouldn't know what kind it is...
+Dialogue: 10,0:16:26.32,0:16:27.78,DialogueH,,0,0,0,,But I have seen these before!
+Dialogue: 10,0:16:28.24,0:16:29.15,DialogueH,,0,0,0,,That's right!
+Dialogue: 10,0:16:29.15,0:16:31.66,DialogueH,,0,0,0,,I've seen them in a public washroom near my house.
+Dialogue: 10,0:16:31.91,0:16:33.49,DialogueH,,0,0,0,,Wait a second!
+Dialogue: 10,0:16:33.49,0:16:35.70,DialogueH,,0,0,0,,Just what does it look like to you!?
+Dialogue: 10,0:16:37.08,0:16:38.08,DialogueB,,0,0,0,,Do your best!
+Dialogue: 10,0:16:38.08,0:16:40.17,DialogueB,,0,0,0,,I've landed with both feet on the ground!
+Dialogue: 10,0:16:40.79,0:16:42.33,DialogueH,,0,0,0,,They are playing S-Ken.
+Dialogue: 10,0:16:42.33,0:16:43.92,DialogueH,,0,0,0,,S-Ken...?
+Dialogue: 10,0:16:44.88,0:16:46.42,DialogueH,,0,0,0,,Stop spouting nonsense!
+Dialogue: 10,0:16:46.71,0:16:50.59,DialogueH,,0,0,0,,Do you even know how small these basic-microbes are?!
+Dialogue: 10,0:16:50.59,0:16:53.43,DialogueH,,0,0,0,,No, like I told you, I've never studied them before.
+Dialogue: 10,0:16:53.76,0:16:54.68,DialogueH,,0,0,0,,Lies!
+Dialogue: 10,0:16:54.68,0:16:56.89,DialogueH,,0,0,0,,Microbes playing S-Ken...
+Dialogue: 10,0:16:56.89,0:16:58.64,DialogueH,,0,0,0,,What kind of nonsense is that?
+Dialogue: 10,0:16:58.64,0:17:00.77,DialogueH,,0,0,0,,You must be joking with me!
+Dialogue: 10,0:17:01.27,0:17:01.94,DialogueH,,0,0,0,,Next!
+Dialogue: 10,0:17:01.94,0:17:03.02,DialogueH,,0,0,0,,What's this microbe?
+Dialogue: 10,0:17:03.27,0:17:05.40,DialogueH,,0,0,0,,They are found in nattou bean pastes.
+Dialogue: 10,0:17:05.73,0:17:06.78,DialogueH,,0,0,0,,And this is?
+Dialogue: 10,0:17:06.78,0:17:08.32,DialogueH,,0,0,0,,They're microbes found in bakeries.
+Dialogue: 10,0:17:08.32,0:17:09.49,DialogueH,,0,0,0,,And this?
+Dialogue: 10,0:17:09.82,0:17:11.78,DialogueH,,0,0,0,,Guess all of these!
+Dialogue: 10,0:17:13.49,0:17:14.66,DialogueH,,0,0,0,,Are you... serious?
+Dialogue: 10,0:17:19.08,0:17:21.04,DialogueH,,0,0,0,,Even the microbes are scared.
+Dialogue: 10,0:17:21.04,0:17:24.04,DialogueH,,0,0,0,,Are you saying you can even tell their feelings?
+Dialogue: 10,0:17:24.04,0:17:26.75,DialogueH,,0,0,0,,No... well...
+Dialogue: 10,0:17:26.75,0:17:29.30,DialogueH,,0,0,0,,Well, let's stop here for today.
+Dialogue: 10,0:17:29.92,0:17:31.13,DialogueH,,0,0,0,,This can't be...
+Dialogue: 10,0:17:32.51,0:17:34.72,DialogueH,,0,0,0,,I will never accept this.
+Dialogue: 10,0:17:34.72,0:17:37.64,DialogueH,,0,0,0,,You can see all the microbes in the world?!
+Dialogue: 10,0:17:37.64,0:17:41.69,DialogueH,,0,0,0,,{\q2}You're saying {\i1}you{\i0} can see microbes that were discovered \Nslowly throughout the centuries without any difficulties?!
+Dialogue: 10,0:17:42.27,0:17:45.61,DialogueH,,0,0,0,,This little kid, who doesn't even possess the knowledge I do?!
+Dialogue: 10,0:17:45.61,0:17:47.69,DialogueH,,0,0,0,,She looks like she's very shocked.
+Dialogue: 10,0:17:48.32,0:17:50.53,DialogueH,,0,0,0,,Well, I'm really tired now.
+Dialogue: 10,0:17:50.53,0:17:52.20,DialogueH,,0,0,0,,Could you excuse me for a second?
+Dialogue: 10,0:17:52.57,0:17:53.45,DialogueH,,0,0,0,,What is it now?
+Dialogue: 10,0:18:01.41,0:18:03.12,DialogueH,,0,0,0,,What are you doing?
+Dialogue: 10,0:18:03.12,0:18:04.21,DialogueH,,0,0,0,,Do you have a bondage fetish or something?
+Dialogue: 10,0:18:07.38,0:18:09.96,DialogueB,,0,0,0,,Let's make our house here.
+Dialogue: 10,0:18:09.96,0:18:12.09,DialogueB,,0,0,0,,I'm gonna make my room too!
+Dialogue: 10,0:18:12.80,0:18:14.13,DialogueH,,0,0,0,,Hasegawa,
+Dialogue: 10,0:18:14.13,0:18:15.59,DialogueH,,0,0,0,,it seems like you're safe for now.
+Dialogue: 10,0:18:16.97,0:18:19.81,DialogueH,,0,0,0,,All you need is dry feet and cleanliness,
+Dialogue: 10,0:18:19.81,0:18:21.98,DialogueH,,0,0,0,,plus a prescription by a doctor.
+Dialogue: 10,0:18:26.15,0:18:28.44,DialogueH,,0,0,0,,Do you believe him now, Hasegawa?
+Dialogue: 10,0:18:29.02,0:18:29.98,DialogueH,,0,0,0,,Yes...
+Dialogue: 10,0:18:34.24,0:18:35.70,DialogueH,,0,0,0,,H-Hey, Kei!
+Dialogue: 10,0:18:35.70,0:18:37.82,DialogueH,,0,0,0,,There are fructivorans, in this room!
+Dialogue: 10,0:18:38.12,0:18:39.28,DialogueH,,0,0,0,,This is bad!
+Dialogue: 10,0:18:39.28,0:18:42.08,DialogueH,,0,0,0,,If I bring fructivorans home, they'll kill me!
+Dialogue: 10,0:18:47.50,0:18:48.75,DialogueH,,0,0,0,,They're coming from outside of the window!
+Dialogue: 10,0:18:54.30,0:18:56.51,DialogueH,,0,0,0,,Can you tell where they're coming from, Sawaki?
+Dialogue: 10,0:18:58.22,0:18:59.39,DialogueH,,0,0,0,,Over there, Kei!
+Dialogue: 10,0:19:00.10,0:19:01.89,DialogueH,,0,0,0,,Fructivorans are flowing out from there!
+Dialogue: 10,0:19:02.35,0:19:03.98,DialogueH,,0,0,0,,There are so many of them...
+Dialogue: 10,0:19:11.15,0:19:14.03,DialogueH,,0,0,0,,He can see the microbes and even know their feelings...
+Dialogue: 10,0:19:14.03,0:19:15.15,DialogueH,,0,0,0,,What nonsense...
+Dialogue: 10,0:19:15.57,0:19:17.53,DialogueH,,0,0,0,,I definitely can't accept this.
+Dialogue: 10,0:19:18.12,0:19:21.66,DialogueH,,0,0,0,,That's why you are still too young.
+Dialogue: 10,0:19:22.41,0:19:27.17,DialogueH,,0,0,0,,If you make a precious experimental specimen mad, everything shall go to waste.
+Dialogue: 10,0:19:27.42,0:19:30.67,DialogueH,,0,0,0,,Even mice will give you better results
+Dialogue: 10,0:19:30.67,0:19:32.30,DialogueH,,0,0,0,,when you raise them with love!
+Dialogue: 10,0:19:33.09,0:19:35.05,DialogueH,,0,0,0,,Think of it as a case study.
+Dialogue: 10,0:19:35.05,0:19:37.09,DialogueH,,0,0,0,,There's no need to rush.
+Dialogue: 10,0:19:38.84,0:19:39.76,DialogueH,,0,0,0,,Understood...
+Dialogue: 10,0:21:25.33,0:21:27.12,DialogueB,,0,0,0,,Microbe Theater!
+Dialogue: 10,0:21:38.55,0:21:41.22,DialogueB,,0,0,0,,Let's brew.
+Dialogue: 10,0:21:41.72,0:21:42.93,DialogueB,,0,0,0,,Let's brew!
+Dialogue: 10,0:21:42.93,0:21:44.34,DialogueB,,0,0,0,,Who are you guys?
+Dialogue: 10,0:21:44.34,0:21:47.47,DialogueB,,0,0,0,,I am Oryzae.
+Dialogue: 10,0:21:47.47,0:21:49.18,DialogueB,,0,0,0,,Hey, where is this place?
+Dialogue: 10,0:21:49.18,0:21:50.35,DialogueB,,0,0,0,,This is a yeast factory.
+Dialogue: 10,0:21:50.35,0:21:51.14,DialogueB,,0,0,0,,A yeast factory.
+Dialogue: 10,0:21:51.14,0:21:53.27,DialogueB,,0,0,0,,What's a yeast factory?
+Dialogue: 10,0:21:53.27,0:21:55.11,DialogueB,,0,0,0,,A place that makes yeast fungus.
+Dialogue: 10,0:21:55.11,0:21:56.52,DialogueB,,0,0,0,,A yeast?
+Dialogue: 10,0:21:56.98,0:21:57.77,DialogueB,,0,0,0,,Miso soup!
+Dialogue: 10,0:21:58.48,0:21:59.19,DialogueB,,0,0,0,,Soy sauce!
+Dialogue: 10,0:21:59.78,0:22:01.03,DialogueB,,0,0,0,,And even sake!
+Dialogue: 10,0:22:01.44,0:22:03.41,DialogueB,,0,0,0,,Which are made by using us, yeast microbes.
+Dialogue: 10,0:22:03.41,0:22:05.07,DialogueB,,0,0,0,,Whoa, you're multiplying so fast.
+Dialogue: 10,0:22:05.07,0:22:06.57,DialogueB,,0,0,0,,It'll increase even more!
+Dialogue: 10,0:22:06.57,0:22:07.83,DialogueB,,0,0,0,,What about you?
+Dialogue: 10,0:22:07.83,0:22:08.54,DialogueB,,0,0,0,,Who are you?
+Dialogue: 10,0:22:09.37,0:22:11.12,DialogueB,,0,0,0,,I am Chrysogenum!
+Dialogue: 10,0:22:11.12,0:22:12.54,DialogueB,,0,0,0,,A green fungus!
+Dialogue: 10,0:22:13.21,0:22:14.54,DialogueB,,0,0,0,,Green fungus... ?
+Dialogue: 10,0:22:18.21,0:22:21.42,DialogueB,,0,0,0,,You idiots don't know anything, freaking fungi bastards!
+Dialogue: 10,0:22:21.84,0:22:23.55,DialogueB,,0,0,0,,You're a fungus too!
+Dialogue: 10,0:22:29.85,0:22:32.48,DialogueH,,0,0,0,,{\an8}Next time, "Three Hundred Million Yen Student."
+Dialogue: 10,0:22:32.48,0:22:34.35,DialogueH,,0,0,0,,{\an8}Please watch!
+Dialogue: 0,0:20:14.42,0:20:19.05,ED,,0,0,0,,{\be2}{\fad(150,0)}The sky rocket I tried to stop in the garden just opened up
+Dialogue: 0,0:20:19.05,0:20:22.89,ED,,0,0,0,,{\be2}The crop circle report that I got long ago was shot up into the sky
+Dialogue: 0,0:20:22.89,0:20:27.31,ED,,0,0,0,,{\be2}Why do these questions, questions, questions pop up in my mind?!
+Dialogue: 0,0:20:27.31,0:20:30.85,ED,,0,0,0,,{\be2}Why do I have these questions, questions, questions?!
+Dialogue: 0,0:20:30.85,0:20:34.27,ED,,0,0,0,,{\be2}What do you think of these questions, questions, questions now?!
+Dialogue: 0,0:20:34.27,0:20:38.90,ED,,0,0,0,,{\be2}{\fad(0,150)}No one gave any questions, questions, questions!
+Dialogue: 0,0:20:39.65,0:20:44.37,ED,,0,0,0,,{\be2}{\fad(150,0)}The sky rocket I tried to stop in the garden just opened up
+Dialogue: 0,0:20:44.37,0:20:49.21,ED,,0,0,0,,{\be2}The crop circle report I received long ago was shot up into the sky
+Dialogue: 0,0:20:49.21,0:20:53.92,ED,,0,0,0,,{\be2}The emergency socket I fastened is now broken into pieces
+Dialogue: 0,0:20:53.92,0:20:57.55,ED,,0,0,0,,{\be2}The vinyl record holding my love for you was shot up into the sky
+Dialogue: 0,0:20:57.55,0:21:03.18,ED,,0,0,0,,{\be2}I shouted, "Why do these questions, questions, questions pop up in my mind?!"
+Dialogue: 0,0:21:03.18,0:21:06.72,ED,,0,0,0,,{\be2}Why do I have these questions, questions, questions?!
+Dialogue: 0,0:21:06.72,0:21:10.27,ED,,0,0,0,,{\be2}What do you think of these questions, questions, questions now?!
+Dialogue: 0,0:21:10.27,0:21:13.81,ED,,0,0,0,,{\be2}{\fad(0,150)}No one gave any questions, questions, questions!
+Dialogue: 0,0:01:07.73,0:01:10.95,OP,,0,0,0,,{\be2}{\fad(200,0)}On that day in the geometry seminar when
+Dialogue: 0,0:01:10.95,0:01:14.20,OP,,0,0,0,,{\be2}we had a report
+Dialogue: 0,0:01:14.20,0:01:18.58,OP,,0,0,0,,{\be2}{\fad(0,250)}we were facing each other
+Dialogue: 0,0:01:20.91,0:01:23.88,OP,,0,0,0,,{\be2}{\fad(100,0)}I knew you were sleeping because
+Dialogue: 0,0:01:23.88,0:01:27.13,OP,,0,0,0,,{\be2}it's a sweet spring outside
+Dialogue: 0,0:01:27.13,0:01:30.13,OP,,0,0,0,,{\be2}{\fad(0,150)}but indoor in the movies, it's fall
+Dialogue: 0,0:01:30.13,0:01:33.80,OP,,0,0,0,,{\be2}{\fad(150,150)}It's a flower watching welcome party, yeah!
+Dialogue: 0,0:01:33.80,0:01:37.18,OP,,0,0,0,,{\be2}{\fad(150,0)}You're never serious
+Dialogue: 0,0:01:37.18,0:01:40.35,OP,,0,0,0,,{\be2}and only study on study days
+Dialogue: 0,0:01:40.35,0:01:43.94,OP,,0,0,0,,{\be2}{\fad(0,350)\q2}This is the curriculum
+Dialogue: 0,0:01:43.94,0:01:46.56,OP,,0,0,0,,{\be2}{\fad(150,0)}It's taller than a mountain!
+Dialogue: 0,0:01:46.56,0:01:50.03,OP,,0,0,0,,{\be2}{\fad(0,200)}I want my Monde Selection award please!
+Dialogue: 0,0:01:50.03,0:01:53.20,OP,,0,0,0,,{\be2}{\fad(150,100)}Let mistakes be mistakes
+Dialogue: 0,0:01:53.20,0:01:56.57,OP,,0,0,0,,{\be2}{\fad(100,200)}This is the curriculum
+Dialogue: 0,0:01:56.87,0:01:59.49,OP,,0,0,0,,{\be2}{\fad(150,200)}I want my credit!
+Dialogue: 0,0:02:00.08,0:02:02.79,OP,,0,0,0,,{\be2}{\fad(150,200)}And after going through all that
+Dialogue: 0,0:02:03.29,0:02:05.67,OP,,0,0,0,,{\be2}{\fad(150,0)}and obtaining my dream
+Dialogue: 0,0:02:05.92,0:02:10.59,OP,,0,0,0,,{\be2}{\fad(150,500)}we'll be able to go anywhere together
+Dialogue: 0,0:12:32.42,0:12:36.42,bacteria,,0,0,0,,{\bord2.5\blur0.75\pos(1011,822)\3c&H8C69CE&\c&HD381F6&}A. oryzae
+Dialogue: 1,0:12:32.42,0:12:36.42,bacteria,,0,0,0,,{\bord0\blur1.8\pos(1011,822)\c&HFFAEFF&\4a&HFF&}A. oryzae
+Dialogue: 0,0:13:20.72,0:13:23.72,bacteria,,0,0,0,,{\bord1.5\blur0.75\fs75\pos(783,558)\3c&HCF9CF5&\c&HCF9CF5&}S. lactis
+Dialogue: 1,0:13:20.72,0:13:23.72,bacteria,,0,0,0,,{\bord0\blur1.5\fs75\pos(783,558)\c&HF5A4FC&\4a&HFF&}S. lactis
+Dialogue: 0,0:13:20.72,0:13:23.72,bacteria,,0,0,0,,{\bord1.5\blur0.75\fs75\pos(838.5,750)\3c&HCF9CF5&\c&HCF9CF5&}L. bulgaricus
+Dialogue: 1,0:13:20.72,0:13:23.72,bacteria,,0,0,0,,{\bord0\blur1.5\fs75\c&HF5A4FC&\pos(838.5,750)\4a&HFF&}L. bulgaricus
+Dialogue: 0,0:14:11.27,0:14:13.39,bacteria,,0,0,0,,{\bord1.5\fs75\blur0.75\pos(915,532.5)\3c&HCF90EA&\c&HCF9CF5&}L. yogurti
+Dialogue: 1,0:14:11.27,0:14:13.39,bacteria,,0,0,0,,{\bord0\fs75\blur1.5\c&HFD94FF&\pos(915,532.5)\4a&HFF&}L. yogurti
+Dialogue: 0,0:14:40.67,0:14:41.42,bacteria,,0,0,0,,{\blur1.5\c&HFF7BFF&\pos(1525.5,883.5)}L. plantarum
+Dialogue: 0,0:15:02.36,0:15:03.11,bacteria,,0,0,0,,{\fs75\blur1.5\c&HF8B0FF&\pos(429,487.5)}A. aceti
+Dialogue: 1,0:16:36.66,0:16:40.17,bacteria,,0,0,0,,{\fs75\blur0.75\c&HFFFDFB&\pos(958.5,889.5)}B. halodurans
+Dialogue: 0,0:16:36.66,0:16:40.17,bacteria,,0,0,0,,{\bord2.25\fs75\blur1.5\c&HDDB3EF&\3c&HC997DE&\pos(958.5,889.5)}B. halodurans
+Dialogue: 1,0:17:03.02,0:17:05.40,bacteria,,0,0,0,,{\fs75\blur1.5\c&HFFF1FF&\t(\fscx110\fscy110)\move(939,636,939,648,22,2358)}B. nattou
+Dialogue: 0,0:17:03.02,0:17:05.40,bacteria,,0,0,0,,{\bord2.25\fs75\blur1.5\c&HDDB3EF&\3c&HC997DE&\t(\fscx110\fscy110)\move(939,636,939,648,22,2358)}B. nattou
+Dialogue: 1,0:17:06.28,0:17:06.78,bacteria,,0,0,0,,{\fs75\blur1.5\c&HFFF1FF&\pos(967.5,693)}S. cerevisiae
+Dialogue: 0,0:17:06.28,0:17:06.78,bacteria,,0,0,0,,{\bord2.25\fs75\blur1.5\c&HDDB3EF&\3c&HC997DE&\pos(967.5,693)}S. cerevisiae
+Dialogue: 0,0:18:06.25,0:18:12.09,bacteria,,0,0,0,,{\fad(900,0)\bord1.5\fs75\blur0.75\pos(1320,756)\3c&HD866EB&\c&HD866EB&\1a&HFF&}T. rubrum
+Dialogue: 1,0:18:06.25,0:18:12.09,bacteria,,0,0,0,,{\fad(900,0)\bord0\fs75\blur1.5\c&HFE86FE&\pos(1320,756)\4a&HFF&}T. rubrum
+Dialogue: 1,0:21:24.87,0:21:27.37,episode number,,0,0,0,,{\blur1.5}Episode 1
+Dialogue: 1,0:21:24.87,0:21:27.37,microbe,,0,0,0,,{\blur1.5\1a&HFF&\3a&HFF&\4a&HFF&\bord0.75\fscx10\fscy10\t(444,694,\fscx100\fscy100\bord6\1a&H00&\4a&AF&)\move(960,496.5,960,415.5,444,694)}Microbe Theater
+Dialogue: 1,0:21:24.87,0:21:27.37,microbe,,0,0,0,,{\1a&HFF&\3a&HFF&\4a&HFF&\bord0.75\blur0.75\fscx10\fscy10\t(444,694,\fscx100\fscy100\bord6\1a&H00&\3a&H00&)\move(960,496.5,960,415.5,444,694)}Microbe Theater
+Dialogue: 1,0:01:04.48,0:01:04.52,moya,,0,0,0,,{\pos(960,106.5)\fscx1000\fscy1000\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:04.48,0:01:04.52,moya,,0,0,0,,{\pos(960,106.5)\fscx1000\fscy1000}Moyashimon
+Dialogue: 1,0:01:04.52,0:01:04.56,moya,,0,0,0,,{\pos(959.985,105.93)\fscx1001.34\fscy1001.34\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:04.52,0:01:04.56,moya,,0,0,0,,{\pos(959.985,105.93)\fscx1001.34\fscy1001.34}Moyashimon
+Dialogue: 1,0:01:04.56,0:01:04.61,moya,,0,0,0,,{\pos(960,105.315)\fscx1002.71\fscy1002.71\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:04.56,0:01:04.61,moya,,0,0,0,,{\pos(960,105.315)\fscx1002.71\fscy1002.71}Moyashimon
+Dialogue: 1,0:01:04.61,0:01:04.65,moya,,0,0,0,,{\pos(960,104.715)\fscx1004.07\fscy1004.07\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:04.61,0:01:04.65,moya,,0,0,0,,{\pos(960,104.715)\fscx1004.07\fscy1004.07}Moyashimon
+Dialogue: 1,0:01:04.65,0:01:04.69,moya,,0,0,0,,{\pos(960,104.07)\fscx1005.56\fscy1005.56\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:04.65,0:01:04.69,moya,,0,0,0,,{\pos(960,104.07)\fscx1005.56\fscy1005.56}Moyashimon
+Dialogue: 1,0:01:04.69,0:01:04.73,moya,,0,0,0,,{\pos(960,103.44)\fscx1007.03\fscy1007.03\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:04.69,0:01:04.73,moya,,0,0,0,,{\pos(960,103.44)\fscx1007.03\fscy1007.03}Moyashimon
+Dialogue: 1,0:01:04.73,0:01:04.77,moya,,0,0,0,,{\pos(959.985,102.825)\fscx1008.41\fscy1008.41\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:04.73,0:01:04.77,moya,,0,0,0,,{\pos(959.985,102.825)\fscx1008.41\fscy1008.41}Moyashimon
+Dialogue: 1,0:01:04.77,0:01:04.81,moya,,0,0,0,,{\pos(959.985,102.21)\fscx1009.81\fscy1009.81\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:04.77,0:01:04.81,moya,,0,0,0,,{\pos(959.985,102.21)\fscx1009.81\fscy1009.81}Moyashimon
+Dialogue: 1,0:01:04.81,0:01:04.86,moya,,0,0,0,,{\pos(959.97,101.595)\fscx1011.23\fscy1011.23\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:04.81,0:01:04.86,moya,,0,0,0,,{\pos(959.97,101.595)\fscx1011.23\fscy1011.23}Moyashimon
+Dialogue: 1,0:01:04.86,0:01:04.90,moya,,0,0,0,,{\pos(959.955,100.965)\fscx1012.7\fscy1012.7\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:04.86,0:01:04.90,moya,,0,0,0,,{\pos(959.955,100.965)\fscx1012.7\fscy1012.7}Moyashimon
+Dialogue: 1,0:01:04.90,0:01:04.94,moya,,0,0,0,,{\pos(959.955,100.35)\fscx1014.08\fscy1014.08\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:04.90,0:01:04.94,moya,,0,0,0,,{\pos(959.955,100.35)\fscx1014.08\fscy1014.08}Moyashimon
+Dialogue: 1,0:01:04.94,0:01:04.98,moya,,0,0,0,,{\pos(959.955,99.735)\fscx1015.47\fscy1015.47\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:04.94,0:01:04.98,moya,,0,0,0,,{\pos(959.955,99.735)\fscx1015.47\fscy1015.47}Moyashimon
+Dialogue: 1,0:01:04.98,0:01:05.02,moya,,0,0,0,,{\pos(959.955,99.09)\fscx1016.92\fscy1016.92\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:04.98,0:01:05.02,moya,,0,0,0,,{\pos(959.955,99.09)\fscx1016.92\fscy1016.92}Moyashimon
+Dialogue: 1,0:01:05.02,0:01:05.06,moya,,0,0,0,,{\pos(959.955,98.475)\fscx1018.39\fscy1018.39\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:05.02,0:01:05.06,moya,,0,0,0,,{\pos(959.955,98.475)\fscx1018.39\fscy1018.39}Moyashimon
+Dialogue: 1,0:01:05.06,0:01:05.11,moya,,0,0,0,,{\pos(959.955,97.875)\fscx1019.78\fscy1019.78\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:05.06,0:01:05.11,moya,,0,0,0,,{\pos(959.955,97.875)\fscx1019.78\fscy1019.78}Moyashimon
+Dialogue: 1,0:01:05.11,0:01:05.15,moya,,0,0,0,,{\pos(959.97,97.275)\fscx1021.16\fscy1021.16\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:05.11,0:01:05.15,moya,,0,0,0,,{\pos(959.97,97.275)\fscx1021.16\fscy1021.16}Moyashimon
+Dialogue: 1,0:01:05.15,0:01:05.19,moya,,0,0,0,,{\pos(959.97,96.675)\fscx1022.57\fscy1022.57\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:05.15,0:01:05.19,moya,,0,0,0,,{\pos(959.97,96.675)\fscx1022.57\fscy1022.57}Moyashimon
+Dialogue: 1,0:01:05.19,0:01:05.23,moya,,0,0,0,,{\pos(959.955,96.045)\fscx1024.04\fscy1024.04\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:05.19,0:01:05.23,moya,,0,0,0,,{\pos(959.955,96.045)\fscx1024.04\fscy1024.04}Moyashimon
+Dialogue: 1,0:01:05.23,0:01:05.27,moya,,0,0,0,,{\pos(959.955,95.46)\fscx1025.41\fscy1025.41\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:05.23,0:01:05.27,moya,,0,0,0,,{\pos(959.955,95.46)\fscx1025.41\fscy1025.41}Moyashimon
+Dialogue: 1,0:01:05.27,0:01:05.32,moya,,0,0,0,,{\pos(959.97,94.86)\fscx1026.79\fscy1026.79\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:05.27,0:01:05.32,moya,,0,0,0,,{\pos(959.97,94.86)\fscx1026.79\fscy1026.79}Moyashimon
+Dialogue: 1,0:01:05.32,0:01:05.36,moya,,0,0,0,,{\pos(959.955,94.23)\fscx1028.24\fscy1028.24\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:05.32,0:01:05.36,moya,,0,0,0,,{\pos(959.955,94.23)\fscx1028.24\fscy1028.24}Moyashimon
+Dialogue: 1,0:01:05.36,0:01:05.40,moya,,0,0,0,,{\pos(959.97,93.585)\fscx1029.73\fscy1029.73\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:05.36,0:01:05.40,moya,,0,0,0,,{\pos(959.97,93.585)\fscx1029.73\fscy1029.73}Moyashimon
+Dialogue: 1,0:01:05.40,0:01:05.44,moya,,0,0,0,,{\pos(959.97,92.985)\fscx1031.11\fscy1031.11\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:05.40,0:01:05.44,moya,,0,0,0,,{\pos(959.97,92.985)\fscx1031.11\fscy1031.11}Moyashimon
+Dialogue: 1,0:01:05.44,0:01:05.48,moya,,0,0,0,,{\pos(959.955,92.415)\fscx1032.47\fscy1032.47\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:05.44,0:01:05.48,moya,,0,0,0,,{\pos(959.955,92.415)\fscx1032.47\fscy1032.47}Moyashimon
+Dialogue: 1,0:01:05.48,0:01:05.52,moya,,0,0,0,,{\pos(959.955,91.785)\fscx1033.93\fscy1033.93\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:05.48,0:01:05.52,moya,,0,0,0,,{\pos(959.955,91.785)\fscx1033.93\fscy1033.93}Moyashimon
+Dialogue: 1,0:01:05.52,0:01:05.57,moya,,0,0,0,,{\pos(959.97,91.11)\fscx1035.45\fscy1035.45\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:05.52,0:01:05.57,moya,,0,0,0,,{\pos(959.97,91.11)\fscx1035.45\fscy1035.45}Moyashimon
+Dialogue: 1,0:01:05.57,0:01:05.61,moya,,0,0,0,,{\pos(959.97,90.54)\fscx1036.8\fscy1036.8\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:05.57,0:01:05.61,moya,,0,0,0,,{\pos(959.97,90.54)\fscx1036.8\fscy1036.8}Moyashimon
+Dialogue: 1,0:01:05.61,0:01:05.65,moya,,0,0,0,,{\pos(959.985,89.94)\fscx1038.17\fscy1038.17\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:05.61,0:01:05.65,moya,,0,0,0,,{\pos(959.985,89.94)\fscx1038.17\fscy1038.17}Moyashimon
+Dialogue: 1,0:01:05.65,0:01:05.69,moya,,0,0,0,,{\pos(959.97,89.31)\fscx1039.6\fscy1039.6\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:05.65,0:01:05.69,moya,,0,0,0,,{\pos(959.97,89.31)\fscx1039.6\fscy1039.6}Moyashimon
+Dialogue: 1,0:01:05.69,0:01:05.73,moya,,0,0,0,,{\pos(959.955,88.665)\fscx1041.1\fscy1041.1\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:05.69,0:01:05.73,moya,,0,0,0,,{\pos(959.955,88.665)\fscx1041.1\fscy1041.1}Moyashimon
+Dialogue: 1,0:01:05.73,0:01:05.77,moya,,0,0,0,,{\pos(959.97,88.065)\fscx1042.46\fscy1042.46\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:05.73,0:01:05.77,moya,,0,0,0,,{\pos(959.97,88.065)\fscx1042.46\fscy1042.46}Moyashimon
+Dialogue: 1,0:01:05.77,0:01:05.82,moya,,0,0,0,,{\pos(959.97,87.45)\fscx1043.87\fscy1043.87\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:05.77,0:01:05.82,moya,,0,0,0,,{\pos(959.97,87.45)\fscx1043.87\fscy1043.87}Moyashimon
+Dialogue: 1,0:01:05.82,0:01:05.86,moya,,0,0,0,,{\pos(959.97,86.82)\fscx1045.32\fscy1045.32\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:05.82,0:01:05.86,moya,,0,0,0,,{\pos(959.97,86.82)\fscx1045.32\fscy1045.32}Moyashimon
+Dialogue: 1,0:01:05.86,0:01:05.90,moya,,0,0,0,,{\pos(959.97,86.16)\fscx1046.81\fscy1046.81\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:05.86,0:01:05.90,moya,,0,0,0,,{\pos(959.97,86.16)\fscx1046.81\fscy1046.81}Moyashimon
+Dialogue: 1,0:01:05.90,0:01:05.94,moya,,0,0,0,,{\pos(959.985,85.56)\fscx1048.21\fscy1048.21\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:05.90,0:01:05.94,moya,,0,0,0,,{\pos(959.985,85.56)\fscx1048.21\fscy1048.21}Moyashimon
+Dialogue: 1,0:01:05.94,0:01:05.98,moya,,0,0,0,,{\pos(959.985,84.96)\fscx1049.58\fscy1049.58\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:05.94,0:01:05.98,moya,,0,0,0,,{\pos(959.985,84.96)\fscx1049.58\fscy1049.58}Moyashimon
+Dialogue: 1,0:01:05.98,0:01:06.02,moya,,0,0,0,,{\pos(959.97,84.33)\fscx1051.01\fscy1051.01\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:05.98,0:01:06.02,moya,,0,0,0,,{\pos(959.97,84.33)\fscx1051.01\fscy1051.01}Moyashimon
+Dialogue: 1,0:01:06.02,0:01:06.07,moya,,0,0,0,,{\pos(959.985,83.67)\fscx1052.52\fscy1052.52\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:06.02,0:01:06.07,moya,,0,0,0,,{\pos(959.985,83.67)\fscx1052.52\fscy1052.52}Moyashimon
+Dialogue: 1,0:01:06.07,0:01:06.11,moya,,0,0,0,,{\pos(959.97,83.07)\fscx1053.9\fscy1053.9\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:06.07,0:01:06.11,moya,,0,0,0,,{\pos(959.97,83.07)\fscx1053.9\fscy1053.9}Moyashimon
+Dialogue: 1,0:01:06.11,0:01:06.15,moya,,0,0,0,,{\pos(959.97,82.485)\fscx1055.24\fscy1055.24\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:06.11,0:01:06.15,moya,,0,0,0,,{\pos(959.97,82.485)\fscx1055.24\fscy1055.24}Moyashimon
+Dialogue: 1,0:01:06.15,0:01:06.19,moya,,0,0,0,,{\pos(959.955,81.855)\fscx1056.68\fscy1056.68\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:06.15,0:01:06.19,moya,,0,0,0,,{\pos(959.955,81.855)\fscx1056.68\fscy1056.68}Moyashimon
+Dialogue: 1,0:01:06.19,0:01:06.23,moya,,0,0,0,,{\pos(959.97,81.165)\fscx1058.22\fscy1058.22\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:06.19,0:01:06.23,moya,,0,0,0,,{\pos(959.97,81.165)\fscx1058.22\fscy1058.22}Moyashimon
+Dialogue: 1,0:01:06.23,0:01:06.27,moya,,0,0,0,,{\pos(959.94,80.595)\fscx1059.53\fscy1059.53\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:06.23,0:01:06.27,moya,,0,0,0,,{\pos(959.94,80.595)\fscx1059.53\fscy1059.53}Moyashimon
+Dialogue: 1,0:01:06.27,0:01:06.32,moya,,0,0,0,,{\pos(959.955,80.025)\fscx1060.88\fscy1060.88\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:06.27,0:01:06.32,moya,,0,0,0,,{\pos(959.955,80.025)\fscx1060.88\fscy1060.88}Moyashimon
+Dialogue: 1,0:01:06.32,0:01:06.36,moya,,0,0,0,,{\pos(959.94,79.395)\fscx1062.34\fscy1062.34\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:06.32,0:01:06.36,moya,,0,0,0,,{\pos(959.94,79.395)\fscx1062.34\fscy1062.34}Moyashimon
+Dialogue: 1,0:01:06.36,0:01:06.40,moya,,0,0,0,,{\pos(959.97,78.735)\fscx1063.87\fscy1063.87\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:06.36,0:01:06.40,moya,,0,0,0,,{\pos(959.97,78.735)\fscx1063.87\fscy1063.87}Moyashimon
+Dialogue: 1,0:01:06.40,0:01:06.44,moya,,0,0,0,,{\pos(959.985,78.12)\fscx1065.27\fscy1065.27\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:06.40,0:01:06.44,moya,,0,0,0,,{\pos(959.985,78.12)\fscx1065.27\fscy1065.27}Moyashimon
+Dialogue: 1,0:01:06.44,0:01:06.48,moya,,0,0,0,,{\pos(960,77.505)\fscx1066.67\fscy1066.67\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:06.44,0:01:06.48,moya,,0,0,0,,{\pos(960,77.505)\fscx1066.67\fscy1066.67}Moyashimon
+Dialogue: 1,0:01:06.48,0:01:06.52,moya,,0,0,0,,{\pos(960.015,76.875)\fscx1068.13\fscy1068.13\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:06.48,0:01:06.52,moya,,0,0,0,,{\pos(960.015,76.875)\fscx1068.13\fscy1068.13}Moyashimon
+Dialogue: 1,0:01:06.52,0:01:06.57,moya,,0,0,0,,{\pos(960,76.245)\fscx1069.58\fscy1069.58\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:06.52,0:01:06.57,moya,,0,0,0,,{\pos(960,76.245)\fscx1069.58\fscy1069.58}Moyashimon
+Dialogue: 1,0:01:06.57,0:01:06.61,moya,,0,0,0,,{\pos(960.015,75.63)\fscx1071.01\fscy1071.01\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:06.57,0:01:06.61,moya,,0,0,0,,{\pos(960.015,75.63)\fscx1071.01\fscy1071.01}Moyashimon
+Dialogue: 1,0:01:06.61,0:01:06.65,moya,,0,0,0,,{\pos(960,75.045)\fscx1072.36\fscy1072.36\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:06.61,0:01:06.65,moya,,0,0,0,,{\pos(960,75.045)\fscx1072.36\fscy1072.36}Moyashimon
+Dialogue: 1,0:01:06.65,0:01:06.69,moya,,0,0,0,,{\pos(960,74.445)\fscx1073.77\fscy1073.77\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:06.65,0:01:06.69,moya,,0,0,0,,{\pos(960,74.445)\fscx1073.77\fscy1073.77}Moyashimon
+Dialogue: 1,0:01:06.69,0:01:06.73,moya,,0,0,0,,{\pos(960.015,73.77)\fscx1075.28\fscy1075.28\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:06.69,0:01:06.73,moya,,0,0,0,,{\pos(960.015,73.77)\fscx1075.28\fscy1075.28}Moyashimon
+Dialogue: 1,0:01:06.73,0:01:06.77,moya,,0,0,0,,{\pos(960,73.17)\fscx1076.68\fscy1076.68\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:06.73,0:01:06.77,moya,,0,0,0,,{\pos(960,73.17)\fscx1076.68\fscy1076.68}Moyashimon
+Dialogue: 1,0:01:06.77,0:01:06.82,moya,,0,0,0,,{\pos(960,72.615)\fscx1078.01\fscy1078.01\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:06.77,0:01:06.82,moya,,0,0,0,,{\pos(960,72.615)\fscx1078.01\fscy1078.01}Moyashimon
+Dialogue: 1,0:01:06.82,0:01:06.86,moya,,0,0,0,,{\pos(960.015,71.97)\fscx1079.48\fscy1079.48\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:06.82,0:01:06.86,moya,,0,0,0,,{\pos(960.015,71.97)\fscx1079.48\fscy1079.48}Moyashimon
+Dialogue: 1,0:01:06.86,0:01:06.90,moya,,0,0,0,,{\pos(960.045,71.31)\fscx1081.01\fscy1081.01\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:06.86,0:01:06.90,moya,,0,0,0,,{\pos(960.045,71.31)\fscx1081.01\fscy1081.01}Moyashimon
+Dialogue: 1,0:01:06.90,0:01:06.94,moya,,0,0,0,,{\pos(960.06,70.695)\fscx1082.4\fscy1082.4\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:06.90,0:01:06.94,moya,,0,0,0,,{\pos(960.06,70.695)\fscx1082.4\fscy1082.4}Moyashimon
+Dialogue: 1,0:01:06.94,0:01:06.98,moya,,0,0,0,,{\pos(960.06,70.08)\fscx1083.78\fscy1083.78\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:06.94,0:01:06.98,moya,,0,0,0,,{\pos(960.06,70.08)\fscx1083.78\fscy1083.78}Moyashimon
+Dialogue: 1,0:01:06.98,0:01:07.03,moya,,0,0,0,,{\pos(960.075,69.435)\fscx1085.24\fscy1085.24\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:06.98,0:01:07.03,moya,,0,0,0,,{\pos(960.075,69.435)\fscx1085.24\fscy1085.24}Moyashimon
+Dialogue: 1,0:01:07.03,0:01:07.07,moya,,0,0,0,,{\pos(960.06,68.79)\fscx1086.74\fscy1086.74\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:07.03,0:01:07.07,moya,,0,0,0,,{\pos(960.06,68.79)\fscx1086.74\fscy1086.74}Moyashimon
+Dialogue: 1,0:01:07.07,0:01:07.11,moya,,0,0,0,,{\pos(960.045,68.205)\fscx1088.08\fscy1088.08\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:07.07,0:01:07.11,moya,,0,0,0,,{\pos(960.045,68.205)\fscx1088.08\fscy1088.08}Moyashimon
+Dialogue: 1,0:01:07.11,0:01:07.15,moya,,0,0,0,,{\pos(960.06,67.59)\fscx1089.46\fscy1089.46\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:07.11,0:01:07.15,moya,,0,0,0,,{\pos(960.06,67.59)\fscx1089.46\fscy1089.46}Moyashimon
+Dialogue: 1,0:01:07.15,0:01:07.19,moya,,0,0,0,,{\pos(960.06,66.96)\fscx1090.9\fscy1090.9\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:07.15,0:01:07.19,moya,,0,0,0,,{\pos(960.06,66.96)\fscx1090.9\fscy1090.9}Moyashimon
+Dialogue: 1,0:01:07.19,0:01:07.23,moya,,0,0,0,,{\pos(960.075,66.285)\fscx1092.42\fscy1092.42\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:07.19,0:01:07.23,moya,,0,0,0,,{\pos(960.075,66.285)\fscx1092.42\fscy1092.42}Moyashimon
+Dialogue: 1,0:01:07.23,0:01:07.28,moya,,0,0,0,,{\pos(960.06,65.715)\fscx1093.77\fscy1093.77\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:07.23,0:01:07.28,moya,,0,0,0,,{\pos(960.06,65.715)\fscx1093.77\fscy1093.77}Moyashimon
+Dialogue: 1,0:01:07.28,0:01:07.32,moya,,0,0,0,,{\pos(960.075,65.085)\fscx1095.18\fscy1095.18\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:07.28,0:01:07.32,moya,,0,0,0,,{\pos(960.075,65.085)\fscx1095.18\fscy1095.18}Moyashimon
+Dialogue: 1,0:01:07.32,0:01:07.36,moya,,0,0,0,,{\pos(960.09,64.425)\fscx1096.66\fscy1096.66\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:07.32,0:01:07.36,moya,,0,0,0,,{\pos(960.09,64.425)\fscx1096.66\fscy1096.66}Moyashimon
+Dialogue: 1,0:01:07.36,0:01:07.40,moya,,0,0,0,,{\pos(960.075,63.795)\fscx1098.12\fscy1098.12\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:07.36,0:01:07.40,moya,,0,0,0,,{\pos(960.075,63.795)\fscx1098.12\fscy1098.12}Moyashimon
+Dialogue: 1,0:01:07.40,0:01:07.44,moya,,0,0,0,,{\pos(960.075,63.165)\fscx1099.52\fscy1099.52\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:07.40,0:01:07.44,moya,,0,0,0,,{\pos(960.075,63.165)\fscx1099.52\fscy1099.52}Moyashimon
+Dialogue: 1,0:01:07.44,0:01:07.48,moya,,0,0,0,,{\pos(960.06,62.58)\fscx1100.87\fscy1100.87\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:07.44,0:01:07.48,moya,,0,0,0,,{\pos(960.06,62.58)\fscx1100.87\fscy1100.87}Moyashimon
+Dialogue: 1,0:01:07.48,0:01:07.53,moya,,0,0,0,,{\pos(960.075,61.935)\fscx1102.32\fscy1102.32\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:07.48,0:01:07.53,moya,,0,0,0,,{\pos(960.075,61.935)\fscx1102.32\fscy1102.32}Moyashimon
+Dialogue: 1,0:01:07.53,0:01:07.57,moya,,0,0,0,,{\pos(960.06,61.305)\fscx1103.77\fscy1103.77\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:07.53,0:01:07.57,moya,,0,0,0,,{\pos(960.06,61.305)\fscx1103.77\fscy1103.77}Moyashimon
+Dialogue: 1,0:01:07.57,0:01:07.61,moya,,0,0,0,,{\pos(960.06,60.735)\fscx1105.12\fscy1105.12\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:07.57,0:01:07.61,moya,,0,0,0,,{\pos(960.06,60.735)\fscx1105.12\fscy1105.12}Moyashimon
+Dialogue: 1,0:01:07.61,0:01:07.65,moya,,0,0,0,,{\pos(960.075,60.12)\fscx1106.52\fscy1106.52\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:07.61,0:01:07.65,moya,,0,0,0,,{\pos(960.075,60.12)\fscx1106.52\fscy1106.52}Moyashimon
+Dialogue: 1,0:01:07.65,0:01:07.69,moya,,0,0,0,,{\pos(960.075,59.49)\fscx1107.97\fscy1107.97\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:07.65,0:01:07.69,moya,,0,0,0,,{\pos(960.075,59.49)\fscx1107.97\fscy1107.97}Moyashimon
+Dialogue: 1,0:01:07.69,0:01:07.73,moya,,0,0,0,,{\pos(960.09,58.95)\fscx1109.22\fscy1109.22\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:07.69,0:01:07.73,moya,,0,0,0,,{\pos(960.09,58.95)\fscx1109.22\fscy1109.22}Moyashimon
+Dialogue: 1,0:10:57.82,0:11:01.83,moya,,0,0,0,,{\fs10.5\bord0\blur1.5\pos(1539,615)\c&H00AFFF&}Moyashimon
+Dialogue: 0,0:10:57.82,0:11:01.83,moya,,0,0,0,,{\fs10.5\bord6\pos(1539,615)\blur0.75\c&H00AFFF&}Moyashimon
+Dialogue: 1,0:21:24.87,0:21:27.37,moya,,0,0,0,,{\fs7.5\pos(960,73.5)\c&HFDF9E0&\bord0\blur1.8\3c&H096EB4&}Moyashimon
+Dialogue: 0,0:21:24.87,0:21:27.37,moya,,0,0,0,,{\fs7.5\pos(960,73.5)\c&HFDF9E0&\bord4.5\blur0.75\3c&H096EB4&}Moyashimon
+Dialogue: 0,0:12:32.42,0:12:36.42,note,,0,0,0,,Note: Aspergillus oryzae is a filamentous fungus used in Chinese and Japanese cuisine.
+Dialogue: 0,0:13:20.72,0:13:23.72,note,,0,0,0,,Note: Streptococcus lactis is a contaminant in milk and dairy products and Lactobacillus bulgaricus is used in the production of yogurt
+Dialogue: 0,0:14:40.67,0:14:41.42,note,,0,0,0,,Note: Lactobacillus plantarum is used for lactic acid production.
+Dialogue: 0,0:15:02.36,0:15:03.11,note,,0,0,0,,Note: Acetobacter aceti is used in industrial fermentation facilities.
+Dialogue: 0,0:15:11.62,0:15:13.62,note,,0,0,0,,Note: Acetobacter is bacteria that converts alcohol to acetic acid in the presence of air.
+Dialogue: 0,0:16:36.66,0:16:40.17,note,,0,0,0,,Note: Bacillus halodurans produces many industrially useful alkaliphilic enzymes.
+Dialogue: 0,0:18:06.25,0:18:12.09,note,,0,0,0,,{\fad(694,0)}Note: Trichophyton rubrum is a common cause of athlete's foot, jock itch and ringworm.
+Dialogue: 0,0:18:35.70,0:18:37.82,note,,0,0,0,,Note: Fructivorans are used to ferment Japanese sake but are more commonly known to spoil food.
+Dialogue: 0,0:22:09.37,0:22:12.54,note,,0,0,0,,Note: Penicillium chrysogenum is a mold that is widely distributed in nature, and is often found living on foods and in indoor environments.
+Dialogue: 0,0:11:53.50,0:11:55.13,signs,,0,0,0,,{\blur0.75\fscy108\fnFranklin Gothic Medium\c&HFCFCFD&\pos(957,775.5)}Department of \N\NAgricultural Studies
+Dialogue: 1,0:18:21.98,0:18:23.48,signs,,0,0,0,,{\blur1.5\fs135\fnJustus\b1\c&H7D5E36&\pos(960,144)\3c&H9C9688&}Athlete's Foot
+Dialogue: 0,0:18:21.98,0:18:23.48,signs,,0,0,0,,{\bord2.25\fs135\fnJustus\b1\c&H9C9688&\pos(960,144)\3c&H9C9688&}Athlete's Foot
+Dialogue: 0,0:21:24.87,0:21:27.37,signs,,0,0,0,,{\an7\pos(0,0)\bord0\blur1.5\c&HE8D29D&\p1}m 840 582 l 841.5 643.5 925.5 642 1018.5 643.5 1059 643.5 1056 579 994.5 577.5 919.5 577.5 871.5 579
+Dialogue: 0,0:21:24.87,0:21:27.37,signs,,0,0,0,,{\an7\pos(0,0)\bord0\blur1.5\c&H74BEAA&\p1}m 724.5 396 l 720 430.5 721.5 565.5 876 561 945 558 1024.5 561 1174.5 567 1212 507 1203 448.5 1191 378 1165.5 352.5 948 372 727.5 352.5
+Dialogue: 1,0:02:15.13,0:02:17.85,titles,,0,0,0,,{\fsp-3\fad(234,224)\bord0\blur0.75}The Story of Microbes in Agriculture University
+Dialogue: 1,0:22:24.84,0:22:29.85,titles,,0,0,0,,{\blur0.75\fsp-3\pos(403.5,64.5)}We'll brew your time
+Dialogue: 1,0:22:24.84,0:22:29.85,titles,,0,0,0,,{\blur0.75\fsp-3\fs90\pos(1290,789)}in Microbe Theater episode two!
+Dialogue: 1,0:22:29.85,0:22:34.69,titles,,0,0,0,,{\blur0.75\fsp-3\fs60\pos(1140,769.5)}Next Episode
+Dialogue: 0,0:22:29.85,0:22:34.69,titles,,0,0,0,,{\fsp-3\blur0.75\pos(1414.5,990)}Three Hundred Million Yen Student
+Dialogue: 0,0:02:15.13,0:02:17.85,titles bottom layer,,0,0,0,,{\fsp-3\fad(234,224)}The Story of Microbes in Agriculture University
+Dialogue: 0,0:22:24.84,0:22:29.85,titles bottom layer,,0,0,0,,{\fsp-3\pos(403.5,64.5)}We'll brew your time
+Dialogue: 0,0:22:24.84,0:22:29.85,titles bottom layer,,0,0,0,,{\fsp-3\fs90\pos(1290,789)}in Microbe Theater episode two!
+Dialogue: 0,0:22:29.85,0:22:34.69,titles bottom layer,,0,0,0,,{\fsp-3\fs60\pos(1140,769.5)}Next Episode
+Dialogue: 0,0:22:29.85,0:22:34.69,titles bottom layer,,0,0,0,,{\fsp-3\pos(1414.5,990)}Three Hundred Million Yen Student
+Comment: 0,0:00:00.00,0:00:00.00,DialogueH,chptr,0,0,0,,{Intro}
+Comment: 0,0:00:53.03,0:00:53.03,DialogueH,chptr,0,0,0,,{OP}
+Comment: 0,0:02:12.82,0:02:12.82,DialogueH,chptr,0,0,0,,{Part A}
+Comment: 0,0:10:59.81,0:10:59.81,DialogueH,chptr,0,0,0,,{Part B}
+Comment: 0,0:20:04.81,0:20:04.81,DialogueH,chptr,0,0,0,,{ED}
+Comment: 0,0:21:24.85,0:21:24.85,DialogueH,chptr,0,0,0,,{Microbe Theater}
+Comment: 0,0:22:29.83,0:22:29.83,DialogueH,chptr,0,0,0,,{Preview}
+

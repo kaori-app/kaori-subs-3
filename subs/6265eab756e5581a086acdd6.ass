@@ -1,0 +1,701 @@
+[Script Info]
+Title: Moyashimon 04
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+Video Zoom: 6
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: DialogueB,laCartoonerie,65,&H00FFFFFF,&H0000F0FF,&H00022916,&H91000000,-1,0,0,0,100,105,0,0,1,3.75,0.5,2,30,30,55,0
+Style: DialogueH,LTFinnegan Medium,75,&H00FFFFFF,&H0000F0FF,&H00000000,&H85000000,0,0,0,0,100,100,0,0,1,3.4,0.8,2,220,220,55,0
+Style: signs,laCartoonerie,78,&H00FFFFFF,&H0000F0FF,&H000E4B2C,&H00000000,0,0,0,0,100,100,0,0,1,0,0,8,15,15,15,0
+Style: bacteria,Corinthian Medium,98,&H00FFADFF,&H0000F0FF,&H00CF9CF5,&H00000000,0,0,0,0,100,100,0,0,1,0,0,8,15,15,15,0
+Style: titles,Alte Haas Grotesk,75,&H00F2F2F2,&H0000F0FF,&H00707370,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,15,15,405,0
+Style: titles bottom layer,Alte Haas Grotesk,75,&H80F2F2F2,&H0000F0FF,&H00707370,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,8,15,15,405,0
+Style: OP,Baqa,90,&H00609644,&H0000F0FF,&H00FFFFFF,&H00000000,-1,0,0,0,95,100,1.5,0,1,3.3,0,2,75,75,38,0
+Style: ED,Dion,83,&H00A89975,&H0000F0FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,3.3,0,2,75,75,38,0
+Style: episode number,Arial Rounded MT,68,&H005D5F5E,&H0000F0FF,&H000E4B2C,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,15,15,576,0
+Style: microbe,Go Boom!,90,&H005D5E5E,&H0000F0FF,&H00FDFDFD,&HAF000000,-1,0,0,0,100,100,0,0,1,6,6,8,15,15,15,0
+Style: moya,Brady Bunch Remastered,15,&H0012B2ED,&H0000F0FF,&H001114AA,&H00000000,0,0,0,0,1000,1000,0,0,1,7.5,0,5,15,15,15,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 10,0:00:01.21,0:00:06.51,DialogueH,,0,0,0,,Sawaki Souemon Tadayasu is the second son of a yeast factory owner,
+Dialogue: 10,0:00:06.51,0:00:09.01,DialogueH,,0,0,0,,and has just enrolled into Agricultural University this spring.
+Dialogue: 10,0:00:09.01,0:00:13.01,DialogueH,,0,0,0,,He has a special ability which allows him to see microbes with the naked eye.
+Dialogue: 10,0:00:13.60,0:00:15.01,DialogueH,,0,0,0,,Isn't that amazing?
+Dialogue: 10,0:00:42.42,0:00:43.04,DialogueH,,0,0,0,,This is bad.
+Dialogue: 10,0:00:43.92,0:00:45.00,DialogueH,,0,0,0,,We're surrounded!
+Dialogue: 10,0:02:19.39,0:02:22.43,DialogueH,,0,0,0,,It appears that Sawaki and his friends aren't coming today.
+Dialogue: 10,0:02:22.43,0:02:25.06,DialogueH,,0,0,0,,Even though they come often,
+Dialogue: 10,0:02:25.06,0:02:27.98,DialogueH,,0,0,0,,they aren't officially taking a seminar.
+Dialogue: 10,0:02:28.65,0:02:32.74,DialogueH,,0,0,0,,Plus, first years are all busy with their core courses.
+Dialogue: 10,0:02:32.74,0:02:35.24,DialogueH,,0,0,0,,Oh, that's right. It's almost the time for farming.
+Dialogue: 10,0:02:35.99,0:02:37.74,DialogueH,,0,0,0,,And "that," as well.
+Dialogue: 10,0:02:45.37,0:02:49.00,DialogueH,,0,0,0,,If you don't go work on the farm, you'll be marked absent!
+Dialogue: 10,0:02:49.00,0:02:51.96,DialogueH,,0,0,0,,Learning how to farm is mandatory for first years, after all.
+Dialogue: 10,0:02:53.34,0:02:56.72,DialogueH,,0,0,0,,Of the three and a half million farmers in Japan,
+Dialogue: 10,0:02:56.72,0:02:59.14,DialogueH,,0,0,0,,two million of them are 65 or older.
+Dialogue: 10,0:02:59.72,0:03:03.22,DialogueH,,0,0,0,,The future of farming depends on you youngsters.
+Dialogue: 10,0:03:03.22,0:03:04.14,DialogueH,,0,0,0,,So work hard!
+Dialogue: 10,0:03:06.60,0:03:09.69,DialogueH,,0,0,0,,Why the hell are we doing all of this manually?
+Dialogue: 10,0:03:09.69,0:03:11.61,DialogueH,,0,0,0,,Where are the machines?
+Dialogue: 10,0:03:11.61,0:03:12.78,DialogueH,,0,0,0,,Seriously...
+Dialogue: 10,0:03:13.32,0:03:16.03,DialogueH,,0,0,0,,We were supposed to get a "free day" from school for farming!
+Dialogue: 10,0:03:16.36,0:03:20.03,DialogueH,,0,0,0,,Your hometown still celebrates that "farming holiday?"
+Dialogue: 10,0:03:20.49,0:03:25.04,DialogueH,,0,0,0,,In our town, we were already taught how to do this in elementary school.
+Dialogue: 10,0:03:25.04,0:03:29.00,DialogueH,,0,0,0,,There were so many leaves and weeds, so it was {\i1}really{\i0} difficult!
+Dialogue: 10,0:03:29.00,0:03:33.71,DialogueH,,0,0,0,,Speaking of which, the farmland here is pretty clean.
+Dialogue: 10,0:03:33.71,0:03:35.05,DialogueB,,0,0,0,,I don't see any microbes either.
+Dialogue: 10,0:03:35.38,0:03:38.63,DialogueH,,0,0,0,,I think they've used herbicides to keep it clean.
+Dialogue: 10,0:03:38.63,0:03:41.60,DialogueH,,0,0,0,,Is it okay to use chemicals on farmland?
+Dialogue: 10,0:03:41.60,0:03:45.14,DialogueH,,0,0,0,,This is an Agricultural University, so I'm sure they know what they're doing.
+Dialogue: 10,0:03:45.14,0:03:46.06,DialogueH,,0,0,0,,Probably...
+Dialogue: 10,0:03:53.36,0:03:55.53,DialogueH,,0,0,0,,Finally, we're free!
+Dialogue: 10,0:03:55.53,0:03:57.49,DialogueH,,0,0,0,,Too bad it's already dusk.
+Dialogue: 10,0:03:57.49,0:04:00.66,DialogueH,,0,0,0,,Hey, are you guys going to the professor's lab today?
+Dialogue: 10,0:04:01.20,0:04:05.33,DialogueH,,0,0,0,,It's not like we go there everyday to see him because we want to.
+Dialogue: 10,0:04:05.33,0:04:08.66,DialogueH,,0,0,0,,If you get mixed up with him, you'll have to eat weird stuff all the time.
+Dialogue: 10,0:04:09.21,0:04:10.54,DialogueH,,0,0,0,,Like kiviak,
+Dialogue: 10,0:04:11.04,0:04:12.42,DialogueH,,0,0,0,,or hongeohoe.
+Dialogue: 10,0:04:17.55,0:04:18.97,DialogueH,,0,0,0,,Hello everyone.
+Dialogue: 10,0:04:18.97,0:04:20.68,DialogueH,,0,0,0,,Are you digging something up again?
+Dialogue: 10,0:04:21.26,0:04:24.64,DialogueH,,0,0,0,,I was fermenting menma under the farmland.
+Dialogue: 10,0:04:24.64,0:04:26.81,DialogueH,,0,0,0,,I just came to pick it up.
+Dialogue: 10,0:04:27.10,0:04:30.19,DialogueH,,0,0,0,,By menma, you mean the condiment you put on top of ramen?
+Dialogue: 10,0:04:31.19,0:04:35.44,DialogueH,,0,0,0,,You put a Chinese bamboo shoot underground and ferment it to make it soft.
+Dialogue: 10,0:04:36.15,0:04:38.65,DialogueH,,0,0,0,,You're normally supposed to do this in the fall.
+Dialogue: 10,0:04:38.65,0:04:40.70,DialogueH,,0,0,0,,You can ferment something like that, too?
+Dialogue: 10,0:04:40.70,0:04:42.07,DialogueH,,0,0,0,,Of course.
+Dialogue: 10,0:04:42.07,0:04:44.58,DialogueH,,0,0,0,,The menma I make is very delicious.
+Dialogue: 10,0:04:44.99,0:04:46.29,DialogueH,,0,0,0,,Speaking of which,
+Dialogue: 10,0:04:46.29,0:04:48.29,DialogueH,,0,0,0,,there sure are a lot of microbes on this land.
+Dialogue: 10,0:04:49.25,0:04:52.04,DialogueH,,0,0,0,,The field from before had no microbes at all.
+Dialogue: 10,0:04:52.67,0:04:55.55,DialogueH,,0,0,0,,The place you were at was treated with agricultural chemicals.
+Dialogue: 10,0:04:56.21,0:04:59.76,DialogueH,,0,0,0,,In order to minimize work required and money, they treated it perfectly.
+Dialogue: 10,0:04:59.76,0:05:02.18,DialogueH,,0,0,0,,That is an example of where science was used to its fullest.
+Dialogue: 10,0:05:02.18,0:05:04.05,DialogueH,,0,0,0,,This land, on the other hand, is put to rest.
+Dialogue: 10,0:05:04.72,0:05:08.72,DialogueH,,0,0,0,,And they are using microbes to make it lively land again and to restore it.
+Dialogue: 10,0:05:10.52,0:05:12.73,DialogueH,,0,0,0,,The causeway is full of weeds too.
+Dialogue: 10,0:05:13.60,0:05:15.82,DialogueH,,0,0,0,,Weeds, they are not.
+Dialogue: 10,0:05:15.82,0:05:18.23,DialogueH,,0,0,0,,Causeways are truly a mountain of treasure.
+Dialogue: 10,0:05:19.53,0:05:22.74,DialogueH,,0,0,0,,All these flowers and leaves
+Dialogue: 10,0:05:22.74,0:05:27.58,DialogueH,,0,0,0,,are the ones making the beautiful scenery in farms.
+Dialogue: 10,0:05:27.58,0:05:31.66,DialogueH,,0,0,0,,Even the seven spring flowers can be easily gathered from these causeways.
+Dialogue: 10,0:05:34.33,0:05:36.46,DialogueH,,0,0,0,,What's that beaker for?
+Dialogue: 10,0:05:37.17,0:05:38.00,DialogueH,,0,0,0,,Oh,
+Dialogue: 10,0:05:38.50,0:05:42.22,DialogueH,,0,0,0,,Kawahama is studying earthworms in the lab.
+Dialogue: 10,0:05:43.59,0:05:46.97,DialogueH,,0,0,0,,I told him I was going to the farm, so he asked me to pick some up for him.
+Dialogue: 10,0:05:48.76,0:05:52.10,DialogueH,,0,0,0,,Earthworms are very important, just like land microbes.
+Dialogue: 10,0:05:52.10,0:05:54.06,DialogueH,,0,0,0,,The restore the land and make it rich.
+Dialogue: 10,0:05:54.06,0:05:57.23,DialogueH,,0,0,0,,Their excrements become food for plants and they also even out the land!
+Dialogue: 10,0:05:57.23,0:05:59.15,DialogueH,,0,0,0,,Such a great bug!
+Dialogue: 10,0:06:00.28,0:06:04.82,DialogueH,,0,0,0,,The pioneer of worm studies is the famous Darwin who created the theory of evolution.
+Dialogue: 10,0:06:05.70,0:06:10.83,DialogueH,,0,0,0,,Worms are wonderful creatures that support the very foundation of the earth's nature.
+Dialogue: 10,0:06:12.33,0:06:14.25,DialogueH,,0,0,0,,All right, let's go back to the lab.
+Dialogue: 10,0:06:14.25,0:06:16.96,DialogueH,,0,0,0,,Let's eat these weeds as a snack and have a drink!
+Dialogue: 10,0:06:16.96,0:06:18.21,DialogueH,,0,0,0,,Professor,
+Dialogue: 10,0:06:18.21,0:06:21.76,DialogueH,,0,0,0,,I told you before, but we're still minors.
+Dialogue: 10,0:06:23.63,0:06:25.93,DialogueH,,0,0,0,,Come here, Researcher Misato.
+Dialogue: 10,0:06:25.93,0:06:28.35,DialogueH,,0,0,0,,What is it, Researcher Kawahama?
+Dialogue: 10,0:06:28.80,0:06:32.43,DialogueH,,0,0,0,,These are the secretions from the worms, Researcher Misato.
+Dialogue: 10,0:06:32.43,0:06:35.35,DialogueH,,0,0,0,,I don't understand at all, Researcher Kawahama.
+Dialogue: 10,0:06:35.69,0:06:39.36,DialogueH,,0,0,0,,And this is worm tempura, Researcher Misato.
+Dialogue: 10,0:06:39.36,0:06:42.94,DialogueH,,0,0,0,,It doesn't look tasty at all, Researcher Kawahama.
+Dialogue: 10,0:06:44.15,0:06:45.61,DialogueH,,0,0,0,,Would you like to see it too,
+Dialogue: 10,0:06:45.61,0:06:46.86,DialogueH,,0,0,0,,Researcher Hasegawa?
+Dialogue: 10,0:06:51.41,0:06:52.83,DialogueH,,0,0,0,,Shut the hell up!
+Dialogue: 10,0:06:52.83,0:06:54.25,DialogueH,,0,0,0,,Don't group me together with you!
+Dialogue: 10,0:06:56.67,0:06:57.75,DialogueH,,0,0,0,,Professor!
+Dialogue: 10,0:06:57.75,0:06:59.50,DialogueH,,0,0,0,,We don't need these two, after all.
+Dialogue: 10,0:06:59.50,0:07:02.63,DialogueH,,0,0,0,,We have nothing to gain other than sake and bugs from them!
+Dialogue: 10,0:07:03.71,0:07:04.92,DialogueH,,0,0,0,,What are you talking about?!
+Dialogue: 10,0:07:04.92,0:07:07.05,DialogueH,,0,0,0,,Don't underestimate the power of bugs!
+Dialogue: 10,0:07:07.05,0:07:09.18,DialogueH,,0,0,0,,I've used worms to cure my colds.
+Dialogue: 10,0:07:09.39,0:07:13.56,DialogueH,,0,0,0,,Broth made from worms is good at curing fevers!
+Dialogue: 10,0:07:13.85,0:07:15.52,DialogueH,,0,0,0,,Worms are like the dragons of the land!
+Dialogue: 10,0:07:15.52,0:07:17.85,DialogueH,,0,0,0,,Their powers are limitless!
+Dialogue: 10,0:07:18.31,0:07:20.82,DialogueH,,0,0,0,,Who cares about that?!
+Dialogue: 10,0:07:20.82,0:07:24.65,DialogueH,,0,0,0,,Regardless of what the Professor says, I won't accept you guys!
+Dialogue: 10,0:07:24.65,0:07:27.07,DialogueH,,0,0,0,,Kawahama, here's a souvenir.
+Dialogue: 10,0:07:27.91,0:07:29.62,DialogueH,,0,0,0,,Thank you very much.
+Dialogue: 10,0:07:30.70,0:07:32.45,DialogueH,,0,0,0,,Why, Professor?!
+Dialogue: 10,0:07:32.79,0:07:35.45,DialogueH,,0,0,0,,It's very lively here, so isn't that fine?
+Dialogue: 10,0:07:36.25,0:07:38.04,DialogueH,,0,0,0,,But this is a troubling situation,
+Dialogue: 10,0:07:38.04,0:07:41.42,DialogueH,,0,0,0,,as we don't have enough sake for a party of seven.
+Dialogue: 10,0:07:42.38,0:07:43.50,DialogueH,,0,0,0,,Hasegawa.
+Dialogue: 10,0:07:43.50,0:07:44.46,DialogueH,,0,0,0,,Yes?
+Dialogue: 10,0:07:45.42,0:07:47.43,DialogueH,,0,0,0,,Don't you want to eat vegetables?
+Dialogue: 10,0:07:47.43,0:07:48.47,DialogueH,,0,0,0,,It {\i1}is{\i0} spring, after all.
+Dialogue: 10,0:07:51.72,0:07:54.43,DialogueH,,0,0,0,,If I recall, the B-1 farm was growing spring vegetables.
+Dialogue: 10,0:07:54.43,0:07:56.10,DialogueH,,0,0,0,,Spring vegetables, huh.
+Dialogue: 10,0:07:56.10,0:07:57.98,DialogueH,,0,0,0,,Some asparagus would be nice.
+Dialogue: 10,0:07:59.10,0:08:00.02,DialogueH,,0,0,0,,Sawaki.
+Dialogue: 10,0:08:03.69,0:08:05.11,DialogueH,,0,0,0,,Here is the B-1 farm.
+Dialogue: 10,0:08:05.61,0:08:08.61,DialogueH,,0,0,0,,If you go straight there and come back, it should only take you 30 minutes.
+Dialogue: 10,0:08:09.11,0:08:10.78,DialogueH,,0,0,0,,It's six o'clock, so it should be easy.
+Dialogue: 10,0:08:11.82,0:08:14.49,DialogueH,,0,0,0,,P-Please wait a moment...
+Dialogue: 10,0:08:17.37,0:08:19.04,DialogueH,,0,0,0,,Do a good job!
+Dialogue: 10,0:08:19.04,0:08:21.38,DialogueH,,0,0,0,,Don't worry. It's easy.
+Dialogue: 10,0:08:21.92,0:08:23.21,DialogueH,,0,0,0,,Are they serious?
+Dialogue: 10,0:08:23.21,0:08:25.84,DialogueH,,0,0,0,,This is the first time I've stolen vegetables.
+Dialogue: 10,0:08:25.84,0:08:29.55,DialogueH,,0,0,0,,It's an errand for a professor, so I think it should be okay.
+Dialogue: 10,0:08:31.01,0:08:32.97,DialogueH,,0,0,0,,Why is it when I think that we're about to do something bad,
+Dialogue: 10,0:08:32.97,0:08:35.01,DialogueH,,0,0,0,,it always seems like there are a lot of people around.
+Dialogue: 10,0:08:35.47,0:08:38.85,DialogueH,,0,0,0,,Even though it's late at night, I see lots of places with lights on.
+Dialogue: 10,0:08:40.73,0:08:42.10,DialogueH,,0,0,0,,Stealing crops?
+Dialogue: 10,0:08:42.10,0:08:43.40,DialogueH,,0,0,0,,Is that even allowed?
+Dialogue: 10,0:08:43.94,0:08:45.61,DialogueH,,0,0,0,,Of course.
+Dialogue: 10,0:08:45.61,0:08:48.90,DialogueH,,0,0,0,,The B-1 farm was made for this event, after all.
+Dialogue: 10,0:08:49.86,0:08:50.91,DialogueH,,0,0,0,,An event?
+Dialogue: 10,0:09:00.00,0:09:01.75,DialogueH,,0,0,0,,What the heck is going on?
+Dialogue: 10,0:09:01.75,0:09:03.58,DialogueH,,0,0,0,,I have no idea.
+Dialogue: 10,0:09:04.42,0:09:06.13,DialogueH,,0,0,0,,It's full of thieves.
+Dialogue: 10,0:09:06.63,0:09:08.42,DialogueH,,0,0,0,,They all look like first years to me.
+Dialogue: 10,0:09:08.92,0:09:10.72,DialogueH,,0,0,0,,Even your club too?
+Dialogue: 10,0:09:11.55,0:09:12.76,DialogueH,,0,0,0,,I just don't get it.
+Dialogue: 10,0:09:12.76,0:09:14.30,DialogueH,,0,0,0,,Why did they suddenly ask us to steal vegetables for them?
+Dialogue: 10,0:09:14.85,0:09:18.06,DialogueH,,0,0,0,,I saw many other first years at the B-1 farm.
+Dialogue: 10,0:09:18.89,0:09:19.73,DialogueH,,0,0,0,,Sawaki.
+Dialogue: 10,0:09:20.64,0:09:24.40,DialogueH,,0,0,0,,I think this was planned by the whole school.
+Dialogue: 10,0:09:24.81,0:09:25.65,DialogueH,,0,0,0,,Looks like it.
+Dialogue: 10,0:09:26.27,0:09:29.53,DialogueH,,0,0,0,,I don't feel like getting caught in this game and getting embarrassed.
+Dialogue: 10,0:09:29.53,0:09:30.99,DialogueH,,0,0,0,,Hey, look at this.
+Dialogue: 10,0:09:31.90,0:09:35.20,DialogueH,,0,0,0,,This map shows that B-7 is also a spring vegetable farm.
+Dialogue: 10,0:09:35.20,0:09:36.24,DialogueH,,0,0,0,,You're right!
+Dialogue: 10,0:09:36.24,0:09:37.70,DialogueH,,0,0,0,,And it's close by too.
+Dialogue: 10,0:09:37.70,0:09:39.62,DialogueH,,0,0,0,,Let's head for B-7.
+Dialogue: 10,0:09:39.62,0:09:42.79,DialogueH,,0,0,0,,The B-7 farm also carries spring vegetables, but that one is a trap.
+Dialogue: 10,0:09:43.50,0:09:44.29,DialogueH,,0,0,0,,A trap?
+Dialogue: 10,0:09:44.71,0:09:45.42,DialogueH,,0,0,0,,That's right.
+Dialogue: 10,0:09:45.92,0:09:49.55,DialogueH,,0,0,0,,The B-7 farm is used to test the effect of agricultural chemicals,
+Dialogue: 10,0:09:49.84,0:09:51.22,DialogueH,,0,0,0,,so you can't eat vegetables from there.
+Dialogue: 10,0:09:52.93,0:09:54.80,DialogueH,,0,0,0,,There were cases in the past
+Dialogue: 10,0:09:54.80,0:09:57.35,DialogueH,,0,0,0,,where poor students stole them at night.
+Dialogue: 10,0:09:57.35,0:09:59.60,DialogueH,,0,0,0,,It was dark, so they didn't see the warning sign.
+Dialogue: 10,0:10:00.27,0:10:03.14,DialogueH,,0,0,0,,So, a few years back they started using first years
+Dialogue: 10,0:10:03.14,0:10:06.23,DialogueH,,0,0,0,,to teach them just how bad stealing crops is.
+Dialogue: 10,0:10:10.07,0:10:10.94,DialogueH,,0,0,0,,Lets go!
+Dialogue: 10,0:10:20.04,0:10:22.08,DialogueH,,0,0,0,,Intruders in the B-7 farm!
+Dialogue: 10,0:10:22.08,0:10:23.91,DialogueH,,0,0,0,,Everyone, gather around the farm!
+Dialogue: 10,0:10:24.67,0:10:25.50,DialogueH,,0,0,0,,So it begins.
+Dialogue: 10,0:10:26.25,0:10:29.92,DialogueH,,0,0,0,,I wonder which first years will be caught this year?
+Dialogue: 10,0:10:29.92,0:10:32.59,DialogueH,,0,0,0,,On a side note, last year it was Misato and I who got caught.
+Dialogue: 10,0:10:32.59,0:10:33.51,DialogueH,,0,0,0,,I see....
+Dialogue: 10,0:10:34.05,0:10:37.93,DialogueH,,0,0,0,,Even the ones pursuing them enjoy it.
+Dialogue: 10,0:10:37.93,0:10:40.51,DialogueH,,0,0,0,,Well, when spring comes around,
+Dialogue: 10,0:10:40.51,0:10:43.64,DialogueH,,0,0,0,,every club waits until night just for this event.
+Dialogue: 10,0:10:49.27,0:10:50.52,DialogueH,,0,0,0,,They're over there.
+Dialogue: 10,0:10:50.52,0:10:51.69,DialogueH,,0,0,0,,Follow them!
+Dialogue: 10,0:10:59.20,0:11:00.20,DialogueH,,0,0,0,,What's happening?!
+Dialogue: 10,0:11:00.20,0:11:01.37,DialogueH,,0,0,0,,I don't know,
+Dialogue: 10,0:11:01.37,0:11:03.75,DialogueH,,0,0,0,,but what I do know is that we're being chased!
+Dialogue: 10,0:11:03.75,0:11:04.91,DialogueH,,0,0,0,,Let's find a place to hide.
+Dialogue: 10,0:11:17.01,0:11:18.55,DialogueH,,0,0,0,,There they are!
+Dialogue: 10,0:11:18.55,0:11:19.30,DialogueH,,0,0,0,,Surround them!
+Dialogue: 10,0:11:19.30,0:11:21.01,DialogueH,,0,0,0,,If we catch them, we get free food.
+Dialogue: 10,0:11:21.01,0:11:22.81,DialogueH,,0,0,0,,Don't lose to the athletics club!
+Dialogue: 10,0:11:25.98,0:11:27.77,DialogueH,,0,0,0,,This is bad. We're surrounded!
+Dialogue: 10,0:11:27.77,0:11:29.40,DialogueH,,0,0,0,,Give up.
+Dialogue: 10,0:11:31.27,0:11:32.32,DialogueH,,0,0,0,,Is this the end?
+Dialogue: 10,0:11:32.82,0:11:34.32,DialogueH,,0,0,0,,You...
+Dialogue: 10,0:11:36.57,0:11:38.70,DialogueH,,0,0,0,,Vegetable thieves!
+Dialogue: 10,0:11:40.82,0:11:43.08,DialogueH,,0,0,0,,Why is everyone smiling?
+Dialogue: 10,0:11:49.79,0:11:52.67,DialogueH,,0,0,0,,{\an8}You two became famous due to this.
+Dialogue: 10,0:11:53.34,0:11:56.01,DialogueH,,0,0,0,,We were teased by our classmates.
+Dialogue: 10,0:11:56.38,0:11:59.01,DialogueH,,0,0,0,,As a souvenir, I'll make you a copy of this poster.
+Dialogue: 10,0:11:59.01,0:12:00.18,DialogueH,,0,0,0,,No thanks...
+Dialogue: 10,0:12:00.59,0:12:02.26,DialogueH,,0,0,0,,What's wrong, Sawaki?
+Dialogue: 10,0:12:02.26,0:12:03.64,DialogueH,,0,0,0,,Are you sick or something?
+Dialogue: 10,0:12:04.47,0:12:06.64,DialogueH,,0,0,0,,My stomach just hurts.
+Dialogue: 10,0:12:06.64,0:12:10.19,DialogueH,,0,0,0,,Could it be the milk you drank yesterday in milking class?
+Dialogue: 10,0:12:10.52,0:12:13.36,DialogueH,,0,0,0,,It's always been like this whenever I drink milk, ever since I was little.
+Dialogue: 10,0:12:13.90,0:12:15.28,DialogueH,,0,0,0,,Will you be okay?
+Dialogue: 10,0:12:15.28,0:12:17.19,DialogueH,,0,0,0,,The orientation will start soon.
+Dialogue: 10,0:12:19.91,0:12:23.24,DialogueH,,0,0,0,,Is everyone on the cart?
+Dialogue: 10,0:12:23.24,0:12:24.70,DialogueH,,0,0,0,,Yes.
+Dialogue: 10,0:12:25.45,0:12:28.71,DialogueH,,0,0,0,,All right, then look carefully at Class-1's tractor.
+Dialogue: 10,0:12:29.58,0:12:34.34,DialogueH,,0,0,0,,The biggest problem with current farming technology is its environmental issues.
+Dialogue: 10,0:12:34.96,0:12:41.43,DialogueH,,0,0,0,,This bio-tractor's engine was made by upperclassmen who were sponsored by corporations.
+Dialogue: 10,0:12:42.26,0:12:46.93,DialogueH,,0,0,0,,It runs by burning garbage instead of coal.
+Dialogue: 10,0:12:46.93,0:12:49.02,DialogueH,,0,0,0,,It's also known as the bio-mass engine.
+Dialogue: 10,0:12:49.56,0:12:51.85,DialogueH,,0,0,0,,Wow, so the university actually gets something done.
+Dialogue: 10,0:12:51.85,0:12:53.52,DialogueH,,0,0,0,,Class-1 people sure are lucky.
+Dialogue: 10,0:12:53.98,0:12:56.23,DialogueH,,0,0,0,,Well then, look at how it runs.
+Dialogue: 10,0:12:57.36,0:12:59.07,DialogueH,,0,0,0,,Good luck, guys.
+Dialogue: 10,0:12:59.07,0:12:59.90,DialogueH,,0,0,0,,Thanks!
+Dialogue: 10,0:12:59.90,0:13:01.53,DialogueH,,0,0,0,,We'll show those first years!
+Dialogue: 10,0:13:07.33,0:13:09.29,DialogueH,,0,0,0,,Amazing. There's no smoke coming out!
+Dialogue: 10,0:13:11.12,0:13:11.92,DialogueH,,0,0,0,,Uh...
+Dialogue: 10,0:13:11.92,0:13:13.04,DialogueH,,0,0,0,,What about the cart?
+Dialogue: 10,0:13:13.04,0:13:15.84,DialogueH,,0,0,0,,It probably doesn't have the power to drag the cart, yet.
+Dialogue: 10,0:13:15.84,0:13:18.80,DialogueH,,0,0,0,,So this is what the "latest technology" can do?
+Dialogue: 10,0:13:18.80,0:13:21.43,DialogueH,,0,0,0,,But the upperclassmen look so happy and satisfied.
+Dialogue: 10,0:13:22.26,0:13:23.51,DialogueH,,0,0,0,,Oh, it stopped.
+Dialogue: 10,0:13:28.60,0:13:32.85,DialogueH,,0,0,0,,So, in the end, Class-1 also rode a normal tractor.
+Dialogue: 10,0:13:32.85,0:13:34.10,DialogueH,,0,0,0,,Anyway, did you see?
+Dialogue: 10,0:13:34.10,0:13:36.82,DialogueH,,0,0,0,,People had to push the eco-cart all the way back.
+Dialogue: 10,0:13:37.90,0:13:41.90,DialogueH,,0,0,0,,I thought we were just going to sit and listen to some boring talk for the orientation,
+Dialogue: 10,0:13:41.90,0:13:44.66,DialogueH,,0,0,0,,but in the morning, we get to tour around the school.
+Dialogue: 10,0:13:44.66,0:13:48.62,DialogueH,,0,0,0,,And for lunch we're having a buffet prepared by upperclassmen.
+Dialogue: 10,0:13:48.62,0:13:51.83,DialogueH,,0,0,0,,For some reason, it actually feels like I'm a university student now.
+Dialogue: 10,0:13:52.96,0:13:56.88,DialogueH,,0,0,0,,This feels more like we're being carted off to be sold somewhere.
+Dialogue: 10,0:13:56.88,0:13:58.67,DialogueH,,0,0,0,,Should we sing Dona Dona?
+Dialogue: 10,0:14:05.26,0:14:07.26,DialogueH,,0,0,0,,What a nice breeze.
+Dialogue: 10,0:14:07.26,0:14:10.35,DialogueH,,0,0,0,,You think Sawaki's stomach will be okay?
+Dialogue: 10,0:14:10.89,0:14:12.60,DialogueH,,0,0,0,,Hopefully.
+Dialogue: 10,0:14:12.89,0:14:15.60,DialogueH,,0,0,0,,He does have a strong will.
+Dialogue: 10,0:14:16.56,0:14:19.07,DialogueH,,0,0,0,,Well now, everyone take out a stick.
+Dialogue: 10,0:14:19.07,0:14:23.11,DialogueH,,0,0,0,,The red one is the winner, so whoever gets it will do a live experiment for everyone.
+Dialogue: 10,0:14:23.53,0:14:25.70,DialogueH,,0,0,0,,What's with this hands-on experiment?
+Dialogue: 10,0:14:25.70,0:14:27.16,DialogueH,,0,0,0,,I'm so tired.
+Dialogue: 10,0:14:27.16,0:14:28.99,DialogueH,,0,0,0,,I want to go back!
+Dialogue: 10,0:14:30.16,0:14:31.62,DialogueH,,0,0,0,,Thank god, I lost.
+Dialogue: 10,0:14:31.62,0:14:32.62,DialogueH,,0,0,0,,Here, Sawaki.
+Dialogue: 10,0:14:39.38,0:14:40.50,DialogueH,,0,0,0,,I won...
+Dialogue: 10,0:14:44.47,0:14:46.97,DialogueH,,0,0,0,,Okay, so your put your arm in it's anus like this,
+Dialogue: 10,0:14:46.97,0:14:51.39,DialogueH,,0,0,0,,and check the size of its ovaries in order to find out when to artificially inseminate.
+Dialogue: 10,0:14:52.39,0:14:53.85,DialogueH,,0,0,0,,Don't make a sound.
+Dialogue: 10,0:14:53.85,0:14:56.44,DialogueH,,0,0,0,,If you do, the cow will get shocked and your arm will be pulled off.
+Dialogue: 10,0:14:58.06,0:15:00.90,DialogueH,,0,0,0,,He's the one who got caught yesterday, right?
+Dialogue: 10,0:15:00.90,0:15:03.15,DialogueH,,0,0,0,,Yeah, he even got into trouble during the entrance ceremony.
+Dialogue: 10,0:15:04.24,0:15:07.74,DialogueH,,0,0,0,,You may think that this is unrelated since you are from the agriculture department,
+Dialogue: 10,0:15:07.74,0:15:10.24,DialogueH,,0,0,0,,but since everything is connected in Agricultural University,
+Dialogue: 10,0:15:10.24,0:15:13.79,DialogueH,,0,0,0,,someday you might have to work with the milking department, so remember this carefully.
+Dialogue: 10,0:15:14.58,0:15:17.79,DialogueH,,0,0,0,,So, I'll need to do that one day, too?
+Dialogue: 10,0:15:17.79,0:15:19.17,DialogueH,,0,0,0,,How does it feel, Sawaki?
+Dialogue: 10,0:15:19.79,0:15:22.46,DialogueH,,0,0,0,,It's... wa-wa-warm...
+Dialogue: 10,0:15:22.46,0:15:24.67,DialogueH,,0,0,0,,and its... moving...
+Dialogue: 10,0:15:25.17,0:15:27.38,DialogueH,,0,0,0,,I've seen this on T.V. before,
+Dialogue: 10,0:15:28.51,0:15:31.68,DialogueH,,0,0,0,,but to see this in person... is quite frightening.
+Dialogue: 10,0:15:32.22,0:15:36.48,DialogueH,,0,0,0,,In other words, even if you say agricultural studies, the subjects it covers are extremely vast.
+Dialogue: 10,0:15:36.48,0:15:39.98,DialogueH,,0,0,0,,The garbage bin that eliminates trash using microbes,
+Dialogue: 10,0:15:39.98,0:15:44.07,DialogueH,,0,0,0,,and the microwave that can deep fry things without oil by using a super condensed vapor,
+Dialogue: 10,0:15:44.07,0:15:46.07,DialogueH,,0,0,0,,are made by using technology from agricultural studies.
+Dialogue: 10,0:15:44.40,0:15:48.16,DialogueH,,0,0,0,,{\an8}How long are you going to keep talking?
+Dialogue: 10,0:15:48.57,0:15:50.45,DialogueH,,0,0,0,,{\an8}I have a stomach ache.
+Dialogue: 10,0:15:57.71,0:15:59.21,DialogueH,,0,0,0,,The first years are doing well.
+Dialogue: 10,0:15:59.75,0:16:02.00,DialogueH,,0,0,0,,Looks like it's time for lunch.
+Dialogue: 10,0:16:02.00,0:16:04.96,DialogueH,,0,0,0,,I wonder if Sawaki's ability was revealed?
+Dialogue: 10,0:16:05.46,0:16:06.80,DialogueH,,0,0,0,,Who knows?
+Dialogue: 10,0:16:06.80,0:16:08.47,DialogueH,,0,0,0,,He's an idiot after all.
+Dialogue: 10,0:16:09.43,0:16:13.10,DialogueH,,0,0,0,,This lunch was prepared by the upperclassmen from the stock breeding department.
+Dialogue: 10,0:16:13.10,0:16:15.64,DialogueH,,0,0,0,,There are many choices, so get what you want and have a seat.
+Dialogue: 10,0:16:16.23,0:16:19.39,DialogueH,,0,0,0,,You're not allowed to start eating until everyone gets their food, .
+Dialogue: 10,0:16:22.94,0:16:24.19,DialogueH,,0,0,0,,I can't eat...
+Dialogue: 10,0:16:24.19,0:16:26.49,DialogueH,,0,0,0,,My stomach hurts. I don't feel like eating.
+Dialogue: 10,0:16:27.82,0:16:30.03,DialogueH,,0,0,0,,You can't eat yet.
+Dialogue: 10,0:16:30.03,0:16:31.16,DialogueH,,0,0,0,,I didn't eat.
+Dialogue: 10,0:16:31.41,0:16:34.16,DialogueH,,0,0,0,,Dammit, we're university students!
+Dialogue: 10,0:16:34.16,0:16:36.79,DialogueH,,0,0,0,,We don't need to wait for everyone else to get ready.
+Dialogue: 10,0:16:37.45,0:16:39.16,DialogueH,,0,0,0,,What did you guys get?
+Dialogue: 10,0:16:39.16,0:16:40.87,DialogueH,,0,0,0,,I got bread and a salad.
+Dialogue: 10,0:16:45.25,0:16:49.51,DialogueH,,0,0,0,,You have a stomachache and you just had your hand in a cow's anus, so why curry?
+Dialogue: 10,0:16:50.26,0:16:52.43,DialogueH,,0,0,0,,I can't eat raw foods.
+Dialogue: 10,0:16:52.97,0:16:56.06,DialogueH,,0,0,0,,Even the mayonnaise is handmade by the stock breeding department.
+Dialogue: 10,0:16:56.06,0:16:57.22,DialogueH,,0,0,0,,Looks delicious, right?
+Dialogue: 10,0:17:05.11,0:17:06.98,DialogueB,,0,0,0,,I'll brew you all.
+Dialogue: 10,0:17:07.99,0:17:09.99,DialogueH,,0,0,0,,Everyone, don't eat!
+Dialogue: 10,0:17:11.86,0:17:12.74,DialogueH,,0,0,0,,What the hell?
+Dialogue: 10,0:17:12.74,0:17:13.62,DialogueH,,0,0,0,,Who knows?
+Dialogue: 10,0:17:13.62,0:17:14.37,DialogueH,,0,0,0,,Let's eat.
+Dialogue: 10,0:17:14.37,0:17:15.95,DialogueH,,0,0,0,,Don't eat it!
+Dialogue: 10,0:17:15.95,0:17:17.62,DialogueH,,0,0,0,,There's something dangerous inside!
+Dialogue: 10,0:17:17.62,0:17:19.54,DialogueB,,0,0,0,,Brew, I'll brew.
+Dialogue: 10,0:17:21.75,0:17:22.75,DialogueB,,0,0,0,,I'll brew.
+Dialogue: 10,0:17:23.50,0:17:24.50,DialogueB,,0,0,0,,Brew.
+Dialogue: 10,0:17:25.13,0:17:26.13,DialogueB,,0,0,0,,Brew!
+Dialogue: 10,0:17:36.72,0:17:38.72,DialogueH,,0,0,0,,What are you trying to say?
+Dialogue: 10,0:17:38.72,0:17:41.69,DialogueH,,0,0,0,,All this food was made especially for you by upperclassmen.
+Dialogue: 10,0:17:43.19,0:17:44.86,DialogueH,,0,0,0,,Everyone, get inside the auditorium,
+Dialogue: 10,0:17:44.86,0:17:47.19,DialogueH,,0,0,0,,and Professors please contact the hospital.
+Dialogue: 10,0:17:47.65,0:17:49.19,DialogueH,,0,0,0,,It's E. coli O-157.
+Dialogue: 10,0:17:58.70,0:18:02.33,DialogueH,,0,0,0,,Luckily, it was found before anyone had a bite,
+Dialogue: 10,0:18:02.33,0:18:04.12,DialogueH,,0,0,0,,so we don't have big problem.
+Dialogue: 10,0:18:04.12,0:18:06.50,DialogueH,,0,0,0,,But until the hibernation cycle for the germs is over,
+Dialogue: 10,0:18:06.50,0:18:08.17,DialogueH,,0,0,0,,please watch over the students carefully.
+Dialogue: 10,0:18:08.96,0:18:12.67,DialogueH,,0,0,0,,If you still haven't been diagnosed by a doctor yet, please raise your hand.
+Dialogue: 10,0:18:13.34,0:18:15.80,DialogueH,,0,0,0,,Also, be sure not to take off the stickers on your chest.
+Dialogue: 10,0:18:17.39,0:18:18.51,DialogueH,,0,0,0,,Sawaki.
+Dialogue: 10,0:18:19.26,0:18:20.52,DialogueH,,0,0,0,,I'm surprised you knew.
+Dialogue: 10,0:18:20.93,0:18:22.56,DialogueH,,0,0,0,,It was the dressing.
+Dialogue: 10,0:18:22.56,0:18:26.15,DialogueH,,0,0,0,,If it wasn't in there I would've thought it was just a normal microbe.
+Dialogue: 10,0:18:26.69,0:18:31.15,DialogueH,,0,0,0,,O-157 can multiply even in a highly acidic environment.
+Dialogue: 10,0:18:31.82,0:18:36.99,DialogueH,,0,0,0,,It looks like either someone spread it or it was transfered from a cow or some other animal.
+Dialogue: 10,0:18:37.28,0:18:41.24,DialogueH,,0,0,0,,But this is the first time I've seen a food poisoning case like this.
+Dialogue: 10,0:18:41.70,0:18:43.41,DialogueH,,0,0,0,,There are zero casualties.
+Dialogue: 10,0:18:44.08,0:18:47.38,DialogueH,,0,0,0,,But did you really have to say it?
+Dialogue: 10,0:18:48.84,0:18:52.76,DialogueH,,0,0,0,,Even the Professors and other first years are all talking about you.
+Dialogue: 10,0:18:53.84,0:18:59.55,DialogueH,,0,0,0,,I would like you to avoid doing anything that could reveal your ability.
+Dialogue: 10,0:19:00.14,0:19:01.39,DialogueH,,0,0,0,,Professor...
+Dialogue: 10,0:19:01.39,0:19:02.81,DialogueH,,0,0,0,,What are you trying to say?
+Dialogue: 10,0:19:03.85,0:19:08.52,DialogueH,,0,0,0,,I told them that I had let you know about it in order to hide it.
+Dialogue: 10,0:19:08.98,0:19:11.15,DialogueH,,0,0,0,,Wait a minute, Professor!
+Dialogue: 10,0:19:11.15,0:19:14.90,DialogueH,,0,0,0,,Are you saying I should've kept quiet about this?
+Dialogue: 10,0:19:19.37,0:19:20.49,DialogueH,,0,0,0,,Sawaki!
+Dialogue: 10,0:19:27.46,0:19:29.21,DialogueH,,0,0,0,,Are you okay, Sawaki?
+Dialogue: 10,0:19:29.21,0:19:29.96,DialogueH,,0,0,0,,Get hold of yourself!
+Dialogue: 10,0:19:30.67,0:19:31.67,DialogueH,,0,0,0,,How did this happen?
+Dialogue: 10,0:19:31.67,0:19:33.59,DialogueH,,0,0,0,,He didn't eat the curry.
+Dialogue: 10,0:19:34.30,0:19:37.47,DialogueH,,0,0,0,,Like I told you, I've had a stomachache since this morning.
+Dialogue: 10,0:19:38.01,0:19:38.76,DialogueH,,0,0,0,,No,
+Dialogue: 10,0:19:38.76,0:19:42.10,DialogueH,,0,0,0,,you might be infected with a serious virus.
+Dialogue: 10,0:19:42.10,0:19:42.93,DialogueH,,0,0,0,,I must examine you.
+Dialogue: 10,0:19:42.93,0:19:44.98,DialogueH,,0,0,0,,No, it's just an ordinary stomachache.
+Dialogue: 10,0:19:45.93,0:19:47.77,DialogueH,,0,0,0,,This is indeed practical science.
+Dialogue: 10,0:19:47.77,0:19:49.06,DialogueH,,0,0,0,,No, as I was saying...
+Dialogue: 10,0:19:49.48,0:19:52.23,DialogueH,,0,0,0,,Let's have him stay at our hospital for the night.
+Dialogue: 10,0:19:58.28,0:20:00.37,DialogueH,,0,0,0,,I hate hospitals.
+Dialogue: 10,0:20:00.37,0:20:03.12,DialogueH,,0,0,0,,{\fad(0,500)}No!
+Dialogue: 10,0:21:25.83,0:21:27.24,DialogueB,,0,0,0,,Microbe Theater Four!
+Dialogue: 10,0:21:34.04,0:21:35.67,DialogueB,,0,0,0,,Hey there, I'm O-157.
+Dialogue: 10,0:21:36.17,0:21:38.55,DialogueB,,0,0,0,,We cause food poisoning in humans,
+Dialogue: 10,0:21:38.55,0:21:39.67,DialogueB,,0,0,0,,so we're a bit hated.
+Dialogue: 10,0:21:40.09,0:21:42.01,DialogueB,,0,0,0,,We're hated,
+Dialogue: 10,0:21:42.01,0:21:44.68,DialogueB,,0,0,0,,but it's not like we have ill intentions.
+Dialogue: 10,0:21:45.14,0:21:46.10,DialogueB,,0,0,0,,You see,
+Dialogue: 10,0:21:46.10,0:21:47.14,DialogueB,,0,0,0,,uh...
+Dialogue: 10,0:21:48.43,0:21:50.73,DialogueB,,0,0,0,,What are you doing?!
+Dialogue: 10,0:21:52.19,0:21:54.73,DialogueB,,0,0,0,,As microbes, we don't really have to care about humans.
+Dialogue: 10,0:21:54.73,0:21:58.15,DialogueB,,0,0,0,,Of course, we are the large intestine microbes!
+Dialogue: 10,0:21:59.15,0:22:02.70,DialogueB,,0,0,0,,Do you know why we are called that?
+Dialogue: 10,0:22:02.70,0:22:04.99,DialogueB,,0,0,0,,It's because we live inside the large intestine!
+Dialogue: 10,0:22:04.99,0:22:08.45,DialogueB,,0,0,0,,But we are also hated by humans.
+Dialogue: 10,0:22:08.45,0:22:09.45,DialogueB,,0,0,0,,No, not really.
+Dialogue: 10,0:22:09.45,0:22:12.62,DialogueB,,0,0,0,,Scientists modified our genes,
+Dialogue: 10,0:22:12.62,0:22:15.25,DialogueB,,0,0,0,,to make useful chemicals.
+Dialogue: 10,0:22:15.25,0:22:17.63,DialogueB,,0,0,0,,We're helping out society too, you know?
+Dialogue: 10,0:22:18.46,0:22:19.42,DialogueB,,0,0,0,,Right?
+Dialogue: 10,0:22:19.42,0:22:20.92,DialogueB,,0,0,0,,We're really amazing.
+Dialogue: 10,0:22:20.92,0:22:23.47,DialogueB,,0,0,0,,But humans don't recognize that...
+Dialogue: 10,0:22:23.47,0:22:24.72,DialogueB,,0,0,0,,Right?
+Dialogue: 10,0:22:30.10,0:22:32.06,DialogueH,,0,0,0,,{\an8}Sawaki, what did you see?
+Dialogue: 10,0:22:32.27,0:22:34.44,DialogueH,,0,0,0,,{\an8}What, a microbe monster?
+Dialogue: 0,0:20:14.30,0:20:18.93,ED,,0,0,0,,{\fad(150,0)}The sky rocket I tried to stop in the garden just opened up
+Dialogue: 0,0:20:18.93,0:20:22.76,ED,,0,0,0,,The crop circle report that I got long ago was shot up into the sky
+Dialogue: 0,0:20:22.76,0:20:27.18,ED,,0,0,0,,Why do these questions, questions, questions pop up in my mind?!
+Dialogue: 0,0:20:27.18,0:20:30.73,ED,,0,0,0,,Why do I have these questions, questions, questions?!
+Dialogue: 0,0:20:30.73,0:20:34.15,ED,,0,0,0,,What do you think of these questions, questions, questions now?!
+Dialogue: 0,0:20:34.15,0:20:38.78,ED,,0,0,0,,{\fad(0,150)}No one gave any questions, questions, questions!
+Dialogue: 0,0:20:39.53,0:20:44.24,ED,,0,0,0,,{\fad(150,0)}The sky rocket I tried to stop in the garden just opened up
+Dialogue: 0,0:20:44.24,0:20:49.08,ED,,0,0,0,,The crop circle report I received long ago was shot up into the sky
+Dialogue: 0,0:20:49.08,0:20:53.79,ED,,0,0,0,,The emergency socket I fastened is now broken into pieces
+Dialogue: 0,0:20:53.79,0:20:57.42,ED,,0,0,0,,The vinyl record holding my love for you was shot up into the sky
+Dialogue: 0,0:20:57.42,0:21:03.05,ED,,0,0,0,,I shouted, "Why do these questions, questions, questions pop up in my mind?!"
+Dialogue: 0,0:21:03.05,0:21:06.60,ED,,0,0,0,,Why do I have these questions, questions, questions?!
+Dialogue: 0,0:21:06.60,0:21:10.14,ED,,0,0,0,,What do you think of these questions, questions, questions now?!
+Dialogue: 0,0:21:10.14,0:21:13.69,ED,,0,0,0,,{\fad(0,150)}No one gave any questions, questions, questions!
+Dialogue: 0,0:01:01.73,0:01:04.94,OP,,0,0,0,,{\fad(200,0)}On that day in the geometry seminar when
+Dialogue: 0,0:01:04.94,0:01:08.19,OP,,0,0,0,,we had a report
+Dialogue: 0,0:01:08.19,0:01:12.57,OP,,0,0,0,,{\fad(0,250)}we were facing each other
+Dialogue: 0,0:01:14.91,0:01:17.87,OP,,0,0,0,,{\fad(100,0)}I knew you were sleeping because
+Dialogue: 0,0:01:17.87,0:01:21.12,OP,,0,0,0,,it's a sweet spring outside
+Dialogue: 0,0:01:21.12,0:01:24.13,OP,,0,0,0,,{\fad(0,150)}but indoor in the movies, it's fall
+Dialogue: 0,0:01:24.13,0:01:27.80,OP,,0,0,0,,{\fad(150,150)}It's a flower watching welcome party, yeah!
+Dialogue: 0,0:01:27.80,0:01:31.17,OP,,0,0,0,,{\fad(150,0)}You're never serious
+Dialogue: 0,0:01:31.17,0:01:34.34,OP,,0,0,0,,and only study on study days
+Dialogue: 0,0:01:34.34,0:01:37.93,OP,,0,0,0,,{\fad(0,350)\q2}This is the curriculum
+Dialogue: 0,0:01:37.93,0:01:40.56,OP,,0,0,0,,{\fad(150,0)}It's taller than a mountain!
+Dialogue: 0,0:01:40.56,0:01:44.02,OP,,0,0,0,,{\fad(0,200)}I want my Monde Selection award please!
+Dialogue: 0,0:01:44.02,0:01:47.19,OP,,0,0,0,,{\fad(150,100)}Let mistakes be mistakes
+Dialogue: 0,0:01:47.19,0:01:50.57,OP,,0,0,0,,{\fad(100,200)}This is the curriculum
+Dialogue: 0,0:01:50.86,0:01:53.49,OP,,0,0,0,,{\fad(150,200)}I want my credit!
+Dialogue: 0,0:01:54.07,0:01:56.78,OP,,0,0,0,,{\fad(150,200)}And after going through all that
+Dialogue: 0,0:01:57.28,0:01:59.66,OP,,0,0,0,,{\fad(150,0)}and obtaining my dream
+Dialogue: 0,0:01:59.91,0:02:04.58,OP,,0,0,0,,{\fad(150,500)}we'll be able to go anywhere together
+Dialogue: 0,0:00:09.76,0:00:10.76,bacteria,,0,0,0,,{\bord2.5\blur0.75\pos(1011,822)\3c&H8C69CE&\c&HD381F6&}A. oryzae
+Dialogue: 1,0:00:09.76,0:00:10.76,bacteria,,0,0,0,,{\bord0\blur1.8\pos(1011,822)\c&HFFAEFF&\4a&HFF&}A. oryzae
+Dialogue: 0,0:00:12.55,0:00:13.01,bacteria,,0,0,0,,{\fs75\bord\blur1.8\c&HF09DFB&\pos(432,466.5)}A. aceti
+Dialogue: 0,0:19:55.82,0:19:57.45,bacteria,,0,0,0,,{\bord3\blur1.25\fs180\pos(960,649.5)\fad(816,0)\3c&HC9A1D9&\c&HC9A1D9&\1a&HFF&\t(771,816,\1a&H00&)}Influenza
+Dialogue: 1,0:19:55.82,0:19:57.45,bacteria,,0,0,0,,{\bord0\blur1.25\fs180\pos(960,649.5)\c&HF6C7F8&\fad(816,0)\4a&HFF&}Influenza
+Dialogue: 1,0:21:24.74,0:21:27.24,episode number,,0,0,0,,{\blur1.5}Episode 4
+Dialogue: 1,0:21:24.74,0:21:27.24,microbe,,0,0,0,,{\blur1.5\1a&HFF&\3a&HFF&\4a&HFF&\bord0.75\fscx10\fscy10\t(444,694,\fscx100\fscy100\bord6\1a&H00&\4a&AF&)\move(960,496.5,960,415.5,444,694)}Microbe Theater
+Dialogue: 1,0:21:24.74,0:21:27.24,microbe,,0,0,0,,{\1a&HFF&\3a&HFF&\4a&HFF&\bord0.75\blur0.75\fscx10\fscy10\t(444,694,\fscx100\fscy100\bord6\1a&H00&\3a&H00&)\move(960,496.5,960,415.5,444,694)}Microbe Theater
+Dialogue: 1,0:00:58.47,0:00:58.52,moya,,0,0,0,,{\pos(960,106.5)\fscx1000\fscy1000\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:00:58.47,0:00:58.52,moya,,0,0,0,,{\pos(960,106.5)\fscx1000\fscy1000}Moyashimon
+Dialogue: 1,0:00:58.52,0:00:58.56,moya,,0,0,0,,{\pos(959.985,105.93)\fscx1001.34\fscy1001.34\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:00:58.52,0:00:58.56,moya,,0,0,0,,{\pos(959.985,105.93)\fscx1001.34\fscy1001.34}Moyashimon
+Dialogue: 1,0:00:58.56,0:00:58.60,moya,,0,0,0,,{\pos(960,105.315)\fscx1002.71\fscy1002.71\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:00:58.56,0:00:58.60,moya,,0,0,0,,{\pos(960,105.315)\fscx1002.71\fscy1002.71}Moyashimon
+Dialogue: 1,0:00:58.60,0:00:58.64,moya,,0,0,0,,{\pos(960,104.715)\fscx1004.07\fscy1004.07\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:00:58.60,0:00:58.64,moya,,0,0,0,,{\pos(960,104.715)\fscx1004.07\fscy1004.07}Moyashimon
+Dialogue: 1,0:00:58.64,0:00:58.68,moya,,0,0,0,,{\pos(960,104.07)\fscx1005.56\fscy1005.56\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:00:58.64,0:00:58.68,moya,,0,0,0,,{\pos(960,104.07)\fscx1005.56\fscy1005.56}Moyashimon
+Dialogue: 1,0:00:58.68,0:00:58.73,moya,,0,0,0,,{\pos(960,103.44)\fscx1007.03\fscy1007.03\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:00:58.68,0:00:58.73,moya,,0,0,0,,{\pos(960,103.44)\fscx1007.03\fscy1007.03}Moyashimon
+Dialogue: 1,0:00:58.73,0:00:58.77,moya,,0,0,0,,{\pos(959.985,102.825)\fscx1008.41\fscy1008.41\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:00:58.73,0:00:58.77,moya,,0,0,0,,{\pos(959.985,102.825)\fscx1008.41\fscy1008.41}Moyashimon
+Dialogue: 1,0:00:58.77,0:00:58.81,moya,,0,0,0,,{\pos(959.985,102.21)\fscx1009.81\fscy1009.81\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:00:58.77,0:00:58.81,moya,,0,0,0,,{\pos(959.985,102.21)\fscx1009.81\fscy1009.81}Moyashimon
+Dialogue: 1,0:00:58.81,0:00:58.85,moya,,0,0,0,,{\pos(959.97,101.595)\fscx1011.23\fscy1011.23\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:00:58.81,0:00:58.85,moya,,0,0,0,,{\pos(959.97,101.595)\fscx1011.23\fscy1011.23}Moyashimon
+Dialogue: 1,0:00:58.85,0:00:58.89,moya,,0,0,0,,{\pos(959.955,100.965)\fscx1012.7\fscy1012.7\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:00:58.85,0:00:58.89,moya,,0,0,0,,{\pos(959.955,100.965)\fscx1012.7\fscy1012.7}Moyashimon
+Dialogue: 1,0:00:58.89,0:00:58.93,moya,,0,0,0,,{\pos(959.955,100.35)\fscx1014.08\fscy1014.08\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:00:58.89,0:00:58.93,moya,,0,0,0,,{\pos(959.955,100.35)\fscx1014.08\fscy1014.08}Moyashimon
+Dialogue: 1,0:00:58.93,0:00:58.98,moya,,0,0,0,,{\pos(959.955,99.735)\fscx1015.47\fscy1015.47\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:00:58.93,0:00:58.98,moya,,0,0,0,,{\pos(959.955,99.735)\fscx1015.47\fscy1015.47}Moyashimon
+Dialogue: 1,0:00:58.98,0:00:59.02,moya,,0,0,0,,{\pos(959.955,99.09)\fscx1016.92\fscy1016.92\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:00:58.98,0:00:59.02,moya,,0,0,0,,{\pos(959.955,99.09)\fscx1016.92\fscy1016.92}Moyashimon
+Dialogue: 1,0:00:59.02,0:00:59.06,moya,,0,0,0,,{\pos(959.955,98.475)\fscx1018.39\fscy1018.39\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:00:59.02,0:00:59.06,moya,,0,0,0,,{\pos(959.955,98.475)\fscx1018.39\fscy1018.39}Moyashimon
+Dialogue: 1,0:00:59.06,0:00:59.10,moya,,0,0,0,,{\pos(959.955,97.875)\fscx1019.78\fscy1019.78\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:00:59.06,0:00:59.10,moya,,0,0,0,,{\pos(959.955,97.875)\fscx1019.78\fscy1019.78}Moyashimon
+Dialogue: 1,0:00:59.10,0:00:59.14,moya,,0,0,0,,{\pos(959.97,97.275)\fscx1021.16\fscy1021.16\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:00:59.10,0:00:59.14,moya,,0,0,0,,{\pos(959.97,97.275)\fscx1021.16\fscy1021.16}Moyashimon
+Dialogue: 1,0:00:59.14,0:00:59.18,moya,,0,0,0,,{\pos(959.97,96.675)\fscx1022.57\fscy1022.57\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:00:59.14,0:00:59.18,moya,,0,0,0,,{\pos(959.97,96.675)\fscx1022.57\fscy1022.57}Moyashimon
+Dialogue: 1,0:00:59.18,0:00:59.23,moya,,0,0,0,,{\pos(959.955,96.045)\fscx1024.04\fscy1024.04\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:00:59.18,0:00:59.23,moya,,0,0,0,,{\pos(959.955,96.045)\fscx1024.04\fscy1024.04}Moyashimon
+Dialogue: 1,0:00:59.23,0:00:59.27,moya,,0,0,0,,{\pos(959.955,95.46)\fscx1025.41\fscy1025.41\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:00:59.23,0:00:59.27,moya,,0,0,0,,{\pos(959.955,95.46)\fscx1025.41\fscy1025.41}Moyashimon
+Dialogue: 1,0:00:59.27,0:00:59.31,moya,,0,0,0,,{\pos(959.97,94.86)\fscx1026.79\fscy1026.79\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:00:59.27,0:00:59.31,moya,,0,0,0,,{\pos(959.97,94.86)\fscx1026.79\fscy1026.79}Moyashimon
+Dialogue: 1,0:00:59.31,0:00:59.35,moya,,0,0,0,,{\pos(959.955,94.23)\fscx1028.24\fscy1028.24\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:00:59.31,0:00:59.35,moya,,0,0,0,,{\pos(959.955,94.23)\fscx1028.24\fscy1028.24}Moyashimon
+Dialogue: 1,0:00:59.35,0:00:59.39,moya,,0,0,0,,{\pos(959.97,93.585)\fscx1029.73\fscy1029.73\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:00:59.35,0:00:59.39,moya,,0,0,0,,{\pos(959.97,93.585)\fscx1029.73\fscy1029.73}Moyashimon
+Dialogue: 1,0:00:59.39,0:00:59.43,moya,,0,0,0,,{\pos(959.97,92.985)\fscx1031.11\fscy1031.11\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:00:59.39,0:00:59.43,moya,,0,0,0,,{\pos(959.97,92.985)\fscx1031.11\fscy1031.11}Moyashimon
+Dialogue: 1,0:00:59.43,0:00:59.48,moya,,0,0,0,,{\pos(959.955,92.415)\fscx1032.47\fscy1032.47\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:00:59.43,0:00:59.48,moya,,0,0,0,,{\pos(959.955,92.415)\fscx1032.47\fscy1032.47}Moyashimon
+Dialogue: 1,0:00:59.48,0:00:59.52,moya,,0,0,0,,{\pos(959.955,91.785)\fscx1033.93\fscy1033.93\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:00:59.48,0:00:59.52,moya,,0,0,0,,{\pos(959.955,91.785)\fscx1033.93\fscy1033.93}Moyashimon
+Dialogue: 1,0:00:59.52,0:00:59.56,moya,,0,0,0,,{\pos(959.97,91.11)\fscx1035.45\fscy1035.45\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:00:59.52,0:00:59.56,moya,,0,0,0,,{\pos(959.97,91.11)\fscx1035.45\fscy1035.45}Moyashimon
+Dialogue: 1,0:00:59.56,0:00:59.60,moya,,0,0,0,,{\pos(959.97,90.54)\fscx1036.8\fscy1036.8\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:00:59.56,0:00:59.60,moya,,0,0,0,,{\pos(959.97,90.54)\fscx1036.8\fscy1036.8}Moyashimon
+Dialogue: 1,0:00:59.60,0:00:59.64,moya,,0,0,0,,{\pos(959.985,89.94)\fscx1038.17\fscy1038.17\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:00:59.60,0:00:59.64,moya,,0,0,0,,{\pos(959.985,89.94)\fscx1038.17\fscy1038.17}Moyashimon
+Dialogue: 1,0:00:59.64,0:00:59.68,moya,,0,0,0,,{\pos(959.97,89.31)\fscx1039.6\fscy1039.6\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:00:59.64,0:00:59.68,moya,,0,0,0,,{\pos(959.97,89.31)\fscx1039.6\fscy1039.6}Moyashimon
+Dialogue: 1,0:00:59.68,0:00:59.73,moya,,0,0,0,,{\pos(959.955,88.665)\fscx1041.1\fscy1041.1\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:00:59.68,0:00:59.73,moya,,0,0,0,,{\pos(959.955,88.665)\fscx1041.1\fscy1041.1}Moyashimon
+Dialogue: 1,0:00:59.73,0:00:59.77,moya,,0,0,0,,{\pos(959.97,88.065)\fscx1042.46\fscy1042.46\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:00:59.73,0:00:59.77,moya,,0,0,0,,{\pos(959.97,88.065)\fscx1042.46\fscy1042.46}Moyashimon
+Dialogue: 1,0:00:59.77,0:00:59.81,moya,,0,0,0,,{\pos(959.97,87.45)\fscx1043.87\fscy1043.87\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:00:59.77,0:00:59.81,moya,,0,0,0,,{\pos(959.97,87.45)\fscx1043.87\fscy1043.87}Moyashimon
+Dialogue: 1,0:00:59.81,0:00:59.85,moya,,0,0,0,,{\pos(959.97,86.82)\fscx1045.32\fscy1045.32\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:00:59.81,0:00:59.85,moya,,0,0,0,,{\pos(959.97,86.82)\fscx1045.32\fscy1045.32}Moyashimon
+Dialogue: 1,0:00:59.85,0:00:59.89,moya,,0,0,0,,{\pos(959.97,86.16)\fscx1046.81\fscy1046.81\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:00:59.85,0:00:59.89,moya,,0,0,0,,{\pos(959.97,86.16)\fscx1046.81\fscy1046.81}Moyashimon
+Dialogue: 1,0:00:59.89,0:00:59.93,moya,,0,0,0,,{\pos(959.985,85.56)\fscx1048.21\fscy1048.21\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:00:59.89,0:00:59.93,moya,,0,0,0,,{\pos(959.985,85.56)\fscx1048.21\fscy1048.21}Moyashimon
+Dialogue: 1,0:00:59.93,0:00:59.98,moya,,0,0,0,,{\pos(959.985,84.96)\fscx1049.58\fscy1049.58\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:00:59.93,0:00:59.98,moya,,0,0,0,,{\pos(959.985,84.96)\fscx1049.58\fscy1049.58}Moyashimon
+Dialogue: 1,0:00:59.98,0:01:00.02,moya,,0,0,0,,{\pos(959.97,84.33)\fscx1051.01\fscy1051.01\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:00:59.98,0:01:00.02,moya,,0,0,0,,{\pos(959.97,84.33)\fscx1051.01\fscy1051.01}Moyashimon
+Dialogue: 1,0:01:00.02,0:01:00.06,moya,,0,0,0,,{\pos(959.985,83.67)\fscx1052.52\fscy1052.52\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:00.02,0:01:00.06,moya,,0,0,0,,{\pos(959.985,83.67)\fscx1052.52\fscy1052.52}Moyashimon
+Dialogue: 1,0:01:00.06,0:01:00.10,moya,,0,0,0,,{\pos(959.97,83.07)\fscx1053.9\fscy1053.9\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:00.06,0:01:00.10,moya,,0,0,0,,{\pos(959.97,83.07)\fscx1053.9\fscy1053.9}Moyashimon
+Dialogue: 1,0:01:00.10,0:01:00.14,moya,,0,0,0,,{\pos(959.97,82.485)\fscx1055.24\fscy1055.24\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:00.10,0:01:00.14,moya,,0,0,0,,{\pos(959.97,82.485)\fscx1055.24\fscy1055.24}Moyashimon
+Dialogue: 1,0:01:00.14,0:01:00.18,moya,,0,0,0,,{\pos(959.955,81.855)\fscx1056.68\fscy1056.68\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:00.14,0:01:00.18,moya,,0,0,0,,{\pos(959.955,81.855)\fscx1056.68\fscy1056.68}Moyashimon
+Dialogue: 1,0:01:00.18,0:01:00.23,moya,,0,0,0,,{\pos(959.97,81.165)\fscx1058.22\fscy1058.22\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:00.18,0:01:00.23,moya,,0,0,0,,{\pos(959.97,81.165)\fscx1058.22\fscy1058.22}Moyashimon
+Dialogue: 1,0:01:00.23,0:01:00.27,moya,,0,0,0,,{\pos(959.94,80.595)\fscx1059.53\fscy1059.53\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:00.23,0:01:00.27,moya,,0,0,0,,{\pos(959.94,80.595)\fscx1059.53\fscy1059.53}Moyashimon
+Dialogue: 1,0:01:00.27,0:01:00.31,moya,,0,0,0,,{\pos(959.955,80.025)\fscx1060.88\fscy1060.88\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:00.27,0:01:00.31,moya,,0,0,0,,{\pos(959.955,80.025)\fscx1060.88\fscy1060.88}Moyashimon
+Dialogue: 1,0:01:00.31,0:01:00.35,moya,,0,0,0,,{\pos(959.94,79.395)\fscx1062.34\fscy1062.34\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:00.31,0:01:00.35,moya,,0,0,0,,{\pos(959.94,79.395)\fscx1062.34\fscy1062.34}Moyashimon
+Dialogue: 1,0:01:00.35,0:01:00.39,moya,,0,0,0,,{\pos(959.97,78.735)\fscx1063.87\fscy1063.87\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:00.35,0:01:00.39,moya,,0,0,0,,{\pos(959.97,78.735)\fscx1063.87\fscy1063.87}Moyashimon
+Dialogue: 1,0:01:00.39,0:01:00.44,moya,,0,0,0,,{\pos(959.985,78.12)\fscx1065.27\fscy1065.27\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:00.39,0:01:00.44,moya,,0,0,0,,{\pos(959.985,78.12)\fscx1065.27\fscy1065.27}Moyashimon
+Dialogue: 1,0:01:00.44,0:01:00.48,moya,,0,0,0,,{\pos(960,77.505)\fscx1066.67\fscy1066.67\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:00.44,0:01:00.48,moya,,0,0,0,,{\pos(960,77.505)\fscx1066.67\fscy1066.67}Moyashimon
+Dialogue: 1,0:01:00.48,0:01:00.52,moya,,0,0,0,,{\pos(960.015,76.875)\fscx1068.13\fscy1068.13\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:00.48,0:01:00.52,moya,,0,0,0,,{\pos(960.015,76.875)\fscx1068.13\fscy1068.13}Moyashimon
+Dialogue: 1,0:01:00.52,0:01:00.56,moya,,0,0,0,,{\pos(960,76.245)\fscx1069.58\fscy1069.58\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:00.52,0:01:00.56,moya,,0,0,0,,{\pos(960,76.245)\fscx1069.58\fscy1069.58}Moyashimon
+Dialogue: 1,0:01:00.56,0:01:00.60,moya,,0,0,0,,{\pos(960.015,75.63)\fscx1071.01\fscy1071.01\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:00.56,0:01:00.60,moya,,0,0,0,,{\pos(960.015,75.63)\fscx1071.01\fscy1071.01}Moyashimon
+Dialogue: 1,0:01:00.60,0:01:00.64,moya,,0,0,0,,{\pos(960,75.045)\fscx1072.36\fscy1072.36\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:00.60,0:01:00.64,moya,,0,0,0,,{\pos(960,75.045)\fscx1072.36\fscy1072.36}Moyashimon
+Dialogue: 1,0:01:00.64,0:01:00.69,moya,,0,0,0,,{\pos(960,74.445)\fscx1073.77\fscy1073.77\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:00.64,0:01:00.69,moya,,0,0,0,,{\pos(960,74.445)\fscx1073.77\fscy1073.77}Moyashimon
+Dialogue: 1,0:01:00.69,0:01:00.73,moya,,0,0,0,,{\pos(960.015,73.77)\fscx1075.28\fscy1075.28\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:00.69,0:01:00.73,moya,,0,0,0,,{\pos(960.015,73.77)\fscx1075.28\fscy1075.28}Moyashimon
+Dialogue: 1,0:01:00.73,0:01:00.77,moya,,0,0,0,,{\pos(960,73.17)\fscx1076.68\fscy1076.68\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:00.73,0:01:00.77,moya,,0,0,0,,{\pos(960,73.17)\fscx1076.68\fscy1076.68}Moyashimon
+Dialogue: 1,0:01:00.77,0:01:00.81,moya,,0,0,0,,{\pos(960,72.615)\fscx1078.01\fscy1078.01\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:00.77,0:01:00.81,moya,,0,0,0,,{\pos(960,72.615)\fscx1078.01\fscy1078.01}Moyashimon
+Dialogue: 1,0:01:00.81,0:01:00.85,moya,,0,0,0,,{\pos(960.015,71.97)\fscx1079.48\fscy1079.48\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:00.81,0:01:00.85,moya,,0,0,0,,{\pos(960.015,71.97)\fscx1079.48\fscy1079.48}Moyashimon
+Dialogue: 1,0:01:00.85,0:01:00.89,moya,,0,0,0,,{\pos(960.045,71.31)\fscx1081.01\fscy1081.01\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:00.85,0:01:00.89,moya,,0,0,0,,{\pos(960.045,71.31)\fscx1081.01\fscy1081.01}Moyashimon
+Dialogue: 1,0:01:00.89,0:01:00.94,moya,,0,0,0,,{\pos(960.06,70.695)\fscx1082.4\fscy1082.4\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:00.89,0:01:00.94,moya,,0,0,0,,{\pos(960.06,70.695)\fscx1082.4\fscy1082.4}Moyashimon
+Dialogue: 1,0:01:00.94,0:01:00.98,moya,,0,0,0,,{\pos(960.06,70.08)\fscx1083.78\fscy1083.78\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:00.94,0:01:00.98,moya,,0,0,0,,{\pos(960.06,70.08)\fscx1083.78\fscy1083.78}Moyashimon
+Dialogue: 1,0:01:00.98,0:01:01.02,moya,,0,0,0,,{\pos(960.075,69.435)\fscx1085.24\fscy1085.24\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:00.98,0:01:01.02,moya,,0,0,0,,{\pos(960.075,69.435)\fscx1085.24\fscy1085.24}Moyashimon
+Dialogue: 1,0:01:01.02,0:01:01.06,moya,,0,0,0,,{\pos(960.06,68.79)\fscx1086.74\fscy1086.74\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:01.02,0:01:01.06,moya,,0,0,0,,{\pos(960.06,68.79)\fscx1086.74\fscy1086.74}Moyashimon
+Dialogue: 1,0:01:01.06,0:01:01.10,moya,,0,0,0,,{\pos(960.045,68.205)\fscx1088.08\fscy1088.08\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:01.06,0:01:01.10,moya,,0,0,0,,{\pos(960.045,68.205)\fscx1088.08\fscy1088.08}Moyashimon
+Dialogue: 1,0:01:01.10,0:01:01.14,moya,,0,0,0,,{\pos(960.06,67.59)\fscx1089.46\fscy1089.46\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:01.10,0:01:01.14,moya,,0,0,0,,{\pos(960.06,67.59)\fscx1089.46\fscy1089.46}Moyashimon
+Dialogue: 1,0:01:01.14,0:01:01.19,moya,,0,0,0,,{\pos(960.06,66.96)\fscx1090.9\fscy1090.9\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:01.14,0:01:01.19,moya,,0,0,0,,{\pos(960.06,66.96)\fscx1090.9\fscy1090.9}Moyashimon
+Dialogue: 1,0:01:01.19,0:01:01.23,moya,,0,0,0,,{\pos(960.075,66.285)\fscx1092.42\fscy1092.42\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:01.19,0:01:01.23,moya,,0,0,0,,{\pos(960.075,66.285)\fscx1092.42\fscy1092.42}Moyashimon
+Dialogue: 1,0:01:01.23,0:01:01.27,moya,,0,0,0,,{\pos(960.06,65.715)\fscx1093.77\fscy1093.77\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:01.23,0:01:01.27,moya,,0,0,0,,{\pos(960.06,65.715)\fscx1093.77\fscy1093.77}Moyashimon
+Dialogue: 1,0:01:01.27,0:01:01.31,moya,,0,0,0,,{\pos(960.075,65.085)\fscx1095.18\fscy1095.18\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:01.27,0:01:01.31,moya,,0,0,0,,{\pos(960.075,65.085)\fscx1095.18\fscy1095.18}Moyashimon
+Dialogue: 1,0:01:01.31,0:01:01.35,moya,,0,0,0,,{\pos(960.09,64.425)\fscx1096.66\fscy1096.66\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:01.31,0:01:01.35,moya,,0,0,0,,{\pos(960.09,64.425)\fscx1096.66\fscy1096.66}Moyashimon
+Dialogue: 1,0:01:01.35,0:01:01.39,moya,,0,0,0,,{\pos(960.075,63.795)\fscx1098.12\fscy1098.12\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:01.35,0:01:01.39,moya,,0,0,0,,{\pos(960.075,63.795)\fscx1098.12\fscy1098.12}Moyashimon
+Dialogue: 1,0:01:01.39,0:01:01.44,moya,,0,0,0,,{\pos(960.075,63.165)\fscx1099.52\fscy1099.52\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:01.39,0:01:01.44,moya,,0,0,0,,{\pos(960.075,63.165)\fscx1099.52\fscy1099.52}Moyashimon
+Dialogue: 1,0:01:01.44,0:01:01.48,moya,,0,0,0,,{\pos(960.06,62.58)\fscx1100.87\fscy1100.87\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:01.44,0:01:01.48,moya,,0,0,0,,{\pos(960.06,62.58)\fscx1100.87\fscy1100.87}Moyashimon
+Dialogue: 1,0:01:01.48,0:01:01.52,moya,,0,0,0,,{\pos(960.075,61.935)\fscx1102.32\fscy1102.32\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:01.48,0:01:01.52,moya,,0,0,0,,{\pos(960.075,61.935)\fscx1102.32\fscy1102.32}Moyashimon
+Dialogue: 1,0:01:01.52,0:01:01.56,moya,,0,0,0,,{\pos(960.06,61.305)\fscx1103.77\fscy1103.77\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:01.52,0:01:01.56,moya,,0,0,0,,{\pos(960.06,61.305)\fscx1103.77\fscy1103.77}Moyashimon
+Dialogue: 1,0:01:01.56,0:01:01.60,moya,,0,0,0,,{\pos(960.06,60.735)\fscx1105.12\fscy1105.12\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:01.56,0:01:01.60,moya,,0,0,0,,{\pos(960.06,60.735)\fscx1105.12\fscy1105.12}Moyashimon
+Dialogue: 1,0:01:01.60,0:01:01.64,moya,,0,0,0,,{\pos(960.075,60.12)\fscx1106.52\fscy1106.52\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:01.60,0:01:01.64,moya,,0,0,0,,{\pos(960.075,60.12)\fscx1106.52\fscy1106.52}Moyashimon
+Dialogue: 1,0:01:01.64,0:01:01.69,moya,,0,0,0,,{\pos(960.075,59.49)\fscx1107.97\fscy1107.97\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:01.64,0:01:01.69,moya,,0,0,0,,{\pos(960.075,59.49)\fscx1107.97\fscy1107.97}Moyashimon
+Dialogue: 1,0:01:01.69,0:01:01.73,moya,,0,0,0,,{\pos(960.09,58.95)\fscx1109.22\fscy1109.22\bord0\blur1.5}Moyashimon
+Dialogue: 0,0:01:01.69,0:01:01.73,moya,,0,0,0,,{\pos(960.09,58.95)\fscx1109.22\fscy1109.22}Moyashimon
+Dialogue: 1,0:11:43.83,0:11:47.71,moya,,0,0,0,,{\fs10.5\bord0\blur1.5\pos(1539,615)\c&H00AFFF&}Moyashimon
+Dialogue: 0,0:11:43.83,0:11:47.71,moya,,0,0,0,,{\fs10.5\bord6\pos(1539,615)\blur0.75\c&H00AFFF&}Moyashimon
+Dialogue: 1,0:21:24.74,0:21:27.24,moya,,0,0,0,,{\fs7.5\pos(960,73.5)\c&HFDF9E0&\bord0\blur1.8\3c&H096EB4&}Moyashimon
+Dialogue: 0,0:21:24.74,0:21:27.24,moya,,0,0,0,,{\fs7.5\pos(960,73.5)\c&HFDF9E0&\bord4.5\blur0.75\3c&H096EB4&}Moyashimon
+Dialogue: 0,0:09:52.55,0:09:59.60,signs,,0,0,0,,{\fax0.25\blur1.2\fs34.5\fnCentury Gothic\b1\c&H040503&\frz344.7\move(2287.5,762,1201.5,762,20,7027)}High Concentrations of Agricultural Chemicals Being Tested
+Dialogue: 0,0:09:54.26,0:09:59.60,signs,,0,0,0,,{\fscx98.361\xbord0\xshad0\fscy97.311\ybord0\yshad0\fax0.15\blur1.2\fs57\fnCentury Gothic\b1\frz346.9\frx-12.222\fry-9.437\c&H0A0A05&\move(1995.405,685.5,1170.405,685.5,20,5317)}Caution
+Dialogue: 0,0:11:47.71,0:11:52.67,signs,,0,0,0,,{\blur1.5\fs97.5\fnComplete in Him\c&H5E5D57&\move(1095,205.5,754.5,205.5,27,4949)}Notice and Caution for Agricultural Chemical Tests
+Dialogue: 0,0:11:47.71,0:11:52.67,signs,,0,0,0,,{\blur1.05\fnlemon squeezy\c&H232221&\b1\move(786,858,447,858,27,4949)}Ag. Dept.                {\c&H272726&}1st Year\N\N\N{\c&H191A18&}Sawaki Tadayasu
+Dialogue: 0,0:11:47.71,0:11:52.67,signs,,0,0,0,,{\blur1.05\fnlemon squeezy\c&H232221&\b1\move(1552.5,843,1206,843,27,4949)}Ag. Dept.                {\c&H494946&}1st Year\N\N\N{\c&H20221F&}Yuuki       {\c&H555454&}Kei
+Dialogue: 0,0:11:48.25,0:11:52.67,signs,,0,0,0,,{\an7\blur1.5\fs97.5\fnComplete in Him\c&H5B5755&\move(1909.5,442.5,1606.5,442.5,29,4409)}This\NYear's\NCulprits
+Dialogue: 0,0:21:24.74,0:21:27.24,signs,,0,0,0,,{\an7\pos(0,0)\bord0\blur1.5\c&HE8D29D&\p1}m 840 582 l 841.5 643.5 925.5 642 1018.5 643.5 1059 643.5 1056 579 994.5 577.5 919.5 577.5 871.5 579
+Dialogue: 0,0:21:24.74,0:21:27.24,signs,,0,0,0,,{\an7\pos(0,0)\bord0\blur1.5\c&H74BEAA&\p1}m 724.5 396 l 720 430.5 721.5 565.5 876 561 945 558 1024.5 561 1174.5 567 1212 507 1203 448.5 1191 378 1165.5 352.5 948 372 727.5 352.5
+Dialogue: 1,0:21:56.36,0:21:56.40,signs,,0,0,0,,{\fscx200\fscy200\an5\bord0\yshad-3\xshad-3\blur4.5\t(0,194,\blur1.5)\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 0,0:21:56.36,0:21:56.40,signs,,0,0,0,,{\fscx200\fscy200\an5\yshad-3\xshad-3\bord4.5\blur1.5\fs9\fnYounger than me\c&H242629&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:56.40,0:21:56.44,signs,,0,0,0,,{\fscx225.08\fscy225.08\an5\bord0\yshad-3\xshad-3\blur4.5\t(-42,152,\blur1.5)\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 0,0:21:56.40,0:21:56.44,signs,,0,0,0,,{\fscx225.08\fscy225.08\an5\yshad-3\xshad-3\bord4.5\blur1.5\fs9\fnYounger than me\c&H242629&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:56.44,0:21:56.48,signs,,0,0,0,,{\fscx319.66\fscy319.66\an5\bord0\yshad-3\xshad-3\blur4.5\t(-83,111,\blur1.5)\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 0,0:21:56.44,0:21:56.48,signs,,0,0,0,,{\fscx319.66\fscy319.66\an5\yshad-3\xshad-3\bord4.5\blur1.5\fs9\fnYounger than me\c&H242629&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:56.48,0:21:56.52,signs,,0,0,0,,{\fscx683.44\fscy683.44\an5\bord0\yshad-3\xshad-3\blur4.5\t(-125,69,\blur1.5)\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 0,0:21:56.48,0:21:56.52,signs,,0,0,0,,{\fscx683.44\fscy683.44\an5\yshad-3\xshad-3\bord4.5\blur1.5\fs9\fnYounger than me\c&H242629&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:56.52,0:21:56.56,signs,,0,0,0,,{\fscx1078.03\fscy1078.03\an5\bord0\yshad-3\xshad-3\blur4.5\t(-167,27,\blur1.5)\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 0,0:21:56.52,0:21:56.56,signs,,0,0,0,,{\fscx1078.03\fscy1078.03\an5\yshad-3\xshad-3\bord4.5\blur1.5\fs9\fnYounger than me\c&H242629&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:56.56,0:21:56.61,signs,,0,0,0,,{\fscx1067.53\fscy1067.53\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 0,0:21:56.56,0:21:56.61,signs,,0,0,0,,{\fscx1067.53\fscy1067.53\an5\yshad-3\xshad-3\bord4.5\blur1.5\fs9\fnYounger than me\c&H242629&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:56.61,0:21:56.65,signs,,0,0,0,,{\fscx1056.97\fscy1056.97\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 0,0:21:56.61,0:21:56.65,signs,,0,0,0,,{\fscx1056.97\fscy1056.97\an5\yshad-3\xshad-3\bord4.5\blur1.5\fs9\fnYounger than me\c&H242629&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:56.65,0:21:56.69,signs,,0,0,0,,{\fscx1059.2\fscy1059.2\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 0,0:21:56.65,0:21:56.69,signs,,0,0,0,,{\fscx1059.2\fscy1059.2\an5\yshad-3\xshad-3\bord4.5\blur1.5\fs9\fnYounger than me\c&H242629&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:56.69,0:21:56.73,signs,,0,0,0,,{\fscx1061.5\fscy1061.5\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 0,0:21:56.69,0:21:56.73,signs,,0,0,0,,{\fscx1061.5\fscy1061.5\an5\yshad-3\xshad-3\bord4.5\blur1.5\fs9\fnYounger than me\c&H242629&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:56.73,0:21:56.77,signs,,0,0,0,,{\fscx1059.19\fscy1059.19\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 0,0:21:56.73,0:21:56.77,signs,,0,0,0,,{\fscx1059.19\fscy1059.19\an5\yshad-3\xshad-3\bord4.5\blur1.5\fs9\fnYounger than me\c&H242629&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:56.77,0:21:56.82,signs,,0,0,0,,{\fscx1056.96\fscy1056.96\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 0,0:21:56.77,0:21:56.82,signs,,0,0,0,,{\fscx1056.96\fscy1056.96\an5\yshad-3\xshad-3\bord4.5\blur1.5\fs9\fnYounger than me\c&H242629&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:56.82,0:21:56.86,signs,,0,0,0,,{\fscx1056.95\fscy1056.95\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 0,0:21:56.82,0:21:56.94,signs,,0,0,0,,{\fscx1056.95\fscy1056.95\an5\yshad-3\xshad-3\bord4.5\blur1.5\fs9\fnYounger than me\c&H242629&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:56.86,0:21:56.90,signs,,0,0,0,,{\fscx1056.95\fscy1056.95\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:56.90,0:21:56.94,signs,,0,0,0,,{\fscx1056.95\fscy1056.95\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:56.94,0:21:56.98,signs,,0,0,0,,{\fscx1056.97\fscy1056.97\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 0,0:21:56.94,0:21:56.98,signs,,0,0,0,,{\fscx1056.97\fscy1056.97\an5\yshad-3\xshad-3\bord4.5\blur1.5\fs9\fnYounger than me\c&H242629&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:56.98,0:21:57.02,signs,,0,0,0,,{\fscx1056.96\fscy1056.96\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 0,0:21:56.98,0:21:57.02,signs,,0,0,0,,{\fscx1056.96\fscy1056.96\an5\yshad-3\xshad-3\bord4.5\blur1.5\fs9\fnYounger than me\c&H242629&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:57.02,0:21:57.07,signs,,0,0,0,,{\fscx1056.95\fscy1056.95\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 0,0:21:57.02,0:21:57.07,signs,,0,0,0,,{\fscx1056.95\fscy1056.95\an5\yshad-3\xshad-3\bord4.5\blur1.5\fs9\fnYounger than me\c&H242629&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:57.07,0:21:57.11,signs,,0,0,0,,{\fscx1056.94\fscy1056.94\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 0,0:21:57.07,0:21:57.11,signs,,0,0,0,,{\fscx1056.94\fscy1056.94\an5\yshad-3\xshad-3\bord4.5\blur1.5\fs9\fnYounger than me\c&H242629&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:57.11,0:21:57.15,signs,,0,0,0,,{\fscx1056.93\fscy1056.93\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 0,0:21:57.11,0:21:57.15,signs,,0,0,0,,{\fscx1056.93\fscy1056.93\an5\yshad-3\xshad-3\bord4.5\blur1.5\fs9\fnYounger than me\c&H242629&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:57.15,0:21:57.19,signs,,0,0,0,,{\fscx1056.95\fscy1056.95\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 0,0:21:57.15,0:21:57.19,signs,,0,0,0,,{\fscx1056.95\fscy1056.95\an5\yshad-3\xshad-3\bord4.5\blur1.5\fs9\fnYounger than me\c&H242629&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:57.19,0:21:57.23,signs,,0,0,0,,{\fscx1056.97\fscy1056.97\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 0,0:21:57.19,0:21:57.23,signs,,0,0,0,,{\fscx1056.97\fscy1056.97\an5\yshad-3\xshad-3\bord4.5\blur1.5\fs9\fnYounger than me\c&H242629&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:57.23,0:21:57.27,signs,,0,0,0,,{\fscx1056.95\fscy1056.95\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 0,0:21:57.23,0:21:57.27,signs,,0,0,0,,{\fscx1056.95\fscy1056.95\an5\yshad-3\xshad-3\bord4.5\blur1.5\fs9\fnYounger than me\c&H242629&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:57.27,0:21:57.32,signs,,0,0,0,,{\fscx1056.99\fscy1056.99\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 0,0:21:57.27,0:21:57.32,signs,,0,0,0,,{\fscx1056.99\fscy1056.99\an5\yshad-3\xshad-3\bord4.5\blur1.5\fs9\fnYounger than me\c&H242629&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:57.32,0:21:57.36,signs,,0,0,0,,{\fscx1056.98\fscy1056.98\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 0,0:21:57.32,0:21:57.36,signs,,0,0,0,,{\fscx1056.98\fscy1056.98\an5\yshad-3\xshad-3\bord4.5\blur1.5\fs9\fnYounger than me\c&H242629&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:57.36,0:21:57.40,signs,,0,0,0,,{\fscx1056.99\fscy1056.99\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 0,0:21:57.36,0:21:57.40,signs,,0,0,0,,{\fscx1056.99\fscy1056.99\an5\yshad-3\xshad-3\bord4.5\blur1.5\fs9\fnYounger than me\c&H242629&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:57.40,0:21:57.44,signs,,0,0,0,,{\fscx1056.98\fscy1056.98\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 0,0:21:57.40,0:21:57.44,signs,,0,0,0,,{\fscx1056.98\fscy1056.98\an5\yshad-3\xshad-3\bord4.5\blur1.5\fs9\fnYounger than me\c&H242629&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:57.44,0:21:57.48,signs,,0,0,0,,{\fscx1057\fscy1057\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 0,0:21:57.44,0:21:57.52,signs,,0,0,0,,{\fscx1057\fscy1057\an5\yshad-3\xshad-3\bord4.5\blur1.5\fs9\fnYounger than me\c&H242629&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:57.48,0:21:57.52,signs,,0,0,0,,{\fscx1057\fscy1057\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:57.52,0:21:57.57,signs,,0,0,0,,{\fscx1057.01\fscy1057.01\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 0,0:21:57.52,0:21:57.57,signs,,0,0,0,,{\fscx1057.01\fscy1057.01\an5\yshad-3\xshad-3\bord4.5\blur1.5\fs9\fnYounger than me\c&H242629&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:57.57,0:21:57.61,signs,,0,0,0,,{\fscx1057.03\fscy1057.03\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 0,0:21:57.57,0:21:57.61,signs,,0,0,0,,{\fscx1057.03\fscy1057.03\an5\yshad-3\xshad-3\bord4.5\blur1.5\fs9\fnYounger than me\c&H242629&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:57.61,0:21:57.65,signs,,0,0,0,,{\fscx1056.99\fscy1056.99\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 0,0:21:57.61,0:21:57.65,signs,,0,0,0,,{\fscx1056.99\fscy1056.99\an5\yshad-3\xshad-3\bord4.5\blur1.5\fs9\fnYounger than me\c&H242629&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:57.65,0:21:57.69,signs,,0,0,0,,{\fscx1057\fscy1057\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 0,0:21:57.65,0:21:57.73,signs,,0,0,0,,{\fscx1057\fscy1057\an5\yshad-3\xshad-3\bord4.5\blur1.5\fs9\fnYounger than me\c&H242629&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:57.69,0:21:57.73,signs,,0,0,0,,{\fscx1057\fscy1057\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:57.73,0:21:57.77,signs,,0,0,0,,{\fscx1056.98\fscy1056.98\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 0,0:21:57.73,0:21:57.77,signs,,0,0,0,,{\fscx1056.98\fscy1056.98\an5\yshad-3\xshad-3\bord4.5\blur1.5\fs9\fnYounger than me\c&H242629&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:57.77,0:21:57.82,signs,,0,0,0,,{\fscx1057\fscy1057\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 0,0:21:57.77,0:21:57.82,signs,,0,0,0,,{\fscx1057\fscy1057\an5\yshad-3\xshad-3\bord4.5\blur1.5\fs9\fnYounger than me\c&H242629&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:57.82,0:21:57.86,signs,,0,0,0,,{\fscx1056.99\fscy1056.99\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 0,0:21:57.82,0:21:57.86,signs,,0,0,0,,{\fscx1056.99\fscy1056.99\an5\yshad-3\xshad-3\bord4.5\blur1.5\fs9\fnYounger than me\c&H242629&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:57.86,0:21:57.90,signs,,0,0,0,,{\fscx1057\fscy1057\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 0,0:21:57.86,0:21:57.90,signs,,0,0,0,,{\fscx1057\fscy1057\an5\yshad-3\xshad-3\bord4.5\blur1.5\fs9\fnYounger than me\c&H242629&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:57.90,0:21:57.94,signs,,0,0,0,,{\fscx1057.01\fscy1057.01\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 0,0:21:57.90,0:21:57.94,signs,,0,0,0,,{\fscx1057.01\fscy1057.01\an5\yshad-3\xshad-3\bord4.5\blur1.5\fs9\fnYounger than me\c&H242629&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:57.94,0:21:57.98,signs,,0,0,0,,{\fscx1056.98\fscy1056.98\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 0,0:21:57.94,0:21:58.02,signs,,0,0,0,,{\fscx1056.98\fscy1056.98\an5\yshad-3\xshad-3\bord4.5\blur1.5\fs9\fnYounger than me\c&H242629&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:57.98,0:21:58.02,signs,,0,0,0,,{\fscx1056.98\fscy1056.98\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:58.02,0:21:58.07,signs,,0,0,0,,{\fscx1056.99\fscy1056.99\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 0,0:21:58.02,0:21:58.07,signs,,0,0,0,,{\fscx1056.99\fscy1056.99\an5\yshad-3\xshad-3\bord4.5\blur1.5\fs9\fnYounger than me\c&H242629&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:58.07,0:21:58.11,signs,,0,0,0,,{\fscx1056.97\fscy1056.97\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 0,0:21:58.07,0:21:58.15,signs,,0,0,0,,{\fscx1056.97\fscy1056.97\an5\yshad-3\xshad-3\bord4.5\blur1.5\fs9\fnYounger than me\c&H242629&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:58.11,0:21:58.15,signs,,0,0,0,,{\fscx1056.97\fscy1056.97\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:58.15,0:21:58.19,signs,,0,0,0,,{\fscx1057.01\fscy1057.01\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 0,0:21:58.15,0:21:58.19,signs,,0,0,0,,{\fscx1057.01\fscy1057.01\an5\yshad-3\xshad-3\bord4.5\blur1.5\fs9\fnYounger than me\c&H242629&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:58.19,0:21:58.23,signs,,0,0,0,,{\fscx1057.02\fscy1057.02\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 0,0:21:58.19,0:21:58.23,signs,,0,0,0,,{\fscx1057.02\fscy1057.02\an5\yshad-3\xshad-3\bord4.5\blur1.5\fs9\fnYounger than me\c&H242629&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:58.23,0:21:58.28,signs,,0,0,0,,{\fscx1057.01\fscy1057.01\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 0,0:21:58.23,0:21:58.28,signs,,0,0,0,,{\fscx1057.01\fscy1057.01\an5\yshad-3\xshad-3\bord4.5\blur1.5\fs9\fnYounger than me\c&H242629&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:58.28,0:21:58.32,signs,,0,0,0,,{\fscx1056.99\fscy1056.99\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 0,0:21:58.28,0:21:58.40,signs,,0,0,0,,{\fscx1056.99\fscy1056.99\an5\yshad-3\xshad-3\bord4.5\blur1.5\fs9\fnYounger than me\c&H242629&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:58.32,0:21:58.36,signs,,0,0,0,,{\fscx1056.99\fscy1056.99\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:58.36,0:21:58.40,signs,,0,0,0,,{\fscx1056.99\fscy1056.99\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:58.40,0:21:58.44,signs,,0,0,0,,{\fscx1057.01\fscy1057.01\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 0,0:21:58.40,0:21:58.69,signs,,0,0,0,,{\fscx1057.01\fscy1057.01\an5\yshad-3\xshad-3\bord4.5\blur1.5\fs9\fnYounger than me\c&H242629&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:58.44,0:21:58.48,signs,,0,0,0,,{\fscx1057.01\fscy1057.01\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:58.48,0:21:58.53,signs,,0,0,0,,{\fscx1057.01\fscy1057.01\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:58.53,0:21:58.57,signs,,0,0,0,,{\fscx1057.01\fscy1057.01\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:58.57,0:21:58.61,signs,,0,0,0,,{\fscx1057.01\fscy1057.01\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:58.61,0:21:58.65,signs,,0,0,0,,{\fscx1057.01\fscy1057.01\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:21:58.65,0:21:58.69,signs,,0,0,0,,{\fscx1057.01\fscy1057.01\an5\bord0\yshad-3\xshad-3\blur1.5\fs9\fnYounger than me\c&H285173&\4c&H7F96A6&\3c&H242629&\pos(960,85.5)}Large Intestine Microbe
+Dialogue: 1,0:02:09.34,0:02:12.22,titles,,0,0,0,,{\fsp-3\blur0.75\fad(236,225)}Here, There, Microbes Everywhere!
+Dialogue: 1,0:22:24.72,0:22:29.72,titles,,0,0,0,,{\blur0.75\fsp-3\pos(396,37.5)}We'll brew your time
+Dialogue: 1,0:22:24.72,0:22:29.72,titles,,0,0,0,,{\blur0.75\fsp-3\fs90\pos(1290,789)}in Microbe Theater episode five!
+Dialogue: 1,0:22:29.72,0:22:34.56,titles,,0,0,0,,{\blur0.75\fsp-3\fs60\pos(1174.5,771)}Next Episode
+Dialogue: 0,0:22:29.72,0:22:34.56,titles,,0,0,0,,{\fsp-3\blur0.75\pos(1429.5,987)}Bizarre! Microbe Monster!
+Dialogue: 0,0:02:09.34,0:02:12.22,titles bottom layer,,0,0,0,,{\fsp-3\fad(236,225)}Here, There, Microbes Everywhere!
+Dialogue: 0,0:22:24.72,0:22:29.72,titles bottom layer,,0,0,0,,{\fsp-3\pos(396,37.5)}We'll brew your time
+Dialogue: 0,0:22:24.72,0:22:29.72,titles bottom layer,,0,0,0,,{\fsp-3\fs90\pos(1290,789)}in Microbe Theater episode five!
+Dialogue: 0,0:22:29.72,0:22:34.56,titles bottom layer,,0,0,0,,{\fsp-3\fs60\pos(1174.5,771)}Next Episode
+Dialogue: 0,0:22:29.72,0:22:34.56,titles bottom layer,,0,0,0,,{\fsp-3\pos(1429.5,987)}Bizarre! Microbe Monster!
+Comment: 0,0:00:00.00,0:00:00.00,DialogueH,chptr,0,0,0,,{Intro}
+Comment: 0,0:00:47.03,0:00:47.03,DialogueH,chptr,0,0,0,,{OP}
+Comment: 0,0:02:06.77,0:02:06.77,DialogueH,chptr,0,0,0,,{Part A}
+Comment: 0,0:11:45.81,0:11:45.81,DialogueH,chptr,0,0,0,,{Part B}
+Comment: 0,0:20:04.68,0:20:04.68,DialogueH,chptr,0,0,0,,{ED}
+Comment: 0,0:21:24.72,0:21:24.72,DialogueH,chptr,0,0,0,,{Microbe Theater}
+Comment: 0,0:22:29.70,0:22:29.70,DialogueH,chptr,0,0,0,,{Preview}
+
