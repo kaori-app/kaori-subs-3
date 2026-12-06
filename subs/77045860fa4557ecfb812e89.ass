@@ -1,0 +1,360 @@
+[Script Info]
+Title: English (US)
+Original Script: TMS  [http://www.crunchyroll.com/user/TMS]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+YCbCr Matrix: TV.709
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Main - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback_Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Disclaimer,Trebuchet MS,18,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0000,0000,0030,1
+Style: Ep_Title,Times New Roman,30,&H00081111,&H000000FF,&H002D3923,&H00474846,-1,0,0,0,100,100,0,0,1,0,0,5,0010,0010,0220,1
+Style: Next_Episode,Times New Roman,18,&H005C5641,&H000000FF,&H00DACBC0,&H00474846,-1,0,0,0,110,110,0,0,1,2,2,8,0039,0010,0075,1
+Style: Next_Ep_Title,Times New Roman,30,&H006A554B,&H000000FF,&H00DACBC0,&H00474846,-1,0,0,0,100,100,0,0,1,2,2,8,0010,0010,0220,1
+Style: OP_ED,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: Sign_Basic,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Time Setting,Arial,28,&H00FFFFFF,&H000000FF,&H00000000,&H8C000000,-1,0,0,0,100,100,0,0,1,0,2,2,0010,0010,0065,1
+Style: Next_Ep_Title_Gray,Arial,26,&H00C0BCC2,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,2,8,0010,0010,0250,1
+Style: Next_Ep_Title_Orange,Trebuchet MS,24,&H000F4696,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0010,0010,0100,1
+Style: Acquired_Text_Box,Trebuchet MS,24,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,3,1,2,0105,0000,0078,1
+Style: Acquired_Text,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H000E1110,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,0192,0192,0125,1
+Style: sign_11636_98_Weekdays,Arial,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0276,0232,0105,1
+Style: sign_11636_99_Weekends__Holida,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0238,0185,0242,1
+Style: sign_12604_113_Shuei_Animal_Hos,Arial,14,&H003D3C3E,&H000000FF,&H00E1DEDE,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0296,0154,0041,1
+Style: sign_16083_140_Follow_the_river,Trebuchet MS,20,&H00161E1D,&H000000FF,&H00507771,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0133,0133,0030,1
+Style: sign_27936_262_Ethanol,Trebuchet MS,24,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0010,0010,0020,1
+Style: sign_17709_145_Laboratory,Times New Roman,24,&H002F394A,&H000000FF,&H00A2BCCD,&H00000000,-1,0,0,0,100,100,0,2.941,1,4,0,8,0233,0273,0060,1
+Style: sign_34494_276_Next_Episode,Arial,26,&H006D6E6B,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,2,8,0043,0411,0025,1
+Style: sign_34494_277_Weapons_of_Scien,Arial,30,&H00A2A2A7,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,2,8,0156,0156,0240,1
+Style: sign_8621_71_Hot_Springs,Trebuchet MS,24,&H00827023,&H000000FF,&H00E3EBDF,&H00000000,-1,0,0,0,100,100,0,350,1,4,0,2,0458,0094,0240,1
+Style: sign_27652_204__h_h_hShiny_Monk,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H50000000,&H00FFFFFF,0,0,0,0,100,100,0,0,1,4,0,4,0439,0000,0140,1
+Style: sign_14793_93_Magic_Psychology,Trebuchet MS,18,&H00393169,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0341,0143,0079,1
+Style: sign_34493_228_Two_Nations_of_t,Arial,26,&H00C0BCC2,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,2,8,0100,0100,0250,1
+Style: sign_4811_65_Electricity,Arial,24,&H000E101F,&H000000FF,&H00E8EBE9,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0458,0053,0178,1
+Style: sign_5001_76_Coal,Arial,20,&H00000000,&H000000FF,&H0076D3EA,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0010,0010,0060,1
+Style: sign_34006_280_Copper,Arial,10,&H00000000,&H000000FF,&H0074E6F3,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0570,0030,0160,1
+Style: sign_34006_284_Beehive,Arial,12,&H000E101F,&H000000FF,&H00FEFFFE,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0374,0214,0090,1
+Style: sign_34006_297_Circuit_Board,Arial,14,&H00000000,&H000000FF,&H00FEFFFE,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0360,0180,0310,1
+Style: sign_14820_139_Air,Trebuchet MS,20,&H00111515,&H000000FF,&H00CCF6F0,&H00000000,0,0,0,0,100,100,0,48.7,1,2,0,2,0406,0206,0268,1
+Style: sign_5284_74_Tungsten,Trebuchet MS,16,&H00444746,&H000000FF,&H00EAEEE6,&H00000000,0,0,0,0,100,100,0,0,1,4,0,8,0074,0494,0100,1
+Style: sign_5284_76_Iron,Trebuchet MS,12,&H00444746,&H000000FF,&H00ECEBED,&H00000000,0,0,0,0,100,100,0,10.5,1,4,0,8,0383,0233,0129,1
+Style: sign_12505_123_Special_Techniqu,Times New Roman,24,&H00081422,&H000000FF,&H00000000,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,0,3,8,0010,0010,0018,1
+Style: sign_15305_158_Rainbow_Bridge,Arial,26,&H005CEEF7,&H000000FF,&H00072677,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0209,0209,0018,1
+Style: sign_8958_92_Foxtail_millet,Arial,10,&H00000000,&H000000FF,&H0071D8EA,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0443,0127,0088,1
+Style: sign_8958_97_Ramen,Arial,12,&H00000000,&H000000FF,&H00ECEAEA,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0248,0346,0043,1
+Style: sign_12329_149_Solid,Trebuchet MS,24,&H002D4343,&H000000FF,&H00F3F0F3,&H00495260,-1,0,0,0,100,100,0,0,3,2,1,8,0437,0144,0060,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:03.84,0:00:07.37,Main,Stanley,0000,0000,0000,,All right. We're good to fly.
+Dialogue: 0,0:00:13.18,0:00:15.60,Main,Ukyo,0000,0000,0000,,This is Stanley's final chase.
+Dialogue: 0,0:00:16.52,0:00:18.51,Main,Ukyo,0000,0000,0000,,There's not much time until \Nthe fighter plane arrives.
+Dialogue: 0,0:00:20.93,0:00:24.57,Main,Taiju,0000,0000,0000,,We just need to get to the other \Nside of the mountains, correct?
+Dialogue: 0,0:00:24.94,0:00:26.27,Main,Senku,0000,0000,0000,,Yeah.
+Dialogue: 0,0:00:26.27,0:00:27.81,Main,Senku,0000,0000,0000,,This is what the Amazon's famous for.
+Dialogue: 0,0:00:28.52,0:00:32.28,Main,Senku,0000,0000,0000,,The insane tree cover will \Nserve as a perfect barrier
+Dialogue: 0,0:00:32.28,0:00:35.78,Main,Senku,0000,0000,0000,,against the fighter plane's attacks.
+Dialogue: 0,0:00:36.67,0:00:41.69,Main,Gen,0000,0000,0000,,Let's hope there really is a \Ndense jungle past the mountains.
+Dialogue: 0,0:00:41.69,0:00:43.47,Main,Chelsea,0000,0000,0000,,There totally will be!
+Dialogue: 0,0:00:43.47,0:00:47.96,Main,Senku,0000,0000,0000,,And so, we're getting right to crafting.
+Dialogue: 0,0:00:48.41,0:00:50.79,Main,Senku,0000,0000,0000,,The three-dimensional vehicle of science:
+Dialogue: 0,0:00:51.35,0:00:53.24,Main,Senku,0000,0000,0000,,the ropeway!
+Dialogue: 0,0:02:25.12,0:02:30.02,Ep_Title,Text,0000,0000,0000,,{\fad(400,0)\pos(320,270)}Sickening Yet Beautiful
+Dialogue: 0,0:02:31.24,0:02:33.46,Main,Gen,0000,0000,0000,,Man...
+Dialogue: 0,0:02:33.46,0:02:35.07,Main,Gen,0000,0000,0000,,That's seriously steep.
+Dialogue: 0,0:02:35.50,0:02:39.24,Main,Gen,0000,0000,0000,,We definitely aren't crossing it \Nwithout a ropeway or something.
+Dialogue: 0,0:02:40.40,0:02:43.26,Main,Kohaku,0000,0000,0000,,This is where I come in.
+Dialogue: 0,0:02:51.64,0:02:53.38,Main,Gen,0000,0000,0000,,Are you serious?!
+Dialogue: 0,0:02:54.43,0:02:56.46,Main,Kohaku,0000,0000,0000,,I'll have you remember
+Dialogue: 0,0:02:56.79,0:03:02.84,Main,Kohaku,0000,0000,0000,,that I've been training for years by going \Nto the hot springs for Ruri-nee every day.
+Dialogue: 0,0:03:03.20,0:03:06.18,Main,Kohaku,0000,0000,0000,,None of this would be a problem \Nif I were the only one crossing...
+Dialogue: 0,0:03:07.04,0:03:09.87,Main,Kohaku,0000,0000,0000,,but even I can't carry everyone \Nacross along with the bikes.
+Dialogue: 0,0:03:09.87,0:03:12.01,Main,Kohaku,0000,0000,0000,,What do we do now?
+Dialogue: 0,0:03:23.71,0:03:26.08,Main,Luna,0000,0000,0000,,A ropeway? With this thin rope?!
+Dialogue: 0,0:03:26.08,0:03:28.46,Main,Ukyo,0000,0000,0000,,Nah, it's just a guide.
+Dialogue: 0,0:03:28.46,0:03:30.45,Main,Ukyo,0000,0000,0000,,We'll use it to pull the cable across.
+Dialogue: 0,0:03:31.82,0:03:35.15,Main,Gen,0000,0000,0000,,Crap! Kohaku-chan didn't bring a phone!
+Dialogue: 0,0:03:35.15,0:03:37.11,Main,Gen,0000,0000,0000,,How are we going to give her instructions?
+Dialogue: 0,0:03:37.11,0:03:40.43,Main,Senku,0000,0000,0000,,We just said the enemy planes are coming!
+Dialogue: 0,0:03:40.43,0:03:43.93,Main,Senku,0000,0000,0000,,We'd be broadcasting our \Nlocation if we used a radio.
+Dialogue: 0,0:03:44.87,0:03:46.34,Main,Senku,0000,0000,0000,,We have a rope.
+Dialogue: 0,0:03:46.34,0:03:48.02,Main,Senku,0000,0000,0000,,A landline will do the job.
+Dialogue: 0,0:03:48.02,0:03:49.43,Main,All,0000,0000,0000,,A landline?!
+Dialogue: 0,0:03:51.24,0:03:53.88,Main,Senku,0000,0000,0000,,You hearing me, lioness?
+Dialogue: 0,0:03:53.88,0:03:54.92,Main,Kohaku,0000,0000,0000,,Which I am not!
+Dialogue: 0,0:03:55.09,0:03:56.54,Main,Gen,0000,0000,0000,,A string phone?!
+Dialogue: 0,0:03:56.54,0:03:59.01,Main,Taiju,0000,0000,0000,,Ooh, I remember those!
+Dialogue: 0,0:03:59.01,0:04:02.19,Main,Ukyo,0000,0000,0000,,It's nice to have low-tech options \Nin these situations, huh?
+Dialogue: 0,0:04:17.76,0:04:20.76,Acquired_Text_Box,Text,0000,0000,0000,,{\fad(250,0)\fs20\an5\p1\1a&H90&\4a&H90&\bord3\shad2\pos(502,148)}m 0 0 l 182 0 l 182 70 l 0 70
+Dialogue: 1,0:04:17.76,0:04:20.76,Acquired_Text,Text,0000,0000,0000,,{\fad(250,0)\fs26\an4\q2\fsp4\fscy120\pos(416,148)}Ropeway\Nacquired!!
+Dialogue: 0,0:04:21.35,0:04:24.16,Main,Ryusui,0000,0000,0000,,Set a cable and push it along with a pulley.
+Dialogue: 0,0:04:25.23,0:04:27.09,Main,Ryusui,0000,0000,0000,,Simple enough.
+Dialogue: 0,0:04:27.51,0:04:30.97,Main,Ryusui,0000,0000,0000,,Just like how cable logging is done\Nin the timber industry.
+Dialogue: 0,0:04:31.28,0:04:34.31,Main,Senku,0000,0000,0000,,Yeah. The potential problem is the weight.
+Dialogue: 0,0:04:34.31,0:04:38.55,Main,Taiju,0000,0000,0000,,The Power Team—Kohaku,\NTsukasa, and I—will go first!
+Dialogue: 0,0:04:38.55,0:04:41.92,Main,Taiju,0000,0000,0000,,We can pull 100 kilos easy!
+Dialogue: 0,0:04:41.92,0:04:43.89,Main,Senku,0000,0000,0000,,Why would we do it manually?
+Dialogue: 0,0:04:43.89,0:04:45.74,Main,Senku,0000,0000,0000,,We've got engines and tires.
+Dialogue: 0,0:04:45.74,0:04:47.61,Main,Senku,0000,0000,0000,,We're pulling it by machine.
+Dialogue: 0,0:04:47.99,0:04:50.87,Main,Senku,0000,0000,0000,,It's the cable that won't survive.
+Dialogue: 0,0:04:51.26,0:04:53.59,Main,Xeno,0000,0000,0000,,A wire of carbon and iron.
+Dialogue: 0,0:04:53.59,0:04:55.08,Main,Xeno,0000,0000,0000,,Light and strong.
+Dialogue: 0,0:04:55.08,0:04:56.83,Main,Xeno,0000,0000,0000,,Elegant indeed, but...
+Dialogue: 0,0:04:57.56,0:05:01.36,Italics,Senku,0000,0000,0000,,The maximum load of the \NKingdom of Science's ropeway is...
+Dialogue: 0,0:05:02.09,0:05:05.42,Main,Senku,0000,0000,0000,,Somewhere in the ballpark \Nof 160 kilograms.
+Dialogue: 0,0:05:05.66,0:05:08.48,Main,Chrome,0000,0000,0000,,We can just take our equipment \Napart to carry it.
+Dialogue: 0,0:05:08.48,0:05:10.83,Main,Ukyo,0000,0000,0000,,But we aren't carrying more \Nthan two people at a time.
+Dialogue: 0,0:05:10.83,0:05:13.88,Main,Ukyo,0000,0000,0000,,We'll be all right if we pair up by weight.
+Dialogue: 0,0:05:14.06,0:05:17.64,Sign_Basic,Text,0000,0000,0000,,{\fad(125,0)\fs10\an7\c&H263A42&\3c&HCEE0ED&\shad0\pos(20,20)}Boiler 130kg\N Tsukasa 99kg\N Taiju 95kg\N Hyoga 81kg\N Ryusui 78kg\N Carlos 72kg\N Xeno 69kg\N Ukyo 63kg\N Chrome 63kg
+Dialogue: 0,0:05:14.06,0:05:17.64,Sign_Basic,Text,0000,0000,0000,,{\fad(125,0)\fs10\an7\c&H263A42&\3c&HCEE0ED&\shad0\pos(80,20)}Senku 61kg\N Gen 61kg\N Max 59kg\N Kaseki 59kg\N Luna 55kg\N Kohaku 52kg\N Francois 50kg\N Chelsea 40kg\N Suika 21kg
+Dialogue: 0,0:05:15.43,0:05:17.64,Main,Taiju,0000,0000,0000,,Good thing we measured everyone, huh?
+Dialogue: 0,0:05:17.87,0:05:19.34,Italics,Kohaku,0000,0000,0000,,Actually...
+Dialogue: 0,0:05:19.34,0:05:21.95,Italics,Kohaku,0000,0000,0000,,It might be dangerous if \Nwe pair up by just weight.
+Dialogue: 0,0:05:23.67,0:05:25.28,Main,Kohaku,0000,0000,0000,,The problem is Xeno.
+Dialogue: 0,0:05:25.65,0:05:31.41,Main,Kohaku,0000,0000,0000,,For example, what if we choose carelessly, \Nand Xeno and Suika are left at the end?
+Dialogue: 0,0:05:37.55,0:05:41.25,Main,Ukyo,0000,0000,0000,,This is kind of becoming like \Na river crossing puzzle.
+Dialogue: 0,0:05:41.25,0:05:43.34,Main,Taiju,0000,0000,0000,,A river crossing puzzle?
+Dialogue: 0,0:05:43.97,0:05:48.52,Main,Ukyo,0000,0000,0000,,You're a traveler trying to \Ncarry some items across a river.
+Dialogue: 0,0:05:48.88,0:05:52.99,Main,Ukyo,0000,0000,0000,,You have three items: a fox, \Na chicken, and some corn.
+Dialogue: 0,0:05:53.64,0:05:56.56,Main,Ukyo,0000,0000,0000,,But you can only carry one \Nthing across at a time.
+Dialogue: 0,0:05:57.15,0:06:01.45,Main,Ukyo,0000,0000,0000,,If you try to carry the corn across, \Nleaving the chicken and fox behind...
+Dialogue: 0,0:06:01.88,0:06:04.36,Main,Gen,0000,0000,0000,,The fox will eat the chicken!
+Dialogue: 0,0:06:04.74,0:06:08.74,Main,Ukyo,0000,0000,0000,,If you try to carry the fox across and \Nleave the corn and chicken behind...
+Dialogue: 0,0:06:09.24,0:06:12.07,Main,Chelsea,0000,0000,0000,,The chicken eats the corn!
+Dialogue: 0,0:06:12.35,0:06:16.40,Main,Ukyo,0000,0000,0000,,So, how would you bring all your stuff across?
+Dialogue: 0,0:06:16.40,0:06:18.14,Main,Mecha Senku,0000,0000,0000,,It's a famous puzzle.
+Dialogue: 0,0:06:18.14,0:06:21.10,Main,Mecha Senku,0000,0000,0000,,Give it a try when you get a \Nchance, if you haven't before.
+Dialogue: 0,0:06:22.04,0:06:25.48,Main,Kohaku,0000,0000,0000,,The greatest concern is \NHyoga's and Xeno's partners.
+Dialogue: 0,0:06:26.39,0:06:27.63,Main,Kohaku,0000,0000,0000,,Let's not forget,
+Dialogue: 0,0:06:28.30,0:06:31.68,Main,Kohaku,0000,0000,0000,,Hyoga once killed Tsukasa for his ideals.
+Dialogue: 0,0:06:32.24,0:06:35.07,Main,Kohaku,0000,0000,0000,,I don't know what's going \Nthrough their minds right now.
+Dialogue: 0,0:06:35.91,0:06:37.83,Main,Kohaku,0000,0000,0000,,If they were to be left together...
+Dialogue: 0,0:06:39.09,0:06:40.60,Main,Kohaku,0000,0000,0000,,It may not be likely, but...
+Dialogue: 0,0:06:40.85,0:06:44.65,Main,Hyoga,0000,0000,0000,,You and I are fundamentally \Nthe same, Xeno-kun.
+Dialogue: 0,0:06:44.96,0:06:48.69,Main,Hyoga,0000,0000,0000,,Why don't we make a kingdom of the chosen?
+Dialogue: 0,0:06:48.69,0:06:53.08,Main,Hyoga,0000,0000,0000,,Now would be our chance to ru—\Nto rendezvous with Stanley and the others.
+Dialogue: 0,0:06:53.08,0:06:56.37,Main,Xeno,0000,0000,0000,,That's quite the elegant proposition.
+Dialogue: 0,0:06:57.16,0:06:58.44,Main,Chelsea,0000,0000,0000,,Wait, my brain...
+Dialogue: 0,0:06:58.44,0:07:00.41,Main,Chelsea,0000,0000,0000,,Hyoga killed Tsukasa?!
+Dialogue: 0,0:07:00.73,0:07:02.94,Main,Chelsea,0000,0000,0000,,Holy crap! But you're all so close!
+Dialogue: 0,0:07:02.94,0:07:04.81,Main,Chelsea,0000,0000,0000,,Y'all have a freaky relationship!
+Dialogue: 0,0:07:04.81,0:07:05.95,Main,Gen,0000,0000,0000,,I get it.
+Dialogue: 0,0:07:05.95,0:07:08.81,Main,Gen,0000,0000,0000,,It must be weird from your \Nperspective, Chelsea-chan.
+Dialogue: 0,0:07:08.81,0:07:12.80,Main,Gen,0000,0000,0000,,Let me give you a rundown \Nof everyone's relationships.
+Dialogue: 0,0:07:12.80,0:07:23.36,Sign_Basic,Text,0000,0000,0000,,{\fad(225,0)\fnArial\b1\fs18\c&H000000&\3c&HE3E2DC&\shad2\pos(189.334,112.667)}Craft Team
+Dialogue: 0,0:07:12.80,0:07:23.36,Sign_Basic,Text,0000,0000,0000,,{\fad(225,0)\fnArial\b1\fs18\c&H000000&\3c&HE3E2DC&\shad2\pos(508.667,108.667)}Battle Team
+Dialogue: 0,0:07:12.80,0:07:23.36,Sign_Basic,Text,0000,0000,0000,,{\fad(225,0)\c&H741945&\3c&HC7FFFC&\shad0\fs16\pos(190.667,276.666)}Aiee!
+Dialogue: 0,0:07:12.80,0:07:23.36,Sign_Basic,Text,0000,0000,0000,,{\fad(225,0)\pos(436.667,327.333)\c&H131413&\3c&HEAEFE8&\fs12\shad0\b1}Childhood friends
+Dialogue: 0,0:07:13.56,0:07:16.21,Main - Top,Gen,0000,0000,0000,,Hyoga-chan killed Tsukasa-chan.
+Dialogue: 0,0:07:15.32,0:07:23.36,Sign_Basic,Text,0000,0000,0000,,{\c&H131413&\3c&HEAEFE8&\fs12\shad0\pos(480.667,132)\b1}Killed
+Dialogue: 0,0:07:16.21,0:07:18.79,Main - Top,Gen,0000,0000,0000,,Tsukasa-chan killed Senku-chan.
+Dialogue: 0,0:07:18.08,0:07:23.36,Sign_Basic,Text,0000,0000,0000,,{\c&H131413&\3c&HEAEFE8&\fs12\shad0\b1\pos(438.667,209.334)}Killed
+Dialogue: 0,0:07:18.79,0:07:21.27,Main - Top,Gen,0000,0000,0000,,Senku-chan killed Tsukasa-chan.
+Dialogue: 0,0:07:20.58,0:07:23.36,Sign_Basic,Text,0000,0000,0000,,{\c&H131413&\3c&HEAEFE8&\fs12\shad0\b1\pos(450,264.667)}Killed
+Dialogue: 0,0:07:21.27,0:07:23.71,Main - Top,Gen,0000,0000,0000,,Xeno-chan killed Senku-chan.
+Dialogue: 0,0:07:23.08,0:07:23.36,Sign_Basic,Text,0000,0000,0000,,{\c&H131413&\3c&HEAEFE8&\fs18\shad0\b1\pos(293.333,154.666)}Killed
+Dialogue: 0,0:07:23.36,0:07:29.32,Sign_Basic,Text,0000,0000,0000,,{\fad(425,0)\fnArial\b1\fs14\c&H000000&\3c&HE3E2DC&\shad2\pos(112.667,34.667)}Nanami\NConglomerate
+Dialogue: 0,0:07:23.71,0:07:25.61,Main,Chelsea,0000,0000,0000,,That's a lot of killing!
+Dialogue: 0,0:07:25.61,0:07:28.56,Main,Ukyo,0000,0000,0000,,Well, now that you mention it...
+Dialogue: 0,0:07:29.32,0:07:32.27,Main,Chrome,0000,0000,0000,,The real problem is Xeno, no?
+Dialogue: 0,0:07:32.27,0:07:38.76,Main,Chrome,0000,0000,0000,,If someone's got to carry him across, \Nit has to be someone from the battle team.
+Dialogue: 0,0:07:39.97,0:07:41.75,Main,Ukyo,0000,0000,0000,,That's a bit risky.
+Dialogue: 0,0:07:41.75,0:07:44.50,Main,Ukyo,0000,0000,0000,,They both exceed the 160 kilo limit.
+Dialogue: 0,0:07:44.98,0:07:47.20,Main,Kohaku,0000,0000,0000,,Shall I go back down?
+Dialogue: 0,0:07:47.20,0:07:50.46,Italics,Ukyo,0000,0000,0000,,This really is turning into \Na river crossing puzzle.
+Dialogue: 0,0:07:51.45,0:07:53.55,Main,Taiju,0000,0000,0000,,Xeno and Hyoga could cross together!
+Dialogue: 0,0:07:53.55,0:07:57.26,Main,Chrome,0000,0000,0000,,We were {\i1}just{\i0} talking about \Nhow that's the worst pair!
+Dialogue: 0,0:07:58.35,0:08:00.03,Main,Senku,0000,0000,0000,,They'll be fine.
+Dialogue: 0,0:08:00.03,0:08:03.52,Main,Senku,0000,0000,0000,,We don't have time to be fussy. \NWe've gotta move quick.
+Dialogue: 0,0:08:11.56,0:08:13.40,Main,Chrome,0000,0000,0000,,Holy crap!
+Dialogue: 0,0:08:23.03,0:08:25.04,Main,Gen,0000,0000,0000,,Oh, man!
+Dialogue: 0,0:08:45.53,0:08:47.67,Main,Kohaku,0000,0000,0000,,Okay. We're almost—
+Dialogue: 0,0:08:52.70,0:08:53.86,Main,Kohaku,0000,0000,0000,,Suika!
+Dialogue: 0,0:09:08.63,0:09:10.26,Main,Gen,0000,0000,0000,,That was close!
+Dialogue: 0,0:09:10.26,0:09:14.43,Main,Chrome,0000,0000,0000,,Thank goodness for Kohaku's \Nusual reckless action.
+Dialogue: 0,0:09:16.35,0:09:17.50,Italics,Chrome,0000,0000,0000,,Shit...
+Dialogue: 0,0:09:17.50,0:09:21.81,Italics,Chrome,0000,0000,0000,,There's not a single person on this \Nside who can fight right now.
+Dialogue: 0,0:09:21.81,0:09:22.99,Italics,Kohaku,0000,0000,0000,,That's right.
+Dialogue: 0,0:09:22.99,0:09:25.85,Italics,Kohaku,0000,0000,0000,,Hyoga wouldn't be risking \Nanything to betray us right now.
+Dialogue: 0,0:09:26.22,0:09:30.31,Italics,Kohaku,0000,0000,0000,,I'm defenseless right now after saving Suika.
+Dialogue: 0,0:09:30.31,0:09:32.19,Italics,Kohaku,0000,0000,0000,,He could push us to the bottom of the valley.
+Dialogue: 0,0:09:54.11,0:09:55.77,Main,Chelsea,0000,0000,0000,,You're a good kid, Hyoga!
+Dialogue: 0,0:09:55.77,0:09:58.01,Main,Chelsea,0000,0000,0000,,Look at you! I like Hyoga!
+Dialogue: 0,0:09:58.45,0:10:02.27,Main,Chelsea,0000,0000,0000,,You're all buddies even when your \Nrelationship diagram's a mess!
+Dialogue: 0,0:10:02.27,0:10:03.72,Main,Chelsea,0000,0000,0000,,Hilar!
+Dialogue: 0,0:10:04.48,0:10:05.52,Main,Taiju,0000,0000,0000,,Yeah.
+Dialogue: 0,0:10:05.99,0:10:07.66,Main,Taiju,0000,0000,0000,,We've gone through a lot.
+Dialogue: 0,0:10:20.89,0:10:23.56,Main,Taiju,0000,0000,0000,,The dawn of the petrification \Nis right in front of us.
+Dialogue: 0,0:10:24.00,0:10:27.41,Main,Taiju,0000,0000,0000,,The Kingdom of Science is—
+Dialogue: 0,0:10:28.91,0:10:32.62,Main,Taiju,0000,0000,0000,,we are—one team!
+Dialogue: 0,0:10:36.43,0:10:40.14,Main,Gen,0000,0000,0000,,Now we just have to hope Mother Nature
+Dialogue: 0,0:10:40.14,0:10:44.81,Main,Gen,0000,0000,0000,,has a barrier set up for us\Npast the mountains.
+Dialogue: 0,0:10:50.25,0:10:53.98,Main,Chrome,0000,0000,0000,,Hell yeah. We've lost them for real this time!
+Dialogue: 0,0:10:55.31,0:10:58.07,Main,Chrome,0000,0000,0000,,We made it to the great Amazon jungle!
+Dialogue: 0,0:10:58.07,0:11:00.06,Main,Chrome,0000,0000,0000,,We win!
+Dialogue: 0,0:11:11.76,0:11:16.04,Main,Senku,0000,0000,0000,,We're crashing through the South American \Ncross-continent jungle course!
+Dialogue: 0,0:11:18.55,0:11:23.85,Main,Ryusui,0000,0000,0000,,Stanley's fighter plane is no threat to us, \Nnow that we're in the Amazon!
+Dialogue: 0,0:11:26.81,0:11:28.75,Main,Leonard,0000,0000,0000,,They got away from us.
+Dialogue: 0,0:11:28.75,0:11:29.81,Main,Stanley,0000,0000,0000,,Yeah.
+Dialogue: 0,0:11:29.81,0:11:33.90,Main,Stanley,0000,0000,0000,,It would have been an easy game if we \Ncould have shot them in the desert.
+Dialogue: 0,0:11:34.46,0:11:38.48,Main,Stanley,0000,0000,0000,,The first round goes to \Nthe Youth Science Team.
+Dialogue: 0,0:11:38.84,0:11:40.31,Main,Leonard,0000,0000,0000,,Fair enough.
+Dialogue: 0,0:11:40.31,0:11:42.91,Main,Leonard,0000,0000,0000,,That wasn't the main \Npurpose of coming by plane.
+Dialogue: 0,0:11:42.91,0:11:45.13,Main,Leonard,0000,0000,0000,,We've spotted the bike trails.
+Dialogue: 0,0:11:46.43,0:11:51.08,Main,Leonard,0000,0000,0000,,The Youth Science Team's route is confirmed.
+Dialogue: 0,0:11:52.39,0:11:56.38,Main,Maya,0000,0000,0000,,Those bikes could be another decoy.
+Dialogue: 0,0:11:56.38,0:11:58.18,Main,Charlotte,0000,0000,0000,,That's why he put pressure on them.
+Dialogue: 0,0:11:58.18,0:12:01.13,Main,Charlotte,0000,0000,0000,,So that they'd keep going straight.
+Dialogue: 0,0:12:01.60,0:12:05.75,Main,Charlotte,0000,0000,0000,,He even broadcast that we \Nwere repairing our plane.
+Dialogue: 0,0:12:06.97,0:12:12.43,Main,Charlotte,0000,0000,0000,,Captain Stanley is playing a game \Nthat he can't lose in the end.
+Dialogue: 0,0:12:13.76,0:12:15.58,Main,Stanley,0000,0000,0000,,I got it.
+Dialogue: 0,0:12:15.58,0:12:18.08,Main,Stanley,0000,0000,0000,,I know which way they're running.
+Dialogue: 0,0:12:27.77,0:12:30.37,Main,Chrome,0000,0000,0000,,Nice! No more enemies!
+Dialogue: 0,0:12:30.37,0:12:33.89,Main,Taiju,0000,0000,0000,,Now we're just headed straight to the goal, \Nwhere humanity's petrification began!
+Dialogue: 0,0:12:33.89,0:12:35.42,Main,Chelsea,0000,0000,0000,,Manaus.
+Dialogue: 0,0:12:35.42,0:12:43.17,Sign_Basic,Text,0000,0000,0000,,{\fad(2050,0)\fnGeorgia\pos(132,166)\c&H080D1D&\3c&HEFF0F1&\shad2\bord3}We are here
+Dialogue: 0,0:12:35.42,0:12:43.17,Sign_Basic,Text,0000,0000,0000,,{\fad(2050,0)\fnGeorgia\c&H080D1D&\3c&HEFF0F1&\shad2\bord3\pos(534.667,116.667)}Brazil
+Dialogue: 0,0:12:35.42,0:12:43.17,Sign_Basic,Text,0000,0000,0000,,{\fad(2050,0)\fnGeorgia\c&H080D1D&\3c&HEFF0F1&\shad2\bord3\pos(471.333,241.333)}South America
+Dialogue: 0,0:12:35.69,0:12:38.48,Main,Chelsea,0000,0000,0000,,To the east of here, in Brazil.
+Dialogue: 0,0:12:40.27,0:12:43.17,Main,Taiju,0000,0000,0000,,So now it's just full steam ahead!
+Dialogue: 0,0:12:43.67,0:12:48.26,Main,Ukyo,0000,0000,0000,,You aren't wrong about that, but, well, \Nwe're talking about crossing the Amazon.
+Dialogue: 0,0:12:48.72,0:12:53.36,Main,Senku,0000,0000,0000,,There's no chance our feeble human \Nbodies are going to conquer it.
+Dialogue: 0,0:12:53.36,0:12:55.49,Main,Senku,0000,0000,0000,,We're ten billion percent dead.
+Dialogue: 0,0:12:55.49,0:12:57.56,Main,Gen,0000,0000,0000,,Ten billion percent?!
+Dialogue: 0,0:12:58.31,0:13:00.77,Main,Senku,0000,0000,0000,,Bugs from hell at our feet.
+Dialogue: 0,0:13:00.77,0:13:06.38,Main,Senku,0000,0000,0000,,Parasitic sand fleas, vampiric stink bugs, \Nand giant leeches are all out to kill you.
+Dialogue: 0,0:13:07.87,0:13:11.29,Main,Senku,0000,0000,0000,,And it's human ingenuity—scientific crafts—
+Dialogue: 0,0:13:11.29,0:13:13.97,Main - Top,Senku,0000,0000,0000,,that'll elevate our flimsy bodies \Ninto the strongest things ever.
+Dialogue: 0,0:13:13.54,0:13:17.17,Acquired_Text_Box,Text,0000,0000,0000,,{\fad(250,0)\fs20\an5\p1\1a&H90&\4a&H90&\bord3\shad2\pos(116.667,234)}m 0 0 l 142 0 l 142 60 l 0 60
+Dialogue: 1,0:13:13.54,0:13:17.17,Acquired_Text,Text,0000,0000,0000,,{\fad(250,0)\fs22\an4\q2\fsp1\fscy120\pos(50,234)}Rubber Boots\Nacquired!!
+Dialogue: 0,0:13:14.88,0:13:17.17,Main,Kohaku,0000,0000,0000,,Rubber is the best!
+Dialogue: 0,0:13:20.13,0:13:24.53,Main,Suika,0000,0000,0000,,The water bounces right off!\NNone of it gets through!
+Dialogue: 0,0:13:25.39,0:13:28.01,Main,Kohaku,0000,0000,0000,,This is mighty fantastic!
+Dialogue: 0,0:13:34.17,0:13:36.44,Main,Suika,0000,0000,0000,,This is edible, too!
+Dialogue: 0,0:13:40.13,0:13:41.73,Main,Gen,0000,0000,0000,,That's huge!
+Dialogue: 0,0:13:42.48,0:13:44.23,Main,Francois,0000,0000,0000,,It looks to be a kind of jackfruit.
+Dialogue: 0,0:13:44.73,0:13:48.29,Main,Francois,0000,0000,0000,,They're known to be the \Nlargest fruit in the world.
+Dialogue: 0,0:13:48.29,0:13:53.25,Main,Francois,0000,0000,0000,,They're refreshing and have a gentle, \Ndelicious sweetness when they're ripe.
+Dialogue: 0,0:13:58.88,0:14:00.67,Main,Francois,0000,0000,0000,,Impressive, Gen-sama.
+Dialogue: 0,0:14:01.14,0:14:03.68,Main,Gen,0000,0000,0000,,N-Not nice...
+Dialogue: 0,0:14:26.15,0:14:28.27,Main,Suika,0000,0000,0000,,What are you burning, Xeno?
+Dialogue: 0,0:14:28.27,0:14:32.51,Main,Xeno,0000,0000,0000,,I'm making an insect repellent mist \Nout of parsley and artemisia plants.
+Dialogue: 0,0:14:32.93,0:14:35.27,Main,Xeno,0000,0000,0000,,The mosquitoes in the Amazon are ferocious.
+Dialogue: 0,0:14:35.27,0:14:38.25,Main,Xeno,0000,0000,0000,,I don't want to get bitten \Nalong with the rest of you.
+Dialogue: 0,0:14:38.65,0:14:41.04,Main,Chrome,0000,0000,0000,,Crap, bugs everywhere.
+Dialogue: 0,0:14:42.67,0:14:46.33,Main,Senku,0000,0000,0000,,What do you think is the strongest \Nanimal in the Amazon right now?
+Dialogue: 0,0:14:47.26,0:14:49.21,Main,Taiju,0000,0000,0000,,Tsukasa!
+Dialogue: 0,0:14:49.21,0:14:52.05,Main,Kohaku,0000,0000,0000,,That sounds about right.
+Dialogue: 0,0:14:52.05,0:14:55.69,Main,Tskuasa,0000,0000,0000,,No, I'm hopeless myself.
+Dialogue: 0,0:14:56.22,0:15:00.27,Main,Tskuasa,0000,0000,0000,,The king of the Amazon, \Nthe strongest animal on the planet...
+Dialogue: 0,0:15:01.02,0:15:02.89,Main,Senku,0000,0000,0000,,...is the army ant.
+Dialogue: 0,0:15:04.53,0:15:07.36,Main,Gen,0000,0000,0000,,I-I've seen them in a movie or something!
+Dialogue: 0,0:15:07.36,0:15:11.91,Main,Gen,0000,0000,0000,,Army ants are the ones that attack in \Ngroups and can reduce anything to bone!
+Dialogue: 0,0:15:12.58,0:15:14.26,Main,Senku; Chelsea,0000,0000,0000,,Yay!
+Dialogue: 0,0:15:14.26,0:15:15.37,Main,All,0000,0000,0000,,Why?!
+Dialogue: 0,0:15:19.48,0:15:21.08,Main,Chelsea,0000,0000,0000,,Sorry, it's a trap.
+Dialogue: 0,0:15:21.08,0:15:23.31,Main,Gen,0000,0000,0000,,And you're capturing them?!
+Dialogue: 0,0:15:27.60,0:15:30.41,Main,Senku,0000,0000,0000,,It's like Okinawan snake wine.
+Dialogue: 0,0:15:30.41,0:15:33.69,Main,Senku,0000,0000,0000,,We extracted army ant spirits with alcohol.
+Dialogue: 0,0:15:33.69,0:15:36.96,Main,Taiju,0000,0000,0000,,Something smells brothy.
+Dialogue: 0,0:15:36.96,0:15:39.67,Main,Chelsea,0000,0000,0000,,Army ants smell like bonito broth!
+Dialogue: 0,0:15:39.67,0:15:42.06,Main,Chelsea,0000,0000,0000,,Weird! Fun! ROFL!
+Dialogue: 0,0:15:42.41,0:15:44.69,Main,Senku,0000,0000,0000,,And this almighty extract...
+Dialogue: 0,0:15:44.69,0:15:45.89,Main,Suika;Chrome,0000,0000,0000,,No...
+Dialogue: 0,0:15:45.89,0:15:46.69,Main,Ukyo,0000,0000,0000,,...way!
+Dialogue: 0,0:15:52.70,0:15:54.16,Main,Senku,0000,0000,0000,,...is going all over our bodies.
+Dialogue: 0,0:15:55.48,0:15:57.00,Main,Ryusui,0000,0000,0000,,I get it now!
+Dialogue: 0,0:15:57.00,0:16:01.82,Main,Ryusui,0000,0000,0000,,The fear of the almighty army \Nant keeps everything else away.
+Dialogue: 0,0:16:01.82,0:16:04.00,Main,Chelsea,0000,0000,0000,,I've heard about this before.
+Dialogue: 0,0:16:04.00,0:16:05.86,Main,Chelsea,0000,0000,0000,,Wisdom of the locals.
+Dialogue: 0,0:16:05.86,0:16:09.42,Main,Gen,0000,0000,0000,,You really go all-out on your \Nfield work, Chelsea-chan.
+Dialogue: 0,0:16:09.42,0:16:12.34,Main,Chrome,0000,0000,0000,,Crap, I thought we were drinking it.
+Dialogue: 0,0:16:12.34,0:16:14.05,Main,Ukyo,0000,0000,0000,,At least we aren't doing that.
+Dialogue: 0,0:16:14.05,0:16:15.60,Main,Luna,0000,0000,0000,,B-Bugs?
+Dialogue: 0,0:16:15.60,0:16:17.29,Main,Luna,0000,0000,0000,,On my skin?
+Dialogue: 0,0:16:18.28,0:16:20.56,Main,Carlos; Max,0000,0000,0000,,Miss!
+Dialogue: 0,0:16:40.23,0:16:41.35,Main,Senku,0000,0000,0000,,We're here.
+Dialogue: 0,0:16:42.57,0:16:44.23,Main,Senku,0000,0000,0000,,The Amazon River!
+Dialogue: 0,0:16:58.49,0:17:00.72,Main,Senku,0000,0000,0000,,Water slides!
+Dialogue: 0,0:17:05.85,0:17:11.11,Main,Ryusui,0000,0000,0000,,The final sprint is a ride \Nstraight down the river!
+Dialogue: 0,0:17:11.42,0:17:13.33,Main,Taiju,0000,0000,0000,,And that's where we'll find
+Dialogue: 0,0:17:13.33,0:17:16.78,Main,Taiju,0000,0000,0000,,the ancient petrification device \Nthat turned humanity to stone!
+Dialogue: 0,0:17:17.98,0:17:20.47,Main,Kohaku,0000,0000,0000,,We journeyed all the way out here.
+Dialogue: 0,0:17:20.47,0:17:22.37,Main,Kohaku,0000,0000,0000,,We can't go home empty-handed!
+Dialogue: 0,0:17:22.37,0:17:25.33,Main,Kohaku,0000,0000,0000,,We'll have to pray that we find the treasure!
+Dialogue: 0,0:17:26.65,0:17:30.21,Main,Gen,0000,0000,0000,,It's going to be a hellish \Ntask to find it, though.
+Dialogue: 0,0:17:31.12,0:17:34.16,Main,Gen,0000,0000,0000,,The Medusa is so tiny.
+Dialogue: 0,0:17:36.96,0:17:41.09,Main,Kaseki,0000,0000,0000,,What are you working on there, Chrome?
+Dialogue: 0,0:17:41.58,0:17:44.21,Main,Chrome,0000,0000,0000,,Oh, I was just thinking,
+Dialogue: 0,0:17:44.21,0:17:48.25,Main,Chrome,0000,0000,0000,,maybe there's a way to spray that ant \Nextract automatically on an interval.
+Dialogue: 0,0:17:51.17,0:17:53.10,Italics,Chrome,0000,0000,0000,,Automatically? On an interval?
+Dialogue: 0,0:17:53.69,0:17:54.83,Italics,Chrome,0000,0000,0000,,Right...
+Dialogue: 0,0:17:54.83,0:17:56.99,Italics,Chrome,0000,0000,0000,,The same goes for the Medusa's light, then.
+Dialogue: 0,0:18:02.49,0:18:05.30,Main,Chrome,0000,0000,0000,,Senku! I just had a huge idea!
+Dialogue: 0,0:18:05.30,0:18:07.62,Main,Chrome,0000,0000,0000,,A machine that'll protect us\Nfrom the petrification beam!
+Dialogue: 0,0:18:08.37,0:18:11.07,Main,Chrome,0000,0000,0000,,You figured it out on the \Ntreasure island, remember?
+Dialogue: 0,0:18:11.07,0:18:14.88,Main,Chrome,0000,0000,0000,,That trick to get the revival fluid \Nto drop after you're petrified.
+Dialogue: 0,0:18:14.88,0:18:17.12,Main,Chrome,0000,0000,0000,,We do that automatically!
+Dialogue: 0,0:18:17.12,0:18:19.38,Main,Chrome,0000,0000,0000,,Douse it on an interval!
+Dialogue: 0,0:18:21.26,0:18:27.33,Main,Senku,0000,0000,0000,,But if you were Why-Man, and you \Nhad to avoid such tricks and duds
+Dialogue: 0,0:18:27.33,0:18:30.65,Main,Senku,0000,0000,0000,,to make sure you knocked out \Nhumanity, what would you do?
+Dialogue: 0,0:18:32.47,0:18:35.96,Main,Tskuasa,0000,0000,0000,,Fire the petrification beam several \Ntimes in quick succession.
+Dialogue: 0,0:18:36.81,0:18:38.65,Main,Tskuasa,0000,0000,0000,,A multi-shot attack, in other words.
+Dialogue: 0,0:18:40.14,0:18:42.86,Main,Gen,0000,0000,0000,,You mean that could have been \Nthe case thousands of years ago,
+Dialogue: 0,0:18:42.86,0:18:47.16,Main,Gen,0000,0000,0000,,and that there might be more \Nthan one Medusa at ground zero?
+Dialogue: 0,0:18:49.35,0:18:51.10,Main,Senku,0000,0000,0000,,Who knows?
+Dialogue: 0,0:18:51.10,0:18:55.40,Main,Senku,0000,0000,0000,,Either way, we're finally here to \Ninvestigate the scene of the crime.
+Dialogue: 0,0:18:55.82,0:18:57.76,Main,Senku,0000,0000,0000,,This is exhilarating!
+Dialogue: 0,0:19:23.19,0:19:24.82,Main,Senku,0000,0000,0000,,This should be the spot.
+Dialogue: 0,0:19:32.65,0:19:34.91,Main,Senku,0000,0000,0000,,Four months since we left Japan...
+Dialogue: 0,0:19:34.91,0:19:38.62,Main,Senku,0000,0000,0000,,At last, we've made it to \Nthe other side of the planet.
+Dialogue: 0,0:19:42.38,0:19:48.14,Main,Senku,0000,0000,0000,,At the epicenter of the wretched light that \Npetrified humanity thousands of years ago.
+Dialogue: 0,0:20:00.27,0:20:09.58,Main,Kohaku,0000,0000,0000,,If Why-Man was truly dead-set on ending \Nus and had deployed several Medusas...
+Dialogue: 0,0:20:20.21,0:20:22.78,Main,Suika,0000,0000,0000,,I found one! A petrification device!
+Dialogue: 0,0:20:22.78,0:20:25.12,Main,Chrome,0000,0000,0000,,Seriously? Already?
+Dialogue: 0,0:20:25.12,0:20:27.76,Main,Chrome,0000,0000,0000,,Crap, we're too lucky!
+Dialogue: 0,0:20:28.28,0:20:29.32,Main,Kohaku,0000,0000,0000,,Luck...
+Dialogue: 0,0:20:30.41,0:20:34.27,Main,Kohaku,0000,0000,0000,,It seems it may have nothing to do with luck.
+Dialogue: 0,0:20:57.63,0:21:01.42,Main,Kohaku,0000,0000,0000,,What sickening yet beautiful...
+Dialogue: 0,0:21:02.24,0:21:03.32,Main,Kohaku,0000,0000,0000,,malice.
+Dialogue: 0,0:22:35.97,0:22:41.48,Sign_Basic,Text,0000,0000,0000,,{\an8\b1\c&H68FF39&\3c&H1C500E&\shad0}River Crossing Puzzle Answer
+Dialogue: 0,0:22:37.33,0:22:39.89,Main,Ukyo,0000,0000,0000,,Here's the answer to the \Nriver crossing puzzle!
+Dialogue: 0,0:22:39.89,0:22:41.04,Main,Suika,0000,0000,0000,,Yup!
+Dialogue: 0,0:22:42.01,0:22:46.52,Main,Ukyo,0000,0000,0000,,You're a traveler trying to bring \Nyour possessions across a river.
+Dialogue: 0,0:22:46.52,0:22:50.51,Main,Ukyo,0000,0000,0000,,You have three things: \Na fox, a chicken, and corn.
+Dialogue: 0,0:22:50.51,0:22:53.78,Main,Ukyo,0000,0000,0000,,But you can only bring one thing at a time.
+Dialogue: 0,0:22:54.45,0:22:59.75,Main,Suika,0000,0000,0000,,But if you leave the fox and chicken \Nbehind, the fox will eat the chicken.
+Dialogue: 0,0:23:00.36,0:23:05.59,Main,Ukyo,0000,0000,0000,,Or, if you leave the corn and chicken \Nbehind, the chicken will eat the corn.
+Dialogue: 0,0:23:06.07,0:23:10.03,Main,Suika,0000,0000,0000,,First, the traveler crosses \Nthe river with the chicken.
+Dialogue: 0,0:23:10.59,0:23:13.18,Main,Gen,0000,0000,0000,,I don't eat corn.
+Dialogue: 0,0:23:16.09,0:23:19.14,Main,Ukyo,0000,0000,0000,,Then he goes back and crosses with the fox.
+Dialogue: 0,0:23:21.29,0:23:26.21,Main,Suika,0000,0000,0000,,He takes the chicken back \Nand brings the corn across.
+Dialogue: 0,0:23:28.69,0:23:31.15,Main,Suika,0000,0000,0000,,I'm not afraid of the fox!
+Dialogue: 0,0:23:32.25,0:23:35.49,Main,Ukyo,0000,0000,0000,,He returns for the chicken and crosses again.
+Dialogue: 0,0:23:39.08,0:23:41.65,Main,Ukyo; Suika,0000,0000,0000,,And that's how he crosses safely!
+Dialogue: 0,0:23:42.02,0:23:44.96,Sign_Basic,Text,0000,0000,0000,,{\an8\fs30\fnArial\b1\c&H4C29CE&\3c&H0B0070&}The End
+Dialogue: 0,0:23:43.15,0:23:44.46,Main,Ukyo; Suika,0000,0000,0000,,The end.
+Dialogue: 0,0:23:52.01,0:23:54.97,Next_Episode,Text,0000,0000,0000,,{\pos(96,68)\fad(450,0)\blur2}Next Episode
+Dialogue: 0,0:23:54.97,0:23:59.98,Disclaimer,Text,0000,0000,0000,,This is a work of fiction, but the plants, \Nanimals, and production methods described are based on reality.\NForaging and making things on your own accord is extremely dangerous\Nand, in some cases, illegal. Please do not imitate without expertise.
+

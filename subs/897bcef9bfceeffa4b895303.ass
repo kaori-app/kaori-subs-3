@@ -1,0 +1,384 @@
+[Script Info]
+Title: English (US)
+Original Script: TMS  [http://www.crunchyroll.com/user/TMS]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+YCbCr Matrix: TV.709
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Main - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback_Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Disclaimer,Trebuchet MS,18,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0000,0000,0030,1
+Style: Ep_Title,Times New Roman,30,&H00081111,&H000000FF,&H002D3923,&H00474846,-1,0,0,0,100,100,0,0,1,0,0,5,0010,0010,0220,1
+Style: Next_Episode,Times New Roman,18,&H005C5641,&H000000FF,&H00DACBC0,&H00474846,-1,0,0,0,110,110,0,0,1,2,2,8,0039,0010,0075,1
+Style: Next_Ep_Title,Times New Roman,30,&H006A554B,&H000000FF,&H00DACBC0,&H00474846,-1,0,0,0,100,100,0,0,1,2,2,8,0010,0010,0220,1
+Style: OP_ED,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: Sign_Basic,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Time Setting,Arial,28,&H00FFFFFF,&H000000FF,&H00000000,&H8C000000,-1,0,0,0,100,100,0,0,1,0,2,2,0010,0010,0065,1
+Style: Next_Ep_Title_Gray,Arial,26,&H00C0BCC2,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,2,8,0010,0010,0250,1
+Style: Next_Ep_Title_Orange,Trebuchet MS,24,&H000F4696,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0010,0010,0100,1
+Style: Acquired_Text_Box,Trebuchet MS,24,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,3,1,2,0105,0000,0078,1
+Style: Acquired_Text,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H000E1110,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,0192,0192,0125,1
+Style: sign_11636_98_Weekdays,Arial,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0276,0232,0105,1
+Style: sign_11636_99_Weekends__Holida,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0238,0185,0242,1
+Style: sign_12604_113_Shuei_Animal_Hos,Arial,14,&H003D3C3E,&H000000FF,&H00E1DEDE,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0296,0154,0041,1
+Style: sign_16083_140_Follow_the_river,Trebuchet MS,20,&H00161E1D,&H000000FF,&H00507771,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0133,0133,0030,1
+Style: sign_27936_262_Ethanol,Trebuchet MS,24,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0010,0010,0020,1
+Style: sign_17709_145_Laboratory,Times New Roman,24,&H002F394A,&H000000FF,&H00A2BCCD,&H00000000,-1,0,0,0,100,100,0,2.941,1,4,0,8,0233,0273,0060,1
+Style: sign_34494_276_Next_Episode,Arial,26,&H006D6E6B,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,2,8,0043,0411,0025,1
+Style: sign_34494_277_Weapons_of_Scien,Arial,30,&H00A2A2A7,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,2,8,0156,0156,0240,1
+Style: sign_8621_71_Hot_Springs,Trebuchet MS,24,&H00827023,&H000000FF,&H00E3EBDF,&H00000000,-1,0,0,0,100,100,0,350,1,4,0,2,0458,0094,0240,1
+Style: sign_27652_204__h_h_hShiny_Monk,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H50000000,&H00FFFFFF,0,0,0,0,100,100,0,0,1,4,0,4,0439,0000,0140,1
+Style: sign_14793_93_Magic_Psychology,Trebuchet MS,18,&H00393169,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0341,0143,0079,1
+Style: sign_34493_228_Two_Nations_of_t,Arial,26,&H00C0BCC2,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,2,8,0100,0100,0250,1
+Style: sign_4811_65_Electricity,Arial,24,&H000E101F,&H000000FF,&H00E8EBE9,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0458,0053,0178,1
+Style: sign_5001_76_Coal,Arial,20,&H00000000,&H000000FF,&H0076D3EA,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0010,0010,0060,1
+Style: sign_34006_280_Copper,Arial,10,&H00000000,&H000000FF,&H0074E6F3,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0570,0030,0160,1
+Style: sign_34006_284_Beehive,Arial,12,&H000E101F,&H000000FF,&H00FEFFFE,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0374,0214,0090,1
+Style: sign_34006_297_Circuit_Board,Arial,14,&H00000000,&H000000FF,&H00FEFFFE,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0360,0180,0310,1
+Style: sign_14820_139_Air,Trebuchet MS,20,&H00111515,&H000000FF,&H00CCF6F0,&H00000000,0,0,0,0,100,100,0,48.7,1,2,0,2,0406,0206,0268,1
+Style: sign_5284_74_Tungsten,Trebuchet MS,16,&H00444746,&H000000FF,&H00EAEEE6,&H00000000,0,0,0,0,100,100,0,0,1,4,0,8,0074,0494,0100,1
+Style: sign_5284_76_Iron,Trebuchet MS,12,&H00444746,&H000000FF,&H00ECEBED,&H00000000,0,0,0,0,100,100,0,10.5,1,4,0,8,0383,0233,0129,1
+Style: sign_12505_123_Special_Techniqu,Times New Roman,24,&H00081422,&H000000FF,&H00000000,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,0,3,8,0010,0010,0018,1
+Style: sign_15305_158_Rainbow_Bridge,Arial,26,&H005CEEF7,&H000000FF,&H00072677,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0209,0209,0018,1
+Style: sign_8958_92_Foxtail_millet,Arial,10,&H00000000,&H000000FF,&H0071D8EA,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0443,0127,0088,1
+Style: sign_8958_97_Ramen,Arial,12,&H00000000,&H000000FF,&H00ECEAEA,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0248,0346,0043,1
+Style: sign_12329_149_Solid,Trebuchet MS,24,&H002D4343,&H000000FF,&H00F3F0F3,&H00495260,-1,0,0,0,100,100,0,0,3,2,1,8,0437,0144,0060,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:07.88,0:00:17.08,Flashback,Kohaku,0000,0000,0000,,If Why-Man was truly dead-set on ending \Nus and had deployed several Medusas...
+Dialogue: 0,0:00:27.69,0:00:30.32,Flashback,Suika,0000,0000,0000,,I found one! A petrification device!
+Dialogue: 0,0:00:30.78,0:00:32.62,Flashback,Chrome,0000,0000,0000,,Seriously? Already?
+Dialogue: 0,0:00:32.62,0:00:35.32,Flashback,Chrome,0000,0000,0000,,Crap, we're too lucky!
+Dialogue: 0,0:00:35.79,0:00:36.87,Flashback,Kohaku,0000,0000,0000,,Luck...
+Dialogue: 0,0:00:37.74,0:00:41.83,Flashback,Kohaku,0000,0000,0000,,It seems it may have nothing to do with luck.
+Dialogue: 0,0:00:48.37,0:00:52.11,Flashback,Kohaku,0000,0000,0000,,What sickening yet beautiful...
+Dialogue: 0,0:00:53.01,0:00:54.01,Flashback,Kohaku,0000,0000,0000,,malice.
+Dialogue: 0,0:02:42.04,0:02:44.45,Main,Senku,0000,0000,0000,,One meter, three seconds.
+Dialogue: 0,0:03:02.14,0:03:03.11,Main,Taiju,0000,0000,0000,,Sorry.
+Dialogue: 0,0:03:03.43,0:03:08.35,Main,Taiju,0000,0000,0000,,If I do get petrified, spare me \Nsome of our precious revival fluid.
+Dialogue: 0,0:03:13.07,0:03:16.19,Main,Taiju,0000,0000,0000,,One meter! One second!
+Dialogue: 0,0:03:18.67,0:03:20.51,Main,Taiju,0000,0000,0000,,One meter! One second!
+Dialogue: 0,0:03:20.51,0:03:22.06,Main,Taiju,0000,0000,0000,,One meter! One second!
+Dialogue: 0,0:03:22.06,0:03:24.57,Main,Taiju,0000,0000,0000,,One meter! One second!
+Dialogue: 0,0:03:24.94,0:03:26.20,Main,Kohaku,0000,0000,0000,,That looks fun.
+Dialogue: 0,0:03:26.45,0:03:28.05,Main,Kohaku,0000,0000,0000,,We should help!
+Dialogue: 0,0:03:28.05,0:03:30.45,Main,Suika,0000,0000,0000,,One meter! One second!
+Dialogue: 0,0:03:31.75,0:03:34.31,Main,Senku,0000,0000,0000,,I guess we should have expected this.
+Dialogue: 0,0:03:34.31,0:03:37.71,Main,Senku,0000,0000,0000,,All these petrification \Ndevices are out of battery.
+Dialogue: 0,0:03:38.89,0:03:42.47,Main,Ryusui,0000,0000,0000,,Of course they are.\NIt may have been a while since they fired,
+Dialogue: 0,0:03:42.97,0:03:46.36,Main,Ryusui,0000,0000,0000,,but these things hardly have the \Ncapacity to engulf the treasure island.
+Dialogue: 0,0:03:46.36,0:03:49.59,Main,Ryusui,0000,0000,0000,,There's no way they'd last after \Nthey covered the whole planet.
+Dialogue: 0,0:03:51.68,0:03:53.85,Main,Xeno,0000,0000,0000,,What a sight indeed.
+Dialogue: 0,0:03:55.26,0:04:01.44,Main,Xeno,0000,0000,0000,,Each one of these weapons \Nof new science shone.
+Dialogue: 0,0:04:01.83,0:04:07.78,Main,Xeno,0000,0000,0000,,That day, thousands of years ago, \Nthey turned Earth into a stone world.
+Dialogue: 0,0:04:09.10,0:04:10.91,Main,Xeno,0000,0000,0000,,So that's what happened.
+Dialogue: 0,0:04:11.45,0:04:14.71,Main,Kohaku,0000,0000,0000,,They were absolutely intent on \Npetrifying all of humankind.
+Dialogue: 0,0:04:15.45,0:04:17.94,Main,Kohaku,0000,0000,0000,,Such sickening malice, and in such numbers.
+Dialogue: 0,0:04:19.87,0:04:24.44,Main,Senku,0000,0000,0000,,We never stood a chance to begin with.
+Dialogue: 0,0:04:27.16,0:04:29.10,Main,Gen,0000,0000,0000,,Xeno-chan.
+Dialogue: 0,0:04:29.68,0:04:31.52,Main,Gen,0000,0000,0000,,Let's see your right hand.
+Dialogue: 0,0:04:31.52,0:04:35.23,Main,Gen,0000,0000,0000,,I know you did a swipesies in your pocket.
+Dialogue: 0,0:04:35.23,0:04:37.02,Main,Gen,0000,0000,0000,,A Medusa.
+Dialogue: 0,0:04:37.02,0:04:43.13,Main,Gen,0000,0000,0000,,Look at you, sounding all \Nprofound as you stole one.
+Dialogue: 0,0:04:43.13,0:04:45.98,Main,Gen,0000,0000,0000,,Would you really try to \Npull that on a mentalist?
+Dialogue: 0,0:04:45.98,0:04:48.40,Main,Xeno,0000,0000,0000,,I don't know what you're talking about.
+Dialogue: 0,0:04:48.40,0:04:50.22,Main,Chrome,0000,0000,0000,,You asshole!
+Dialogue: 0,0:04:50.22,0:04:52.44,Main,Senku,0000,0000,0000,,Let him have it.
+Dialogue: 0,0:04:52.44,0:04:54.33,Main,Senku,0000,0000,0000,,It's out of battery, anyway.
+Dialogue: 0,0:04:54.67,0:04:57.08,Main,Senku,0000,0000,0000,,He can't do anything with \Nit while we're watching.
+Dialogue: 0,0:04:57.08,0:05:00.59,Main,Senku,0000,0000,0000,,We're better off keeping him \Nengaged and inspecting it
+Dialogue: 0,0:05:00.59,0:05:03.45,Main,Senku,0000,0000,0000,,so we can pick his glorious brain.
+Dialogue: 0,0:05:03.85,0:05:07.35,Main,Senku,0000,0000,0000,,This Medusa is the only way \Nwe're ever going to survive
+Dialogue: 0,0:05:07.35,0:05:10.51,Main,Senku,0000,0000,0000,,against an elite force like Stanley's.
+Dialogue: 0,0:05:12.83,0:05:18.17,Main,Suika,0000,0000,0000,,But what's the point of all this \Nif we can't use any of them?
+Dialogue: 0,0:05:18.17,0:05:20.61,Main,Tsukasa,0000,0000,0000,,They aren't necessarily worthless.
+Dialogue: 0,0:05:20.61,0:05:24.07,Main,Tsukasa,0000,0000,0000,,With so many of them in our possession, \Nwe can put them to good use.
+Dialogue: 0,0:05:24.64,0:05:26.40,Main,Tsukasa,0000,0000,0000,,Isn't that right, Senku?
+Dialogue: 0,0:05:27.64,0:05:28.76,Main,Senku,0000,0000,0000,,Yeah.
+Dialogue: 0,0:05:35.96,0:05:37.42,Main,Ryusui,0000,0000,0000,,Of course!
+Dialogue: 0,0:05:37.42,0:05:44.13,Main,Ryusui,0000,0000,0000,,Only Joel could take them apart cleanly, \Nbut blasting them apart is easy.
+Dialogue: 0,0:05:44.13,0:05:47.01,Main,Ryusui,0000,0000,0000,,We already knew that from \NMatsukaze's testimony.
+Dialogue: 0,0:05:47.71,0:05:53.17,Main,Ryusui,0000,0000,0000,,We could never risk it if we \Nonly had one to play with.
+Dialogue: 0,0:05:53.17,0:05:56.68,Main,Ryusui,0000,0000,0000,,But right now, we can take \Nthem apart as much as we want.
+Dialogue: 0,0:05:56.68,0:05:57.94,Main,Ryusui,0000,0000,0000,,Am I right?
+Dialogue: 0,0:05:59.39,0:06:05.79,Main,Senku,0000,0000,0000,,It's time for a science kid's favorite \Nactivity: a nice, chill teardown!
+Dialogue: 0,0:06:12.22,0:06:16.75,Main,Ginro,0000,0000,0000,,Where is Stanley taking us \Non this ship, Matsukaze?!
+Dialogue: 0,0:06:17.01,0:06:18.62,Main,Matsukaze,0000,0000,0000,,I apologize.
+Dialogue: 0,0:06:18.62,0:06:20.24,Main,Matsukaze,0000,0000,0000,,I don't know, either.
+Dialogue: 0,0:06:20.56,0:06:24.21,Main,Matsukaze,0000,0000,0000,,Senku and the others must \Nhave escaped safely by now.
+Dialogue: 0,0:06:25.19,0:06:32.80,Main,Maya,0000,0000,0000,,So I bet the youth science team is \Nprobably taking it easy right about now.
+Dialogue: 0,0:06:32.80,0:06:34.38,Main,Stanley,0000,0000,0000,,I'm not so sure.
+Dialogue: 0,0:06:34.38,0:06:36.81,Main,Stanley,0000,0000,0000,,Those kids are clever.
+Dialogue: 0,0:06:36.81,0:06:38.89,Main,Leonard,0000,0000,0000,,That won't be a problem.
+Dialogue: 0,0:06:38.89,0:06:44.89,Main,Leonard,0000,0000,0000,,Judging from the bike tracks, they're most \Ncertainly headed down the Amazon River.
+Dialogue: 0,0:06:45.36,0:06:48.86,Main,Leonard,0000,0000,0000,,The kids need to build a new ship.
+Dialogue: 0,0:06:49.13,0:06:51.90,Main,Leonard,0000,0000,0000,,Given the enormous amount \Nof time they'll lose,
+Dialogue: 0,0:06:51.90,0:06:55.20,Main,Leonard,0000,0000,0000,,we'll eventually catch up to them no \Nmatter how much of a detour we make.
+Dialogue: 0,0:06:55.52,0:06:59.33,Main,Charlotte,0000,0000,0000,,If they build a new ship, \Nwon't we have trouble recognizing it?
+Dialogue: 0,0:06:59.33,0:07:01.58,Main,Leonard,0000,0000,0000,,Its appearance is irrelevant.
+Dialogue: 0,0:07:01.99,0:07:05.21,Main,Leonard,0000,0000,0000,,No anomaly can escape radio waves.
+Dialogue: 0,0:07:05.48,0:07:12.55,Main,Leonard,0000,0000,0000,,There's absolutely no escape from \Nthe eye of science—the radar.
+Dialogue: 0,0:07:22.46,0:07:25.86,Main,Ryusui,0000,0000,0000,,I'd love for us to kick back and \Ndissect the devices all day,
+Dialogue: 0,0:07:25.86,0:07:28.03,Main,Ryusui,0000,0000,0000,,but we're leaving once \Nwe've built our ship.
+Dialogue: 0,0:07:28.32,0:07:31.90,Main,Senku,0000,0000,0000,,Yeah, we'll just grab as \Nmany Medusas as we can.
+Dialogue: 0,0:07:33.17,0:07:34.62,Main,Gen,0000,0000,0000,,True...
+Dialogue: 0,0:07:34.84,0:07:37.45,Main,Gen,0000,0000,0000,,We're headed out to sea soon.
+Dialogue: 0,0:07:37.45,0:07:39.93,Main,Gen,0000,0000,0000,,We're gonna need more than a raft, huh?
+Dialogue: 0,0:07:39.93,0:07:42.25,Main,Gen,0000,0000,0000,,Though, at the same time...
+Dialogue: 0,0:07:42.96,0:07:45.35,Main,Gen,0000,0000,0000,,What's up with the shape of this ship?!
+Dialogue: 0,0:07:45.35,0:07:47.60,Main,Kaseki,0000,0000,0000,,I was thinking that, too.
+Dialogue: 0,0:07:47.60,0:07:48.60,Main,Chrome,0000,0000,0000,,Why?
+Dialogue: 0,0:07:48.60,0:07:51.09,Main,Chrome,0000,0000,0000,,It's all pointy. It's sick.
+Dialogue: 0,0:07:51.40,0:07:54.07,Main,Kohaku,0000,0000,0000,,You guys really do like pointy things.
+Dialogue: 0,0:07:54.07,0:07:57.35,Main,Suika,0000,0000,0000,,I think round things are cuter.
+Dialogue: 0,0:07:57.35,0:08:01.68,Main,Ukyo,0000,0000,0000,,They're all diagonal planes \Nfacing as upward as possible.
+Dialogue: 0,0:08:03.18,0:08:04.69,Main,Ukyo,0000,0000,0000,,Is this what I think it is?
+Dialogue: 0,0:08:04.69,0:08:05.83,Main,Senku,0000,0000,0000,,Yeah.
+Dialogue: 0,0:08:05.83,0:08:08.84,Main,Senku,0000,0000,0000,,A former sonar operator \Nwould know, wouldn't you?
+Dialogue: 0,0:08:08.84,0:08:14.03,Main,Senku,0000,0000,0000,,If we're going to evade Stanley's \Nradar when they arrive...
+Dialogue: 0,0:08:15.31,0:08:17.53,Main,Senku,0000,0000,0000,,We're going to have to build a stealth ship.
+Dialogue: 0,0:08:17.90,0:08:19.83,Main,Kohaku,0000,0000,0000,,A shelf chip? What?
+Dialogue: 0,0:08:19.83,0:08:21.80,Main,Francois,0000,0000,0000,,Stealth, as in secretive.
+Dialogue: 0,0:08:21.80,0:08:25.62,Main,Francois,0000,0000,0000,,It's a ship that's transparent \Nto the eyes of radar.
+Dialogue: 0,0:08:25.87,0:08:30.37,Main,Gen,0000,0000,0000,,Honestly, though, aren't we kind of far \Nbeyond science crafts at this point?
+Dialogue: 0,0:08:30.37,0:08:33.55,Main,Ukyo,0000,0000,0000,,It's turning into legit modern warfare.
+Dialogue: 0,0:08:36.49,0:08:38.87,Main,Chelsea,0000,0000,0000,,Ryusui's so hyped up.
+Dialogue: 0,0:08:38.87,0:08:39.68,Main,Chelsea,0000,0000,0000,,Haha.
+Dialogue: 0,0:08:39.68,0:08:41.18,Main,Ryusui,0000,0000,0000,,Of course!
+Dialogue: 0,0:08:41.18,0:08:44.98,Main,Ryusui,0000,0000,0000,,As greedy as I am, I've never \Nhad a stealth ship before!
+Dialogue: 0,0:08:44.98,0:08:48.94,Main,Gen,0000,0000,0000,,Well, yeah, you have no reason to \Navoid radar if you're a civilian.
+Dialogue: 0,0:08:49.19,0:08:52.69,Main,Chrome,0000,0000,0000,,Do you become invisible to \Nradar when your ship's pointy?
+Dialogue: 0,0:08:52.69,0:08:53.66,Main,Senku,0000,0000,0000,,Yeah.
+Dialogue: 0,0:08:53.66,0:08:55.56,Main,Senku,0000,0000,0000,,That's basically right.
+Dialogue: 0,0:08:55.56,0:08:57.06,Main,Senku,0000,0000,0000,,Remember what I said?
+Dialogue: 0,0:08:57.06,0:08:59.83,Main,Senku,0000,0000,0000,,Radar works by watching the \Nradio waves that bounce back.
+Dialogue: 0,0:08:59.83,0:09:03.14,Sign_Basic,Text,0000,0000,0000,,{\pos(222,46)\fs14\shad0\c&H1C2028&\3c&HE8EBE9&\b1}Normal Ship
+Dialogue: 0,0:09:00.08,0:09:01.69,Main,Senku,0000,0000,0000,,A normal ship...
+Dialogue: 0,0:09:02.73,0:09:05.56,Main,Kaseki,0000,0000,0000,,Whoo! I see all!
+Dialogue: 0,0:09:05.56,0:09:08.08,Main,Senku,0000,0000,0000,,But when it's all slanted and pointy...
+Dialogue: 0,0:09:06.35,0:09:10.54,Sign_Basic,Text,0000,0000,0000,,{\fs14\shad0\c&H1C2028&\3c&HE8EBE9&\b1\pos(524,50)}All Slanted and Pointy
+Dialogue: 0,0:09:08.41,0:09:10.54,Main,Kaseki,0000,0000,0000,,I can't see anything!
+Dialogue: 0,0:09:10.88,0:09:12.83,Main,Senku,0000,0000,0000,,We're also using RF absorbing materials.
+Dialogue: 0,0:09:12.83,0:09:16.36,Main,Senku,0000,0000,0000,,Cover the whole thing with \Ncarbon-particle-filled rubber!
+Dialogue: 0,0:09:17.73,0:09:21.18,Main,Kaseki,0000,0000,0000,,Rubber's useful for everything, isn't it?
+Dialogue: 0,0:09:21.79,0:09:26.00,Main,Ukyo,0000,0000,0000,,There are all sorts of designs \Nfor avoiding radio waves,
+Dialogue: 0,0:09:26.00,0:09:29.23,Main,Ukyo,0000,0000,0000,,but it's a military secret, \Nso I don't know much about it myself.
+Dialogue: 0,0:09:29.23,0:09:31.79,Main,Ukyo,0000,0000,0000,,Guess we'll have to do some trial and error.
+Dialogue: 0,0:09:33.34,0:09:37.35,Main,Senku,0000,0000,0000,,I bet NASA-sensei here would know.
+Dialogue: 0,0:09:38.23,0:09:43.57,Main,Xeno,0000,0000,0000,,I'd spare no effort in cooperating with \Nany science that ensures my own safety.
+Dialogue: 0,0:09:43.57,0:09:47.46,Main,Xeno,0000,0000,0000,,But you can't expect me to help \Nyou escape Stanley's pursuit.
+Dialogue: 0,0:09:47.46,0:09:49.95,Main,Charlotte,0000,0000,0000,,Xeno's nasty!
+Dialogue: 0,0:10:01.89,0:10:04.89,Acquired_Text_Box,Text,0000,0000,0000,,{\fad(250,0)\fs20\an5\p1\1a&H90&\4a&H90&\bord3\shad2\pos(320,292)}m 0 0 l 182 0 l 182 70 l 0 70
+Dialogue: 1,0:10:01.89,0:10:04.89,Acquired_Text,Text,0000,0000,0000,,{\fad(250,0)\fs24\an4\q2\fsp4\fscy120\pos(234,292)}Stealth ship\Nacquired!!
+Dialogue: 0,0:10:04.89,0:10:08.15,Main,Suika,0000,0000,0000,,The pointy ship's kinda cool, too, actually!
+Dialogue: 0,0:10:08.15,0:10:09.52,Main,Chrome,0000,0000,0000,,Told ya.
+Dialogue: 0,0:10:09.52,0:10:12.28,Main,Senku,0000,0000,0000,,It's form over function, idiot.
+Dialogue: 0,0:10:12.28,0:10:14.40,Main,Senku,0000,0000,0000,,We're testing its stealth properties.
+Dialogue: 0,0:10:25.79,0:10:28.33,Main,Luna,0000,0000,0000,,Is it showing on the radar?
+Dialogue: 0,0:10:28.33,0:10:29.29,Main,Luna,0000,0000,0000,,Is it transparent?
+Dialogue: 0,0:10:30.11,0:10:31.12,Main,Ukyo,0000,0000,0000,,Well...
+Dialogue: 0,0:10:31.36,0:10:32.79,Main,Suika,0000,0000,0000,,Which is it?
+Dialogue: 0,0:10:33.25,0:10:37.63,Main,Ukyo,0000,0000,0000,,Er... well, a tiny bit stealthy?
+Dialogue: 0,0:10:37.93,0:10:41.32,Main,Ukyo,0000,0000,0000,,A little bit blurry for its size, maybe?
+Dialogue: 0,0:10:41.32,0:10:43.08,Main,All,0000,0000,0000,,A tiny bit?!
+Dialogue: 0,0:10:43.08,0:10:45.18,Main,Suika,0000,0000,0000,,That's not going to hide us at all!
+Dialogue: 0,0:10:45.71,0:10:48.72,Main,Senku,0000,0000,0000,,You didn't expect to nail secret \Nmilitary tech on the first try, did you?
+Dialogue: 0,0:10:48.72,0:10:51.14,Main,Senku,0000,0000,0000,,We're about to optimize \Nthe hell out of it now.
+Dialogue: 0,0:10:53.23,0:10:55.67,Main,Chrome,0000,0000,0000,,A bit blurry for its size?
+Dialogue: 0,0:10:56.04,0:11:00.19,Main,Chrome,0000,0000,0000,,So it's easier to see if it's big \Nor if there's a lot of stuff?
+Dialogue: 0,0:11:00.19,0:11:01.42,Main,Ryusui,0000,0000,0000,,Of course.
+Dialogue: 0,0:11:01.42,0:11:02.86,Main,Ryusui,0000,0000,0000,,It's the same as with eyesight.
+Dialogue: 0,0:11:03.18,0:11:08.45,Main,Chrome,0000,0000,0000,,So then, that day, when a stupid \Nnumber of these things rained down,
+Dialogue: 0,0:11:09.45,0:11:13.67,Main,Chrome,0000,0000,0000,,why did the 21st century peeps \Nnot notice until right before?
+Dialogue: 0,0:11:15.95,0:11:20.96,Main,Xeno,0000,0000,0000,,It isn't as though we're aware of \Nevery asteroid that approaches Earth.
+Dialogue: 0,0:11:21.47,0:11:23.75,Main,Xeno,0000,0000,0000,,But you're right, it was a lot.
+Dialogue: 0,0:11:24.30,0:11:28.31,Main,Xeno,0000,0000,0000,,I heard nothing about it, either from \NNASA's observatories or elsewhere.
+Dialogue: 0,0:11:29.37,0:11:31.34,Main,Ukyo,0000,0000,0000,,This bizarre shape...
+Dialogue: 0,0:11:39.00,0:11:39.90,Main,Ukyo,0000,0000,0000,,It isn't showing!
+Dialogue: 0,0:11:40.65,0:11:41.76,Main,Ukyo,0000,0000,0000,,No radar signal!
+Dialogue: 0,0:11:44.00,0:11:46.68,Main,Kohaku,0000,0000,0000,,Is it to avoid being discovered by humans?
+Dialogue: 0,0:11:46.68,0:11:48.74,Main,Kohaku,0000,0000,0000,,How uncompromising.
+Dialogue: 0,0:11:48.74,0:11:51.25,Main,Kohaku,0000,0000,0000,,Absolutely a ball of malice.
+Dialogue: 0,0:11:51.49,0:11:53.87,Main,Xeno,0000,0000,0000,,If it can't be seen on radar...
+Dialogue: 0,0:11:53.87,0:11:56.99,Main,Senku,0000,0000,0000,,Yeah. It's absorbing the \Nradio waves somewhere.
+Dialogue: 0,0:11:57.40,0:12:00.26,Main,Senku,0000,0000,0000,,It must be those winding \Nmystery circuits inside.
+Dialogue: 0,0:12:00.71,0:12:05.22,Main,Chrome,0000,0000,0000,,In that case, why don't we just plaster \Nthe whole freaking ship with them?
+Dialogue: 0,0:12:08.56,0:12:13.50,Main,Senku,0000,0000,0000,,We've got a radar-dodging \Nfuture science stealth ship!
+Dialogue: 0,0:12:13.27,0:12:16.32,Acquired_Text_Box,Text,0000,0000,0000,,{\fad(250,0)\fs20\an5\p1\1a&H90&\4a&H90&\bord3\shad2\pos(89,160)}m 0 0 l 124 0 l 124 58 l 0 58
+Dialogue: 1,0:12:13.27,0:12:16.32,Acquired_Text,Text,0000,0000,0000,,{\fad(250,0)\fs16\an4\q2\fsp3\fscy110\pos(32.666,160)}Futuristic\Nstealth ship\Nacquired!!
+Dialogue: 0,0:12:17.82,0:12:22.40,Main,Senku,0000,0000,0000,,This is our first post-21st \Ncentury new world craft.
+Dialogue: 0,0:12:24.13,0:12:29.16,Main,Ryusui,0000,0000,0000,,And so we step into future science!
+Dialogue: 0,0:12:32.00,0:12:33.93,Main,Xeno,0000,0000,0000,,Science is...
+Dialogue: 0,0:12:35.80,0:12:39.64,Main,Xeno,0000,0000,0000,,elegant indeed.
+Dialogue: 0,0:12:49.40,0:12:53.85,Main,Ukyo,0000,0000,0000,,I can't believe we're using \Nthe Medusas to cover the ship.
+Dialogue: 0,0:12:54.84,0:12:58.81,Main,Kohaku,0000,0000,0000,,Senku's nothing if not efficient. \NI'm sure he's mighty pleased.
+Dialogue: 0,0:12:58.81,0:12:59.71,Main,Gen,0000,0000,0000,,Hell yeah!
+Dialogue: 0,0:12:59.71,0:13:02.19,Main,Gen,0000,0000,0000,,Science is all about efficiency.
+Dialogue: 0,0:13:02.19,0:13:04.77,Main,Gen,0000,0000,0000,,We gotta make use of anything we can.
+Dialogue: 0,0:13:05.23,0:13:07.74,Main,Gen,0000,0000,0000,,Not that we have any idea how it works!
+Dialogue: 0,0:13:07.74,0:13:11.99,Main,Senku,0000,0000,0000,,Yeah, we're about to find out.
+Dialogue: 0,0:13:13.63,0:13:17.48,Main,Senku,0000,0000,0000,,Lucky for us, we have a crap ton of samples.
+Dialogue: 0,0:13:18.54,0:13:23.38,Main,Ryusui,0000,0000,0000,,Yes! If we can analyze these \NMedusas and reboot them...
+Dialogue: 0,0:13:26.65,0:13:29.08,Main,Ryusui,0000,0000,0000,,We can go head-to-head against Stanley.
+Dialogue: 0,0:13:31.19,0:13:34.62,Main,Ryusui,0000,0000,0000,,Victory is literally within our grasp!
+Dialogue: 0,0:13:34.62,0:13:35.77,Main,Ryusui,0000,0000,0000,,Am I right?
+Dialogue: 0,0:13:36.70,0:13:38.52,Main,Senku,0000,0000,0000,,That's the plan...
+Dialogue: 0,0:13:39.23,0:13:43.06,Main,Senku,0000,0000,0000,,but we're analyzing a dangerous weapon \Nthat we're going to use to freeze Stanley.
+Dialogue: 0,0:13:43.06,0:13:47.65,Main,Senku,0000,0000,0000,,Are you sure you want to be a \Npart of this, great Doctor Xeno?
+Dialogue: 0,0:13:47.65,0:13:51.83,Main,Xeno,0000,0000,0000,,To fall behind in fundamental scientific \Nprowess for political reasons
+Dialogue: 0,0:13:51.83,0:13:56.12,Main,Xeno,0000,0000,0000,,seems even more of a danger to me.
+Dialogue: 0,0:13:56.48,0:14:02.34,Main,Xeno,0000,0000,0000,,Of course, if I make a discovery \Nthat you don't seem to have,
+Dialogue: 0,0:14:02.34,0:14:04.63,Main,Xeno,0000,0000,0000,,I won't bother to share it with you.
+Dialogue: 0,0:14:04.63,0:14:06.12,Main,Senku,0000,0000,0000,,Suit yourself.
+Dialogue: 0,0:14:06.12,0:14:08.22,Main,Senku,0000,0000,0000,,I'm happy to share everything.
+Dialogue: 0,0:14:08.22,0:14:10.27,Main,Senku,0000,0000,0000,,That'll get things moving faster.
+Dialogue: 0,0:14:17.09,0:14:20.68,Main,Senku,0000,0000,0000,,Every Medusa has a charred diamond.
+Dialogue: 0,0:14:21.02,0:14:23.19,Main,Senku,0000,0000,0000,,Just as Joel said in his report.
+Dialogue: 0,0:14:23.69,0:14:27.33,Main,Xeno,0000,0000,0000,,Each part is tiny after we destroyed it,
+Dialogue: 0,0:14:27.69,0:14:29.57,Main,Xeno,0000,0000,0000,,but knowledge is critical.
+Dialogue: 0,0:14:29.57,0:14:34.37,Main,Xeno,0000,0000,0000,,Without watchmaker Joel's \Nelegant disassembly and analysis,
+Dialogue: 0,0:14:34.37,0:14:36.62,Main,Xeno,0000,0000,0000,,we might not have noticed it.
+Dialogue: 0,0:14:36.99,0:14:40.24,Main,Xeno,0000,0000,0000,,Knowledge is indeed energy.
+Dialogue: 0,0:14:40.83,0:14:42.79,Main,Senku,0000,0000,0000,,Maybe it looks charred
+Dialogue: 0,0:14:42.79,0:14:47.00,Main,Senku,0000,0000,0000,,because the crystalline structure's been \Naltered, changing its refractivity.
+Dialogue: 0,0:14:47.00,0:14:48.92,Main,Xeno,0000,0000,0000,,Any pattern to the charring?
+Dialogue: 0,0:14:48.92,0:14:51.21,Main,Senku,0000,0000,0000,,Not a smidge.
+Dialogue: 0,0:14:54.69,0:14:59.27,Main,Senku,0000,0000,0000,,We took apart around a thousand, \Nbut every diamond is stupidly different.
+Dialogue: 0,0:14:59.51,0:15:02.81,Main,Xeno,0000,0000,0000,,So it isn't by design.
+Dialogue: 0,0:15:03.28,0:15:05.49,Main,Xeno,0000,0000,0000,,They change in a disorderly way.
+Dialogue: 0,0:15:05.49,0:15:07.57,Main,Xeno,0000,0000,0000,,In order words, simple decay.
+Dialogue: 0,0:15:11.80,0:15:12.95,Main,Chrome,0000,0000,0000,,Crap, look at this.
+Dialogue: 0,0:15:13.71,0:15:16.41,Main,Chrome,0000,0000,0000,,There's a diamond that isn't blackened at all!
+Dialogue: 0,0:15:16.91,0:15:17.90,Main,Xeno,0000,0000,0000,,This...
+Dialogue: 0,0:15:18.75,0:15:23.43,Main,Chrome,0000,0000,0000,,If the diamonds are like batteries, \Nmaybe this one's brand new?
+Dialogue: 0,0:15:23.43,0:15:25.71,Main,Senku,0000,0000,0000,,All right, let's keep searching.
+Dialogue: 0,0:15:25.71,0:15:29.13,Main,Senku,0000,0000,0000,,Look for a Medusa with \Na pretty diamond inside!
+Dialogue: 0,0:15:36.83,0:15:38.93,Main,Kohaku,0000,0000,0000,,One meter. Three seconds.
+Dialogue: 0,0:15:44.57,0:15:47.20,Main,Ukyo,0000,0000,0000,,Maybe it isn't exactly new.
+Dialogue: 0,0:15:47.20,0:15:50.01,Main,Ukyo,0000,0000,0000,,It could have been a dud to begin with.
+Dialogue: 0,0:15:52.30,0:15:53.96,Main,Xeno,0000,0000,0000,,It's cracked.
+Dialogue: 0,0:15:53.96,0:15:56.01,Main,Xeno,0000,0000,0000,,Likely a cleavage.
+Dialogue: 0,0:15:56.01,0:16:00.45,Main,Xeno,0000,0000,0000,,It's broken along a plane \Nof weak atomic bonds.
+Dialogue: 0,0:16:00.72,0:16:02.23,Main,Kohaku,0000,0000,0000,,You're right.
+Dialogue: 0,0:16:02.23,0:16:05.58,Main,Kohaku,0000,0000,0000,,All of the untarnished \Ndiamonds have a flaw in them.
+Dialogue: 0,0:16:06.93,0:16:10.10,Main,Senku,0000,0000,0000,,Are you sure you want to share \Nyour observations with us?
+Dialogue: 0,0:16:10.10,0:16:11.75,Main,Xeno,0000,0000,0000,,I don't mind.
+Dialogue: 0,0:16:11.75,0:16:15.59,Main,Xeno,0000,0000,0000,,There's no way you wouldn't \Nhave noticed, Senku.
+Dialogue: 0,0:16:17.35,0:16:22.06,Main,Ryusui,0000,0000,0000,,All of the other clean diamonds are \Neither chipped or slightly small.
+Dialogue: 0,0:16:22.06,0:16:24.02,Main,Ryusui,0000,0000,0000,,In other words, these are brand-new Medusas
+Dialogue: 0,0:16:24.02,0:16:26.39,Main,Ryusui,0000,0000,0000,,that ended up being duds \Nbecause of slight defects.
+Dialogue: 0,0:16:26.39,0:16:31.07,Main,Kohaku,0000,0000,0000,,Meanwhile, all of the used, \Nblackened diamonds are flawless.
+Dialogue: 0,0:16:31.50,0:16:34.32,Main,Suika,0000,0000,0000,,They're all perfectly identical in shape, too.
+Dialogue: 0,0:16:34.62,0:16:36.11,Main,Chrome,0000,0000,0000,,Which means...
+Dialogue: 0,0:16:36.11,0:16:38.91,Main,Senku,0000,0000,0000,,This is just a hypothesis, but...
+Dialogue: 0,0:16:39.12,0:16:44.91,Main,Senku,0000,0000,0000,,Plug in a perfect, brand-new diamond \Nthat's ten billion percent undamaged...
+Dialogue: 0,0:16:46.31,0:16:50.72,Main,Senku,0000,0000,0000,,and the Medusa might boot right back up.
+Dialogue: 0,0:16:51.71,0:16:53.01,Main,Senku,0000,0000,0000,,And so...
+Dialogue: 0,0:16:53.01,0:16:54.85,sign_27936_262_Ethanol,Text,0000,0000,0000,,Alcohol\NTungsten / Electricity / Filament
+Dialogue: 0,0:16:53.01,0:16:55.27,Main,Senku,0000,0000,0000,,We're making diamonds!
+Dialogue: 0,0:16:55.27,0:16:56.64,Sign_Basic,Text,0000,0000,0000,,{\fad(1075,0)\fnArial\b1\c&H904818&\3c&HFFFFFF&\4c&H914516&\shad2\pos(324,20)\an8}Diamond {\c&H000000&\shad0\fs14}/ Technician
+Dialogue: 0,0:16:56.11,0:16:58.14,Sign_Basic,Text,0000,0000,0000,,{\fad(1075,0)\fnArial\b1\c&H904818&\3c&HFFFFFF&\4c&H914516&\shad2\pos(324,245)}Infinite petrification devices!!
+Dialogue: 0,0:16:58.37,0:17:00.47,Main,All,0000,0000,0000,,What?!
+Dialogue: 0,0:17:00.83,0:17:03.32,Main,Nikki,0000,0000,0000,,That's as absurd as ever.
+Dialogue: 0,0:17:03.32,0:17:05.87,Main,Yo,0000,0000,0000,,How the heck are we going to make diamonds?
+Dialogue: 0,0:17:05.87,0:17:10.36,Main,Yo,0000,0000,0000,,You'd be filthy rich in the old \Nworld if you could do that!
+Dialogue: 0,0:17:10.78,0:17:11.59,Italics,Yo,0000,0000,0000,,Wait...
+Dialogue: 0,0:17:11.59,0:17:13.74,Italics,Yo,0000,0000,0000,,Maybe Senku could make it happen, though.
+Dialogue: 0,0:17:13.74,0:17:15.05,Italics,Yo,0000,0000,0000,,Crap!
+Dialogue: 0,0:17:15.05,0:17:19.43,Italics,Yo,0000,0000,0000,,I shoulda made friends with \NSenku in the old world.
+Dialogue: 0,0:17:19.91,0:17:23.83,Italics,Senku,0000,0000,0000,,Professional technician Joel will polish them\Nand figure out how to get them working.
+Dialogue: 0,0:17:24.20,0:17:26.79,Main,Senku,0000,0000,0000,,You all are making the diamonds.
+Dialogue: 0,0:17:27.03,0:17:28.49,Main,Minami,0000,0000,0000,,How do you expect us to do that?
+Dialogue: 0,0:17:28.49,0:17:31.77,Main,Minami,0000,0000,0000,,We don't have any scientists here.
+Dialogue: 0,0:17:31.77,0:17:34.78,Main,Kinro,0000,0000,0000,,We have neither you nor \NDoctor Xeno here, Senku.
+Dialogue: 0,0:17:34.78,0:17:35.81,Italics,Senku,0000,0000,0000,,No.
+Dialogue: 0,0:17:36.13,0:17:38.80,Italics,Senku,0000,0000,0000,,Specialists don't have a monopoly on science.
+Dialogue: 0,0:17:39.32,0:17:41.18,Italics,Senku,0000,0000,0000,,Anyone can do it.
+Dialogue: 0,0:17:41.57,0:17:44.18,Italics,Senku,0000,0000,0000,,Whether you're a saint or a murderer.
+Dialogue: 0,0:17:44.74,0:17:48.70,Italics,Senku,0000,0000,0000,,No matter who does it, \Nyou'll get the same result.
+Dialogue: 0,0:17:50.19,0:17:52.04,Main,Senku,0000,0000,0000,,That's science.
+Dialogue: 0,0:17:54.08,0:17:56.59,Italics,Senku,0000,0000,0000,,What you'll need for making diamonds...
+Dialogue: 0,0:17:57.37,0:17:59.31,Italics,Senku,0000,0000,0000,,is alcohol. That's it.
+Dialogue: 0,0:17:59.31,0:17:59.86,Main,Yo,0000,0000,0000,,For real?!
+Dialogue: 0,0:18:00.37,0:18:03.05,Italics,Senku,0000,0000,0000,,You can use whatever booze you've \Ngot on hand, if you have to.
+Dialogue: 0,0:18:03.05,0:18:04.87,Italics,Senku,0000,0000,0000,,Although it'll take some work.
+Dialogue: 0,0:18:07.68,0:18:10.57,Main,Nikki,0000,0000,0000,,Found some in Doctor Xeno's room.
+Dialogue: 0,0:18:10.57,0:18:12.13,Main,Nikki,0000,0000,0000,,We've got alcohol!
+Dialogue: 0,0:18:12.35,0:18:15.08,Italics,Senku,0000,0000,0000,,Heat the hell out of it and that's it.
+Dialogue: 0,0:18:15.08,0:18:16.80,Main,Yo,0000,0000,0000,,Is that seriously it?!
+Dialogue: 0,0:18:17.07,0:18:21.26,Main,Yuzuriha,0000,0000,0000,,We need to make a tungsten filament \Nto heat the hell out of it.
+Dialogue: 0,0:18:21.26,0:18:22.77,Main,Magma,0000,0000,0000,,Tung...?
+Dialogue: 0,0:18:22.77,0:18:24.70,Main,Magma,0000,0000,0000,,That sounds familiar.
+Dialogue: 0,0:18:24.70,0:18:27.55,Main,Magma,0000,0000,0000,,Wait! That's the rock I dug up!
+Dialogue: 0,0:18:27.55,0:18:32.19,Main,Kinro,0000,0000,0000,,Right. It's the ultimate heat-resistant \Nmetal we used to make light bulbs.
+Dialogue: 0,0:18:32.19,0:18:37.40,Main,Yuzuriha,0000,0000,0000,,If we coil tungsten wire, \Nwe'll have heat-resistant filament.
+Dialogue: 0,0:18:42.12,0:18:46.58,Main,Yuzuriha,0000,0000,0000,,Put the alcohol in hot water \Nto turn it into vapor...
+Dialogue: 0,0:18:46.80,0:18:50.08,Main,Nikki,0000,0000,0000,,And superheat it with that \Nfilament from earlier.
+Dialogue: 0,0:18:51.47,0:18:55.59,Main,Magma,0000,0000,0000,,All we gotta do is hook it up to \Nelectricity and heat it? Piece of cake.
+Dialogue: 0,0:18:59.67,0:19:01.22,Main,Minami,0000,0000,0000,,What was that explosion?!
+Dialogue: 0,0:19:04.14,0:19:05.87,Main,Ginro,0000,0000,0000,,I don't understand... Why?
+Dialogue: 0,0:19:05.87,0:19:11.48,Main,Yo,0000,0000,0000,,Yo, just have that enemy \Nmechanic dude Brody do it.
+Dialogue: 0,0:19:11.48,0:19:12.81,Main,Nikki,0000,0000,0000,,That won't work.
+Dialogue: 0,0:19:13.23,0:19:17.03,Main,Nikki,0000,0000,0000,,There's something behind \NSenku's diamond making.
+Dialogue: 0,0:19:17.49,0:19:20.47,Main,Nikki,0000,0000,0000,,We can't give the production \Nline to the enemy.
+Dialogue: 0,0:19:21.50,0:19:26.12,Main,Nikki,0000,0000,0000,,Remember what Senku said. \NScience doesn't belong to geniuses.
+Dialogue: 0,0:19:26.75,0:19:32.19,Main,Nikki,0000,0000,0000,,We nobodies have to be the ones\Nto make the diamonds.
+Dialogue: 0,0:19:34.46,0:19:37.92,Main,Yuzuriha,0000,0000,0000,,Maybe it exploded because \Nthere was air inside.
+Dialogue: 0,0:19:47.81,0:19:49.32,Main,Yo,0000,0000,0000,,Yo, it's coming out.
+Dialogue: 0,0:19:49.32,0:19:50.64,Main,Nikki,0000,0000,0000,,Not yet.
+Dialogue: 0,0:19:50.64,0:19:54.63,Main,Nikki,0000,0000,0000,,Not until the alcohol vapor \Npushes out all the air.
+Dialogue: 0,0:19:56.15,0:19:57.18,Main,Nikki,0000,0000,0000,,There.
+Dialogue: 0,0:19:57.18,0:20:00.40,Main,Nikki,0000,0000,0000,,That should leave no more air inside.
+Dialogue: 0,0:20:00.68,0:20:02.38,Main,Magma,0000,0000,0000,,All right, here we go.
+Dialogue: 0,0:20:13.69,0:20:14.73,Main,Homura,0000,0000,0000,,It's working.
+Dialogue: 0,0:20:14.73,0:20:16.08,Main,Yo,0000,0000,0000,,For real?!
+Dialogue: 0,0:20:16.52,0:20:18.09,Main,Homura,0000,0000,0000,,It's making charcoal.
+Dialogue: 0,0:20:18.09,0:20:20.35,Main,Kirisame,0000,0000,0000,,Perhaps it isn't hot enough.
+Dialogue: 0,0:20:20.35,0:20:21.67,Main,Kinro,0000,0000,0000,,Let's add more power.
+Dialogue: 0,0:20:31.92,0:20:33.52,Main,Kinro,0000,0000,0000,,Will this do it?
+Dialogue: 0,0:20:33.52,0:20:34.57,Main,Magma,0000,0000,0000,,Here we go!
+Dialogue: 0,0:20:38.87,0:20:41.36,Main,Yo,0000,0000,0000,,Now we aren't getting any power.
+Dialogue: 0,0:20:41.36,0:20:43.49,Main,Minami,0000,0000,0000,,Why?!
+Dialogue: 0,0:20:43.49,0:20:45.20,Main,Minami,0000,0000,0000,,It looks perfect!
+Dialogue: 0,0:20:43.93,0:20:45.20,Main,Yuzuriha,0000,0000,0000,,Is it broken?
+Dialogue: 0,0:20:45.20,0:20:47.41,Main,Minami,0000,0000,0000,,I don't know! I don't get it anymore!
+Dialogue: 0,0:20:46.53,0:20:49.49,Main,Yuzuriha,0000,0000,0000,,The connection thingies are stuck together.
+Dialogue: 0,0:20:50.95,0:20:53.12,Main,MechaSenku,0000,0000,0000,,You might think that's stupid,
+Dialogue: 0,0:20:53.12,0:20:57.38,Main,MechaSenku,0000,0000,0000,,but "the connection thingies getting \Nstuck together" happens all the time.
+Dialogue: 0,0:20:59.38,0:21:01.15,Main,Yo,0000,0000,0000,,Yo, here it comes.
+Dialogue: 0,0:21:01.15,0:21:03.50,Main,Yuzuriha,0000,0000,0000,,Nothing's getting stuck together this time.
+Dialogue: 0,0:21:03.50,0:21:05.15,Main,Kinro,0000,0000,0000,,Everything's good here, as well.
+Dialogue: 0,0:21:05.49,0:21:06.43,Main,Nikki,0000,0000,0000,,Hook it up.
+Dialogue: 0,0:21:39.07,0:21:43.46,Main,Yuzuriha,0000,0000,0000,,They're tiny, but could \Nthese sparkling specks be...
+Dialogue: 0,0:21:47.48,0:21:48.63,Main,Joel,0000,0000,0000,,Yeah.
+Dialogue: 0,0:21:48.63,0:21:51.64,Main,Joel,0000,0000,0000,,I give you my word as a pro.
+Dialogue: 0,0:21:54.12,0:21:57.18,Main,Joel,0000,0000,0000,,This is definitely a diamond!
+Dialogue: 0,0:21:56.94,0:21:59.11,Acquired_Text_Box,Text,0000,0000,0000,,{\fad(250,0)\fs20\an5\p1\1a&H90&\4a&H90&\bord3\shad2\pos(143,256)}m 0 0 l 154 0 l 154 58 l 0 58
+Dialogue: 1,0:21:56.94,0:21:59.11,Acquired_Text,Text,0000,0000,0000,,{\fad(250,0)\fs21\an4\q2\fsp4\fscy120\pos(75,256)}Diamond\Nacquired!!
+Dialogue: 0,0:22:00.28,0:22:02.40,Main,Nikki,0000,0000,0000,,We did it, Senku.
+Dialogue: 0,0:22:03.43,0:22:05.08,Main,Nikki,0000,0000,0000,,This is what you wanted, right?
+Dialogue: 0,0:23:52.05,0:23:55.01,Next_Episode,Text,0000,0000,0000,,{\pos(96,68)\fad(450,0)\blur2}Next Episode
+Dialogue: 0,0:23:55.01,0:24:00.02,Disclaimer,Text,0000,0000,0000,,This is a work of fiction, but the plants, \Nanimals, and production methods described are based on reality.\NForaging and making things on your own accord is extremely dangerous\Nand, in some cases, illegal. Please do not imitate without expertise.
+
