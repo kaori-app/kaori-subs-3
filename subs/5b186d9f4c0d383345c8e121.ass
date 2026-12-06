@@ -1,0 +1,405 @@
+[Script Info]
+Title: English (US)
+Original Script: kodansha  [http://www.crunchyroll.com/user/kodansha]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+YCbCr Matrix: TV.709
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0018,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Main - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback_Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Sign_Basic,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Episode_Title,Times New Roman,20,&H00000000,&H000000FF,&H00CFDCDF,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,0010,0010,0080,1
+Style: overlap,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: sign_Arial,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_Verdana,Verdana,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_TimesNewRoman,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_ArialBlack,Arial Black,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_TrebuchetMS,Trebuchet MS,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: overlap italics,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: sign_Georgia,Georgia,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_Impact,Impact,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_CourierNew,Courier New,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:06.33,0:00:08.49,Main,MOGURA,0000,0000,0000,,By the way, I've got a question for you.
+Dialogue: 0,0:00:08.49,0:00:11.37,Main,MOGURA,0000,0000,0000,,Did your Mama not teach you \Nthe incredibly basic lesson
+Dialogue: 0,0:00:11.37,0:00:14.09,Main,MOGURA,0000,0000,0000,,of not pointing sharp objects at people?
+Dialogue: 0,0:00:14.09,0:00:17.07,Main,MOGURA,0000,0000,0000,,That sounds way worse than whatever \Nshe taught you about love.
+Dialogue: 0,0:00:17.07,0:00:19.16,Main,KOITARO,0000,0000,0000,,Don't insult Mama, you monster!
+Dialogue: 0,0:00:19.16,0:00:21.18,Main,KOITARO,0000,0000,0000,,I only know what I've been taught!
+Dialogue: 0,0:00:21.18,0:00:22.93,Main,MOGURA,0000,0000,0000,,What kind of logic is that?!
+Dialogue: 0,0:00:23.89,0:00:25.19,Main,MOGURA,0000,0000,0000,,Would you just...
+Dialogue: 0,0:00:27.93,0:00:30.31,Main,MOGURA,0000,0000,0000,,...think for yourself for once?!
+Dialogue: 0,0:00:31.21,0:00:34.52,Main,KOITARO,0000,0000,0000,,Mama...
+Dialogue: 0,0:00:56.63,0:01:02.14,Main,MOGURA,0000,0000,0000,,I wouldn't say we're close now, but there's \Ndefinitely a deep bond between us.
+Dialogue: 0,0:00:58.01,0:00:59.60,top,KOITARO,0000,0000,0000,,Mama!
+Dialogue: 0,0:01:02.40,0:01:04.47,Main,MOGURA,0000,0000,0000,,This is the price you pay for all you've done.
+Dialogue: 0,0:01:04.47,0:01:05.60,Main,MOGURA,0000,0000,0000,,Take a good look.
+Dialogue: 0,0:01:05.88,0:01:08.60,Main,KOITARO,0000,0000,0000,,Mama! Mama!
+Dialogue: 0,0:01:08.60,0:01:11.02,Main,KOITARO,0000,0000,0000,,Mama!
+Dialogue: 0,0:02:41.55,0:02:44.78,top,KOITARO,0000,0000,0000,,Merfolk. Merfolk are terrifying.
+Dialogue: 0,0:02:41.55,0:02:46.56,Episode_Title,EPTITLE,0000,0000,0000,,{\fad(450,537)\3c&HFAFDF9&\pos(515,274.909)}Episode 12\N{\fs18}"During the Rainy Season"
+Dialogue: 0,0:02:45.35,0:02:48.05,top,SACHI,0000,0000,0000,,Koitaro-chan! Koitaro-chan!
+Dialogue: 0,0:02:47.08,0:02:48.97,Main,KOITARO,0000,0000,0000,,Mama...
+Dialogue: 0,0:02:48.05,0:02:50.38,top,SACHI,0000,0000,0000,,Call a doctor or therapist or something!
+Dialogue: 0,0:02:50.38,0:02:51.12,top,SACHI,0000,0000,0000,,Hurry!
+Dialogue: 0,0:02:51.38,0:02:53.07,Main,ISLANDER A,0000,0000,0000,,What's going on?
+Dialogue: 0,0:02:53.07,0:02:54.13,Main,ISLANDER B,0000,0000,0000,,Sir!
+Dialogue: 0,0:02:54.13,0:02:57.52,Main,ISLANDER C,0000,0000,0000,,Ma'am, Yui-ojosama is safe!
+Dialogue: 0,0:02:57.52,0:02:58.89,Main,ISLANDER C,0000,0000,0000,,So is the Moris' kid!
+Dialogue: 0,0:02:58.89,0:03:02.22,Main,ISLANDER D,0000,0000,0000,,What should we do about the festival?
+Dialogue: 0,0:03:02.22,0:03:04.93,Main,SACHI,0000,0000,0000,,Shut up! That doesn't matter right now!
+Dialogue: 0,0:03:04.93,0:03:06.65,Main,ISLANDER A,0000,0000,0000,,Yeah, but...
+Dialogue: 0,0:03:06.65,0:03:08.77,Main,ISLANDER B,0000,0000,0000,,We need instructions.
+Dialogue: 0,0:03:08.77,0:03:09.72,Main,FATHER,0000,0000,0000,,Yaeko.
+Dialogue: 0,0:03:09.72,0:03:11.07,Main,YAEKO,0000,0000,0000,,Dad.
+Dialogue: 0,0:03:11.07,0:03:12.65,Main,FATHER,0000,0000,0000,,What's going on?
+Dialogue: 0,0:03:12.65,0:03:15.40,Main,FATHER,0000,0000,0000,,It seems like an explanation is needed.
+Dialogue: 0,0:03:15.40,0:03:17.80,Main,YAEKO,0000,0000,0000,,Well, uh...
+Dialogue: 0,0:03:17.80,0:03:19.52,Main,YAEKO,0000,0000,0000,,Sorry, Mori-kun. Come with me.
+Dialogue: 0,0:03:19.52,0:03:22.12,Main,YAEKO,0000,0000,0000,,And Mogura-san, we need your gift of the gab.
+Dialogue: 0,0:03:22.12,0:03:23.16,Main,MOGURA,0000,0000,0000,,I've got this.
+Dialogue: 0,0:03:23.40,0:03:27.26,Main,SHIO,0000,0000,0000,,Excuse me. Is there an \Nunderwear shop around here?
+Dialogue: 0,0:03:27.26,0:03:31.51,Main,KYOSHIRO,0000,0000,0000,,We're trying to explain things to the islanders \Nwithout mentioning the merfolk spirit.
+Dialogue: 0,0:03:31.51,0:03:32.79,Main,KYOSHIRO,0000,0000,0000,,Could you be quiet?
+Dialogue: 0,0:03:33.64,0:03:37.34,Main,ISLANDER F,0000,0000,0000,,What? You were being treated that badly?
+Dialogue: 0,0:03:37.34,0:03:40.41,Main,ISLANDER G,0000,0000,0000,,That's why you were depressed? Poor guy.
+Dialogue: 0,0:03:40.41,0:03:41.80,Main,ISLANDER H,0000,0000,0000,,That must've been hard.
+Dialogue: 0,0:03:41.80,0:03:44.30,Main,MORI,0000,0000,0000,,Uh, yes. Actually...
+Dialogue: 0,0:03:44.30,0:03:47.11,Main,ISLANDER F,0000,0000,0000,,Anyway, that Yui-san, huh?
+Dialogue: 0,0:03:47.11,0:03:50.00,Main,ISLANDER F,0000,0000,0000,,What an awful thing to do.
+Dialogue: 0,0:03:50.00,0:03:52.14,Main,ISLANDER G,0000,0000,0000,,I had no idea.
+Dialogue: 0,0:03:52.14,0:03:55.06,Main,ISLANDER F,0000,0000,0000,,But why didn't you say anything until now?
+Dialogue: 0,0:03:55.06,0:03:57.65,Main,ISLANDER F,0000,0000,0000,,You could've talked to us.
+Dialogue: 0,0:03:57.65,0:04:00.73,Main,ISLANDER F,0000,0000,0000,,What's the island going to do now \Nthat the president's like that?
+Dialogue: 0,0:04:00.73,0:04:03.36,Main,ISLANDER G,0000,0000,0000,,We'll just have to figure something out.
+Dialogue: 0,0:04:03.36,0:04:05.59,Main,ISLANDER I,0000,0000,0000,,Like what?
+Dialogue: 0,0:04:05.59,0:04:09.03,Main,ISLANDER J,0000,0000,0000,,They're dumping it all on us? How irresponsible.
+Dialogue: 0,0:04:09.03,0:04:10.88,Main,ISLANDER K,0000,0000,0000,,But according to what we just heard,
+Dialogue: 0,0:04:10.88,0:04:14.84,Main,ISLANDER K,0000,0000,0000,,Samejima-san's been doing all \Nkinds of things in the shadows.
+Dialogue: 0,0:04:14.84,0:04:17.11,Main,ISLANDER L,0000,0000,0000,,He did it for us, right?
+Dialogue: 0,0:04:17.65,0:04:20.45,Main,ISLANDER M,0000,0000,0000,,But remember when Kimura-san suddenly left?
+Dialogue: 0,0:04:20.45,0:04:23.55,Main,ISLANDER N,0000,0000,0000,,Yeah, and ten years ago, \NSuzuki-san had an accident.
+Dialogue: 0,0:04:23.55,0:04:28.93,Main,ISLANDER O,0000,0000,0000,,I've never mentioned this before, but when \Nmy husband made a mistake at the factory...
+Dialogue: 0,0:04:28.93,0:04:34.28,Main,ISLANDER P,0000,0000,0000,,Y'all are acting shocked about Yui-san,\Nbut if you ask me,
+Dialogue: 0,0:04:34.28,0:04:37.04,Main,ISLANDER P,0000,0000,0000,,there's always been something off about her.
+Dialogue: 0,0:04:37.04,0:04:38.44,Main,ISLANDER Q,0000,0000,0000,,What? Really?
+Dialogue: 0,0:04:38.44,0:04:42.08,Main,ISLANDER D,0000,0000,0000,,The president could be a bit creepy sometimes.
+Dialogue: 0,0:04:42.08,0:04:45.78,Main,ISLANDER J,0000,0000,0000,,Personally, I never liked that old woman much.
+Dialogue: 0,0:04:57.56,0:04:59.24,Main,SPIRIT,0000,0000,0000,,I see. I understand.
+Dialogue: 0,0:04:59.24,0:05:01.87,Main,SPIRIT,0000,0000,0000,,The Samejimas are the bad guys.
+Dialogue: 0,0:05:01.87,0:05:09.18,Main,SPIRIT,0000,0000,0000,,Defeating the old woman will \Nbring peace to this world.
+Dialogue: 0,0:05:15.15,0:05:19.27,Main,MOGURA,0000,0000,0000,,It was the royal family who \Nmade the people that way.
+Dialogue: 0,0:05:19.27,0:05:22.11,Main,ISLANDER K,0000,0000,0000,,Do we need the local police to look into this?
+Dialogue: 0,0:05:22.11,0:05:23.61,Main,ISLANDER B,0000,0000,0000,,What about the business?
+Dialogue: 0,0:05:23.61,0:05:25.99,Main,ISLANDER A,0000,0000,0000,,Hey, Samejima matriarch!
+Dialogue: 0,0:05:25.99,0:05:28.19,Main,ISLANDER A,0000,0000,0000,,We want an explanation!
+Dialogue: 0,0:05:28.19,0:05:30.24,Main,ISLANDER B,0000,0000,0000,,An apology, too!
+Dialogue: 0,0:05:30.24,0:05:31.39,Main,KOITARO,0000,0000,0000,,Mama.
+Dialogue: 0,0:05:32.00,0:05:34.24,Main,KOITARO,0000,0000,0000,,Mama. Mama.
+Dialogue: 0,0:05:35.48,0:05:37.16,Italics,SACHI/ID,0000,0000,0000,,Damn the curse of the merfolk.
+Dialogue: 0,0:05:37.16,0:05:39.88,Italics,SACHI/ID,0000,0000,0000,,It's destroying everything.
+Dialogue: 0,0:05:39.88,0:05:40.91,Main,ISLANDER A,0000,0000,0000,,Hey!
+Dialogue: 0,0:05:40.91,0:05:42.87,Main,ISLANDER B,0000,0000,0000,,Say something!
+Dialogue: 0,0:05:43.85,0:05:46.38,Italics,SACHI/ID,0000,0000,0000,,Foolish islanders.
+Dialogue: 0,0:05:46.68,0:05:49.29,Italics,SACHI/ID,0000,0000,0000,,That man's a good speaker.
+Dialogue: 0,0:05:49.29,0:05:50.67,Italics,SACHI/ID,0000,0000,0000,,I miscalculated.
+Dialogue: 0,0:05:50.67,0:05:53.47,Italics,SACHI/ID,0000,0000,0000,,All the islanders have sided with him.
+Dialogue: 0,0:05:53.47,0:05:55.28,Italics,SACHI/ID,0000,0000,0000,,I did this to myself.
+Dialogue: 0,0:05:55.28,0:05:58.04,Italics,SACHI/ID,0000,0000,0000,,Everything is a performance, \Nincluding this world.
+Dialogue: 0,0:05:58.04,0:05:59.79,Main,FATHER,0000,0000,0000,,Enough!
+Dialogue: 0,0:06:01.73,0:06:03.32,Main,FATHER,0000,0000,0000,,"We didn't know anything."
+Dialogue: 0,0:06:03.32,0:06:04.80,Main,FATHER,0000,0000,0000,,"We were made to do it."
+Dialogue: 0,0:06:04.80,0:06:06.11,Main,FATHER,0000,0000,0000,,That's all true.
+Dialogue: 0,0:06:06.11,0:06:09.15,Main,FATHER,0000,0000,0000,,But we're all responsible!
+Dialogue: 0,0:06:09.15,0:06:12.24,Main,FATHER,0000,0000,0000,,If we wash up on that shore, whose fault is it?
+Dialogue: 0,0:06:12.24,0:06:14.33,Main,FATHER,0000,0000,0000,,If we wash up on this shore, whose fault is it?
+Dialogue: 0,0:06:14.33,0:06:16.89,Main,FATHER,0000,0000,0000,,Well, we're not waves! We're humans!
+Dialogue: 0,0:06:16.89,0:06:19.21,Main,FATHER,0000,0000,0000,,What are we abandoning our brains for?
+Dialogue: 0,0:06:19.21,0:06:24.19,Main,FATHER,0000,0000,0000,,In the end, the Samejimas \Nbeat us with their smarts!
+Dialogue: 0,0:06:24.19,0:06:26.71,Main,FATHER,0000,0000,0000,,How can we act like we're the good guys?
+Dialogue: 0,0:06:26.71,0:06:27.76,Main,FATHER,0000,0000,0000,,We should be ashamed!
+Dialogue: 0,0:06:30.59,0:06:34.78,Main,FATHER,0000,0000,0000,,Samejima-san, we cannot forgive you,
+Dialogue: 0,0:06:34.78,0:06:38.07,Main,FATHER,0000,0000,0000,,but we must also apologize for \Nmaking you do everything.
+Dialogue: 0,0:06:38.07,0:06:41.85,Main,FATHER,0000,0000,0000,,And most of all, we must \Napologize to the children.
+Dialogue: 0,0:06:42.09,0:06:45.69,Main,FATHER,0000,0000,0000,,Before anything else, we must say this to them—
+Dialogue: 0,0:06:45.69,0:06:46.89,Main,FATHER,0000,0000,0000,,It's all right.
+Dialogue: 0,0:06:46.89,0:06:50.04,Main,FATHER,0000,0000,0000,,Let us handle the island and the business.
+Dialogue: 0,0:06:50.04,0:06:54.95,Main,FATHER,0000,0000,0000,,You should prioritize your own futures \Nand consider what you'll do next.
+Dialogue: 0,0:07:00.56,0:07:03.08,Main,MORI,0000,0000,0000,,I think I'll leave the island.
+Dialogue: 0,0:07:03.08,0:07:04.04,Main,YAEKO,0000,0000,0000,,What?
+Dialogue: 0,0:07:04.29,0:07:06.76,Main,MORI,0000,0000,0000,,I lived in the countryside before moving here.
+Dialogue: 0,0:07:06.76,0:07:08.43,Main,MORI,0000,0000,0000,,I'd like to see the city.
+Dialogue: 0,0:07:08.43,0:07:10.72,Main,MORI,0000,0000,0000,,What's Tokyo like? Is rent expensive?
+Dialogue: 0,0:07:10.72,0:07:12.05,Main,YAEKO,0000,0000,0000,,Pretty expensive.
+Dialogue: 0,0:07:12.33,0:07:15.96,Main,YAEKO,0000,0000,0000,,But if you're not picky, \Nyou can find cheap places.
+Dialogue: 0,0:07:15.96,0:07:19.14,Main,MORI,0000,0000,0000,,I don't know that I trust \Nwhat Tokyo considers cheap.
+Dialogue: 0,0:07:19.14,0:07:22.51,Main,MOGURA,0000,0000,0000,,If you don't mind questionable properties, \NI can show you a few places.
+Dialogue: 0,0:07:22.51,0:07:23.80,Main,MOGURA,0000,0000,0000,,They're cheap.
+Dialogue: 0,0:07:23.80,0:07:28.35,Main,MOGURA,0000,0000,0000,,I like visiting real estate offices just\N to look at layouts and tour properties.
+Dialogue: 0,0:07:28.35,0:07:30.22,Main,MAGI,0000,0000,0000,,What kind of recommendation is that?
+Dialogue: 0,0:07:30.22,0:07:32.57,Main,MAGI,0000,0000,0000,,And what kind of obnoxious hobby is that?
+Dialogue: 0,0:07:33.76,0:07:35.49,Main,MORI,0000,0000,0000,,Questionable properties?
+Dialogue: 0,0:07:35.83,0:07:39.20,Main,MORI,0000,0000,0000,,By the way, can I say something strange?
+Dialogue: 0,0:07:40.77,0:07:42.92,Main,MORI,0000,0000,0000,,When I was lying on the rock,
+Dialogue: 0,0:07:43.56,0:07:49.67,Main,MORI,0000,0000,0000,,I dreamed that the grumpy red panda game \Ncharacter saved me from a giant monster.
+Dialogue: 0,0:07:49.92,0:07:54.92,Main,MORI,0000,0000,0000,,The doll Kirihara-san made for me was \Ncarried out to sea with my wallet,
+Dialogue: 0,0:07:54.92,0:07:58.81,Main,MORI,0000,0000,0000,,but I think he really did protect me.
+Dialogue: 0,0:07:59.36,0:08:03.35,Main,MORI,0000,0000,0000,,In fact, I feel like I can still almost see...
+Dialogue: 0,0:08:03.75,0:08:06.02,Main,MORI,0000,0000,0000,,This can't be good. Did I hit my head?
+Dialogue: 0,0:08:06.02,0:08:08.00,Main,MAGI,0000,0000,0000,,Actually, that's...
+Dialogue: 0,0:08:08.68,0:08:11.90,Main,MOGURA,0000,0000,0000,,Explaining this would be even more annoying.
+Dialogue: 0,0:08:14.12,0:08:16.87,Main,KOITARO,0000,0000,0000,,Merfolk... Merfolk...
+Dialogue: 0,0:08:17.13,0:08:20.05,Main,YUHACHI,0000,0000,0000,,The poor Samejima boy.
+Dialogue: 0,0:08:17.40,0:08:20.05,top,KOITARO,0000,0000,0000,,Merfolk... Merfolk...
+Dialogue: 0,0:08:20.05,0:08:23.19,Main,YUHACHI,0000,0000,0000,,He's been cursed by the merfolk.
+Dialogue: 0,0:08:23.19,0:08:25.83,Main,FATHER,0000,0000,0000,,Grandpa, don't say weird things like that.
+Dialogue: 0,0:08:25.83,0:08:29.09,Main,YUHACHI,0000,0000,0000,,Sacchan's had a tough time, too.
+Dialogue: 0,0:08:29.34,0:08:30.67,Main,YUHACHI,0000,0000,0000,,Sacchan.
+Dialogue: 0,0:08:30.67,0:08:34.38,Main,FATHER,0000,0000,0000,,What? Were you two friends or something?
+Dialogue: 0,0:08:34.83,0:08:37.30,Main,YUHACHI,0000,0000,0000,,We were, before the war.
+Dialogue: 0,0:08:37.81,0:08:41.01,Main,SACHI,0000,0000,0000,,In the end, you loved another woman.
+Dialogue: 0,0:08:41.28,0:08:44.30,Main,FATHER,0000,0000,0000,,Is that true, Grandpa?
+Dialogue: 0,0:08:44.30,0:08:46.43,Main,YUHACHI,0000,0000,0000,,I was pretty popular back then.
+Dialogue: 0,0:08:46.43,0:08:49.27,Main,SACHI,0000,0000,0000,,He just played with us a lot.
+Dialogue: 0,0:08:49.96,0:08:51.72,Flashback,SACHI,0000,0000,0000,,Now! Pull!
+Dialogue: 0,0:08:54.00,0:08:56.28,Flashback,YUHACHI,0000,0000,0000,,Sacchan, what are you going to do in the future?
+Dialogue: 0,0:08:56.28,0:08:58.24,Flashback,SACHI,0000,0000,0000,,I'm an only child,
+Dialogue: 0,0:08:58.24,0:09:01.37,Flashback,SACHI,0000,0000,0000,,and I don't have any brothers, \Nso I'm taking over the family business.
+Dialogue: 0,0:09:01.87,0:09:03.71,Flashback,SACHI FATHER,0000,0000,0000,,You can't do that.
+Dialogue: 0,0:09:03.71,0:09:05.92,Flashback,SACHI FATHER,0000,0000,0000,,In any case, we need to find you a good husband.
+Dialogue: 0,0:09:06.65,0:09:09.05,Flashback,SACHI FATHER,0000,0000,0000,,You're on the attractive side.
+Dialogue: 0,0:09:09.05,0:09:10.75,Flashback,SACHI FATHER,0000,0000,0000,,You're decent enough bait.
+Dialogue: 0,0:09:12.19,0:09:15.84,Flashback,SACHI MOTHER,0000,0000,0000,,If you're too studious,\Npeople will think you're impudent.
+Dialogue: 0,0:09:15.84,0:09:21.09,Flashback,SACHI MOTHER,0000,0000,0000,,No one wants a true idiot,\Nbut try to be a bit dumber than the men.
+Dialogue: 0,0:09:21.09,0:09:22.89,Flashback,SACHI MOTHER,0000,0000,0000,,That's most charming.
+Dialogue: 0,0:09:22.89,0:09:25.16,Flashback,SACHI MOTHER,0000,0000,0000,,It's the best way to live.
+Dialogue: 0,0:09:26.21,0:09:27.81,Flashback,SACHI,0000,0000,0000,,I'm sorry, Mother.
+Dialogue: 0,0:09:27.81,0:09:30.83,Flashback,SACHI,0000,0000,0000,,I'm not a charming woman.
+Dialogue: 0,0:09:30.83,0:09:33.69,Flashback,SACHI,0000,0000,0000,,But I'll do everything I can for the island.
+Dialogue: 0,0:09:34.34,0:09:36.17,Flashback,FEMALE RELATIVE,0000,0000,0000,,That's the third one.
+Dialogue: 0,0:09:36.17,0:09:40.01,Flashback,FEMALE RELATIVE,0000,0000,0000,,She loses them because she keeps working.
+Dialogue: 0,0:09:40.01,0:09:44.60,Flashback,MALE EXECUTIVE,0000,0000,0000,,Honestly. If she doesn't produce an heir,\Nshe'll never be good for anything.
+Dialogue: 0,0:09:45.31,0:09:47.33,Flashback,SACHI,0000,0000,0000,,I'll get them back someday.
+Dialogue: 0,0:09:48.04,0:09:49.91,Flashback,SACHI,0000,0000,0000,,Someday, I will.
+Dialogue: 0,0:09:50.43,0:09:53.99,Italics,SACHI/ID,0000,0000,0000,,I failed the challenge I set for myself.
+Dialogue: 0,0:09:53.99,0:09:56.59,Italics,SACHI/ID,0000,0000,0000,,I'm pathetic. That's all there is to say.
+Dialogue: 0,0:09:57.45,0:10:03.04,Narration,WOMAN/NA,0000,0000,0000,,The merfolk's face was that of the woman, \Nbut there was no trace of her beauty,
+Dialogue: 0,0:10:03.04,0:10:05.60,Narration,WOMAN/NA,0000,0000,0000,,as she'd become an unsightly, malevolent spirit.
+Dialogue: 0,0:10:05.91,0:10:07.87,Main,KOITARO,0000,0000,0000,,Mama. Mama.
+Dialogue: 0,0:10:07.87,0:10:10.10,Main,KOITARO,0000,0000,0000,,You look so sad, Mama.
+Dialogue: 0,0:10:10.71,0:10:13.47,Main,KOITARO,0000,0000,0000,,I'll support you, Mama.
+Dialogue: 0,0:10:21.45,0:10:23.95,Main,SHIO,0000,0000,0000,,The nakama had underwear.
+Dialogue: 0,0:10:23.95,0:10:24.95,Main,KYOSHIRO,0000,0000,0000,,Great.
+Dialogue: 0,0:10:24.95,0:10:28.16,Main,FATHER,0000,0000,0000,,Sorry we only had weird shirts, Magi-kun.
+Dialogue: 0,0:10:24.95,0:10:31.71,sign_ArialBlack,SIGN,0000,0000,0000,,{\an8\c&H433444&\3c&HAD8297&\shad0}Fish Cake
+Dialogue: 0,0:10:28.16,0:10:30.19,Main,MAGI,0000,0000,0000,,No, I'm sorry.
+Dialogue: 0,0:10:30.19,0:10:31.71,Main,MOGURA,0000,0000,0000,,That's a nice shirt.
+Dialogue: 0,0:10:32.25,0:10:34.32,Main,TOSHIRO,0000,0000,0000,,Thank you for all of your help.
+Dialogue: 0,0:10:34.32,0:10:36.21,Main,MOTHER,0000,0000,0000,,Not at all. Come back soon.
+Dialogue: 0,0:10:36.45,0:10:38.88,Main,YAEKO,0000,0000,0000,,What's going to happen to the island?
+Dialogue: 0,0:10:39.21,0:10:44.35,Main,FATHER,0000,0000,0000,,We'll manage, though it'll take \Nsome time to deal with everything.
+Dialogue: 0,0:10:44.35,0:10:50.30,Main,FATHER,0000,0000,0000,,Worst case, even if the company goes out of \Nbusiness, we have to figure something out.
+Dialogue: 0,0:10:50.30,0:10:53.72,Main,FATHER,0000,0000,0000,,So don't worry about us \Nand focus on your studies.
+Dialogue: 0,0:10:54.82,0:10:57.86,Main,SHIO,0000,0000,0000,,What? But your specialty is so tasty!
+Dialogue: 0,0:10:57.86,0:10:59.83,Main,SHIO,0000,0000,0000,,Please don't go out of business!
+Dialogue: 0,0:11:00.68,0:11:02.83,Main,FATHER,0000,0000,0000,,That's the most encouraging thing you could say.
+Dialogue: 0,0:11:02.83,0:11:03.74,Main,FATHER,0000,0000,0000,,We'll do our best.
+Dialogue: 0,0:11:04.00,0:11:05.99,Main,YAEKO,0000,0000,0000,,Mori-kun, sorry about the rush.
+Dialogue: 0,0:11:05.99,0:11:09.37,Main,YAEKO,0000,0000,0000,,We have to catch the last ferry.\N Tomorrow's Monday.
+Dialogue: 0,0:11:09.99,0:11:11.07,Main,MORI,0000,0000,0000,,It's fine. Take care.
+Dialogue: 0,0:11:11.07,0:11:13.00,Main,YAEKO,0000,0000,0000,,Also, Yui-chan!
+Dialogue: 0,0:11:14.68,0:11:17.31,Main,YAEKO,0000,0000,0000,,Yui-chan, um...
+Dialogue: 0,0:11:19.60,0:11:22.35,Main,YAEKO,0000,0000,0000,,I don't know what to say. Whatever.
+Dialogue: 0,0:11:22.35,0:11:23.62,Main,YAEKO,0000,0000,0000,,Here. Take this.
+Dialogue: 0,0:11:23.62,0:11:26.61,Main,YAEKO,0000,0000,0000,,I was going to have it delivered \Nto you if you didn't show up.
+Dialogue: 0,0:11:26.61,0:11:28.26,Main,YAEKO,0000,0000,0000,,It's a parting gift.
+Dialogue: 0,0:11:28.26,0:11:29.18,Main,YAEKO,0000,0000,0000,,See you later.
+Dialogue: 0,0:11:31.44,0:11:32.65,Main,YUHACHI,0000,0000,0000,,Sato-san.
+Dialogue: 0,0:11:34.03,0:11:37.29,Main,YUHACHI,0000,0000,0000,,I heard your name is Mogura-san, Sato-san.
+Dialogue: 0,0:11:37.29,0:11:40.86,Main,MOGURA,0000,0000,0000,,That's a contradictory statement,\Nbut yeah, it is.
+Dialogue: 0,0:11:42.04,0:11:47.37,Main,YUHACHI,0000,0000,0000,,Did your grandfather or great-grandfather \Ngo to Celebes Island during the war?
+Dialogue: 0,0:11:47.71,0:11:49.45,Main,YUHACHI,0000,0000,0000,,I knew a guy.
+Dialogue: 0,0:11:49.45,0:11:52.44,Main,YUHACHI,0000,0000,0000,,He spoke a lot and was a little bit strange.
+Dialogue: 0,0:11:52.44,0:11:55.72,Main,YUHACHI,0000,0000,0000,,His face looked like yours, \Nand he had an unusual name.
+Dialogue: 0,0:11:55.72,0:11:57.38,Main,YUHACHI,0000,0000,0000,,I don't think I'd get it wrong.
+Dialogue: 0,0:11:59.29,0:12:00.51,Main,YUHACHI,0000,0000,0000,,Is he alive?
+Dialogue: 0,0:12:01.39,0:12:04.26,Main,MOGURA,0000,0000,0000,,He's... No, he passed away.
+Dialogue: 0,0:12:04.26,0:12:08.43,Main,YUHACHI,0000,0000,0000,,I see. Then place this offering on his altar.
+Dialogue: 0,0:12:08.43,0:12:14.27,Main,YUHACHI,0000,0000,0000,,Unlike my dad and Yaeko, I'm not a good writer,\Nso it's not much of a letter.
+Dialogue: 0,0:12:14.27,0:12:17.90,sign_TimesNewRoman,SIGN,0000,0000,0000,,{\c&H29282A&\3c&H808087&\shad0\fs8\frz11.98\pos(287,201)}Kirihara Yuhachi
+Dialogue: 0,0:12:14.51,0:12:17.91,Main,YUHACHI,0000,0000,0000,,You can read it if you like.
+Dialogue: 0,0:12:27.16,0:12:29.16,sign_TrebuchetMS,SIGN,0000,0000,0000,,{\move(325,190,330,190)\c&H422630&\3c&HD3BFBB&\shad0\frz21.98\fs16\t(1,2000,\fs18)}Please enjoy this carefully baked specialty of the Kirihara Family
+Dialogue: 0,0:12:34.31,0:12:36.29,Main,YUI,0000,0000,0000,,Damn her!
+Dialogue: 0,0:12:36.75,0:12:39.52,Main,YUI,0000,0000,0000,,Women like her are the most black-hearted!
+Dialogue: 0,0:12:39.52,0:12:41.67,Main,YUI,0000,0000,0000,,Centipedes don't scare me!
+Dialogue: 0,0:12:41.92,0:12:43.93,Main,YUI,0000,0000,0000,,I grew up on the island!
+Dialogue: 0,0:12:43.93,0:12:46.20,Main,YUI,0000,0000,0000,,Don't underestimate me!
+Dialogue: 0,0:12:46.20,0:12:47.76,sign_TrebuchetMS,SIGN FX,0000,0000,0000,,{\pos(537,159)\c&H5DDCB3&\3c&H88A135&\shad0\bord3}Clap clap
+Dialogue: 0,0:12:48.00,0:12:52.36,Main,MAGI,0000,0000,0000,,Yae-chan, what were you doing earlier \Nwith the pot we used to store centipedes?
+Dialogue: 0,0:12:57.11,0:12:58.85,Main,MORI,0000,0000,0000,,There's something on the underside of the lid.
+Dialogue: 0,0:13:00.44,0:13:11.12,sign_TrebuchetMS,SIGN,0000,0000,0000,,{\move(105,150,100,145)\an7\fs16\frz18.43\shad0\bord4\c&H543F33&\3c&HC1A398&}If you ever come to Tokyo, \Nlet me know.
+Dialogue: 0,0:13:00.44,0:13:11.12,sign_TrebuchetMS,SIGN PINK,0000,0000,0000,,{\an8\frz6.818\fs16\move(344,280,351,290,10661,10661)\c&H3F2822&\3c&HC39EA0&\shad0}I was going to give this to my cousin,\Nbut you can have this theme park ticket.\NYou should check it out. It's fun.
+Dialogue: 1,0:13:00.80,0:13:04.29,Italics,YAEKO/NA,0000,0000,0000,,If you ever come to Tokyo, let me know.
+Dialogue: 1,0:13:04.29,0:13:08.61,Italics,YAEKO/NA,0000,0000,0000,,I was going to give this to my cousin, \Nbut you can have this theme park ticket.
+Dialogue: 1,0:13:08.61,0:13:11.12,Italics,YAEKO/NA,0000,0000,0000,,You should check it out. It's fun.
+Dialogue: 0,0:13:11.12,0:13:12.83,Main,MORI,0000,0000,0000,,Lucky.
+Dialogue: 0,0:13:16.33,0:13:17.67,sign_TimesNewRoman,SIGN,0000,0000,0000,,{\c&H2F2923&\3c&H889886&\shad0\frz335.3\pos(325,125)\fsp4}Merfolk Island
+Dialogue: 0,0:13:18.39,0:13:19.08,Main,MOGURA,0000,0000,0000,,Magi.
+Dialogue: 0,0:13:20.79,0:13:25.95,Main,MOGURA,0000,0000,0000,,Naturally, they didn't have the \Ninternet or GPS in the Keicho era.
+Dialogue: 0,0:13:25.95,0:13:28.34,Main,MOGURA,0000,0000,0000,,Their maps weren't nearly as precise either.
+Dialogue: 0,0:13:28.64,0:13:32.10,Main,MOGURA,0000,0000,0000,,That's why I like looking at updated maps.
+Dialogue: 0,0:13:32.10,0:13:37.50,Main,MOGURA,0000,0000,0000,,I'm amazed by this era in which \Nyou can pinpoint your exact location.
+Dialogue: 0,0:13:37.50,0:13:39.86,Flashback,MOGURA,0000,0000,0000,,Why are there so many dentists downtown?!
+Dialogue: 0,0:13:40.10,0:13:42.77,Main,MOGURA,0000,0000,0000,,Transportation options were way more limited.
+Dialogue: 0,0:13:42.77,0:13:46.31,Main,MOGURA,0000,0000,0000,,Between checkpoints and bandits, \Nyou couldn't move around freely.
+Dialogue: 0,0:13:46.31,0:13:49.11,Main,MOGURA,0000,0000,0000,,There were no streetlamps,\nso people frequently got lost.
+Dialogue: 0,0:13:49.11,0:13:50.49,Main,MOGURA,0000,0000,0000,,That's why I'd forgotten.
+Dialogue: 0,0:13:51.16,0:13:53.79,Main,MOGURA,0000,0000,0000,,I think I've been to this island before.
+Dialogue: 0,0:13:54.37,0:13:57.12,Main,MOGURA,0000,0000,0000,,It's totally different now, so I couldn't tell.
+Dialogue: 0,0:13:57.52,0:14:01.61,Main,MOGURA,0000,0000,0000,,I traveled for a while, starting \Nin the Warring States era.
+Dialogue: 0,0:14:01.61,0:14:05.34,Main,MOGURA,0000,0000,0000,,Dressing like a priest was \Nconvenient for wandering around.
+Dialogue: 0,0:14:05.85,0:14:10.02,Main,MOGURA,0000,0000,0000,,During times of war, \Nthere are spirits everywhere,
+Dialogue: 0,0:14:10.02,0:14:12.80,Main,MOGURA,0000,0000,0000,,so I tried to collect their flames.
+Dialogue: 0,0:14:13.03,0:14:20.53,Main,MOGURA,0000,0000,0000,,But watching so many young people die makes \Nyou forget what the point of life even is.
+Dialogue: 0,0:14:21.13,0:14:24.19,Main,MOGURA,0000,0000,0000,,Ultimately, I came out even on flames.
+Dialogue: 0,0:14:24.72,0:14:28.08,Main,MOGURA,0000,0000,0000,,I ended up saying something \Nabout paying respects to spirits
+Dialogue: 0,0:14:28.08,0:14:30.66,Main,MOGURA,0000,0000,0000,,because I couldn't stand it anymore.
+Dialogue: 0,0:14:31.04,0:14:35.28,Main,MOGURA,0000,0000,0000,,I went by a lot of names,\Nbut I think I used the name Koetsu,
+Dialogue: 0,0:14:35.28,0:14:38.04,Main,MOGURA,0000,0000,0000,,which means the opposite of Mogura.
+Dialogue: 0,0:14:38.91,0:14:44.04,Main,MOGURA,0000,0000,0000,,Depending on how you honor a spirit,\Nit can turn them into gods or even monsters.
+Dialogue: 0,0:14:44.35,0:14:46.79,Main,MOGURA,0000,0000,0000,,I always stick my nose where it doesn't belong.
+Dialogue: 0,0:14:47.55,0:14:49.47,sign_Arial,SIGN,0000,0000,0000,,{\an4\c&H43322C&\3c&HA68F8A&\shad0\move(465,160,460,170)\frz358.7\t(1,1920,\fs21}Koetsu the priest
+Dialogue: 0,0:14:49.69,0:14:51.64,Main,MAGI,0000,0000,0000,,Koetsu the priest?
+Dialogue: 0,0:14:55.85,0:14:57.85,sign_TimesNewRoman,SIGN,0000,0000,0000,,{\an8\c&H3E343D&\3c&H828288&\shad0\fs18}Private Second-Class Mogura-dono
+Dialogue: 0,0:15:02.85,0:15:07.61,sign_TrebuchetMS,SIGN,0000,0000,0000,,{\an7\fs15\c&H2D2923&\3c&HC3A89D&\shad0}I can see strange things now. \NYou did this, didn't you?\N\N From Kirihara Yuhachi\N\N P.S. I lived a long life. \NThat was you, too, wasn't it? \NThank you.
+Dialogue: 0,0:15:12.36,0:15:20.77,top,HEAD PRIEST,0000,0000,0000,,Kakemakumo kashikoki, izanagi no ookami, \Ntsukushi no himuka no tachibana no...
+Dialogue: 0,0:15:15.37,0:15:17.31,Main,FATHER,0000,0000,0000,,The bow's broken,
+Dialogue: 0,0:15:17.31,0:15:22.67,Main,FATHER,0000,0000,0000,,and this might be the last time we get to \Nsee this bonfire at the merfolk festival.
+Dialogue: 0,0:15:22.67,0:15:24.68,Main,YUHACHI,0000,0000,0000,,Kashikomi, kashikomi.
+Dialogue: 0,0:15:24.68,0:15:26.87,Main,YUHACHI,0000,0000,0000,,If that happens, starting next year,
+Dialogue: 0,0:15:26.87,0:15:31.72,Main,YUHACHI,0000,0000,0000,,we can hold a new festival to honor \Nall the spirits on the island.
+Dialogue: 0,0:15:32.59,0:15:38.43,Main,YUHACHI,0000,0000,0000,,After all, the living pay their respects \Nso that they can move forward.
+Dialogue: 0,0:15:51.61,0:15:54.58,Main,MOGURA,0000,0000,0000,,I'm glad I came.
+Dialogue: 0,0:15:54.58,0:15:56.49,Main,MOGURA,0000,0000,0000,,Thanks, Yae-chan.
+Dialogue: 0,0:15:58.17,0:16:01.96,Main,MOGURA,0000,0000,0000,,And, you know, life does have some meaning.
+Dialogue: 0,0:16:09.32,0:16:11.46,sign_Verdana,SIGN,0000,0000,0000,,{\an8\c&HEAD2A7&\3c&HC19853&\shad0\bord3}Panorama Island
+Dialogue: 0,0:16:11.46,0:16:13.47,Sign_Basic,SIGN,0000,0000,0000,,{\fnArial\b1\c&H65615F&\3c&H2B2C2A&\shad0\pos(383.333,138.667)\fsp6}Drawer Street
+Dialogue: 0,0:16:24.29,0:16:26.49,Main,KYOKO,0000,0000,0000,,It's pouring again today.
+Dialogue: 0,0:16:25.00,0:16:27.86,sign_Arial,SIGN,0000,0000,0000,,{\pos(79,205)\fs15\shad0\bord3\c&H161518&\3c&HF6F6F6&\fad(421,1)}Purchased
+Dialogue: 0,0:16:30.07,0:16:32.40,Sign_Basic,SIGN,0000,0000,0000,,{\c&HAA977E&\3c&HC2AB8C&\shad0\fax-0.25\fs15\fsp6\move(320,50,320,110)\frz3.753}Yen
+Dialogue: 0,0:16:38.93,0:16:45.00,Italics,MAGI/ID,0000,0000,0000,,I brought this for him, but walking through \Nhere on a gloomy rainy day scares me.
+Dialogue: 0,0:16:55.95,0:17:02.33,Italics,MAGI/ID,0000,0000,0000,,I've never seen anyone in here,\Nbut it's in good shape despite that.
+Dialogue: 0,0:17:03.39,0:17:07.31,Italics,MAGI/ID,0000,0000,0000,,There's stuff strewn about,\Nbut without human intervention,
+Dialogue: 0,0:17:07.31,0:17:10.02,Italics,MAGI/ID,0000,0000,0000,,this place should be more run-down.
+Dialogue: 0,0:17:10.60,0:17:16.61,Italics,MAGI/ID,0000,0000,0000,,I feel like the plants would be growing \Nmore wildly without maintenance.
+Dialogue: 0,0:17:17.01,0:17:18.47,sign_Impact,SIGN FX,0000,0000,0000,,{\an8\fs30\fad(296,372)\pos(143,30)\c&HF590B5&\3c&H761612&\shad0\bord3}Chill
+Dialogue: 0,0:17:18.55,0:17:19.51,sign_Verdana,SIGN FX,0000,0000,0000,,{\fad(174,202)\c&H701623&\3c&HE69464&\shad0\bord4\move(133,124,104,108,7,591)}Shiver
+Dialogue: 0,0:17:20.16,0:17:23.11,Italics,MAGI/ID,0000,0000,0000,,Thinking about it gives me chills.
+Dialogue: 0,0:17:23.11,0:17:25.20,Italics,MAGI/ID,0000,0000,0000,,Maybe I'll just go home.
+Dialogue: 0,0:17:39.01,0:17:40.25,Main,MAGI,0000,0000,0000,,Um, excuse me.
+Dialogue: 0,0:17:40.89,0:17:42.89,Main,MAGI,0000,0000,0000,,Is Mogura in?
+Dialogue: 0,0:17:44.87,0:17:47.18,Main,MAGI,0000,0000,0000,,I was going to give this to him.
+Dialogue: 0,0:17:47.18,0:17:50.31,Main,UKIGUMO,0000,0000,0000,,I'm not sure. He might be out.
+Dialogue: 0,0:17:50.31,0:17:52.75,Main,UKIGUMO,0000,0000,0000,,Eggs are on sale today.
+Dialogue: 0,0:17:52.75,0:17:55.01,Main,UKIGUMO,0000,0000,0000,,If you'd like, I can hold onto that for you.
+Dialogue: 0,0:17:55.01,0:17:56.40,Main,UKIGUMO,0000,0000,0000,,I'll make sure he gets it.
+Dialogue: 0,0:17:56.40,0:17:58.66,Main,MAGI,0000,0000,0000,,Thank you.
+Dialogue: 0,0:17:59.24,0:18:00.62,Italics,MAGI/ID,0000,0000,0000,,Now that I think about it,
+Dialogue: 0,0:18:00.62,0:18:05.66,Italics,MAGI/ID,0000,0000,0000,,is it okay for me to interact with \Nthis person when Mogura's not here?
+Dialogue: 0,0:18:04.18,0:18:04.68,sign_Verdana,SIGN FX,0000,0000,0000,,{\pos(205,130)\c&HCD7EB9&\shad0}Rustle rustle
+Dialogue: 0,0:18:05.18,0:18:05.66,sign_Verdana,SIGN FX,0000,0000,0000,,{\pos(205,130)\c&HCD7EB9&\shad0}Rustle rustle
+Dialogue: 0,0:18:05.99,0:18:11.21,Italics,MAGI/ID,0000,0000,0000,,Maybe I shouldn't pry,\Nbut I have so many questions.
+Dialogue: 0,0:18:14.68,0:18:16.59,Main,UKIGUMO,0000,0000,0000,,Is there liquor in these?
+Dialogue: 0,0:18:16.59,0:18:18.72,Main,MAGI,0000,0000,0000,,Huh? Oh, yes.
+Dialogue: 0,0:18:18.95,0:18:22.14,Main,UKIGUMO,0000,0000,0000,,That's a shame. He won't be able to eat these.
+Dialogue: 0,0:18:22.14,0:18:24.83,Main,UKIGUMO,0000,0000,0000,,May I have them instead?
+Dialogue: 0,0:18:24.83,0:18:26.65,Main,MAGI,0000,0000,0000,,Uh, sure. Go ahead.
+Dialogue: 0,0:18:26.65,0:18:28.31,Main,UKIGUMO,0000,0000,0000,,Thank you.
+Dialogue: 0,0:18:28.31,0:18:31.01,Main,MAGI,0000,0000,0000,,Is he allergic or something?
+Dialogue: 0,0:18:31.01,0:18:32.46,Main,MAGI,0000,0000,0000,,Can he not eat sweets either?
+Dialogue: 0,0:18:32.46,0:18:35.95,Main,MAGI,0000,0000,0000,,He might've said he doesn't \Ndrink when we first met.
+Dialogue: 0,0:18:36.41,0:18:38.08,Main,UKIGUMO,0000,0000,0000,,An allergy?
+Dialogue: 0,0:18:38.08,0:18:40.45,Main,UKIGUMO,0000,0000,0000,,Yes, perhaps you could call it that.
+Dialogue: 0,0:18:40.81,0:18:43.33,Main,UKIGUMO,0000,0000,0000,,He can have as much as is used in cooking.
+Dialogue: 0,0:18:43.33,0:18:47.32,Main,UKIGUMO,0000,0000,0000,,After all, people don't cook \Nwith liquor for the alcohol.
+Dialogue: 0,0:18:47.77,0:18:49.99,Main,UKIGUMO,0000,0000,0000,,But he cannot consume liquor as an indulgence.
+Dialogue: 0,0:18:49.99,0:18:51.35,Main,UKIGUMO,0000,0000,0000,,He cannot have any.
+Dialogue: 0,0:18:59.79,0:19:01.72,Main,UKIGUMO,0000,0000,0000,,I'll make sure he gets this.
+Dialogue: 0,0:19:05.32,0:19:07.09,Main,UKIGUMO,0000,0000,0000,,May I pass?
+Dialogue: 0,0:19:07.09,0:19:08.46,Main,MAGI,0000,0000,0000,,Oh, excuse me.
+Dialogue: 0,0:19:08.46,0:19:10.11,Main,UKIGUMO,0000,0000,0000,,Thank you.
+Dialogue: 0,0:19:10.11,0:19:11.73,Main,UKIGUMO,0000,0000,0000,,Pardon these narrow streets.
+Dialogue: 0,0:19:15.32,0:19:17.69,Italics,MAGI/ID,0000,0000,0000,,What is with this atmosphere?
+Dialogue: 0,0:19:17.69,0:19:20.70,Italics,MAGI/ID,0000,0000,0000,,In a word, it's truly bizarre.
+Dialogue: 0,0:19:23.69,0:19:26.58,Italics,MAGI/ID,0000,0000,0000,,She was looking at Maggie-kun, wasn't she?
+Dialogue: 0,0:19:26.87,0:19:27.58,Main,MAGI,0000,0000,0000,,Excuse me.
+Dialogue: 0,0:19:30.99,0:19:33.75,Main,MAGI,0000,0000,0000,,You can see him, can't you?
+Dialogue: 0,0:19:33.99,0:19:36.25,Main,UKIGUMO,0000,0000,0000,,Yes, I can.
+Dialogue: 0,0:19:37.09,0:19:41.24,Main,MAGI,0000,0000,0000,,Um... Are there other people here?
+Dialogue: 0,0:19:41.24,0:19:43.20,Main,UKIGUMO,0000,0000,0000,,Yes, there are.
+Dialogue: 0,0:19:43.20,0:19:46.01,Main,UKIGUMO,0000,0000,0000,,Anyone capable of noticing this \Nstreet is free to travel through it.
+Dialogue: 0,0:19:46.59,0:19:49.64,Main,MAGI,0000,0000,0000,,Who exactly is Mogura?
+Dialogue: 0,0:19:50.37,0:19:51.77,Main,UKIGUMO,0000,0000,0000,,He's a human.
+Dialogue: 0,0:19:52.03,0:19:55.02,Main,MAGI,0000,0000,0000,,Uh, yeah. I'm sure he is.
+Dialogue: 0,0:19:55.44,0:19:57.86,Main,UKIGUMO,0000,0000,0000,,Though he was originally a god.
+Dialogue: 0,0:20:04.47,0:20:08.62,Italics,MAGI/ID,0000,0000,0000,,Honestly, my first reaction was \N"Yeah, I had a feeling."
+Dialogue: 0,0:20:09.01,0:20:13.29,Main,UKIGUMO,0000,0000,0000,,He doesn't drink because he used to be a god.
+Dialogue: 0,0:20:13.29,0:20:22.76,sign_TimesNewRoman,SIGN,0000,0000,0000,,{\an8\pos(345,20)\c&H191225&\3c&HF4FBFC&\shad0\bord4}Offering
+Dialogue: 0,0:20:13.68,0:20:17.07,Main,UKIGUMO,0000,0000,0000,,Liquor is an offering made to the gods.
+Dialogue: 0,0:20:17.07,0:20:21.29,Main,UKIGUMO,0000,0000,0000,,Fallen gods have no right to consume it.
+Dialogue: 0,0:20:21.29,0:20:22.76,Main,UKIGUMO,0000,0000,0000,,That's how it works.
+Dialogue: 0,0:20:24.63,0:20:28.97,Main,UKIGUMO,0000,0000,0000,,His name used to be Ookamuzumi-no-yumi.
+Dialogue: 0,0:20:28.97,0:20:31.00,Main,UKIGUMO,0000,0000,0000,,He can no longer call himself that.
+Dialogue: 0,0:20:31.00,0:20:35.02,Main,UKIGUMO,0000,0000,0000,,There is nothing forbidding \Nyou from interacting with him.
+Dialogue: 0,0:20:35.02,0:20:38.04,Main,UKIGUMO,0000,0000,0000,,That said, I wouldn't recommend it.
+Dialogue: 0,0:20:38.44,0:20:40.78,Main,MAGI,0000,0000,0000,,Who are you?
+Dialogue: 0,0:20:41.28,0:20:42.44,Main,UKIGUMO,0000,0000,0000,,His lover.
+Dialogue: 0,0:20:42.44,0:20:43.61,Main,MAGI,0000,0000,0000,,Mogura's?
+Dialogue: 0,0:20:43.61,0:20:44.61,Main,UKIGUMO,0000,0000,0000,,Just kidding.
+Dialogue: 0,0:20:44.61,0:20:45.57,Main,MAGI,0000,0000,0000,,What?
+Dialogue: 0,0:20:48.47,0:20:50.79,Main,UKIGUMO,0000,0000,0000,,I'm just his jailer.
+Dialogue: 0,0:20:51.04,0:20:56.16,Main,UKIGUMO,0000,0000,0000,,Because I am a jailer and not a \Nformer god, I {\i1}can{\i0} consume liquor.
+Dialogue: 0,0:20:56.59,0:20:59.71,Main,UKIGUMO,0000,0000,0000,,Liquor tastes good when mixed with ramune.
+Dialogue: 0,0:21:01.77,0:21:03.68,Main,UKIGUMO,0000,0000,0000,,I do not smoke tobacco.
+Dialogue: 0,0:21:04.04,0:21:08.86,Main,UKIGUMO,0000,0000,0000,,Ramune is one of the best \Nhuman-made indulgences.
+Dialogue: 0,0:21:08.86,0:21:12.15,Main,UKIGUMO,0000,0000,0000,,Black Thunder chocolate and shrimp \Nchips are dangerously tasty,
+Dialogue: 0,0:21:12.15,0:21:13.98,Main,UKIGUMO,0000,0000,0000,,so one must be careful not to overindulge.
+Dialogue: 0,0:21:14.73,0:21:20.06,Main,MAGI,0000,0000,0000,,Um, sorry for asking so many questions,\Nbut what's your name?
+Dialogue: 0,0:21:20.32,0:21:23.95,Main,UKIGUMO,0000,0000,0000,,Forgive me. My name is Ukigumo.
+Dialogue: 0,0:21:23.95,0:21:25.78,Main,UKIGUMO,0000,0000,0000,,You may also call me "candy seller."
+Dialogue: 0,0:21:27.28,0:21:30.16,sign_TimesNewRoman,SIGN,0000,0000,0000,,{\move(220,265,345,265)\c&H3A2C2E&\3c&HBCB7B1&\shad0\frz358.2\fsp5}Mogura Bath
+Dialogue: 0,0:21:28.64,0:21:33.62,Italics,MAGI/ID,0000,0000,0000,,Come to think of it, "Ukigumo" \Nwas written on the bath house.
+Dialogue: 0,0:21:30.16,0:21:33.62,sign_TimesNewRoman,SIGN,0000,0000,0000,,{\pos(250,85)\c&H24272A&\3c&H8392A2&\shad0\bord4}Ukigumo
+Dialogue: 0,0:21:35.55,0:21:39.13,Main,UKIGUMO,0000,0000,0000,,I manage most of the bath house.
+Dialogue: 0,0:21:39.40,0:21:40.09,Main,MAGI,0000,0000,0000,,What?
+Dialogue: 0,0:21:40.44,0:21:45.26,Main,UKIGUMO,0000,0000,0000,,Only one room is "his home," which he created,
+Dialogue: 0,0:21:45.26,0:21:50.05,Main,UKIGUMO,0000,0000,0000,,although he also uses the entire second floor.
+Dialogue: 0,0:21:50.36,0:21:53.56,Italics,MAGI/ID,0000,0000,0000,,It gave me chills when she said \Nthat as though she read my mind.
+Dialogue: 0,0:21:53.56,0:21:55.61,Main,UKIGUMO,0000,0000,0000,,Oh, he's here.
+Dialogue: 0,0:21:56.84,0:22:01.36,Italics,MAGI/ID,0000,0000,0000,,However, his affability that \Nclears away those chills...
+Dialogue: 0,0:22:02.84,0:22:04.98,Italics,MAGI/ID,0000,0000,0000,,is certainly godlike.
+
