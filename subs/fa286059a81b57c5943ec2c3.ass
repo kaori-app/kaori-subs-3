@@ -1,0 +1,502 @@
+[Script Info]
+Title: [smol] Given 07
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,74,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,2,200,200,56,1
+Style: Default Italics,Gandhi Sans,74,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,-1,0,0,100,100,0,0,1,3.6,1.5,2,200,200,56,1
+Style: Default Top,Gandhi Sans,74,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,8,200,200,56,1
+Style: Given ED Tradu,Fontin Sans Rg,49,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.8,0,2,75,75,42,1
+Style: Given OP Tradu,Linux Biolinum G,68,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,75,75,48,1
+Style: sign_17310_183_Music_Room,Times New Roman,60,&H00455D59,&H000019FF,&H00B3CFC9,&H00000000,0,0,0,0,100,100,0,25,1,9,0,2,369,1197,714,1
+Style: sign_25494_264_Great_,Arial,66,&H009893FF,&H000019FF,&H00EEF7FE,&H00000000,-1,0,0,0,100,100,0,15,1,9,0,2,129,1575,843,1
+Style: sign_25494_265_Passing_Grade,Arial,60,&H0045C1EE,&H000019FF,&H00EEF7FE,&H00000000,-1,0,0,0,100,100,0,15,1,9,0,2,12,1440,582,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:31.03,0:00:31.82,Default,chptr,0,0,0,,{OP}
+Dialogue: 10,0:02:01.00,0:02:06.54,Default,chptr,0,0,0,,{Part A}
+Dialogue: 10,0:11:57.97,0:11:57.97,Default,chptr,0,0,0,,{Part B}
+Dialogue: 0,0:21:06.01,0:21:06.81,Default,chptr,0,0,0,,{ED}
+Dialogue: 10,0:00:07.13,0:00:14.97,Default Italics,Aki,0,0,0,,I thought that love would be softer, \Nsweeter, and kinder.
+Dialogue: 10,0:00:16.27,0:00:21.85,Default Italics,Aki,0,0,0,,I found out with my first love \Nthat those thoughts were just a happy delusion.
+Dialogue: 10,0:00:23.48,0:00:25.36,Default Italics,Aki,0,0,0,,Falling in love with someone
+Dialogue: 10,0:00:25.78,0:00:28.99,Default Italics,Aki,0,0,0,,is something much more violent, \Nlike having your flesh ripped apart.
+Dialogue: 10,0:02:06.54,0:02:07.75,Default,Haru,0,0,0,,That was pretty good, no?
+Dialogue: 10,0:02:07.75,0:02:10.51,Default,Ritsu,0,0,0,,Honestly, I like it better than before.
+Dialogue: 10,0:02:10.51,0:02:11.96,Default,Haru,0,0,0,,Right?!
+Dialogue: 10,0:02:11.96,0:02:13.13,Default,Haru,0,0,0,,Akihiko!
+Dialogue: 10,0:02:13.63,0:02:15.80,Default,Aki,0,0,0,,Yay for Haruki. Yay.
+Dialogue: 10,0:02:15.80,0:02:17.89,Default,Haru,0,0,0,,That's sexual harassment, damn it!
+Dialogue: 10,0:02:30.36,0:02:33.70,Default Italics,Aki,0,0,0,,Mafuyu hasn't been able to write \Na single line of his song since then.
+Dialogue: 10,0:02:35.53,0:02:38.91,Default Italics,Aki,0,0,0,,Though, I mean, that's to be expected...
+Dialogue: 10,0:02:40.24,0:02:42.04,Default,Ritsu,0,0,0,,Hey, Mafuyu.
+Dialogue: 10,0:02:42.62,0:02:44.79,Default,Ritsu,0,0,0,,Are you actually practicing?
+Dialogue: 10,0:02:45.79,0:02:46.67,Default,Haru,0,0,0,,Hey, whoa...
+Dialogue: 10,0:02:46.67,0:02:48.00,Default,Ritsu,0,0,0,,What the hell was that?
+Dialogue: 10,0:02:48.00,0:02:48.79,Default,Haru,0,0,0,,Now, now...
+Dialogue: 10,0:02:48.79,0:02:50.67,Default,Ritsu,0,0,0,,Are you serious about this or not?
+Dialogue: 10,0:02:50.67,0:02:51.55,Default,Mafu,0,0,0,,I am.
+Dialogue: 10,0:02:51.55,0:02:52.21,Default,Ritsu,0,0,0,,Huh?!
+Dialogue: 10,0:02:52.21,0:02:53.42,Default,Haru,0,0,0,,H-Hey!
+Dialogue: 10,0:02:53.42,0:02:55.84,Default,Ritsu,0,0,0,,You haven't improved at all!
+Dialogue: 10,0:02:55.84,0:02:57.84,Default,Ritsu,0,0,0,,And you keep making the same mistakes!
+Dialogue: 10,0:02:57.26,0:02:57.84,Default Top,Haru,0,0,0,,Hey!
+Dialogue: 10,0:02:58.18,0:02:59.00,Default,Ritsu,0,0,0,,If you aren't serious—
+Dialogue: 10,0:02:59.00,0:03:01.10,Default,Haru,0,0,0,,Stop! Ue!
+Dialogue: 10,0:03:01.10,0:03:03.35,Default,Haru,0,0,0,,Don't just go off without letting him respond!
+Dialogue: 10,0:03:03.35,0:03:04.60,Default,Haru,0,0,0,,Don't corner him like that!
+Dialogue: 10,0:03:05.02,0:03:07.15,Default,Haru,0,0,0,,Besides, {\i1}you've{\i0} been weird lately, too!
+Dialogue: 10,0:03:14.03,0:03:15.40,Default,Aki,0,0,0,,Let's call it for today.
+Dialogue: 10,0:03:17.45,0:03:20.53,Default Italics,Aki,0,0,0,,If this goes any further, our band's going to fall apart.
+Dialogue: 10,0:03:24.41,0:03:26.50,Default,Mafu,0,0,0,,You see, I...
+Dialogue: 10,0:03:27.54,0:03:31.63,Default,Mafu,0,0,0,,had someone I really, truly loved.
+Dialogue: 10,0:03:38.38,0:03:39.01,Default,Aki,0,0,0,,Here.
+Dialogue: 10,0:03:44.27,0:03:45.43,Default,Aki,0,0,0,,It's on me!
+Dialogue: 10,0:03:45.43,0:03:46.52,Default,Ritsu,0,0,0,,Thanks?!
+Dialogue: 10,0:03:56.86,0:04:00.36,Default,Aki,0,0,0,,Hey, you seem pretty worn out lately.
+Dialogue: 10,0:04:01.07,0:04:02.87,Default,Aki,0,0,0,,What gives?
+Dialogue: 10,0:04:04.54,0:04:06.54,Default,Aki,0,0,0,,You can't seem to concentrate at all.
+Dialogue: 10,0:04:07.04,0:04:08.54,Default,Aki,0,0,0,,You're in no place to lecture others.
+Dialogue: 10,0:04:09.87,0:04:13.13,Default,Aki,0,0,0,,I never figured you to be the moody type.
+Dialogue: 10,0:04:14.25,0:04:15.05,Default,Ritsu,0,0,0,,Right.
+Dialogue: 10,0:04:20.05,0:04:23.81,Default,Aki,0,0,0,,So, I'm just gonna come out and say it.
+Dialogue: 10,0:04:24.60,0:04:26.52,Default,Aki,0,0,0,,Did something happen between you and Mafuyu?
+Dialogue: 10,0:04:28.10,0:04:30.31,Default,Aki,0,0,0,,Heh. Just kidding...
+Dialogue: 10,0:04:40.91,0:04:43.32,Default,Aki,0,0,0,,Wait, what?! You already put your mitts on him?!
+Dialogue: 10,0:04:43.32,0:04:44.33,Default,Ritsu,0,0,0,,Huh?!
+Dialogue: 10,0:04:45.03,0:04:46.66,Default,Aki,0,0,0,,I always figured you'd be a late bloomer...
+Dialogue: 10,0:04:46.66,0:04:48.79,Default,Ritsu,0,0,0,,Hey! What the hell does that mean?!
+Dialogue: 10,0:04:48.79,0:04:51.29,Default,Ritsu,0,0,0,,Wait, what do you even think happened?!
+Dialogue: 10,0:04:51.29,0:04:53.00,Default,Ritsu,0,0,0,,Put my mitts on him? Late bloomer?!
+Dialogue: 10,0:04:53.00,0:04:56.75,Default,Aki,0,0,0,,What do I think happened?! Do you even \Nrealize what your face looks like right now?!
+Dialogue: 10,0:04:57.38,0:05:00.09,Default,Ritsu,0,0,0,,Wh-What does it look like?
+Dialogue: 10,0:05:00.59,0:05:03.47,Default,Aki,0,0,0,,Your face basically says, "I'm in love with Mafuyu."
+Dialogue: 10,0:05:09.27,0:05:11.39,Default,Aki,0,0,0,,Uesama, on your feet.
+Dialogue: 10,0:05:11.98,0:05:13.48,Default,Aki,0,0,0,,Get a grip.
+Dialogue: 10,0:05:21.45,0:05:23.24,Default,Ritsu,0,0,0,,I-I...
+Dialogue: 10,0:05:23.24,0:05:25.28,Default,Ritsu,0,0,0,,I, uh...
+Dialogue: 10,0:05:27.20,0:05:28.66,Default,Ritsu,0,0,0,,Is there something wrong with me?!
+Dialogue: 10,0:05:31.58,0:05:32.67,Default,Aki,0,0,0,,No?
+Dialogue: 10,0:05:33.79,0:05:35.17,Default,Aki,0,0,0,,What's wrong about it?
+Dialogue: 10,0:05:36.21,0:05:37.88,Default,Aki,0,0,0,,That you like a guy?
+Dialogue: 10,0:05:38.38,0:05:42.93,Default,Aki,0,0,0,,"I'm only supposed to be into girls," or something?
+Dialogue: 10,0:05:43.68,0:05:45.18,Default,Aki,0,0,0,,Don't worry.
+Dialogue: 10,0:05:45.18,0:05:49.06,Default,Aki,0,0,0,,That's what I thought about myself, \Nbut I've been with guys, too.
+Dialogue: 10,0:05:53.44,0:05:54.98,Default,Aki,0,0,0,,That was a long time ago, though.
+Dialogue: 10,0:05:58.65,0:06:01.03,Default,Aki,0,0,0,,Or are you gonna say there's \Nsomething wrong with {\i1}me{\i0}?
+Dialogue: 10,0:06:02.36,0:06:06.95,Default,Aki,0,0,0,,Either way, Mafuyu's writing this song \Nbecause you asked him to.
+Dialogue: 10,0:06:07.87,0:06:10.37,Default,Aki,0,0,0,,You owe it to him to be a little more supportive.
+Dialogue: 10,0:06:14.33,0:06:17.54,Default,Ritsu,0,0,0,,But I just... I really don't know...
+Dialogue: 10,0:06:18.59,0:06:21.59,Default,Ritsu,0,0,0,,Is it okay to admit that I have these feelings?
+Dialogue: 10,0:06:26.01,0:06:27.47,Default,Aki,0,0,0,,Let's go.
+Dialogue: 10,0:06:27.47,0:06:28.26,Default,Ritsu,0,0,0,,'Kay.
+Dialogue: 10,0:06:42.23,0:06:43.21,Default,Girl,0,0,0,,Ayano!
+Dialogue: 10,0:06:44.70,0:06:45.82,Default,Girl,0,0,0,,Could you take these?
+Dialogue: 10,0:06:45.82,0:06:46.91,Default,Kasa,0,0,0,,What?
+Dialogue: 10,0:06:46.91,0:06:49.49,Default,Girl,0,0,0,,Oh, come on. Your next class \Nis in another room, isn't it?
+Dialogue: 10,0:06:49.91,0:06:51.04,Default,Girl,0,0,0,,It'll be on your way.
+Dialogue: 10,0:06:51.04,0:06:52.20,Default,Kasa,0,0,0,,Jeez...
+Dialogue: 10,0:06:52.20,0:06:53.20,Default,Ritsu,0,0,0,,I'll help.
+Dialogue: 10,0:06:53.75,0:06:54.58,Default,Kasa,0,0,0,,Huh?
+Dialogue: 10,0:06:56.33,0:06:57.71,Default,Ritsu,0,0,0,,They're pretty heavy, right?
+Dialogue: 10,0:07:00.29,0:07:01.67,Default,Ueki,0,0,0,,Come on, let's go.
+Dialogue: 10,0:07:01.67,0:07:04.01,Default,Ita,0,0,0,,Why, though?! Aren't you curious?
+Dialogue: 10,0:07:05.34,0:07:06.13,Default,Ueki,0,0,0,,Sato.
+Dialogue: 10,0:07:06.13,0:07:07.51,Default,Ita,0,0,0,,Hey, come look!
+Dialogue: 10,0:07:14.27,0:07:16.02,Default,Ritsu,0,0,0,,That's that. Now, let's head ba—
+Dialogue: 10,0:07:18.02,0:07:19.98,Default,Ita,0,0,0,,Do I sense a plot twist?!
+Dialogue: 10,0:07:19.98,0:07:21.77,Default,Ueki,0,0,0,,Hey, stop creeping.
+Dialogue: 10,0:07:23.48,0:07:25.82,Default,Kasa,0,0,0,,Why are you being so nice to me?
+Dialogue: 10,0:07:27.78,0:07:31.62,Default,Kasa,0,0,0,,I said something so awful to you...
+Dialogue: 10,0:07:32.41,0:07:34.91,Default,Ritsu,0,0,0,,Huh? Wait, what? Something awful?
+Dialogue: 10,0:07:36.00,0:07:37.79,Default,Kasa,0,0,0,,About Sato...
+Dialogue: 10,0:07:37.79,0:07:39.42,Default,Ritsu,0,0,0,,Oh...
+Dialogue: 10,0:07:40.46,0:07:44.92,Default,Kasa,0,0,0,,I knew it was petty of me \Nto bring up those rumors, so...
+Dialogue: 10,0:07:46.09,0:07:49.39,Default,Kasa,0,0,0,,I thought you'd never speak to me again.
+Dialogue: 10,0:07:52.81,0:07:56.06,Default,Ritsu,0,0,0,,I mean, it was kinda petty.
+Dialogue: 10,0:07:58.19,0:08:01.48,Default,Ritsu,0,0,0,,But I guess I'm glad I found out... or something.
+Dialogue: 10,0:08:01.94,0:08:04.69,Default,Ritsu,0,0,0,,So, like... we're even, okay?
+Dialogue: 10,0:08:08.45,0:08:11.66,Default,Ita,0,0,0,,Seriously, why is Uenoyama so popular?!
+Dialogue: 10,0:08:11.66,0:08:12.41,Default,Mafu,0,0,0,,Yeah.
+Dialogue: 10,0:08:12.41,0:08:15.87,Default,Ita,0,0,0,,The jerk's never even thinking about anything!
+Dialogue: 10,0:08:15.87,0:08:16.50,Default,Mafu,0,0,0,,Yeah.
+Dialogue: 10,0:08:21.33,0:08:26.84,Default,Mafu,0,0,0,,Uenoyama is really... genuinely kind to everyone.
+Dialogue: 10,0:08:29.18,0:08:29.97,Default,Ita,0,0,0,,Oh, yeah!
+Dialogue: 10,0:08:31.18,0:08:32.89,Default,Ita,0,0,0,,You guys are putting on a live show?
+Dialogue: 10,0:08:33.39,0:08:35.35,Default,Ita,0,0,0,,We'll come see you guys. Right?
+Dialogue: 10,0:08:35.35,0:08:36.31,Default,Ueki,0,0,0,,Hey.
+Dialogue: 10,0:08:36.81,0:08:40.44,Default,Ita,0,0,0,,We both love music! Break a leg!
+Dialogue: 10,0:08:41.27,0:08:42.31,Default,Mafu,0,0,0,,'Kay.
+Dialogue: 10,0:08:42.31,0:08:45.27,Default,Ita,0,0,0,,And let's play basketball during lunch again sometime.
+Dialogue: 10,0:08:45.27,0:08:46.69,Default,Ita,0,0,0,,We'll be waiting.
+Dialogue: 10,0:08:47.90,0:08:48.61,Default,Mafu,0,0,0,,'Kay.
+Dialogue: 10,0:08:49.32,0:08:52.66,Default,Ita,0,0,0,,But man, I can't wait!
+Dialogue: 10,0:08:52.66,0:08:58.12,Default,Mafu,0,0,0,,I see... So people really do go \Nto live shows to listen to people perform...
+Dialogue: 10,0:08:58.12,0:09:00.33,Default,Ita,0,0,0,,Of course they do!
+Dialogue: 10,0:09:02.92,0:09:08.30,Default Italics,Mafu,0,0,0,,What is it that I want to tell those people?
+Dialogue: 10,0:09:17.10,0:09:19.68,Default,Haru,0,0,0,,Mafuyu's gotten better.
+Dialogue: 10,0:09:19.68,0:09:22.35,Default,Aki,0,0,0,,He seriously just improves outta nowhere.
+Dialogue: 10,0:09:22.81,0:09:23.85,Default,Aki,0,0,0,,Hey...
+Dialogue: 10,0:09:23.85,0:09:24.77,Default,Aki,0,0,0,,Huh?
+Dialogue: 10,0:09:28.73,0:09:30.99,Default,Haru,0,0,0,,And he's out like a light bulb, just like that.
+Dialogue: 10,0:09:30.99,0:09:32.66,Default,Aki,0,0,0,,Guess this is a good time for a break.
+Dialogue: 10,0:09:32.66,0:09:34.03,Default,Aki,0,0,0,,Haruki, let's go have a smoke.
+Dialogue: 10,0:09:34.03,0:09:34.99,Default,Haru,0,0,0,,Yeah, sure.
+Dialogue: 10,0:09:37.16,0:09:38.41,Default,Aki,0,0,0,,Keep an eye on that.
+Dialogue: 10,0:09:38.41,0:09:39.62,Default,Ritsu,0,0,0,,Sure.
+Dialogue: 10,0:09:39.62,0:09:41.21,Default,Haru,0,0,0,,What?
+Dialogue: 10,0:09:55.51,0:09:57.39,Default Italics,Ritsu,0,0,0,,Come to think of it...
+Dialogue: 10,0:09:57.85,0:09:59.89,Default Italics,Ritsu,0,0,0,,The first time we met, he was sleeping like this, too.
+Dialogue: 10,0:10:00.64,0:10:04.65,Default Italics,Ritsu,0,0,0,,You could practically see the "Zzz" above his head.
+Dialogue: 10,0:10:09.40,0:10:12.65,Default Italics,Ritsu,0,0,0,,No, wait! My heart totally didn't skip a beat just now!
+Dialogue: 10,0:10:15.87,0:10:17.91,Default Italics,Ritsu,0,0,0,,He is actually asleep, right?
+Dialogue: 10,0:10:19.16,0:10:21.12,Default Italics,Ritsu,0,0,0,,His fingers...
+Dialogue: 10,0:10:21.12,0:10:23.25,Default Italics,Ritsu,0,0,0,,He's popped some new blisters.
+Dialogue: 10,0:10:24.29,0:10:25.58,Default Italics,Ritsu,0,0,0,,His fingertips...
+Dialogue: 10,0:10:26.34,0:10:28.88,Default Italics,Ritsu,0,0,0,,are already callusing like a pro's.
+Dialogue: 10,0:10:30.92,0:10:33.30,Default Italics,Ritsu,0,0,0,,Guess I used to be like this, too...
+Dialogue: 10,0:10:34.88,0:10:36.18,Default,Mafu,0,0,0,,Um...
+Dialogue: 10,0:10:37.22,0:10:38.47,Default,Mafu,0,0,0,,Uenoyama?
+Dialogue: 10,0:10:40.60,0:10:41.93,Default,Ritsu,0,0,0,,Y-You, you're—
+Dialogue: 10,0:10:41.93,0:10:42.85,Default,Mafu,0,0,0,,I'm awake.
+Dialogue: 10,0:10:42.85,0:10:44.19,Default,Ritsu,0,0,0,,R-Right...
+Dialogue: 10,0:10:45.39,0:10:46.40,Default,Mafu,0,0,0,,Sorry.
+Dialogue: 10,0:10:47.10,0:10:50.44,Default,Mafu,0,0,0,,I haven't gotten anywhere at all with the song yet...
+Dialogue: 10,0:10:52.32,0:10:56.20,Default,Ritsu,0,0,0,,Well, there's still time... So just keep at it.
+Dialogue: 10,0:10:57.53,0:10:58.28,Default,Mafu,0,0,0,,'Kay.
+Dialogue: 10,0:11:00.03,0:11:01.53,Default Italics,Ritsu,0,0,0,,Honestly...
+Dialogue: 10,0:11:02.17,0:11:04.46,Default Italics,Ritsu,0,0,0,,I'm scared of the song he's going to come up with.
+Dialogue: 10,0:11:05.92,0:11:08.92,Default Italics,Ritsu,0,0,0,,I don't want to hear a song \Nabout Mafuyu being in love with someone else.
+Dialogue: 10,0:11:10.59,0:11:11.71,Default,Haru,0,0,0,,Oh.
+Dialogue: 10,0:11:12.09,0:11:13.55,Default,Haru,0,0,0,,Looks like Mafuyu's awake.
+Dialogue: 10,0:11:13.99,0:11:14.97,Default,Haru,0,0,0,,Should we head back?
+Dialogue: 10,0:11:16.47,0:11:17.64,Default,Haru,0,0,0,,Uh, what?
+Dialogue: 10,0:11:18.84,0:11:19.97,Default,Haru,0,0,0,,What is it?
+Dialogue: 10,0:11:19.97,0:11:21.72,Default,Aki,0,0,0,,Have another smoke with me.
+Dialogue: 10,0:11:22.18,0:11:24.68,Default,Haru,0,0,0,,I'm out of smokes, though...
+Dialogue: 10,0:11:26.06,0:11:28.85,Default Italics,Aki,0,0,0,,Falling in love with someone
+Dialogue: 10,0:11:28.85,0:11:33.03,Default Italics,Aki,0,0,0,,means you have to expose the softest, \Nmost fragile parts of yourself to them.
+Dialogue: 10,0:11:33.03,0:11:34.24,Default Italics,Aki,0,0,0,,Otherwise, it won't work out.
+Dialogue: 10,0:11:35.78,0:11:38.74,Default Italics,Aki,0,0,0,,Being touched sends you spiraling into delirium.
+Dialogue: 10,0:11:39.49,0:11:43.24,Default Italics,Aki,0,0,0,,The slightest hint of their \Nnails on your skin rips it open,
+Dialogue: 10,0:11:43.87,0:11:47.25,Default Italics,Aki,0,0,0,,and if they try to crush you with any intent, it's fatal.
+Dialogue: 10,0:11:48.33,0:11:53.92,Default Italics,Aki,0,0,0,,Uenoyama's love is a bomb that has \Nthe potential to annihilate the whole band.
+Dialogue: 10,0:11:59.97,0:12:05.81,Default Italics,Aki,0,0,0,,While I was still trying to compete \Nfor first or second in national competitions,
+Dialogue: 10,0:12:05.81,0:12:10.73,Default Italics,Aki,0,0,0,,there was a genius who kept ripping up \Nthe dreams of all kinds of talented junior competitors
+Dialogue: 10,0:12:10.73,0:12:13.48,Default Italics,Aki,0,0,0,,and taking first place in international competitions.
+Dialogue: 10,0:12:14.44,0:12:17.86,Default Italics,Aki,0,0,0,,His name was Ugetsu Murata.
+Dialogue: 10,0:12:18.40,0:12:19.28,Default,Ugetsu,0,0,0,,Who are you?
+Dialogue: 10,0:12:20.66,0:12:24.70,Default,Ugetsu,0,0,0,,Oh, you're the guy who placed second \Nin the competition the other day, right?
+Dialogue: 10,0:12:25.16,0:12:27.79,Default,Ugetsu,0,0,0,,You seemed like a really delicate person.
+Dialogue: 10,0:12:28.25,0:12:30.71,Default,Ugetsu,0,0,0,,Your Brahms was excellent.
+Dialogue: 10,0:12:32.25,0:12:34.50,Default Italics,Aki,0,0,0,,It was the summer of my first year in high school.
+Dialogue: 10,0:12:35.30,0:12:41.68,Default Italics,Aki,0,0,0,,Ugetsu had just transferred to our school, \Nand I became his first friend.
+Dialogue: 10,0:12:42.85,0:12:45.43,Default Italics,Aki,0,0,0,,I was completely floored by his talent.
+Dialogue: 10,0:12:46.02,0:12:49.48,Default Italics,Aki,0,0,0,,And because of that, I abandoned the violin.
+Dialogue: 10,0:12:52.35,0:12:56.53,Default Italics,Aki,0,0,0,,It's not like Ugetsu Murata was detached \Nfrom reality, not in the least.
+Dialogue: 10,0:12:57.28,0:12:59.53,Default Italics,Aki,0,0,0,,He had emotions, like everyone else.
+Dialogue: 10,0:13:00.07,0:13:06.54,Default Italics,Aki,0,0,0,,But the size of both his heart and his emotions \Nwas far more overwhelming than most.
+Dialogue: 10,0:13:09.62,0:13:12.54,Default Italics,Aki,0,0,0,,It was like just the act of being alive pained him.
+Dialogue: 10,0:13:13.25,0:13:16.13,Default Italics,Aki,0,0,0,,Happiness, sadness, and pain...
+Dialogue: 10,0:13:17.09,0:13:19.80,Default Italics,Aki,0,0,0,,They were all amplified exponentially for Ugetsu,
+Dialogue: 10,0:13:20.59,0:13:23.55,Default Italics,Aki,0,0,0,,and he kept it all buried far deeper \Nthan a normal person would.
+Dialogue: 10,0:13:31.44,0:13:33.85,Default Italics,Aki,0,0,0,,I was insanely jealous of him for that,
+Dialogue: 10,0:13:34.31,0:13:37.19,Default Italics,Aki,0,0,0,,but at the same time, I pitied him for it.
+Dialogue: 10,0:13:41.57,0:13:45.07,Default Italics,Aki,0,0,0,,When his hands touched my skin through my clothes,
+Dialogue: 10,0:13:46.08,0:13:49.12,Default Italics,Aki,0,0,0,,there was so much tension, \Nit was like I'd been pierced by needles.
+Dialogue: 10,0:13:50.12,0:13:54.75,Default Italics,Aki,0,0,0,,I wanted to rip all of these needles out, strip him naked,
+Dialogue: 10,0:13:55.54,0:13:57.75,Default Italics,Aki,0,0,0,,and sully that sound...
+Dialogue: 10,0:14:16.98,0:14:21.11,Default Italics,Radio,0,0,0,,The winner of the national violin \Ncompetition was Ugetsu Murata.
+Dialogue: 10,0:14:21.11,0:14:22.49,Default Italics,Radio,0,0,0,,Murata will hold a solo—
+Dialogue: 10,0:14:22.49,0:14:24.45,Default,Ugetsu,0,0,0,,Finally home.
+Dialogue: 10,0:14:24.45,0:14:26.24,Default,Ugetsu,0,0,0,,You can leave my stuff right there.
+Dialogue: 10,0:14:28.20,0:14:29.24,Default,Ugetsu,0,0,0,,See you later.
+Dialogue: 10,0:14:30.49,0:14:31.60,Default,Aki,0,0,0,,Welcome home.
+Dialogue: 10,0:14:39.75,0:14:41.30,Default,Ugetsu,0,0,0,,I'm beat.
+Dialogue: 10,0:14:42.88,0:14:44.76,Default,Aki,0,0,0,,For crying out loud...
+Dialogue: 10,0:14:45.55,0:14:46.59,Default,Aki,0,0,0,,You want any coffee?
+Dialogue: 10,0:14:47.59,0:14:48.76,Default,Ugetsu,0,0,0,,Nope.
+Dialogue: 10,0:14:50.01,0:14:51.89,Default,Aki,0,0,0,,You're back early.
+Dialogue: 10,0:14:51.89,0:14:54.39,Default,Ugetsu,0,0,0,,Yeah, he was waiting to pick me up.
+Dialogue: 10,0:14:55.77,0:14:58.06,Default,Ugetsu,0,0,0,,Actually, I do want coffee, Akihiko.
+Dialogue: 10,0:14:58.61,0:15:00.40,Default,Aki,0,0,0,,Make it yourself.
+Dialogue: 10,0:15:00.86,0:15:03.86,Default,Ugetsu,0,0,0,,Aw. Who do you think you are, slave?
+Dialogue: 10,0:15:03.86,0:15:06.16,Default,Aki,0,0,0,,Could you at least call me a freeloader?
+Dialogue: 10,0:15:09.87,0:15:12.41,Default,Aki,0,0,0,,I heard you won the competition.
+Dialogue: 10,0:15:21.59,0:15:22.71,Default,Mafu,0,0,0,,Uenoyama.
+Dialogue: 10,0:15:24.01,0:15:25.01,Default,Mafu,0,0,0,,Morning.
+Dialogue: 10,0:15:25.01,0:15:26.63,Default,Ritsu,0,0,0,,H-Hey...
+Dialogue: 10,0:15:28.76,0:15:30.76,Default,Ritsu,0,0,0,,Were you practicing?
+Dialogue: 10,0:15:30.76,0:15:31.81,Default,Mafu,0,0,0,,Yup.
+Dialogue: 10,0:15:31.81,0:15:33.81,Default,Mafu,0,0,0,,There's a part I keep getting stuck on.
+Dialogue: 10,0:15:35.77,0:15:37.06,Default,Ritsu,0,0,0,,What part?
+Dialogue: 10,0:15:37.77,0:15:38.56,Default,Mafu,0,0,0,,Um...
+Dialogue: 10,0:15:42.48,0:15:43.53,Default,Mafu,0,0,0,,The part after that.
+Dialogue: 10,0:15:43.53,0:15:47.40,Default,Ritsu,0,0,0,,Ah... I guess you were having trouble \Nwith that the other day.
+Dialogue: 10,0:15:48.95,0:15:52.37,Default,Ritsu,0,0,0,,I'll teach you that part. \NMeet me at the usual spot at lunch.
+Dialogue: 10,0:15:52.37,0:15:53.58,Default,Mafu,0,0,0,,Are you sure?
+Dialogue: 10,0:15:53.58,0:15:55.58,Default,Ritsu,0,0,0,,We don't have much more time before the gig.
+Dialogue: 10,0:15:58.29,0:15:59.37,Default,Mafu,0,0,0,,Uenoyama.
+Dialogue: 10,0:16:01.54,0:16:04.09,Default,Mafu,0,0,0,,Thanks for teaching me.
+Dialogue: 10,0:16:09.43,0:16:11.60,Default,Ritsu,0,0,0,,Okay, let's up the tempo.
+Dialogue: 10,0:16:12.10,0:16:13.85,Default,Ritsu,0,0,0,,One, two, three, four.
+Dialogue: 10,0:16:26.90,0:16:28.24,Default,Ritsu,0,0,0,,That sounded pretty good.
+Dialogue: 10,0:16:28.24,0:16:28.95,Default,Mafu,0,0,0,,Really?
+Dialogue: 10,0:16:29.49,0:16:32.37,Default,Ritsu,0,0,0,,Now you just have to learn to play \Nwithout looking at your hands.
+Dialogue: 10,0:16:33.53,0:16:34.91,Default,Mafu,0,0,0,,Without looking?
+Dialogue: 10,0:16:34.91,0:16:37.29,Default,Ritsu,0,0,0,,You can't sing if you're looking down.
+Dialogue: 10,0:16:37.29,0:16:38.54,Default,Ritsu,0,0,0,,You have a mic for a reason.
+Dialogue: 10,0:16:39.12,0:16:40.75,Default,Mafu,0,0,0,,Oh, right...
+Dialogue: 10,0:16:57.43,0:16:58.15,Default,Mafu,0,0,0,,Huh?
+Dialogue: 10,0:16:58.15,0:16:59.77,Default,Ritsu,0,0,0,,Don't give me that!
+Dialogue: 10,0:17:00.14,0:17:01.65,Default,Ritsu,0,0,0,,C'mon! One more time!
+Dialogue: 10,0:17:19.83,0:17:21.29,Default,Aki,0,0,0,,All right, listen up.
+Dialogue: 10,0:17:21.92,0:17:23.54,Default,Aki,0,0,0,,I have a suggestion.
+Dialogue: 10,0:17:24.13,0:17:27.30,Default,Aki,0,0,0,,So listen... We only have a week before our gig, right?
+Dialogue: 10,0:17:27.30,0:17:28.05,Default,All,0,0,0,,Yeah.
+Dialogue: 10,0:17:28.67,0:17:30.55,Default,Aki,0,0,0,,So let's stop practicing.
+Dialogue: 10,0:17:32.13,0:17:34.47,Default,Ritsu,0,0,0,,What?! What are you—
+Dialogue: 10,0:17:34.47,0:17:38.27,Default,Aki,0,0,0,,From what I just heard, we're basically together.
+Dialogue: 10,0:17:38.27,0:17:39.06,Default,Aki,0,0,0,,We'll make it.
+Dialogue: 10,0:17:39.89,0:17:42.44,Default,Aki,0,0,0,,Mafuyu's guitar playing was one of our two big issues,
+Dialogue: 10,0:17:42.44,0:17:45.48,Default,Aki,0,0,0,,and he's made it to the point \Nwhere he'd get a passing grade.
+Dialogue: 10,0:17:45.48,0:17:47.94,Default,ritsu,0,0,0,,But that means either he's barely \Ngonna make it or he'll fail!
+Dialogue: 10,0:17:48.65,0:17:51.90,Default,Aki,0,0,0,,It's like when the ball just manages \Nto slip through the middle.
+Dialogue: 10,0:17:51.90,0:17:55.45,Default,ritsu,0,0,0,,Again, that means if he messes up \Nin the slightest, he's out!
+Dialogue: 10,0:17:57.70,0:17:58.70,Default,Haru,0,0,0,,But, I mean...
+Dialogue: 10,0:17:59.45,0:18:04.08,Default,Haru,0,0,0,,At this point, it's way more worrying \Nthat the lyrics aren't done yet.
+Dialogue: 10,0:18:05.50,0:18:06.34,Default,Aki,0,0,0,,Mafuyu.
+Dialogue: 10,0:18:06.79,0:18:12.13,Default,Aki,0,0,0,,I don't think you're gonna be able to write the lyrics \Nif we just keep casually practicing here.
+Dialogue: 10,0:18:13.22,0:18:16.30,Default Italics,Ritsu,0,0,0,,Why are you pressuring him like that?
+Dialogue: 10,0:18:16.30,0:18:17.60,Default Italics,Ritsu,0,0,0,,C'mon...
+Dialogue: 10,0:18:18.35,0:18:19.06,Default,Aki,0,0,0,,Haruki.
+Dialogue: 10,0:18:19.72,0:18:23.60,Default,Aki,0,0,0,,I'll take Mafuyu home. You take care of Uenoyama.
+Dialogue: 10,0:18:23.60,0:18:24.77,Default,Haru,0,0,0,,Yeah, sure.
+Dialogue: 10,0:18:26.10,0:18:26.98,Default,Aki,0,0,0,,Mafuyu.
+Dialogue: 10,0:18:27.44,0:18:28.23,Default,Mafu,0,0,0,,Yes?
+Dialogue: 10,0:18:28.69,0:18:31.11,Default,Aki,0,0,0,,Are you okay being on a motorcycle?
+Dialogue: 10,0:18:34.49,0:18:36.53,Default,Aki,0,0,0,,Here. Put this on.
+Dialogue: 10,0:18:37.95,0:18:41.50,Default,Aki,0,0,0,,Also, here. It gets pretty cold, so put that on, too.
+Dialogue: 10,0:18:41.50,0:18:43.75,Default,Mafu,0,0,0,,Thank you...
+Dialogue: 10,0:18:50.09,0:18:51.05,Default,Aki,0,0,0,,You know...
+Dialogue: 10,0:18:52.63,0:18:55.01,Default,Aki,0,0,0,,If you don't settle things with your past,
+Dialogue: 10,0:18:55.55,0:18:57.72,Default,Aki,0,0,0,,you won't be able to write those lyrics.
+Dialogue: 10,0:18:59.93,0:19:01.93,Default,Aki,0,0,0,,Do you want to express it?
+Dialogue: 10,0:19:01.93,0:19:06.14,Default,Aki,0,0,0,,Or do you want to run away \Nfrom ever having to verbalize it?
+Dialogue: 10,0:19:10.15,0:19:13.65,Default Italics,Haru,0,0,0,,Ugh, seriously, what the frickin' hell?
+Dialogue: 10,0:19:13.99,0:19:15.49,Default Italics,Haru,0,0,0,,How dare he...
+Dialogue: 10,0:19:15.49,0:19:16.20,Default,Aki,0,0,0,,Haru.
+Dialogue: 10,0:19:18.41,0:19:20.28,Default,Aki,0,0,0,,Make sure you follow up with Uenoyama.
+Dialogue: 10,0:19:20.28,0:19:21.20,Default Italics,Haru,0,0,0,,Unbelievable!
+Dialogue: 10,0:19:21.20,0:19:23.20,Default Italics,Haru,0,0,0,,My left ear still itches!
+Dialogue: 10,0:19:23.20,0:19:25.21,Default,Ritsu,0,0,0,,Haruki, eyes forward. The light's green.
+Dialogue: 10,0:19:25.21,0:19:26.16,Default,Haru,0,0,0,,Right...
+Dialogue: 10,0:19:26.79,0:19:31.29,Default Italics,Haru,0,0,0,,Yeah, I know what he's trying to do \Nand the state our band's in right now!
+Dialogue: 10,0:19:31.29,0:19:35.67,Default Italics,Haru,0,0,0,,The fact is that our huge success \Nis literally right next to our huge failure!
+Dialogue: 10,0:19:35.67,0:19:39.80,Default Italics,Haru,0,0,0,,And right now, we're right in front \Nof the goal, going back and forth.
+Dialogue: 10,0:19:41.51,0:19:43.06,Default Italics,Haru,0,0,0,,And yet, he...
+Dialogue: 10,0:19:43.93,0:19:45.06,Default,Aki,0,0,0,,Give him a push.
+Dialogue: 10,0:19:45.06,0:19:48.52,Default Italics,Haru,0,0,0,,My ear itches so much! And he just \Ncalled me "Haru" outta nowhere!
+Dialogue: 10,0:19:48.52,0:19:49.86,Default,ritsu,0,0,0,,Haruki. Light's green.
+Dialogue: 10,0:19:50.52,0:19:54.40,Default Italics,Haru,0,0,0,,At this rate, we're going to crash \Nand burn one day, and I'm gonna die.
+Dialogue: 10,0:19:54.40,0:19:55.32,Default,Ritsu,0,0,0,,Yo. It's green.
+Dialogue: 10,0:19:59.99,0:20:00.78,Default,Haru,0,0,0,,Uecchi.
+Dialogue: 10,0:20:00.78,0:20:01.83,Default,Ritsu,0,0,0,,Yes?
+Dialogue: 10,0:20:02.70,0:20:05.33,Default,Haru,0,0,0,,I think Akihiko suggested we stop practicing
+Dialogue: 10,0:20:06.50,0:20:08.33,Default,Haru,0,0,0,,because of you.
+Dialogue: 10,0:20:08.33,0:20:09.04,Default,Ritsu,0,0,0,,Huh?
+Dialogue: 10,0:20:10.13,0:20:12.75,Default,Haru,0,0,0,,You're able to play fine, \Nso it's probably not that noticeable,
+Dialogue: 10,0:20:12.75,0:20:14.71,Default,Haru,0,0,0,,but your flair is gone.
+Dialogue: 10,0:20:15.84,0:20:17.09,Default,Haru,0,0,0,,And even before that,
+Dialogue: 10,0:20:17.55,0:20:21.14,Default,Haru,0,0,0,,you're thinking, "I just have to \Ndo what I always do," aren't you?
+Dialogue: 10,0:20:23.81,0:20:28.48,Default,Ritsu,0,0,0,,Well, yeah... I'm just striving \Nfor my usual level of performance...
+Dialogue: 10,0:20:29.14,0:20:30.81,Default,Ritsu,0,0,0,,Isn't that enough?
+Dialogue: 10,0:20:31.98,0:20:35.36,Default,Haru,0,0,0,,It's not. Or at least, that's what Akihiko thinks.
+Dialogue: 10,0:20:36.61,0:20:41.32,Default,Haru,0,0,0,,I don't know if you're just too worried \Nabout Mafuyu to even notice,
+Dialogue: 10,0:20:43.20,0:20:46.91,Default,Haru,0,0,0,,but if you go on like this, you're \Ngonna be swallowed up by Mafuyu's sound.
+Dialogue: 10,0:20:49.25,0:20:50.37,Default Italics,Haru,0,0,0,,Aw, man...
+Dialogue: 10,0:20:51.04,0:20:54.50,Default Italics,Haru,0,0,0,,I think we just got farther from the goal again.
+Dialogue: 10,0:20:55.88,0:20:58.01,Default Italics,Haru,0,0,0,,What are you gonna do about this, Akihiko?
+Dialogue: 10,0:20:58.67,0:21:02.43,Default Italics,Haru,0,0,0,,I just doubled down on your wager.
+Dialogue: 0,0:00:31.82,0:00:36.79,Given OP Tradu,,0,0,0,,{\q2\fad(200,200)\c&HA6CAC4&}Whatever you left behind became my everything
+Dialogue: 0,0:00:46.96,0:00:58.31,Given OP Tradu,,0,0,0,,{\q2\fad(200,200)\c&HA6CAC4&}Days keep going with a wound stuck in my heart
+Dialogue: 0,0:00:58.31,0:01:03.81,Given OP Tradu,,0,0,0,,{\q2\fad(200,200)\c&HA6CAC4&}If you pull it out forcefully, it's gonna bleed endlessly
+Dialogue: 0,0:01:03.81,0:01:08.82,Given OP Tradu,,0,0,0,,{\q2\fad(200,200)\c&HA6CAC4&}So it's best to leave it alone
+Dialogue: 0,0:01:08.82,0:01:11.49,Given OP Tradu,,0,0,0,,{\q2\fad(200,200)\c&HA6CAC4&}Rainy, sunny, and cloudy
+Dialogue: 0,0:01:12.24,0:01:14.24,Given OP Tradu,,0,0,0,,{\q2\fad(200,200)\c&HA6CAC4&}Spring, summer, fall and winter
+Dialogue: 0,0:01:14.24,0:01:16.83,Given OP Tradu,,0,0,0,,{\q2\fad(200,200)\c&HA6CAC4&}Every single day
+Dialogue: 0,0:01:16.83,0:01:19.95,Given OP Tradu,,0,0,0,,{\q2\fad(200,200)\c&HA6CAC4&}You remain in all of them
+Dialogue: 0,0:01:20.37,0:01:25.63,Given OP Tradu,,0,0,0,,{\q2\fad(200,200)\c&HA6CAC4&}Dig them out, take away these memories
+Dialogue: 0,0:01:25.63,0:01:31.09,Given OP Tradu,,0,0,0,,{\q2\fad(200,200)\c&HA6CAC4&}The voice that wouldn't reach makes me suffer again
+Dialogue: 0,0:01:31.09,0:01:36.39,Given OP Tradu,,0,0,0,,{\q2\fad(200,200)\c&HA6CAC4&}Search deeper, take a look at this pain inside of me
+Dialogue: 0,0:01:36.39,0:01:41.93,Given OP Tradu,,0,0,0,,{\q2\fad(200,200)\c&HA6CAC4&}Whatever you left behind became my everything
+Dialogue: 0,0:01:52.65,0:02:00.20,Given OP Tradu,,0,0,0,,{\q2\fad(200,200)\c&HA6CAC4&}Whatever you left behind became my everything
+Dialogue: 0,0:11:57.97,0:11:59.97,sign_17310_183_Music_Room,Sign,0,0,0,,{\bord0\blur0.75\q2\fs45\fnFOT-MatisseHatsuhi Pro DB\b1\c&H4D5D59&\org(575,575)\fry-11.44\frx1.49\frz21.39\fax-0.38\clip(m 352.75 391.25 l 736.5 191.125 740.125 523.75 349.5 677.375)\pos(557.28,575.28)}Music Room
+Dialogue: 0,0:17:39.31,0:17:47.94,sign_25494_264_Great_,Sign,0,0,0,,{\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(252.333,312.999)\p1\frz357.3\c&HEEF7FD&}m -82.5 22.5 l 112.5 -36 96 -102 -105 -42
+Dialogue: 1,0:17:39.31,0:17:47.94,sign_25494_264_Great_,Sign,0,0,0,,{\blur1.05\bord0\fnFOT-HummingStd-Accel-B\c&H8A86FF&\fax0.02\pos(300.333,302.999)}Great!
+Dialogue: 0,0:17:39.31,0:17:47.94,sign_25494_265_Passing_Grade,Sign,0,0,0,,{\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(314.7,552.9)\p1\frz2.877\c&HECF8FB&}m -102 -55.5 l -66 31.5 121.5 -19.5 94.5 -117
+Dialogue: 1,0:17:39.31,0:17:47.94,sign_25494_265_Passing_Grade,Sign,0,0,0,,{\blur1.05\fs66\bord0\fnFOT-HummingStd-Accel-B\c&H35BBF4&\fax0.02\pos(268.7,552.9)}Passing Grade
+Dialogue: 0,0:21:06.81,0:21:12.31,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 85] \an5\pos(960,1013.25)\clip(204,986,1715,990)\1c&H90DBF1&\be3\fad(200,200)}The feeling of loneliness is insane
+Dialogue: 0,0:21:06.81,0:21:12.31,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 86] \an5\pos(960,1013.25)\clip(204,990,1715,995)\1c&H9ADEF2&\be3\fad(200,200)}The feeling of loneliness is insane
+Dialogue: 0,0:21:06.81,0:21:12.31,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 87] \an5\pos(960,1013.25)\clip(204,995,1715,999)\1c&HA4E2F4&\be3\fad(200,200)}The feeling of loneliness is insane
+Dialogue: 0,0:21:06.81,0:21:12.31,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 88] \an5\pos(960,1013.25)\clip(204,999,1715,1004)\1c&HAEE5F5&\be3\fad(200,200)}The feeling of loneliness is insane
+Dialogue: 0,0:21:06.81,0:21:12.31,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 89] \an5\pos(960,1013.25)\clip(204,1004,1715,1008)\1c&HB8E8F6&\be3\fad(200,200)}The feeling of loneliness is insane
+Dialogue: 0,0:21:06.81,0:21:12.31,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 90] \an5\pos(960,1013.25)\clip(204,1008,1715,1013)\1c&HC2EBF7&\be3\fad(200,200)}The feeling of loneliness is insane
+Dialogue: 0,0:21:06.81,0:21:12.31,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 91] \an5\pos(960,1013.25)\clip(204,1013,1715,1017)\1c&HCDEFF9&\be3\fad(200,200)}The feeling of loneliness is insane
+Dialogue: 0,0:21:06.81,0:21:12.31,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 92] \an5\pos(960,1013.25)\clip(204,1017,1715,1022)\1c&HD7F2FA&\be3\fad(200,200)}The feeling of loneliness is insane
+Dialogue: 0,0:21:06.81,0:21:12.31,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 93] \an5\pos(960,1013.25)\clip(204,1022,1715,1026)\1c&HE1F5FB&\be3\fad(200,200)}The feeling of loneliness is insane
+Dialogue: 0,0:21:06.81,0:21:12.31,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 94] \an5\pos(960,1013.25)\clip(204,1026,1715,1031)\1c&HEBF8FC&\be3\fad(200,200)}The feeling of loneliness is insane
+Dialogue: 0,0:21:06.81,0:21:12.31,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 95] \an5\pos(960,1013.25)\clip(204,1031,1715,1035)\1c&HF5FCFE&\be3\fad(200,200)}The feeling of loneliness is insane
+Dialogue: 0,0:21:06.81,0:21:12.31,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 96] \an5\pos(960,1013.25)\clip(204,1035,1715,1040)\1c&HFFFFFF&\be3\fad(200,200)}The feeling of loneliness is insane
+Dialogue: 0,0:21:12.31,0:21:19.07,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 85] \an5\pos(960,1013.25)\clip(204,986,1715,990)\1c&H90DBF1&\be3\fad(200,200)}It hurts people's feelings and it's difficult to realize it
+Dialogue: 0,0:21:12.31,0:21:19.07,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 86] \an5\pos(960,1013.25)\clip(204,990,1715,995)\1c&H9ADEF2&\be3\fad(200,200)}It hurts people's feelings and it's difficult to realize it
+Dialogue: 0,0:21:12.31,0:21:19.07,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 87] \an5\pos(960,1013.25)\clip(204,995,1715,999)\1c&HA4E2F4&\be3\fad(200,200)}It hurts people's feelings and it's difficult to realize it
+Dialogue: 0,0:21:12.31,0:21:19.07,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 88] \an5\pos(960,1013.25)\clip(204,999,1715,1004)\1c&HAEE5F5&\be3\fad(200,200)}It hurts people's feelings and it's difficult to realize it
+Dialogue: 0,0:21:12.31,0:21:19.07,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 89] \an5\pos(960,1013.25)\clip(204,1004,1715,1008)\1c&HB8E8F6&\be3\fad(200,200)}It hurts people's feelings and it's difficult to realize it
+Dialogue: 0,0:21:12.31,0:21:19.07,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 90] \an5\pos(960,1013.25)\clip(204,1008,1715,1013)\1c&HC2EBF7&\be3\fad(200,200)}It hurts people's feelings and it's difficult to realize it
+Dialogue: 0,0:21:12.31,0:21:19.07,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 91] \an5\pos(960,1013.25)\clip(204,1013,1715,1017)\1c&HCDEFF9&\be3\fad(200,200)}It hurts people's feelings and it's difficult to realize it
+Dialogue: 0,0:21:12.31,0:21:19.07,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 92] \an5\pos(960,1013.25)\clip(204,1017,1715,1022)\1c&HD7F2FA&\be3\fad(200,200)}It hurts people's feelings and it's difficult to realize it
+Dialogue: 0,0:21:12.31,0:21:19.07,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 93] \an5\pos(960,1013.25)\clip(204,1022,1715,1026)\1c&HE1F5FB&\be3\fad(200,200)}It hurts people's feelings and it's difficult to realize it
+Dialogue: 0,0:21:12.31,0:21:19.07,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 94] \an5\pos(960,1013.25)\clip(204,1026,1715,1031)\1c&HEBF8FC&\be3\fad(200,200)}It hurts people's feelings and it's difficult to realize it
+Dialogue: 0,0:21:12.31,0:21:19.07,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 95] \an5\pos(960,1013.25)\clip(204,1031,1715,1035)\1c&HF5FCFE&\be3\fad(200,200)}It hurts people's feelings and it's difficult to realize it
+Dialogue: 0,0:21:12.31,0:21:19.07,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 96] \an5\pos(960,1013.25)\clip(204,1035,1715,1040)\1c&HFFFFFF&\be3\fad(200,200)}It hurts people's feelings and it's difficult to realize it
+Dialogue: 0,0:21:19.07,0:21:28.25,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 97] \an5\pos(960,1013.25)\clip(222,986,1697,990)\1c&H90DBF1&\be3\fad(200,200)}Love is an illness and my chest began to ache
+Dialogue: 0,0:21:19.07,0:21:28.25,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 98] \an5\pos(960,1013.25)\clip(222,990,1697,995)\1c&H9ADEF2&\be3\fad(200,200)}Love is an illness and my chest began to ache
+Dialogue: 0,0:21:19.07,0:21:28.25,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 99] \an5\pos(960,1013.25)\clip(222,995,1697,999)\1c&HA4E2F4&\be3\fad(200,200)}Love is an illness and my chest began to ache
+Dialogue: 0,0:21:19.07,0:21:28.25,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 100] \an5\pos(960,1013.25)\clip(222,999,1697,1004)\1c&HAEE5F5&\be3\fad(200,200)}Love is an illness and my chest began to ache
+Dialogue: 0,0:21:19.07,0:21:28.25,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 101] \an5\pos(960,1013.25)\clip(222,1004,1697,1008)\1c&HB8E8F6&\be3\fad(200,200)}Love is an illness and my chest began to ache
+Dialogue: 0,0:21:19.07,0:21:28.25,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 102] \an5\pos(960,1013.25)\clip(222,1008,1697,1013)\1c&HC2EBF7&\be3\fad(200,200)}Love is an illness and my chest began to ache
+Dialogue: 0,0:21:19.07,0:21:28.25,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 103] \an5\pos(960,1013.25)\clip(222,1013,1697,1017)\1c&HCDEFF9&\be3\fad(200,200)}Love is an illness and my chest began to ache
+Dialogue: 0,0:21:19.07,0:21:28.25,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 104] \an5\pos(960,1013.25)\clip(222,1017,1697,1022)\1c&HD7F2FA&\be3\fad(200,200)}Love is an illness and my chest began to ache
+Dialogue: 0,0:21:19.07,0:21:28.25,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 105] \an5\pos(960,1013.25)\clip(222,1022,1697,1026)\1c&HE1F5FB&\be3\fad(200,200)}Love is an illness and my chest began to ache
+Dialogue: 0,0:21:19.07,0:21:28.25,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 106] \an5\pos(960,1013.25)\clip(222,1026,1697,1031)\1c&HEBF8FC&\be3\fad(200,200)}Love is an illness and my chest began to ache
+Dialogue: 0,0:21:19.07,0:21:28.25,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 107] \an5\pos(960,1013.25)\clip(222,1031,1697,1035)\1c&HF5FCFE&\be3\fad(200,200)}Love is an illness and my chest began to ache
+Dialogue: 0,0:21:19.07,0:21:28.25,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 108] \an5\pos(960,1013.25)\clip(222,1035,1697,1040)\1c&HFFFFFF&\be3\fad(200,200)}Love is an illness and my chest began to ache
+Dialogue: 0,0:21:28.25,0:21:32.83,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 97] \an5\pos(960,1013.25)\clip(222,986,1697,990)\1c&H90DBF1&\be3\fad(200,200)}There's no way to treat it
+Dialogue: 0,0:21:28.25,0:21:32.83,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 98] \an5\pos(960,1013.25)\clip(222,990,1697,995)\1c&H9ADEF2&\be3\fad(200,200)}There's no way to treat it
+Dialogue: 0,0:21:28.25,0:21:32.83,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 99] \an5\pos(960,1013.25)\clip(222,995,1697,999)\1c&HA4E2F4&\be3\fad(200,200)}There's no way to treat it
+Dialogue: 0,0:21:28.25,0:21:32.83,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 100] \an5\pos(960,1013.25)\clip(222,999,1697,1004)\1c&HAEE5F5&\be3\fad(200,200)}There's no way to treat it
+Dialogue: 0,0:21:28.25,0:21:32.83,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 101] \an5\pos(960,1013.25)\clip(222,1004,1697,1008)\1c&HB8E8F6&\be3\fad(200,200)}There's no way to treat it
+Dialogue: 0,0:21:28.25,0:21:32.83,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 102] \an5\pos(960,1013.25)\clip(222,1008,1697,1013)\1c&HC2EBF7&\be3\fad(200,200)}There's no way to treat it
+Dialogue: 0,0:21:28.25,0:21:32.83,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 103] \an5\pos(960,1013.25)\clip(222,1013,1697,1017)\1c&HCDEFF9&\be3\fad(200,200)}There's no way to treat it
+Dialogue: 0,0:21:28.25,0:21:32.83,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 104] \an5\pos(960,1013.25)\clip(222,1017,1697,1022)\1c&HD7F2FA&\be3\fad(200,200)}There's no way to treat it
+Dialogue: 0,0:21:28.25,0:21:32.83,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 105] \an5\pos(960,1013.25)\clip(222,1022,1697,1026)\1c&HE1F5FB&\be3\fad(200,200)}There's no way to treat it
+Dialogue: 0,0:21:28.25,0:21:32.83,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 106] \an5\pos(960,1013.25)\clip(222,1026,1697,1031)\1c&HEBF8FC&\be3\fad(200,200)}There's no way to treat it
+Dialogue: 0,0:21:28.25,0:21:32.83,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 107] \an5\pos(960,1013.25)\clip(222,1031,1697,1035)\1c&HF5FCFE&\be3\fad(200,200)}There's no way to treat it
+Dialogue: 0,0:21:28.25,0:21:32.83,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 108] \an5\pos(960,1013.25)\clip(222,1035,1697,1040)\1c&HFFFFFF&\be3\fad(200,200)}There's no way to treat it
+Dialogue: 0,0:21:36.96,0:21:42.22,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 109] \an5\pos(960,1013.25)\clip(425,986,1494,990)\1c&H90DBF1&\be3\fad(200,200)}These days are like a miracle
+Dialogue: 0,0:21:36.96,0:21:42.22,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 110] \an5\pos(960,1013.25)\clip(425,990,1494,995)\1c&H9ADEF2&\be3\fad(200,200)}These days are like a miracle
+Dialogue: 0,0:21:36.96,0:21:42.22,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 111] \an5\pos(960,1013.25)\clip(425,995,1494,999)\1c&HA4E2F4&\be3\fad(200,200)}These days are like a miracle
+Dialogue: 0,0:21:36.96,0:21:42.22,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 112] \an5\pos(960,1013.25)\clip(425,999,1494,1004)\1c&HAEE5F5&\be3\fad(200,200)}These days are like a miracle
+Dialogue: 0,0:21:36.96,0:21:42.22,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 113] \an5\pos(960,1013.25)\clip(425,1004,1494,1008)\1c&HB8E8F6&\be3\fad(200,200)}These days are like a miracle
+Dialogue: 0,0:21:36.96,0:21:42.22,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 114] \an5\pos(960,1013.25)\clip(425,1008,1494,1013)\1c&HC2EBF7&\be3\fad(200,200)}These days are like a miracle
+Dialogue: 0,0:21:36.96,0:21:42.22,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 115] \an5\pos(960,1013.25)\clip(425,1013,1494,1017)\1c&HCDEFF9&\be3\fad(200,200)}These days are like a miracle
+Dialogue: 0,0:21:36.96,0:21:42.22,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 116] \an5\pos(960,1013.25)\clip(425,1017,1494,1022)\1c&HD7F2FA&\be3\fad(200,200)}These days are like a miracle
+Dialogue: 0,0:21:36.96,0:21:42.22,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 117] \an5\pos(960,1013.25)\clip(425,1022,1494,1026)\1c&HE1F5FB&\be3\fad(200,200)}These days are like a miracle
+Dialogue: 0,0:21:36.96,0:21:42.22,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 118] \an5\pos(960,1013.25)\clip(425,1026,1494,1031)\1c&HEBF8FC&\be3\fad(200,200)}These days are like a miracle
+Dialogue: 0,0:21:36.96,0:21:42.22,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 119] \an5\pos(960,1013.25)\clip(425,1031,1494,1035)\1c&HF5FCFE&\be3\fad(200,200)}These days are like a miracle
+Dialogue: 0,0:21:36.96,0:21:42.22,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 120] \an5\pos(960,1013.25)\clip(425,1035,1494,1040)\1c&HFFFFFF&\be3\fad(200,200)}These days are like a miracle
+Dialogue: 0,0:21:42.22,0:21:45.60,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 109] \an5\pos(960,1013.25)\clip(425,986,1494,990)\1c&H90DBF1&\be3\fad(200,200)}But nothing is enough
+Dialogue: 0,0:21:42.22,0:21:45.60,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 110] \an5\pos(960,1013.25)\clip(425,990,1494,995)\1c&H9ADEF2&\be3\fad(200,200)}But nothing is enough
+Dialogue: 0,0:21:42.22,0:21:45.60,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 111] \an5\pos(960,1013.25)\clip(425,995,1494,999)\1c&HA4E2F4&\be3\fad(200,200)}But nothing is enough
+Dialogue: 0,0:21:42.22,0:21:45.60,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 112] \an5\pos(960,1013.25)\clip(425,999,1494,1004)\1c&HAEE5F5&\be3\fad(200,200)}But nothing is enough
+Dialogue: 0,0:21:42.22,0:21:45.60,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 113] \an5\pos(960,1013.25)\clip(425,1004,1494,1008)\1c&HB8E8F6&\be3\fad(200,200)}But nothing is enough
+Dialogue: 0,0:21:42.22,0:21:45.60,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 114] \an5\pos(960,1013.25)\clip(425,1008,1494,1013)\1c&HC2EBF7&\be3\fad(200,200)}But nothing is enough
+Dialogue: 0,0:21:42.22,0:21:45.60,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 115] \an5\pos(960,1013.25)\clip(425,1013,1494,1017)\1c&HCDEFF9&\be3\fad(200,200)}But nothing is enough
+Dialogue: 0,0:21:42.22,0:21:45.60,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 116] \an5\pos(960,1013.25)\clip(425,1017,1494,1022)\1c&HD7F2FA&\be3\fad(200,200)}But nothing is enough
+Dialogue: 0,0:21:42.22,0:21:45.60,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 117] \an5\pos(960,1013.25)\clip(425,1022,1494,1026)\1c&HE1F5FB&\be3\fad(200,200)}But nothing is enough
+Dialogue: 0,0:21:42.22,0:21:45.60,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 118] \an5\pos(960,1013.25)\clip(425,1026,1494,1031)\1c&HEBF8FC&\be3\fad(200,200)}But nothing is enough
+Dialogue: 0,0:21:42.22,0:21:45.60,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 119] \an5\pos(960,1013.25)\clip(425,1031,1494,1035)\1c&HF5FCFE&\be3\fad(200,200)}But nothing is enough
+Dialogue: 0,0:21:42.22,0:21:45.60,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 120] \an5\pos(960,1013.25)\clip(425,1035,1494,1040)\1c&HFFFFFF&\be3\fad(200,200)}But nothing is enough
+Dialogue: 0,0:21:46.05,0:21:49.22,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 11 - line fx: 121] \an5\pos(960,1013.25)\1c&H90DBF1&\be3\fad(200,200)\clip(618,986,1325,990)}To fill up the emptiness
+Dialogue: 0,0:21:46.05,0:21:49.22,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 11 - line fx: 122] \an5\pos(960,1013.25)\clip(618,990,1325,995)\1c&H9ADEF2&\be3\fad(200,200)}To fill up the emptiness
+Dialogue: 0,0:21:46.05,0:21:49.22,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 11 - line fx: 123] \an5\pos(960,1013.25)\clip(618,995,1325,999)\1c&HA4E2F4&\be3\fad(200,200)}To fill up the emptiness
+Dialogue: 0,0:21:46.05,0:21:49.22,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 11 - line fx: 124] \an5\pos(960,1013.25)\clip(618,999,1325,1004)\1c&HAEE5F5&\be3\fad(200,200)}To fill up the emptiness
+Dialogue: 0,0:21:46.05,0:21:49.22,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 11 - line fx: 125] \an5\pos(960,1013.25)\clip(618,1004,1325,1008)\1c&HB8E8F6&\be3\fad(200,200)}To fill up the emptiness
+Dialogue: 0,0:21:46.05,0:21:49.22,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 11 - line fx: 126] \an5\pos(960,1013.25)\clip(618,1008,1325,1013)\1c&HC2EBF7&\be3\fad(200,200)}To fill up the emptiness
+Dialogue: 0,0:21:46.05,0:21:49.22,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 11 - line fx: 127] \an5\pos(960,1013.25)\clip(618,1013,1325,1017)\1c&HCDEFF9&\be3\fad(200,200)}To fill up the emptiness
+Dialogue: 0,0:21:46.05,0:21:49.22,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 11 - line fx: 128] \an5\pos(960,1013.25)\clip(618,1017,1325,1022)\1c&HD7F2FA&\be3\fad(200,200)}To fill up the emptiness
+Dialogue: 0,0:21:46.05,0:21:49.22,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 11 - line fx: 129] \an5\pos(960,1013.25)\clip(618,1022,1325,1026)\1c&HE1F5FB&\be3\fad(200,200)}To fill up the emptiness
+Dialogue: 0,0:21:46.05,0:21:49.22,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 11 - line fx: 130] \an5\pos(960,1013.25)\clip(618,1026,1325,1031)\1c&HEBF8FC&\be3\fad(200,200)}To fill up the emptiness
+Dialogue: 0,0:21:46.05,0:21:49.22,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 11 - line fx: 131] \an5\pos(960,1013.25)\clip(618,1031,1325,1035)\1c&HF5FCFE&\be3\fad(200,200)}To fill up the emptiness
+Dialogue: 0,0:21:46.05,0:21:49.22,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 11 - line fx: 132] \an5\pos(960,1013.25)\clip(618,1035,1325,1040)\1c&HFFFFFF&\be3\fad(200,200)}To fill up the emptiness
+Dialogue: 0,0:21:49.22,0:21:54.19,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 133] \an5\pos(960,1013.25)\clip(281,986,1638,990)\1c&H90DBF1&\be3\fad(200,200)}You are wonderful
+Dialogue: 0,0:21:49.22,0:21:54.19,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 134] \an5\pos(960,1013.25)\clip(281,990,1638,995)\1c&H9ADEF2&\be3\fad(200,200)}You are wonderful
+Dialogue: 0,0:21:49.22,0:21:54.19,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 135] \an5\pos(960,1013.25)\clip(281,995,1638,999)\1c&HA4E2F4&\be3\fad(200,200)}You are wonderful
+Dialogue: 0,0:21:49.22,0:21:54.19,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 136] \an5\pos(960,1013.25)\clip(281,999,1638,1004)\1c&HAEE5F5&\be3\fad(200,200)}You are wonderful
+Dialogue: 0,0:21:49.22,0:21:54.19,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 137] \an5\pos(960,1013.25)\clip(281,1004,1638,1008)\1c&HB8E8F6&\be3\fad(200,200)}You are wonderful
+Dialogue: 0,0:21:49.22,0:21:54.19,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 138] \an5\pos(960,1013.25)\clip(281,1008,1638,1013)\1c&HC2EBF7&\be3\fad(200,200)}You are wonderful
+Dialogue: 0,0:21:49.22,0:21:54.19,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 139] \an5\pos(960,1013.25)\clip(281,1013,1638,1017)\1c&HCDEFF9&\be3\fad(200,200)}You are wonderful
+Dialogue: 0,0:21:49.22,0:21:54.19,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 140] \an5\pos(960,1013.25)\clip(281,1017,1638,1022)\1c&HD7F2FA&\be3\fad(200,200)}You are wonderful
+Dialogue: 0,0:21:49.22,0:21:54.19,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 141] \an5\pos(960,1013.25)\clip(281,1022,1638,1026)\1c&HE1F5FB&\be3\fad(200,200)}You are wonderful
+Dialogue: 0,0:21:49.22,0:21:54.19,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 142] \an5\pos(960,1013.25)\clip(281,1026,1638,1031)\1c&HEBF8FC&\be3\fad(200,200)}You are wonderful
+Dialogue: 0,0:21:49.22,0:21:54.19,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 143] \an5\pos(960,1013.25)\clip(281,1031,1638,1035)\1c&HF5FCFE&\be3\fad(200,200)}You are wonderful
+Dialogue: 0,0:21:49.22,0:21:54.19,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 144] \an5\pos(960,1013.25)\clip(281,1035,1638,1040)\1c&HFFFFFF&\be3\fad(200,200)}You are wonderful
+Dialogue: 0,0:21:54.19,0:22:03.61,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 133] \an5\pos(960,1013.25)\clip(281,986,1638,990)\1c&H90DBF1&\be3\fad(200,200)}You make me feel both strong and weak
+Dialogue: 0,0:21:54.19,0:22:03.61,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 134] \an5\pos(960,1013.25)\clip(281,990,1638,995)\1c&H9ADEF2&\be3\fad(200,200)}You make me feel both strong and weak
+Dialogue: 0,0:21:54.19,0:22:03.61,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 135] \an5\pos(960,1013.25)\clip(281,995,1638,999)\1c&HA4E2F4&\be3\fad(200,200)}You make me feel both strong and weak
+Dialogue: 0,0:21:54.19,0:22:03.61,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 136] \an5\pos(960,1013.25)\clip(281,999,1638,1004)\1c&HAEE5F5&\be3\fad(200,200)}You make me feel both strong and weak
+Dialogue: 0,0:21:54.19,0:22:03.61,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 137] \an5\pos(960,1013.25)\clip(281,1004,1638,1008)\1c&HB8E8F6&\be3\fad(200,200)}You make me feel both strong and weak
+Dialogue: 0,0:21:54.19,0:22:03.61,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 138] \an5\pos(960,1013.25)\clip(281,1008,1638,1013)\1c&HC2EBF7&\be3\fad(200,200)}You make me feel both strong and weak
+Dialogue: 0,0:21:54.19,0:22:03.61,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 139] \an5\pos(960,1013.25)\clip(281,1013,1638,1017)\1c&HCDEFF9&\be3\fad(200,200)}You make me feel both strong and weak
+Dialogue: 0,0:21:54.19,0:22:03.61,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 140] \an5\pos(960,1013.25)\clip(281,1017,1638,1022)\1c&HD7F2FA&\be3\fad(200,200)}You make me feel both strong and weak
+Dialogue: 0,0:21:54.19,0:22:03.61,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 141] \an5\pos(960,1013.25)\clip(281,1022,1638,1026)\1c&HE1F5FB&\be3\fad(200,200)}You make me feel both strong and weak
+Dialogue: 0,0:21:54.19,0:22:03.61,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 142] \an5\pos(960,1013.25)\clip(281,1026,1638,1031)\1c&HEBF8FC&\be3\fad(200,200)}You make me feel both strong and weak
+Dialogue: 0,0:21:54.19,0:22:03.61,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 143] \an5\pos(960,1013.25)\clip(281,1031,1638,1035)\1c&HF5FCFE&\be3\fad(200,200)}You make me feel both strong and weak
+Dialogue: 0,0:21:54.19,0:22:03.61,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 144] \an5\pos(960,1013.25)\clip(281,1035,1638,1040)\1c&HFFFFFF&\be3\fad(200,200)}You make me feel both strong and weak
+Dialogue: 0,0:22:06.37,0:22:10.04,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 145] \an5\pos(960,1013.25)\clip(149,986,1770,990)\1c&H90DBF1&\be3\fad(200,200)}What about us?
+Dialogue: 0,0:22:06.37,0:22:10.04,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 146] \an5\pos(960,1013.25)\clip(149,990,1770,995)\1c&H9ADEF2&\be3\fad(200,200)}What about us?
+Dialogue: 0,0:22:06.37,0:22:10.04,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 147] \an5\pos(960,1013.25)\clip(149,995,1770,999)\1c&HA4E2F4&\be3\fad(200,200)}What about us?
+Dialogue: 0,0:22:06.37,0:22:10.04,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 148] \an5\pos(960,1013.25)\clip(149,999,1770,1004)\1c&HAEE5F5&\be3\fad(200,200)}What about us?
+Dialogue: 0,0:22:06.37,0:22:10.04,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 149] \an5\pos(960,1013.25)\clip(149,1004,1770,1008)\1c&HB8E8F6&\be3\fad(200,200)}What about us?
+Dialogue: 0,0:22:06.37,0:22:10.04,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 150] \an5\pos(960,1013.25)\clip(149,1008,1770,1013)\1c&HC2EBF7&\be3\fad(200,200)}What about us?
+Dialogue: 0,0:22:06.37,0:22:10.04,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 151] \an5\pos(960,1013.25)\clip(149,1013,1770,1017)\1c&HCDEFF9&\be3\fad(200,200)}What about us?
+Dialogue: 0,0:22:06.37,0:22:10.04,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 152] \an5\pos(960,1013.25)\clip(149,1017,1770,1022)\1c&HD7F2FA&\be3\fad(200,200)}What about us?
+Dialogue: 0,0:22:06.37,0:22:10.04,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 153] \an5\pos(960,1013.25)\clip(149,1022,1770,1026)\1c&HE1F5FB&\be3\fad(200,200)}What about us?
+Dialogue: 0,0:22:06.37,0:22:10.04,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 154] \an5\pos(960,1013.25)\clip(149,1026,1770,1031)\1c&HEBF8FC&\be3\fad(200,200)}What about us?
+Dialogue: 0,0:22:06.37,0:22:10.04,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 155] \an5\pos(960,1013.25)\clip(149,1031,1770,1035)\1c&HF5FCFE&\be3\fad(200,200)}What about us?
+Dialogue: 0,0:22:06.37,0:22:10.04,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 156] \an5\pos(960,1013.25)\clip(149,1035,1770,1040)\1c&HFFFFFF&\be3\fad(200,200)}What about us?
+Dialogue: 0,0:22:10.04,0:22:17.75,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 145] \an5\pos(960,1013.25)\clip(149,986,1770,990)\1c&H90DBF1&\be3\fad(200,200)}I wonder if we can live as good "people"
+Dialogue: 0,0:22:10.04,0:22:17.75,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 146] \an5\pos(960,1013.25)\clip(149,990,1770,995)\1c&H9ADEF2&\be3\fad(200,200)}I wonder if we can live as good "people"
+Dialogue: 0,0:22:10.04,0:22:17.75,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 147] \an5\pos(960,1013.25)\clip(149,995,1770,999)\1c&HA4E2F4&\be3\fad(200,200)}I wonder if we can live as good "people"
+Dialogue: 0,0:22:10.04,0:22:17.75,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 148] \an5\pos(960,1013.25)\clip(149,999,1770,1004)\1c&HAEE5F5&\be3\fad(200,200)}I wonder if we can live as good "people"
+Dialogue: 0,0:22:10.04,0:22:17.75,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 149] \an5\pos(960,1013.25)\clip(149,1004,1770,1008)\1c&HB8E8F6&\be3\fad(200,200)}I wonder if we can live as good "people"
+Dialogue: 0,0:22:10.04,0:22:17.75,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 150] \an5\pos(960,1013.25)\clip(149,1008,1770,1013)\1c&HC2EBF7&\be3\fad(200,200)}I wonder if we can live as good "people"
+Dialogue: 0,0:22:10.04,0:22:17.75,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 151] \an5\pos(960,1013.25)\clip(149,1013,1770,1017)\1c&HCDEFF9&\be3\fad(200,200)}I wonder if we can live as good "people"
+Dialogue: 0,0:22:10.04,0:22:17.75,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 152] \an5\pos(960,1013.25)\clip(149,1017,1770,1022)\1c&HD7F2FA&\be3\fad(200,200)}I wonder if we can live as good "people"
+Dialogue: 0,0:22:10.04,0:22:17.75,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 153] \an5\pos(960,1013.25)\clip(149,1022,1770,1026)\1c&HE1F5FB&\be3\fad(200,200)}I wonder if we can live as good "people"
+Dialogue: 0,0:22:10.04,0:22:17.75,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 154] \an5\pos(960,1013.25)\clip(149,1026,1770,1031)\1c&HEBF8FC&\be3\fad(200,200)}I wonder if we can live as good "people"
+Dialogue: 0,0:22:10.04,0:22:17.75,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 155] \an5\pos(960,1013.25)\clip(149,1031,1770,1035)\1c&HF5FCFE&\be3\fad(200,200)}I wonder if we can live as good "people"
+Dialogue: 0,0:22:10.04,0:22:17.75,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 156] \an5\pos(960,1013.25)\clip(149,1035,1770,1040)\1c&HFFFFFF&\be3\fad(200,200)}I wonder if we can live as good "people"
+Dialogue: 0,0:22:19.25,0:22:24.84,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 157] \an5\pos(960,1013.25)\clip(227,986,1692,990)\1c&H90DBF1&\be3\fad(200,200)}I wonder, I wonder
+Dialogue: 0,0:22:19.25,0:22:24.84,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 158] \an5\pos(960,1013.25)\clip(227,990,1692,995)\1c&H9ADEF2&\be3\fad(200,200)}I wonder, I wonder
+Dialogue: 0,0:22:19.25,0:22:24.84,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 159] \an5\pos(960,1013.25)\clip(227,995,1692,999)\1c&HA4E2F4&\be3\fad(200,200)}I wonder, I wonder
+Dialogue: 0,0:22:19.25,0:22:24.84,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 160] \an5\pos(960,1013.25)\clip(227,999,1692,1004)\1c&HAEE5F5&\be3\fad(200,200)}I wonder, I wonder
+Dialogue: 0,0:22:19.25,0:22:24.84,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 161] \an5\pos(960,1013.25)\clip(227,1004,1692,1008)\1c&HB8E8F6&\be3\fad(200,200)}I wonder, I wonder
+Dialogue: 0,0:22:19.25,0:22:24.84,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 162] \an5\pos(960,1013.25)\clip(227,1008,1692,1013)\1c&HC2EBF7&\be3\fad(200,200)}I wonder, I wonder
+Dialogue: 0,0:22:19.25,0:22:24.84,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 163] \an5\pos(960,1013.25)\clip(227,1013,1692,1017)\1c&HCDEFF9&\be3\fad(200,200)}I wonder, I wonder
+Dialogue: 0,0:22:19.25,0:22:24.84,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 164] \an5\pos(960,1013.25)\clip(227,1017,1692,1022)\1c&HD7F2FA&\be3\fad(200,200)}I wonder, I wonder
+Dialogue: 0,0:22:19.25,0:22:24.84,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 165] \an5\pos(960,1013.25)\clip(227,1022,1692,1026)\1c&HE1F5FB&\be3\fad(200,200)}I wonder, I wonder
+Dialogue: 0,0:22:19.25,0:22:24.84,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 166] \an5\pos(960,1013.25)\clip(227,1026,1692,1031)\1c&HEBF8FC&\be3\fad(200,200)}I wonder, I wonder
+Dialogue: 0,0:22:19.25,0:22:24.84,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 167] \an5\pos(960,1013.25)\clip(227,1031,1692,1035)\1c&HF5FCFE&\be3\fad(200,200)}I wonder, I wonder
+Dialogue: 0,0:22:19.25,0:22:24.84,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 168] \an5\pos(960,1013.25)\clip(227,1035,1692,1040)\1c&HFFFFFF&\be3\fad(200,200)}I wonder, I wonder
+Dialogue: 0,0:22:24.84,0:22:29.56,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 157] \an5\pos(960,1013.25)\clip(227,986,1692,990)\1c&H90DBF1&\be3\fad(200,200)}I'm checking the answers while searching
+Dialogue: 0,0:22:24.84,0:22:29.56,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 158] \an5\pos(960,1013.25)\clip(227,990,1692,995)\1c&H9ADEF2&\be3\fad(200,200)}I'm checking the answers while searching
+Dialogue: 0,0:22:24.84,0:22:29.56,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 159] \an5\pos(960,1013.25)\clip(227,995,1692,999)\1c&HA4E2F4&\be3\fad(200,200)}I'm checking the answers while searching
+Dialogue: 0,0:22:24.84,0:22:29.56,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 160] \an5\pos(960,1013.25)\clip(227,999,1692,1004)\1c&HAEE5F5&\be3\fad(200,200)}I'm checking the answers while searching
+Dialogue: 0,0:22:24.84,0:22:29.56,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 161] \an5\pos(960,1013.25)\clip(227,1004,1692,1008)\1c&HB8E8F6&\be3\fad(200,200)}I'm checking the answers while searching
+Dialogue: 0,0:22:24.84,0:22:29.56,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 162] \an5\pos(960,1013.25)\clip(227,1008,1692,1013)\1c&HC2EBF7&\be3\fad(200,200)}I'm checking the answers while searching
+Dialogue: 0,0:22:24.84,0:22:29.56,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 163] \an5\pos(960,1013.25)\clip(227,1013,1692,1017)\1c&HCDEFF9&\be3\fad(200,200)}I'm checking the answers while searching
+Dialogue: 0,0:22:24.84,0:22:29.56,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 164] \an5\pos(960,1013.25)\clip(227,1017,1692,1022)\1c&HD7F2FA&\be3\fad(200,200)}I'm checking the answers while searching
+Dialogue: 0,0:22:24.84,0:22:29.56,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 165] \an5\pos(960,1013.25)\clip(227,1022,1692,1026)\1c&HE1F5FB&\be3\fad(200,200)}I'm checking the answers while searching
+Dialogue: 0,0:22:24.84,0:22:29.56,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 166] \an5\pos(960,1013.25)\clip(227,1026,1692,1031)\1c&HEBF8FC&\be3\fad(200,200)}I'm checking the answers while searching
+Dialogue: 0,0:22:24.84,0:22:29.56,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 167] \an5\pos(960,1013.25)\clip(227,1031,1692,1035)\1c&HF5FCFE&\be3\fad(200,200)}I'm checking the answers while searching
+Dialogue: 0,0:22:24.84,0:22:29.56,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 168] \an5\pos(960,1013.25)\clip(227,1035,1692,1040)\1c&HFFFFFF&\be3\fad(200,200)}I'm checking the answers while searching
+

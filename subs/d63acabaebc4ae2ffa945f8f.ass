@@ -1,0 +1,679 @@
+[Script Info]
+Title: [smol] Given 03
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,74,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,2,200,200,56,1
+Style: Default Italics,Gandhi Sans,74,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,-1,0,0,100,100,0,0,1,3.6,1.5,2,200,200,56,1
+Style: Default Top,Gandhi Sans,74,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,8,200,200,56,1
+Style: Given ED Tradu,Fontin Sans Rg,49,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.8,0,2,75,75,42,1
+Style: Given OP Tradu,Linux Biolinum G,68,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,75,75,48,1
+Style: sign_3895_10_Roger_,Open Sans Semibold,68,&H005C5B28,&H000000FF,&H00CED177,&H00000000,0,0,0,0,100,100,0,1,1,9,0,7,1542,209,854,1
+Style: sign_3895_7_I_m_at_the_bike_,Open Sans Semibold,68,&H005C5B28,&H000000FF,&H00DEE286,&H00000000,0,0,0,0,100,100,0,1,1,9,0,7,903,63,224,1
+Style: sign_3895_8_Got_it_,Open Sans Semibold,68,&H00585858,&H000000FF,&H00F9FAF7,&H00000000,0,0,0,0,100,100,0,1,1,9,0,7,351,1401,459,1
+Style: sign_3895_9_Be_there_in_abou,Open Sans Semibold,68,&H00585858,&H000000FF,&H00FAFBF2,&H00000000,0,0,0,0,100,100,0,1,1,9,0,7,329,723,792,1
+Style: sign_9976_74_Band_how_to_invi,Open Sans Semibold,89,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,4.5,0,7,182,30,75,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:59.06,0:00:59.85,Default,chptr,0,0,0,,{OP}
+Dialogue: 10,0:02:29.07,0:02:38.45,Default Italics,chptr,0,0,0,,{Part A}
+Dialogue: 10,0:11:52.00,0:12:02.97,Default Italics,chptr,0,0,0,,{Part B}
+Dialogue: 0,0:20:31.06,0:20:31.86,Default,chptr,0,0,0,,{ED}
+Dialogue: 0,0:22:00.99,0:22:08.33,Default,chptr,0,0,0,,{Epilogue}
+Dialogue: 10,0:00:14.10,0:00:15.64,Default Italics,Mafu,0,0,0,,I'm not lonely.
+Dialogue: 10,0:00:18.48,0:00:21.52,Default Italics,Mafu,0,0,0,,Even though I'll never see you again...
+Dialogue: 10,0:00:22.94,0:00:26.36,Default Italics,Mafu,0,0,0,,Even though I still don't have any words...
+Dialogue: 10,0:00:34.37,0:00:38.66,Default Italics,Mafu,0,0,0,,I'll take the thing you loved with me.
+Dialogue: 10,0:00:49.51,0:00:51.38,Default Italics,Mafu,0,0,0,,A story that took place one winter...
+Dialogue: 10,0:00:54.01,0:00:55.89,Default Italics,Mafu,0,0,0,,A story that took place one morning...
+Dialogue: 10,0:02:49.75,0:02:50.92,Default,Aki,0,0,0,,Can you get down?
+Dialogue: 10,0:02:50.92,0:02:51.59,Default,Yayoi,0,0,0,,Yup.
+Dialogue: 10,0:02:53.72,0:02:55.30,Default,Yayoi,0,0,0,,Whoops...
+Dialogue: 10,0:02:55.30,0:02:56.34,Default,Yayoi,0,0,0,,Thanks.
+Dialogue: 10,0:02:58.43,0:02:59.60,Default,Aki,0,0,0,,Your hair's a mess.
+Dialogue: 10,0:02:59.60,0:03:00.30,Default,Yayoi,0,0,0,,Huh?!
+Dialogue: 10,0:03:03.77,0:03:04.81,Default,Aki,0,0,0,,Haruki!
+Dialogue: 10,0:03:04.81,0:03:06.85,Default Italics,Haruki,0,0,0,,Drop dead, you oblivious heartbreaker...
+Dialogue: 10,0:03:08.56,0:03:09.73,Default,Aki,0,0,0,,Well, see you later.
+Dialogue: 10,0:03:09.73,0:03:10.77,Default,Yayoi,0,0,0,,Later?!
+Dialogue: 10,0:03:11.23,0:03:13.44,Default,Aki,0,0,0,,Make sure you go to class.
+Dialogue: 10,0:03:13.44,0:03:14.53,Default,Yayoi,0,0,0,,Yeah, yeah...
+Dialogue: 10,0:03:16.07,0:03:18.61,Default,Aki,0,0,0,,Hey, Haruki. What are you doing?
+Dialogue: 10,0:03:19.70,0:03:21.87,Default,Aki,0,0,0,,Did you see the text from Uenoyama?
+Dialogue: 10,0:03:24.54,0:03:25.87,Default,Haruki,0,0,0,,I did...
+Dialogue: 10,0:03:29.42,0:03:31.84,Default,Aki,0,0,0,,He wants to let Mafuyu join the band, huh?
+Dialogue: 10,0:03:32.67,0:03:38.47,Default,haru,0,0,0,,I presumed that this would happen eventually, \Nbut this is far more expeditious than I had anticipated.
+Dialogue: 10,0:03:39.26,0:03:40.64,Default,Aki,0,0,0,,What's with the big words?
+Dialogue: 10,0:03:42.14,0:03:46.52,Default,Haru,0,0,0,,I figured it'd be after he'd \Nmade more progress on the guitar.
+Dialogue: 10,0:03:49.98,0:03:53.40,Default,Aki,0,0,0,,I thought so, too, so I asked him why.
+Dialogue: 10,0:03:54.07,0:03:58.57,Default,Haru,0,0,0,,Isn't that a little mean? \NYou know Uecchi likes that kid.
+Dialogue: 10,0:03:58.57,0:03:59.66,Default,Aki,0,0,0,,It just slipped out.
+Dialogue: 10,0:04:03.66,0:04:07.16,Default,Aki,0,0,0,,He was all, "You'll understand once you hear him."
+Dialogue: 10,0:04:09.83,0:04:10.92,Default,Haru,0,0,0,,What does that mean?
+Dialogue: 10,0:04:10.92,0:04:14.17,Default,Ritsu,0,0,0,,What the hell is that supposed to mean, damn it?!
+Dialogue: 10,0:04:17.01,0:04:19.30,Default,Itaya,0,0,0,,What's up, Uenoyama?
+Dialogue: 10,0:04:19.30,0:04:20.89,Default,Itaya,0,0,0,,You've been really weird lately.
+Dialogue: 10,0:04:21.51,0:04:24.56,Default,Ritsu,0,0,0,,{\i1}He's{\i0} the damn weirdo here.
+Dialogue: 10,0:04:25.35,0:04:27.64,Default,Ritsu,0,0,0,,You know Mafuyu Sato, right?
+Dialogue: 10,0:04:27.64,0:04:29.98,Default,Itaya,0,0,0,,Yeah, the guy from the class next door.
+Dialogue: 10,0:04:29.98,0:04:33.82,Default,Ritsu,0,0,0,,I invited him into our band.
+Dialogue: 10,0:04:35.57,0:04:36.82,Default Italics,Ritsu,0,0,0,,And yet...
+Dialogue: 10,0:04:36.82,0:04:38.28,Default Italics,Ritsu,0,0,0,,that bastard...
+Dialogue: 10,0:04:39.99,0:04:42.32,Default,Ritsu,0,0,0,,Do you want to join our band?
+Dialogue: 10,0:04:47.91,0:04:50.46,Default,Mafu,0,0,0,,I don't... think I should.
+Dialogue: 10,0:04:51.62,0:04:52.33,Default Italics,Ritsu,0,0,0,,Huh?
+Dialogue: 10,0:04:53.21,0:04:55.17,Default Italics,Ritsu,0,0,0,,What?!
+Dialogue: 10,0:04:55.17,0:04:58.26,Default Italics,Ritsu,0,0,0,,Why?! What's that even supposed to mean?!
+Dialogue: 10,0:05:04.80,0:05:05.97,Default,Itaya,0,0,0,,Oh, now I get it.
+Dialogue: 10,0:05:05.97,0:05:09.52,Default,Itaya,0,0,0,,You didn't think he'd reject you.
+Dialogue: 10,0:05:13.10,0:05:14.36,Default,Girl,0,0,0,,Come on, you stupid boys!
+Dialogue: 10,0:05:14.98,0:05:19.86,Default Italics,Ritsu,0,0,0,,Yeah, that's right! I didn't think he'd reject me!
+Dialogue: 10,0:05:21.36,0:05:22.36,Default Italics,Ritsu,0,0,0,,But...
+Dialogue: 10,0:05:24.37,0:05:25.87,Default Italics,Ritsu,0,0,0,,I mean...
+Dialogue: 10,0:05:28.79,0:05:30.50,Default Italics,Ritsu,0,0,0,,Damn it.
+Dialogue: 10,0:05:30.50,0:05:33.12,Default Italics,Ritsu,0,0,0,,No way in hell am I just gonna give up.
+Dialogue: 10,0:05:40.63,0:05:41.63,Default,Ritsu,0,0,0,,Sato!
+Dialogue: 10,0:05:44.80,0:05:46.05,Default,Mafu,0,0,0,,Uenoyama...
+Dialogue: 10,0:05:46.80,0:05:48.64,Default,Mafu,0,0,0,,Don't you have work today?
+Dialogue: 10,0:05:49.39,0:05:52.52,Default,Ritsu,0,0,0,,You want to learn how to play guitar, right?
+Dialogue: 10,0:05:54.02,0:05:54.73,Default,Mafu,0,0,0,,Yeah.
+Dialogue: 10,0:05:56.48,0:05:58.48,Default,Ritsu,0,0,0,,You're interested in bands, right?
+Dialogue: 10,0:05:59.11,0:05:59.90,Default,Mafu,0,0,0,,Yeah.
+Dialogue: 10,0:06:00.40,0:06:02.32,Default,Ritsu,0,0,0,,You can sing, right?
+Dialogue: 10,0:06:04.28,0:06:06.28,Default,Ritsu,0,0,0,,You're supposed to say "yeah" again.
+Dialogue: 10,0:06:08.91,0:06:09.62,Default,Mafu,0,0,0,,It's green.
+Dialogue: 10,0:06:13.12,0:06:15.50,Default,Mafu,0,0,0,,Well, I'm going this way, so...
+Dialogue: 10,0:06:15.50,0:06:16.25,Default,Ritsu,0,0,0,,Huh?!
+Dialogue: 10,0:06:29.43,0:06:33.27,Default Italics,Ritsu,0,0,0,,It's not as if he doesn't like our band, right?
+Dialogue: 10,0:06:40.98,0:06:42.19,Default,Mafu,0,0,0,,But I had fun.
+Dialogue: 10,0:06:44.49,0:06:46.32,Default Italics,Ritsu,0,0,0,,I mean, that's what he said...
+Dialogue: 10,0:06:57.75,0:06:59.04,Default,Ritsu,0,0,0,,Hey, Yayoi.
+Dialogue: 10,0:06:59.04,0:06:59.84,Default,Yayoi,0,0,0,,Hm?
+Dialogue: 10,0:06:59.84,0:07:03.97,Default,Ritsu,0,0,0,,How do you keep getting a hold of Kaji, \Neven though he dumped y—
+Dialogue: 10,0:07:12.31,0:07:13.52,Default,Mafu,0,0,0,,Uenoyama.
+Dialogue: 10,0:07:15.06,0:07:15.98,Default,Ritsu,0,0,0,,Hey.
+Dialogue: 10,0:07:16.85,0:07:17.85,Default,Mafu,0,0,0,,Good morning.
+Dialogue: 10,0:07:19.27,0:07:20.73,Default,Mafu,0,0,0,,What're you doing?
+Dialogue: 10,0:07:20.73,0:07:22.98,Default,Ritsu,0,0,0,,Huh? Nothing...
+Dialogue: 10,0:07:25.19,0:07:28.74,Default,Mafu,0,0,0,,By the way, thanks for lending me that guitar book.
+Dialogue: 10,0:07:29.41,0:07:30.53,Default,Mafu,0,0,0,,You can have it back now.
+Dialogue: 10,0:07:30.53,0:07:34.37,Default,Ritsu,0,0,0,,Oh, it's not like I'm gonna use it any time soon, \Nso you can just hang on to it...
+Dialogue: 10,0:07:34.37,0:07:35.25,Default,Ritsu,0,0,0,,I mean!
+Dialogue: 10,0:07:37.54,0:07:41.50,Default Italics,Ritsu,0,0,0,,What's important is to remain \Ncalm... So it starts with me.
+Dialogue: 10,0:07:48.34,0:07:53.81,Default,Ritsu,0,0,0,,I... think our band is pretty awesome.
+Dialogue: 10,0:07:54.93,0:08:00.23,Default,Ritsu,0,0,0,,I've been in a few other bands, \Nbut this one's been the easiest to play in.
+Dialogue: 10,0:08:00.86,0:08:03.74,Default,Ritsu,0,0,0,,Kaji and Haruki are both super skilled...
+Dialogue: 10,0:08:03.74,0:08:07.90,Default,Ritsu,0,0,0,,I mean, they mess around sometimes, \Nbut they're actually serious when it counts.
+Dialogue: 10,0:08:08.74,0:08:11.07,Default,Ritsu,0,0,0,,We've been an instrumental band this whole time...
+Dialogue: 10,0:08:11.07,0:08:13.91,Default,Ritsu,0,0,0,,Oh... instrumental means—
+Dialogue: 10,0:08:13.91,0:08:15.29,Default,Mafu,0,0,0,,Uenoyama.
+Dialogue: 10,0:08:16.54,0:08:19.42,Default,Mafu,0,0,0,,Can I go get the class records now?
+Dialogue: 10,0:08:20.04,0:08:22.25,Default,Mafu,0,0,0,,I have class duties today.
+Dialogue: 10,0:08:27.84,0:08:29.01,Default,Ritsu,0,0,0,,Go ahead.
+Dialogue: 10,0:08:29.01,0:08:32.26,Default,Mafu,0,0,0,,Sorry. See you later, okay?
+Dialogue: 10,0:08:40.23,0:08:42.44,Default,Ritsu,0,0,0,,I guess we can talk at lunch.
+Dialogue: 10,0:08:52.87,0:08:54.62,Default,Ritsu,0,0,0,,Aren't you coming?!
+Dialogue: 10,0:08:55.12,0:08:57.41,Default,Mafu,0,0,0,,I forgot to do my homework...
+Dialogue: 10,0:09:02.54,0:09:03.58,Default,Guy,0,0,0,,Sato?
+Dialogue: 10,0:09:04.13,0:09:05.25,Default,Guy,0,0,0,,He already went home.
+Dialogue: 10,0:09:14.85,0:09:15.72,Default,Haru,0,0,0,,That's hilarious!
+Dialogue: 10,0:09:17.14,0:09:19.14,Default,Aki,0,0,0,,C'mon, stop...
+Dialogue: 10,0:09:19.14,0:09:20.60,Default,Haru,0,0,0,,My bad...
+Dialogue: 10,0:09:21.56,0:09:23.19,Default,Aki,0,0,0,,Ue's gonna get mad...
+Dialogue: 10,0:09:23.19,0:09:24.61,Default,Ritsu,0,0,0,,Oh, shut up already!
+Dialogue: 10,0:09:25.27,0:09:27.90,Default,Ritsu,0,0,0,,And he didn't even show up?!
+Dialogue: 10,0:09:27.90,0:09:29.65,Default,Ritsu,0,0,0,,Is he avoiding me?!
+Dialogue: 10,0:09:29.65,0:09:33.36,Default,Haru,0,0,0,,Oh, no, no. He had a job interview today.
+Dialogue: 10,0:09:33.36,0:09:33.99,Default,Ritsu,0,0,0,,Huh?
+Dialogue: 10,0:09:34.53,0:09:36.99,Default,Ritsu,0,0,0,,How do you know that, Haruki?
+Dialogue: 10,0:09:36.99,0:09:40.12,Default,Haru,0,0,0,,Huh? He texted me.
+Dialogue: 10,0:09:40.50,0:09:41.29,Default,Haru,0,0,0,,Wait...
+Dialogue: 10,0:09:41.96,0:09:46.25,Default,Haru,0,0,0,,Could it be that you don't have \NMafuyu's contact info, Uecchi?
+Dialogue: 10,0:09:51.59,0:09:53.76,Default,Aki,0,0,0,,I don't have it...
+Dialogue: 10,0:09:55.01,0:09:59.52,Default,Haru,0,0,0,,So Mafuyu's doing what we asked him to do.
+Dialogue: 10,0:09:59.52,0:10:05.27,Default,Haru,0,0,0,,He's been pretty serious about finding \Na job if he wants to play.
+Dialogue: 10,0:10:06.15,0:10:08.23,Default,Haru,0,0,0,,This is all so he can keep making music.
+Dialogue: 10,0:10:09.40,0:10:10.28,Default,Ritsu,0,0,0,,So?
+Dialogue: 10,0:10:14.57,0:10:18.78,Default,Haru,0,0,0,,Uecchi, did you actually ask Mafuyu why?
+Dialogue: 10,0:10:19.16,0:10:19.91,Default,Ritsu,0,0,0,,Huh?
+Dialogue: 10,0:10:20.41,0:10:25.67,Default,Haru,0,0,0,,When you were wondering why he declined, \Ndid you think to actually {\i1}ask{\i0} him why?
+Dialogue: 10,0:10:31.38,0:10:33.47,Default,Haru,0,0,0,,You didn't even bother to get his number...
+Dialogue: 10,0:10:33.47,0:10:35.43,Default,Haru,0,0,0,,You should probably hear him out.
+Dialogue: 10,0:10:36.30,0:10:38.55,Default,Haru,0,0,0,,Music is all about communication.
+Dialogue: 10,0:10:39.93,0:10:42.43,Default,Haru,0,0,0,,I worry about that with you sometimes.
+Dialogue: 10,0:10:48.56,0:10:51.61,Default,Haru,0,0,0,,Do you think I said too much?
+Dialogue: 10,0:10:52.99,0:10:56.99,Default,Haru,0,0,0,,I mean, I know Uenoyama's trying his best, but...
+Dialogue: 10,0:11:02.04,0:11:03.08,Default,Haru,0,0,0,,What the?!
+Dialogue: 10,0:11:04.58,0:11:07.12,Default,Haru,0,0,0,,Er... Huh?!
+Dialogue: 10,0:11:07.12,0:11:11.21,Default,Aki,0,0,0,,Get a grip. You're everyone's big bro, aren't you?
+Dialogue: 10,0:11:12.71,0:11:14.46,Default,Aki,0,0,0,,Come on. Let's head home.
+Dialogue: 10,0:11:18.26,0:11:21.97,Default Italics,Haru,0,0,0,,There's no way Akihiko is two years younger than me...
+Dialogue: 10,0:11:42.91,0:11:44.50,Default,Ritsu,0,0,0,,Communication...
+Dialogue: 10,0:12:02.97,0:12:05.56,Default,Guy,0,0,0,,Okay, you'll be starting here next week.
+Dialogue: 10,0:12:05.56,0:12:06.98,Default,Mafuyu,0,0,0,,Thank you very much.
+Dialogue: 10,0:12:08.57,0:12:10.85,Default,Guy,0,0,0,,Can you take care of the rest, Tsubaki?
+Dialogue: 10,0:12:10.85,0:12:11.90,Default,Tsubaki,0,0,0,,Sure thing.
+Dialogue: 10,0:12:13.48,0:12:14.57,Default,Tsubaki,0,0,0,,Sato.
+Dialogue: 10,0:12:15.61,0:12:18.45,Default,Tsubaki,0,0,0,,Wanna take a look inside if you have some time?
+Dialogue: 10,0:12:20.32,0:12:22.03,Default,Tsubaki,0,0,0,,This is the reception desk.
+Dialogue: 10,0:12:22.03,0:12:24.20,Default,Tsubaki,0,0,0,,You hand out and accept tickets here.
+Dialogue: 10,0:12:24.91,0:12:27.58,Default,Tsubaki,0,0,0,,You'll mostly be cleaning at first,
+Dialogue: 10,0:12:27.58,0:12:30.83,Default,Tsubaki,0,0,0,,but it's dangerous around the stage \Nbecause of all the equipment,
+Dialogue: 10,0:12:30.83,0:12:33.46,Default,Tsubaki,0,0,0,,so you'll be cleaning other areas 'til you get used to it.
+Dialogue: 10,0:12:33.46,0:12:34.21,Default,Mafuyu,0,0,0,,Okay.
+Dialogue: 10,0:12:37.21,0:12:41.26,Default,Tsubaki,0,0,0,,If there's a show where no alcohol is served, \Nwe'll have you at the bar, too.
+Dialogue: 10,0:12:41.26,0:12:42.47,Default,Mafu,0,0,0,,The bar?
+Dialogue: 10,0:12:43.93,0:12:45.22,Default,Tsubaki,0,0,0,,This is the bar counter.
+Dialogue: 10,0:12:45.85,0:12:47.47,Default,Tsubaki,0,0,0,,You hand out drinks here.
+Dialogue: 10,0:12:49.10,0:12:51.73,Default,Tsubaki,0,0,0,,You get a really good view of the stage from here.
+Dialogue: 10,0:12:54.69,0:12:56.94,Default,Tsubaki,0,0,0,,If you ever get a gig here, let me know.
+Dialogue: 10,0:12:57.40,0:12:59.11,Default,Tsubaki,0,0,0,,We can give you a bit of a discount.
+Dialogue: 10,0:13:00.61,0:13:02.87,Default,Take,0,0,0,,Hey, hey.
+Dialogue: 10,0:13:03.49,0:13:04.99,Default,Tsubaki,0,0,0,,Take!
+Dialogue: 10,0:13:06.91,0:13:09.12,Default,Take,0,0,0,,I came to talk to you about the show.
+Dialogue: 10,0:13:09.12,0:13:11.00,Default,Tsubaki,0,0,0,,Sure.
+Dialogue: 10,0:13:32.14,0:13:33.35,Default,Mafu,0,0,0,,Uenoyama.
+Dialogue: 10,0:13:38.15,0:13:40.49,Default,Ritsu,0,0,0,,So you had an interview?
+Dialogue: 10,0:13:40.49,0:13:41.20,Default,Mafu,0,0,0,,Yeah.
+Dialogue: 10,0:13:41.65,0:13:44.54,Default,Ritsu,0,0,0,,Ah... So, uh...
+Dialogue: 10,0:13:44.54,0:13:45.87,Default,Ritsu,0,0,0,,How'd it go?
+Dialogue: 10,0:13:45.87,0:13:48.04,Default,Mafu,0,0,0,,They asked me to start next week.
+Dialogue: 10,0:13:48.04,0:13:49.75,Default,Ritsu,0,0,0,,O-Oh...
+Dialogue: 10,0:13:50.70,0:13:54.67,Default Italics,Ritsu,0,0,0,,I guess he at least had the social skills to manage that...
+Dialogue: 10,0:13:54.67,0:13:56.04,Default,Ritsu,0,0,0,,Uh...
+Dialogue: 10,0:13:57.04,0:13:59.80,Default Italics,Ritsu,0,0,0,,Communication! Communication!
+Dialogue: 10,0:14:00.80,0:14:03.30,Default,Ritsu,0,0,0,,So, uh... You...
+Dialogue: 10,0:14:03.30,0:14:04.80,Default,Hiiragi,0,0,0,,Mafuyu?
+Dialogue: 10,0:14:11.14,0:14:12.14,Default,Hiiragi,0,0,0,,Mafuyu...
+Dialogue: 10,0:14:15.10,0:14:15.81,Default,Ritsu,0,0,0,,Huh?
+Dialogue: 10,0:14:17.27,0:14:20.32,Default,Hiiragi,0,0,0,,What... are you doing?
+Dialogue: 10,0:14:21.15,0:14:23.61,Default,Hiiragi,0,0,0,,You just... fell off the face of the earth...
+Dialogue: 10,0:14:24.78,0:14:27.12,Default,Hiiragi,0,0,0,,Hey, wait a sec...
+Dialogue: 10,0:14:28.70,0:14:30.37,Default,Hiiragi,0,0,0,,What the hell?
+Dialogue: 10,0:14:30.37,0:14:32.20,Default,Hiiragi,0,0,0,,That thing on your back...
+Dialogue: 10,0:14:32.70,0:14:34.46,Default,Ritsu,0,0,0,,What? You know this guy?
+Dialogue: 10,0:14:34.46,0:14:36.46,Default,Hiiragi,0,0,0,,Is that... Yuki's guitar?
+Dialogue: 10,0:14:39.80,0:14:41.46,Default,Hiiragi,0,0,0,,Are you...
+Dialogue: 10,0:14:42.76,0:14:44.01,Default,Hiiragi,0,0,0,,playing music now?
+Dialogue: 10,0:14:46.68,0:14:47.47,Default Italics,Mafu,0,0,0,,I never know...
+Dialogue: 10,0:14:49.43,0:14:51.68,Default Italics,Mafu,0,0,0,,how I'm supposed to react...
+Dialogue: 10,0:14:54.10,0:14:55.73,Default Italics,Mafu,0,0,0,,at all...
+Dialogue: 10,0:14:57.73,0:14:58.90,Default,Ritsu,0,0,0,,Sato!
+Dialogue: 10,0:15:02.69,0:15:07.11,Default Italics,Mafu,0,0,0,,Everyone else can manage it so well...
+Dialogue: 10,0:15:08.37,0:15:09.12,Default Italics,Mafu,0,0,0,,But I can't.
+Dialogue: 10,0:15:12.46,0:15:17.33,Default Italics,Mafu,0,0,0,,Just like how everyone laughs and cries...
+Dialogue: 10,0:15:19.13,0:15:19.84,Default Italics,Mafu,0,0,0,,I just...
+Dialogue: 10,0:15:21.38,0:15:22.34,Default Italics,Mafu,0,0,0,,can't do it well.
+Dialogue: 10,0:15:22.34,0:15:23.84,Default,Ritsu,0,0,0,,Sato!
+Dialogue: 10,0:15:24.72,0:15:25.84,Default,Ritsu,0,0,0,,Hey, Sato!
+Dialogue: 10,0:15:27.05,0:15:28.84,Default,Ritsu,0,0,0,,Are you listening, damn it?!
+Dialogue: 10,0:15:29.83,0:15:30.60,Default,Ritsu,0,0,0,,Sato!
+Dialogue: 10,0:15:32.51,0:15:33.60,Default,Ritsu,0,0,0,,Mafuyu!
+Dialogue: 10,0:15:50.03,0:15:51.24,Default,Ritsu,0,0,0,,Mafuyu!
+Dialogue: 10,0:15:55.95,0:15:57.75,Default,Ritsu,0,0,0,,A-Are you crying?
+Dialogue: 10,0:16:05.84,0:16:08.63,Default Italics,Ritsu,0,0,0,,What's with that face?
+Dialogue: 10,0:16:13.43,0:16:16.06,Default,Ritsu,0,0,0,,Are you all right?
+Dialogue: 10,0:16:17.77,0:16:19.81,Default,Ritsu,0,0,0,,What was up with that guy?
+Dialogue: 10,0:16:21.86,0:16:23.65,Default,Ritsu,0,0,0,,Who's Yuki?
+Dialogue: 10,0:16:26.36,0:16:28.40,Default,Ritsu,0,0,0,,Is this something you can't tell me?
+Dialogue: 10,0:16:33.08,0:16:37.66,Default,Ritsu,0,0,0,,Does this have something to do with \Nwhy you don't want to join the band?
+Dialogue: 10,0:16:40.42,0:16:41.92,Default,Mafu,0,0,0,,No, it doesn't.
+Dialogue: 10,0:16:43.04,0:16:44.92,Default,Ritsu,0,0,0,,Then... why?
+Dialogue: 10,0:16:49.47,0:16:50.55,Default,Mafu,0,0,0,,If you're in a band...
+Dialogue: 10,0:16:51.76,0:16:55.01,Default,Mafu,0,0,0,,You have to express yourself in front of people, right?
+Dialogue: 10,0:16:56.14,0:17:02.31,Default,Mafu,0,0,0,,People always tell me that I look \Nlike I'm not thinking about anything.
+Dialogue: 10,0:17:03.81,0:17:09.32,Default,Mafu,0,0,0,,And sometimes... I think they might be right.
+Dialogue: 10,0:17:11.11,0:17:12.07,Default,Mafu,0,0,0,,I think...
+Dialogue: 10,0:17:12.86,0:17:18.08,Default,Mafu,0,0,0,,I'm really bad at expressing myself, \Ncompared to everyone else.
+Dialogue: 10,0:17:20.33,0:17:22.08,Default Italics,Ritsu,0,0,0,,What the hell?
+Dialogue: 10,0:17:23.50,0:17:24.21,Default,Mafu,0,0,0,,So...
+Dialogue: 10,0:17:24.21,0:17:28.96,Default Italics,Ritsu,0,0,0,,I can actually feel my blood starting to boil...
+Dialogue: 10,0:17:26.42,0:17:27.30,Default Top,Mafu,0,0,0,,So, I...
+Dialogue: 10,0:17:29.97,0:17:31.47,Default,Ritsu,0,0,0,,You dumbass!
+Dialogue: 10,0:17:31.97,0:17:33.47,Default,Ritsu,0,0,0,,Are you bullshitting me?!
+Dialogue: 10,0:17:33.47,0:17:36.22,Default,Ritsu,0,0,0,,There's no way you're not thinking about anything!
+Dialogue: 10,0:17:36.81,0:17:38.89,Default,Ritsu,0,0,0,,You're not good at expressing yourself?
+Dialogue: 10,0:17:39.68,0:17:42.23,Default,Ritsu,0,0,0,,The whole reason I invited you into our band
+Dialogue: 10,0:17:42.90,0:17:46.98,Default,Ritsu,0,0,0,,is because your song shook me to my core!
+Dialogue: 10,0:17:55.70,0:17:58.33,Default Italics,Ritsu,0,0,0,,How could you say something like that
+Dialogue: 10,0:18:00.29,0:18:02.54,Default Italics,Ritsu,0,0,0,,with such a pained look on your face?
+Dialogue: 10,0:18:06.29,0:18:07.62,Default,Ritsu,0,0,0,,Mafuyu...
+Dialogue: 10,0:18:08.88,0:18:10.17,Default,Ritsu,0,0,0,,Sing for me.
+Dialogue: 10,0:18:11.13,0:18:15.09,Default,Ritsu,0,0,0,,I like that song, too...
+Dialogue: 10,0:18:24.60,0:18:28.73,Default Italics,Ritsu,0,0,0,,Ever since I met you, I'm pretty \Nsure I've been a complete mess.
+Dialogue: 10,0:18:35.32,0:18:36.28,Default Italics,Ritsu,0,0,0,,God damn it...
+Dialogue: 10,0:18:37.49,0:18:38.78,Default Italics,Ritsu,0,0,0,,It hurts...
+Dialogue: 10,0:18:48.96,0:18:52.84,Default Italics,Aki,0,0,0,,Well, I definitely didn't expect this.
+Dialogue: 10,0:19:06.52,0:19:07.44,Default,Shizu,0,0,0,,Hiiragi.
+Dialogue: 10,0:19:09.77,0:19:10.61,Default,Shizu,0,0,0,,What's up?
+Dialogue: 10,0:19:11.73,0:19:12.94,Default,Hiiragi,0,0,0,,Shizusumi.
+Dialogue: 10,0:19:14.40,0:19:15.74,Default,Hiiragi,0,0,0,,I saw Mafuyu.
+Dialogue: 10,0:19:28.92,0:19:29.88,Default,Mafuyu,0,0,0,,Thanks.
+Dialogue: 10,0:19:34.21,0:19:36.05,Default,Mafuyu,0,0,0,,But I can't drink fizzy drinks.
+Dialogue: 10,0:19:36.05,0:19:36.59,Default,Ritsu,0,0,0,,Huh?
+Dialogue: 10,0:19:49.40,0:19:50.36,Default,Mafuyu,0,0,0,,It's okay.
+Dialogue: 10,0:20:02.99,0:20:05.12,Default,Mafuyu,0,0,0,,Are you sure you're okay with me?
+Dialogue: 10,0:20:07.50,0:20:09.54,Default,Ritsu,0,0,0,,How many times do I have to say yes?
+Dialogue: 10,0:20:15.63,0:20:16.30,Default,Mafu,0,0,0,,I'll do it.
+Dialogue: 10,0:20:18.30,0:20:20.80,Default,Mafu,0,0,0,,I want to join your band.
+Dialogue: 10,0:20:23.68,0:20:26.52,Default,Mafu,0,0,0,,I look forward to working with you.
+Dialogue: 10,0:22:08.33,0:22:10.12,Default,Yayoi,0,0,0,,You're so freakin' noisy! Pipe down!
+Dialogue: 0,0:00:59.85,0:01:04.81,Given OP Tradu,,0,0,0,,{\q2\fad(200,200)\c&HA6CAC4&}Whatever you left behind became my everything
+Dialogue: 0,0:01:14.99,0:01:26.34,Given OP Tradu,,0,0,0,,{\q2\fad(200,200)\c&HA6CAC4&}Days keep going with a wound stuck in my heart
+Dialogue: 0,0:01:26.34,0:01:31.84,Given OP Tradu,,0,0,0,,{\q2\fad(200,200)\c&HA6CAC4&}If you pull it out forcefully, it's gonna bleed endlessly
+Dialogue: 0,0:01:31.84,0:01:36.85,Given OP Tradu,,0,0,0,,{\q2\fad(200,200)\c&HA6CAC4&}So it's best to leave it alone
+Dialogue: 0,0:01:36.85,0:01:39.52,Given OP Tradu,,0,0,0,,{\q2\fad(200,200)\c&HA6CAC4&}Rainy, sunny, and cloudy
+Dialogue: 0,0:01:40.27,0:01:42.27,Given OP Tradu,,0,0,0,,{\q2\fad(200,200)\c&HA6CAC4&}Spring, summer, fall and winter
+Dialogue: 0,0:01:42.27,0:01:44.85,Given OP Tradu,,0,0,0,,{\q2\fad(200,200)\c&HA6CAC4&}Every single day
+Dialogue: 0,0:01:44.85,0:01:47.98,Given OP Tradu,,0,0,0,,{\q2\fad(200,200)\c&HA6CAC4&}You remain in all of them
+Dialogue: 0,0:01:48.40,0:01:53.66,Given OP Tradu,,0,0,0,,{\q2\fad(200,200)\c&HA6CAC4&}Dig them out, take away these memories
+Dialogue: 0,0:01:53.66,0:01:59.12,Given OP Tradu,,0,0,0,,{\q2\fad(200,200)\c&HA6CAC4&}The voice that wouldn't reach makes me suffer again
+Dialogue: 0,0:01:59.12,0:02:04.42,Given OP Tradu,,0,0,0,,{\q2\fad(200,200)\c&HA6CAC4&}Search deeper, take a look at this pain inside of me
+Dialogue: 0,0:02:04.42,0:02:09.96,Given OP Tradu,,0,0,0,,{\q2\fad(200,200)\c&HA6CAC4&}Whatever you left behind became my everything
+Dialogue: 0,0:02:20.68,0:02:28.23,Given OP Tradu,,0,0,0,,{\q2\fad(200,200)\c&HA6CAC4&}Whatever you left behind became my everything
+Dialogue: 0,0:02:38.45,0:02:41.45,sign_3895_10_Roger_,Sign,0,0,0,,{\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(1453.2,822.986)\p1\c&HCBC56F&}m 3 145.5 l 334.5 138 327 70.5 -12 58.5
+Dialogue: 1,0:02:38.45,0:02:41.45,sign_3895_10_Roger_,Sign,0,0,0,,{\fnStem-Regular\blur1.5\bord0\fs70.5\c&H1D1D19&\frz0.46\fscx100\fax0.27\pos(1461.2,900.319)}Roger
+Dialogue: 1,0:02:38.45,0:02:41.45,sign_3895_10_Roger_,Sign,0,0,0,,{\fnStem-Regular\blur1.5\bord0\fs70.5\c&H1D1D19&\frz0.46\fscx100\fax0.27\pos(1637.2,900.319)}that
+Dialogue: 0,0:02:38.45,0:02:41.45,sign_3895_7_I_m_at_the_bike_,Sign,0,0,0,,{\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(927,141.5)\p1\c&HE0D983&}m 0 -12 l 687 -9 696 63 9 70.5
+Dialogue: 1,0:02:38.45,0:02:41.45,sign_3895_7_I_m_at_the_bike_,Sign,0,0,0,,{\fnStem-Regular\blur1.5\bord0\fs70.5\c&H2E2F2A&\frz0.46\fscx80\fax0.28\pos(937,133.5)}I'm at the bike racks on campus
+Dialogue: 0,0:02:38.45,0:02:41.45,sign_3895_8_Got_it_,Sign,0,0,0,,{\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(252.572,320)\p1\c&HFAFCF9&}m -10.5 57 l 265.5 61.5 300 145.5 -3 138
+Dialogue: 1,0:02:38.45,0:02:41.45,sign_3895_8_Got_it_,Sign,0,0,0,,{\fnStem-Regular\blur1.5\bord0\fs70.5\c&H2B2C2F&\frz0.46\fax0.27\pos(259.772,387.6)}Gotcha.
+Dialogue: 0,0:02:38.45,0:02:41.45,sign_3895_9_Be_there_in_abou,Sign,0,0,0,,{\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(319.928,637.714)\p1\c&HF6F7F3&}m -15 -13.5 l 414 -12 448.5 151.5 28.5 154.5
+Dialogue: 1,0:02:38.45,0:02:41.45,sign_3895_9_Be_there_in_abou,Sign,0,0,0,,{\fnStem-Regular\blur1.5\bord0\fs70.5\c&H2B2C2F&\frz0.46\fscx100\fax0.27\pos(319.928,637.714)}Be there in about
+Dialogue: 0,0:02:38.45,0:02:41.45,sign_3895_9_Be_there_in_abou,Sign,0,0,0,,{\fnStem-Regular\blur1.5\bord0\fs70.5\c&H2B2C2F&\frz0.46\fscx100\fax0.27\pos(339.57,708.214)}10 minutes
+Dialogue: 1,0:06:46.82,0:06:47.82,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\fs180\fnStem-Light\b1\bord0\pos(181.5,216)\c&H010004&\blur1.05}Ba
+Dialogue: 1,0:06:46.82,0:06:47.82,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(181.5,474)\blur1.05}{Ba}Ba\NBan\NBand
+Dialogue: 0,0:06:46.82,0:06:53.45,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(181.5,474)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:46.82,0:06:53.45,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(181.5,474)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:47.82,0:06:48.57,sign_9976_74_Band_how_to_invi,,0,0,0,,{\fs180\fnStem-Light\b1\bord0\pos(181.5,216)\c&H010004&\blur1.05}Band
+Dialogue: 1,0:06:47.82,0:06:48.57,sign_9976_74_Band_how_to_invi,,0,0,0,,{\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(181.5,474)\blur1.05}Band\Nband\NBand of
+Dialogue: 1,0:06:48.57,0:06:49.15,sign_9976_74_Band_how_to_invi,,0,0,0,,{\fs180\fnStem-Light\b1\bord0\pos(181.5,216)\c&H010004&\blur1.05}Band
+Dialogue: 1,0:06:48.57,0:06:49.15,sign_9976_74_Band_how_to_invi,,0,0,0,,{\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(181.5,474)\blur1.05}Band\NBand of\NBand of brothers
+Dialogue: 1,0:06:49.15,0:06:49.86,sign_9976_74_Band_how_to_invi,,0,0,0,,{\fs180\fnStem-Light\b1\bord0\pos(181.5,216)\c&H010004&\blur1.05}Band h
+Dialogue: 1,0:06:49.15,0:06:49.86,sign_9976_74_Band_how_to_invi,,0,0,0,,{\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(181.5,474)\blur1.05}Band h\NBand how\NWhat is a band
+Dialogue: 1,0:06:49.86,0:06:50.90,sign_9976_74_Band_how_to_invi,,0,0,0,,{\fs180\fnStem-Light\b1\bord0\pos(181.5,216)\c&H010004&\blur1.05}Band how
+Dialogue: 1,0:06:49.86,0:06:50.90,sign_9976_74_Band_how_to_invi,,0,0,0,,{\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(181.5,474)\blur1.05}Band how\NHow to make a band\NHow do bands work
+Dialogue: 1,0:06:50.90,0:06:52.36,sign_9976_74_Band_how_to_invi,,0,0,0,,{\fs180\fnStem-Light\b1\bord0\pos(181.5,216)\c&H010004&\blur1.05}Band how
+Dialogue: 1,0:06:50.90,0:06:52.36,sign_9976_74_Band_how_to_invi,,0,0,0,,{\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(181.5,474)\blur1.05}Band how\NBand how to do\NBand how to make
+Dialogue: 1,0:06:52.36,0:06:53.11,sign_9976_74_Band_how_to_invi,,0,0,0,,{\fs180\fnStem-Light\b1\bord0\pos(181.5,216)\c&H010004&\blur1.05}Band how i
+Dialogue: 1,0:06:52.36,0:06:53.11,sign_9976_74_Band_how_to_invi,,0,0,0,,{\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(181.5,474)\blur1.05}Band how i\NBand how to invite\NHow do I get in a band
+Dialogue: 1,0:06:53.11,0:06:53.87,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(181.5,216)\c&H010004&\blur1.05}Band how to invite
+Dialogue: 1,0:06:53.11,0:06:53.87,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(181.5,474)\blur1.05}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:53.45,0:06:53.87,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(181.5,474)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:53.45,0:06:53.87,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(181.5,474)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:53.87,0:06:53.91,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(187.635,215.235)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:53.87,0:06:53.91,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(187.635,473.235)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:53.87,0:06:53.91,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(187.635,473.235)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:53.87,0:06:53.91,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(187.635,473.235)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:53.91,0:06:53.96,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(190.71,216.165)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:53.91,0:06:53.96,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(190.71,474.165)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:53.91,0:06:53.96,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(190.71,474.165)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:53.91,0:06:53.96,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(190.71,474.165)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:53.96,0:06:54.00,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(180.6,219.6)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:53.96,0:06:54.00,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(180.6,477.6)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:53.96,0:06:54.00,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(180.6,477.6)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:53.96,0:06:54.00,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(180.6,477.6)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:54.00,0:06:54.04,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(185.58,208.8)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:54.00,0:06:54.04,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(185.58,466.8)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:54.00,0:06:54.04,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(185.58,466.8)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:54.00,0:06:54.04,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(185.58,466.8)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:54.04,0:06:54.08,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(190.635,217.455)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:54.04,0:06:54.08,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(190.635,475.455)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:54.04,0:06:54.08,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(190.635,475.455)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:54.04,0:06:54.08,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(190.635,475.455)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:54.08,0:06:54.12,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(179.55,226.74)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:54.08,0:06:54.12,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(179.55,484.74)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:54.08,0:06:54.12,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(179.55,484.74)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:54.08,0:06:54.12,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(179.55,484.74)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:54.12,0:06:54.16,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(191.865,213.6)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:54.12,0:06:54.16,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(191.865,471.6)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:54.12,0:06:54.16,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(191.865,471.6)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:54.12,0:06:54.16,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(191.865,471.6)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:54.16,0:06:54.21,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(185.19,217.065)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:54.16,0:06:54.21,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(185.19,475.065)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:54.16,0:06:54.21,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(185.19,475.065)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:54.16,0:06:54.21,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(185.19,475.065)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:54.21,0:06:54.25,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(188.745,218.97)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:54.21,0:06:54.25,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(188.745,476.97)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:54.21,0:06:54.25,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(188.745,476.97)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:54.21,0:06:54.25,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(188.745,476.97)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:54.25,0:06:54.29,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(184.83,212.955)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:54.25,0:06:54.29,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(184.83,470.955)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:54.25,0:06:54.29,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(184.83,470.955)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:54.25,0:06:54.29,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(184.83,470.955)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:54.29,0:06:54.33,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(185.01,218.37)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:54.29,0:06:54.33,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(185.01,476.37)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:54.29,0:06:54.33,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(185.01,476.37)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:54.29,0:06:54.33,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(185.01,476.37)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:54.33,0:06:54.37,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(183.96,218.25)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:54.33,0:06:54.37,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(183.96,476.25)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:54.33,0:06:54.37,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(183.96,476.25)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:54.33,0:06:54.37,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(183.96,476.25)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:54.37,0:06:54.41,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(183.615,219.045)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:54.37,0:06:54.41,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(183.615,477.045)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:54.37,0:06:54.41,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(183.615,477.045)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:54.37,0:06:54.41,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(183.615,477.045)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:54.41,0:06:54.46,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(177.735,210.84)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:54.41,0:06:54.46,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(177.735,468.84)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:54.41,0:06:54.46,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(177.735,468.84)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:54.41,0:06:54.46,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(177.735,468.84)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:54.46,0:06:54.50,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(184.56,209.235)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:54.46,0:06:54.50,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(184.56,467.235)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:54.46,0:06:54.50,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(184.56,467.235)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:54.46,0:06:54.50,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(184.56,467.235)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:54.50,0:06:54.54,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(177.57,213.195)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:54.50,0:06:54.54,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(177.57,471.195)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:54.50,0:06:54.54,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(177.57,471.195)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:54.50,0:06:54.54,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(177.57,471.195)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:54.54,0:06:54.58,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(179.58,218.415)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:54.54,0:06:54.58,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(179.58,476.415)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:54.54,0:06:54.58,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(179.58,476.415)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:54.54,0:06:54.58,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(179.58,476.415)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:54.58,0:06:54.62,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(175.14,214.17)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:54.58,0:06:54.62,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(175.14,472.17)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:54.58,0:06:54.62,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(175.14,472.17)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:54.58,0:06:54.62,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(175.14,472.17)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:54.62,0:06:54.66,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(180.66,217.455)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:54.62,0:06:54.66,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(180.66,475.455)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:54.62,0:06:54.66,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(180.66,475.455)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:54.62,0:06:54.66,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(180.66,475.455)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:54.66,0:06:54.71,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(174.915,214.29)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:54.66,0:06:54.71,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(174.915,472.29)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:54.66,0:06:54.71,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(174.915,472.29)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:54.66,0:06:54.71,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(174.915,472.29)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:54.71,0:06:54.75,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(186.06,208.74)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:54.71,0:06:54.75,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(186.06,466.74)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:54.71,0:06:54.75,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(186.06,466.74)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:54.71,0:06:54.75,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(186.06,466.74)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:54.75,0:06:54.79,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(184.605,221.61)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:54.75,0:06:54.79,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(184.605,479.61)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:54.75,0:06:54.79,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(184.605,479.61)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:54.75,0:06:54.79,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(184.605,479.61)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:54.79,0:06:54.83,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(178.29,214.44)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:54.79,0:06:54.83,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(178.29,472.44)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:54.79,0:06:54.83,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(178.29,472.44)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:54.79,0:06:54.83,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(178.29,472.44)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:54.83,0:06:54.87,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(185.25,218.265)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:54.83,0:06:54.87,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(185.25,476.265)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:54.83,0:06:54.87,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(185.25,476.265)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:54.83,0:06:54.87,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(185.25,476.265)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:54.87,0:06:54.91,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(180.525,218.475)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:54.87,0:06:54.91,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(180.525,476.475)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:54.87,0:06:54.91,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(180.525,476.475)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:54.87,0:06:54.91,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(180.525,476.475)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:54.91,0:06:54.96,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(186.015,220.335)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:54.91,0:06:54.96,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(186.015,478.335)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:54.91,0:06:54.96,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(186.015,478.335)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:54.91,0:06:54.96,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(186.015,478.335)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:54.96,0:06:55.00,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(184.74,213.405)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:54.96,0:06:55.00,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(184.74,471.405)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:54.96,0:06:55.00,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(184.74,471.405)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:54.96,0:06:55.00,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(184.74,471.405)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:55.00,0:06:55.04,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(190.92,225.135)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:55.00,0:06:55.04,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(190.92,483.135)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:55.00,0:06:55.04,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(190.92,483.135)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:55.00,0:06:55.04,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(190.92,483.135)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:55.04,0:06:55.08,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(182.37,213.54)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:55.04,0:06:55.08,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(182.37,471.54)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:55.04,0:06:55.08,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(182.37,471.54)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:55.04,0:06:55.08,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(182.37,471.54)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:55.08,0:06:55.12,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(187.365,207.975)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:55.08,0:06:55.12,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(187.365,465.975)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:55.08,0:06:55.12,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(187.365,465.975)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:55.08,0:06:55.12,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(187.365,465.975)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:55.12,0:06:55.16,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(190.83,215.34)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:55.12,0:06:55.16,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(190.83,473.34)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:55.12,0:06:55.16,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(190.83,473.34)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:55.12,0:06:55.16,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(190.83,473.34)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:55.16,0:06:55.21,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(188.1,217.335)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:55.16,0:06:55.21,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(188.1,475.335)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:55.16,0:06:55.21,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(188.1,475.335)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:55.16,0:06:55.21,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(188.1,475.335)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:55.21,0:06:55.25,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(186.885,221.445)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:55.21,0:06:55.25,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(186.885,479.445)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:55.21,0:06:55.25,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(186.885,479.445)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:55.21,0:06:55.25,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(186.885,479.445)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:55.25,0:06:55.29,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(184.845,221.925)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:55.25,0:06:55.29,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(184.845,479.925)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:55.25,0:06:55.29,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(184.845,479.925)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:55.25,0:06:55.29,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(184.845,479.925)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:55.29,0:06:55.33,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(184.59,224.595)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:55.29,0:06:55.33,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(184.59,482.595)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:55.29,0:06:55.33,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(184.59,482.595)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:55.29,0:06:55.33,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(184.59,482.595)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:55.33,0:06:55.37,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(179.43,219.33)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:55.33,0:06:55.37,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(179.43,477.33)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:55.33,0:06:55.37,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(179.43,477.33)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:55.33,0:06:55.37,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(179.43,477.33)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:55.37,0:06:55.41,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(184.635,214.95)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:55.37,0:06:55.41,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(184.635,472.95)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:55.37,0:06:55.41,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(184.635,472.95)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:55.37,0:06:55.41,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(184.635,472.95)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:55.41,0:06:55.46,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(185.61,220.005)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:55.41,0:06:55.46,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(185.61,478.005)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:55.41,0:06:55.46,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(185.61,478.005)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:55.41,0:06:55.46,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(185.61,478.005)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:55.46,0:06:55.50,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(192.72,211.59)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:55.46,0:06:55.50,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(192.72,469.59)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:55.46,0:06:55.50,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(192.72,469.59)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:55.46,0:06:55.50,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(192.72,469.59)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:55.50,0:06:55.54,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(187.89,213.99)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:55.50,0:06:55.54,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(187.89,471.99)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:55.50,0:06:55.54,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(187.89,471.99)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:55.50,0:06:55.54,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(187.89,471.99)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:55.54,0:06:55.58,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(186.075,209.535)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:55.54,0:06:55.58,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(186.075,467.535)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:55.54,0:06:55.58,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(186.075,467.535)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:55.54,0:06:55.58,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(186.075,467.535)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:55.58,0:06:55.62,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(182.76,218.295)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:55.58,0:06:55.62,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(182.76,476.295)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:55.58,0:06:55.62,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(182.76,476.295)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:55.58,0:06:55.62,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(182.76,476.295)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:55.62,0:06:55.67,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(186.99,217.14)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:55.62,0:06:55.67,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(186.99,475.14)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:55.62,0:06:55.67,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(186.99,475.14)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:55.62,0:06:55.67,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(186.99,475.14)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:55.67,0:06:55.71,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(178.695,218.19)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:55.67,0:06:55.71,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(178.695,476.19)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:55.67,0:06:55.71,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(178.695,476.19)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:55.67,0:06:55.71,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(178.695,476.19)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:55.71,0:06:55.75,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(176.535,209.25)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:55.71,0:06:55.75,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(176.535,467.25)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:55.71,0:06:55.75,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(176.535,467.25)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:55.71,0:06:55.75,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(176.535,467.25)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:55.75,0:06:55.79,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(178.185,218.805)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:55.75,0:06:55.79,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(178.185,476.805)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:55.75,0:06:55.79,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(178.185,476.805)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:55.75,0:06:55.79,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(178.185,476.805)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:55.79,0:06:55.83,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(173.82,215.82)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:55.79,0:06:55.83,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(173.82,473.82)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:55.79,0:06:55.83,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(173.82,473.82)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:55.79,0:06:55.83,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(173.82,473.82)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:55.83,0:06:55.87,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(176.49,223.29)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:55.83,0:06:55.87,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(176.49,481.29)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:55.83,0:06:55.87,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(176.49,481.29)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:55.83,0:06:55.87,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(176.49,481.29)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:55.87,0:06:55.92,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(178.17,210.225)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:55.87,0:06:55.92,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(178.17,468.225)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:55.87,0:06:55.92,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(178.17,468.225)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:55.87,0:06:55.92,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(178.17,468.225)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:55.92,0:06:55.96,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(183.435,212.925)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:55.92,0:06:55.96,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(183.435,470.925)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:55.92,0:06:55.96,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(183.435,470.925)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:55.92,0:06:55.96,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(183.435,470.925)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:55.96,0:06:56.00,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(177.375,221.595)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:55.96,0:06:56.00,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(177.375,479.595)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:55.96,0:06:56.00,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(177.375,479.595)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:55.96,0:06:56.00,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(177.375,479.595)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:56.00,0:06:56.04,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(180.45,217.98)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:56.00,0:06:56.04,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(180.45,475.98)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:56.00,0:06:56.04,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(180.45,475.98)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:56.00,0:06:56.04,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(180.45,475.98)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 1,0:06:56.04,0:06:56.08,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs180\fnStem-Light\b1\bord0\pos(188.235,213.135)\c&H010004&\blur1.05}{Ba}Band how to invite
+Dialogue: 1,0:06:56.04,0:06:56.08,sign_9976_74_Band_how_to_invi,,0,0,0,,{\alpha&H00&\fs150\fnStem-Light\b0\bord0\c&H010004&\pos(188.235,471.135)\blur1.05}{Ba}Band how to invite\NHow to refuse an invite\NHow to give invite to a str...
+Dialogue: 0,0:06:56.04,0:06:56.08,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(188.235,471.135)\p1\c&HFFFFFF&}m -13.5 -270 l 1450.5 -270 1450.5 -73.5 -13.5 -73.5
+Dialogue: 0,0:06:56.04,0:06:56.08,sign_9976_74_Band_how_to_invi,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(188.235,471.135)\p1\c&HFFFFFF&}m -10.5 -3 l 1597.5 -3 1597.5 561 -10.5 561
+Dialogue: 0,0:20:31.86,0:20:37.36,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 85] \an5\pos(960,1013.25)\clip(204,986,1715,990)\1c&H90DBF1&\be3\fad(200,200)}The feeling of loneliness is insane
+Dialogue: 0,0:20:31.86,0:20:37.36,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 86] \an5\pos(960,1013.25)\clip(204,990,1715,995)\1c&H9ADEF2&\be3\fad(200,200)}The feeling of loneliness is insane
+Dialogue: 0,0:20:31.86,0:20:37.36,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 87] \an5\pos(960,1013.25)\clip(204,995,1715,999)\1c&HA4E2F4&\be3\fad(200,200)}The feeling of loneliness is insane
+Dialogue: 0,0:20:31.86,0:20:37.36,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 88] \an5\pos(960,1013.25)\clip(204,999,1715,1004)\1c&HAEE5F5&\be3\fad(200,200)}The feeling of loneliness is insane
+Dialogue: 0,0:20:31.86,0:20:37.36,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 89] \an5\pos(960,1013.25)\clip(204,1004,1715,1008)\1c&HB8E8F6&\be3\fad(200,200)}The feeling of loneliness is insane
+Dialogue: 0,0:20:31.86,0:20:37.36,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 90] \an5\pos(960,1013.25)\clip(204,1008,1715,1013)\1c&HC2EBF7&\be3\fad(200,200)}The feeling of loneliness is insane
+Dialogue: 0,0:20:31.86,0:20:37.36,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 91] \an5\pos(960,1013.25)\clip(204,1013,1715,1017)\1c&HCDEFF9&\be3\fad(200,200)}The feeling of loneliness is insane
+Dialogue: 0,0:20:31.86,0:20:37.36,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 92] \an5\pos(960,1013.25)\clip(204,1017,1715,1022)\1c&HD7F2FA&\be3\fad(200,200)}The feeling of loneliness is insane
+Dialogue: 0,0:20:31.86,0:20:37.36,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 93] \an5\pos(960,1013.25)\clip(204,1022,1715,1026)\1c&HE1F5FB&\be3\fad(200,200)}The feeling of loneliness is insane
+Dialogue: 0,0:20:31.86,0:20:37.36,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 94] \an5\pos(960,1013.25)\clip(204,1026,1715,1031)\1c&HEBF8FC&\be3\fad(200,200)}The feeling of loneliness is insane
+Dialogue: 0,0:20:31.86,0:20:37.36,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 95] \an5\pos(960,1013.25)\clip(204,1031,1715,1035)\1c&HF5FCFE&\be3\fad(200,200)}The feeling of loneliness is insane
+Dialogue: 0,0:20:31.86,0:20:37.36,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 96] \an5\pos(960,1013.25)\clip(204,1035,1715,1040)\1c&HFFFFFF&\be3\fad(200,200)}The feeling of loneliness is insane
+Dialogue: 0,0:20:37.36,0:20:44.12,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 85] \an5\pos(960,1013.25)\clip(204,986,1715,990)\1c&H90DBF1&\be3\fad(200,200)}It hurts people's feelings and it's difficult to realize it
+Dialogue: 0,0:20:37.36,0:20:44.12,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 86] \an5\pos(960,1013.25)\clip(204,990,1715,995)\1c&H9ADEF2&\be3\fad(200,200)}It hurts people's feelings and it's difficult to realize it
+Dialogue: 0,0:20:37.36,0:20:44.12,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 87] \an5\pos(960,1013.25)\clip(204,995,1715,999)\1c&HA4E2F4&\be3\fad(200,200)}It hurts people's feelings and it's difficult to realize it
+Dialogue: 0,0:20:37.36,0:20:44.12,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 88] \an5\pos(960,1013.25)\clip(204,999,1715,1004)\1c&HAEE5F5&\be3\fad(200,200)}It hurts people's feelings and it's difficult to realize it
+Dialogue: 0,0:20:37.36,0:20:44.12,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 89] \an5\pos(960,1013.25)\clip(204,1004,1715,1008)\1c&HB8E8F6&\be3\fad(200,200)}It hurts people's feelings and it's difficult to realize it
+Dialogue: 0,0:20:37.36,0:20:44.12,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 90] \an5\pos(960,1013.25)\clip(204,1008,1715,1013)\1c&HC2EBF7&\be3\fad(200,200)}It hurts people's feelings and it's difficult to realize it
+Dialogue: 0,0:20:37.36,0:20:44.12,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 91] \an5\pos(960,1013.25)\clip(204,1013,1715,1017)\1c&HCDEFF9&\be3\fad(200,200)}It hurts people's feelings and it's difficult to realize it
+Dialogue: 0,0:20:37.36,0:20:44.12,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 92] \an5\pos(960,1013.25)\clip(204,1017,1715,1022)\1c&HD7F2FA&\be3\fad(200,200)}It hurts people's feelings and it's difficult to realize it
+Dialogue: 0,0:20:37.36,0:20:44.12,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 93] \an5\pos(960,1013.25)\clip(204,1022,1715,1026)\1c&HE1F5FB&\be3\fad(200,200)}It hurts people's feelings and it's difficult to realize it
+Dialogue: 0,0:20:37.36,0:20:44.12,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 94] \an5\pos(960,1013.25)\clip(204,1026,1715,1031)\1c&HEBF8FC&\be3\fad(200,200)}It hurts people's feelings and it's difficult to realize it
+Dialogue: 0,0:20:37.36,0:20:44.12,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 95] \an5\pos(960,1013.25)\clip(204,1031,1715,1035)\1c&HF5FCFE&\be3\fad(200,200)}It hurts people's feelings and it's difficult to realize it
+Dialogue: 0,0:20:37.36,0:20:44.12,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 96] \an5\pos(960,1013.25)\clip(204,1035,1715,1040)\1c&HFFFFFF&\be3\fad(200,200)}It hurts people's feelings and it's difficult to realize it
+Dialogue: 0,0:20:44.12,0:20:53.29,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 97] \an5\pos(960,1013.25)\clip(222,986,1697,990)\1c&H90DBF1&\be3\fad(200,200)}Love is an illness and my chest began to ache
+Dialogue: 0,0:20:44.12,0:20:53.29,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 98] \an5\pos(960,1013.25)\clip(222,990,1697,995)\1c&H9ADEF2&\be3\fad(200,200)}Love is an illness and my chest began to ache
+Dialogue: 0,0:20:44.12,0:20:53.29,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 99] \an5\pos(960,1013.25)\clip(222,995,1697,999)\1c&HA4E2F4&\be3\fad(200,200)}Love is an illness and my chest began to ache
+Dialogue: 0,0:20:44.12,0:20:53.29,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 100] \an5\pos(960,1013.25)\clip(222,999,1697,1004)\1c&HAEE5F5&\be3\fad(200,200)}Love is an illness and my chest began to ache
+Dialogue: 0,0:20:44.12,0:20:53.29,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 101] \an5\pos(960,1013.25)\clip(222,1004,1697,1008)\1c&HB8E8F6&\be3\fad(200,200)}Love is an illness and my chest began to ache
+Dialogue: 0,0:20:44.12,0:20:53.29,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 102] \an5\pos(960,1013.25)\clip(222,1008,1697,1013)\1c&HC2EBF7&\be3\fad(200,200)}Love is an illness and my chest began to ache
+Dialogue: 0,0:20:44.12,0:20:53.29,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 103] \an5\pos(960,1013.25)\clip(222,1013,1697,1017)\1c&HCDEFF9&\be3\fad(200,200)}Love is an illness and my chest began to ache
+Dialogue: 0,0:20:44.12,0:20:53.29,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 104] \an5\pos(960,1013.25)\clip(222,1017,1697,1022)\1c&HD7F2FA&\be3\fad(200,200)}Love is an illness and my chest began to ache
+Dialogue: 0,0:20:44.12,0:20:53.29,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 105] \an5\pos(960,1013.25)\clip(222,1022,1697,1026)\1c&HE1F5FB&\be3\fad(200,200)}Love is an illness and my chest began to ache
+Dialogue: 0,0:20:44.12,0:20:53.29,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 106] \an5\pos(960,1013.25)\clip(222,1026,1697,1031)\1c&HEBF8FC&\be3\fad(200,200)}Love is an illness and my chest began to ache
+Dialogue: 0,0:20:44.12,0:20:53.29,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 107] \an5\pos(960,1013.25)\clip(222,1031,1697,1035)\1c&HF5FCFE&\be3\fad(200,200)}Love is an illness and my chest began to ache
+Dialogue: 0,0:20:44.12,0:20:53.29,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 108] \an5\pos(960,1013.25)\clip(222,1035,1697,1040)\1c&HFFFFFF&\be3\fad(200,200)}Love is an illness and my chest began to ache
+Dialogue: 0,0:20:53.29,0:20:57.88,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 97] \an5\pos(960,1013.25)\clip(222,986,1697,990)\1c&H90DBF1&\be3\fad(200,200)}There's no way to treat it
+Dialogue: 0,0:20:53.29,0:20:57.88,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 98] \an5\pos(960,1013.25)\clip(222,990,1697,995)\1c&H9ADEF2&\be3\fad(200,200)}There's no way to treat it
+Dialogue: 0,0:20:53.29,0:20:57.88,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 99] \an5\pos(960,1013.25)\clip(222,995,1697,999)\1c&HA4E2F4&\be3\fad(200,200)}There's no way to treat it
+Dialogue: 0,0:20:53.29,0:20:57.88,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 100] \an5\pos(960,1013.25)\clip(222,999,1697,1004)\1c&HAEE5F5&\be3\fad(200,200)}There's no way to treat it
+Dialogue: 0,0:20:53.29,0:20:57.88,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 101] \an5\pos(960,1013.25)\clip(222,1004,1697,1008)\1c&HB8E8F6&\be3\fad(200,200)}There's no way to treat it
+Dialogue: 0,0:20:53.29,0:20:57.88,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 102] \an5\pos(960,1013.25)\clip(222,1008,1697,1013)\1c&HC2EBF7&\be3\fad(200,200)}There's no way to treat it
+Dialogue: 0,0:20:53.29,0:20:57.88,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 103] \an5\pos(960,1013.25)\clip(222,1013,1697,1017)\1c&HCDEFF9&\be3\fad(200,200)}There's no way to treat it
+Dialogue: 0,0:20:53.29,0:20:57.88,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 104] \an5\pos(960,1013.25)\clip(222,1017,1697,1022)\1c&HD7F2FA&\be3\fad(200,200)}There's no way to treat it
+Dialogue: 0,0:20:53.29,0:20:57.88,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 105] \an5\pos(960,1013.25)\clip(222,1022,1697,1026)\1c&HE1F5FB&\be3\fad(200,200)}There's no way to treat it
+Dialogue: 0,0:20:53.29,0:20:57.88,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 106] \an5\pos(960,1013.25)\clip(222,1026,1697,1031)\1c&HEBF8FC&\be3\fad(200,200)}There's no way to treat it
+Dialogue: 0,0:20:53.29,0:20:57.88,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 107] \an5\pos(960,1013.25)\clip(222,1031,1697,1035)\1c&HF5FCFE&\be3\fad(200,200)}There's no way to treat it
+Dialogue: 0,0:20:53.29,0:20:57.88,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 108] \an5\pos(960,1013.25)\clip(222,1035,1697,1040)\1c&HFFFFFF&\be3\fad(200,200)}There's no way to treat it
+Dialogue: 0,0:21:02.01,0:21:07.27,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 109] \an5\pos(960,1013.25)\clip(425,986,1494,990)\1c&H90DBF1&\be3\fad(200,200)}These days are like a miracle
+Dialogue: 0,0:21:02.01,0:21:07.27,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 110] \an5\pos(960,1013.25)\clip(425,990,1494,995)\1c&H9ADEF2&\be3\fad(200,200)}These days are like a miracle
+Dialogue: 0,0:21:02.01,0:21:07.27,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 111] \an5\pos(960,1013.25)\clip(425,995,1494,999)\1c&HA4E2F4&\be3\fad(200,200)}These days are like a miracle
+Dialogue: 0,0:21:02.01,0:21:07.27,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 112] \an5\pos(960,1013.25)\clip(425,999,1494,1004)\1c&HAEE5F5&\be3\fad(200,200)}These days are like a miracle
+Dialogue: 0,0:21:02.01,0:21:07.27,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 113] \an5\pos(960,1013.25)\clip(425,1004,1494,1008)\1c&HB8E8F6&\be3\fad(200,200)}These days are like a miracle
+Dialogue: 0,0:21:02.01,0:21:07.27,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 114] \an5\pos(960,1013.25)\clip(425,1008,1494,1013)\1c&HC2EBF7&\be3\fad(200,200)}These days are like a miracle
+Dialogue: 0,0:21:02.01,0:21:07.27,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 115] \an5\pos(960,1013.25)\clip(425,1013,1494,1017)\1c&HCDEFF9&\be3\fad(200,200)}These days are like a miracle
+Dialogue: 0,0:21:02.01,0:21:07.27,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 116] \an5\pos(960,1013.25)\clip(425,1017,1494,1022)\1c&HD7F2FA&\be3\fad(200,200)}These days are like a miracle
+Dialogue: 0,0:21:02.01,0:21:07.27,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 117] \an5\pos(960,1013.25)\clip(425,1022,1494,1026)\1c&HE1F5FB&\be3\fad(200,200)}These days are like a miracle
+Dialogue: 0,0:21:02.01,0:21:07.27,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 118] \an5\pos(960,1013.25)\clip(425,1026,1494,1031)\1c&HEBF8FC&\be3\fad(200,200)}These days are like a miracle
+Dialogue: 0,0:21:02.01,0:21:07.27,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 119] \an5\pos(960,1013.25)\clip(425,1031,1494,1035)\1c&HF5FCFE&\be3\fad(200,200)}These days are like a miracle
+Dialogue: 0,0:21:02.01,0:21:07.27,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 120] \an5\pos(960,1013.25)\clip(425,1035,1494,1040)\1c&HFFFFFF&\be3\fad(200,200)}These days are like a miracle
+Dialogue: 0,0:21:07.27,0:21:10.64,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 109] \an5\pos(960,1013.25)\clip(425,986,1494,990)\1c&H90DBF1&\be3\fad(200,200)}But nothing is enough
+Dialogue: 0,0:21:07.27,0:21:10.64,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 110] \an5\pos(960,1013.25)\clip(425,990,1494,995)\1c&H9ADEF2&\be3\fad(200,200)}But nothing is enough
+Dialogue: 0,0:21:07.27,0:21:10.64,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 111] \an5\pos(960,1013.25)\clip(425,995,1494,999)\1c&HA4E2F4&\be3\fad(200,200)}But nothing is enough
+Dialogue: 0,0:21:07.27,0:21:10.64,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 112] \an5\pos(960,1013.25)\clip(425,999,1494,1004)\1c&HAEE5F5&\be3\fad(200,200)}But nothing is enough
+Dialogue: 0,0:21:07.27,0:21:10.64,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 113] \an5\pos(960,1013.25)\clip(425,1004,1494,1008)\1c&HB8E8F6&\be3\fad(200,200)}But nothing is enough
+Dialogue: 0,0:21:07.27,0:21:10.64,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 114] \an5\pos(960,1013.25)\clip(425,1008,1494,1013)\1c&HC2EBF7&\be3\fad(200,200)}But nothing is enough
+Dialogue: 0,0:21:07.27,0:21:10.64,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 115] \an5\pos(960,1013.25)\clip(425,1013,1494,1017)\1c&HCDEFF9&\be3\fad(200,200)}But nothing is enough
+Dialogue: 0,0:21:07.27,0:21:10.64,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 116] \an5\pos(960,1013.25)\clip(425,1017,1494,1022)\1c&HD7F2FA&\be3\fad(200,200)}But nothing is enough
+Dialogue: 0,0:21:07.27,0:21:10.64,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 117] \an5\pos(960,1013.25)\clip(425,1022,1494,1026)\1c&HE1F5FB&\be3\fad(200,200)}But nothing is enough
+Dialogue: 0,0:21:07.27,0:21:10.64,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 118] \an5\pos(960,1013.25)\clip(425,1026,1494,1031)\1c&HEBF8FC&\be3\fad(200,200)}But nothing is enough
+Dialogue: 0,0:21:07.27,0:21:10.64,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 119] \an5\pos(960,1013.25)\clip(425,1031,1494,1035)\1c&HF5FCFE&\be3\fad(200,200)}But nothing is enough
+Dialogue: 0,0:21:07.27,0:21:10.64,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 120] \an5\pos(960,1013.25)\clip(425,1035,1494,1040)\1c&HFFFFFF&\be3\fad(200,200)}But nothing is enough
+Dialogue: 0,0:21:11.10,0:21:14.27,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 11 - line fx: 121] \an5\pos(960,1013.25)\1c&H90DBF1&\be3\fad(200,200)\clip(618,986,1325,990)}To fill up the emptiness
+Dialogue: 0,0:21:11.10,0:21:14.27,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 11 - line fx: 122] \an5\pos(960,1013.25)\clip(618,990,1325,995)\1c&H9ADEF2&\be3\fad(200,200)}To fill up the emptiness
+Dialogue: 0,0:21:11.10,0:21:14.27,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 11 - line fx: 123] \an5\pos(960,1013.25)\clip(618,995,1325,999)\1c&HA4E2F4&\be3\fad(200,200)}To fill up the emptiness
+Dialogue: 0,0:21:11.10,0:21:14.27,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 11 - line fx: 124] \an5\pos(960,1013.25)\clip(618,999,1325,1004)\1c&HAEE5F5&\be3\fad(200,200)}To fill up the emptiness
+Dialogue: 0,0:21:11.10,0:21:14.27,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 11 - line fx: 125] \an5\pos(960,1013.25)\clip(618,1004,1325,1008)\1c&HB8E8F6&\be3\fad(200,200)}To fill up the emptiness
+Dialogue: 0,0:21:11.10,0:21:14.27,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 11 - line fx: 126] \an5\pos(960,1013.25)\clip(618,1008,1325,1013)\1c&HC2EBF7&\be3\fad(200,200)}To fill up the emptiness
+Dialogue: 0,0:21:11.10,0:21:14.27,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 11 - line fx: 127] \an5\pos(960,1013.25)\clip(618,1013,1325,1017)\1c&HCDEFF9&\be3\fad(200,200)}To fill up the emptiness
+Dialogue: 0,0:21:11.10,0:21:14.27,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 11 - line fx: 128] \an5\pos(960,1013.25)\clip(618,1017,1325,1022)\1c&HD7F2FA&\be3\fad(200,200)}To fill up the emptiness
+Dialogue: 0,0:21:11.10,0:21:14.27,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 11 - line fx: 129] \an5\pos(960,1013.25)\clip(618,1022,1325,1026)\1c&HE1F5FB&\be3\fad(200,200)}To fill up the emptiness
+Dialogue: 0,0:21:11.10,0:21:14.27,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 11 - line fx: 130] \an5\pos(960,1013.25)\clip(618,1026,1325,1031)\1c&HEBF8FC&\be3\fad(200,200)}To fill up the emptiness
+Dialogue: 0,0:21:11.10,0:21:14.27,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 11 - line fx: 131] \an5\pos(960,1013.25)\clip(618,1031,1325,1035)\1c&HF5FCFE&\be3\fad(200,200)}To fill up the emptiness
+Dialogue: 0,0:21:11.10,0:21:14.27,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 11 - line fx: 132] \an5\pos(960,1013.25)\clip(618,1035,1325,1040)\1c&HFFFFFF&\be3\fad(200,200)}To fill up the emptiness
+Dialogue: 0,0:21:14.27,0:21:19.24,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 133] \an5\pos(960,1013.25)\clip(281,986,1638,990)\1c&H90DBF1&\be3\fad(200,200)}You are wonderful
+Dialogue: 0,0:21:14.27,0:21:19.24,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 134] \an5\pos(960,1013.25)\clip(281,990,1638,995)\1c&H9ADEF2&\be3\fad(200,200)}You are wonderful
+Dialogue: 0,0:21:14.27,0:21:19.24,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 135] \an5\pos(960,1013.25)\clip(281,995,1638,999)\1c&HA4E2F4&\be3\fad(200,200)}You are wonderful
+Dialogue: 0,0:21:14.27,0:21:19.24,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 136] \an5\pos(960,1013.25)\clip(281,999,1638,1004)\1c&HAEE5F5&\be3\fad(200,200)}You are wonderful
+Dialogue: 0,0:21:14.27,0:21:19.24,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 137] \an5\pos(960,1013.25)\clip(281,1004,1638,1008)\1c&HB8E8F6&\be3\fad(200,200)}You are wonderful
+Dialogue: 0,0:21:14.27,0:21:19.24,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 138] \an5\pos(960,1013.25)\clip(281,1008,1638,1013)\1c&HC2EBF7&\be3\fad(200,200)}You are wonderful
+Dialogue: 0,0:21:14.27,0:21:19.24,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 139] \an5\pos(960,1013.25)\clip(281,1013,1638,1017)\1c&HCDEFF9&\be3\fad(200,200)}You are wonderful
+Dialogue: 0,0:21:14.27,0:21:19.24,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 140] \an5\pos(960,1013.25)\clip(281,1017,1638,1022)\1c&HD7F2FA&\be3\fad(200,200)}You are wonderful
+Dialogue: 0,0:21:14.27,0:21:19.24,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 141] \an5\pos(960,1013.25)\clip(281,1022,1638,1026)\1c&HE1F5FB&\be3\fad(200,200)}You are wonderful
+Dialogue: 0,0:21:14.27,0:21:19.24,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 142] \an5\pos(960,1013.25)\clip(281,1026,1638,1031)\1c&HEBF8FC&\be3\fad(200,200)}You are wonderful
+Dialogue: 0,0:21:14.27,0:21:19.24,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 143] \an5\pos(960,1013.25)\clip(281,1031,1638,1035)\1c&HF5FCFE&\be3\fad(200,200)}You are wonderful
+Dialogue: 0,0:21:14.27,0:21:19.24,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 144] \an5\pos(960,1013.25)\clip(281,1035,1638,1040)\1c&HFFFFFF&\be3\fad(200,200)}You are wonderful
+Dialogue: 0,0:21:19.24,0:21:28.66,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 133] \an5\pos(960,1013.25)\clip(281,986,1638,990)\1c&H90DBF1&\be3\fad(200,200)}You make me feel both strong and weak
+Dialogue: 0,0:21:19.24,0:21:28.66,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 134] \an5\pos(960,1013.25)\clip(281,990,1638,995)\1c&H9ADEF2&\be3\fad(200,200)}You make me feel both strong and weak
+Dialogue: 0,0:21:19.24,0:21:28.66,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 135] \an5\pos(960,1013.25)\clip(281,995,1638,999)\1c&HA4E2F4&\be3\fad(200,200)}You make me feel both strong and weak
+Dialogue: 0,0:21:19.24,0:21:28.66,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 136] \an5\pos(960,1013.25)\clip(281,999,1638,1004)\1c&HAEE5F5&\be3\fad(200,200)}You make me feel both strong and weak
+Dialogue: 0,0:21:19.24,0:21:28.66,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 137] \an5\pos(960,1013.25)\clip(281,1004,1638,1008)\1c&HB8E8F6&\be3\fad(200,200)}You make me feel both strong and weak
+Dialogue: 0,0:21:19.24,0:21:28.66,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 138] \an5\pos(960,1013.25)\clip(281,1008,1638,1013)\1c&HC2EBF7&\be3\fad(200,200)}You make me feel both strong and weak
+Dialogue: 0,0:21:19.24,0:21:28.66,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 139] \an5\pos(960,1013.25)\clip(281,1013,1638,1017)\1c&HCDEFF9&\be3\fad(200,200)}You make me feel both strong and weak
+Dialogue: 0,0:21:19.24,0:21:28.66,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 140] \an5\pos(960,1013.25)\clip(281,1017,1638,1022)\1c&HD7F2FA&\be3\fad(200,200)}You make me feel both strong and weak
+Dialogue: 0,0:21:19.24,0:21:28.66,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 141] \an5\pos(960,1013.25)\clip(281,1022,1638,1026)\1c&HE1F5FB&\be3\fad(200,200)}You make me feel both strong and weak
+Dialogue: 0,0:21:19.24,0:21:28.66,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 142] \an5\pos(960,1013.25)\clip(281,1026,1638,1031)\1c&HEBF8FC&\be3\fad(200,200)}You make me feel both strong and weak
+Dialogue: 0,0:21:19.24,0:21:28.66,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 143] \an5\pos(960,1013.25)\clip(281,1031,1638,1035)\1c&HF5FCFE&\be3\fad(200,200)}You make me feel both strong and weak
+Dialogue: 0,0:21:19.24,0:21:28.66,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 144] \an5\pos(960,1013.25)\clip(281,1035,1638,1040)\1c&HFFFFFF&\be3\fad(200,200)}You make me feel both strong and weak
+Dialogue: 0,0:21:31.41,0:21:35.09,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 145] \an5\pos(960,1013.25)\clip(149,986,1770,990)\1c&H90DBF1&\be3\fad(200,200)}What about us?
+Dialogue: 0,0:21:31.41,0:21:35.09,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 146] \an5\pos(960,1013.25)\clip(149,990,1770,995)\1c&H9ADEF2&\be3\fad(200,200)}What about us?
+Dialogue: 0,0:21:31.41,0:21:35.09,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 147] \an5\pos(960,1013.25)\clip(149,995,1770,999)\1c&HA4E2F4&\be3\fad(200,200)}What about us?
+Dialogue: 0,0:21:31.41,0:21:35.09,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 148] \an5\pos(960,1013.25)\clip(149,999,1770,1004)\1c&HAEE5F5&\be3\fad(200,200)}What about us?
+Dialogue: 0,0:21:31.41,0:21:35.09,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 149] \an5\pos(960,1013.25)\clip(149,1004,1770,1008)\1c&HB8E8F6&\be3\fad(200,200)}What about us?
+Dialogue: 0,0:21:31.41,0:21:35.09,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 150] \an5\pos(960,1013.25)\clip(149,1008,1770,1013)\1c&HC2EBF7&\be3\fad(200,200)}What about us?
+Dialogue: 0,0:21:31.41,0:21:35.09,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 151] \an5\pos(960,1013.25)\clip(149,1013,1770,1017)\1c&HCDEFF9&\be3\fad(200,200)}What about us?
+Dialogue: 0,0:21:31.41,0:21:35.09,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 152] \an5\pos(960,1013.25)\clip(149,1017,1770,1022)\1c&HD7F2FA&\be3\fad(200,200)}What about us?
+Dialogue: 0,0:21:31.41,0:21:35.09,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 153] \an5\pos(960,1013.25)\clip(149,1022,1770,1026)\1c&HE1F5FB&\be3\fad(200,200)}What about us?
+Dialogue: 0,0:21:31.41,0:21:35.09,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 154] \an5\pos(960,1013.25)\clip(149,1026,1770,1031)\1c&HEBF8FC&\be3\fad(200,200)}What about us?
+Dialogue: 0,0:21:31.41,0:21:35.09,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 155] \an5\pos(960,1013.25)\clip(149,1031,1770,1035)\1c&HF5FCFE&\be3\fad(200,200)}What about us?
+Dialogue: 0,0:21:31.41,0:21:35.09,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 156] \an5\pos(960,1013.25)\clip(149,1035,1770,1040)\1c&HFFFFFF&\be3\fad(200,200)}What about us?
+Dialogue: 0,0:21:35.09,0:21:42.80,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 145] \an5\pos(960,1013.25)\clip(149,986,1770,990)\1c&H90DBF1&\be3\fad(200,200)}I wonder if we can live as good "people"
+Dialogue: 0,0:21:35.09,0:21:42.80,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 146] \an5\pos(960,1013.25)\clip(149,990,1770,995)\1c&H9ADEF2&\be3\fad(200,200)}I wonder if we can live as good "people"
+Dialogue: 0,0:21:35.09,0:21:42.80,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 147] \an5\pos(960,1013.25)\clip(149,995,1770,999)\1c&HA4E2F4&\be3\fad(200,200)}I wonder if we can live as good "people"
+Dialogue: 0,0:21:35.09,0:21:42.80,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 148] \an5\pos(960,1013.25)\clip(149,999,1770,1004)\1c&HAEE5F5&\be3\fad(200,200)}I wonder if we can live as good "people"
+Dialogue: 0,0:21:35.09,0:21:42.80,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 149] \an5\pos(960,1013.25)\clip(149,1004,1770,1008)\1c&HB8E8F6&\be3\fad(200,200)}I wonder if we can live as good "people"
+Dialogue: 0,0:21:35.09,0:21:42.80,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 150] \an5\pos(960,1013.25)\clip(149,1008,1770,1013)\1c&HC2EBF7&\be3\fad(200,200)}I wonder if we can live as good "people"
+Dialogue: 0,0:21:35.09,0:21:42.80,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 151] \an5\pos(960,1013.25)\clip(149,1013,1770,1017)\1c&HCDEFF9&\be3\fad(200,200)}I wonder if we can live as good "people"
+Dialogue: 0,0:21:35.09,0:21:42.80,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 152] \an5\pos(960,1013.25)\clip(149,1017,1770,1022)\1c&HD7F2FA&\be3\fad(200,200)}I wonder if we can live as good "people"
+Dialogue: 0,0:21:35.09,0:21:42.80,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 153] \an5\pos(960,1013.25)\clip(149,1022,1770,1026)\1c&HE1F5FB&\be3\fad(200,200)}I wonder if we can live as good "people"
+Dialogue: 0,0:21:35.09,0:21:42.80,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 154] \an5\pos(960,1013.25)\clip(149,1026,1770,1031)\1c&HEBF8FC&\be3\fad(200,200)}I wonder if we can live as good "people"
+Dialogue: 0,0:21:35.09,0:21:42.80,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 155] \an5\pos(960,1013.25)\clip(149,1031,1770,1035)\1c&HF5FCFE&\be3\fad(200,200)}I wonder if we can live as good "people"
+Dialogue: 0,0:21:35.09,0:21:42.80,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 156] \an5\pos(960,1013.25)\clip(149,1035,1770,1040)\1c&HFFFFFF&\be3\fad(200,200)}I wonder if we can live as good "people"
+Dialogue: 0,0:21:44.30,0:21:49.89,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 157] \an5\pos(960,1013.25)\clip(227,986,1692,990)\1c&H90DBF1&\be3\fad(200,200)}I wonder, I wonder
+Dialogue: 0,0:21:44.30,0:21:49.89,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 158] \an5\pos(960,1013.25)\clip(227,990,1692,995)\1c&H9ADEF2&\be3\fad(200,200)}I wonder, I wonder
+Dialogue: 0,0:21:44.30,0:21:49.89,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 159] \an5\pos(960,1013.25)\clip(227,995,1692,999)\1c&HA4E2F4&\be3\fad(200,200)}I wonder, I wonder
+Dialogue: 0,0:21:44.30,0:21:49.89,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 160] \an5\pos(960,1013.25)\clip(227,999,1692,1004)\1c&HAEE5F5&\be3\fad(200,200)}I wonder, I wonder
+Dialogue: 0,0:21:44.30,0:21:49.89,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 161] \an5\pos(960,1013.25)\clip(227,1004,1692,1008)\1c&HB8E8F6&\be3\fad(200,200)}I wonder, I wonder
+Dialogue: 0,0:21:44.30,0:21:49.89,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 162] \an5\pos(960,1013.25)\clip(227,1008,1692,1013)\1c&HC2EBF7&\be3\fad(200,200)}I wonder, I wonder
+Dialogue: 0,0:21:44.30,0:21:49.89,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 163] \an5\pos(960,1013.25)\clip(227,1013,1692,1017)\1c&HCDEFF9&\be3\fad(200,200)}I wonder, I wonder
+Dialogue: 0,0:21:44.30,0:21:49.89,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 164] \an5\pos(960,1013.25)\clip(227,1017,1692,1022)\1c&HD7F2FA&\be3\fad(200,200)}I wonder, I wonder
+Dialogue: 0,0:21:44.30,0:21:49.89,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 165] \an5\pos(960,1013.25)\clip(227,1022,1692,1026)\1c&HE1F5FB&\be3\fad(200,200)}I wonder, I wonder
+Dialogue: 0,0:21:44.30,0:21:49.89,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 166] \an5\pos(960,1013.25)\clip(227,1026,1692,1031)\1c&HEBF8FC&\be3\fad(200,200)}I wonder, I wonder
+Dialogue: 0,0:21:44.30,0:21:49.89,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 167] \an5\pos(960,1013.25)\clip(227,1031,1692,1035)\1c&HF5FCFE&\be3\fad(200,200)}I wonder, I wonder
+Dialogue: 0,0:21:44.30,0:21:49.89,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 168] \an5\pos(960,1013.25)\clip(227,1035,1692,1040)\1c&HFFFFFF&\be3\fad(200,200)}I wonder, I wonder
+Dialogue: 0,0:21:49.89,0:21:54.60,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 157] \an5\pos(960,1013.25)\clip(227,986,1692,990)\1c&H90DBF1&\be3\fad(200,200)}I'm checking the answers while searching
+Dialogue: 0,0:21:49.89,0:21:54.60,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 158] \an5\pos(960,1013.25)\clip(227,990,1692,995)\1c&H9ADEF2&\be3\fad(200,200)}I'm checking the answers while searching
+Dialogue: 0,0:21:49.89,0:21:54.60,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 159] \an5\pos(960,1013.25)\clip(227,995,1692,999)\1c&HA4E2F4&\be3\fad(200,200)}I'm checking the answers while searching
+Dialogue: 0,0:21:49.89,0:21:54.60,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 160] \an5\pos(960,1013.25)\clip(227,999,1692,1004)\1c&HAEE5F5&\be3\fad(200,200)}I'm checking the answers while searching
+Dialogue: 0,0:21:49.89,0:21:54.60,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 161] \an5\pos(960,1013.25)\clip(227,1004,1692,1008)\1c&HB8E8F6&\be3\fad(200,200)}I'm checking the answers while searching
+Dialogue: 0,0:21:49.89,0:21:54.60,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 162] \an5\pos(960,1013.25)\clip(227,1008,1692,1013)\1c&HC2EBF7&\be3\fad(200,200)}I'm checking the answers while searching
+Dialogue: 0,0:21:49.89,0:21:54.60,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 163] \an5\pos(960,1013.25)\clip(227,1013,1692,1017)\1c&HCDEFF9&\be3\fad(200,200)}I'm checking the answers while searching
+Dialogue: 0,0:21:49.89,0:21:54.60,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 164] \an5\pos(960,1013.25)\clip(227,1017,1692,1022)\1c&HD7F2FA&\be3\fad(200,200)}I'm checking the answers while searching
+Dialogue: 0,0:21:49.89,0:21:54.60,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 165] \an5\pos(960,1013.25)\clip(227,1022,1692,1026)\1c&HE1F5FB&\be3\fad(200,200)}I'm checking the answers while searching
+Dialogue: 0,0:21:49.89,0:21:54.60,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 166] \an5\pos(960,1013.25)\clip(227,1026,1692,1031)\1c&HEBF8FC&\be3\fad(200,200)}I'm checking the answers while searching
+Dialogue: 0,0:21:49.89,0:21:54.60,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 167] \an5\pos(960,1013.25)\clip(227,1031,1692,1035)\1c&HF5FCFE&\be3\fad(200,200)}I'm checking the answers while searching
+Dialogue: 0,0:21:49.89,0:21:54.60,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 168] \an5\pos(960,1013.25)\clip(227,1035,1692,1040)\1c&HFFFFFF&\be3\fad(200,200)}I'm checking the answers while searching
+

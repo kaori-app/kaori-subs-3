@@ -1,0 +1,643 @@
+[Script Info]
+Title: [smol] Given 06
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,74,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,2,200,200,56,1
+Style: Default Italics,Gandhi Sans,74,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,-1,0,0,100,100,0,0,1,3.6,1.5,2,200,200,56,1
+Style: Default Top,Gandhi Sans,74,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,8,200,200,56,1
+Style: Given ED Tradu,Fontin Sans Rg,49,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.8,0,2,75,75,42,1
+Style: Given OP Tradu,Linux Biolinum G,68,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,75,75,48,1
+Style: score,Arial,54,&H00000000,&H000019FF,&H00F6EDE7,&H00000000,0,0,0,0,100,100,0,0,1,6,0,7,138,30,321,1
+Style: sign_19007_211_Memo,Arial,54,&H007FB1C6,&H000019FF,&H00D8DADA,&H00000000,0,0,0,0,100,100,0,-5,1,6,0,8,618,1116,354,1
+Style: sign_19007_212_Done,Arial,54,&H0061A7C5,&H000019FF,&H00D0D1D3,&H00000000,0,0,0,0,100,100,0,-4,1,6,0,8,1344,432,402,1
+Style: sign_19007_213_A,Arial,60,&H005A6160,&H000019FF,&H00D8DADA,&H00000000,0,0,0,0,100,100,0,-6,1,6,0,8,624,1254,507,1
+Style: sign_19895_216_School_Route,Arial,60,&H003F4552,&H000019FF,&H00BCB9A7,&H00000000,-1,0,0,0,100,100,0,-7,1,6,0,2,381,1107,192,1
+Style: sign_20862_225_Shogo_Itaya,Arial,48,&H00F8ECDF,&H000019FF,&H00B17B4E,&H00000000,-1,0,0,0,100,100,0,16,1,6,0,8,816,798,276,1
+Style: sign_20862_226_Ueki_and_I_are_g,Arial,48,&H00837B71,&H000019FF,&H00FDFBFB,&H00000000,0,0,0,0,100,100,0,18,1,9,0,8,585,399,552,1
+Style: sign_21032_227_Shogo_Itaya,Arial,48,&H00F8ECDF,&H000019FF,&H00B17B4E,&H00000000,-1,0,0,0,100,100,0,16,1,6,0,8,816,798,129,1
+Style: sign_21032_228_Ueki_and_I_are_g,Arial,48,&H00837B71,&H000019FF,&H00FDFBFB,&H00000000,0,0,0,0,100,100,0,18,1,9,0,8,570,414,396,1
+Style: sign_21032_229_What_time_,Arial,48,&H00786B59,&H000019FF,&H00E6E492,&H00000000,0,0,0,0,100,100,0,18,1,9,0,8,1302,348,456,1
+Style: sign_21069_230_Around_noon_,Arial,48,&H00837B71,&H000019FF,&H00FDFBFB,&H00000000,0,0,0,0,100,100,0,20,1,9,0,8,765,831,807,1
+Style: sign_21141_231_Mafuyu_s_not_rea,Arial,48,&H00837B71,&H000019FF,&H00FDFBFB,&H00000000,0,0,0,0,100,100,0,21,1,9,0,2,789,405,135,1
+Style: sign_21542_232_Nakamise_Shoppin,Arial,60,&H00A88E6A,&H000019FF,&H00EEE8C3,&H00000000,-1,0,0,0,100,100,0,0,1,9,0,8,111,609,177,1
+Style: sign_21708_234_Machida_Nakamise,Arial,60,&H00F0F0F0,&H000019FF,&H00C7C7C7,&H00F5EFFA,-1,0,0,0,100,100,0,0,1,3,6,8,141,621,54,1
+Style: sign_21874_235_Haramachida_Waka,Times New Roman,48,&H00534028,&H000019FF,&H00A78354,&H00000000,-1,0,0,0,100,100,0,-5,1,6,0,8,561,705,516,1
+Style: sign_26640_262_Sports_Tournamen,Arial,60,&H00C6D3C8,&H000019FF,&H0039513A,&H00000000,-1,0,0,0,100,100,0,-6,1,6,0,8,141,1161,204,1
+Style: sign_26640_263_Soccer___Soccer_,Arial,60,&H00C6D3C8,&H000019FF,&H0058745B,&H00000000,-1,0,0,0,100,100,0,-6,1,6,0,1,54,1422,252,1
+Style: sign_26640_264_Let_s_do_this_,Arial,60,&H00C6D3C8,&H000019FF,&H002B3824,&H00000000,-1,0,0,0,100,100,0,4,1,6,0,8,933,573,333,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:01:35.05,0:01:35.85,Default,chptr,0,0,0,,{OP}
+Dialogue: 10,0:03:05.06,0:03:08.98,Default,chptr,0,0,0,,{Part A}
+Dialogue: 10,0:11:58.05,0:11:59.55,Default,chptr,0,0,0,,{Part B}
+Dialogue: 0,0:21:11.06,0:21:11.85,Default,chptr,0,0,0,,{ED}
+Dialogue: 10,0:00:05.76,0:00:09.22,Default,Kasa,0,0,0,,I think getting involved with Sato might be dangerous.
+Dialogue: 10,0:00:11.72,0:00:14.22,Default Italics,Ritsu,0,0,0,,Like a scratched CD...
+Dialogue: 10,0:00:15.27,0:00:19.02,Default,Kasa,0,0,0,,Last year... was dating another boy... \Nsuddenly killed himself...
+Dialogue: 10,0:00:21.02,0:00:24.17,Default Italics,Ritsu,0,0,0,,The sound around me became distorted.
+Dialogue: 10,0:00:26.15,0:00:28.61,Default Italics,Ritsu,0,0,0,,Mafuyu was...
+Dialogue: 10,0:00:30.28,0:00:31.03,Default,Ritsu,0,0,0,,Wha—
+Dialogue: 10,0:00:30.28,0:00:32.24,Default Top,Ita,0,0,0,,Uecchi! Check this out!
+Dialogue: 10,0:00:32.24,0:00:35.29,Default,Ita,0,0,0,,Look at this portrait Ueki drew!
+Dialogue: 10,0:00:36.49,0:00:37.70,Default,Ueki,0,0,0,,Hey, quit it!
+Dialogue: 10,0:00:37.70,0:00:39.62,Default,Ita,0,0,0,,Hell no, I ain't stopping!
+Dialogue: 10,0:00:39.62,0:00:41.00,Default,Ita,0,0,0,,Hey, check this out!
+Dialogue: 10,0:00:41.00,0:00:42.00,Default,Ueki,0,0,0,,Hey, Itaya!
+Dialogue: 10,0:00:42.00,0:00:44.13,Default,Ita,0,0,0,,Look, look, look!
+Dialogue: 10,0:00:44.13,0:00:45.00,Default,Kasa,0,0,0,,I'm sorry...
+Dialogue: 10,0:00:45.00,0:00:46.00,Default,Ritsu,0,0,0,,Huh?
+Dialogue: 10,0:00:46.55,0:00:47.46,Default,Ritsu,0,0,0,,About what?
+Dialogue: 10,0:00:48.67,0:00:53.05,Default,Kasa,0,0,0,,The last thing I said... It was unnecessary.
+Dialogue: 10,0:00:50.47,0:00:51.76,Default Top,Ita,0,0,0,,Hey, take a look at this!
+Dialogue: 10,0:00:53.64,0:00:56.01,Default,Kasa,0,0,0,,The thing about him dating \Nanother guy was just a rumor.
+Dialogue: 10,0:00:56.01,0:00:57.97,Default,Kasa,0,0,0,,I was just trying to make conversation.
+Dialogue: 10,0:00:58.85,0:01:01.02,Default,Ritsu,0,0,0,,Uh... Right...
+Dialogue: 10,0:01:02.27,0:01:03.15,Default,Kasa,0,0,0,,But...
+Dialogue: 10,0:01:03.81,0:01:07.28,Default,Kasa,0,0,0,,It's true that Sato's childhood friend died.
+Dialogue: 10,0:01:08.53,0:01:11.36,Default,Kasa,0,0,0,,Someone who went to middle school with Sato told me
+Dialogue: 10,0:01:12.07,0:01:15.37,Default,Kasa,0,0,0,,that someone named Yuki Yoshida died very suddenly.
+Dialogue: 10,0:01:17.58,0:01:19.75,Default,Hiiragi,0,0,0,,Is that... Yuki's guitar?
+Dialogue: 10,0:01:22.42,0:01:25.04,Default Italics,Ritsu,0,0,0,,What does that mean?
+Dialogue: 10,0:01:26.67,0:01:29.42,Default Italics,Ritsu,0,0,0,,What in the hell...
+Dialogue: 10,0:01:30.84,0:01:33.51,Default Italics,Ritsu,0,0,0,,is this weird feeling twisting up my stomach?
+Dialogue: 10,0:03:08.98,0:03:10.27,Default,Tsubaki,0,0,0,,Mafuyu!
+Dialogue: 10,0:03:10.69,0:03:11.69,Default,Mafu,0,0,0,,Yes?
+Dialogue: 10,0:03:12.07,0:03:14.19,Default,Tsubaki,0,0,0,,Your friend's here to see you.
+Dialogue: 10,0:03:15.15,0:03:15.90,Default,Hiiragi,0,0,0,,Hey!
+Dialogue: 10,0:03:18.91,0:03:21.66,Default,Tsubaki,0,0,0,,If you've got a lot to talk about, you guys can take off.
+Dialogue: 10,0:03:21.66,0:03:22.54,Default,Hiiragi,0,0,0,,Really?
+Dialogue: 10,0:03:22.98,0:03:24.75,Default,Tsubaki,0,0,0,,I'll let the manager know.
+Dialogue: 10,0:03:24.75,0:03:25.91,Default,Hiiragi,0,0,0,,Thanks!
+Dialogue: 10,0:03:30.05,0:03:31.34,Default,Hiiragi,0,0,0,,Don't get all defensive.
+Dialogue: 10,0:03:32.42,0:03:35.47,Default,Hiiragi,0,0,0,,I'm not here to criticize you or anything.
+Dialogue: 10,0:03:42.93,0:03:46.06,Default,Hiiragi,0,0,0,,We haven't actually talked since the funeral.
+Dialogue: 10,0:03:51.15,0:03:53.36,Default,Hiiragi,0,0,0,,So you started playing music?
+Dialogue: 10,0:03:54.48,0:03:55.19,Default,Mafu,0,0,0,,Yeah.
+Dialogue: 10,0:03:59.45,0:04:01.82,Default,Hiiragi,0,0,0,,That's Yuki's guitar, right?
+Dialogue: 10,0:04:02.87,0:04:05.33,Default,Mafu,0,0,0,,His mom asked me to take it.
+Dialogue: 10,0:04:05.87,0:04:06.58,Default,Hiiragi,0,0,0,,Ah.
+Dialogue: 10,0:04:07.41,0:04:10.04,Default,Hiiragi,0,0,0,,I guess you guys basically had \Nboth your parents' approval.
+Dialogue: 10,0:04:13.46,0:04:16.01,Default,Hiiragi,0,0,0,,And you haven't seen Saeko since, right?
+Dialogue: 10,0:04:16.01,0:04:20.01,Default,Hiiragi,0,0,0,,I told her that I thought you'd gotten \Ninto music, and she seemed super happy.
+Dialogue: 10,0:04:23.05,0:04:23.93,Default,Hiiragi,0,0,0,,As for me...
+Dialogue: 10,0:04:24.64,0:04:32.23,Default,Hiiragi,0,0,0,,I'm not sure if you started playing music \Nbecause you're trying to be positive
+Dialogue: 10,0:04:32.23,0:04:34.19,Default,Hiiragi,0,0,0,,or if you just can't let go...
+Dialogue: 10,0:04:38.49,0:04:41.03,Default,Mafu,0,0,0,,You {\i1}are{\i0} here to criticize me, then.
+Dialogue: 10,0:04:42.99,0:04:45.58,Default,Hiiragi,0,0,0,,So, which is it?
+Dialogue: 10,0:04:50.67,0:04:52.27,Default,Mafu,0,0,0,,I'm not really sure, either.
+Dialogue: 10,0:05:05.43,0:05:06.56,Default,Shizu,0,0,0,,Hiiragi.
+Dialogue: 10,0:05:07.01,0:05:08.27,Default,Shizu,0,0,0,,Sorry I'm late.
+Dialogue: 10,0:05:08.27,0:05:09.98,Default,Hiiragi,0,0,0,,Took you long enough, Shizusumi.
+Dialogue: 10,0:05:11.69,0:05:13.06,Default,Hiiragi,0,0,0,,I met up with Mafuyu.
+Dialogue: 10,0:05:16.11,0:05:19.07,Default,Hiiragi,0,0,0,,He's in a band now.
+Dialogue: 10,0:05:20.36,0:05:22.07,Default,Hiiragi,0,0,0,,It's friggin' hilarious.
+Dialogue: 10,0:05:26.20,0:05:27.79,Default,Hiiragi,0,0,0,,What the hell, Shizu?
+Dialogue: 10,0:05:28.29,0:05:30.62,Default,Shizu,0,0,0,,That's not something you should worry about.
+Dialogue: 10,0:05:33.33,0:05:36.25,Default,Hiiragi,0,0,0,,Of course I'll worry. How can I help it?
+Dialogue: 10,0:05:37.80,0:05:40.92,Default,Hiiragi,0,0,0,,We've all been friends since we were little.
+Dialogue: 10,0:05:47.81,0:05:50.18,Default Italics,Ritsu,0,0,0,,I know it's not really fair of me,
+Dialogue: 10,0:05:51.02,0:05:54.06,Default Italics,Ritsu,0,0,0,,but I haven't breathed a word \Nof what I heard that day to anyone.
+Dialogue: 10,0:05:55.90,0:05:57.44,Default,Yayoi,0,0,0,,I'm home.
+Dialogue: 10,0:05:57.44,0:05:59.73,Default,Aki,0,0,0,,Hey.
+Dialogue: 10,0:05:59.73,0:06:01.07,Default,Ritsu,0,0,0,,Welcome home...
+Dialogue: 10,0:06:02.24,0:06:06.37,Default,Yayoi,0,0,0,,Looks like Ritsuka's back \Nto staring off into space again.
+Dialogue: 10,0:06:06.37,0:06:09.58,Default,Aki,0,0,0,,I seem to see him looking like this a lot lately.
+Dialogue: 10,0:06:10.04,0:06:12.83,Default,Yayoi,0,0,0,,Apparently, Akihiko wants to talk to {\i1}you{\ i0}.
+Dialogue: 10,0:06:14.17,0:06:17.21,Default,Aki,0,0,0,,Hey, I brought you something good.
+Dialogue: 10,0:06:17.59,0:06:19.88,Default,Ritsu,0,0,0,,Something good?
+Dialogue: 10,0:06:19.88,0:06:21.59,Default,Aki,0,0,0,,Can I borrow an outlet?
+Dialogue: 10,0:06:21.59,0:06:23.97,Default,Ritsu,0,0,0,,Huh? Uh... Sure.
+Dialogue: 10,0:06:25.26,0:06:27.47,Default,Aki,0,0,0,,So, that song you wrote...
+Dialogue: 10,0:06:27.47,0:06:29.31,Default,Aki,0,0,0,,It's awesome.
+Dialogue: 10,0:06:31.56,0:06:36.10,Default,Aki,0,0,0,,It might be a little unexpected, \Nbut I think it'd go pretty well with Mafuyu's voice.
+Dialogue: 10,0:06:37.56,0:06:41.40,Default,Aki,0,0,0,,So I added in some drums real quick \Nand made a file of it.
+Dialogue: 10,0:06:42.49,0:06:45.86,Default,Aki,0,0,0,,Haruki said he'd listen to it \Nand add the bass line by ear, as usual.
+Dialogue: 10,0:06:48.57,0:06:53.00,Default,Aki,0,0,0,,Oh, keep trying. Just a little more \Nand you'll be back in this world.
+Dialogue: 10,0:06:54.96,0:06:58.13,Default,Aki,0,0,0,,Mafuyu's got sort of a clean, pretty voice.
+Dialogue: 10,0:06:58.13,0:07:00.25,Default,Ritsu,0,0,0,,Yeah... I guess.
+Dialogue: 10,0:07:01.00,0:07:06.22,Default,Aki,0,0,0,,So I think the rest of us going balls \Nto the wall works out pretty well.
+Dialogue: 10,0:07:07.51,0:07:08.68,Default,Ritsu,0,0,0,,Thank you...
+Dialogue: 10,0:07:08.68,0:07:09.89,Default,Aki,0,0,0,,Not to mention,
+Dialogue: 10,0:07:10.68,0:07:13.39,Default,Aki,0,0,0,,his voice may be on the pretty side,
+Dialogue: 10,0:07:13.98,0:07:15.77,Default,Aki,0,0,0,,but actually listening to it
+Dialogue: 10,0:07:16.27,0:07:19.65,Default,Aki,0,0,0,,makes me feel some strong emotions...
+Dialogue: 10,0:07:22.65,0:07:26.07,Default,Aki,0,0,0,,Maybe not strong emotions per se, but I get shivers.
+Dialogue: 10,0:07:26.74,0:07:29.95,Default,Aki,0,0,0,,It's like his voice is screaming \Nwithout actually screaming.
+Dialogue: 10,0:07:31.99,0:07:33.16,Default,Ritsu,0,0,0,,I totally get that.
+Dialogue: 10,0:07:33.16,0:07:37.92,Default,Aki,0,0,0,,Right? So it's sort of a waste \Nfor him to be so quiet all the time.
+Dialogue: 10,0:07:38.46,0:07:41.09,Default,Aki,0,0,0,,That's why I've been banging \Naway at the drums, but—
+Dialogue: 10,0:07:41.09,0:07:43.71,Default,Ritsu,0,0,0,,What {\i1}is{\i0} that feeling, anyway?
+Dialogue: 10,0:07:43.71,0:07:44.42,Default,Aki,0,0,0,,Hm?
+Dialogue: 10,0:07:46.22,0:07:50.05,Default,Ritsu,0,0,0,,Part of me wants to run away when I hear it...
+Dialogue: 10,0:07:51.14,0:07:53.31,Default,Ritsu,0,0,0,,Though part of me also really likes it.
+Dialogue: 10,0:07:56.10,0:07:58.68,Default,Ritsu,0,0,0,,I start to feel queasy...
+Dialogue: 10,0:07:59.15,0:08:01.77,Default,Ritsu,0,0,0,,and I want to break something.
+Dialogue: 10,0:08:03.61,0:08:06.74,Default,Ritsu,0,0,0,,It's not a particularly pleasant feeling...
+Dialogue: 10,0:08:10.95,0:08:12.78,Default,Ritsu,0,0,0,,Huh? Wha—
+Dialogue: 10,0:08:13.49,0:08:14.95,Default,Ritsu,0,0,0,,Did I weird you out?!
+Dialogue: 10,0:08:16.25,0:08:18.46,Default,Aki,0,0,0,,Man, I need a smoke.
+Dialogue: 10,0:08:18.46,0:08:19.46,Default,Ritsu,0,0,0,,Huh?!
+Dialogue: 10,0:08:20.50,0:08:22.08,Default,Aki,0,0,0,,You got the melody down, right?
+Dialogue: 10,0:08:22.08,0:08:23.67,Default,Ritsu,0,0,0,,Uh, yus?
+Dialogue: 10,0:08:23.67,0:08:24.84,Default,Aki,0,0,0,,Yus?
+Dialogue: 10,0:08:25.42,0:08:27.38,Default,Aki,0,0,0,,Have Mafuyu write the lyrics for it.
+Dialogue: 10,0:08:27.92,0:08:30.55,Default,Aki,0,0,0,,I'm sure it'll be pretty hard for him,
+Dialogue: 10,0:08:31.59,0:08:34.76,Default,Aki,0,0,0,,but I really think he should be the one to do it.
+Dialogue: 10,0:08:37.10,0:08:37.85,Default,Ritsu,0,0,0,,I was...
+Dialogue: 10,0:08:38.36,0:08:40.48,Default,Ritsu,0,0,0,,thinking the exact same thing!
+Dialogue: 10,0:08:43.23,0:08:44.44,Default,Mafu,0,0,0,,I don't think I can do it.
+Dialogue: 10,0:08:44.44,0:08:46.48,Default,Ritsu,0,0,0,,Don't give up just like that!
+Dialogue: 10,0:08:46.90,0:08:50.24,Default,Haruki,0,0,0,,I also think this might be a bit much for—Urgh...
+Dialogue: 10,0:08:51.91,0:08:54.24,Default,Ritsu,0,0,0,,You can do this! No, you're {\i1}doing{\i0} this!
+Dialogue: 10,0:08:55.53,0:08:58.20,Default,Ritsu,0,0,0,,Let all your lingering feelings out!
+Dialogue: 10,0:08:58.20,0:09:00.37,Default,Ritsu,0,0,0,,Use actual words to express them!
+Dialogue: 10,0:09:00.79,0:09:02.63,Default,Mafu,0,0,0,,I'm not very good at that, though...
+Dialogue: 10,0:09:02.63,0:09:04.13,Default,Ritsu,0,0,0,,Don't make me kill you.
+Dialogue: 10,0:09:04.88,0:09:07.00,Default,Ritsu,0,0,0,,I want to play along with your lyrics!
+Dialogue: 10,0:09:10.76,0:09:11.93,Default,Ritsu,0,0,0,,I believe in you, son.
+Dialogue: 10,0:09:11.93,0:09:13.01,Default,Haruki,0,0,0,,Are you his boss now?!
+Dialogue: 10,0:09:14.72,0:09:16.51,Default,Mafu,0,0,0,,What should I write?
+Dialogue: 10,0:09:16.51,0:09:20.02,Default,Haruki,0,0,0,,Anything is fine. Music is all about going with the flow.
+Dialogue: 10,0:09:20.02,0:09:22.31,Default,Aki,0,0,0,,That's the shittiest advice ever.
+Dialogue: 10,0:09:22.77,0:09:26.77,Default,Ritsu,0,0,0,,I mean... You have something you want to say, right?!
+Dialogue: 10,0:09:27.48,0:09:29.44,Default,Mafu,0,0,0,,No... Not really.
+Dialogue: 10,0:09:29.44,0:09:30.40,Default,Ritsu,0,0,0,,Don't you feel, like...
+Dialogue: 10,0:09:30.99,0:09:32.53,Default,Ritsu,0,0,0,,your cosmo or something?!
+Dialogue: 10,0:09:32.53,0:09:33.41,Default,Mafu,0,0,0,,Cosmo?
+Dialogue: 10,0:09:34.24,0:09:38.41,Default,Haruki,0,0,0,,Oh, I know. Why not write lyrics \Nabout past relationships?
+Dialogue: 10,0:09:38.41,0:09:39.25,Default,Haruki,0,0,0,,That's pretty classic.
+Dialogue: 10,0:09:39.25,0:09:40.62,Default,Aki,0,0,0,,Shut your mouth, son.
+Dialogue: 10,0:09:40.62,0:09:41.66,Default,Haruki,0,0,0,,Are you {\i1}my{\i0} boss now?!
+Dialogue: 10,0:09:42.08,0:09:44.50,Default,Haruki,0,0,0,,Wait, that was actually good advice this time!
+Dialogue: 10,0:09:44.50,0:09:45.84,Default,Aki,0,0,0,,You shut your mouth right now.
+Dialogue: 10,0:09:45.84,0:09:49.21,Default,Haruki,0,0,0,,Huh? W-Wait, what are you doing?!
+Dialogue: 10,0:09:49.67,0:09:50.88,Default,Aki,0,0,0,,Shut your mouth...
+Dialogue: 10,0:09:55.01,0:09:56.18,Default Italics,Ritsu,0,0,0,,Haruki...
+Dialogue: 10,0:09:56.93,0:10:00.68,Default Italics,Ritsu,0,0,0,,To me, that's the worst possible \Nthing you could bring up right now.
+Dialogue: 10,0:10:04.56,0:10:09.82,Default Italics,Ritsu,0,0,0,,In the end, putting a lid on it didn't \Nmake what was inside me disappear.
+Dialogue: 10,0:10:11.36,0:10:16.82,Default Italics,Ritsu,0,0,0,,The uneasiness I felt in my gut \Nwas now giving off a nasty stench.
+Dialogue: 10,0:10:21.66,0:10:24.67,Default,Haruki,0,0,0,,Seriously, what is with today?
+Dialogue: 10,0:10:25.75,0:10:28.63,Default,Haruki,0,0,0,,It's been a while since Akihiko was that rough with me.
+Dialogue: 10,0:10:29.92,0:10:34.59,Default,Mafu,0,0,0,,I think Kaji was worried about me.
+Dialogue: 10,0:10:34.59,0:10:36.22,Default,Haru,0,0,0,,Huh? Why, though?
+Dialogue: 10,0:10:36.76,0:10:39.10,Default,Haru,0,0,0,,Is relationship talk off-limits for you?
+Dialogue: 10,0:10:39.56,0:10:42.39,Default,Haru,0,0,0,,I guess love songs might be hard, then.
+Dialogue: 10,0:10:45.23,0:10:48.48,Default,Mafu,0,0,0,,Do you have anyone you like, Haruki?
+Dialogue: 10,0:10:48.48,0:10:49.19,Default,Haru,0,0,0,,Huh?!
+Dialogue: 10,0:10:49.77,0:10:52.15,Default,Haru,0,0,0,,I uh... um...
+Dialogue: 10,0:10:52.15,0:10:53.11,Default,Mafu,0,0,0,,If...
+Dialogue: 10,0:10:54.49,0:10:58.62,Default,Mafu,0,0,0,,that person suddenly disappeared from this world,
+Dialogue: 10,0:10:59.70,0:11:00.83,Default,Mafu,0,0,0,,what would you say?
+Dialogue: 10,0:11:02.79,0:11:03.50,Default,Haru,0,0,0,,Huh?
+Dialogue: 10,0:11:04.75,0:11:08.13,Default,Mafu,0,0,0,,Would you be lonely? Sad?
+Dialogue: 10,0:11:10.17,0:11:11.17,Default,Mafu,0,0,0,,Would you miss them?
+Dialogue: 10,0:11:14.59,0:11:17.89,Default,Haru,0,0,0,,Um... That's a bit, uh...
+Dialogue: 10,0:11:19.09,0:11:23.47,Default,Haru,0,0,0,,I honestly don't know what to say...
+Dialogue: 10,0:11:26.44,0:11:27.77,Default,Mafu,0,0,0,,Neither do I.
+Dialogue: 10,0:11:30.40,0:11:32.69,Default,Mafu,0,0,0,,Well, thanks for everything today.
+Dialogue: 10,0:11:40.24,0:11:41.12,Default,Haru,0,0,0,,Huh?
+Dialogue: 10,0:11:49.75,0:11:53.75,Default,Mafu,0,0,0,,I wonder what kind of lyrics I should write...
+Dialogue: 10,0:11:59.55,0:12:00.55,Default,Guy,0,0,0,,Go!
+Dialogue: 10,0:12:00.55,0:12:01.93,Default,Guy,0,0,0,,Pass! Pass!
+Dialogue: 10,0:12:02.76,0:12:04.39,Default,Ita,0,0,0,,Mafuyucchi, you playin' basketball?
+Dialogue: 10,0:12:04.39,0:12:05.06,Default,Mafu,0,0,0,,Huh?
+Dialogue: 10,0:12:05.47,0:12:08.02,Default,Ue,0,0,0,,What are you gonna play for the sports tournament?
+Dialogue: 10,0:12:08.56,0:12:10.02,Default,Mafu,0,0,0,,Oh, basketball.
+Dialogue: 10,0:12:10.02,0:12:12.40,Default,Ita,0,0,0,,I know, right? Me, too.
+Dialogue: 10,0:12:12.40,0:12:13.69,Default,Ita,0,0,0,,Wait, you're my enemy, then!
+Dialogue: 10,0:12:13.69,0:12:15.19,Default,Ue,0,0,0,,Pipe down, Itaya.
+Dialogue: 10,0:12:15.65,0:12:17.49,Default,Mafu,0,0,0,,Are you playing basketball, too, Uenoyama?
+Dialogue: 10,0:12:17.49,0:12:18.78,Default,Ritsu,0,0,0,,Huh? Uh—
+Dialogue: 10,0:12:18.78,0:12:22.07,Default,Ita,0,0,0,,Yup. They're current and \Nformer basketball team members.
+Dialogue: 10,0:12:22.07,0:12:24.33,Default,Mafu,0,0,0,,There are so many of you.
+Dialogue: 10,0:12:24.33,0:12:26.45,Default,Ita,0,0,0,,I'm on the soccer team, though.
+Dialogue: 10,0:12:27.58,0:12:29.54,Default,Guy,0,0,0,,Let's switch out.
+Dialogue: 10,0:12:30.33,0:12:32.88,Default,Ita,0,0,0,,Aw, Mafuyucchi's our enemy now...
+Dialogue: 10,0:12:32.88,0:12:35.09,Default,Ue,0,0,0,,Nothing we can do. It's class versus class.
+Dialogue: 10,0:12:35.09,0:12:37.88,Default,Ita,0,0,0,,But we're comrades in arms!
+Dialogue: 10,0:12:43.47,0:12:44.97,Default,Ita,0,0,0,,Mafuyucchi?
+Dialogue: 10,0:12:46.22,0:12:47.85,Default,Ue,0,0,0,,He seems out of it.
+Dialogue: 10,0:12:47.85,0:12:50.98,Default,Ritsu,0,0,0,,Yeah... Apparently, that's his thinking face.
+Dialogue: 10,0:12:51.90,0:12:54.02,Default,Ritsu,0,0,0,,I told him to think up some lyrics.
+Dialogue: 10,0:12:54.02,0:12:55.73,Default,Ita,0,0,0,,Oh? What's this about lyrics?
+Dialogue: 10,0:12:55.73,0:12:57.32,Default,Ita,0,0,0,,Are you writing a song?
+Dialogue: 10,0:13:36.73,0:13:37.82,Default,Mafu,0,0,0,,I'll see you later.
+Dialogue: 10,0:14:03.30,0:14:04.68,Default,Kid,0,0,0,,Whoosh!
+Dialogue: 10,0:14:04.68,0:14:05.80,Default,Kid 2,0,0,0,,Wait!
+Dialogue: 10,0:14:05.80,0:14:07.68,Default,Kid,0,0,0,,I'm first!
+Dialogue: 10,0:14:07.68,0:14:10.06,Default,Mom,0,0,0,,Hurry and get in, you two.
+Dialogue: 10,0:14:10.06,0:14:12.60,Default,Mom,0,0,0,,You could've tripped running like that.
+Dialogue: 10,0:14:12.60,0:14:14.31,Default,Mom,0,0,0,,Go on.
+Dialogue: 10,0:14:21.28,0:14:23.15,Default,Ritsu,0,0,0,,Yayoi, your food's getting cold.
+Dialogue: 10,0:14:23.15,0:14:23.99,Default,Yayoi,0,0,0,,Mm.
+Dialogue: 10,0:15:29.47,0:15:30.35,Default,Kid,0,0,0,,For real!
+Dialogue: 10,0:15:29.97,0:15:31.05,Default Top,Kid 2,0,0,0,,What the heck?
+Dialogue: 10,0:15:31.05,0:15:32.64,Default,Kid 3,0,0,0,,Crazy, right?
+Dialogue: 10,0:15:40.44,0:15:41.69,Default,Haru,0,0,0,,Welcome.
+Dialogue: 10,0:15:42.82,0:15:44.11,Default,Aki,0,0,0,,Heya.
+Dialogue: 10,0:15:46.49,0:15:49.82,Default,Aki,0,0,0,,I redid the drum part, so give it a listen later.
+Dialogue: 10,0:15:49.82,0:15:52.91,Default,Haru,0,0,0,,Sure. You could've just sent me the file.
+Dialogue: 10,0:15:53.41,0:15:57.33,Default,Aki,0,0,0,,I was in the neighborhood, and I wanted some coffee.
+Dialogue: 10,0:16:01.74,0:16:02.96,Default,Haru,0,0,0,,Well, here you go.
+Dialogue: 10,0:16:02.96,0:16:04.71,Default,Aki,0,0,0,,Thanks.
+Dialogue: 10,0:16:08.05,0:16:10.84,Default,Aki,0,0,0,,Now we just need Mafuyu's lyrics.
+Dialogue: 10,0:16:11.80,0:16:16.23,Default,Haru,0,0,0,,Say... Do you think something \Nhappened to Mafuyu in the past?
+Dialogue: 10,0:16:16.73,0:16:17.48,Default,Aki,0,0,0,,Why do you ask?
+Dialogue: 10,0:16:18.10,0:16:22.23,Default,Haru,0,0,0,,I was chatting with Mafuyu \Nthe other day after practice...
+Dialogue: 10,0:16:24.07,0:16:27.36,Default,Haru,0,0,0,,I think he has something he wants to say.
+Dialogue: 10,0:16:29.36,0:16:32.24,Default,Aki,0,0,0,,I really admire that about you.
+Dialogue: 10,0:16:32.24,0:16:33.08,Default,Haru,0,0,0,,Huh?
+Dialogue: 10,0:16:33.53,0:16:36.08,Default,Aki,0,0,0,,And you know how to make coffee using a siphon.
+Dialogue: 10,0:16:36.54,0:16:38.50,Default,Haru,0,0,0,,Please stop killing me with kindness!
+Dialogue: 10,0:17:26.67,0:17:30.34,Default,Ita,0,0,0,,All right! Woohoo!
+Dialogue: 10,0:17:30.34,0:17:31.80,Default,Ue,0,0,0,,Finally on your game, eh?
+Dialogue: 10,0:17:31.80,0:17:33.72,Default,Ita,0,0,0,,I'm just getting started!
+Dialogue: 10,0:17:33.72,0:17:36.01,Default,Ita,0,0,0,,Ueki, go for another strike!
+Dialogue: 10,0:17:39.35,0:17:41.81,Default,Ita,0,0,0,,So close! Go for the spare!
+Dialogue: 10,0:18:22.81,0:18:24.39,Default,Mafu,0,0,0,,I'm not lonely.
+Dialogue: 10,0:18:28.27,0:18:30.11,Default,Ita,0,0,0,,Hey, guys...
+Dialogue: 10,0:18:30.61,0:18:34.49,Default,Ita,0,0,0,,I spent this whole year preparing for this day.
+Dialogue: 10,0:18:35.66,0:18:37.12,Default,Ita,0,0,0,,We're gonna win today!
+Dialogue: 10,0:18:37.49,0:18:40.41,Default,Ue,0,0,0,,What're you going on about? \NIt's just a sports tournament.
+Dialogue: 10,0:18:40.41,0:18:45.04,Default,Ita,0,0,0,,"Just"?! Did you forget how much \Ntime we devoted to basketball?!
+Dialogue: 10,0:18:45.04,0:18:46.63,Default,Ue,0,0,0,,Aren't you on the soccer team?
+Dialogue: 10,0:18:46.63,0:18:49.75,Default,Ita,0,0,0,,That has nothing to do with this...
+Dialogue: 10,0:18:49.75,0:18:51.88,Default,Ita,0,0,0,,Ueki, I'm counting on you.
+Dialogue: 10,0:18:51.88,0:18:54.30,Default,Ue,0,0,0,,And I'm counting on you... in soccer.
+Dialogue: 10,0:18:54.30,0:18:55.63,Default,Ita,0,0,0,,What about basketball?!
+Dialogue: 10,0:18:56.01,0:18:57.26,Default,Ita,0,0,0,,Hey, Uecchi!
+Dialogue: 10,0:18:57.26,0:18:58.51,Default,Ue,0,0,0,,He's asleep.
+Dialogue: 10,0:18:59.93,0:19:02.35,Default,Ue,0,0,0,,Uenoyama, we've got some time before the game.
+Dialogue: 10,0:19:02.35,0:19:03.64,Default,Ue,0,0,0,,Why don't you find a place to nap?
+Dialogue: 10,0:19:05.73,0:19:07.77,Default,Ue,0,0,0,,I'll call you when it's time.
+Dialogue: 10,0:19:07.77,0:19:11.24,Default,Ita,0,0,0,,Why can't we all enjoy our youth a little more?
+Dialogue: 10,0:19:11.24,0:19:12.48,Default,Ritsu,0,0,0,,I'm gonna nap.
+Dialogue: 10,0:19:12.48,0:19:13.65,Default,Ita,0,0,0,,Damn it!
+Dialogue: 10,0:19:35.38,0:19:36.38,Default,Ritsu,0,0,0,,Yo.
+Dialogue: 10,0:19:38.26,0:19:39.77,Default,Mafu,0,0,0,,Are you here to nap?
+Dialogue: 10,0:19:39.77,0:19:43.10,Default,Ritsu,0,0,0,,Yup. I'm gonna recharge 'til I have to play.
+Dialogue: 10,0:19:44.43,0:19:46.64,Default Italics,Ritsu,0,0,0,,I messed up.
+Dialogue: 10,0:19:46.64,0:19:50.02,Default Italics,Ritsu,0,0,0,,I really didn't want to be alone with him right now.
+Dialogue: 10,0:19:50.02,0:19:51.69,Default Italics,Ritsu,0,0,0,,Why didn't I think about this?
+Dialogue: 10,0:19:53.90,0:19:57.57,Default Italics,Ritsu,0,0,0,,I'm still not sure how I should feel about him...
+Dialogue: 10,0:20:01.37,0:20:02.45,Default,Mafu,0,0,0,,Uenoyama.
+Dialogue: 10,0:20:03.41,0:20:05.08,Default,Mafu,0,0,0,,Do you mind if I talk?
+Dialogue: 10,0:20:06.62,0:20:07.83,Default,Mafu,0,0,0,,If you're tired,
+Dialogue: 10,0:20:08.62,0:20:10.58,Default,Mafu,0,0,0,,you don't have to reply.
+Dialogue: 10,0:20:13.50,0:20:15.05,Default,Mafu,0,0,0,,About the lyrics...
+Dialogue: 10,0:20:16.38,0:20:17.63,Default,Mafu,0,0,0,,I'll do my best.
+Dialogue: 10,0:20:20.51,0:20:22.22,Default,Mafu,0,0,0,,You see, I...
+Dialogue: 10,0:20:23.68,0:20:27.89,Default,Mafu,0,0,0,,had someone I really, truly loved.
+Dialogue: 10,0:20:31.65,0:20:36.53,Default,Mafu,0,0,0,,I still don't know the right words...
+Dialogue: 10,0:20:37.49,0:20:43.28,Default,Mafu,0,0,0,,But I realized that there is \Nsomething that I want to say.
+Dialogue: 10,0:20:46.29,0:20:47.54,Default,Mafu,0,0,0,,Are you asleep?
+Dialogue: 10,0:20:49.87,0:20:51.25,Default,Mafu,0,0,0,,Sorry about that.
+Dialogue: 10,0:20:58.59,0:21:00.51,Default Italics,Ritsu,0,0,0,,Someone he loved?
+Dialogue: 10,0:21:01.89,0:21:04.18,Default Italics,Ritsu,0,0,0,,Oh, yeah. This is...
+Dialogue: 10,0:21:06.64,0:21:08.02,Default Italics,Ritsu,0,0,0,,This is definitely...
+Dialogue: 10,0:21:08.73,0:21:09.94,Default Italics,Ritsu,0,0,0,,jealousy.
+Dialogue: 0,0:01:35.85,0:01:40.81,Given OP Tradu,,0,0,0,,{\q2\fad(200,200)\c&HA6CAC4&}Whatever you left behind became my everything
+Dialogue: 0,0:01:50.99,0:02:02.33,Given OP Tradu,,0,0,0,,{\q2\fad(200,200)\c&HA6CAC4&}Days keep going with a wound stuck in my heart
+Dialogue: 0,0:02:02.33,0:02:07.84,Given OP Tradu,,0,0,0,,{\q2\fad(200,200)\c&HA6CAC4&}If you pull it out forcefully, it's gonna bleed endlessly
+Dialogue: 0,0:02:07.84,0:02:12.84,Given OP Tradu,,0,0,0,,{\q2\fad(200,200)\c&HA6CAC4&}So it's best to leave it alone
+Dialogue: 0,0:02:12.84,0:02:15.51,Given OP Tradu,,0,0,0,,{\q2\fad(200,200)\c&HA6CAC4&}Rainy, sunny, and cloudy
+Dialogue: 0,0:02:16.26,0:02:18.26,Given OP Tradu,,0,0,0,,{\q2\fad(200,200)\c&HA6CAC4&}Spring, summer, fall and winter
+Dialogue: 0,0:02:18.26,0:02:20.85,Given OP Tradu,,0,0,0,,{\q2\fad(200,200)\c&HA6CAC4&}Every single day
+Dialogue: 0,0:02:20.85,0:02:23.98,Given OP Tradu,,0,0,0,,{\q2\fad(200,200)\c&HA6CAC4&}You remain in all of them
+Dialogue: 0,0:02:24.39,0:02:29.65,Given OP Tradu,,0,0,0,,{\q2\fad(200,200)\c&HA6CAC4&}Dig them out, take away these memories
+Dialogue: 0,0:02:29.65,0:02:35.11,Given OP Tradu,,0,0,0,,{\q2\fad(200,200)\c&HA6CAC4&}The voice that wouldn't reach makes me suffer again
+Dialogue: 0,0:02:35.11,0:02:40.41,Given OP Tradu,,0,0,0,,{\q2\fad(200,200)\c&HA6CAC4&}Search deeper, take a look at this pain inside of me
+Dialogue: 0,0:02:40.41,0:02:45.96,Given OP Tradu,,0,0,0,,{\q2\fad(200,200)\c&HA6CAC4&}Whatever you left behind became my everything
+Dialogue: 0,0:02:56.68,0:03:04.23,Given OP Tradu,,0,0,0,,{\q2\fad(200,200)\c&HA6CAC4&}Whatever you left behind became my everything
+Dialogue: 0,0:13:08.75,0:13:09.41,sign_19007_211_Memo,Sign,0,0,0,,{\frz-5\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(754.635,298.365)\p1\c&HDFDFDF&}m -63 -10.5 l -82.5 46.5 16.5 54 30 -4.5
+Dialogue: 1,0:13:08.75,0:13:09.41,sign_19007_211_Memo,Sign,0,0,0,,{\fscx100\fscy100\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-3.68\fax-0.26\pos(754.635,293.22)}Memo {EN: Memo}
+Dialogue: 0,0:13:08.75,0:13:09.41,sign_19007_212_Done,Sign,0,0,0,,{\frz-4\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(1464.345,342.93)\p1\c&HD3D3D5&}m -58.5 48 l 37.5 61.5 49.5 -3 -36 -13.5
+Dialogue: 1,0:13:08.75,0:13:09.41,sign_19007_212_Done,Sign,0,0,0,,{\fscx100\fscy100\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-3.68\fax-0.26\pos(1464.345,342.93)}Done {EN: Done}
+Dialogue: 0,0:13:09.41,0:13:09.46,sign_19007_211_Memo,Sign,0,0,0,,{\frz-5.63\alpha&H00&\an7\blur1.5\bord0\shad0\fscx101.01\fscy101.01\pos(761.865,311.055)\p1\c&HDFDFDF&}m -63 -10.5 l -82.5 46.5 16.5 54 30 -4.5
+Dialogue: 1,0:13:09.41,0:13:09.46,sign_19007_211_Memo,Sign,0,0,0,,{\fscx101.01\fscy101.01\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-4.31\fax-0.26\pos(761.925,305.865)}Memo {EN: Memo}
+Dialogue: 0,0:13:09.41,0:13:09.46,sign_19007_212_Done,Sign,0,0,0,,{\frz-4.48\alpha&H00&\an7\blur1.5\bord0\shad0\fscx99.23\fscy99.23\pos(1467.015,363.285)\p1\c&HD3D3D5&}m -58.5 48 l 37.5 61.5 49.5 -3 -36 -13.5
+Dialogue: 1,0:13:09.41,0:13:09.46,sign_19007_212_Done,Sign,0,0,0,,{\fscx99.23\fscy99.23\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-4.16\fax-0.26\pos(1467.015,363.285)}Done {EN: Done}
+Dialogue: 0,0:13:09.46,0:13:09.50,sign_19007_211_Memo,Sign,0,0,0,,{\frz-5.63\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100.92\fscy100.92\pos(761.865,311.055)\p1\c&HDFDFDF&}m -63 -10.5 l -82.5 46.5 16.5 54 30 -4.5
+Dialogue: 1,0:13:09.46,0:13:09.50,sign_19007_211_Memo,Sign,0,0,0,,{\fscx100.92\fscy100.92\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-4.31\fax-0.26\pos(761.925,305.865)}Memo {EN: Memo}
+Dialogue: 0,0:13:09.46,0:13:09.50,sign_19007_212_Done,Sign,0,0,0,,{\frz-4.48\alpha&H00&\an7\blur1.5\bord0\shad0\fscx99.22\fscy99.22\pos(1467.015,363.27)\p1\c&HD3D3D5&}m -58.5 48 l 37.5 61.5 49.5 -3 -36 -13.5
+Dialogue: 1,0:13:09.46,0:13:09.50,sign_19007_212_Done,Sign,0,0,0,,{\fscx99.22\fscy99.22\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-4.16\fax-0.26\pos(1467.015,363.27)}Done {EN: Done}
+Dialogue: 0,0:13:09.50,0:13:09.54,sign_19007_211_Memo,Sign,0,0,0,,{\frz-5.41\alpha&H00&\an7\blur1.5\bord0\shad0\fscx99.68\fscy99.68\pos(768.645,322.65)\p1\c&HDFDFDF&}m -63 -10.5 l -82.5 46.5 16.5 54 30 -4.5
+Dialogue: 1,0:13:09.50,0:13:09.54,sign_19007_211_Memo,Sign,0,0,0,,{\fscx99.68\fscy99.68\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-4.09\fax-0.26\pos(768.675,317.52)}Memo {EN: Memo}
+Dialogue: 0,0:13:09.50,0:13:09.54,sign_19007_212_Done,Sign,0,0,0,,{\frz-4.49\alpha&H00&\an7\blur1.5\bord0\shad0\fscx99.72\fscy99.72\pos(1479.78,374.88)\p1\c&HD3D3D5&}m -58.5 48 l 37.5 61.5 49.5 -3 -36 -13.5
+Dialogue: 1,0:13:09.50,0:13:09.54,sign_19007_212_Done,Sign,0,0,0,,{\fscx99.72\fscy99.72\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-4.17\fax-0.26\pos(1479.78,374.88)}Done {EN: Done}
+Dialogue: 0,0:13:09.54,0:13:09.58,sign_19007_211_Memo,Sign,0,0,0,,{\frz-5.41\alpha&H00&\an7\blur1.5\bord0\shad0\fscx99.6\fscy99.6\pos(768.615,322.665)\p1\c&HDFDFDF&}m -63 -10.5 l -82.5 46.5 16.5 54 30 -4.5
+Dialogue: 1,0:13:09.54,0:13:09.58,sign_19007_211_Memo,Sign,0,0,0,,{\fscx99.6\fscy99.6\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-4.09\fax-0.26\pos(768.645,317.535)}Memo {EN: Memo}
+Dialogue: 0,0:13:09.54,0:13:09.58,sign_19007_212_Done,Sign,0,0,0,,{\frz-4.49\alpha&H00&\an7\blur1.5\bord0\shad0\fscx99.71\fscy99.71\pos(1479.765,374.88)\p1\c&HD3D3D5&}m -58.5 48 l 37.5 61.5 49.5 -3 -36 -13.5
+Dialogue: 1,0:13:09.54,0:13:09.58,sign_19007_212_Done,Sign,0,0,0,,{\fscx99.71\fscy99.71\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-4.17\fax-0.26\pos(1479.765,374.88)}Done {EN: Done}
+Dialogue: 0,0:13:09.58,0:13:09.62,sign_19007_211_Memo,Sign,0,0,0,,{\frz-5.42\alpha&H00&\an7\blur1.5\bord0\shad0\fscx99.61\fscy99.61\pos(768.63,322.665)\p1\c&HDFDFDF&}m -63 -10.5 l -82.5 46.5 16.5 54 30 -4.5
+Dialogue: 1,0:13:09.58,0:13:09.62,sign_19007_211_Memo,Sign,0,0,0,,{\fscx99.61\fscy99.61\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-4.1\fax-0.26\pos(768.66,317.55)}Memo {EN: Memo}
+Dialogue: 0,0:13:09.58,0:13:09.62,sign_19007_212_Done,Sign,0,0,0,,{\frz-4.49\alpha&H00&\an7\blur1.5\bord0\shad0\fscx99.7\fscy99.7\pos(1479.765,374.88)\p1\c&HD3D3D5&}m -58.5 48 l 37.5 61.5 49.5 -3 -36 -13.5
+Dialogue: 1,0:13:09.58,0:13:09.62,sign_19007_212_Done,Sign,0,0,0,,{\fscx99.7\fscy99.7\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-4.17\fax-0.26\pos(1479.765,374.88)}Done {EN: Done}
+Dialogue: 0,0:13:09.58,0:13:09.62,sign_19007_213_A,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(708,433.995)\p1\frz0.77\c&HDEDCDD&}m -49.5 4.5 l 18 15 0 64.5 -9 93 -67.5 84
+Dialogue: 1,0:13:09.58,0:13:09.62,sign_19007_213_A,Sign,0,0,0,,{\fscx100\fscy100\alpha&H00&\fnStem-Regular\bord0\fs90\blur1.05\c&H545051&\frz-4.43\fax-0.29\pos(706.29,435.72)}A {EN: A}
+Dialogue: 0,0:13:09.62,0:13:09.75,sign_19007_211_Memo,Sign,0,0,0,,{\frz-5.32\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100.37\fscy100.37\pos(761.895,310.44)\p1\c&HDFDFDF&}m -63 -10.5 l -82.5 46.5 16.5 54 30 -4.5
+Dialogue: 1,0:13:09.62,0:13:09.75,sign_19007_211_Memo,Sign,0,0,0,,{\fscx100.37\fscy100.37\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-4\fax-0.26\pos(761.925,305.28)}Memo {EN: Memo}
+Dialogue: 0,0:13:09.62,0:13:09.75,sign_19007_212_Done,Sign,0,0,0,,{\frz-4.22\alpha&H00&\an7\blur1.5\bord0\shad0\fscx99.84\fscy99.84\pos(1472.085,358.875)\p1\c&HD3D3D5&}m -58.5 48 l 37.5 61.5 49.5 -3 -36 -13.5
+Dialogue: 1,0:13:09.62,0:13:09.75,sign_19007_212_Done,Sign,0,0,0,,{\fscx99.84\fscy99.84\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-3.9\fax-0.26\pos(1472.085,358.875)}Done {EN: Done}
+Dialogue: 0,0:13:09.62,0:13:09.75,sign_19007_213_A,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx99.61\fscy99.61\pos(701.82,420.36)\p1\frz0.95\c&HDEDCDD&}m -49.5 4.5 l 18 15 0 64.5 -9 93 -67.5 84
+Dialogue: 1,0:13:09.62,0:13:09.75,sign_19007_213_A,Sign,0,0,0,,{\fscx99.61\fscy99.61\alpha&H00&\fnStem-Regular\bord0\fs90\blur1.05\c&H545051&\frz-4.25\fax-0.29\pos(700.11,422.07)}A {EN: A}
+Dialogue: 0,0:13:09.75,0:13:12.92,sign_19007_211_Memo,Sign,0,0,0,,{\frz-4.83\alpha&H00&\an7\blur1.5\bord0\shad0\fscx98.87\fscy98.87\pos(754.095,298.5)\p1\c&HDFDFDF&}m -63 -10.5 l -82.5 46.5 16.5 54 30 -4.5
+Dialogue: 1,0:13:09.75,0:13:12.92,sign_19007_211_Memo,Sign,0,0,0,,{\fscx98.87\fscy98.87\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-3.51\fax-0.26\pos(754.08,293.415)}Memo {EN: Memo}
+Dialogue: 0,0:13:09.75,0:13:12.92,sign_19007_212_Done,Sign,0,0,0,,{\frz-3.96\alpha&H00&\an7\blur1.5\bord0\shad0\fscx99.92\fscy99.92\pos(1464.3,342.93)\p1\c&HD3D3D5&}m -58.5 48 l 37.5 61.5 49.5 -3 -36 -13.5
+Dialogue: 1,0:13:09.75,0:13:12.92,sign_19007_212_Done,Sign,0,0,0,,{\fscx99.92\fscy99.92\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-3.64\fax-0.26\pos(1464.3,342.93)}Done {EN: Done}
+Dialogue: 0,0:13:09.75,0:13:12.92,sign_19007_213_A,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx99.14\fscy99.14\pos(695.55,406.74)\p1\frz1.21\c&HDEDCDD&}m -49.5 4.5 l 18 15 0 64.5 -9 93 -67.5 84
+Dialogue: 1,0:13:09.75,0:13:12.92,sign_19007_213_A,Sign,0,0,0,,{\fscx99.14\fscy99.14\alpha&H00&\fnStem-Regular\bord0\fs90\blur1.05\c&H545051&\frz-3.98\fax-0.29\pos(693.855,408.45)}A {EN: A}
+Dialogue: 0,0:13:12.92,0:13:12.96,sign_19007_211_Memo,Sign,0,0,0,,{\frz-5.32\alpha&H00&\an7\blur1.5\bord0\shad0\fscx99.46\fscy99.46\pos(761.055,311.22)\p1\c&HDFDFDF&}m -63 -10.5 l -82.5 46.5 16.5 54 30 -4.5
+Dialogue: 1,0:13:12.92,0:13:12.96,sign_19007_211_Memo,Sign,0,0,0,,{\fscx99.46\fscy99.46\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-4\fax-0.26\pos(761.085,306.105)}Memo {EN: Memo}
+Dialogue: 0,0:13:12.92,0:13:12.96,sign_19007_212_Done,Sign,0,0,0,,{\frz-4.44\alpha&H00&\an7\blur1.5\bord0\shad0\fscx99.26\fscy99.26\pos(1467.015,363.225)\p1\c&HD3D3D5&}m -58.5 48 l 37.5 61.5 49.5 -3 -36 -13.5
+Dialogue: 1,0:13:12.92,0:13:12.96,sign_19007_212_Done,Sign,0,0,0,,{\fscx99.26\fscy99.26\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-4.12\fax-0.26\pos(1467.015,363.225)}Done {EN: Done}
+Dialogue: 0,0:13:12.92,0:13:12.96,sign_19007_213_A,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100.62\fscy100.62\pos(701.925,423.135)\p1\frz0.69\c&HDEDCDD&}m -49.5 4.5 l 18 15 0 64.5 -9 93 -67.5 84
+Dialogue: 1,0:13:12.92,0:13:12.96,sign_19007_213_A,Sign,0,0,0,,{\fscx100.62\fscy100.62\alpha&H00&\fnStem-Regular\bord0\fs90\blur1.05\c&H545051&\frz-4.5\fax-0.29\pos(700.2,424.86)}A {EN: A}
+Dialogue: 0,0:13:12.96,0:13:13.00,sign_19007_211_Memo,Sign,0,0,0,,{\frz-5.34\alpha&H00&\an7\blur1.5\bord0\shad0\fscx99.83\fscy99.83\pos(761.22,311.175)\p1\c&HDFDFDF&}m -63 -10.5 l -82.5 46.5 16.5 54 30 -4.5
+Dialogue: 1,0:13:12.96,0:13:13.00,sign_19007_211_Memo,Sign,0,0,0,,{\fscx99.83\fscy99.83\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-4.02\fax-0.26\pos(761.25,306.03)}Memo {EN: Memo}
+Dialogue: 0,0:13:12.96,0:13:13.00,sign_19007_212_Done,Sign,0,0,0,,{\frz-4.45\alpha&H00&\an7\blur1.5\bord0\shad0\fscx99.25\fscy99.25\pos(1467,363.24)\p1\c&HD3D3D5&}m -58.5 48 l 37.5 61.5 49.5 -3 -36 -13.5
+Dialogue: 1,0:13:12.96,0:13:13.00,sign_19007_212_Done,Sign,0,0,0,,{\fscx99.25\fscy99.25\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-4.13\fax-0.26\pos(1467,363.24)}Done {EN: Done}
+Dialogue: 0,0:13:12.96,0:13:13.00,sign_19007_213_A,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100.79\fscy100.79\pos(702.075,423.09)\p1\frz0.61\c&HDEDCDD&}m -49.5 4.5 l 18 15 0 64.5 -9 93 -67.5 84
+Dialogue: 1,0:13:12.96,0:13:13.00,sign_19007_213_A,Sign,0,0,0,,{\fscx100.79\fscy100.79\alpha&H00&\fnStem-Regular\bord0\fs90\blur1.05\c&H545051&\frz-4.59\fax-0.29\pos(700.335,424.8)}A {EN: A}
+Dialogue: 0,0:13:13.00,0:13:13.04,sign_19007_211_Memo,Sign,0,0,0,,{\frz-5.3\alpha&H00&\an7\blur1.5\bord0\shad0\fscx98.25\fscy98.25\pos(768.15,322.77)\p1\c&HDFDFDF&}m -63 -10.5 l -82.5 46.5 16.5 54 30 -4.5
+Dialogue: 1,0:13:13.00,0:13:13.04,sign_19007_211_Memo,Sign,0,0,0,,{\fscx98.25\fscy98.25\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-3.98\fax-0.26\pos(768.18,317.715)}Memo {EN: Memo}
+Dialogue: 0,0:13:13.00,0:13:13.04,sign_19007_212_Done,Sign,0,0,0,,{\frz-4.49\alpha&H00&\an7\blur1.5\bord0\shad0\fscx99.69\fscy99.69\pos(1479.75,374.925)\p1\c&HD3D3D5&}m -58.5 48 l 37.5 61.5 49.5 -3 -36 -13.5
+Dialogue: 1,0:13:13.00,0:13:13.04,sign_19007_212_Done,Sign,0,0,0,,{\fscx99.69\fscy99.69\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-4.17\fax-0.26\pos(1479.75,374.925)}Done {EN: Done}
+Dialogue: 0,0:13:13.00,0:13:13.08,sign_19007_213_A,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100.89\fscy100.89\pos(708.39,433.62)\p1\frz0.63\c&HDEDCDD&}m -49.5 4.5 l 18 15 0 64.5 -9 93 -67.5 84
+Dialogue: 1,0:13:13.00,0:13:13.08,sign_19007_213_A,Sign,0,0,0,,{\fscx100.89\fscy100.89\alpha&H00&\fnStem-Regular\bord0\fs90\blur1.05\c&H545051&\frz-4.57\fax-0.29\pos(706.65,435.345)}A {EN: A}
+Dialogue: 0,0:13:13.04,0:13:13.08,sign_19007_211_Memo,Sign,0,0,0,,{\frz-5.33\alpha&H00&\an7\blur1.5\bord0\shad0\fscx98.61\fscy98.61\pos(768.39,322.695)\p1\c&HDFDFDF&}m -63 -10.5 l -82.5 46.5 16.5 54 30 -4.5
+Dialogue: 1,0:13:13.04,0:13:13.08,sign_19007_211_Memo,Sign,0,0,0,,{\fscx98.61\fscy98.61\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-4.01\fax-0.26\pos(768.42,317.625)}Memo {EN: Memo}
+Dialogue: 0,0:13:13.04,0:13:13.08,sign_19007_212_Done,Sign,0,0,0,,{\frz-4.5\alpha&H00&\an7\blur1.5\bord0\shad0\fscx99.67\fscy99.67\pos(1479.735,374.955)\p1\c&HD3D3D5&}m -58.5 48 l 37.5 61.5 49.5 -3 -36 -13.5
+Dialogue: 1,0:13:13.04,0:13:13.08,sign_19007_212_Done,Sign,0,0,0,,{\fscx99.67\fscy99.67\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-4.18\fax-0.26\pos(1479.735,374.955)}Done {EN: Done}
+Dialogue: 0,0:13:13.08,0:13:13.13,sign_19007_211_Memo,Sign,0,0,0,,{\frz-5.36\alpha&H00&\an7\blur1.5\bord0\shad0\fscx98.98\fscy98.98\pos(768.615,322.62)\p1\c&HDFDFDF&}m -63 -10.5 l -82.5 46.5 16.5 54 30 -4.5
+Dialogue: 1,0:13:13.08,0:13:13.13,sign_19007_211_Memo,Sign,0,0,0,,{\fscx98.98\fscy98.98\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-4.04\fax-0.26\pos(768.645,317.52)}Memo {EN: Memo}
+Dialogue: 0,0:13:13.08,0:13:13.13,sign_19007_212_Done,Sign,0,0,0,,{\frz-4.5\alpha&H00&\an7\blur1.5\bord0\shad0\fscx99.66\fscy99.66\pos(1479.72,374.97)\p1\c&HD3D3D5&}m -58.5 48 l 37.5 61.5 49.5 -3 -36 -13.5
+Dialogue: 1,0:13:13.08,0:13:13.13,sign_19007_212_Done,Sign,0,0,0,,{\fscx99.66\fscy99.66\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-4.18\fax-0.26\pos(1479.72,374.97)}Done {EN: Done}
+Dialogue: 0,0:13:13.13,0:13:13.25,sign_19007_211_Memo,Sign,0,0,0,,{\frz-5.17\alpha&H00&\an7\blur1.5\bord0\shad0\fscx99.11\fscy99.11\pos(761.25,310.59)\p1\c&HDFDFDF&}m -63 -10.5 l -82.5 46.5 16.5 54 30 -4.5
+Dialogue: 1,0:13:13.13,0:13:13.25,sign_19007_211_Memo,Sign,0,0,0,,{\fscx99.11\fscy99.11\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-3.85\fax-0.26\pos(761.265,305.49)}Memo {EN: Memo}
+Dialogue: 0,0:13:13.13,0:13:13.25,sign_19007_212_Done,Sign,0,0,0,,{\frz-4.22\alpha&H00&\an7\blur1.5\bord0\shad0\fscx99.81\fscy99.81\pos(1472.055,358.89)\p1\c&HD3D3D5&}m -58.5 48 l 37.5 61.5 49.5 -3 -36 -13.5
+Dialogue: 1,0:13:13.13,0:13:13.25,sign_19007_212_Done,Sign,0,0,0,,{\fscx99.81\fscy99.81\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-3.9\fax-0.26\pos(1472.055,358.89)}Done {EN: Done}
+Dialogue: 0,0:13:13.25,0:13:15.42,sign_19007_211_Memo,Sign,0,0,0,,{\frz-4.71\alpha&H00&\an7\blur1.5\bord0\shad0\fscx97.58\fscy97.58\pos(753.45,298.71)\p1\c&HDFDFDF&}m -63 -10.5 l -82.5 46.5 16.5 54 30 -4.5
+Dialogue: 1,0:13:13.25,0:13:15.42,sign_19007_211_Memo,Sign,0,0,0,,{\fscx97.58\fscy97.58\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-3.39\fax-0.26\pos(753.42,293.7)}Memo {EN: Memo}
+Dialogue: 0,0:13:13.25,0:13:15.42,sign_19007_212_Done,Sign,0,0,0,,{\frz-3.95\alpha&H00&\an7\blur1.5\bord0\shad0\fscx99.96\fscy99.96\pos(1464.33,342.885)\p1\c&HD3D3D5&}m -58.5 48 l 37.5 61.5 49.5 -3 -36 -13.5
+Dialogue: 1,0:13:13.25,0:13:15.42,sign_19007_212_Done,Sign,0,0,0,,{\fscx99.96\fscy99.96\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-3.63\fax-0.26\pos(1464.33,342.885)}Done {EN: Done}
+Dialogue: 0,0:13:15.42,0:13:15.46,sign_19007_211_Memo,Sign,0,0,0,,{\frz-5.07\alpha&H00&\an7\blur1.5\bord0\shad0\fscx98.01\fscy98.01\pos(760.365,311.385)\p1\c&HDFDFDF&}m -63 -10.5 l -82.5 46.5 16.5 54 30 -4.5
+Dialogue: 1,0:13:15.42,0:13:15.46,sign_19007_211_Memo,Sign,0,0,0,,{\fscx98.01\fscy98.01\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-3.75\fax-0.26\pos(760.365,306.345)}Memo {EN: Memo}
+Dialogue: 0,0:13:15.42,0:13:15.46,sign_19007_212_Done,Sign,0,0,0,,{\frz-4.42\alpha&H00&\an7\blur1.5\bord0\shad0\fscx99.28\fscy99.28\pos(1467.03,363.195)\p1\c&HD3D3D5&}m -58.5 48 l 37.5 61.5 49.5 -3 -36 -13.5
+Dialogue: 1,0:13:15.42,0:13:15.46,sign_19007_212_Done,Sign,0,0,0,,{\fscx99.28\fscy99.28\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-4.1\fax-0.26\pos(1467.03,363.195)}Done {EN: Done}
+Dialogue: 0,0:13:15.46,0:13:15.50,sign_19007_211_Memo,Sign,0,0,0,,{\frz-5.13\alpha&H00&\an7\blur1.5\bord0\shad0\fscx98.27\fscy98.27\pos(760.5,311.355)\p1\c&HDFDFDF&}m -63 -10.5 l -82.5 46.5 16.5 54 30 -4.5
+Dialogue: 1,0:13:15.46,0:13:15.50,sign_19007_211_Memo,Sign,0,0,0,,{\fscx98.27\fscy98.27\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-3.81\fax-0.26\pos(760.5,306.3)}Memo {EN: Memo}
+Dialogue: 0,0:13:15.46,0:13:15.50,sign_19007_212_Done,Sign,0,0,0,,{\frz-4.42\alpha&H00&\an7\blur1.5\bord0\shad0\fscx99.27\fscy99.27\pos(1467.015,363.195)\p1\c&HD3D3D5&}m -58.5 48 l 37.5 61.5 49.5 -3 -36 -13.5
+Dialogue: 1,0:13:15.46,0:13:15.50,sign_19007_212_Done,Sign,0,0,0,,{\fscx99.27\fscy99.27\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-4.1\fax-0.26\pos(1467.015,363.195)}Done {EN: Done}
+Dialogue: 0,0:13:15.50,0:13:15.54,sign_19007_211_Memo,Sign,0,0,0,,{\frz-5\alpha&H00&\an7\blur1.5\bord0\shad0\fscx97.75\fscy97.75\pos(767.73,322.86)\p1\c&HDFDFDF&}m -63 -10.5 l -82.5 46.5 16.5 54 30 -4.5
+Dialogue: 1,0:13:15.50,0:13:15.54,sign_19007_211_Memo,Sign,0,0,0,,{\fscx97.75\fscy97.75\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-3.68\fax-0.26\pos(767.73,317.835)}Memo {EN: Memo}
+Dialogue: 0,0:13:15.50,0:13:15.54,sign_19007_212_Done,Sign,0,0,0,,{\frz-4.43\alpha&H00&\an7\blur1.5\bord0\shad0\fscx99.9\fscy99.9\pos(1479.87,374.82)\p1\c&HD3D3D5&}m -58.5 48 l 37.5 61.5 49.5 -3 -36 -13.5
+Dialogue: 1,0:13:15.50,0:13:15.54,sign_19007_212_Done,Sign,0,0,0,,{\fscx99.9\fscy99.9\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-4.11\fax-0.26\pos(1479.87,374.82)}Done {EN: Done}
+Dialogue: 0,0:13:15.54,0:13:15.59,sign_19007_211_Memo,Sign,0,0,0,,{\frz-5.06\alpha&H00&\an7\blur1.5\bord0\shad0\fscx98.02\fscy98.02\pos(767.91,322.83)\p1\c&HDFDFDF&}m -63 -10.5 l -82.5 46.5 16.5 54 30 -4.5
+Dialogue: 1,0:13:15.54,0:13:15.59,sign_19007_211_Memo,Sign,0,0,0,,{\fscx98.02\fscy98.02\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-3.74\fax-0.26\pos(767.91,317.775)}Memo {EN: Memo}
+Dialogue: 0,0:13:15.54,0:13:15.59,sign_19007_212_Done,Sign,0,0,0,,{\frz-4.43\alpha&H00&\an7\blur1.5\bord0\shad0\fscx99.88\fscy99.88\pos(1479.855,374.835)\p1\c&HD3D3D5&}m -58.5 48 l 37.5 61.5 49.5 -3 -36 -13.5
+Dialogue: 1,0:13:15.54,0:13:15.59,sign_19007_212_Done,Sign,0,0,0,,{\fscx99.88\fscy99.88\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-4.11\fax-0.26\pos(1479.855,374.835)}Done {EN: Done}
+Dialogue: 0,0:13:15.59,0:13:15.63,sign_19007_211_Memo,Sign,0,0,0,,{\frz-5.07\alpha&H00&\an7\blur1.5\bord0\shad0\fscx97.98\fscy97.98\pos(767.925,322.83)\p1\c&HDFDFDF&}m -63 -10.5 l -82.5 46.5 16.5 54 30 -4.5
+Dialogue: 1,0:13:15.59,0:13:15.63,sign_19007_211_Memo,Sign,0,0,0,,{\fscx97.98\fscy97.98\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-3.75\fax-0.26\pos(767.94,317.79)}Memo {EN: Memo}
+Dialogue: 0,0:13:15.59,0:13:15.63,sign_19007_212_Done,Sign,0,0,0,,{\frz-4.44\alpha&H00&\an7\blur1.5\bord0\shad0\fscx99.87\fscy99.87\pos(1479.84,374.85)\p1\c&HD3D3D5&}m -58.5 48 l 37.5 61.5 49.5 -3 -36 -13.5
+Dialogue: 1,0:13:15.59,0:13:15.63,sign_19007_212_Done,Sign,0,0,0,,{\fscx99.87\fscy99.87\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-4.12\fax-0.26\pos(1479.84,374.85)}Done {EN: Done}
+Dialogue: 0,0:13:15.59,0:13:15.63,sign_19007_213_A,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(691.2,433.995)\p1\frz1.95\c&HDEDCDD&}m -39 90 l -3 84 16.5 66 36 13.5 -31.5 10.5 -52.5 70.5
+Dialogue: 1,0:13:15.59,0:13:15.63,sign_19007_213_A,Sign,0,0,0,,{\fscx100\fscy100\alpha&H00&\fnStem-Regular\bord0\fs90\blur1.05\c&H545051&\frz-4.43\fax-0.29\pos(691.2,433.995)}Y
+Dialogue: 0,0:13:15.63,0:13:15.75,sign_19007_211_Memo,Sign,0,0,0,,{\frz-4.92\alpha&H00&\an7\blur1.5\bord0\shad0\fscx97.75\fscy97.75\pos(760.59,310.8)\p1\c&HDFDFDF&}m -63 -10.5 l -82.5 46.5 16.5 54 30 -4.5
+Dialogue: 1,0:13:15.63,0:13:15.75,sign_19007_211_Memo,Sign,0,0,0,,{\fscx97.75\fscy97.75\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-3.6\fax-0.26\pos(760.59,305.775)}Memo {EN: Memo}
+Dialogue: 0,0:13:15.63,0:13:15.75,sign_19007_212_Done,Sign,0,0,0,,{\frz-4.18\alpha&H00&\an7\blur1.5\bord0\shad0\fscx99.93\fscy99.93\pos(1472.13,358.815)\p1\c&HD3D3D5&}m -58.5 48 l 37.5 61.5 49.5 -3 -36 -13.5
+Dialogue: 1,0:13:15.63,0:13:15.75,sign_19007_212_Done,Sign,0,0,0,,{\fscx99.93\fscy99.93\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-3.86\fax-0.26\pos(1472.13,358.815)}Done {EN: Done}
+Dialogue: 0,0:13:15.63,0:13:15.75,sign_19007_213_A,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx99.47\fscy99.47\pos(685.125,420.465)\p1\frz2.11\c&HDEDCDD&}m -39 90 l -3 84 16.5 66 36 13.5 -31.5 10.5 -52.5 70.5
+Dialogue: 1,0:13:15.63,0:13:15.75,sign_19007_213_A,Sign,0,0,0,,{\fscx99.47\fscy99.47\alpha&H00&\fnStem-Regular\bord0\fs90\blur1.05\c&H545051&\frz-4.26\fax-0.29\pos(685.125,420.465)}Y
+Dialogue: 0,0:13:15.75,0:13:18.13,sign_19007_211_Memo,Sign,0,0,0,,{\frz-4.61\alpha&H00&\an7\blur1.5\bord0\shad0\fscx96.73\fscy96.73\pos(753.045,298.86)\p1\c&HDFDFDF&}m -63 -10.5 l -82.5 46.5 16.5 54 30 -4.5
+Dialogue: 1,0:13:15.75,0:13:18.13,sign_19007_211_Memo,Sign,0,0,0,,{\fscx96.73\fscy96.73\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-3.29\fax-0.26\pos(753.015,293.88)}Memo {EN: Memo}
+Dialogue: 0,0:13:15.75,0:13:18.17,sign_19007_212_Done,Sign,0,0,0,,{\frz-3.92\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100.01\fscy100.01\pos(1464.36,342.855)\p1\c&HD3D3D5&}m -58.5 48 l 37.5 61.5 49.5 -3 -36 -13.5
+Dialogue: 1,0:13:15.75,0:13:18.17,sign_19007_212_Done,Sign,0,0,0,,{\fscx100.01\fscy100.01\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-3.6\fax-0.26\pos(1464.36,342.855)}Done {EN: Done}
+Dialogue: 0,0:13:15.75,0:13:18.17,sign_19007_213_A,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx98.96\fscy98.96\pos(679.11,407.01)\p1\frz2.19\c&HDEDCDD&}m -39 90 l -3 84 16.5 66 36 13.5 -31.5 10.5 -52.5 70.5
+Dialogue: 1,0:13:15.75,0:13:18.17,sign_19007_213_A,Sign,0,0,0,,{\fscx98.96\fscy98.96\alpha&H00&\fnStem-Regular\bord0\fs90\blur1.05\c&H545051&\frz-4.19\fax-0.29\pos(679.11,407.01)}Y
+Dialogue: 0,0:13:18.13,0:13:18.17,sign_19007_211_Memo,Sign,0,0,0,,{\frz-4.6\alpha&H00&\an7\blur1.5\bord0\shad0\fscx96.65\fscy96.65\pos(752.985,298.89)\p1\c&HDFDFDF&}m -63 -10.5 l -82.5 46.5 16.5 54 30 -4.5
+Dialogue: 1,0:13:18.13,0:13:18.17,sign_19007_211_Memo,Sign,0,0,0,,{\fscx96.65\fscy96.65\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-3.28\fax-0.26\pos(752.955,293.925)}Memo {EN: Memo}
+Dialogue: 0,0:13:18.17,0:13:18.21,sign_19007_211_Memo,Sign,0,0,0,,{\frz-5.02\alpha&H00&\an7\blur1.5\bord0\shad0\fscx97.18\fscy97.18\pos(759.99,311.52)\p1\c&HDFDFDF&}m -63 -10.5 l -82.5 46.5 16.5 54 30 -4.5
+Dialogue: 1,0:13:18.17,0:13:18.26,sign_19007_211_Memo,Sign,0,0,0,,{\fscx97.18\fscy97.18\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-3.7\fax-0.26\pos(759.99,306.525)}Memo {EN: Memo}
+Dialogue: 0,0:13:18.17,0:13:18.26,sign_19007_212_Done,Sign,0,0,0,,{\frz-4.38\alpha&H00&\an7\blur1.5\bord0\shad0\fscx99.38\fscy99.38\pos(1467.09,363.135)\p1\c&HD3D3D5&}m -58.5 48 l 37.5 61.5 49.5 -3 -36 -13.5
+Dialogue: 1,0:13:18.17,0:13:18.26,sign_19007_212_Done,Sign,0,0,0,,{\fscx99.38\fscy99.38\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-4.06\fax-0.26\pos(1467.09,363.135)}Done {EN: Done}
+Dialogue: 0,0:13:18.17,0:13:18.26,sign_19007_213_A,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100.44\fscy100.44\pos(685.515,423.315)\p1\frz1.32\c&HDEDCDD&}m -39 90 l -3 84 16.5 66 36 13.5 -31.5 10.5 -52.5 70.5
+Dialogue: 1,0:13:18.17,0:13:18.26,sign_19007_213_A,Sign,0,0,0,,{\fscx100.44\fscy100.44\alpha&H00&\fnStem-Regular\bord0\fs90\blur1.05\c&H545051&\frz-5.06\fax-0.29\pos(685.515,423.315)}Y
+Dialogue: 0,0:13:18.21,0:13:18.26,sign_19007_211_Memo,Sign,0,0,0,,{\frz-5.02\alpha&H00&\an7\blur1.5\bord0\shad0\fscx97.18\fscy97.18\pos(759.975,311.52)\p1\c&HDFDFDF&}m -63 -10.5 l -82.5 46.5 16.5 54 30 -4.5
+Dialogue: 0,0:13:18.26,0:13:18.30,sign_19007_211_Memo,Sign,0,0,0,,{\frz-4.94\alpha&H00&\an7\blur1.5\bord0\shad0\fscx96.85\fscy96.85\pos(767.205,322.995)\p1\c&HDFDFDF&}m -63 -10.5 l -82.5 46.5 16.5 54 30 -4.5
+Dialogue: 1,0:13:18.26,0:13:18.30,sign_19007_211_Memo,Sign,0,0,0,,{\fscx96.85\fscy96.85\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-3.62\fax-0.26\pos(767.205,318.015)}Memo {EN: Memo}
+Dialogue: 0,0:13:18.26,0:13:18.38,sign_19007_212_Done,Sign,0,0,0,,{\frz-4.38\alpha&H00&\an7\blur1.5\bord0\shad0\fscx99.95\fscy99.95\pos(1479.825,374.7)\p1\c&HD3D3D5&}m -58.5 48 l 37.5 61.5 49.5 -3 -36 -13.5
+Dialogue: 1,0:13:18.26,0:13:18.38,sign_19007_212_Done,Sign,0,0,0,,{\fscx99.95\fscy99.95\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-4.06\fax-0.26\pos(1479.825,374.7)}Done {EN: Done}
+Dialogue: 0,0:13:18.26,0:13:18.38,sign_19007_213_A,Sign,0,0,0,,{\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100.25\fscy100.25\pos(691.92,434.01)\p1\frz1.29\c&HDEDCDD&}m -39 90 l -3 84 16.5 66 36 13.5 -31.5 10.5 -52.5 70.5
+Dialogue: 1,0:13:18.26,0:13:18.38,sign_19007_213_A,Sign,0,0,0,,{\fscx100.25\fscy100.25\alpha&H00&\fnStem-Regular\bord0\fs90\blur1.05\c&H545051&\frz-5.08\fax-0.29\pos(691.92,434.01)}Y
+Dialogue: 0,0:13:18.30,0:13:18.38,sign_19007_211_Memo,Sign,0,0,0,,{\frz-4.89\alpha&H00&\an7\blur1.5\bord0\shad0\fscx96.51\fscy96.51\pos(767.04,323.04)\p1\c&HDFDFDF&}m -63 -10.5 l -82.5 46.5 16.5 54 30 -4.5
+Dialogue: 1,0:13:18.30,0:13:18.38,sign_19007_211_Memo,Sign,0,0,0,,{\fscx96.51\fscy96.51\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-3.57\fax-0.26\pos(767.025,318.075)}Memo {EN: Memo}
+Dialogue: 0,0:13:18.38,0:13:18.51,sign_19007_211_Memo,Sign,0,0,0,,{\frz-4.73\alpha&H00&\an7\blur1.5\bord0\shad0\fscx96\fscy96\pos(759.705,311.025)\p1\c&HDFDFDF&}m -63 -10.5 l -82.5 46.5 16.5 54 30 -4.5
+Dialogue: 1,0:13:18.38,0:13:18.51,sign_19007_211_Memo,Sign,0,0,0,,{\fscx96\fscy96\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-3.41\fax-0.26\pos(759.69,306.09)}Memo {EN: Memo}
+Dialogue: 0,0:13:18.38,0:13:18.51,sign_19007_212_Done,Sign,0,0,0,,{\frz-4.14\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100.01\fscy100.01\pos(1472.205,358.725)\p1\c&HD3D3D5&}m -58.5 48 l 37.5 61.5 49.5 -3 -36 -13.5
+Dialogue: 1,0:13:18.38,0:13:18.51,sign_19007_212_Done,Sign,0,0,0,,{\fscx100.01\fscy100.01\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-3.82\fax-0.26\pos(1472.205,358.725)}Done {EN: Done}
+Dialogue: 0,0:13:18.51,0:13:19.01,sign_19007_211_Memo,Sign,0,0,0,,{\frz-4.42\alpha&H00&\an7\blur1.5\bord0\shad0\fscx95.54\fscy95.54\pos(752.43,298.98)\p1\c&HDFDFDF&}m -63 -10.5 l -82.5 46.5 16.5 54 30 -4.5
+Dialogue: 1,0:13:18.51,0:13:19.01,sign_19007_211_Memo,Sign,0,0,0,,{\fscx95.54\fscy95.54\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-3.1\fax-0.26\pos(752.385,294.075)}Memo {EN: Memo}
+Dialogue: 0,0:13:18.51,0:13:19.01,sign_19007_212_Done,Sign,0,0,0,,{\frz-3.88\alpha&H00&\an7\blur1.5\bord0\shad0\fscx100.19\fscy100.19\pos(1464.45,342.765)\p1\c&HD3D3D5&}m -58.5 48 l 37.5 61.5 49.5 -3 -36 -13.5
+Dialogue: 1,0:13:18.51,0:13:19.01,sign_19007_212_Done,Sign,0,0,0,,{\fscx100.19\fscy100.19\alpha&H00&\bord0\blur1.05\fnStem-Regular\c&H6AB2DB&\frz-3.56\fax-0.26\pos(1464.45,342.765)}Done {EN: Done}
+Dialogue: 0,0:13:45.78,0:13:47.79,sign_19895_216_School_Route,Sign,0,0,0,,{\an8\fnFOT-HummingStd-Accel-B\fs31.5\blur1.125\shad1.5\bord0\frz-12.65\fax0.24\c&H4E6060&\pos(591.855,637.572)\4c&H3F658C&}SCHOOL ROUTE
+Dialogue: 0,0:14:26.07,0:14:26.20,sign_20862_225_Shogo_Itaya,Sign,0,0,0,,{\an7\blur1.5\bord0\shad0\fscx100\fscy100\p1\c&HAA724A&\frz21.97\pos(677.534,825.134)}m -63 88.5 l 136.5 33 79.5 -33 -79.5 15
+Dialogue: 0,0:14:26.07,0:14:26.20,sign_20862_225_Shogo_Itaya,Sign,0,0,0,,{\an9\blur1.5\bord0\shad0\fscx100\fscy100\p1\c&HFEFFFF&\frz18.82\pos(1051.785,1129.644)}m -18 -30 l 6 28.5 499.5 -132 465 -196.5
+Dialogue: 1,0:14:26.07,0:14:26.20,sign_20862_226_Ueki_and_I_are_g,Sign,0,0,0,,{\blur0.75\fs60\q2\bord0\fnStem-Bold\c&HFEFDFA&\frz34.1\fax0.03\pos(684.733,825.134)}Shogo Itaya
+Dialogue: 1,0:14:26.07,0:14:26.20,sign_20862_226_Ueki_and_I_are_g,Sign,0,0,0,,{\blur0.75\bord0\fs42\an4\fnStem-Regular\c&H77767A&\frz33.48\pos(526.785,1273.644)}Ueki and I are gonna hang. You in?
+Dialogue: 0,0:14:26.20,0:14:26.32,sign_20862_225_Shogo_Itaya,Sign,0,0,0,,{\an7\blur1.5\bord0\shad0\fscx100\fscy100\p1\frz2.692\c&HAF764D&\pos(790.333,503.534)}m -63 88.5 l 136.5 33 79.5 -33 -79.5 15
+Dialogue: 0,0:14:26.20,0:14:26.32,sign_20862_225_Shogo_Itaya,Sign,0,0,0,,{\an7\blur1.5\bord0\shad0\fscx100\fscy100\p1\c&HFEFFFF&\frz5.338\pos(590.985,918.444)}m -18 -30 l 6 28.5 499.5 -132 465 -196.5
+Dialogue: 1,0:14:26.20,0:14:26.32,sign_20862_226_Ueki_and_I_are_g,Sign,0,0,0,,{\blur0.75\fs60\q2\bord0\fnStem-Bold\c&HFEFDFA&\frz24.3\fax0.05\pos(785.619,509.963)}Shogo Itaya
+Dialogue: 1,0:14:26.20,0:14:26.32,sign_20862_226_Ueki_and_I_are_g,Sign,0,0,0,,{\blur0.75\bord0\fs40.5\an4\fnStem-Regular\c&H77767A&\frz25.64\fax0.02\pos(596.186,929.645)}Ueki and I are gonna hang. You in?
+Dialogue: 0,0:14:26.32,0:14:28.45,sign_20862_225_Shogo_Itaya,Sign,0,0,0,,{\an7\blur1.5\bord0\shad0\fscx100\fscy100\p1\frz2.692\c&HB57E55&\pos(970.333,316.334)}m -63 88.5 l 136.5 33 79.5 -33 -79.5 15
+Dialogue: 0,0:14:26.32,0:14:28.45,sign_20862_225_Shogo_Itaya,Sign,0,0,0,,{\an7\blur1.5\bord0\shad0\fscx100\fscy100\p1\frz0.5092\c&HFEFFFF&\pos(727.785,745.644)}m -18 -30 l 6 28.5 499.5 -132 465 -196.5
+Dialogue: 1,0:14:26.32,0:14:28.45,sign_20862_226_Ueki_and_I_are_g,Sign,0,0,0,,{\blur0.75\fs60\q2\bord0\fnStem-Bold\c&HFEFDFA&\frz17.4\fax0.03\pos(970.333,316.334)}Shogo Itaya
+Dialogue: 1,0:14:26.32,0:14:28.45,sign_20862_226_Ueki_and_I_are_g,Sign,0,0,0,,{\blur0.75\bord0\fs41\an4\fnStem-Regular\c&H77767A&\frz18.91\pos(729.785,745.644)}Ueki and I are gonna hang. You in?
+Dialogue: 0,0:14:33.21,0:14:39.21,sign_21032_227_Shogo_Itaya,Sign,0,0,0,,{\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(974.334,166.333)\p1\frz2.692\c&HB57E55&}m -63 88.5 l 136.5 33 79.5 -33 -79.5 15
+Dialogue: 1,0:14:33.21,0:14:39.21,sign_21032_227_Shogo_Itaya,Sign,0,0,0,,{\blur0.75\fs60\q2\bord0\fnStem-Bold\c&HFEFDFA&\frz17.4\fax0.03\pos(974.334,166.333)}Shogo Itaya
+Dialogue: 0,0:14:33.21,0:14:39.21,sign_21032_228_Ueki_and_I_are_g,Sign,0,0,0,,{\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(731.786,595.644)\p1\frz0.5092\c&HFEFFFF&}m -18 -30 l 6 28.5 499.5 -132 465 -196.5
+Dialogue: 1,0:14:33.21,0:14:39.21,sign_21032_228_Ueki_and_I_are_g,Sign,0,0,0,,{\blur0.75\bord0\fs40\an4\fnStem-Regular\c&H77767A&\frz18.91\pos(731.786,595.644)}Ueki and I are gonna hang. You in?
+Dialogue: 0,0:14:33.21,0:14:39.21,sign_21032_229_What_time_,Sign,0,0,0,,{\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(1554,490.287)\p1\frz3.464\c&HE8E299&}m -117 19.5 l -93 61.5 18 30 6 -42
+Dialogue: 1,0:14:33.21,0:14:39.21,sign_21032_229_What_time_,Sign,0,0,0,,{\blur0.75\fs40.5\bord0\fnStem-Regular\an6\pos(1554,490.287)\c&H53492E&\frz20.29}When?
+Dialogue: 0,0:14:34.75,0:14:39.21,sign_21069_230_Around_noon_,Sign,0,0,0,,{\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(915,867)\p1\frz0.02676\c&HFEFFFF&}m -85.5 13.5 l 78 -46.5 99 21 -66 87 -93 49.5
+Dialogue: 1,0:14:34.75,0:14:39.21,sign_21069_230_Around_noon_,Sign,0,0,0,,{\blur0.75\fs40.5\bord0\fnStem-Regular\c&H77767A&\fax0.01\pos(917.667,877.667)}Round noon
+Dialogue: 0,0:14:37.75,0:14:39.21,sign_21141_231_Mafuyu_s_not_rea,Sign,0,0,0,,{\an7\blur1.5\bord0\shad0\fscx100\fscy100\pos(921.6,1113)\p1\frz0.08914\c&HFEFFFF&}m -48 -67.5 l 376.5 -216 427.5 -88.5 3 43.5
+Dialogue: 1,0:14:37.75,0:14:39.21,sign_21141_231_Mafuyu_s_not_rea,Sign,0,0,0,,{\blur0.75\bord0\fs67.5\fnStem-Light\an4\pos(921.6,1113)\c&H77767A&\frz21.01\fax-0.02}Mafuyu's not reading his texts
+Dialogue: 0,0:14:54.48,0:14:58.48,sign_21542_232_Nakamise_Shoppin,Sign,0,0,0,,{\bord0\fs22.5\an7\blur0.75\fnIwata New Gothic Pro E-CP\c&HE2DFD1&\4c&HBAA8D9&\pos(176.144,44.809)}Nakamise Shopping District\NEntrance
+Dialogue: 0,0:15:01.40,0:15:05.32,sign_21708_234_Machida_Nakamise,Sign,0,0,0,,{\an5\blur0.75\3c&H998280&\c&H998280&\fs45\bord1.8\shad0\fnIwata New Gothic Pro E-CP\pos(765,391.5)\frz0.71}Machida Nakamise Shopping District
+Dialogue: 1,0:15:01.40,0:15:05.32,sign_21708_234_Machida_Nakamise,Sign,0,0,0,,{\an5\blur0.75\fs45\bord0\shad0\fnIwata New Gothic Pro E-CP\pos(765,391.5)\frz0.71\c&HD9D6CF&\4a&HFF&}Machida Nakamise Shopping District
+Dialogue: 0,0:15:08.32,0:15:10.45,sign_21874_235_Haramachida_Waka,Sign,0,0,0,,{\fnSeans Other Hand\bord0\fs30\blur0.75\xshad1.5\yshad-1.5\c&H5C432B&\4c&H6E5742&\4a&H14&\pos(860.3,596.8)}Haramachida Wakaba Park
+Dialogue: 0,0:17:26.04,0:17:26.34,score,Sign,0,0,0,,{\bord0\fs37.5\blur1.05\fscx80\c&H5E4742&\fnFOT-Cezanne Pro DB\b1\pos(367.334,339.666)}Uenoyama
+Dialogue: 0,0:17:26.04,0:17:26.34,score,Sign,0,0,0,,{\bord0\fs37.5\blur1.05\fscx80\c&H465163&\fnFOT-Cezanne Pro DB\b1\pos(367.334,445.167)}Ueki
+Dialogue: 0,0:17:26.04,0:17:26.34,score,Sign,0,0,0,,{\bord0\fs37.5\blur1.05\fscx80\c&H584649&\fnFOT-Cezanne Pro DB\b1\pos(367.334,545.849)}Itaya
+Dialogue: 0,0:18:27.11,0:18:30.11,sign_26640_262_Sports_Tournamen,Sign,0,0,0,,{\bord0\blur2\fnDJB Chalk It Up\frz-7.81\fax0.13\pos(428.667,209.334)\c&HCFD4CD&}Sports Tournament
+Dialogue: 0,0:18:27.11,0:18:30.11,sign_26640_263_Soccer___Soccer_,Sign,0,0,0,,{\bord0\an9\blur2\fnDJB Chalk It Up\frz-7.81\fax0.13\pos(375.6,662.4)}Soccer
+Dialogue: 0,0:18:27.11,0:18:30.11,sign_26640_263_Soccer___Soccer_,Sign,0,0,0,,{\bord0\an9\blur2\fnDJB Chalk It Up\frz-7.81\fax0.13\pos(367.44,721.845)}(Soccer Field)
+Dialogue: 0,0:18:27.11,0:18:30.11,sign_26640_263_Soccer___Soccer_,Sign,0,0,0,,{\bord0\an9\blur2\fnDJB Chalk It Up\frz-7.81\fax0.13\pos(385.68,877.29)}Basketball
+Dialogue: 0,0:18:27.11,0:18:30.11,sign_26640_263_Soccer___Soccer_,Sign,0,0,0,,{\bord0\an9\blur2\fnDJB Chalk It Up\frz-7.81\fax0.13\pos(377.52,936.735)}(Gymnasium)
+Dialogue: 0,0:18:27.11,0:18:30.11,sign_26640_264_Let_s_do_this_,Sign,0,0,0,,{\bord0\blur2\fs52.5\fnDJB Chalk It Up\frz2.95\fax-0.05\pos(1338,504.999)}Let's do this!
+Dialogue: 0,0:21:11.85,0:21:17.36,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 85] \an5\pos(960,1013.25)\clip(204,986,1715,990)\1c&H90DBF1&\be3\fad(200,200)}The feeling of loneliness is insane
+Dialogue: 0,0:21:11.85,0:21:17.36,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 86] \an5\pos(960,1013.25)\clip(204,990,1715,995)\1c&H9ADEF2&\be3\fad(200,200)}The feeling of loneliness is insane
+Dialogue: 0,0:21:11.85,0:21:17.36,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 87] \an5\pos(960,1013.25)\clip(204,995,1715,999)\1c&HA4E2F4&\be3\fad(200,200)}The feeling of loneliness is insane
+Dialogue: 0,0:21:11.85,0:21:17.36,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 88] \an5\pos(960,1013.25)\clip(204,999,1715,1004)\1c&HAEE5F5&\be3\fad(200,200)}The feeling of loneliness is insane
+Dialogue: 0,0:21:11.85,0:21:17.36,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 89] \an5\pos(960,1013.25)\clip(204,1004,1715,1008)\1c&HB8E8F6&\be3\fad(200,200)}The feeling of loneliness is insane
+Dialogue: 0,0:21:11.85,0:21:17.36,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 90] \an5\pos(960,1013.25)\clip(204,1008,1715,1013)\1c&HC2EBF7&\be3\fad(200,200)}The feeling of loneliness is insane
+Dialogue: 0,0:21:11.85,0:21:17.36,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 91] \an5\pos(960,1013.25)\clip(204,1013,1715,1017)\1c&HCDEFF9&\be3\fad(200,200)}The feeling of loneliness is insane
+Dialogue: 0,0:21:11.85,0:21:17.36,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 92] \an5\pos(960,1013.25)\clip(204,1017,1715,1022)\1c&HD7F2FA&\be3\fad(200,200)}The feeling of loneliness is insane
+Dialogue: 0,0:21:11.85,0:21:17.36,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 93] \an5\pos(960,1013.25)\clip(204,1022,1715,1026)\1c&HE1F5FB&\be3\fad(200,200)}The feeling of loneliness is insane
+Dialogue: 0,0:21:11.85,0:21:17.36,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 94] \an5\pos(960,1013.25)\clip(204,1026,1715,1031)\1c&HEBF8FC&\be3\fad(200,200)}The feeling of loneliness is insane
+Dialogue: 0,0:21:11.85,0:21:17.36,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 95] \an5\pos(960,1013.25)\clip(204,1031,1715,1035)\1c&HF5FCFE&\be3\fad(200,200)}The feeling of loneliness is insane
+Dialogue: 0,0:21:11.85,0:21:17.36,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 96] \an5\pos(960,1013.25)\clip(204,1035,1715,1040)\1c&HFFFFFF&\be3\fad(200,200)}The feeling of loneliness is insane
+Dialogue: 0,0:21:17.36,0:21:24.12,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 85] \an5\pos(960,1013.25)\clip(204,986,1715,990)\1c&H90DBF1&\be3\fad(200,200)}It hurts people's feelings and it's difficult to realize it
+Dialogue: 0,0:21:17.36,0:21:24.12,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 86] \an5\pos(960,1013.25)\clip(204,990,1715,995)\1c&H9ADEF2&\be3\fad(200,200)}It hurts people's feelings and it's difficult to realize it
+Dialogue: 0,0:21:17.36,0:21:24.12,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 87] \an5\pos(960,1013.25)\clip(204,995,1715,999)\1c&HA4E2F4&\be3\fad(200,200)}It hurts people's feelings and it's difficult to realize it
+Dialogue: 0,0:21:17.36,0:21:24.12,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 88] \an5\pos(960,1013.25)\clip(204,999,1715,1004)\1c&HAEE5F5&\be3\fad(200,200)}It hurts people's feelings and it's difficult to realize it
+Dialogue: 0,0:21:17.36,0:21:24.12,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 89] \an5\pos(960,1013.25)\clip(204,1004,1715,1008)\1c&HB8E8F6&\be3\fad(200,200)}It hurts people's feelings and it's difficult to realize it
+Dialogue: 0,0:21:17.36,0:21:24.12,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 90] \an5\pos(960,1013.25)\clip(204,1008,1715,1013)\1c&HC2EBF7&\be3\fad(200,200)}It hurts people's feelings and it's difficult to realize it
+Dialogue: 0,0:21:17.36,0:21:24.12,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 91] \an5\pos(960,1013.25)\clip(204,1013,1715,1017)\1c&HCDEFF9&\be3\fad(200,200)}It hurts people's feelings and it's difficult to realize it
+Dialogue: 0,0:21:17.36,0:21:24.12,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 92] \an5\pos(960,1013.25)\clip(204,1017,1715,1022)\1c&HD7F2FA&\be3\fad(200,200)}It hurts people's feelings and it's difficult to realize it
+Dialogue: 0,0:21:17.36,0:21:24.12,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 93] \an5\pos(960,1013.25)\clip(204,1022,1715,1026)\1c&HE1F5FB&\be3\fad(200,200)}It hurts people's feelings and it's difficult to realize it
+Dialogue: 0,0:21:17.36,0:21:24.12,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 94] \an5\pos(960,1013.25)\clip(204,1026,1715,1031)\1c&HEBF8FC&\be3\fad(200,200)}It hurts people's feelings and it's difficult to realize it
+Dialogue: 0,0:21:17.36,0:21:24.12,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 95] \an5\pos(960,1013.25)\clip(204,1031,1715,1035)\1c&HF5FCFE&\be3\fad(200,200)}It hurts people's feelings and it's difficult to realize it
+Dialogue: 0,0:21:17.36,0:21:24.12,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 8 - line fx: 96] \an5\pos(960,1013.25)\clip(204,1035,1715,1040)\1c&HFFFFFF&\be3\fad(200,200)}It hurts people's feelings and it's difficult to realize it
+Dialogue: 0,0:21:24.12,0:21:33.29,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 97] \an5\pos(960,1013.25)\clip(222,986,1697,990)\1c&H90DBF1&\be3\fad(200,200)}Love is an illness and my chest began to ache
+Dialogue: 0,0:21:24.12,0:21:33.29,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 98] \an5\pos(960,1013.25)\clip(222,990,1697,995)\1c&H9ADEF2&\be3\fad(200,200)}Love is an illness and my chest began to ache
+Dialogue: 0,0:21:24.12,0:21:33.29,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 99] \an5\pos(960,1013.25)\clip(222,995,1697,999)\1c&HA4E2F4&\be3\fad(200,200)}Love is an illness and my chest began to ache
+Dialogue: 0,0:21:24.12,0:21:33.29,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 100] \an5\pos(960,1013.25)\clip(222,999,1697,1004)\1c&HAEE5F5&\be3\fad(200,200)}Love is an illness and my chest began to ache
+Dialogue: 0,0:21:24.12,0:21:33.29,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 101] \an5\pos(960,1013.25)\clip(222,1004,1697,1008)\1c&HB8E8F6&\be3\fad(200,200)}Love is an illness and my chest began to ache
+Dialogue: 0,0:21:24.12,0:21:33.29,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 102] \an5\pos(960,1013.25)\clip(222,1008,1697,1013)\1c&HC2EBF7&\be3\fad(200,200)}Love is an illness and my chest began to ache
+Dialogue: 0,0:21:24.12,0:21:33.29,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 103] \an5\pos(960,1013.25)\clip(222,1013,1697,1017)\1c&HCDEFF9&\be3\fad(200,200)}Love is an illness and my chest began to ache
+Dialogue: 0,0:21:24.12,0:21:33.29,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 104] \an5\pos(960,1013.25)\clip(222,1017,1697,1022)\1c&HD7F2FA&\be3\fad(200,200)}Love is an illness and my chest began to ache
+Dialogue: 0,0:21:24.12,0:21:33.29,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 105] \an5\pos(960,1013.25)\clip(222,1022,1697,1026)\1c&HE1F5FB&\be3\fad(200,200)}Love is an illness and my chest began to ache
+Dialogue: 0,0:21:24.12,0:21:33.29,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 106] \an5\pos(960,1013.25)\clip(222,1026,1697,1031)\1c&HEBF8FC&\be3\fad(200,200)}Love is an illness and my chest began to ache
+Dialogue: 0,0:21:24.12,0:21:33.29,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 107] \an5\pos(960,1013.25)\clip(222,1031,1697,1035)\1c&HF5FCFE&\be3\fad(200,200)}Love is an illness and my chest began to ache
+Dialogue: 0,0:21:24.12,0:21:33.29,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 108] \an5\pos(960,1013.25)\clip(222,1035,1697,1040)\1c&HFFFFFF&\be3\fad(200,200)}Love is an illness and my chest began to ache
+Dialogue: 0,0:21:33.29,0:21:37.88,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 97] \an5\pos(960,1013.25)\clip(222,986,1697,990)\1c&H90DBF1&\be3\fad(200,200)}There's no way to treat it
+Dialogue: 0,0:21:33.29,0:21:37.88,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 98] \an5\pos(960,1013.25)\clip(222,990,1697,995)\1c&H9ADEF2&\be3\fad(200,200)}There's no way to treat it
+Dialogue: 0,0:21:33.29,0:21:37.88,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 99] \an5\pos(960,1013.25)\clip(222,995,1697,999)\1c&HA4E2F4&\be3\fad(200,200)}There's no way to treat it
+Dialogue: 0,0:21:33.29,0:21:37.88,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 100] \an5\pos(960,1013.25)\clip(222,999,1697,1004)\1c&HAEE5F5&\be3\fad(200,200)}There's no way to treat it
+Dialogue: 0,0:21:33.29,0:21:37.88,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 101] \an5\pos(960,1013.25)\clip(222,1004,1697,1008)\1c&HB8E8F6&\be3\fad(200,200)}There's no way to treat it
+Dialogue: 0,0:21:33.29,0:21:37.88,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 102] \an5\pos(960,1013.25)\clip(222,1008,1697,1013)\1c&HC2EBF7&\be3\fad(200,200)}There's no way to treat it
+Dialogue: 0,0:21:33.29,0:21:37.88,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 103] \an5\pos(960,1013.25)\clip(222,1013,1697,1017)\1c&HCDEFF9&\be3\fad(200,200)}There's no way to treat it
+Dialogue: 0,0:21:33.29,0:21:37.88,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 104] \an5\pos(960,1013.25)\clip(222,1017,1697,1022)\1c&HD7F2FA&\be3\fad(200,200)}There's no way to treat it
+Dialogue: 0,0:21:33.29,0:21:37.88,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 105] \an5\pos(960,1013.25)\clip(222,1022,1697,1026)\1c&HE1F5FB&\be3\fad(200,200)}There's no way to treat it
+Dialogue: 0,0:21:33.29,0:21:37.88,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 106] \an5\pos(960,1013.25)\clip(222,1026,1697,1031)\1c&HEBF8FC&\be3\fad(200,200)}There's no way to treat it
+Dialogue: 0,0:21:33.29,0:21:37.88,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 107] \an5\pos(960,1013.25)\clip(222,1031,1697,1035)\1c&HF5FCFE&\be3\fad(200,200)}There's no way to treat it
+Dialogue: 0,0:21:33.29,0:21:37.88,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 9 - line fx: 108] \an5\pos(960,1013.25)\clip(222,1035,1697,1040)\1c&HFFFFFF&\be3\fad(200,200)}There's no way to treat it
+Dialogue: 0,0:21:42.01,0:21:47.26,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 109] \an5\pos(960,1013.25)\clip(425,986,1494,990)\1c&H90DBF1&\be3\fad(200,200)}These days are like a miracle
+Dialogue: 0,0:21:42.01,0:21:47.26,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 110] \an5\pos(960,1013.25)\clip(425,990,1494,995)\1c&H9ADEF2&\be3\fad(200,200)}These days are like a miracle
+Dialogue: 0,0:21:42.01,0:21:47.26,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 111] \an5\pos(960,1013.25)\clip(425,995,1494,999)\1c&HA4E2F4&\be3\fad(200,200)}These days are like a miracle
+Dialogue: 0,0:21:42.01,0:21:47.26,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 112] \an5\pos(960,1013.25)\clip(425,999,1494,1004)\1c&HAEE5F5&\be3\fad(200,200)}These days are like a miracle
+Dialogue: 0,0:21:42.01,0:21:47.26,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 113] \an5\pos(960,1013.25)\clip(425,1004,1494,1008)\1c&HB8E8F6&\be3\fad(200,200)}These days are like a miracle
+Dialogue: 0,0:21:42.01,0:21:47.26,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 114] \an5\pos(960,1013.25)\clip(425,1008,1494,1013)\1c&HC2EBF7&\be3\fad(200,200)}These days are like a miracle
+Dialogue: 0,0:21:42.01,0:21:47.26,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 115] \an5\pos(960,1013.25)\clip(425,1013,1494,1017)\1c&HCDEFF9&\be3\fad(200,200)}These days are like a miracle
+Dialogue: 0,0:21:42.01,0:21:47.26,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 116] \an5\pos(960,1013.25)\clip(425,1017,1494,1022)\1c&HD7F2FA&\be3\fad(200,200)}These days are like a miracle
+Dialogue: 0,0:21:42.01,0:21:47.26,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 117] \an5\pos(960,1013.25)\clip(425,1022,1494,1026)\1c&HE1F5FB&\be3\fad(200,200)}These days are like a miracle
+Dialogue: 0,0:21:42.01,0:21:47.26,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 118] \an5\pos(960,1013.25)\clip(425,1026,1494,1031)\1c&HEBF8FC&\be3\fad(200,200)}These days are like a miracle
+Dialogue: 0,0:21:42.01,0:21:47.26,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 119] \an5\pos(960,1013.25)\clip(425,1031,1494,1035)\1c&HF5FCFE&\be3\fad(200,200)}These days are like a miracle
+Dialogue: 0,0:21:42.01,0:21:47.26,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 120] \an5\pos(960,1013.25)\clip(425,1035,1494,1040)\1c&HFFFFFF&\be3\fad(200,200)}These days are like a miracle
+Dialogue: 0,0:21:47.26,0:21:50.64,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 109] \an5\pos(960,1013.25)\clip(425,986,1494,990)\1c&H90DBF1&\be3\fad(200,200)}But nothing is enough
+Dialogue: 0,0:21:47.26,0:21:50.64,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 110] \an5\pos(960,1013.25)\clip(425,990,1494,995)\1c&H9ADEF2&\be3\fad(200,200)}But nothing is enough
+Dialogue: 0,0:21:47.26,0:21:50.64,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 111] \an5\pos(960,1013.25)\clip(425,995,1494,999)\1c&HA4E2F4&\be3\fad(200,200)}But nothing is enough
+Dialogue: 0,0:21:47.26,0:21:50.64,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 112] \an5\pos(960,1013.25)\clip(425,999,1494,1004)\1c&HAEE5F5&\be3\fad(200,200)}But nothing is enough
+Dialogue: 0,0:21:47.26,0:21:50.64,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 113] \an5\pos(960,1013.25)\clip(425,1004,1494,1008)\1c&HB8E8F6&\be3\fad(200,200)}But nothing is enough
+Dialogue: 0,0:21:47.26,0:21:50.64,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 114] \an5\pos(960,1013.25)\clip(425,1008,1494,1013)\1c&HC2EBF7&\be3\fad(200,200)}But nothing is enough
+Dialogue: 0,0:21:47.26,0:21:50.64,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 115] \an5\pos(960,1013.25)\clip(425,1013,1494,1017)\1c&HCDEFF9&\be3\fad(200,200)}But nothing is enough
+Dialogue: 0,0:21:47.26,0:21:50.64,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 116] \an5\pos(960,1013.25)\clip(425,1017,1494,1022)\1c&HD7F2FA&\be3\fad(200,200)}But nothing is enough
+Dialogue: 0,0:21:47.26,0:21:50.64,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 117] \an5\pos(960,1013.25)\clip(425,1022,1494,1026)\1c&HE1F5FB&\be3\fad(200,200)}But nothing is enough
+Dialogue: 0,0:21:47.26,0:21:50.64,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 118] \an5\pos(960,1013.25)\clip(425,1026,1494,1031)\1c&HEBF8FC&\be3\fad(200,200)}But nothing is enough
+Dialogue: 0,0:21:47.26,0:21:50.64,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 119] \an5\pos(960,1013.25)\clip(425,1031,1494,1035)\1c&HF5FCFE&\be3\fad(200,200)}But nothing is enough
+Dialogue: 0,0:21:47.26,0:21:50.64,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 10 - line fx: 120] \an5\pos(960,1013.25)\clip(425,1035,1494,1040)\1c&HFFFFFF&\be3\fad(200,200)}But nothing is enough
+Dialogue: 0,0:21:51.10,0:21:54.27,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 11 - line fx: 121] \an5\pos(960,1013.25)\1c&H90DBF1&\be3\fad(200,200)\clip(618,986,1325,990)}To fill up the emptiness
+Dialogue: 0,0:21:51.10,0:21:54.27,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 11 - line fx: 122] \an5\pos(960,1013.25)\clip(618,990,1325,995)\1c&H9ADEF2&\be3\fad(200,200)}To fill up the emptiness
+Dialogue: 0,0:21:51.10,0:21:54.27,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 11 - line fx: 123] \an5\pos(960,1013.25)\clip(618,995,1325,999)\1c&HA4E2F4&\be3\fad(200,200)}To fill up the emptiness
+Dialogue: 0,0:21:51.10,0:21:54.27,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 11 - line fx: 124] \an5\pos(960,1013.25)\clip(618,999,1325,1004)\1c&HAEE5F5&\be3\fad(200,200)}To fill up the emptiness
+Dialogue: 0,0:21:51.10,0:21:54.27,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 11 - line fx: 125] \an5\pos(960,1013.25)\clip(618,1004,1325,1008)\1c&HB8E8F6&\be3\fad(200,200)}To fill up the emptiness
+Dialogue: 0,0:21:51.10,0:21:54.27,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 11 - line fx: 126] \an5\pos(960,1013.25)\clip(618,1008,1325,1013)\1c&HC2EBF7&\be3\fad(200,200)}To fill up the emptiness
+Dialogue: 0,0:21:51.10,0:21:54.27,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 11 - line fx: 127] \an5\pos(960,1013.25)\clip(618,1013,1325,1017)\1c&HCDEFF9&\be3\fad(200,200)}To fill up the emptiness
+Dialogue: 0,0:21:51.10,0:21:54.27,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 11 - line fx: 128] \an5\pos(960,1013.25)\clip(618,1017,1325,1022)\1c&HD7F2FA&\be3\fad(200,200)}To fill up the emptiness
+Dialogue: 0,0:21:51.10,0:21:54.27,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 11 - line fx: 129] \an5\pos(960,1013.25)\clip(618,1022,1325,1026)\1c&HE1F5FB&\be3\fad(200,200)}To fill up the emptiness
+Dialogue: 0,0:21:51.10,0:21:54.27,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 11 - line fx: 130] \an5\pos(960,1013.25)\clip(618,1026,1325,1031)\1c&HEBF8FC&\be3\fad(200,200)}To fill up the emptiness
+Dialogue: 0,0:21:51.10,0:21:54.27,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 11 - line fx: 131] \an5\pos(960,1013.25)\clip(618,1031,1325,1035)\1c&HF5FCFE&\be3\fad(200,200)}To fill up the emptiness
+Dialogue: 0,0:21:51.10,0:21:54.27,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 11 - line fx: 132] \an5\pos(960,1013.25)\clip(618,1035,1325,1040)\1c&HFFFFFF&\be3\fad(200,200)}To fill up the emptiness
+Dialogue: 0,0:21:54.27,0:21:59.23,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 133] \an5\pos(960,1013.25)\clip(281,986,1638,990)\1c&H90DBF1&\be3\fad(200,200)}You are wonderful
+Dialogue: 0,0:21:54.27,0:21:59.23,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 134] \an5\pos(960,1013.25)\clip(281,990,1638,995)\1c&H9ADEF2&\be3\fad(200,200)}You are wonderful
+Dialogue: 0,0:21:54.27,0:21:59.23,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 135] \an5\pos(960,1013.25)\clip(281,995,1638,999)\1c&HA4E2F4&\be3\fad(200,200)}You are wonderful
+Dialogue: 0,0:21:54.27,0:21:59.23,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 136] \an5\pos(960,1013.25)\clip(281,999,1638,1004)\1c&HAEE5F5&\be3\fad(200,200)}You are wonderful
+Dialogue: 0,0:21:54.27,0:21:59.23,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 137] \an5\pos(960,1013.25)\clip(281,1004,1638,1008)\1c&HB8E8F6&\be3\fad(200,200)}You are wonderful
+Dialogue: 0,0:21:54.27,0:21:59.23,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 138] \an5\pos(960,1013.25)\clip(281,1008,1638,1013)\1c&HC2EBF7&\be3\fad(200,200)}You are wonderful
+Dialogue: 0,0:21:54.27,0:21:59.23,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 139] \an5\pos(960,1013.25)\clip(281,1013,1638,1017)\1c&HCDEFF9&\be3\fad(200,200)}You are wonderful
+Dialogue: 0,0:21:54.27,0:21:59.23,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 140] \an5\pos(960,1013.25)\clip(281,1017,1638,1022)\1c&HD7F2FA&\be3\fad(200,200)}You are wonderful
+Dialogue: 0,0:21:54.27,0:21:59.23,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 141] \an5\pos(960,1013.25)\clip(281,1022,1638,1026)\1c&HE1F5FB&\be3\fad(200,200)}You are wonderful
+Dialogue: 0,0:21:54.27,0:21:59.23,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 142] \an5\pos(960,1013.25)\clip(281,1026,1638,1031)\1c&HEBF8FC&\be3\fad(200,200)}You are wonderful
+Dialogue: 0,0:21:54.27,0:21:59.23,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 143] \an5\pos(960,1013.25)\clip(281,1031,1638,1035)\1c&HF5FCFE&\be3\fad(200,200)}You are wonderful
+Dialogue: 0,0:21:54.27,0:21:59.23,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 144] \an5\pos(960,1013.25)\clip(281,1035,1638,1040)\1c&HFFFFFF&\be3\fad(200,200)}You are wonderful
+Dialogue: 0,0:21:59.23,0:22:08.66,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 133] \an5\pos(960,1013.25)\clip(281,986,1638,990)\1c&H90DBF1&\be3\fad(200,200)}You make me feel both strong and weak
+Dialogue: 0,0:21:59.23,0:22:08.66,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 134] \an5\pos(960,1013.25)\clip(281,990,1638,995)\1c&H9ADEF2&\be3\fad(200,200)}You make me feel both strong and weak
+Dialogue: 0,0:21:59.23,0:22:08.66,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 135] \an5\pos(960,1013.25)\clip(281,995,1638,999)\1c&HA4E2F4&\be3\fad(200,200)}You make me feel both strong and weak
+Dialogue: 0,0:21:59.23,0:22:08.66,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 136] \an5\pos(960,1013.25)\clip(281,999,1638,1004)\1c&HAEE5F5&\be3\fad(200,200)}You make me feel both strong and weak
+Dialogue: 0,0:21:59.23,0:22:08.66,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 137] \an5\pos(960,1013.25)\clip(281,1004,1638,1008)\1c&HB8E8F6&\be3\fad(200,200)}You make me feel both strong and weak
+Dialogue: 0,0:21:59.23,0:22:08.66,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 138] \an5\pos(960,1013.25)\clip(281,1008,1638,1013)\1c&HC2EBF7&\be3\fad(200,200)}You make me feel both strong and weak
+Dialogue: 0,0:21:59.23,0:22:08.66,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 139] \an5\pos(960,1013.25)\clip(281,1013,1638,1017)\1c&HCDEFF9&\be3\fad(200,200)}You make me feel both strong and weak
+Dialogue: 0,0:21:59.23,0:22:08.66,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 140] \an5\pos(960,1013.25)\clip(281,1017,1638,1022)\1c&HD7F2FA&\be3\fad(200,200)}You make me feel both strong and weak
+Dialogue: 0,0:21:59.23,0:22:08.66,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 141] \an5\pos(960,1013.25)\clip(281,1022,1638,1026)\1c&HE1F5FB&\be3\fad(200,200)}You make me feel both strong and weak
+Dialogue: 0,0:21:59.23,0:22:08.66,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 142] \an5\pos(960,1013.25)\clip(281,1026,1638,1031)\1c&HEBF8FC&\be3\fad(200,200)}You make me feel both strong and weak
+Dialogue: 0,0:21:59.23,0:22:08.66,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 143] \an5\pos(960,1013.25)\clip(281,1031,1638,1035)\1c&HF5FCFE&\be3\fad(200,200)}You make me feel both strong and weak
+Dialogue: 0,0:21:59.23,0:22:08.66,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 12 - line fx: 144] \an5\pos(960,1013.25)\clip(281,1035,1638,1040)\1c&HFFFFFF&\be3\fad(200,200)}You make me feel both strong and weak
+Dialogue: 0,0:22:11.41,0:22:15.08,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 145] \an5\pos(960,1013.25)\clip(149,986,1770,990)\1c&H90DBF1&\be3\fad(200,200)}What about us?
+Dialogue: 0,0:22:11.41,0:22:15.08,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 146] \an5\pos(960,1013.25)\clip(149,990,1770,995)\1c&H9ADEF2&\be3\fad(200,200)}What about us?
+Dialogue: 0,0:22:11.41,0:22:15.08,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 147] \an5\pos(960,1013.25)\clip(149,995,1770,999)\1c&HA4E2F4&\be3\fad(200,200)}What about us?
+Dialogue: 0,0:22:11.41,0:22:15.08,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 148] \an5\pos(960,1013.25)\clip(149,999,1770,1004)\1c&HAEE5F5&\be3\fad(200,200)}What about us?
+Dialogue: 0,0:22:11.41,0:22:15.08,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 149] \an5\pos(960,1013.25)\clip(149,1004,1770,1008)\1c&HB8E8F6&\be3\fad(200,200)}What about us?
+Dialogue: 0,0:22:11.41,0:22:15.08,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 150] \an5\pos(960,1013.25)\clip(149,1008,1770,1013)\1c&HC2EBF7&\be3\fad(200,200)}What about us?
+Dialogue: 0,0:22:11.41,0:22:15.08,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 151] \an5\pos(960,1013.25)\clip(149,1013,1770,1017)\1c&HCDEFF9&\be3\fad(200,200)}What about us?
+Dialogue: 0,0:22:11.41,0:22:15.08,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 152] \an5\pos(960,1013.25)\clip(149,1017,1770,1022)\1c&HD7F2FA&\be3\fad(200,200)}What about us?
+Dialogue: 0,0:22:11.41,0:22:15.08,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 153] \an5\pos(960,1013.25)\clip(149,1022,1770,1026)\1c&HE1F5FB&\be3\fad(200,200)}What about us?
+Dialogue: 0,0:22:11.41,0:22:15.08,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 154] \an5\pos(960,1013.25)\clip(149,1026,1770,1031)\1c&HEBF8FC&\be3\fad(200,200)}What about us?
+Dialogue: 0,0:22:11.41,0:22:15.08,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 155] \an5\pos(960,1013.25)\clip(149,1031,1770,1035)\1c&HF5FCFE&\be3\fad(200,200)}What about us?
+Dialogue: 0,0:22:11.41,0:22:15.08,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 156] \an5\pos(960,1013.25)\clip(149,1035,1770,1040)\1c&HFFFFFF&\be3\fad(200,200)}What about us?
+Dialogue: 0,0:22:15.08,0:22:22.80,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 145] \an5\pos(960,1013.25)\clip(149,986,1770,990)\1c&H90DBF1&\be3\fad(200,200)}I wonder if we can live as good "people"
+Dialogue: 0,0:22:15.08,0:22:22.80,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 146] \an5\pos(960,1013.25)\clip(149,990,1770,995)\1c&H9ADEF2&\be3\fad(200,200)}I wonder if we can live as good "people"
+Dialogue: 0,0:22:15.08,0:22:22.80,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 147] \an5\pos(960,1013.25)\clip(149,995,1770,999)\1c&HA4E2F4&\be3\fad(200,200)}I wonder if we can live as good "people"
+Dialogue: 0,0:22:15.08,0:22:22.80,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 148] \an5\pos(960,1013.25)\clip(149,999,1770,1004)\1c&HAEE5F5&\be3\fad(200,200)}I wonder if we can live as good "people"
+Dialogue: 0,0:22:15.08,0:22:22.80,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 149] \an5\pos(960,1013.25)\clip(149,1004,1770,1008)\1c&HB8E8F6&\be3\fad(200,200)}I wonder if we can live as good "people"
+Dialogue: 0,0:22:15.08,0:22:22.80,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 150] \an5\pos(960,1013.25)\clip(149,1008,1770,1013)\1c&HC2EBF7&\be3\fad(200,200)}I wonder if we can live as good "people"
+Dialogue: 0,0:22:15.08,0:22:22.80,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 151] \an5\pos(960,1013.25)\clip(149,1013,1770,1017)\1c&HCDEFF9&\be3\fad(200,200)}I wonder if we can live as good "people"
+Dialogue: 0,0:22:15.08,0:22:22.80,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 152] \an5\pos(960,1013.25)\clip(149,1017,1770,1022)\1c&HD7F2FA&\be3\fad(200,200)}I wonder if we can live as good "people"
+Dialogue: 0,0:22:15.08,0:22:22.80,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 153] \an5\pos(960,1013.25)\clip(149,1022,1770,1026)\1c&HE1F5FB&\be3\fad(200,200)}I wonder if we can live as good "people"
+Dialogue: 0,0:22:15.08,0:22:22.80,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 154] \an5\pos(960,1013.25)\clip(149,1026,1770,1031)\1c&HEBF8FC&\be3\fad(200,200)}I wonder if we can live as good "people"
+Dialogue: 0,0:22:15.08,0:22:22.80,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 155] \an5\pos(960,1013.25)\clip(149,1031,1770,1035)\1c&HF5FCFE&\be3\fad(200,200)}I wonder if we can live as good "people"
+Dialogue: 0,0:22:15.08,0:22:22.80,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 13 - line fx: 156] \an5\pos(960,1013.25)\clip(149,1035,1770,1040)\1c&HFFFFFF&\be3\fad(200,200)}I wonder if we can live as good "people"
+Dialogue: 0,0:22:24.30,0:22:29.89,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 157] \an5\pos(960,1013.25)\clip(227,986,1692,990)\1c&H90DBF1&\be3\fad(200,200)}I wonder, I wonder
+Dialogue: 0,0:22:24.30,0:22:29.89,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 158] \an5\pos(960,1013.25)\clip(227,990,1692,995)\1c&H9ADEF2&\be3\fad(200,200)}I wonder, I wonder
+Dialogue: 0,0:22:24.30,0:22:29.89,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 159] \an5\pos(960,1013.25)\clip(227,995,1692,999)\1c&HA4E2F4&\be3\fad(200,200)}I wonder, I wonder
+Dialogue: 0,0:22:24.30,0:22:29.89,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 160] \an5\pos(960,1013.25)\clip(227,999,1692,1004)\1c&HAEE5F5&\be3\fad(200,200)}I wonder, I wonder
+Dialogue: 0,0:22:24.30,0:22:29.89,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 161] \an5\pos(960,1013.25)\clip(227,1004,1692,1008)\1c&HB8E8F6&\be3\fad(200,200)}I wonder, I wonder
+Dialogue: 0,0:22:24.30,0:22:29.89,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 162] \an5\pos(960,1013.25)\clip(227,1008,1692,1013)\1c&HC2EBF7&\be3\fad(200,200)}I wonder, I wonder
+Dialogue: 0,0:22:24.30,0:22:29.89,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 163] \an5\pos(960,1013.25)\clip(227,1013,1692,1017)\1c&HCDEFF9&\be3\fad(200,200)}I wonder, I wonder
+Dialogue: 0,0:22:24.30,0:22:29.89,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 164] \an5\pos(960,1013.25)\clip(227,1017,1692,1022)\1c&HD7F2FA&\be3\fad(200,200)}I wonder, I wonder
+Dialogue: 0,0:22:24.30,0:22:29.89,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 165] \an5\pos(960,1013.25)\clip(227,1022,1692,1026)\1c&HE1F5FB&\be3\fad(200,200)}I wonder, I wonder
+Dialogue: 0,0:22:24.30,0:22:29.89,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 166] \an5\pos(960,1013.25)\clip(227,1026,1692,1031)\1c&HEBF8FC&\be3\fad(200,200)}I wonder, I wonder
+Dialogue: 0,0:22:24.30,0:22:29.89,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 167] \an5\pos(960,1013.25)\clip(227,1031,1692,1035)\1c&HF5FCFE&\be3\fad(200,200)}I wonder, I wonder
+Dialogue: 0,0:22:24.30,0:22:29.89,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 168] \an5\pos(960,1013.25)\clip(227,1035,1692,1040)\1c&HFFFFFF&\be3\fad(200,200)}I wonder, I wonder
+Dialogue: 0,0:22:29.89,0:22:34.60,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 157] \an5\pos(960,1013.25)\clip(227,986,1692,990)\1c&H90DBF1&\be3\fad(200,200)}I'm checking the answers while searching
+Dialogue: 0,0:22:29.89,0:22:34.60,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 158] \an5\pos(960,1013.25)\clip(227,990,1692,995)\1c&H9ADEF2&\be3\fad(200,200)}I'm checking the answers while searching
+Dialogue: 0,0:22:29.89,0:22:34.60,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 159] \an5\pos(960,1013.25)\clip(227,995,1692,999)\1c&HA4E2F4&\be3\fad(200,200)}I'm checking the answers while searching
+Dialogue: 0,0:22:29.89,0:22:34.60,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 160] \an5\pos(960,1013.25)\clip(227,999,1692,1004)\1c&HAEE5F5&\be3\fad(200,200)}I'm checking the answers while searching
+Dialogue: 0,0:22:29.89,0:22:34.60,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 161] \an5\pos(960,1013.25)\clip(227,1004,1692,1008)\1c&HB8E8F6&\be3\fad(200,200)}I'm checking the answers while searching
+Dialogue: 0,0:22:29.89,0:22:34.60,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 162] \an5\pos(960,1013.25)\clip(227,1008,1692,1013)\1c&HC2EBF7&\be3\fad(200,200)}I'm checking the answers while searching
+Dialogue: 0,0:22:29.89,0:22:34.60,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 163] \an5\pos(960,1013.25)\clip(227,1013,1692,1017)\1c&HCDEFF9&\be3\fad(200,200)}I'm checking the answers while searching
+Dialogue: 0,0:22:29.89,0:22:34.60,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 164] \an5\pos(960,1013.25)\clip(227,1017,1692,1022)\1c&HD7F2FA&\be3\fad(200,200)}I'm checking the answers while searching
+Dialogue: 0,0:22:29.89,0:22:34.60,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 165] \an5\pos(960,1013.25)\clip(227,1022,1692,1026)\1c&HE1F5FB&\be3\fad(200,200)}I'm checking the answers while searching
+Dialogue: 0,0:22:29.89,0:22:34.60,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 166] \an5\pos(960,1013.25)\clip(227,1026,1692,1031)\1c&HEBF8FC&\be3\fad(200,200)}I'm checking the answers while searching
+Dialogue: 0,0:22:29.89,0:22:34.60,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 167] \an5\pos(960,1013.25)\clip(227,1031,1692,1035)\1c&HF5FCFE&\be3\fad(200,200)}I'm checking the answers while searching
+Dialogue: 0,0:22:29.89,0:22:34.60,Given ED Tradu,lead-in,0,0,0,Effector [fx],{Kara Effector 3.5 aratani: ABC Create New fx [line origin: 14 - line fx: 168] \an5\pos(960,1013.25)\clip(227,1035,1692,1040)\1c&HFFFFFF&\be3\fad(200,200)}I'm checking the answers while searching
+
