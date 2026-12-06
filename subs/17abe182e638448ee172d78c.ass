@@ -1,0 +1,501 @@
+[Script Info]
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1280
+PlayResY: 720
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,2,20,20,20,1
+Style: Q0,Swis721 BT,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q1,Arial,23,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q2,AdLib BT,34,&H006262FF,&H006262FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q3,AdLib BT,34,&H00FC83B0,&H00FC83B0,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q4,Tahoma,23,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q5,Mead Bold,29,&H00C07634,&H00C07634,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q6,Tonic,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q7,Tonic,29,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q8,Tonic,23,&H00DBAFFE,&H00DBAFFE,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q9,Tonic,29,&H004080FF,&H004080FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q10,Tonic,29,&H00FCDB69,&H00FCDB69,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q11,Tonic,34,&H00607EF9,&H00607EF9,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q12,Tonic,23,&H00607EF9,&H00607EF9,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q13,Tonic,34,&H00FBACE8,&H00FBACE8,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q14,Swis721 BT,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q15,Tonic,29,&H004080FF,&H004080FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q16,AdLib BT,23,&H00B0EEBA,&H00B0EEBA,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q17,Tonic,34,&H004780B8,&H004780B8,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q18,Calibri,23,&H005FC8FA,&H005FC8FA,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q19,Tonic,23,&H005B5BFF,&H005B5BFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q20,Tonic,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q21,Tonic,34,&H00FF7D7D,&H00FF7D7D,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q22,Tonic,23,&H0081D1F8,&H0081D1F8,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q23,Tonic,29,&H004893F7,&H004893F7,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q24,Mead Bold,23,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q25,Tonic,29,&H004893F7,&H004893F7,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q26,Calibri Light,18,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q27,Arial,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:01.69,0:00:03.98,Q0,,0,0,0,,Hey, is this the clean one?
+Dialogue: 1,0:00:04.69,0:00:05.73,Q0,,0,0,0,,Sorry for intruding!
+Dialogue: 1,0:00:06.40,0:00:07.23,Q0,,0,0,0,,Huh?
+Dialogue: 1,0:00:08.77,0:00:09.44,Q0,,0,0,0,,Woah!
+Dialogue: 1,0:00:09.44,0:00:10.27,Q0,,0,0,0,,Oh!
+Dialogue: 1,0:00:11.19,0:00:13.44,Q0,,0,0,0,,Who would've guessed his sister\Nwould be there too?
+Dialogue: 1,0:00:13.44,0:00:16.27,Q0,,0,0,0,,That was woefully bad timing.
+Dialogue: 1,0:00:16.90,0:00:20.27,Q0,,0,0,0,,It seems like Hagi's even more\Ndown in the dumps now.
+Dialogue: 1,0:00:20.56,0:00:21.81,Q0,,0,0,0,,Yeah.
+Dialogue: 1,0:00:24.40,0:00:26.90,Q0,,0,0,0,,Their misunderstanding is\Neasy enough to resolve,
+Dialogue: 1,0:00:26.90,0:00:30.10,Q0,,0,0,0,,but I want them to talk it out themselves.
+Dialogue: 1,0:00:30.60,0:00:32.69,Q0,,0,0,0,,Tokiwa-kun, what are your plans after this?
+Dialogue: 1,0:00:32.69,0:00:34.81,Q0,,0,0,0,,Huh? I don't have any.
+Dialogue: 1,0:00:35.56,0:00:38.06,Q0,,0,0,0,,Wanna take a look around\Nbefore heading home?
+Dialogue: 1,0:00:38.06,0:00:41.77,Q0,,0,0,0,,Maybe we can come up with an idea\Nto help Kohaku and Hagi make up.
+Dialogue: 1,0:00:42.23,0:00:45.98,Q0,,0,0,0,,Well, I do want Hagi to feel better soon.
+Dialogue: 1,0:00:45.98,0:00:47.23,Q0,,0,0,0,,Okay, that sounds good.
+Dialogue: 1,0:00:48.19,0:00:49.02,Q0,,0,0,0,,Yay!
+Dialogue: 1,0:00:50.06,0:00:51.90,Q0,,0,0,0,,What's with the sparkles out of nowhere?
+Dialogue: 1,0:02:29.02,0:02:30.73,Q0,,0,0,0,,Hey, Suo-san.
+Dialogue: 1,0:02:30.73,0:02:34.19,Q0,,0,0,0,,About coming up with ideas to help\NHagi and Kohaku make up...
+Dialogue: 1,0:02:34.19,0:02:36.27,Q0,,0,0,0,,Hmm, let's start by taking a look in there.
+Dialogue: 1,0:02:47.40,0:02:48.69,Q0,,0,0,0,,Hey, Suo-san...
+Dialogue: 1,0:02:48.69,0:02:51.02,Q0,,0,0,0,,What's this got to do with helping our friends?
+Dialogue: 1,0:02:51.02,0:02:54.77,Q0,,0,0,0,,Huh? I suppose nothing?
+Dialogue: 1,0:02:54.77,0:02:56.19,Q0,,0,0,0,,That's what I thought.
+Dialogue: 1,0:02:56.65,0:03:00.19,Q0,,0,0,0,,I've been wearing more men's clothing\Nbesides suits lately,
+Dialogue: 1,0:03:00.19,0:03:02.94,Q0,,0,0,0,,so I couldn't help but look at their selection.
+Dialogue: 1,0:03:02.94,0:03:04.02,Q0,,0,0,0,,Oh, okay.
+Dialogue: 1,0:03:04.56,0:03:08.35,Q0,,0,0,0,,Is that because she cross-dresses\Nwhen we go out?
+Dialogue: 1,0:03:09.35,0:03:12.02,Q0,,0,0,0,,I don't mind how she looks normally.
+Dialogue: 1,0:03:13.56,0:03:17.69,Q0,,0,0,0,,It almost seems like she's\Nobsessed with menswear.
+Dialogue: 1,0:03:23.94,0:03:24.77,Q0,,0,0,0,,Suo-san?
+Dialogue: 1,0:03:24.77,0:03:26.73,Q0,,0,0,0,,This looks nice, Tokiwa-kun.
+Dialogue: 1,0:03:27.27,0:03:28.77,Q0,,0,0,0,,Wanna get matching ones?
+Dialogue: 1,0:03:29.52,0:03:30.40,Q0,,0,0,0,,Why?
+Dialogue: 1,0:03:30.77,0:03:31.94,Q0,,0,0,0,,Nuh-uh, no way!
+Dialogue: 1,0:03:31.94,0:03:34.81,Q0,,0,0,0,,Wearing matching shirts with you\Nwould fill me with anxiety!
+Dialogue: 1,0:03:34.81,0:03:37.23,Q0,,0,0,0,,And isn't that something\Nyou'd only do with your girlfriends?
+Dialogue: 1,0:03:37.23,0:03:39.15,Q0,,0,0,0,,Not necessarily I think.
+Dialogue: 1,0:03:40.02,0:03:41.44,Q0,,0,0,0,,Excuse me!
+Dialogue: 1,0:03:41.44,0:03:42.44,Q0,,0,0,0,,Yes!
+Dialogue: 1,0:03:43.06,0:03:44.81,Q0,,0,0,0,,How can I help...
+Dialogue: 1,0:03:44.81,0:03:45.85,Q0,,0,0,0,,...you?
+Dialogue: 1,0:03:47.60,0:03:50.02,Q0,,0,0,0,,I was just recommending\Nthis shirt to my friend here.
+Dialogue: 1,0:03:50.02,0:03:52.23,Q0,,0,0,0,,Huh? Oh, I see.
+Dialogue: 1,0:03:52.65,0:03:54.85,Q0,,0,0,0,,Yes, that's a great choice!
+Dialogue: 1,0:03:54.85,0:03:57.73,Q0,,0,0,0,,What do you think of me\Nwearing the same thing?
+Dialogue: 1,0:03:57.73,0:03:58.56,Q0,,0,0,0,,Huh?
+Dialogue: 1,0:03:58.56,0:03:59.85,Q0,,0,0,0,,Suo-san...
+Dialogue: 1,0:04:00.44,0:04:02.23,Q0,,0,0,0,,You mean you'd match?
+Dialogue: 1,0:04:02.60,0:04:04.85,Q0,,0,0,0,,You're gonna make him short-circuit...
+Dialogue: 1,0:04:05.27,0:04:06.40,Q0,,0,0,0,,That'd be great.
+Dialogue: 1,0:04:06.40,0:04:07.31,Q0,,0,0,0,,What?
+Dialogue: 1,0:04:07.31,0:04:09.10,Q0,,0,0,0,,That'd... be stellar.
+Dialogue: 1,0:04:09.10,0:04:11.56,Q0,,0,0,0,,Look, we got the thumbs-up from him.
+Dialogue: 1,0:04:11.56,0:04:14.15,Q0,,0,0,0,,Uh, er...
+Dialogue: 1,0:04:14.15,0:04:15.81,Q0,,0,0,0,,But I don't want-
+Dialogue: 1,0:04:18.31,0:04:19.44,Q0,,0,0,0,,Please.
+Dialogue: 1,0:04:22.23,0:04:26.23,Q0,,0,0,0,,Mmm... 'Kay.
+Dialogue: 1,0:04:26.23,0:04:27.94,Q0,,0,0,0,,Let's at least get different colors.
+Dialogue: 1,0:04:28.31,0:04:30.23,Q0,,0,0,0,,We'll take these, please!
+Dialogue: 1,0:04:30.23,0:04:31.40,Q0,,0,0,0,,Certainly!
+Dialogue: 1,0:04:35.40,0:04:37.27,Q0,,0,0,0,,That was a great buy!
+Dialogue: 1,0:04:37.27,0:04:41.35,Q0,,0,0,0,,Er, when would we even wear these?
+Dialogue: 1,0:04:41.35,0:04:42.98,Q0,,0,0,0,,We can wear them every day!
+Dialogue: 1,0:04:42.98,0:04:44.15,Q0,,0,0,0,,Not a chance!
+Dialogue: 1,0:04:44.15,0:04:47.44,Q0,,0,0,0,,I absolutely can't let the Prince's fans\Nfind out about this...
+Dialogue: 1,0:04:48.90,0:04:51.98,Q0,,0,0,0,,By the way, aren't we forgetting\Nour original goal here?
+Dialogue: 1,0:04:51.98,0:04:53.81,Q0,,0,0,0,,I would never!
+Dialogue: 1,0:04:54.27,0:04:55.81,Q0,,0,0,0,,She's totally lying!
+Dialogue: 1,0:04:56.44,0:05:01.23,Q0,,0,0,0,,But it's difficult coming up with a way to get\NHagi-kun and Kohaku-chan to talk things out
+Dialogue: 1,0:05:01.23,0:05:03.65,Q0,,0,0,0,,and even get closer.
+Dialogue: 1,0:05:05.98,0:05:06.81,Q0,,0,0,0,,Oh?
+Dialogue: 1,0:05:06.81,0:05:08.02,Q0,,0,0,0,,What's up?
+Dialogue: 1,0:05:08.44,0:05:11.73,Q0,,0,0,0,,Oh, camping.\NThat's gotten popular recently.
+Dialogue: 1,0:05:11.73,0:05:14.31,Q0,,0,0,0,,Have you been camping before? I haven't.
+Dialogue: 1,0:05:14.31,0:05:15.94,Q0,,0,0,0,,No, I haven't either...
+Dialogue: 1,0:05:16.44,0:05:17.73,Q0,,0,0,0,,But...
+Dialogue: 1,0:05:19.02,0:05:20.94,Q0,,0,0,0,,I just got a great idea.
+Dialogue: 1,0:05:21.23,0:05:22.23,Q0,,0,0,0,,Huh?
+Dialogue: 1,0:05:22.77,0:05:23.69,Q0,,0,0,0,,Achoo!
+Dialogue: 1,0:05:23.69,0:05:24.69,Q0,,0,0,0,,Gross!
+Dialogue: 1,0:05:29.02,0:05:30.23,Q0,,0,0,0,,Where are we?
+Dialogue: 1,0:05:34.23,0:05:36.15,Q0,,0,0,0,,A campground.
+Dialogue: 1,0:05:43.65,0:05:44.85,Q0,,0,0,0,,But why?
+Dialogue: 1,0:05:49.40,0:05:53.77,Q0,,0,0,0,,I can't help but feel bewildered at\Nsuddenly finding myself in Mother Nature.
+Dialogue: 1,0:05:53.77,0:05:57.02,Q0,,0,0,0,,W-well, that's because you were shut up\Nin your room for so long, Hagi!
+Dialogue: 1,0:05:57.02,0:05:58.40,Q0,,0,0,0,,Yeah, exactly!
+Dialogue: 1,0:05:58.40,0:06:01.44,Q0,,0,0,0,,You'll start feeling better\Nafter getting some fresh air.
+Dialogue: 1,0:06:01.44,0:06:03.27,Q0,,0,0,0,,So what were you doing at home?
+Dialogue: 1,0:06:04.85,0:06:07.69,Q0,,0,0,0,,Guess I spent the whole time\Nthinking about Kohaku-chan...
+Dialogue: 1,0:06:07.69,0:06:08.73,Q0,,0,0,0,,Whoa...
+Dialogue: 1,0:06:09.31,0:06:12.69,Q0,,0,0,0,,Wondering why she left\Nin such a rush that one day...
+Dialogue: 1,0:06:12.69,0:06:14.98,Q0,,0,0,0,,Wondering what I'll do if she\Nfinds out I'm crushing on her...
+Dialogue: 1,0:06:14.98,0:06:17.23,Q0,,0,0,0,,Wondering what I should say\Nthe next time I see her...
+Dialogue: 1,0:06:17.23,0:06:19.06,Q0,,0,0,0,,And thinking about how her cake was delicious.
+Dialogue: 1,0:06:19.06,0:06:20.48,Q0,,0,0,0,,Take deep breaths, take deep breaths!
+Dialogue: 1,0:06:20.48,0:06:25.06,Q0,,0,0,0,,Breathe in, breathe out. In, out, in, out...
+Dialogue: 1,0:06:29.31,0:06:31.94,Q0,,0,0,0,,The fresh air really does feel nice.
+Dialogue: 1,0:06:31.94,0:06:32.98,Q0,,0,0,0,,Doesn't it?
+Dialogue: 1,0:06:32.98,0:06:34.73,Q0,,0,0,0,,I made sure we had equipment.
+Dialogue: 1,0:06:34.73,0:06:35.77,Q0,,0,0,0,,This way.
+Dialogue: 1,0:06:38.65,0:06:41.10,Q0,,0,0,0,,I guess they're both worried about me.
+Dialogue: 1,0:06:41.69,0:06:45.40,Q0,,0,0,0,,It's nice to hang out with just the boys\Nevery once in a while and forget my problems.
+Dialogue: 1,0:06:47.40,0:06:48.44,Q0,,0,0,0,,Hi, boys!
+Dialogue: 1,0:06:48.44,0:06:49.60,Q0,,0,0,0,,You're here too?!
+Dialogue: 1,0:06:49.90,0:06:51.85,Q0,,0,0,0,,It's not just the boys camping?
+Dialogue: 1,0:06:51.85,0:06:54.23,Q0,,0,0,0,,O-oh? Did I not mention that earlier?
+Dialogue: 1,0:06:54.23,0:06:55.56,Q0,,0,0,0,,Sorry we kept you waiting!
+Dialogue: 1,0:06:55.56,0:06:58.85,Q0,,0,0,0,,Don't act all innocent!
+Dialogue: 1,0:07:01.90,0:07:02.90,Q0,,0,0,0,,Hi.
+Dialogue: 1,0:07:04.73,0:07:06.06,Q0,,0,0,0,,Kohaku-chan...
+Dialogue: 1,0:07:07.06,0:07:11.19,Q0,,0,0,0,,I was the one who asked Tokiwa-kun\Nto keep this a secret from you.
+Dialogue: 1,0:07:11.19,0:07:12.65,Q0,,0,0,0,,Wh-why?
+Dialogue: 1,0:07:12.65,0:07:14.52,Q0,,0,0,0,,Worst-case scenario,\Nyou would've ran away, right?
+Dialogue: 1,0:07:14.52,0:07:16.19,Q0,,0,0,0,,No, that's not true.
+Dialogue: 1,0:07:16.19,0:07:17.56,Q0,,0,0,0,,Then we're cool!
+Dialogue: 1,0:07:19.10,0:07:21.60,Q0,,0,0,0,,Hey guys, I wanna sled on the grass!
+Dialogue: 1,0:07:21.60,0:07:23.69,Q0,,0,0,0,,The perfect hill is over there!
+Dialogue: 1,0:07:23.69,0:07:26.94,Q0,,0,0,0,,First, we need to get the boys' tent set up.
+Dialogue: 1,0:07:26.94,0:07:28.19,Q0,,0,0,0,,Oh, okay.
+Dialogue: 1,0:07:29.73,0:07:31.40,Q0,,0,0,0,,We'll help too.
+Dialogue: 1,0:07:31.40,0:07:32.52,Q0,,0,0,0,,Thank you.
+Dialogue: 1,0:07:32.52,0:07:35.73,Q0,,0,0,0,,Oh, but we don't really need\Nsix people doing that.
+Dialogue: 1,0:07:36.23,0:07:38.69,Q0,,0,0,0,,Hagi-kun and Kohaku,\Nyou two can get the fire going.
+Dialogue: 1,0:07:38.69,0:07:39.52,Q0,,0,0,0,,Huh?
+Dialogue: 1,0:07:48.73,0:07:50.48,Q0,,0,0,0,,This is so awkward...
+Dialogue: 1,0:07:51.15,0:07:53.73,Q0,,0,0,0,,Yay, woohoo! Yeah! Haha! Woohoo!
+Dialogue: 1,0:07:53.73,0:07:54.90,Q0,,0,0,0,,Damn them!
+Dialogue: 1,0:07:54.90,0:07:57.90,Q0,,0,0,0,,They look like they're\Nhaving a blast over there!
+Dialogue: 1,0:07:58.60,0:07:59.94,Q0,,0,0,0,,I should say something.
+Dialogue: 1,0:08:00.27,0:08:01.23,Q0,,0,0,0,,Your cake!
+Dialogue: 1,0:08:01.23,0:08:01.98,Q0,,0,0,0,,Huh?
+Dialogue: 1,0:08:01.98,0:08:04.27,Q0,,0,0,0,,Um, your cake was freakin' delicious.
+Dialogue: 1,0:08:04.27,0:08:05.40,Q0,,0,0,0,,Thank you.
+Dialogue: 1,0:08:05.40,0:08:07.94,Q0,,0,0,0,,You're fantastic at baking sweets.
+Dialogue: 1,0:08:08.44,0:08:09.44,Q0,,0,0,0,,Mm...
+Dialogue: 1,0:08:09.44,0:08:10.56,Q0,,0,0,0,,Hnnnngh!
+Dialogue: 1,0:08:10.56,0:08:13.19,Q0,,0,0,0,,Doesn't it seem like she's\Nsuper on guard around me?
+Dialogue: 1,0:08:13.44,0:08:16.15,Q0,,0,0,0,,I knew it was a terrible idea\Nto reveal my feelings for her!
+Dialogue: 1,0:08:16.15,0:08:19.98,Q0,,0,0,0,,I didn't think I'd see her today.\NMy mind's totally blank!
+Dialogue: 1,0:08:19.98,0:08:20.98,Q0,,0,0,0,,Um...
+Dialogue: 1,0:08:21.44,0:08:22.44,Q0,,0,0,0,,What?
+Dialogue: 1,0:08:23.73,0:08:27.98,Q0,,0,0,0,,The girl you were with the other day\Ndidn't get upset, did she?
+Dialogue: 1,0:08:29.06,0:08:31.06,Q0,,0,0,0,,Is she talking about my sister?
+Dialogue: 1,0:08:31.06,0:08:33.40,Q0,,0,0,0,,Tell me! I want all the details!
+Dialogue: 1,0:08:33.73,0:08:36.98,Q0,,0,0,0,,She did strangle my neck,\Ncome to think of it!
+Dialogue: 1,0:08:37.94,0:08:39.52,Q0,,0,0,0,,But, you know...
+Dialogue: 1,0:08:39.52,0:08:40.98,Q0,,0,0,0,,Huh? Kohaku-chan?
+Dialogue: 1,0:08:40.98,0:08:43.65,Q0,,0,0,0,,I cannot express the depths of\Nmy remorse for what I did that day!
+Dialogue: 1,0:08:44.27,0:08:45.94,Q0,,0,0,0,,W-wait, wh-what?
+Dialogue: 1,0:08:45.94,0:08:47.77,Q0,,0,0,0,,Uh, what's wrong? What's this about?
+Dialogue: 1,0:08:47.77,0:08:49.40,Q0,,0,0,0,,Stop, stop! Get up!
+Dialogue: 1,0:08:49.40,0:08:51.44,Q0,,0,0,0,,It's my fault you got strangled.
+Dialogue: 1,0:08:51.44,0:08:54.02,Q0,,0,0,0,,How is that your fault?
+Dialogue: 1,0:08:55.06,0:08:56.65,Q0,,0,0,0,,It's all my fault.
+Dialogue: 1,0:08:56.94,0:08:58.94,Q0,,0,0,0,,But I absolutely didn't mean to intrude
+Dialogue: 1,0:08:58.94,0:09:01.56,Q0,,0,0,0,,during your stay-at-home date\Nwith your girlfriend!
+Dialogue: 1,0:09:01.56,0:09:02.94,Q0,,0,0,0,,Hold on!
+Dialogue: 1,0:09:02.94,0:09:03.90,Q0,,0,0,0,,Huh?
+Dialogue: 1,0:09:06.81,0:09:08.31,Q0,,0,0,0,,Your older sister?
+Dialogue: 1,0:09:12.35,0:09:14.90,Q0,,0,0,0,,Yes, my sister! She's family!
+Dialogue: 1,0:09:14.90,0:09:17.60,Q0,,0,0,0,,She just happened to stop by that day!
+Dialogue: 1,0:09:17.77,0:09:20.10,Q0,,0,0,0,,See, don't we look related?
+Dialogue: 1,0:09:20.10,0:09:21.73,Q0,,0,0,0,,Y-yeah, you do.
+Dialogue: 1,0:09:22.27,0:09:26.23,Q0,,0,0,0,,Of all people, it just had to be Kohaku-chan\Nwho had that misunderstanding!
+Dialogue: 1,0:09:26.23,0:09:28.15,Q0,,0,0,0,,No!
+Dialogue: 1,0:09:29.19,0:09:30.69,Q0,,0,0,0,,Thank goodness!
+Dialogue: 1,0:09:30.94,0:09:32.73,Q0,,0,0,0,,A-are you okay?
+Dialogue: 1,0:09:33.73,0:09:35.65,Q0,,0,0,0,,I was convinced that...
+Dialogue: 1,0:09:35.65,0:09:37.65,Q0,,0,0,0,,I'd barged in on your stay-at-home date
+Dialogue: 1,0:09:37.65,0:09:41.52,Q0,,0,0,0,,and forced you to take my homemade cake\Nin front of your girlfriend!
+Dialogue: 1,0:09:41.52,0:09:44.19,Q0,,0,0,0,,That would've been awful\Neven if I'd been crossdressing!
+Dialogue: 1,0:09:44.19,0:09:46.19,Q0,,0,0,0,,I-I understand.
+Dialogue: 1,0:09:48.98,0:09:52.15,Q0,,0,0,0,,But I get it now, she's family.
+Dialogue: 1,0:09:53.94,0:09:55.23,Q0,,0,0,0,,Thank goodness.
+Dialogue: 1,0:09:56.77,0:09:59.19,Q0,,0,0,0,,Sorry for making a fuss over nothing.
+Dialogue: 1,0:09:59.73,0:10:02.44,Q0,,0,0,0,,Oh, is it okay if I add more firewood?
+Dialogue: 1,0:10:02.44,0:10:03.40,Q0,,0,0,0,,Oh...
+Dialogue: 1,0:10:03.40,0:10:05.02,Q0,,0,0,0,,Mm...
+Dialogue: 1,0:10:05.02,0:10:05.94,Q0,,0,0,0,,Huh?
+Dialogue: 1,0:10:05.94,0:10:08.06,Q0,,0,0,0,,Uh, Hagi-san? What's wrong?
+Dialogue: 1,0:10:08.06,0:10:09.56,Q0,,0,0,0,,Oh, it's nothing.
+Dialogue: 1,0:10:11.77,0:10:14.60,Q0,,0,0,0,,She said, "Thank goodness..."\NWhat did she mean by that?
+Dialogue: 1,0:10:17.48,0:10:19.85,Q0,,0,0,0,,Um, hey, Kohaku-chan.
+Dialogue: 1,0:10:20.77,0:10:21.77,Q0,,0,0,0,,Yeah?
+Dialogue: 1,0:10:25.73,0:10:29.02,Q0,,0,0,0,,I think you already know...
+Dialogue: 1,0:10:29.52,0:10:32.06,Q0,,0,0,0,,about my feelings...
+Dialogue: 1,0:10:35.40,0:10:37.10,Q0,,0,0,0,,So if want to...
+Dialogue: 1,0:10:37.94,0:10:40.35,Q0,,0,0,0,,I-if you want to...
+Dialogue: 1,0:10:44.23,0:10:45.60,Q0,,0,0,0,,Hagi-san?
+Dialogue: 1,0:10:45.98,0:10:48.02,Q0,,0,0,0,,I got carried away!
+Dialogue: 1,0:10:48.02,0:10:51.60,Q0,,0,0,0,,Is now really the right time to say this?
+Dialogue: 1,0:10:55.98,0:10:57.56,Q0,,0,0,0,,Wait a sec.
+Dialogue: 1,0:10:59.48,0:11:01.15,Q0,,0,0,0,,Uh, huh?
+Dialogue: 1,0:11:01.90,0:11:02.90,Q0,,0,0,0,,Here ya go.
+Dialogue: 1,0:11:02.90,0:11:04.69,Q0,,0,0,0,,Huh? A marshmallow?
+Dialogue: 1,0:11:04.94,0:11:06.94,Q0,,0,0,0,,That's all I got right now,
+Dialogue: 1,0:11:06.94,0:11:10.27,Q0,,0,0,0,,but I'll make you some\Nsweets again if you want!
+Dialogue: 1,0:11:11.48,0:11:12.48,Q0,,0,0,0,,Tap, tap...
+Dialogue: 1,0:11:13.23,0:11:15.77,Q0,,0,0,0,,Tap, tap, tap, tap...
+Dialogue: 1,0:11:15.77,0:11:17.60,Q0,,0,0,0,,Do I need to keep pretending to hammer this?
+Dialogue: 1,0:11:18.65,0:11:20.56,Q0,,0,0,0,,I think you're good now.
+Dialogue: 1,0:11:30.35,0:11:32.19,Q0,,0,0,0,,Is everyone ready?
+Dialogue: 1,0:11:32.40,0:11:33.60,Q0,,0,0,0,,Yeah.
+Dialogue: 1,0:11:35.35,0:11:37.60,Q0,,0,0,0,,It's been so long since I've sled on grass.
+Dialogue: 1,0:11:37.60,0:11:38.81,Q0,,0,0,0,,Same.
+Dialogue: 1,0:11:38.81,0:11:41.10,Q0,,0,0,0,,I kinda feel scared.
+Dialogue: 1,0:11:41.60,0:11:43.77,Q0,,0,0,0,,Why are you two riding together?
+Dialogue: 1,0:11:43.77,0:11:46.27,Q0,,0,0,0,,There were only five sleds.
+Dialogue: 1,0:11:46.77,0:11:48.15,Q0,,0,0,0,,We simply had no choice.
+Dialogue: 1,0:11:48.15,0:11:51.60,Q0,,0,0,0,,All right, time to start round one\Nof the grass sled races!
+Dialogue: 1,0:11:51.60,0:11:53.85,Q0,,0,0,0,,Ready, set, go!
+Dialogue: 1,0:11:57.15,0:11:59.40,Q0,,0,0,0,,You look way too comfy holding onto him!
+Dialogue: 1,0:12:02.15,0:12:03.44,Q0,,0,0,0,,W-wait up!
+Dialogue: 1,0:12:02.15,0:12:03.44,Q14,,0,0,0,,H..Hagi-san?
+Dialogue: 1,0:12:03.44,0:12:07.94,Q0,,0,0,0,,S-s-someone stop me!
+Dialogue: 1,0:12:16.19,0:12:17.44,Q0,,0,0,0,,What a luxurious spread!
+Dialogue: 1,0:12:17.44,0:12:19.98,Q0,,0,0,0,,You ladies prepared this, right?
+Dialogue: 1,0:12:19.98,0:12:21.40,Q0,,0,0,0,,C-can we have some?
+Dialogue: 1,0:12:21.40,0:12:22.81,Q0,,0,0,0,,Of course.
+Dialogue: 1,0:12:25.15,0:12:27.19,Q0,,0,0,0,,We also made some toasted onigiri.
+Dialogue: 1,0:12:27.48,0:12:28.65,Q0,,0,0,0,,Woohoo!
+Dialogue: 1,0:12:28.65,0:12:30.19,Q0,,0,0,0,,Let's grill it all!
+Dialogue: 1,0:12:30.19,0:12:31.44,Q0,,0,0,0,,Yeah!
+Dialogue: 1,0:12:40.98,0:12:43.98,Q0,,0,0,0,,Isn't this not the time to\Nfocus on helping others?
+Dialogue: 1,0:12:44.31,0:12:46.19,Q0,,0,0,0,,Huh? What do you mean?
+Dialogue: 1,0:12:48.19,0:12:49.27,Q0,,0,0,0,,Hmph...
+Dialogue: 1,0:12:49.27,0:12:50.65,Q0,,0,0,0,,Do explain.
+Dialogue: 1,0:12:51.48,0:12:52.23,Q0,,0,0,0,,To be frank, those two are gonna be just fine.
+Dialogue: 1,0:12:52.23,0:12:54.69,Q0,,0,0,0,,To be frank, those two are gonna be just fine.
+Dialogue: 1,0:12:52.23,0:12:54.69,Q14,,0,0,0,,Er, you want me to have it?
+Dialogue: 1,0:12:52.23,0:12:54.69,Q0,,0,0,0,,Oh, take some shrimp. Is leaving the shell okay?
+Dialogue: 1,0:12:54.69,0:12:55.73,Q0,,0,0,0,,To be frank, those two are gonna be just fine.
+Dialogue: 1,0:12:54.69,0:12:55.73,Q14,,0,0,0,,Huh?
+Dialogue: 1,0:12:54.69,0:12:55.73,Q0,,0,0,0,,Take it, take it.
+Dialogue: 1,0:12:55.73,0:12:59.23,Q0,,0,0,0,,But in contrast with your situation,\NI thought he'd fall for you right away.
+Dialogue: 1,0:12:59.52,0:13:01.60,Q0,,0,0,0,,Yet, he's completely clueless.
+Dialogue: 1,0:13:01.60,0:13:02.73,Q0,,0,0,0,,Let's grill this pumpkin.
+Dialogue: 1,0:13:04.94,0:13:07.98,Q0,,0,0,0,,Well, I don't think this will be\Na straightforward matter.
+Dialogue: 1,0:13:07.98,0:13:09.98,Q0,,0,0,0,,But I guess I'm okay with\Nhow things are now.
+Dialogue: 1,0:13:12.27,0:13:14.90,Q0,,0,0,0,,I wanna be chill and\Ntake my time with my attack.
+Dialogue: 1,0:13:15.98,0:13:17.98,Q0,,0,0,0,,I don't want to mess this up.
+Dialogue: 1,0:13:19.73,0:13:21.69,Q0,,0,0,0,,Right, Tokiwa-kun?
+Dialogue: 1,0:13:22.06,0:13:23.35,Q0,,0,0,0,,Huh, what?
+Dialogue: 1,0:13:24.81,0:13:26.85,Q0,,0,0,0,,Asagi-kun, meat.
+Dialogue: 1,0:13:26.85,0:13:28.27,Q0,,0,0,0,,I got ya.
+Dialogue: 1,0:13:32.35,0:13:34.35,Q0,,0,0,0,,I'm stuffed!
+Dialogue: 1,0:13:35.52,0:13:37.40,Q0,,0,0,0,,Thanks for the food!
+Dialogue: 1,0:13:37.60,0:13:39.15,Q0,,0,0,0,,It was delicious!
+Dialogue: 1,0:13:39.15,0:13:40.98,Q0,,0,0,0,,Yeah, it really was!
+Dialogue: 1,0:13:42.77,0:13:44.94,Q0,,0,0,0,,I feel so happy.
+Dialogue: 1,0:13:45.19,0:13:47.06,Q0,,0,0,0,,I'll clean everything up.
+Dialogue: 1,0:13:47.06,0:13:48.56,Q0,,0,0,0,,You guys just kick back and relax.
+Dialogue: 1,0:13:48.56,0:13:50.27,Q0,,0,0,0,,Oh! I'll help!
+Dialogue: 1,0:13:50.27,0:13:51.10,Q0,,0,0,0,,But...
+Dialogue: 1,0:13:51.10,0:13:52.77,Q0,,0,0,0,,No, really, let me help.
+Dialogue: 1,0:13:52.77,0:13:55.06,Q0,,0,0,0,,I could never let Kohaku-chan\Nclean up all by herself!
+Dialogue: 1,0:13:55.52,0:13:57.44,Q0,,0,0,0,,Then I'll take out the trash.
+Dialogue: 1,0:13:57.44,0:13:58.69,Q0,,0,0,0,,And I'll...
+Dialogue: 1,0:13:58.69,0:14:01.10,Q0,,0,0,0,,I wanna grab some snacks from the store too.
+Dialogue: 1,0:14:01.10,0:14:02.40,Q0,,0,0,0,,Sounds like a plan.
+Dialogue: 1,0:14:02.40,0:14:03.94,Q0,,0,0,0,,We'll be back in a bit.
+Dialogue: 1,0:14:05.31,0:14:06.44,Q0,,0,0,0,,Thanks.
+Dialogue: 1,0:14:08.81,0:14:09.85,Q0,,0,0,0,,Oh, Fuji...
+Dialogue: 1,0:14:11.60,0:14:14.65,Q0,,0,0,0,,I'm glad Hagi seems to have cheered up.
+Dialogue: 1,0:14:16.65,0:14:19.31,Q0,,0,0,0,,It looks like they're getting along again, huh?
+Dialogue: 1,0:14:19.31,0:14:20.56,Q0,,0,0,0,,Yeah, it does.
+Dialogue: 1,0:14:21.02,0:14:23.56,Q0,,0,0,0,,Thanks. For everything.
+Dialogue: 1,0:14:23.56,0:14:26.23,Q0,,0,0,0,,I'm glad he's feeling better\Nbefore summer break starts.
+Dialogue: 1,0:14:28.44,0:14:29.56,Q0,,0,0,0,,Woah!
+Dialogue: 1,0:14:29.56,0:14:30.56,Q0,,0,0,0,,Tokiwa-kun?
+Dialogue: 1,0:14:31.19,0:14:32.90,Q0,,0,0,0,,Suo-san, look up!
+Dialogue: 1,0:14:41.85,0:14:43.02,Q0,,0,0,0,,Wow...
+Dialogue: 1,0:14:46.94,0:14:49.90,Q0,,0,0,0,,That's incredible. I can't believe my eyes.
+Dialogue: 1,0:14:50.56,0:14:54.56,Q0,,0,0,0,,It's been so long since I've\Nadmired the night sky.
+Dialogue: 1,0:14:54.85,0:14:56.19,Q0,,0,0,0,,Me too.
+Dialogue: 1,0:15:01.31,0:15:04.73,Q0,,0,0,0,,Who would've thought I'd be looking\Nat the stars with you, Suo-san.
+Dialogue: 1,0:15:05.23,0:15:08.06,Q0,,0,0,0,,Even a few months ago,\NI would've never imagined it.
+Dialogue: 1,0:15:09.73,0:15:11.10,Q0,,0,0,0,,Yeah, me neither.
+Dialogue: 1,0:15:13.81,0:15:17.40,Q0,,0,0,0,,Maybe if it were less cloudy\Nwe could see some constellations.
+Dialogue: 1,0:15:17.40,0:15:18.81,Q0,,0,0,0,,Yeah.
+Dialogue: 1,0:15:20.15,0:15:21.35,Q0,,0,0,0,,Oh, but...
+Dialogue: 1,0:15:21.90,0:15:22.85,Q0,,0,0,0,,Look!
+Dialogue: 1,0:15:28.81,0:15:31.81,Q0,,0,0,0,,The moon is so beautiful tonight.
+Dialogue: 1,0:15:40.56,0:15:43.15,Q0,,0,0,0,,That's such a romantic way\Nto confess your feelings.
+Dialogue: 1,0:15:45.81,0:15:47.73,Q0,,0,0,0,,C-confess my feelings?
+Dialogue: 1,0:15:47.73,0:15:48.81,Q0,,0,0,0,,What do you mean?
+Dialogue: 1,0:15:48.81,0:15:52.15,Q0,,0,0,0,,Oh, it's a famous Natsume Soseki quote.
+Dialogue: 1,0:15:52.44,0:15:53.69,Q0,,0,0,0,,Do you not know it?
+Dialogue: 1,0:15:53.69,0:15:54.90,Q0,,0,0,0,,Natsume...
+Dialogue: 1,0:15:55.40,0:15:56.40,Q0,,0,0,0,,Oh!
+Dialogue: 1,0:15:57.40,0:15:58.60,Q0,,0,0,0,,I didn't mean it like that!
+Dialogue: 1,0:15:58.60,0:16:00.40,Q0,,0,0,0,,I genuinely thought it was beautiful!
+Dialogue: 1,0:16:00.40,0:16:02.27,Q0,,0,0,0,,I didn't mean anything deeper than that!
+Dialogue: 1,0:16:03.31,0:16:05.48,Q0,,0,0,0,,I know. I was messing with you.
+Dialogue: 1,0:16:05.65,0:16:08.85,Q0,,0,0,0,,You're not the type of guy who'd say\Nsomething like that anyway.
+Dialogue: 1,0:16:09.77,0:16:12.15,Q0,,0,0,0,,I'm so relieved no one else is around.
+Dialogue: 1,0:16:12.15,0:16:14.06,Q0,,0,0,0,,I'd die if that happened on campus.
+Dialogue: 1,0:16:14.06,0:16:16.73,Q0,,0,0,0,,But it really is beautiful, huh?
+Dialogue: 1,0:16:16.73,0:16:18.15,Q0,,0,0,0,,Yeah, it really is.
+Dialogue: 1,0:16:19.90,0:16:20.98,Q0,,0,0,0,,Yeah.
+Dialogue: 1,0:16:21.44,0:16:22.06,Q0,,0,0,0,,Eek.
+Dialogue: 1,0:16:26.81,0:16:30.44,Q0,,0,0,0,,The moon is beautiful tonight, isn't it?
+Dialogue: 1,0:16:32.98,0:16:35.15,Q0,,0,0,0,,Huh? What?
+Dialogue: 1,0:16:36.48,0:16:37.48,Q0,,0,0,0,,Um...
+Dialogue: 1,0:16:38.10,0:16:39.65,Q0,,0,0,0,,Suo-sa-
+Dialogue: 1,0:16:39.65,0:16:41.40,Q0,,0,0,0,,We're back!
+Dialogue: 1,0:16:44.23,0:16:46.15,Q0,,0,0,0,,Hey, did you guys look at the sky?
+Dialogue: 1,0:16:46.15,0:16:47.65,Q0,,0,0,0,,You can see the stars so clearly!
+Dialogue: 1,0:16:48.44,0:16:50.65,Q0,,0,0,0,,We were just looking at them...
+Dialogue: 1,0:16:50.65,0:16:51.65,Q0,,0,0,0,,Oh, I see.
+Dialogue: 1,0:16:52.85,0:16:55.10,Q0,,0,0,0,,What happened to being chill\Nand taking your time?
+Dialogue: 1,0:16:55.10,0:16:57.10,Q0,,0,0,0,,This is me being chill.
+Dialogue: 1,0:16:57.10,0:16:58.06,Q0,,0,0,0,,Ah.
+Dialogue: 1,0:16:59.65,0:17:02.06,Q0,,0,0,0,,It'd be a waste to sleep now!
+Dialogue: 1,0:17:02.52,0:17:05.06,Q0,,0,0,0,,We still have some time until lights out,
+Dialogue: 1,0:17:05.06,0:17:07.27,Q0,,0,0,0,,so let's soak up the view while we can.
+Dialogue: 1,0:17:07.27,0:17:08.19,Q0,,0,0,0,,What?
+Dialogue: 1,0:17:09.19,0:17:11.19,Q0,,0,0,0,,We're not going home tonight?
+Dialogue: 1,0:17:11.69,0:17:13.23,Q0,,0,0,0,,We're sleeping in our tents tonight.
+Dialogue: 1,0:17:13.23,0:17:14.77,Q0,,0,0,0,,Sleeping in our tents?
+Dialogue: 1,0:17:14.77,0:17:16.06,Q0,,0,0,0,,You boys are sleeping in\Nthe tent next to ours.
+Dialogue: 1,0:17:16.06,0:17:17.69,Q0,,0,0,0,,The tent next to yours?
+Dialogue: 1,0:17:18.10,0:17:20.06,Q0,,0,0,0,,I brought my pillow!
+Dialogue: 1,0:17:22.77,0:17:25.27,Q0,,0,0,0,,Sh-she surprised me...
+Dialogue: 1,0:17:25.98,0:17:27.15,Q0,,0,0,0,,But...
+Dialogue: 1,0:17:27.81,0:17:32.27,Q0,,0,0,0,,She looks nice in the moonlight.
+Dialogue: 1,0:17:41.15,0:17:44.27,Q0,,0,0,0,,I didn't even get a wink of sleep.
+Dialogue: 1,0:17:48.44,0:17:51.48,Q0,,0,0,0,,Tokiwa and Asagi both fell asleep quickly.
+Dialogue: 1,0:17:51.48,0:17:53.19,Q0,,0,0,0,,What's their deal?
+Dialogue: 1,0:17:54.40,0:17:57.60,Q0,,0,0,0,,Kohaku-chan and the others are\Nsleeping in the tent next to ours.
+Dialogue: 1,0:17:57.90,0:17:59.85,Q0,,0,0,0,,It makes me a little nervous.
+Dialogue: 1,0:18:01.10,0:18:05.35,Q0,,0,0,0,,Maybe I'm the only one who's\Nhyperaware of that?
+Dialogue: 1,0:18:06.31,0:18:10.31,Q0,,0,0,0,,What's my deal? This is embarrassing!
+Dialogue: 1,0:18:10.31,0:18:12.98,Q0,,0,0,0,,I'm so hyperaware\Nthat I can't sleep like a kid!
+Dialogue: 1,0:18:12.98,0:18:15.40,Q0,,0,0,0,,I wanna sleep, but I just can't!
+Dialogue: 1,0:18:15.40,0:18:18.85,Q0,,0,0,0,,I-I-I'm totally not hoping to run into\NKohaku-chan once she wakes up!
+Dialogue: 1,0:18:18.85,0:18:22.77,Q0,,0,0,0,,Chirp, chirp, chirp.
+Dialogue: 1,0:18:23.10,0:18:25.73,Q0,,0,0,0,,Don't act all lovey-dovey in front of me!
+Dialogue: 1,0:18:25.73,0:18:28.19,Q0,,0,0,0,,Knock it off with the canoodling!
+Dialogue: 1,0:18:28.19,0:18:29.44,Q0,,0,0,0,,Damn you!
+Dialogue: 1,0:18:33.06,0:18:33.98,Q0,,0,0,0,,Oh!
+Dialogue: 1,0:18:33.98,0:18:35.15,Q0,,0,0,0,,That reminds me...
+Dialogue: 1,0:18:36.52,0:18:39.77,Q0,,0,0,0,,Kohaku-chan likes cute things.
+Dialogue: 1,0:18:43.40,0:18:45.27,Q0,,0,0,0,,Look at the sparrows I saw this morning!
+Dialogue: 1,0:18:45.27,0:18:47.48,Q0,,0,0,0,,Aww, how cute!
+Dialogue: 1,0:18:49.10,0:18:52.48,Q0,,0,0,0,,I'll show her a picture.\NThat'll bring a smile to her face.
+Dialogue: 1,0:18:59.10,0:19:00.10,Q0,,0,0,0,,Um...
+Dialogue: 1,0:19:00.90,0:19:02.31,Q0,,0,0,0,,Good morning.
+Dialogue: 1,0:19:06.02,0:19:08.69,Q0,,0,0,0,,K..K..Kohaku-chan!
+Dialogue: 1,0:19:08.69,0:19:09.69,Q0,,0,0,0,,Good morning!
+Dialogue: 1,0:19:09.69,0:19:11.73,Q0,,0,0,0,,You're an early riser, Hagi-san.
+Dialogue: 1,0:19:12.10,0:19:13.81,Q0,,0,0,0,,It's five in the morning.
+Dialogue: 1,0:19:16.81,0:19:19.65,Q0,,0,0,0,,I'd rather die than admit\NI couldn't fall asleep.
+Dialogue: 1,0:19:20.15,0:19:22.65,Q0,,0,0,0,,K..Kohaku-chan, you also get up early.
+Dialogue: 1,0:19:22.65,0:19:24.48,Q0,,0,0,0,,She's already dressed in men's clothing...
+Dialogue: 1,0:19:24.48,0:19:26.52,Q0,,0,0,0,,It's what I always do.
+Dialogue: 1,0:19:27.02,0:19:29.52,Q0,,0,0,0,,I thought I'd get ready and take a walk.
+Dialogue: 1,0:19:30.52,0:19:32.35,Q0,,0,0,0,,I spotted you,
+Dialogue: 1,0:19:33.44,0:19:35.60,Q0,,0,0,0,,so I decided to come over and say hi.
+Dialogue: 1,0:19:37.77,0:19:39.52,Q0,,0,0,0,,Decided to come over and say hi?
+Dialogue: 1,0:19:39.52,0:19:42.10,Q0,,0,0,0,,This is overwhelming at this ungodly hour...
+Dialogue: 1,0:19:43.10,0:19:44.56,Q0,,0,0,0,,Can I sit next to you?
+Dialogue: 1,0:19:44.56,0:19:45.73,Q0,,0,0,0,,Yeah.
+Dialogue: 1,0:19:49.31,0:19:51.56,Q0,,0,0,0,,How did you like camping?
+Dialogue: 1,0:19:51.56,0:19:52.44,Q0,,0,0,0,,Huh?
+Dialogue: 1,0:19:52.44,0:19:54.35,Q0,,0,0,0,,Oh, i-it was fun.
+Dialogue: 1,0:19:54.35,0:19:55.77,Q0,,0,0,0,,You think so?
+Dialogue: 1,0:19:58.23,0:20:02.23,Q0,,0,0,0,,When Suo-san told me to keep it a secret\Nthat we were tagging along,
+Dialogue: 1,0:20:02.23,0:20:04.48,Q0,,0,0,0,,I was worried how that would turn out.
+Dialogue: 1,0:20:05.73,0:20:08.27,Q0,,0,0,0,,I'm glad we got a chance to talk things over.
+Dialogue: 1,0:20:08.77,0:20:09.90,Q0,,0,0,0,,Me too.
+Dialogue: 1,0:20:11.40,0:20:12.44,Q0,,0,0,0,,Oh...
+Dialogue: 1,0:20:13.10,0:20:14.73,Q0,,0,0,0,,The weather's nice.
+Dialogue: 1,0:20:15.31,0:20:21.19,Q0,,0,0,0,,I feel like Kohaku-chan's voice is a little lower\Nthan usual because it's morning.
+Dialogue: 1,0:20:21.85,0:20:27.40,Q0,,0,0,0,,I like eating food around an open fire\Nand gazing at the night sky.
+Dialogue: 1,0:20:30.94,0:20:31.98,Q0,,0,0,0,,Somehow...
+Dialogue: 1,0:20:31.98,0:20:36.10,Q0,,0,0,0,,But I like camping at this time of day the best.
+Dialogue: 1,0:20:36.44,0:20:38.23,Q0,,0,0,0,,...listening to her is...
+Dialogue: 1,0:20:38.69,0:20:40.40,Q0,,0,0,0,,Isn't it peaceful and relaxing?
+Dialogue: 1,0:20:43.98,0:20:45.10,Q0,,0,0,0,,Mhmm.
+Dialogue: 1,0:20:45.90,0:20:49.81,Q0,,0,0,0,,Eating breakfast out in nature like this is nice.
+Dialogue: 1,0:20:49.81,0:20:53.85,Q0,,0,0,0,,But it looks like it'll be a while\Nbefore the others wake up.
+Dialogue: 1,0:20:53.85,0:20:55.85,Q0,,0,0,0,,I'm getting a little hungry,\Nso I want to have something befo-
+Dialogue: 1,0:20:55.85,0:20:56.81,Q0,,0,0,0,,Oh?
+Dialogue: 1,0:21:03.15,0:21:04.77,Q0,,0,0,0,,Huh? Hagi-san?
+Dialogue: 1,0:21:13.23,0:21:14.56,Q0,,0,0,0,,He's asleep?!
+Dialogue: 1,0:21:16.90,0:21:18.90,Q0,,0,0,0,,Wh-why did he suddenly...?
+Dialogue: 1,0:21:20.27,0:21:22.23,Q0,,0,0,0,,Um, Hagi-san...
+Dialogue: 1,0:21:38.02,0:21:40.48,Q0,,0,0,0,,What should I do about this?
+Dialogue: 1,0:23:20.52,0:23:21.94,Q0,,0,0,0,,Morning!
+Dialogue: 1,0:23:21.94,0:23:23.06,Q0,,0,0,0,,Oh?
+Dialogue: 1,0:23:23.06,0:23:25.15,Q0,,0,0,0,,Where are Kohaku and Hagi-kun?
+Dialogue: 1,0:23:26.15,0:23:28.44,Q0,,0,0,0,,Camping was so much freakin' fun!
+Dialogue: 1,0:23:28.44,0:23:29.48,Q0,,0,0,0,,I wanna go camping again!
+Dialogue: 1,0:23:29.48,0:23:30.35,Q0,,0,0,0,,Wait, no!
+Dialogue: 1,0:23:30.35,0:23:31.40,Q0,,0,0,0,,Not just the two of us!
+Dialogue: 1,0:23:31.40,0:23:33.19,Q0,,0,0,0,,All six of us!
+Dialogue: 1,0:23:33.19,0:23:35.65,Q0,,0,0,0,,Next time I want to grill some pork!
+Dialogue: 1,0:23:35.65,0:23:36.85,Q0,,0,0,0,,We definitely will!
+Dialogue: 1,0:23:36.85,0:23:40.40,Q0,,0,0,0,,Next time: "That Time I Went to Campus and..."
+Dialogue: 0,0:02:23.44,0:02:27.73,Q1,,0,0,0,,{\pos(768,604.8)}{\an7}That Time I Went Camping and...
+Dialogue: 0,0:03:27.27,0:03:29.52,Q2,,0,0,0,,{\pos(729.6,57.6)}{\an7}Bang
+Dialogue: 0,0:04:20.52,0:04:21.69,Q3,,0,0,0,,{\pos(384,57.6)}{\an7}Urk
+Dialogue: 0,0:05:36.77,0:05:38.19,Q4,,0,0,0,,{\pos(102.4,338.4)}{\an7}Reception desk
+Dialogue: 0,0:05:36.77,0:05:38.19,Q4,,0,0,0,,{\pos(102.4,388.8)}{\an7}Store
+Dialogue: 0,0:05:36.77,0:05:38.19,Q4,,0,0,0,,{\pos(102.4,439.2)}{\an7}This way
+Dialogue: 0,0:06:09.06,0:06:19.06,Q5,,0,0,0,,{\pos(140.8,136.8)}{\an7}Mutter
+Dialogue: 0,0:06:59.10,0:06:59.48,Q6,,0,0,0,,{\pos(755.2,266.4)}{\an7}Ah
+Dialogue: 0,0:07:46.73,0:07:47.65,Q7,,0,0,0,,{\pos(576,136.8)}{\an7}Silence
+Dialogue: 0,0:08:01.31,0:08:01.81,Q8,,0,0,0,,{\pos(640,216)}{\an7}Jolt
+Dialogue: 0,0:08:08.19,0:08:08.44,Q9,,0,0,0,,{\pos(601.6,266.4)}{\an7}Ba-dump
+Dialogue: 0,0:08:08.69,0:08:08.94,Q9,,0,0,0,,{\pos(601.6,266.4)}{\an7}Ba-dump
+Dialogue: 0,0:08:09.19,0:08:09.44,Q9,,0,0,0,,{\pos(601.6,266.4)}{\an7}Ba-dump
+Dialogue: 0,0:08:09.69,0:08:09.94,Q9,,0,0,0,,{\pos(601.6,266.4)}{\an7}Ba-dump
+Dialogue: 0,0:08:10.19,0:08:10.44,Q9,,0,0,0,,{\pos(601.6,266.4)}{\an7}Ba-dump
+Dialogue: 0,0:08:10.69,0:08:10.94,Q9,,0,0,0,,{\pos(601.6,266.4)}{\an7}Ba-dump
+Dialogue: 0,0:08:11.19,0:08:11.44,Q9,,0,0,0,,{\pos(601.6,266.4)}{\an7}Ba-dump
+Dialogue: 0,0:08:11.69,0:08:11.94,Q9,,0,0,0,,{\pos(601.6,266.4)}{\an7}Ba-dump
+Dialogue: 0,0:08:12.19,0:08:12.44,Q9,,0,0,0,,{\pos(601.6,266.4)}{\an7}Ba-dump
+Dialogue: 0,0:08:12.69,0:08:12.94,Q9,,0,0,0,,{\pos(601.6,266.4)}{\an7}Ba-dump
+Dialogue: 0,0:08:13.19,0:08:13.44,Q9,,0,0,0,,{\pos(601.6,266.4)}{\an7}Ba-dump
+Dialogue: 0,0:08:13.69,0:08:13.94,Q9,,0,0,0,,{\pos(601.6,266.4)}{\an7}Ba-dump
+Dialogue: 0,0:08:36.31,0:08:36.69,Q10,,0,0,0,,{\pos(627.2,158.4)}{\an7}Jolt
+Dialogue: 0,0:09:25.73,0:09:28.15,Q11,,0,0,0,,{\pos(640,165.6)}{\an7}No!
+Dialogue: 0,0:09:35.90,0:09:36.15,Q12,,0,0,0,,{\pos(524.8,316.8)}{\an7}Ba-dump
+Dialogue: 0,0:09:36.40,0:09:36.65,Q12,,0,0,0,,{\pos(524.8,316.8)}{\an7}Ba-dump
+Dialogue: 0,0:09:36.90,0:09:37.15,Q12,,0,0,0,,{\pos(524.8,316.8)}{\an7}Ba-dump
+Dialogue: 0,0:09:37.40,0:09:37.65,Q12,,0,0,0,,{\pos(524.8,316.8)}{\an7}Ba-dump
+Dialogue: 0,0:09:37.90,0:09:38.15,Q12,,0,0,0,,{\pos(524.8,316.8)}{\an7}Ba-dump
+Dialogue: 0,0:09:38.40,0:09:38.65,Q12,,0,0,0,,{\pos(524.8,316.8)}{\an7}Ba-dump
+Dialogue: 0,0:09:38.90,0:09:39.15,Q12,,0,0,0,,{\pos(524.8,316.8)}{\an7}Ba-dump
+Dialogue: 0,0:09:39.40,0:09:39.65,Q12,,0,0,0,,{\pos(524.8,316.8)}{\an7}Ba-dump
+Dialogue: 0,0:09:39.90,0:09:40.15,Q12,,0,0,0,,{\pos(524.8,316.8)}{\an7}Ba-dump
+Dialogue: 0,0:09:40.40,0:09:40.65,Q12,,0,0,0,,{\pos(524.8,316.8)}{\an7}Ba-dump
+Dialogue: 0,0:09:40.90,0:09:41.15,Q12,,0,0,0,,{\pos(524.8,316.8)}{\an7}Ba-dump
+Dialogue: 0,0:09:41.40,0:09:41.65,Q12,,0,0,0,,{\pos(524.8,316.8)}{\an7}Ba-dump
+Dialogue: 0,0:10:02.90,0:10:05.02,Q13,,0,0,0,,{\pos(499.2,165.6)}{\an7}Stare
+Dialogue: 0,0:12:47.06,0:12:48.19,Q15,,0,0,0,,{\pos(652.8,86.4)}{\an7}Stare
+Dialogue: 0,0:14:10.02,0:14:10.77,Q16,,0,0,0,,{\pos(499.2,158.4)}{\an7}Slide
+Dialogue: 0,0:15:43.15,0:15:44.40,Q17,,0,0,0,,{\pos(166.4,79.2)}{\an7}Choke
+Dialogue: 0,0:15:55.40,0:15:57.15,Q18,,0,0,0,,{\pos(128,374.4)}{\an7}The moon is
+Dialogue: 0,0:15:55.40,0:15:57.15,Q18,,0,0,0,,{\pos(128,410.4)}{\an7}beautiful, isn't it?
+Dialogue: 0,0:16:47.65,0:16:51.65,Q19,,0,0,0,,{\pos(896,187.2)}{\an7}Ba-dump
+Dialogue: 0,0:17:16.06,0:17:17.69,Q20,,0,0,0,,{\pos(640,280.8)}{\an7}What?!
+Dialogue: 0,0:18:07.56,0:18:17.85,Q21,,0,0,0,,{\pos(960,158.4)}{\an7}Wha-?! Wha-?!
+Dialogue: 0,0:19:06.27,0:19:06.90,Q22,,0,0,0,,{\pos(947.2,136.8)}{\an7}Clatter
+Dialogue: 0,0:21:06.15,0:21:06.77,Q23,,0,0,0,,{\pos(1011.2,165.6)}{\an7}Snore
+Dialogue: 0,0:21:07.19,0:21:07.77,Q24,,0,0,0,,{\pos(601.6,100.8)}{\an7}Snooze
+Dialogue: 0,0:21:08.40,0:21:09.06,Q23,,0,0,0,,{\pos(972.8,201.6)}{\an7}Snore
+Dialogue: 0,0:21:09.44,0:21:10.06,Q24,,0,0,0,,{\pos(601.6,79.2)}{\an7}Snooze
+Dialogue: 0,0:21:10.94,0:21:11.60,Q25,,0,0,0,,{\pos(960,187.2)}{\an7}Snore
+Dialogue: 0,0:23:20.52,0:23:25.98,Q26,,0,0,0,,{\pos(960,79.2)}{\an7}Morning!
+Dialogue: 0,0:23:20.52,0:23:25.98,Q26,,0,0,0,,{\pos(550.4,115.2)}{\an7}Oh? Where are Kohaku
+Dialogue: 0,0:23:20.52,0:23:25.98,Q26,,0,0,0,,{\pos(550.4,151.2)}{\an7}and Hagi-kun?
+Dialogue: 0,0:23:38.02,0:23:40.40,Q27,,0,0,0,,{\pos(307.2,489.6)}{\an7}That Time I Went to Campus and...
+
