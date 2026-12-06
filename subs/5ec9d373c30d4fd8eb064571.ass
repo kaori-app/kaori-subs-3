@@ -1,0 +1,389 @@
+[Script Info]
+Title: HorribleSubs
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 848
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main Dialogue,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: Signs,Open Sans Semibold,30,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,2,0,8,27,27,24,1
+Style: Main Dialogue Top,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,3,3,33,1
+Style: Internal Dialogue,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,1,0,0,100,100,0,0,1,2,1,2,3,3,33,1
+Style: Internal Dialogue Top,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,1,0,0,100,100,0,0,1,2,1,8,3,3,33,1
+Style: Episode Number,Open Sans Semibold,30,&H00CCCCCC,&H000000FF,&H0000005F,&H00000000,1,0,0,0,100,100,0,0,1,2,0,9,27,116,184,1
+Style: Episode Title,Open Sans Semibold,33,&H0000005F,&H000000FF,&H00CCCCCC,&H00000000,1,0,0,0,100,100,0,0,1,2,0,7,133,27,32,1
+Style: Flashback Dialogue,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00313335,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,3,3,33,1
+Style: Chart Sign 1,Open Sans Semibold,32,&H00CDFCFD,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,7,27,27,16,1
+Style: Chart Sign 2,Open Sans Semibold,30,&H006464CE,&H000000FF,&H00000000,&H00FFFFFF,1,0,0,0,100,100,0,0,1,0,1,8,27,133,273,1
+Style: Chart Sign 3,Open Sans Semibold,30,&H00CDFCFD,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,8,373,27,24,1
+Style: Chart Sign 4,Open Sans Semibold,32,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,8,27,67,87,1
+Style: Chart Sign 5,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,8,427,27,240,1
+Style: Chart Sign 6,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,1,27,27,107,1
+Style: Chart Sign 7,Open Sans Semibold,24,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,1,0,0,0,100,100,0,0,1,1,0,7,27,27,293,1
+Style: Chart Sign 8,Open Sans Semibold,33,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,7,133,27,120,1
+Style: Chart Sign 9,Open Sans Semibold,33,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,7,227,27,273,1
+Style: Chart Sign 10,Open Sans Semibold,36,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,1,0,0,0,100,100,0,0,1,1,0,2,27,27,133,1
+Style: Chart Sign 11,Open Sans Semibold,24,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,1,0,0,0,100,100,0,0,1,1,0,9,27,27,24,1
+Style: Chart Sign 12,Open Sans Semibold,33,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,9,27,147,120,1
+Style: Chart Sign 13,Open Sans Semibold,33,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,9,27,173,253,1
+Style: Chart Sign 14,Open Sans Semibold,27,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,1,0,0,0,100,100,0,0,1,1,0,8,147,27,233,1
+Style: Chart Sign 15,Open Sans Semibold,36,&H00579FB2,&H000000FF,&H00FFFFFF,&H00000000,1,0,0,0,100,100,0,0,1,0,0,7,53,27,293,1
+Style: Chart Sign 16,Open Sans Semibold,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,1,53,173,43,1
+Style: Chart Sign 17,Open Sans Semibold,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,1,53,27,73,1
+Style: Chart Sign 18,Open Sans Semibold,27,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,8,27,240,187,1
+Style: Chart Sign 19,Open Sans Semibold,27,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,8,27,373,187,1
+Style: Chart Sign 20,Open Sans Semibold,30,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,8,80,27,240,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:04.71,0:00:07.13,Main Dialogue,Nagamasa,0000,0000,0000,,Beginning today, our enemy is
+Dialogue: 0,0:00:07.13,0:00:09.00,Main Dialogue,Nagamasa,0000,0000,0000,,Nobunaga Oda!
+Dialogue: 0,0:00:09.00,0:00:13.67,Internal Dialogue,Narrator,0000,0000,0000,,With Nagamasa Azai's unbelievable betrayal,\NSaburo is put in a tight situation.
+Dialogue: 0,0:00:14.66,0:00:20.72,Internal Dialogue,Narrator,0000,0000,0000,,But with the success of Hideyoshi and \Nhis men, they manage to make it to Kyoto.
+Dialogue: 0,0:00:22.02,0:00:24.06,Main Dialogue,Saburo,0000,0000,0000,,We'll fight Azai, and win.
+Dialogue: 0,0:00:24.70,0:00:28.58,Main Dialogue,Saburo,0000,0000,0000,,I have to conquer Japan, after all.
+Dialogue: 0,0:00:28.58,0:00:32.53,Internal Dialogue,Narrator,0000,0000,0000,,But that was just the beginning \Nof a thorny road.
+Dialogue: 0,0:00:34.25,0:00:35.03,Main Dialogue,Hori,0000,0000,0000,,My lord.
+Dialogue: 0,0:00:36.01,0:00:37.32,Main Dialogue,Saburo,0000,0000,0000,,Hey, Kyu-chan!
+Dialogue: 0,0:00:37.59,0:00:39.08,Main Dialogue,Narrator,0000,0000,0000,,Saburo's assistant,
+Dialogue: 0,0:00:39.93,0:00:41.45,Main Dialogue,Narrator,0000,0000,0000,,Hidemasa Hori.
+Dialogue: 0,0:00:41.45,0:00:43.44,Main Dialogue,Narrator,0000,0000,0000,,Commonly known as Kyutaro.
+Dialogue: 0,0:00:43.88,0:00:46.17,Main Dialogue,Hori,0000,0000,0000,,Takenaka-dono has arrived.
+Dialogue: 0,0:00:46.42,0:00:48.67,Main Dialogue,Saburo,0000,0000,0000,,Great! Is Hanbei-chan back?
+Dialogue: 0,0:00:50.20,0:00:52.09,Main Dialogue,Hanbei,0000,0000,0000,,Omi, the Kamaha Castle lord,
+Dialogue: 0,0:00:52.09,0:00:56.68,Main Dialogue,Hanbei,0000,0000,0000,,and Hori Hidemura have declared \Nthat they are betraying you.
+Dialogue: 0,0:00:56.68,0:01:00.01,Main Dialogue,Hanbei,0000,0000,0000,,I believe the path is now clear for \Npunitive action against the Azai family.
+Dialogue: 0,0:01:00.01,0:01:02.06,Main Dialogue,Saburo,0000,0000,0000,,Yep. Thanks, Hanbei-chan.
+Dialogue: 0,0:01:02.06,0:01:02.97,Main Dialogue,Saburo,0000,0000,0000,,Good work.
+Dialogue: 0,0:01:03.43,0:01:06.19,Main Dialogue,Micchan,0000,0000,0000,,So you had ordered \NTakenaka-dono to strategize.
+Dialogue: 0,0:01:06.65,0:01:07.95,Main Dialogue,Saburo,0000,0000,0000,,Yep.
+Dialogue: 0,0:01:07.95,0:01:10.52,Main Dialogue,Tsune,0000,0000,0000,,Then, my lord, we are finally —
+Dialogue: 0,0:01:11.20,0:01:12.05,Main Dialogue,Saburo,0000,0000,0000,,Yep.
+Dialogue: 0,0:01:12.97,0:01:14.40,Main Dialogue,Saburo,0000,0000,0000,,We're moving out.
+Dialogue: 0,0:01:23.20,0:01:24.95,Episode Number,Text,0000,0000,0000,,Episode 9
+Dialogue: 0,0:01:23.20,0:01:24.95,Episode Title,Text,0000,0000,0000,,A Thorny Road
+Dialogue: 0,0:01:25.82,0:01:27.96,Main Dialogue,Saburo,0000,0000,0000,,Odani Castle, huh?
+Dialogue: 0,0:01:28.34,0:01:31.13,Main Dialogue,Saburo,0000,0000,0000,,That whole mountain \Nis a castle, isn't it?
+Dialogue: 0,0:01:31.13,0:01:34.67,Main Dialogue,Saburo,0000,0000,0000,,People in the Warring States period \Nsure were impressive.
+Dialogue: 0,0:01:34.67,0:01:38.86,Main Dialogue,Saburo,0000,0000,0000,,They've gone and carved out a mountain to \Nbuild a castle, without machines or anything.
+Dialogue: 0,0:01:38.86,0:01:41.85,Main Dialogue,Tsune,0000,0000,0000,,Why are you so impressed, \Nall of a sudden?
+Dialogue: 0,0:01:41.85,0:01:45.39,Main Dialogue,Shibata,0000,0000,0000,,My lord, it will be difficult \Nto take that castle.
+Dialogue: 0,0:01:45.90,0:01:49.90,Main Dialogue,Saburo,0000,0000,0000,,Yeah, attacking it now \Nwouldn't work.
+Dialogue: 0,0:01:52.96,0:01:55.95,Main Dialogue,Oichi,0000,0000,0000,,The Oda army is over there, correct?
+Dialogue: 0,0:01:55.95,0:01:56.98,Main Dialogue,A,0000,0000,0000,,Yes.
+Dialogue: 0,0:02:01.36,0:02:04.36,Main Dialogue,Oichi,0000,0000,0000,,Brother!
+Dialogue: 0,0:02:11.08,0:02:12.56,Main Dialogue,Saburo,0000,0000,0000,,Oi-cchan?
+Dialogue: 0,0:02:12.56,0:02:13.69,Main Dialogue,Hori,0000,0000,0000,,What?
+Dialogue: 0,0:02:13.69,0:02:16.96,Main Dialogue,Saburo,0000,0000,0000,,I thought I heard \NOi-cchan calling me.
+Dialogue: 0,0:02:19.65,0:02:22.62,Main Dialogue,Nagamasa,0000,0000,0000,,Do you want to return \Nto your brother, Oichi?
+Dialogue: 0,0:02:25.51,0:02:26.47,Main Dialogue,A,0000,0000,0000,,My lord!
+Dialogue: 0,0:02:26.74,0:02:29.55,Main Dialogue,A,0000,0000,0000,,There's a fire in the castle town!
+Dialogue: 0,0:02:32.64,0:02:35.27,Main Dialogue,Narrator,0000,0000,0000,,They're trying to lure me \Nout of the castle.
+Dialogue: 0,0:02:35.67,0:02:38.36,Main Dialogue,Oichi,0000,0000,0000,,Nagamasa-dono, let us surrender.
+Dialogue: 0,0:02:39.23,0:02:40.78,Main Dialogue,Nagamasa,0000,0000,0000,,Wait here, Oichi.
+Dialogue: 0,0:02:41.80,0:02:46.20,Main Dialogue,Nagamasa,0000,0000,0000,,This is the war in which I will finally \Nbring home Nobunaga's head.
+Dialogue: 0,0:02:46.97,0:02:48.25,Main Dialogue,Oichi,0000,0000,0000,,I don't want that!
+Dialogue: 0,0:02:50.53,0:02:54.00,Main Dialogue,Hori,0000,0000,0000,,My lord, there is no sign that \NAzai will leave the castle.
+Dialogue: 0,0:02:54.57,0:02:56.91,Main Dialogue,Shibata,0000,0000,0000,,So he cannot be lured out.
+Dialogue: 0,0:02:58.22,0:02:59.20,Main Dialogue,Saburo,0000,0000,0000,,All right.
+Dialogue: 0,0:02:59.96,0:03:00.72,Main Dialogue,Saburo,0000,0000,0000,,New plan.
+Dialogue: 0,0:03:02.84,0:03:04.45,Main Dialogue,Saburo,0000,0000,0000,,Let's go to Yokoyama Castle.
+Dialogue: 0,0:03:05.21,0:03:08.30,Internal Dialogue,Narrator,0000,0000,0000,,Saburo, having quickly \Ngiven up fighting in Odani,
+Dialogue: 0,0:03:05.47,0:03:12.14,Chart Sign 1,Text,0000,0000,0000,,{\fad(500,1)}Lake Biwa
+Dialogue: 0,0:03:05.47,0:03:12.14,Chart Sign 2,Text,0000,0000,0000,,{\fad(500,1)}Oda army
+Dialogue: 0,0:03:05.47,0:03:12.14,Chart Sign 3,Text,0000,0000,0000,,{\fad(500,1)}Toragoze Mountain
+Dialogue: 0,0:03:05.47,0:03:12.14,Chart Sign 4,Text,0000,0000,0000,,{\fad(500,1)}Odani Castle
+Dialogue: 0,0:03:05.47,0:03:12.14,Chart Sign 5,Text,0000,0000,0000,,{\fad(500,1)}Ane River
+Dialogue: 0,0:03:05.47,0:03:12.14,Chart Sign 6,Text,0000,0000,0000,,{\fad(500,1)}Yokoyama Castle
+Dialogue: 0,0:03:08.30,0:03:12.14,Internal Dialogue,Narrator,0000,0000,0000,,instead surrounds Azai's precious \Nfortress of Yokoyama Castle.
+Dialogue: 0,0:03:13.65,0:03:17.31,Main Dialogue,Isono,0000,0000,0000,,My lord, Yokoyama Castle \Nis under attack!
+Dialogue: 0,0:03:17.31,0:03:18.69,Main Dialogue,Isono,0000,0000,0000,,We must send help.
+Dialogue: 0,0:03:18.69,0:03:21.70,Main Dialogue,Endo,0000,0000,0000,,We will at a severe disadvantage \Nif we lose it.
+Dialogue: 0,0:03:22.52,0:03:26.24,Main Dialogue,Nagamasa,0000,0000,0000,,We must wait for Yoshikage Asakura-dono's\N support forces.
+Dialogue: 0,0:03:26.24,0:03:29.70,Main Dialogue,Nagamasa,0000,0000,0000,,We cannot afford to lose \Na single man in vain.
+Dialogue: 0,0:03:30.38,0:03:32.74,Main Dialogue,Nagamasa,0000,0000,0000,,We just need a little patience.
+Dialogue: 0,0:03:32.74,0:03:34.95,Main Dialogue,Nagamasa,0000,0000,0000,,The time will surely come.
+Dialogue: 0,0:03:37.16,0:03:40.09,Main Dialogue,B,0000,0000,0000,,My lord, Asakura-sama has arrived.
+Dialogue: 0,0:03:41.08,0:03:45.63,Main Dialogue,Asakura,0000,0000,0000,,I'm the Asakura army's supreme general,\N Kagitake Asakura.
+Dialogue: 0,0:03:45.63,0:03:48.89,Main Dialogue,Asakura,0000,0000,0000,,I have come from Echizen \Nwith 10,000 men.
+Dialogue: 0,0:03:49.53,0:03:52.78,Main Dialogue,Nagamasa,0000,0000,0000,,I was hoping Yoshikage-dono \Nwould come, but it seems...
+Dialogue: 0,0:03:52.78,0:03:56.90,Main Dialogue,Asakura,0000,0000,0000,,My lord, Yoshikage, has left me \Nin charge of this army.
+Dialogue: 0,0:03:57.59,0:04:00.61,Main Dialogue,Asakura,0000,0000,0000,,Let us fight together \Nwith all our might.
+Dialogue: 0,0:04:00.97,0:04:05.66,Internal Dialogue,Narrator,0000,0000,0000,,Meanwhile, support forces have been \Narriving on Saburo's side, as well.
+Dialogue: 0,0:04:06.28,0:04:09.49,Main Dialogue,Saburo,0000,0000,0000,,Hey! You came, Ieyasu-kun!
+Dialogue: 0,0:04:10.56,0:04:14.83,Main Dialogue,Ieyasu,0000,0000,0000,,Yes. I have but 5,000 men,\Nbut I hope they will be of some help.
+Dialogue: 0,0:04:15.30,0:04:16.66,Main Dialogue,Saburo,0000,0000,0000,,Thanks.
+Dialogue: 0,0:04:16.66,0:04:19.98,Main Dialogue,Saburo,0000,0000,0000,,The Mikawa people are strong, \Nso this is reassuring.
+Dialogue: 0,0:04:19.98,0:04:22.46,Main Dialogue,Ieyasu,0000,0000,0000,,Thank you for your kind words.
+Dialogue: 0,0:04:22.46,0:04:27.06,Main Dialogue,Isono,0000,0000,0000,,But why has Asakura's lord not come?
+Dialogue: 0,0:04:27.06,0:04:29.66,Main Dialogue,Isono,0000,0000,0000,,Oda is an enemy to both of us.
+Dialogue: 0,0:04:29.66,0:04:32.24,Main Dialogue,Isono,0000,0000,0000,,We are equally invested \Nin this battle.
+Dialogue: 0,0:04:32.96,0:04:34.75,Main Dialogue,Nagamasa,0000,0000,0000,,It can't be helped. \NHe's not coming.
+Dialogue: 0,0:04:35.19,0:04:36.58,Main Dialogue,Nagamasa,0000,0000,0000,,Kazumasa...
+Dialogue: 0,0:04:36.60,0:04:38.05,Main Dialogue,Nagamasa,0000,0000,0000,,Naotsune...
+Dialogue: 0,0:04:38.70,0:04:40.68,Main Dialogue,Nagamasa,0000,0000,0000,,We are counting on you.
+Dialogue: 0,0:04:41.11,0:04:43.95,Main Dialogue,Nagamasa,0000,0000,0000,,Take Nobunaga's head, no matter what!
+Dialogue: 0,0:04:43.95,0:04:45.01,Main Dialogue,,0000,0000,0000,,Yes, sir!
+Dialogue: 0,0:04:45.33,0:04:48.59,Internal Dialogue,Narrator,0000,0000,0000,,And so the Azai and Asakura armies
+Dialogue: 0,0:04:45.99,0:04:50.66,Chart Sign 7,Text,0000,0000,0000,,{\fad(1,500)}Yokoyama Castle
+Dialogue: 0,0:04:45.99,0:04:50.66,Chart Sign 8,Text,0000,0000,0000,,{\fad(1,500)}Tokugawa army
+Dialogue: 0,0:04:45.99,0:04:50.66,Chart Sign 9,Text,0000,0000,0000,,{\fad(1,500)}Oda army
+Dialogue: 0,0:04:45.99,0:04:50.66,Chart Sign 10,Text,0000,0000,0000,,{\fad(1,500)}Ane River
+Dialogue: 0,0:04:45.99,0:04:50.66,Chart Sign 11,Text,0000,0000,0000,,{\fad(1,500)}Oui Mountain
+Dialogue: 0,0:04:45.99,0:04:50.66,Chart Sign 12,Text,0000,0000,0000,,{\fad(1,500)}Asakura army
+Dialogue: 0,0:04:45.99,0:04:50.66,Chart Sign 13,Text,0000,0000,0000,,{\fad(1,500)}Asai army
+Dialogue: 0,0:04:45.99,0:04:50.66,Chart Sign 14,Text,0000,0000,0000,,{\fad(1,500)}Odani \NCastle
+Dialogue: 0,0:04:48.59,0:04:50.21,Internal Dialogue,Narrator,0000,0000,0000,,took up position at Oumi Mountain.
+Dialogue: 0,0:04:50.66,0:04:53.79,Internal Dialogue,Narrator,0000,0000,0000,,At last, they appeared \Nin front of the Oda army.
+Dialogue: 0,0:04:54.62,0:04:57.73,Main Dialogue,Ashikaga,0000,0000,0000,,There he is: Nagamasa Azai!
+Dialogue: 0,0:04:59.06,0:05:01.54,Main Dialogue,Saburo,0000,0000,0000,,He's too far to see clearly, but yeah.
+Dialogue: 0,0:05:01.54,0:05:04.97,Main Dialogue,Sassa,0000,0000,0000,,So Azai was waiting for \NAsakura's support.
+Dialogue: 0,0:05:06.18,0:05:09.27,Main Dialogue,Saburo,0000,0000,0000,,All right, we'll have to hold off \Non our attack on Yokoyama Castle
+Dialogue: 0,0:05:09.27,0:05:10.80,Main Dialogue,Saburo,0000,0000,0000,,and bring everyone back.
+Dialogue: 0,0:05:11.72,0:05:17.46,Main Dialogue,Saburo,0000,0000,0000,,We're too spread thin to fight,\Nso we'd better get in formation soon.
+Dialogue: 0,0:05:17.46,0:05:21.98,Main Dialogue,Ashikaga,0000,0000,0000,,Otherwise this army will end up \Non the front lines, with you in it.
+Dialogue: 0,0:05:22.56,0:05:24.31,Main Dialogue,Saburo,0000,0000,0000,,I know, right?
+Dialogue: 0,0:05:24.31,0:05:25.61,Main Dialogue,Saburo,0000,0000,0000,,That would suck.
+Dialogue: 0,0:05:30.03,0:05:31.66,Main Dialogue,Hori,0000,0000,0000,,My lord! My lord!
+Dialogue: 0,0:05:33.30,0:05:33.95,Main Dialogue,Saburo,0000,0000,0000,,What?
+Dialogue: 0,0:05:34.39,0:05:36.75,Main Dialogue,Hori,0000,0000,0000,,Please leave this place, quickly!
+Dialogue: 0,0:05:37.18,0:05:38.67,Main Dialogue,Hori,0000,0000,0000,,It's a surprise attack!
+Dialogue: 0,0:05:38.67,0:05:40.92,Main Dialogue,Hori,0000,0000,0000,,The Azai army crossed the Ane River.
+Dialogue: 0,0:05:40.92,0:05:43.00,Main Dialogue,Hori,0000,0000,0000,,They're approaching this main army.
+Dialogue: 0,0:05:43.00,0:05:45.33,Main Dialogue,,0000,0000,0000,,...Whaaaat?!
+Dialogue: 0,0:05:45.33,0:05:48.24,Main Dialogue,Sassa,0000,0000,0000,,Please retreat somewhere safe.
+Dialogue: 0,0:05:48.24,0:05:49.99,Main Dialogue,Ashikaga,0000,0000,0000,,We'll hold them off here!
+Dialogue: 0,0:05:49.99,0:05:51.76,Main Dialogue,Saburo,0000,0000,0000,,I'm running again?
+Dialogue: 0,0:05:57.47,0:05:59.50,Main Dialogue,Saburo,0000,0000,0000,,Hey, Kyu-chan!
+Dialogue: 0,0:05:59.50,0:06:00.46,Main Dialogue,Hori,0000,0000,0000,,Yes, sir!
+Dialogue: 0,0:06:00.92,0:06:03.13,Main Dialogue,Saburo,0000,0000,0000,,Is this how Nobunaga is?
+Dialogue: 0,0:06:03.63,0:06:04.18,Main Dialogue,,0000,0000,0000,,Huh?
+Dialogue: 0,0:06:04.18,0:06:07.44,Main Dialogue,Saburo,0000,0000,0000,,I've always had this, like,
+Dialogue: 0,0:06:08.01,0:06:11.67,Main Dialogue,Saburo,0000,0000,0000,,awesome impression of Nobunaga.
+Dialogue: 0,0:06:12.37,0:06:15.02,Main Dialogue,Saburo,0000,0000,0000,,But I feel like I'm always running lately.
+Dialogue: 0,0:06:15.02,0:06:16.44,Main Dialogue,,0000,0000,0000,,Man...
+Dialogue: 0,0:06:16.79,0:06:20.63,Main Dialogue,Hori,0000,0000,0000,,With all due respect, it doesn't matter \Nwhether you look awesome or not.
+Dialogue: 0,0:06:20.63,0:06:24.90,Main Dialogue,Hori,0000,0000,0000,,The winner in this troubled world \Nis the one who survives until the end.
+Dialogue: 0,0:06:24.90,0:06:29.91,Main Dialogue,Hori,0000,0000,0000,,The prompt retreat at Kanegasaki, \Nand this backing off now...
+Dialogue: 0,0:06:29.91,0:06:33.14,Main Dialogue,Hori,0000,0000,0000,,Both will be the best way \Nto protect your life.
+Dialogue: 0,0:06:34.11,0:06:38.67,Main Dialogue,,0000,0000,0000,,The enemy wants just \None thing: your head.
+Dialogue: 0,0:06:38.67,0:06:44.45,Main Dialogue,,0000,0000,0000,,You took the great daimyo Imagawa down\N just by killing Yoshimoto.
+Dialogue: 0,0:06:44.45,0:06:47.24,Main Dialogue,,0000,0000,0000,,You of all people should know!
+Dialogue: 0,0:06:47.63,0:06:50.39,Main Dialogue,Saburo,0000,0000,0000,,Oh. Good point.
+Dialogue: 0,0:06:50.39,0:06:52.87,Main Dialogue,Saburo,0000,0000,0000,,I'm in Yoshimoto Imagawa's \Nposition right now.
+Dialogue: 0,0:06:53.41,0:06:54.59,Main Dialogue,Saburo,0000,0000,0000,,I see.
+Dialogue: 0,0:06:54.59,0:06:56.29,Main Dialogue,Saburo,0000,0000,0000,,Got it. I'll be careful.
+Dialogue: 0,0:07:03.10,0:07:05.25,Main Dialogue,Isono,0000,0000,0000,,Nobunaga!
+Dialogue: 0,0:07:07.08,0:07:09.01,Main Dialogue,Saburo,0000,0000,0000,,Looks like they're coming.
+Dialogue: 0,0:07:09.01,0:07:10.31,Main Dialogue,Hori,0000,0000,0000,,Retreat, my lord!
+Dialogue: 0,0:07:10.31,0:07:11.71,Main Dialogue,Hori,0000,0000,0000,,To the back!
+Dialogue: 0,0:07:19.50,0:07:22.73,Main Dialogue,C,0000,0000,0000,,Kazumasa Isono-sama \Ncornered Nobunaga,
+Dialogue: 0,0:07:22.73,0:07:24.52,Main Dialogue,C,0000,0000,0000,,but fell just one step short.
+Dialogue: 0,0:07:25.07,0:07:27.68,Main Dialogue,Nagamasa,0000,0000,0000,,Nobunaga is quick to get away.
+Dialogue: 0,0:07:29.42,0:07:30.46,Main Dialogue,D,0000,0000,0000,,My lord,
+Dialogue: 0,0:07:30.46,0:07:33.35,Main Dialogue,D,0000,0000,0000,,the Tokugawa army has \Ndefeated the Asakura army.
+Dialogue: 0,0:07:33.35,0:07:34.88,Main Dialogue,D,0000,0000,0000,,They are fleeing!
+Dialogue: 0,0:07:34.88,0:07:35.94,Main Dialogue,Nagamasa,0000,0000,0000,,What?!
+Dialogue: 0,0:07:38.35,0:07:42.93,Main Dialogue,E,0000,0000,0000,,The armies of Shibata, Niwa and Hashiba \Nwere scattered while attacking Yokoyama Castle,
+Dialogue: 0,0:07:42.93,0:07:45.04,Main Dialogue,E,0000,0000,0000,,but they have returned \Nto Oda's main army.
+Dialogue: 0,0:07:48.05,0:07:48.98,Main Dialogue,Endo,0000,0000,0000,,My lord.
+Dialogue: 0,0:07:55.52,0:07:57.97,Main Dialogue,Ashikaga,0000,0000,0000,,Is that the man that took \NNaotsune Endo's life?
+Dialogue: 0,0:07:58.62,0:08:02.85,Main Dialogue,Tsune,0000,0000,0000,,But Endo is the highest \Nchief retainer of the Asai family.
+Dialogue: 0,0:08:03.57,0:08:05.35,Main Dialogue,Sassa,0000,0000,0000,,I don't know yet.
+Dialogue: 0,0:08:05.35,0:08:08.07,Main Dialogue,Sassa,0000,0000,0000,,We will ask the \Nsurrendering Azai forces.
+Dialogue: 0,0:08:09.60,0:08:11.44,Main Dialogue,Hori,0000,0000,0000,,Unwrap that head.
+Dialogue: 0,0:08:16.06,0:08:16.57,Main Dialogue,F,0000,0000,0000,,Yes, sir.
+Dialogue: 0,0:08:31.34,0:08:32.34,Main Dialogue,Hori,0000,0000,0000,,My lord!
+Dialogue: 0,0:08:32.56,0:08:33.84,Main Dialogue,Tsune,0000,0000,0000,,Are you okay?
+Dialogue: 0,0:08:38.35,0:08:39.67,Main Dialogue,Shibata,0000,0000,0000,,Who is that?
+Dialogue: 0,0:08:40.71,0:08:42.36,Flashback Dialogue,Nagamasa,0000,0000,0000,,Whose head is that?
+Dialogue: 0,0:08:42.94,0:08:47.10,Flashback Dialogue,Endo,0000,0000,0000,,It's the head of the retainer \NSaemon Mitamura.
+Dialogue: 0,0:08:47.10,0:08:52.86,Flashback Dialogue,Endo,0000,0000,0000,,He was heavily injured and \Nbarely breathing, so I ended his life.
+Dialogue: 0,0:08:54.11,0:08:59.24,Flashback Dialogue,Nagamasa,0000,0000,0000,,And why exactly did you sever \Nthe head of an ally?
+Dialogue: 0,0:09:01.76,0:09:06.83,Flashback Dialogue,Endo,0000,0000,0000,,I will bring this head with me \Nto Oda's main army.
+Dialogue: 0,0:09:08.06,0:09:08.79,Flashback Dialogue,Nagamasa,0000,0000,0000,,What?
+Dialogue: 0,0:09:09.28,0:09:14.80,Flashback Dialogue,Endo,0000,0000,0000,,My lord, I did not come here \Nto ask for your permission.
+Dialogue: 0,0:09:15.41,0:09:19.58,Flashback Dialogue,Endo,0000,0000,0000,,I came simply to inform you
+Dialogue: 0,0:09:20.29,0:09:22.89,Flashback Dialogue,Endo,0000,0000,0000,,that I will do what must be done.
+Dialogue: 0,0:09:25.58,0:09:32.88,Flashback Dialogue,Endo,0000,0000,0000,,The only way Azai can defeat Oda \Nis to take Nobunaga's head.
+Dialogue: 0,0:09:37.53,0:09:42.52,Internal Dialogue,Nagamasa,0000,0000,0000,,We are far from having Nobunaga's head,\Naren't we, Naotsune?
+Dialogue: 0,0:09:50.25,0:09:52.29,Main Dialogue,Nagamasa,0000,0000,0000,,Forgive me, Oichi.
+Dialogue: 0,0:09:52.29,0:09:56.05,Main Dialogue,Nagamasa,0000,0000,0000,,I could not bring you your gift.
+Dialogue: 0,0:09:58.35,0:10:01.58,Main Dialogue,Oichi,0000,0000,0000,,I told you. I don't want it.
+Dialogue: 0,0:10:12.23,0:10:16.13,Internal Dialogue,Narrator,0000,0000,0000,,About that time, on his way from Odani,\N Saburo visited Usayama Castle,
+Dialogue: 0,0:10:16.13,0:10:19.40,Internal Dialogue,Narrator,0000,0000,0000,,which was being protected \Nby Yoshinari Mori.
+Dialogue: 0,0:10:19.86,0:10:23.91,Main Dialogue,Mori,0000,0000,0000,,My lord, congratulations on your victory \Nin the last battle.
+Dialogue: 0,0:10:24.31,0:10:25.10,Main Dialogue,Saburo,0000,0000,0000,,Sure.
+Dialogue: 0,0:10:25.75,0:10:29.23,Main Dialogue,Saburo,0000,0000,0000,,But I guess there's still \Ngoing to be a lot more, huh?
+Dialogue: 0,0:10:29.75,0:10:31.46,Main Dialogue,Saburo,0000,0000,0000,,So I'm sorry, Yoshinari-san.
+Dialogue: 0,0:10:31.74,0:10:32.67,Main Dialogue,Mori,0000,0000,0000,,Huh?
+Dialogue: 0,0:10:33.25,0:10:35.32,Main Dialogue,Saburo,0000,0000,0000,,I can't let you go home.
+Dialogue: 0,0:10:35.73,0:10:37.21,Main Dialogue,Saburo,0000,0000,0000,,You can't visit your kids, either.
+Dialogue: 0,0:10:37.72,0:10:43.10,Main Dialogue,Mori,0000,0000,0000,,My lord, I thank you \Nfor such kind words.
+Dialogue: 0,0:10:43.62,0:10:48.23,Main Dialogue,Mori,0000,0000,0000,,But I am grateful that you have \Nchosen me to guard something
+Dialogue: 0,0:10:48.86,0:10:50.60,Main Dialogue,Mori,0000,0000,0000,,as precious as Usayama.
+Dialogue: 0,0:10:51.28,0:10:54.84,Main Dialogue,Mori,0000,0000,0000,,My sons have not even \Ncome of age yet.
+Dialogue: 0,0:10:54.84,0:10:57.07,Main Dialogue,Mori,0000,0000,0000,,They are still children, and so \Nthey may not be useful in battle,
+Dialogue: 0,0:10:57.07,0:11:00.45,Main Dialogue,Mori,0000,0000,0000,,but I would be very happy if \Nyou would be patient with them,
+Dialogue: 0,0:11:00.45,0:11:02.32,Main Dialogue,Mori,0000,0000,0000,,and take good care of them.
+Dialogue: 0,0:11:14.15,0:11:18.68,Main Dialogue,Narrator,0000,0000,0000,,Having taken Yokoyama Castle \Nin the previous battle
+Dialogue: 0,0:11:14.79,0:11:16.07,Chart Sign 15,Text,0000,0000,0000,,{\fad(1,500)}Miyoshi Three
+Dialogue: 0,0:11:14.79,0:11:16.07,Chart Sign 16,Text,0000,0000,0000,,{\fad(1,500)}Noda Castle
+Dialogue: 0,0:11:14.79,0:11:16.07,Chart Sign 17,Text,0000,0000,0000,,{\fad(1,500)}Fukushima Castle
+Dialogue: 0,0:11:14.79,0:11:19.87,Chart Sign 20,Text,0000,0000,0000,,{\fad(1,500)}Yokoyama Castle
+Dialogue: 0,0:11:14.79,0:11:21.17,Chart Sign 19,Text,0000,0000,0000,,{\fad(1,500)}Lake Biwa
+Dialogue: 0,0:11:18.68,0:11:21.92,Main Dialogue,Narrator,0000,0000,0000,,and handed it over to Hideyoshi Hashiba \Nand Hanbei Takenaka,
+Dialogue: 0,0:11:21.92,0:11:26.81,Main Dialogue,Narrator,0000,0000,0000,,Saburo himself traveled to Settsu \Nto subjugate the Miysohi Three.
+Dialogue: 0,0:11:28.17,0:11:29.90,Main Dialogue,Matsunaga,0000,0000,0000,,Where's Nobunaga?
+Dialogue: 0,0:11:31.26,0:11:34.63,Main Dialogue,F,0000,0000,0000,,Matsunaga-sama, please do not enter \Nthe main camp without permission!
+Dialogue: 0,0:11:34.63,0:11:36.04,Main Dialogue,Matsunaga,0000,0000,0000,,Let go of me, stupid!
+Dialogue: 0,0:11:36.37,0:11:38.59,Main Dialogue,Saburo,0000,0000,0000,,Hello, Matsunaga-san.
+Dialogue: 0,0:11:38.59,0:11:41.18,Main Dialogue,Saburo,0000,0000,0000,,It looks like you went ahead and \Nfought the Miyoshi army for me.
+Dialogue: 0,0:11:41.18,0:11:42.15,Main Dialogue,Saburo,0000,0000,0000,,Thanks for that.
+Dialogue: 0,0:11:42.15,0:11:43.94,Main Dialogue,Matsunaga,0000,0000,0000,,It's such a pain in the ass.
+Dialogue: 0,0:11:43.94,0:11:46.96,Main Dialogue,Matsunaga,0000,0000,0000,,Miyoshi are wimps. You could \Nhave just wrecked them.
+Dialogue: 0,0:11:46.96,0:11:49.50,Main Dialogue,Matsunaga,0000,0000,0000,,What's the point of having \Ntens of thousands of men?
+Dialogue: 0,0:11:49.50,0:11:50.98,Main Dialogue,Matsunaga,0000,0000,0000,,Gimme.
+Dialogue: 0,0:11:50.98,0:11:51.75,Main Dialogue,Saburo,0000,0000,0000,,Not gonna.
+Dialogue: 0,0:11:53.24,0:11:54.92,Main Dialogue,Shibata,0000,0000,0000,,Why is he displaying such attitude?
+Dialogue: 0,0:11:54.92,0:11:58.41,Main Dialogue,Tsune,0000,0000,0000,,That man has always had that \Nattitude towards the lord.
+Dialogue: 0,0:11:58.41,0:12:00.99,Main Dialogue,Tsune,0000,0000,0000,,We all want to kill him,
+Dialogue: 0,0:12:00.99,0:12:04.78,Main Dialogue,Tsune,0000,0000,0000,,but we are restraining ourselves.
+Dialogue: 0,0:12:04.78,0:12:06.06,Main Dialogue,Micchan,0000,0000,0000,,But
+Dialogue: 0,0:12:06.06,0:12:10.88,Main Dialogue,Micchan,0000,0000,0000,,I am baffled by the way the lord
+Dialogue: 0,0:12:10.88,0:12:12.92,Main Dialogue,Micchan,0000,0000,0000,,seems to respect him somehow.
+Dialogue: 0,0:12:14.46,0:12:17.43,Main Dialogue,Narrator,0000,0000,0000,,Meanwhile in Oumi, \Nat Yokoyama Castle...
+Dialogue: 0,0:12:17.97,0:12:23.36,Main Dialogue,G,0000,0000,0000,,The Azai and Asakura forces have left \Nthe castle of Odani westward.
+Dialogue: 0,0:12:24.27,0:12:25.69,Main Dialogue,Hanbei,0000,0000,0000,,Kyoto, huh.
+Dialogue: 0,0:12:27.66,0:12:30.46,Main Dialogue,Hideyoshi,0000,0000,0000,,Alert the lord, quickly.
+Dialogue: 0,0:12:30.46,0:12:30.87,Main Dialogue,G,0000,0000,0000,,Yes, sir!
+Dialogue: 0,0:12:31.88,0:12:33.13,Main Dialogue,Hanbei,0000,0000,0000,,Sloppy.
+Dialogue: 0,0:12:33.83,0:12:37.88,Main Dialogue,Hanbei,0000,0000,0000,,The only place to hold the west shore of \NLake Biwa is at Usayama Castle.
+Dialogue: 0,0:12:38.71,0:12:42.20,Main Dialogue,Hanbei,0000,0000,0000,,Mori-dono has roughly \N1,500 men for defense.
+Dialogue: 0,0:12:42.20,0:12:44.55,Main Dialogue,Hanbei,0000,0000,0000,,The Asai and Asakura armies \Nmust have roughly 30,000.
+Dialogue: 0,0:12:45.35,0:12:47.06,Main Dialogue,Hanbei,0000,0000,0000,,That is nowhere near enough.
+Dialogue: 0,0:12:48.39,0:12:50.15,Main Dialogue,Hideyoshi,0000,0000,0000,,Say, Takenaka-dono.
+Dialogue: 0,0:12:50.98,0:12:55.45,Main Dialogue,Hideyoshi,0000,0000,0000,,Miyoshi brings his forces \Nto attract the Oda army to Settsu.
+Dialogue: 0,0:12:55.45,0:12:59.52,Main Dialogue,Hideyoshi,0000,0000,0000,,Meanwhile, Asai and Asakura \Ntake Kyoto.
+Dialogue: 0,0:13:00.05,0:13:02.36,Main Dialogue,Hideyoshi,0000,0000,0000,,Couldn't that be the plan?
+Dialogue: 0,0:13:02.36,0:13:04.92,Main Dialogue,Hanbei,0000,0000,0000,,That is plausible.
+Dialogue: 0,0:13:04.92,0:13:09.64,Main Dialogue,Hanbei,0000,0000,0000,,However, Miyoshi alone \Nwould not suffice.
+Dialogue: 0,0:13:10.74,0:13:14.66,Main Dialogue,Hanbei,0000,0000,0000,,To attract Oda's massive army, \Nthere would need to be more.
+Dialogue: 0,0:13:15.41,0:13:18.71,Main Dialogue,Hideyoshi,0000,0000,0000,,Do you suppose there's \Na larger army involved?
+Dialogue: 0,0:13:26.86,0:13:29.06,Main Dialogue,Saburo,0000,0000,0000,,Huh? What was that sound?
+Dialogue: 0,0:13:30.35,0:13:32.49,Main Dialogue,Saburo,0000,0000,0000,,Bells, perhaps?
+Dialogue: 0,0:13:33.11,0:13:35.24,Main Dialogue,Tsune,0000,0000,0000,,Temple bells?
+Dialogue: 0,0:13:35.24,0:13:37.40,Main Dialogue,Tsune,0000,0000,0000,,Why at such a time?
+Dialogue: 0,0:13:39.14,0:13:41.57,Main Dialogue,Tsune,0000,0000,0000,,I have received word that Ishiyama \NHongan-ji has taken up arms.
+Dialogue: 0,0:13:42.41,0:13:43.64,Main Dialogue,Saburo,0000,0000,0000,,Say what?
+Dialogue: 0,0:13:44.41,0:13:45.61,Main Dialogue,H,0000,0000,0000,,I bring news.
+Dialogue: 0,0:13:45.97,0:13:48.56,Main Dialogue,H,0000,0000,0000,,Asai and Asakura are \Npreparing to attack Kyoto.
+Dialogue: 0,0:13:48.56,0:13:50.78,Main Dialogue,H,0000,0000,0000,,They're heading towards Usayama!
+Dialogue: 0,0:13:52.75,0:13:56.75,Main Dialogue,Mori retainer A,0000,0000,0000,,My lord, we would not last for \Na moment if we fought them now.
+Dialogue: 0,0:13:57.20,0:13:59.10,Main Dialogue,Mori retainer B,0000,0000,0000,,What do you plan to do?
+Dialogue: 0,0:13:59.10,0:14:00.13,Main Dialogue,Mori,0000,0000,0000,,Calm down.
+Dialogue: 0,0:14:00.55,0:14:02.36,Main Dialogue,Mori,0000,0000,0000,,Stop panicking.
+Dialogue: 0,0:14:02.89,0:14:08.01,Main Dialogue,Mori,0000,0000,0000,,Our duty has not changed since \Nwe were handed Usayama Castle.
+Dialogue: 0,0:14:08.45,0:14:12.68,Main Dialogue,Mori,0000,0000,0000,,Stop the enemies advancing from \NNorth Oumi, and protect Kyoto.
+Dialogue: 0,0:14:12.68,0:14:16.68,Main Dialogue,Mori,0000,0000,0000,,The time has come for us \Nto serve our purpose.
+Dialogue: 0,0:14:17.31,0:14:20.32,Main Dialogue,Mori retainer B,0000,0000,0000,,But we are far outnumbered.
+Dialogue: 0,0:14:20.54,0:14:23.46,Main Dialogue,Mori retainer B,0000,0000,0000,,We don't stand a proper chance!
+Dialogue: 0,0:14:23.46,0:14:27.15,Main Dialogue,Mori retainer B,0000,0000,0000,,We don't need to fight them \Nproperly, do we?
+Dialogue: 0,0:14:29.17,0:14:31.44,Main Dialogue,Mori retainer B,0000,0000,0000,,I leave you with 1,000 men.
+Dialogue: 0,0:14:31.44,0:14:33.39,Main Dialogue,Mori retainer B,0000,0000,0000,,Protect this castle.
+Dialogue: 0,0:14:33.39,0:14:37.23,Main Dialogue,Mori retainer B,0000,0000,0000,,I will take 500 men to \Nambush Asai and Asakura.
+Dialogue: 0,0:14:37.43,0:14:40.12,Main Dialogue,A,0000,0000,0000,,You intend to leave \Nthe castle to fight?
+Dialogue: 0,0:14:40.12,0:14:44.67,Main Dialogue,B,0000,0000,0000,,It is reckless to fight \N30,000 men with just 500.
+Dialogue: 0,0:14:44.67,0:14:48.55,Main Dialogue,B,0000,0000,0000,,You will surely die \Nin an open battle.
+Dialogue: 0,0:14:50.35,0:14:53.40,Main Dialogue,Mori,0000,0000,0000,,I don't want to die, obviously.
+Dialogue: 0,0:14:53.40,0:14:56.74,Main Dialogue,Mori,0000,0000,0000,,But I will do my job.
+Dialogue: 0,0:14:58.59,0:15:01.49,Main Dialogue,Mori,0000,0000,0000,,The lord left me in charge \Nof this crucial castle.
+Dialogue: 0,0:15:01.66,0:15:03.82,Main Dialogue,Mori,0000,0000,0000,,I want to live up \Nto his expectations.
+Dialogue: 0,0:15:05.32,0:15:06.96,Main Dialogue,Mori,0000,0000,0000,,And more than anything,
+Dialogue: 0,0:15:09.01,0:15:11.57,Main Dialogue,Mori,0000,0000,0000,,I want to make my sons proud.
+Dialogue: 0,0:15:12.34,0:15:15.27,Main Dialogue,Mori,0000,0000,0000,,I would be an embarrassment to \Nthe Mori family if I wavered now.
+Dialogue: 0,0:15:19.09,0:15:21.04,Main Dialogue,Tsune,0000,0000,0000,,The Miyoshi Three.
+Dialogue: 0,0:15:21.04,0:15:22.46,Main Dialogue,Tsune,0000,0000,0000,,Ishiyama Hongan-ji.
+Dialogue: 0,0:15:23.04,0:15:25.22,Main Dialogue,Tsune,0000,0000,0000,,Asai and Asakura.
+Dialogue: 0,0:15:26.48,0:15:28.76,Main Dialogue,Tsune,0000,0000,0000,,Why have they all...?
+Dialogue: 0,0:15:29.28,0:15:33.55,Main Dialogue,Micchan,0000,0000,0000,,They are all cooperating to \Ntake down the Oda family.
+Dialogue: 0,0:15:35.80,0:15:36.81,Main Dialogue,Saburo,0000,0000,0000,,Micchi,
+Dialogue: 0,0:15:37.42,0:15:39.97,Main Dialogue,Saburo,0000,0000,0000,,go back to Kyoto and reinforce \Ntheir defenses right away.
+Dialogue: 0,0:15:40.38,0:15:42.95,Main Dialogue,Saburo,0000,0000,0000,,Shibata-san, take care \Nof the rear guard.
+Dialogue: 0,0:15:43.22,0:15:44.98,Main Dialogue,Saburo,0000,0000,0000,,Everyone else come with me.
+Dialogue: 0,0:15:46.18,0:15:47.88,Main Dialogue,Saburo,0000,0000,0000,,We're going to Usayama.
+Dialogue: 0,0:15:50.74,0:15:52.37,Main Dialogue,Matsunaga,0000,0000,0000,,Yo, Nobunaga.
+Dialogue: 0,0:15:53.72,0:15:56.96,Main Dialogue,Matsunaga,0000,0000,0000,,Looks like your luck's run out.
+Dialogue: 0,0:15:56.96,0:15:57.99,Main Dialogue,Saburo,0000,0000,0000,,I wonder.
+Dialogue: 0,0:16:01.95,0:16:05.44,Main Dialogue,Asakura,0000,0000,0000,,They are but a few hundred men!
+Dialogue: 0,0:16:05.44,0:16:09.52,Main Dialogue,Asakura,0000,0000,0000,,We don't have time to waste here!
+Dialogue: 0,0:16:09.52,0:16:13.17,Main Dialogue,Messenger,0000,0000,0000,,But the men at Usayama \Nappear ready to die.
+Dialogue: 0,0:16:13.17,0:16:14.80,Main Dialogue,Messenger,0000,0000,0000,,They have terrifying morale.
+Dialogue: 0,0:16:14.80,0:16:16.68,Main Dialogue,Messenger,0000,0000,0000,,They are formidable.
+Dialogue: 0,0:16:17.34,0:16:19.60,Main Dialogue,Messenger,0000,0000,0000,,Especially the one with \Nthe cross spear.
+Dialogue: 0,0:16:19.60,0:16:21.26,Main Dialogue,Messenger,0000,0000,0000,,He's out of control!
+Dialogue: 0,0:16:24.12,0:16:27.74,Internal Dialogue,Mori,0000,0000,0000,,How long has it been since \NI came to the Oda family?
+Dialogue: 0,0:16:28.48,0:16:30.86,Internal Dialogue,Mori,0000,0000,0000,,The young lord was famous \Nfor being a fool.
+Dialogue: 0,0:16:30.86,0:16:32.82,Internal Dialogue,Mori,0000,0000,0000,,But I learned that \Nhe would hire anyone,
+Dialogue: 0,0:16:33.52,0:16:37.19,Internal Dialogue,Mori,0000,0000,0000,,and so I, a wanderer, \Napproached the Oda family.
+Dialogue: 0,0:16:39.00,0:16:40.16,Flashback Dialogue,,0000,0000,0000,,All right!
+Dialogue: 0,0:16:40.16,0:16:45.34,Internal Dialogue,Mori,0000,0000,0000,,Though Hirate-sama was quite upset \Nthat the lord was called a fool...
+Dialogue: 0,0:16:45.75,0:16:47.03,Main Dialogue,A,0000,0000,0000,,Mori-dono!
+Dialogue: 0,0:16:47.35,0:16:48.65,Main Dialogue,A,0000,0000,0000,,Over there!
+Dialogue: 0,0:16:50.23,0:16:52.52,Main Dialogue,A,0000,0000,0000,,Armed monks from Enryaku-ji.
+Dialogue: 0,0:16:52.52,0:16:54.37,Main Dialogue,A,0000,0000,0000,,They're our enemies, too.
+Dialogue: 0,0:16:54.86,0:16:57.26,Main Dialogue,B,0000,0000,0000,,We have even more enemies?
+Dialogue: 0,0:16:57.67,0:16:59.41,Main Dialogue,Mori,0000,0000,0000,,We have only 500 men.
+Dialogue: 0,0:16:59.41,0:17:01.86,Main Dialogue,Mori,0000,0000,0000,,30,000, 40,000, what \Ndifference does it make?
+Dialogue: 0,0:17:04.02,0:17:05.39,Main Dialogue,Mori,0000,0000,0000,,Do not falter!
+Dialogue: 0,0:17:05.39,0:17:08.19,Main Dialogue,Mori,0000,0000,0000,,Take down every enemy you see!
+Dialogue: 0,0:17:12.40,0:17:15.98,Internal Dialogue,Mori,0000,0000,0000,,Hirate-sama, our lord \Nwas not at all a fool.
+Dialogue: 0,0:17:15.98,0:17:19.60,Internal Dialogue,Mori,0000,0000,0000,,He was in fact an incredible man.
+Dialogue: 0,0:17:22.49,0:17:23.46,Internal Dialogue,Mori,0000,0000,0000,,My lord.
+Dialogue: 0,0:17:25.43,0:17:27.49,Internal Dialogue,Mori,0000,0000,0000,,Have you made it to Kyoto?
+Dialogue: 0,0:17:29.14,0:17:30.98,Main Dialogue,Mori,0000,0000,0000,,It seems I am finally
+Dialogue: 0,0:17:32.99,0:17:34.92,Main Dialogue,Mori,0000,0000,0000,,at my end.
+Dialogue: 0,0:17:46.81,0:17:47.80,Main Dialogue,Mori,0000,0000,0000,,My lord,
+Dialogue: 0,0:17:49.09,0:17:51.16,Main Dialogue,Mori,0000,0000,0000,,being able to serve you
+Dialogue: 0,0:17:52.71,0:17:55.86,Main Dialogue,Mori,0000,0000,0000,,has been my greatest triumph.
+Dialogue: 0,0:17:59.81,0:18:01.85,Main Dialogue,Mori,0000,0000,0000,,I pray
+Dialogue: 0,0:18:03.51,0:18:06.98,Main Dialogue,Mori,0000,0000,0000,,that my sons will also aid you
+Dialogue: 0,0:18:07.96,0:18:09.87,Main Dialogue,Mori,0000,0000,0000,,in your quest to take Japan.
+Dialogue: 0,0:18:41.96,0:18:44.70,Internal Dialogue,Narrator,0000,0000,0000,,When Saburo and his men \Narrived at the battlefield,
+Dialogue: 0,0:18:46.27,0:18:50.17,Internal Dialogue,Narrator,0000,0000,0000,,there was not a single \NOda soldier alive.
+Dialogue: 0,0:18:51.07,0:18:53.12,Main Dialogue,Tsune,0000,0000,0000,,Excellent defense!
+Dialogue: 0,0:18:53.12,0:18:56.92,Main Dialogue,Tsune,0000,0000,0000,,It means a great deal that \Nwe have protected Usayama.
+Dialogue: 0,0:18:56.92,0:18:57.71,Main Dialogue,A,0000,0000,0000,,Yes, sir!
+Dialogue: 0,0:18:58.52,0:19:01.44,Main Dialogue,Toshiie,0000,0000,0000,,Mori-dono held them off well.
+Dialogue: 0,0:19:01.44,0:19:04.08,Main Dialogue,Sassa,0000,0000,0000,,It was clear to see \Non the battlefield.
+Dialogue: 0,0:19:04.08,0:19:08.54,Main Dialogue,Sassa,0000,0000,0000,,It was not only our \Nmen that were dead.
+Dialogue: 0,0:19:09.34,0:19:14.69,Main Dialogue,Sassa,0000,0000,0000,,With just 500 men, they killed that \Nmany Asai and Asakura soldiers.
+Dialogue: 0,0:19:15.12,0:19:17.93,Main Dialogue,Sassa,0000,0000,0000,,I can imagine Mori-dono fighting.
+Dialogue: 0,0:19:19.19,0:19:22.08,Main Dialogue,A,0000,0000,0000,,My lord, Yoshinari Mori,
+Dialogue: 0,0:19:22.79,0:19:24.94,Main Dialogue,A,0000,0000,0000,,must have thought of nothing
+Dialogue: 0,0:19:24.94,0:19:27.94,Main Dialogue,A,0000,0000,0000,,but to keep the Asai and Asakura \Narmy from entering Kyoto.
+Dialogue: 0,0:19:28.66,0:19:33.71,Main Dialogue,B,0000,0000,0000,,He must be glad that \Nhis wish has come true.
+Dialogue: 0,0:19:34.71,0:19:35.67,Main Dialogue,Hori,0000,0000,0000,,My lord!
+Dialogue: 0,0:19:36.88,0:19:39.63,Main Dialogue,Hori,0000,0000,0000,,We have found out where the \NAsai and Asakura armies are.
+Dialogue: 0,0:19:39.63,0:19:41.83,Main Dialogue,Hori,0000,0000,0000,,They are at Mount Hiei.
+Dialogue: 0,0:19:41.83,0:19:47.01,Main Dialogue,Hori,0000,0000,0000,,It appears that the Enryaku-ji monk soldiers \Nhave joined Asai Asakura in battle.
+Dialogue: 0,0:19:49.65,0:19:51.82,Main Dialogue,Saburo,0000,0000,0000,,First Hongan-ji, and now Enryaku-ji?
+Dialogue: 0,0:19:52.35,0:19:53.32,Main Dialogue,Saburo,0000,0000,0000,,Why?
+Dialogue: 0,0:19:53.80,0:19:58.35,Main Dialogue,Saburo,0000,0000,0000,,Is it a thing now for \Nmonks to oppose me?
+Dialogue: 0,0:20:03.60,0:20:07.20,Main Dialogue,,0000,0000,0000,,Go back to Gifu and \Ntell the Mori brothers:
+Dialogue: 0,0:20:08.21,0:20:12.55,Main Dialogue,,0000,0000,0000,,I'll take care of them \Nin place of their father.
+Dialogue: 0,0:20:31.07,0:20:33.14,Main Dialogue,Ranmaru,0000,0000,0000,,My brother is crying.
+Dialogue: 0,0:20:34.15,0:20:36.34,Main Dialogue,Ranmaru,0000,0000,0000,,Is it a sign of impending disaster?
+Dialogue: 0,0:20:41.55,0:20:42.69,Main Dialogue,Ranmaru,0000,0000,0000,,Father.
+Dialogue: 0,0:20:43.01,0:20:45.15,Main Dialogue,Ranmaru,0000,0000,0000,,Is the war over?
+Dialogue: 0,0:20:50.06,0:20:51.16,Main Dialogue,Naga,0000,0000,0000,,Ranmaru.
+Dialogue: 0,0:20:52.38,0:20:53.47,Main Dialogue,Naga,0000,0000,0000,,Ranmaru.
+Dialogue: 0,0:20:54.60,0:20:56.00,Main Dialogue,Naga,0000,0000,0000,,Ranmaru!
+Dialogue: 0,0:20:59.23,0:21:02.25,Main Dialogue,Naga,0000,0000,0000,,Starting today, I am \Nthe head of this house.
+Dialogue: 0,0:21:03.24,0:21:04.55,Main Dialogue,Naga,0000,0000,0000,,Understand?
+Dialogue: 0,0:21:15.98,0:21:17.34,Main Dialogue,Ranmaru,0000,0000,0000,,Father...
+Dialogue: 0,0:21:23.19,0:21:25.19,Main Dialogue,,0000,0000,0000,,
+
