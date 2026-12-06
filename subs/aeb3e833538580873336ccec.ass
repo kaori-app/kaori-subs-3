@@ -1,0 +1,639 @@
+[Script Info]
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+ScriptType: v4.00+
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,2,180,180,55,1
+Style: Sign,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,2,180,180,55,1
+Style: Sinal1,AG Book Rounded Medium,40,&H00F6FDFD,&H000000FF,&H00000000,&H98000000,0,0,0,0,88,100,0,0,1,0,0,5,150,150,55,1
+Style: Sinal3,Belligerent Madness,53,&H004C3D43,&H000000FF,&H00000000,&H82000000,-1,0,0,0,90,100,0,0,1,0,0,2,150,150,55,1
+Style: Sinal2,GT Maru Black,33,&H000E1215,&H000000FF,&H00000000,&H98000000,-1,0,0,0,88,100,0,0,1,0,0,5,150,150,55,1
+Style: Sinal4,JanieHmkBold,53,&H000E1215,&H000000FF,&H00000000,&H98000000,-1,0,0,0,88,100,0,0,1,0,0,5,150,150,55,1
+Style: Sinal5,Marker-Extended-Alt,53,&H000E1215,&H000000FF,&H00000000,&H98000000,0,0,0,0,88,100,0,0,1,0,0,5,150,150,55,1
+Style: Sinal6,Iwata Mincho Old Pro-Fate B,45,&H000E1215,&H000000FF,&H00000000,&H98000000,0,0,0,0,100,100,0,0,1,0,0,5,150,150,55,1
+Style: Sinal7,TariThick,12,&H004E4E4E,&H000000FF,&H00000000,&H98000000,0,0,0,0,95,100,0,0,1,0,0,5,150,150,55,1
+Style: Título,FOT-NewCinemaA Std D,74,&H00FFFFFF,&H000000FF,&H00AD1410,&H82000000,-1,0,0,0,85,100,0,0,1,3.5,0,2,150,150,55,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 99,0:00:06.79,0:00:07.79,Default,,0,0,0,,Where am I?
+Dialogue: 99,0:00:09.38,0:00:10.76,Default,,0,0,0,,Ah, it doesn't matter.
+Dialogue: 99,0:00:15.13,0:00:16.14,Default,,0,0,0,,What's that?
+Dialogue: 99,0:00:19.72,0:00:21.56,Default,,0,0,0,,What in the...
+Dialogue: 99,0:00:22.56,0:00:26.48,Default,,0,0,0,,Ranma.
+Dialogue: 99,0:00:26.98,0:00:28.02,Default,,0,0,0,,Tatewaki!
+Dialogue: 99,0:00:28.11,0:00:31.73,Default,,0,0,0,,I love you.
+Dialogue: 99,0:00:41.20,0:00:45.46,Sign,,0,0,0,,{\an8}RANMA1/2
+Dialogue: 99,0:02:10.54,0:02:13.04,Default,,0,0,0,,{\an8}Go out with me, Akane!
+Dialogue: 99,0:02:13.13,0:02:15.13,Default,,0,0,0,,Ranma, just give up on her.
+Dialogue: 99,0:02:15.71,0:02:17.13,Default,,0,0,0,,I hate...
+Dialogue: 99,0:02:18.47,0:02:19.51,Default,,0,0,0,,men!
+Dialogue: 99,0:02:23.85,0:02:25.06,Default,,0,0,0,,What's this about?
+Dialogue: 99,0:02:25.14,0:02:26.14,Default,,0,0,0,,It's a gift.
+Dialogue: 99,0:02:27.06,0:02:28.94,Default,,0,0,0,,- No thanks.\N- Hey now.
+Dialogue: 99,0:02:29.94,0:02:32.31,Default,,0,0,0,,Who said it's for you, Nabiki Tendo?
+Dialogue: 99,0:02:33.48,0:02:34.69,Default,,0,0,0,,It's meant for...
+Dialogue: 99,0:02:35.82,0:02:36.82,Default,,0,0,0,,For?
+Dialogue: 99,0:02:36.90,0:02:38.99,Default,,0,0,0,,The endearing pigtailed girl.
+Dialogue: 99,0:02:41.53,0:02:43.45,Default,,0,0,0,,{\an8}You made me waste my soy milk.
+Dialogue: 99,0:02:43.53,0:02:44.91,Default,,0,0,0,,Why are you smug about that?
+Dialogue: 99,0:02:45.91,0:02:48.08,Default,,0,0,0,,3,000 yen for a set of five.
+Dialogue: 99,0:02:48.16,0:02:52.67,Default,,0,0,0,,These are of that pigtailed girl!
+Dialogue: 99,0:02:54.04,0:02:55.75,Default,,0,0,0,,She's completely unguarded.
+Dialogue: 99,0:02:55.84,0:02:57.38,Default,,0,0,0,,Isn't she just like a boy?
+Dialogue: 99,0:02:58.38,0:03:00.13,Default,,0,0,0,,You don't know how to commit.
+Dialogue: 99,0:03:00.22,0:03:02.43,Default,,0,0,0,,Moving on from Akane, just like that.
+Dialogue: 99,0:03:02.51,0:03:03.68,Default,,0,0,0,,Who said I moved on?
+Dialogue: 99,0:03:03.76,0:03:04.89,Default,,0,0,0,,What?
+Dialogue: 99,0:03:06.10,0:03:07.39,Default,,0,0,0,,You're gonna two-time on them?
+Dialogue: 99,0:03:08.93,0:03:10.39,Default,,0,0,0,,Don't be so crass.
+Dialogue: 99,0:03:11.10,0:03:12.52,Default,,0,0,0,,{\i1}The virtuous and elegant Akane.{\i}
+Dialogue: 99,0:03:13.23,0:03:15.27,Default,,0,0,0,,{\i1}The stunning and strong pigtailed girl.{\i}
+Dialogue: 99,0:03:16.48,0:03:19.03,Default,,0,0,0,,They're both so cute,\NI can't let either of them go!
+Dialogue: 99,0:03:19.82,0:03:24.03,Default,,0,0,0,,{\an8}My earnest intention is to date them both,\Nto the fullest!
+Dialogue: 99,0:03:24.62,0:03:26.08,Default,,0,0,0,,That's exactly...
+Dialogue: 99,0:03:27.58,0:03:29.50,Default,,0,0,0,,what makes you a two-timer!
+Dialogue: 99,0:03:30.08,0:03:31.83,Default,,0,0,0,,4,000 yen for a set of five.
+Dialogue: 99,0:03:31.91,0:03:33.54,Default,,0,0,0,,Such prowess!
+Dialogue: 99,0:03:34.04,0:03:35.75,Default,,0,0,0,,- Sold!\N- Thanks.
+Dialogue: 99,0:03:35.84,0:03:36.79,Default,,0,0,0,,1 - F
+Dialogue: 99,0:03:36.88,0:03:37.88,Default,,0,0,0,,Oh, Ranma.
+Dialogue: 99,0:03:37.96,0:03:39.80,Default,,0,0,0,,Tatewaki wants to talk to you.
+Dialogue: 99,0:03:39.88,0:03:42.22,Default,,0,0,0,,Ugh, what does that guy want from me?
+Dialogue: 99,0:03:43.43,0:03:44.84,Default,,0,0,0,,{\i1}Nabiki?{\i}
+Dialogue: 99,0:03:46.68,0:03:48.85,Default,,0,0,0,,What are you trying to accomplish here?
+Dialogue: 99,0:03:49.43,0:03:50.68,Default,,0,0,0,,I'd like to ask that myself!
+Dialogue: 99,0:03:51.27,0:03:55.69,Default,,0,0,0,,The quickest way is\Nto give your gift through Ranma.
+Dialogue: 99,0:03:55.77,0:03:58.19,Default,,0,0,0,,- I don't want it.\N- Hey, no!
+Dialogue: 99,0:03:58.69,0:04:00.90,Default,,0,0,0,,Just give up on her.
+Dialogue: 99,0:04:00.99,0:04:02.20,Default,,0,0,0,,What?
+Dialogue: 99,0:04:03.03,0:04:07.07,Default,,0,0,0,,I'll bet you'll never see her again.
+Dialogue: 99,0:04:07.16,0:04:09.54,Default,,0,0,0,,Wh...
+Dialogue: 99,0:04:10.12,0:04:11.45,Default,,0,0,0,,What?
+Dialogue: 99,0:04:11.54,0:04:14.62,Default,,0,0,0,,Her world is too different from yours.
+Dialogue: 99,0:04:18.84,0:04:21.13,Default,,0,0,0,,What if someone was down there?
+Dialogue: 99,0:04:21.21,0:04:23.47,Default,,0,0,0,,I'll never see her again?
+Dialogue: 99,0:04:25.76,0:04:27.43,Default,,0,0,0,,Explain yourself, Ranma!
+Dialogue: 99,0:04:29.14,0:04:31.81,Default,,0,0,0,,Damn it, he's quick at slipping away.
+Dialogue: 99,0:04:36.40,0:04:37.48,Default,,0,0,0,,Ouch!
+Dialogue: 99,0:04:39.48,0:04:41.03,Default,,0,0,0,,- Pigtailed girl!\N- Crap.
+Dialogue: 99,0:04:41.11,0:04:42.65,Default,,0,0,0,,I won't ever let you go!
+Dialogue: 99,0:04:43.82,0:04:45.53,Default,,0,0,0,,Sorry about the trouble, Ranma.
+Dialogue: 99,0:04:45.61,0:04:47.41,Default,,0,0,0,,Hot, hot! Ouch, that's hot!
+Dialogue: 99,0:04:47.99,0:04:49.24,Default,,0,0,0,,Ranma?
+Dialogue: 99,0:04:49.33,0:04:52.79,Default,,0,0,0,,How long are you gonna\Ncling to me like that, idiot?
+Dialogue: 99,0:04:55.83,0:04:58.46,Default,,0,0,0,,Now you see. Farewell.
+Dialogue: 99,0:05:00.67,0:05:01.67,Default,,0,0,0,,Hold it!
+Dialogue: 99,0:05:02.17,0:05:05.01,Default,,0,0,0,,I won't fall for your cheap tricks!
+Dialogue: 99,0:05:05.93,0:05:07.43,Default,,0,0,0,,Hey.
+Dialogue: 99,0:05:09.51,0:05:11.51,Default,,0,0,0,,Okay, listen very closely.
+Dialogue: 99,0:05:11.60,0:05:13.35,Default,,0,0,0,,The pigtailed girl
+Dialogue: 99,0:05:13.85,0:05:18.48,Default,,0,0,0,,belongs entirely to Ranma,\Nin heart and body.
+Dialogue: 99,0:05:19.73,0:05:21.82,Default,,0,0,0,,You understand what I'm saying, don't you?
+Dialogue: 99,0:05:31.08,0:05:32.37,Default,,0,0,0,,You enemy of women!
+Dialogue: 99,0:05:32.45,0:05:35.12,Default,,0,0,0,,Hey! Stop imagining weird things!
+Dialogue: 99,0:05:35.20,0:05:38.42,Default,,0,0,0,,With all my power,\NI'll defeat you and save her!
+Dialogue: 99,0:05:40.04,0:05:41.29,Default,,0,0,0,,Will you now?
+Dialogue: 99,0:05:41.81,0:05:45.34,Default,,0,0,0,,In other words, if I win,\Nthen you'll give up on that girl.
+Dialogue: 99,0:05:45.42,0:05:46.59,Default,,0,0,0,,What nonsense!
+Dialogue: 99,0:05:53.51,0:05:54.39,Default,,0,0,0,,You're wide open!
+Dialogue: 99,0:05:57.85,0:05:58.90,Default,,0,0,0,,You won't get away.
+Dialogue: 99,0:06:02.73,0:06:04.86,Default,,0,0,0,,Ah! Argh!
+Dialogue: 99,0:06:07.40,0:06:08.53,Default,,0,0,0,,Akane.
+Dialogue: 99,0:06:12.16,0:06:13.58,Default,,0,0,0,,I'll let you in on something.
+Dialogue: 99,0:06:13.66,0:06:16.04,Default,,0,0,0,,Tatewaki-senpai is really strong
+Dialogue: 99,0:06:16.12,0:06:18.96,Default,,0,0,0,,when he is in a serious face-off\Nagainst a man.
+Dialogue: 99,0:06:19.04,0:06:21.71,Default,,0,0,0,,Yeah. Well, I have\Nsomething to tell you too.
+Dialogue: 99,0:06:22.75,0:06:24.09,Default,,0,0,0,,Blue panties ain't your thing.
+Dialogue: 99,0:06:24.88,0:06:26.59,Default,,0,0,0,,Drop dead!
+Dialogue: 99,0:06:26.67,0:06:28.38,Default,,0,0,0,,Playtime is over!
+Dialogue: 99,0:06:29.80,0:06:33.43,Default,,0,0,0,,- Thrust! Thrust! Thrust!\N- Ah! Argh!
+Dialogue: 99,0:06:33.51,0:06:35.14,Default,,0,0,0,,Thrust! Thrust! Thrust!
+Dialogue: 99,0:06:39.23,0:06:40.48,Default,,0,0,0,,Get out of here!
+Dialogue: 99,0:06:40.56,0:06:41.56,Default,,0,0,0,,I got you now!
+Dialogue: 99,0:06:42.23,0:06:44.40,Default,,0,0,0,,Blockhead, face your opponent!
+Dialogue: 99,0:06:55.62,0:06:57.50,Default,,0,0,0,,What did you just do?
+Dialogue: 99,0:06:57.58,0:06:58.87,Default,,0,0,0,,Well...
+Dialogue: 99,0:07:00.08,0:07:03.00,Default,,0,0,0,,Nice, you hit all his vulnerable points.
+Dialogue: 99,0:07:03.08,0:07:05.25,Default,,0,0,0,,He wasn't half as strong as I expected.
+Dialogue: 99,0:07:05.75,0:07:08.51,Default,,0,0,0,,Stop acting tough.\NHe landed a good blow on you too.
+Dialogue: 99,0:07:08.59,0:07:11.47,Default,,0,0,0,,Nah, I barely felt a thing.
+Dialogue: 99,0:07:11.55,0:07:14.05,Default,,0,0,0,,- You sure about that?\N- It doesn't hurt a bit.
+Dialogue: 99,0:07:16.14,0:07:17.14,Default,,0,0,0,,- See that?\N- Ow...
+Dialogue: 99,0:07:17.22,0:07:19.98,Default,,0,0,0,,It hurts so bad you're sobbing.\NWhy act so tough?
+Dialogue: 99,0:07:20.81,0:07:23.44,Default,,0,0,0,,Why were you distracted?
+Dialogue: 99,0:07:26.82,0:07:27.82,Default,,0,0,0,,Those are...
+Dialogue: 99,0:07:27.90,0:07:29.15,Default,,0,0,0,,What are these?
+Dialogue: 99,0:07:29.24,0:07:30.65,Default,,0,0,0,,Tatewaki had 'em!
+Dialogue: 99,0:07:30.74,0:07:33.78,Default,,0,0,0,,I sold them to him.\NYou know, a little side hustle.
+Dialogue: 99,0:07:33.86,0:07:34.99,Default,,0,0,0,,Nabiki!
+Dialogue: 99,0:07:35.07,0:07:39.04,Default,,0,0,0,,Who wants pictures\Nof a plain Jane like her?
+Dialogue: 99,0:07:39.87,0:07:43.67,Default,,0,0,0,,You've gotta learn to be\Nhalf as sexy as I am.
+Dialogue: 99,0:07:49.30,0:07:50.46,Default,,0,0,0,,Astoundingly horrific.
+Dialogue: 99,0:07:50.55,0:07:52.72,Default,,0,0,0,,Even ignoring these strikes\Nfrom a wooden sword,
+Dialogue: 99,0:07:53.51,0:07:56.30,Default,,0,0,0,,these bruises and dislocated joints\Nall over are just terrible.
+Dialogue: 99,0:07:57.30,0:07:58.60,Default,,0,0,0,,Who did this to him?
+Dialogue: 99,0:07:59.39,0:08:01.73,Default,,0,0,0,,You see...
+Dialogue: 99,0:08:01.81,0:08:02.94,Default,,0,0,0,,It was...
+Dialogue: 99,0:08:03.02,0:08:03.94,Default,,0,0,0,,Yes?
+Dialogue: 99,0:08:04.02,0:08:05.98,Default,,0,0,0,,...the plain Jane.
+Dialogue: 99,0:08:06.48,0:08:08.27,Default,,0,0,0,,Sorry I'm plain!
+Dialogue: 99,0:08:11.15,0:08:12.53,Default,,0,0,0,,You did this, Akane?
+Dialogue: 99,0:08:12.61,0:08:14.82,Default,,0,0,0,,It was because...
+Dialogue: 99,0:08:14.91,0:08:18.08,Default,,0,0,0,,{\i1}I see how it is.\NNow she wants to be cute and innocent.{\i}
+Dialogue: 99,0:08:19.37,0:08:22.58,Default,,0,0,0,,I knew it. I surmised as much.
+Dialogue: 99,0:08:24.79,0:08:27.21,Default,,0,0,0,,Allow me to show you\Nhow this dislocation works.
+Dialogue: 99,0:08:27.29,0:08:30.00,Default,,0,0,0,,That's Akane's technique all right.\NHow interesting!
+Dialogue: 99,0:08:30.09,0:08:31.09,Default,,0,0,0,,What?
+Dialogue: 99,0:08:32.13,0:08:33.84,Default,,0,0,0,,You must be Ranma.
+Dialogue: 99,0:08:35.59,0:08:38.10,Default,,0,0,0,,I heard about your engagement to her.
+Dialogue: 99,0:08:38.18,0:08:40.43,Default,,0,0,0,,That was our parents' decision.
+Dialogue: 99,0:08:40.51,0:08:42.14,Default,,0,0,0,,You two are too young anyway.
+Dialogue: 99,0:08:42.68,0:08:44.39,Default,,0,0,0,,After all, you're still children.
+Dialogue: 99,0:08:44.94,0:08:46.06,Default,,0,0,0,,I...
+Dialogue: 99,0:08:47.31,0:08:48.77,Default,,0,0,0,,{\i1}Yeah, I'm a child to you.{\i}
+Dialogue: 99,0:08:50.15,0:08:51.86,Default,,0,0,0,,You're hurting me!
+Dialogue: 99,0:08:51.94,0:08:54.70,Default,,0,0,0,,Strange, where does it still hurt?
+Dialogue: 99,0:08:55.28,0:08:56.28,Default,,0,0,0,,Hmm?
+Dialogue: 99,0:08:57.78,0:08:58.78,Default,,0,0,0,,I'm all better?
+Dialogue: 99,0:08:59.28,0:09:01.20,Default,,0,0,0,,Dr. Tofu is a famous doctor.
+Dialogue: 99,0:09:03.83,0:09:05.21,Default,,0,0,0,,Ranma, do you have a second?
+Dialogue: 99,0:09:05.71,0:09:06.79,Default,,0,0,0,,Yeah?
+Dialogue: 99,0:09:06.87,0:09:10.84,Default,,0,0,0,,Putting the whole marriage thing aside,\Nbe good to Akane, okay?
+Dialogue: 99,0:09:11.92,0:09:14.59,Default,,0,0,0,,It's not that I enjoy fighting with her.
+Dialogue: 99,0:09:15.38,0:09:17.30,Default,,0,0,0,,She instigates it.
+Dialogue: 99,0:09:19.35,0:09:20.85,Default,,0,0,0,,But she's really just a softy.
+Dialogue: 99,0:09:20.93,0:09:21.93,Default,,0,0,0,,How so?
+Dialogue: 99,0:09:25.89,0:09:27.44,Default,,0,0,0,,Well, you'll see in no time.
+Dialogue: 99,0:09:28.69,0:09:30.36,Default,,0,0,0,,What were you two talking about?
+Dialogue: 99,0:09:30.44,0:09:31.65,Default,,0,0,0,,Nothing.
+Dialogue: 99,0:09:31.73,0:09:33.90,Default,,0,0,0,,Just that it's rough\Nbeing with a tomboy like you.
+Dialogue: 99,0:09:35.19,0:09:36.28,Default,,0,0,0,,{\i1}Will she attack?{\i}
+Dialogue: 99,0:09:37.70,0:09:38.70,Default,,0,0,0,,I see.
+Dialogue: 99,0:09:49.42,0:09:51.17,Default,,0,0,0,,I was kidding.
+Dialogue: 99,0:09:51.25,0:09:53.13,Default,,0,0,0,,Are you a heartbroken maiden now?
+Dialogue: 99,0:09:53.96,0:09:55.30,Default,,0,0,0,,Zip it, brat.
+Dialogue: 99,0:09:55.80,0:09:59.39,Default,,0,0,0,,That's right. Getting all worked up,\Nthat's the Akane I know.
+Dialogue: 99,0:09:59.97,0:10:01.18,Default,,0,0,0,,- Get away from me.\N- Oops.
+Dialogue: 99,0:10:01.26,0:10:03.22,Default,,0,0,0,,- Hold on.\N- Slowpoke.
+Dialogue: 99,0:10:03.93,0:10:07.69,Default,,0,0,0,,Four, three, two, one.
+Dialogue: 99,0:10:11.23,0:10:12.23,Default,,0,0,0,,Are you okay?
+Dialogue: 99,0:10:12.31,0:10:13.65,Default,,0,0,0,,My legs gave out.
+Dialogue: 99,0:10:14.90,0:10:19.41,Default,,0,0,0,,{\i1}Back there, he did something to my back.{\i}
+Dialogue: 99,0:10:21.53,0:10:24.03,Default,,0,0,0,,All right, well I've got no choice.
+Dialogue: 99,0:10:24.54,0:10:26.04,Default,,0,0,0,,What are you doing?
+Dialogue: 99,0:10:26.12,0:10:27.96,Default,,0,0,0,,Giving you a piggyback. You can't walk.
+Dialogue: 99,0:10:28.04,0:10:29.96,Default,,0,0,0,,You moron.
+Dialogue: 99,0:10:30.04,0:10:31.92,Default,,0,0,0,,It's embarrassing for a man to...
+Dialogue: 99,0:10:32.46,0:10:33.54,Default,,0,0,0,,Icy!
+Dialogue: 99,0:10:34.63,0:10:36.46,Default,,0,0,0,,Not embarrassing for two girls, is it?
+Dialogue: 99,0:10:40.09,0:10:41.51,Default,,0,0,0,,Aren't I heavy?
+Dialogue: 99,0:10:41.59,0:10:43.97,Default,,0,0,0,,What are you saying?\NYou can't even stand up.
+Dialogue: 99,0:10:45.22,0:10:47.02,Default,,0,0,0,,{\i1}But she's really just a softy.{\i}
+Dialogue: 99,0:10:47.52,0:10:48.64,Default,,0,0,0,,{\i1}How so?{\i}
+Dialogue: 99,0:10:49.31,0:10:50.52,Default,,0,0,0,,{\i1}Well, you'll see in no time.{\i}
+Dialogue: 99,0:10:51.19,0:10:52.92,Default,,0,0,0,,{\i1}Nope, I don't see it yet.{\i}
+Dialogue: 99,0:11:01.78,0:11:02.76,Default,,0,0,0,,Mr. Saotome
+Dialogue: 99,0:11:02.89,0:11:04.30,Default,,0,0,0,,Ranma.
+Dialogue: 99,0:11:04.30,0:11:06.01,Default,,0,0,0,,Breakfast is ready.
+Dialogue: 99,0:11:06.62,0:11:08.97,Default,,0,0,0,,Thanks for the trouble, Kasumi.
+Dialogue: 99,0:11:13.63,0:11:14.84,Default,,0,0,0,,Part-time job?
+Dialogue: 99,0:11:14.92,0:11:17.55,Default,,0,0,0,,What, you're gonna join a zoo, Old Man?
+Dialogue: 99,0:11:18.07,0:11:19.55,Default,,0,0,0,,Soy sauce please.
+Dialogue: 99,0:11:20.47,0:11:22.97,Default,,0,0,0,,Morning practice? Keep it up.
+Dialogue: 99,0:11:23.05,0:11:24.39,Default,,0,0,0,,Good morning.
+Dialogue: 99,0:11:26.14,0:11:27.14,Default,,0,0,0,,Phew, that's hot.
+Dialogue: 99,0:11:27.64,0:11:30.85,Default,,0,0,0,,Why are you like this?\NDon't you have any decency?
+Dialogue: 99,0:11:36.11,0:11:38.44,Default,,0,0,0,,Decency, whatever.
+Dialogue: 99,0:11:38.53,0:11:39.90,Default,,0,0,0,,You're a disgrace.
+Dialogue: 99,0:11:40.44,0:11:43.03,Default,,0,0,0,,It means nothing coming from a tomboy.
+Dialogue: 99,0:11:43.54,0:11:44.56,Default,,0,0,0,,I know.
+Dialogue: 99,0:11:44.56,0:11:47.70,Default,,0,0,0,,Will you stop by Dr. Tofu's clinic\Non your way back?
+Dialogue: 99,0:11:48.74,0:11:51.83,Default,,0,0,0,,I'd like you to return this book to him.
+Dialogue: 99,0:11:53.50,0:11:56.54,Default,,0,0,0,,Why don't you go? I can't stop by today.
+Dialogue: 99,0:11:56.85,0:11:57.93,Default,,0,0,0,,Oh yeah?
+Dialogue: 99,0:11:57.93,0:11:59.59,Default,,0,0,0,,It's all right then.
+Dialogue: 99,0:12:00.09,0:12:01.42,Default,,0,0,0,,But isn't it a good opportunity?
+Dialogue: 99,0:12:02.84,0:12:03.84,Default,,0,0,0,,We'll be late for school.
+Dialogue: 99,0:12:05.26,0:12:06.72,Default,,0,0,0,,Hey, hey! What?
+Dialogue: 99,0:12:10.22,0:12:11.90,Default,,0,0,0,,I said hold up, Akane!
+Dialogue: 99,0:12:11.90,0:12:12.73,Default,,0,0,0,,Stop talking.
+Dialogue: 99,0:12:15.35,0:12:17.65,Default,,0,0,0,,Ranma, stop your blabbering.
+Dialogue: 99,0:12:17.73,0:12:19.73,Default,,0,0,0,,Blabbering? What do you mean?
+Dialogue: 99,0:12:19.82,0:12:22.53,Default,,0,0,0,,I mean you yammering on about Dr. Tofu.
+Dialogue: 99,0:12:25.24,0:12:26.99,Default,,0,0,0,,I told you to wait.
+Dialogue: 99,0:12:27.07,0:12:28.20,Default,,0,0,0,,When did you transform?
+Dialogue: 99,0:12:29.99,0:12:32.50,Default,,0,0,0,,Hey, I ain't putting on a free show!
+Dialogue: 99,0:12:32.58,0:12:33.79,Default,,0,0,0,,Who wants to go first?
+Dialogue: 99,0:12:36.00,0:12:37.17,Default,,0,0,0,,Akane Tendo.
+Dialogue: 99,0:12:42.46,0:12:44.17,Default,,0,0,0,,We've decided to withdraw.
+Dialogue: 99,0:12:46.47,0:12:51.18,Default,,0,0,0,,We came together and agreed \Nto approve of your engagement.
+Dialogue: 99,0:12:52.14,0:12:53.43,Default,,0,0,0,,What are they on about now?
+Dialogue: 99,0:12:53.93,0:12:55.19,Default,,0,0,0,,What happened?
+Dialogue: 99,0:12:55.81,0:12:59.75,Default,,0,0,0,,Simply stated, there's\Na baseless rumor circulating...
+Dialogue: 99,0:12:59.75,0:13:02.36,Default,,0,0,0,,that Ranma Saotome got the best of me.
+Dialogue: 99,0:13:03.86,0:13:06.32,Default,,0,0,0,,However, I do not admit defeat.
+Dialogue: 99,0:13:07.32,0:13:10.91,Default,,0,0,0,,Tatewaki is the strongest man\Nat Furinkan High School.
+Dialogue: 99,0:13:10.99,0:13:13.12,Default,,0,0,0,,He also happens to be the biggest perv.
+Dialogue: 99,0:13:13.20,0:13:14.54,Default,,0,0,0,,What do you mean, "perv"?
+Dialogue: 99,0:13:15.66,0:13:16.79,Default,,0,0,0,,I will not give up.
+Dialogue: 99,0:13:17.50,0:13:19.92,Default,,0,0,0,,Just being kicked 100 or 200 times
+Dialogue: 99,0:13:20.00,0:13:23.80,Default,,0,0,0,,from the cowardly Ranma\Ndoesn't hurt one bit.
+Dialogue: 99,0:13:24.88,0:13:27.01,Default,,0,0,0,,Who are you calling "cowardly"?
+Dialogue: 99,0:13:27.76,0:13:30.18,Default,,0,0,0,,Stop being a bad sport. You lost!
+Dialogue: 99,0:13:34.43,0:13:37.19,Default,,0,0,0,,If it isn't my pigtailed girl!
+Dialogue: 99,0:13:38.52,0:13:41.11,Default,,0,0,0,,Good grief,\Nyou really forget that you're a girl.
+Dialogue: 99,0:13:42.65,0:13:43.69,Default,,0,0,0,,I've longed to see you.
+Dialogue: 99,0:13:43.78,0:13:45.36,Default,,0,0,0,,Wait a minute.
+Dialogue: 99,0:13:45.44,0:13:47.40,Default,,0,0,0,,I thought you were in love with Akane.
+Dialogue: 99,0:13:47.49,0:13:48.70,Default,,0,0,0,,Yes, that is true.
+Dialogue: 99,0:13:48.78,0:13:50.12,Default,,0,0,0,,She's watching, you know.
+Dialogue: 99,0:13:51.28,0:13:53.54,Default,,0,0,0,,I had no clue, Tatewaki-senpai.
+Dialogue: 99,0:13:54.12,0:13:57.71,Default,,0,0,0,,If you are in love with her\Nthen I'll bow out.
+Dialogue: 99,0:13:57.79,0:13:59.71,Default,,0,0,0,,Akane Tendo!
+Dialogue: 99,0:14:00.21,0:14:01.21,Default,,0,0,0,,What the hell?
+Dialogue: 99,0:14:01.29,0:14:03.84,Default,,0,0,0,,{\i1}She'll bow out? What a noble thing to say.{\i}
+Dialogue: 99,0:14:04.46,0:14:06.80,Default,,0,0,0,,{\i1}Painfully charming. I can't let her go.{\i}
+Dialogue: 99,0:14:07.38,0:14:08.80,Default,,0,0,0,,I love both of you!
+Dialogue: 99,0:14:21.31,0:14:22.61,Default,,0,0,0,,That was impressive, Ranma.
+Dialogue: 99,0:14:23.15,0:14:26.69,Default,,0,0,0,,He went to China\Njust to learn authentic acrobatics.
+Dialogue: 99,0:14:26.78,0:14:27.78,Default,,0,0,0,,Kung fu.
+Dialogue: 99,0:14:28.32,0:14:31.28,Default,,0,0,0,,But the real question is,\Nhow far have you gotten with Akane?
+Dialogue: 99,0:14:31.37,0:14:32.28,Default,,0,0,0,,What?
+Dialogue: 99,0:14:32.37,0:14:34.99,Default,,0,0,0,,Don't play dumb. You two are engaged.
+Dialogue: 99,0:14:35.74,0:14:39.04,Default,,0,0,0,,{\an8}I know you two\Nare fooling around and being naughty.
+Dialogue: 99,0:14:39.12,0:14:40.17,Default,,0,0,0,,{\an8}Ain't no way.
+Dialogue: 99,0:14:40.25,0:14:42.67,Default,,0,0,0,,{\an8}Liar. Getting all hot and heavy.
+Dialogue: 99,0:14:42.75,0:14:45.59,Default,,0,0,0,,Even more, getting down and dirty!
+Dialogue: 99,0:14:45.67,0:14:46.67,Default,,0,0,0,,Like hell we are!
+Dialogue: 99,0:14:47.71,0:14:49.13,Default,,0,0,0,,Akane!
+Dialogue: 99,0:14:49.22,0:14:50.30,Default,,0,0,0,,Got it.
+Dialogue: 99,0:14:51.55,0:14:52.72,Default,,0,0,0,,Nice going!
+Dialogue: 99,0:14:52.80,0:14:54.18,Default,,0,0,0,,Let's turn the game around.
+Dialogue: 99,0:15:00.60,0:15:02.27,Default,,0,0,0,,Ain't she cute?
+Dialogue: 99,0:15:03.11,0:15:04.69,Default,,0,0,0,,No she's not.
+Dialogue: 99,0:15:05.36,0:15:07.65,Default,,0,0,0,,Besides, she has a crush on someone.
+Dialogue: 99,0:15:07.73,0:15:08.86,Default,,0,0,0,,That so?
+Dialogue: 99,0:15:11.45,0:15:12.78,Default,,0,0,0,,Hey, Ranma.
+Dialogue: 99,0:15:12.87,0:15:15.37,Default,,0,0,0,,Aren't you trained in kung fu?
+Dialogue: 99,0:15:17.16,0:15:19.71,Default,,0,0,0,,Couldn't you catch or dodge it?
+Dialogue: 99,0:15:20.29,0:15:22.50,Default,,0,0,0,,I was lost in thought.
+Dialogue: 99,0:15:23.29,0:15:25.46,Default,,0,0,0,,Sorry, does it still throb?
+Dialogue: 99,0:15:27.09,0:15:29.59,Default,,0,0,0,,Come on, I apologized 30 times already.
+Dialogue: 99,0:15:31.09,0:15:32.30,Default,,0,0,0,,Oh.
+Dialogue: 99,0:15:32.38,0:15:34.76,Default,,0,0,0,,What're you doing here, Old Man?
+Dialogue: 99,0:15:36.22,0:15:39.31,Default,,0,0,0,,Oh, I didn't know he was your dad.
+Dialogue: 99,0:15:39.39,0:15:40.68,Default,,0,0,0,,You look nothing alike.
+Dialogue: 99,0:15:41.19,0:15:43.73,Default,,0,0,0,,Anyhow, what happened to your face?
+Dialogue: 99,0:15:43.81,0:15:45.15,Default,,0,0,0,,I got banged up during P.E.
+Dialogue: 99,0:15:46.73,0:15:49.53,Default,,0,0,0,,There's a good balm for that. Wait here.
+Dialogue: 99,0:16:01.37,0:16:02.87,Default,,0,0,0,,Don't pick up the phone then.
+Dialogue: 99,0:16:03.46,0:16:05.75,Default,,0,0,0,,Hello, how can I help?
+Dialogue: 99,0:16:08.25,0:16:10.71,Default,,0,0,0,,Oh, all right. Bye now.
+Dialogue: 99,0:16:11.22,0:16:12.88,Default,,0,0,0,,I'm going home.
+Dialogue: 99,0:16:13.59,0:16:15.09,Default,,0,0,0,,Did something happen back home?
+Dialogue: 99,0:16:15.59,0:16:16.76,Default,,0,0,0,,That's not why.
+Dialogue: 99,0:16:16.85,0:16:19.26,Default,,0,0,0,,Then stick around a bit longer.
+Dialogue: 99,0:16:19.35,0:16:20.68,Default,,0,0,0,,You have a crush on Dr. Tofu...
+Dialogue: 99,0:16:23.44,0:16:24.65,Default,,0,0,0,,Stop.
+Dialogue: 99,0:16:24.73,0:16:26.81,Default,,0,0,0,,Dr. Tofu already likes someone else.
+Dialogue: 99,0:16:29.36,0:16:32.78,Default,,0,0,0,,And that girl is on her way.
+Dialogue: 99,0:16:34.61,0:16:36.07,Default,,0,0,0,,Pardon me.
+Dialogue: 99,0:16:37.78,0:16:40.08,Default,,0,0,0,,Dr. Tofu's crush is...
+Dialogue: 99,0:16:40.88,0:16:41.89,Default,,0,0,0,,He likes mature women?
+Dialogue: 99,0:16:41.89,0:16:43.17,Default,,0,0,0,,No!
+Dialogue: 99,0:16:43.87,0:16:45.92,Default,,0,0,0,,{\i1}Heading out, Kasumi?{\i}
+Dialogue: 99,0:16:46.00,0:16:48.09,Default,,0,0,0,,{\i1}Yes, just a quick stop\Nto the chiropractor.{\i}
+Dialogue: 99,0:16:48.67,0:16:49.75,Default,,0,0,0,,Kasumi?
+Dialogue: 99,0:16:50.88,0:16:54.26,Default,,0,0,0,,Dr. Tofu likes Kasumi.
+Dialogue: 99,0:16:54.93,0:16:56.39,Default,,0,0,0,,He's like an open book.
+Dialogue: 99,0:17:00.97,0:17:02.85,Default,,0,0,0,,What are you two doing over here?
+Dialogue: 99,0:17:02.93,0:17:04.69,Default,,0,0,0,,Ah, nothing.
+Dialogue: 99,0:17:05.31,0:17:06.31,Default,,0,0,0,,Right?
+Dialogue: 99,0:17:10.44,0:17:11.94,Default,,0,0,0,,I missed my chance to leave.
+Dialogue: 99,0:17:12.53,0:17:14.65,Default,,0,0,0,,- Now, show me your injury.\N- Ouch.
+Dialogue: 99,0:17:15.53,0:17:17.61,Default,,0,0,0,,Huh, this ball-shaped bruise.
+Dialogue: 99,0:17:18.32,0:17:19.83,Default,,0,0,0,,Akane got you good, didn't she?
+Dialogue: 99,0:17:19.91,0:17:20.91,Default,,0,0,0,,What?
+Dialogue: 99,0:17:21.74,0:17:25.50,Default,,0,0,0,,The depth of the stitch mark\Nand the angle are distinctly hers.
+Dialogue: 99,0:17:25.58,0:17:28.58,Default,,0,0,0,,I wonder if a person's ferocity\Nshows up on batted balls too.
+Dialogue: 99,0:17:28.67,0:17:32.09,Default,,0,0,0,,Hey, that was your fault for spacing out.
+Dialogue: 99,0:17:32.17,0:17:33.17,Default,,0,0,0,,What?
+Dialogue: 99,0:17:34.38,0:17:37.68,Default,,0,0,0,,Goodness, I was making a joke.
+Dialogue: 99,0:17:39.72,0:17:40.93,Default,,0,0,0,,Idiot.
+Dialogue: 99,0:17:41.43,0:17:44.64,Default,,0,0,0,,What's wrong with that?\NNothing wrong with being active.
+Dialogue: 99,0:17:44.73,0:17:45.98,Default,,0,0,0,,But...
+Dialogue: 99,0:17:46.06,0:17:47.14,Default,,0,0,0,,Health is wealth.
+Dialogue: 99,0:17:47.23,0:17:48.56,Default,,0,0,0,,Prudish girl.
+Dialogue: 99,0:17:50.69,0:17:52.32,Default,,0,0,0,,Good evening.
+Dialogue: 99,0:17:52.40,0:17:54.03,Default,,0,0,0,,Oh, Kasumi.
+Dialogue: 99,0:17:57.03,0:18:00.20,Default,,0,0,0,,Say, was that\Na loud crack I heard just now?
+Dialogue: 99,0:18:00.91,0:18:02.66,Default,,0,0,0,,Hello, Kasumi.
+Dialogue: 99,0:18:02.74,0:18:05.37,Default,,0,0,0,,What's the matter, Ranma?
+Dialogue: 99,0:18:05.45,0:18:08.37,Default,,0,0,0,,He's become a frequent visitor\Nat the clinic.
+Dialogue: 99,0:18:08.46,0:18:09.96,Default,,0,0,0,,Isn't that right, Ranma?
+Dialogue: 99,0:18:11.48,0:18:12.44,Default,,0,0,0,,Dr. Tofu.
+Dialogue: 99,0:18:12.88,0:18:14.63,Default,,0,0,0,,What brings you in today?
+Dialogue: 99,0:18:14.71,0:18:17.38,Default,,0,0,0,,I came to return this book.
+Dialogue: 99,0:18:17.47,0:18:18.47,Default,,0,0,0,,Dr. Tofu.
+Dialogue: 99,0:18:18.55,0:18:20.84,Default,,0,0,0,,Also, I hope you enjoy this.
+Dialogue: 99,0:18:21.60,0:18:24.85,Default,,0,0,0,,{\an8}Oh, thank you for the bandana.
+Dialogue: 99,0:18:24.93,0:18:26.81,Default,,0,0,0,,{\an8}No, Dr. Tofu. You misunderstand.
+Dialogue: 99,0:18:27.40,0:18:28.46,Default,,0,0,0,,{\an8}Dr. Tofu.
+Dialogue: 99,0:18:29.57,0:18:30.61,Default,,0,0,0,,{\an8}Yum.
+Dialogue: 99,0:18:30.61,0:18:31.38,Default,,0,0,0,,{\an8}Hey...
+Dialogue: 99,0:18:31.40,0:18:33.07,Default,,0,0,0,,{\an8}Dr. Tofu, you're eating the plate.
+Dialogue: 99,0:18:33.77,0:18:35.69,Default,,0,0,0,,Doctor!
+Dialogue: 99,0:18:36.28,0:18:37.90,Default,,0,0,0,,Yes, Ranma?
+Dialogue: 99,0:18:37.99,0:18:39.15,Default,,0,0,0,,My neck hurts!
+Dialogue: 99,0:18:39.24,0:18:41.87,Default,,0,0,0,,Another injury?\NWhat am going to do with you?
+Dialogue: 99,0:18:41.95,0:18:43.20,Default,,0,0,0,,You know what...
+Dialogue: 99,0:18:43.28,0:18:45.20,Default,,0,0,0,,Here, this is an easy fix.
+Dialogue: 99,0:18:47.20,0:18:50.29,Default,,0,0,0,,Sorry for the trouble, Mr. Saotome.\NWill you bring us some tea?
+Dialogue: 99,0:18:50.94,0:18:51.90,Default,,0,0,0,,C'mon!
+Dialogue: 99,0:18:52.51,0:18:55.71,Default,,0,0,0,,Dr. Tofu's a funny one, don't you think?
+Dialogue: 99,0:18:56.21,0:18:57.21,Default,,0,0,0,,Is he?
+Dialogue: 99,0:18:58.01,0:19:00.93,Default,,0,0,0,,He doesn't act like this\Nwhen you aren't around.
+Dialogue: 99,0:19:01.01,0:19:02.26,Default,,0,0,0,,Is that right?
+Dialogue: 99,0:19:14.02,0:19:16.44,Default,,0,0,0,,{\i1}Is she crying?{\i}
+Dialogue: 99,0:19:22.07,0:19:23.62,Default,,0,0,0,,I have to pull myself together.
+Dialogue: 99,0:19:30.75,0:19:32.62,Default,,0,0,0,,Oh? No, you're fine.
+Dialogue: 99,0:19:34.75,0:19:37.88,Default,,0,0,0,,Don't tell me you were\Ntrying to console me.
+Dialogue: 99,0:19:37.96,0:19:39.46,Default,,0,0,0,,Oops.
+Dialogue: 99,0:19:39.55,0:19:41.97,Default,,0,0,0,,What if I was? Is it that unexpected?
+Dialogue: 99,0:19:44.51,0:19:45.85,Default,,0,0,0,,My neck's all better.
+Dialogue: 99,0:19:48.93,0:19:51.23,Default,,0,0,0,,Then come practice with me for a minute.
+Dialogue: 99,0:19:56.40,0:19:58.32,Default,,0,0,0,,At least try to strike.
+Dialogue: 99,0:19:58.40,0:19:59.40,Default,,0,0,0,,But...
+Dialogue: 99,0:19:59.48,0:20:00.90,Default,,0,0,0,,Then I'll come for you.
+Dialogue: 99,0:20:04.20,0:20:05.41,Default,,0,0,0,,- There.\N- Too close.
+Dialogue: 99,0:20:05.49,0:20:08.54,Default,,0,0,0,,I can't let out steam\Nunless you're trying.
+Dialogue: 99,0:20:10.58,0:20:14.46,Default,,0,0,0,,Don't you get tired\Nof getting worked up all the time?
+Dialogue: 99,0:20:14.54,0:20:16.46,Default,,0,0,0,,That's none of your concern.
+Dialogue: 99,0:20:19.21,0:20:20.30,Default,,0,0,0,,But you know,
+Dialogue: 99,0:20:21.67,0:20:23.22,Default,,0,0,0,,you look cute when you smile.
+Dialogue: 99,0:20:23.93,0:20:24.93,Default,,0,0,0,,What?
+Dialogue: 99,0:20:27.51,0:20:28.89,Default,,0,0,0,,Gotcha.
+Dialogue: 99,0:20:33.52,0:20:35.77,Default,,0,0,0,,Not fair! That one doesn't count.
+Dialogue: 99,0:20:36.40,0:20:37.52,Default,,0,0,0,,One more round.
+Dialogue: 99,0:20:50.49,0:20:51.95,Default,,0,0,0,,{\i1}You look cute when you smile.{\i}
+Dialogue: 99,0:20:53.16,0:20:54.41,Default,,0,0,0,,Did he mean it?
+Dialogue: 99,0:21:04.51,0:21:06.51,Default,,0,0,0,,Why are you grinning at yourself?
+Dialogue: 99,0:21:06.59,0:21:07.68,Default,,0,0,0,,That's creepy.
+Dialogue: 99,0:21:11.52,0:21:12.52,Default,,0,0,0,,Ouch!
+Dialogue: 99,0:21:14.06,0:21:16.19,Default,,0,0,0,,Your neck's still dislocated?
+Dialogue: 99,0:21:16.27,0:21:18.08,Default,,0,0,0,,I mean, it was better for a while.
+Dialogue: 1,0:07:45.90,0:07:48.65,Sinal1,,0,0,0,,{\fs38\fax-0.45\blur0.8\frx0\fry356\pos(1075.81,696)\frz21.17}Osteopathic clinic, {\fax-0.38}acupuncture - acupressure
+Dialogue: 0,0:07:45.90,0:07:48.65,Sinal1,,0,0,0,,{\fs38\fax-0.45\bord2.7\blur0.6\3c&H778295&\c&HF6FDFD&\1a&HFF&\frx0\fry356\pos(1075.81,696)\frz21.17}Osteopathic clinic, {\fax-0.38}acupuncture - acupressure
+Dialogue: 0,0:10:56.00,0:10:57.87,Sinal3,,0,0,0,,{\blur0.9\fax-0.65\pos(942.4,122.6)\c&H524B58&\frx24\fry344\frz38.19}Tendo Dojo
+Dialogue: 0,0:10:56.00,0:10:57.87,Sinal3,,0,0,0,,{\fax-0.35\blur0.8\fs37\c&H514B57&\1a&H1E&\frz23.52\pos(1123.048,428.143)\frx8\fry342}Anything Goes\NMartial Arts
+Dialogue: 0,0:11:11.17,0:11:11.21,Sinal2,,0,0,0,,{\fscy100\fscx88\fax-0.03\blur0.6\an4\frz16.01\frx358\fry0\pos(830.38,108.3)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:11.21,0:11:11.25,Sinal2,,0,0,0,,{\fscy99.84\fscx87.86\fax-0.03\blur0.6\an4\frz16.01\frx358\fry0\pos(829.06,108.02)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:11.25,0:11:11.29,Sinal2,,0,0,0,,{\fscy99.67\fscx87.71\fax-0.03\blur0.6\an4\frz16.01\frx358\fry0\pos(827.75,107.74)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:11.29,0:11:11.33,Sinal2,,0,0,0,,{\fscy99.51\fscx87.57\fax-0.03\blur0.6\an4\frz16.01\frx358\fry0\pos(826.45,107.46)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:11.33,0:11:11.37,Sinal2,,0,0,0,,{\fscy99.35\fscx87.43\fax-0.03\blur0.6\an4\frz16.01\frx358\fry0\pos(825.14,107.18)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:11.37,0:11:11.42,Sinal2,,0,0,0,,{\fscy99.19\fscx87.29\fax-0.03\blur0.6\an4\frz16.01\frx358\fry0\pos(823.85,106.91)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:11.42,0:11:11.46,Sinal2,,0,0,0,,{\fscy99.03\fscx87.15\fax-0.03\blur0.59\an4\frz16.01\frx358\fry0\pos(822.55,106.64)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:11.46,0:11:11.50,Sinal2,,0,0,0,,{\fscy98.88\fscx87.01\fax-0.03\blur0.59\an4\frz16.01\frx358\fry0\pos(821.26,106.34)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:11.50,0:11:11.54,Sinal2,,0,0,0,,{\fscy98.71\fscx86.87\fax-0.03\blur0.59\an4\frz16.01\frx358\fry0\pos(819.97,106.08)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:11.54,0:11:11.58,Sinal2,,0,0,0,,{\fscy98.56\fscx86.73\fax-0.03\blur0.59\an4\frz16.01\frx358\fry0\pos(818.7,105.8)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:11.58,0:11:11.63,Sinal2,,0,0,0,,{\fscy98.4\fscx86.59\fax-0.03\blur0.59\an4\frz16.01\frx358\fry0\pos(817.41,105.53)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:11.63,0:11:11.67,Sinal2,,0,0,0,,{\fscy98.24\fscx86.45\fax-0.03\blur0.59\an4\frz16.01\frx358\fry0\pos(816.14,105.26)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:11.67,0:11:11.71,Sinal2,,0,0,0,,{\fscy98.08\fscx86.31\fax-0.03\blur0.59\an4\frz16.01\frx358\fry0\pos(814.87,104.99)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:11.71,0:11:11.75,Sinal2,,0,0,0,,{\fscy97.93\fscx86.18\fax-0.03\blur0.59\an4\frz16.01\frx358\fry0\pos(813.6,104.72)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:11.75,0:11:11.79,Sinal2,,0,0,0,,{\fscy97.77\fscx86.04\fax-0.03\blur0.59\an4\frz16.01\frx358\fry0\pos(812.34,104.44)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:11.79,0:11:11.83,Sinal2,,0,0,0,,{\fscy97.62\fscx85.9\fax-0.03\blur0.59\an4\frz16.01\frx358\fry0\pos(811.08,104.17)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:11.83,0:11:11.88,Sinal2,,0,0,0,,{\fscy97.46\fscx85.76\fax-0.03\blur0.58\an4\frz16.01\frx358\fry0\pos(809.81,103.91)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:11.88,0:11:11.92,Sinal2,,0,0,0,,{\fscy97.31\fscx85.64\fax-0.03\blur0.58\an4\frz16.01\frx358\fry0\pos(808.58,103.63)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:11.92,0:11:11.96,Sinal2,,0,0,0,,{\fscy97.16\fscx85.5\fax-0.03\blur0.58\an4\frz16.01\frx358\fry0\pos(807.33,103.37)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:11.96,0:11:12.00,Sinal2,,0,0,0,,{\fscy97\fscx85.36\fax-0.03\blur0.58\an4\frz16.01\frx358\fry0\pos(806.09,103.1)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:12.00,0:11:12.04,Sinal2,,0,0,0,,{\fscy96.85\fscx85.23\fax-0.03\blur0.58\an4\frz16.01\frx358\fry0\pos(804.85,102.84)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:12.04,0:11:12.08,Sinal2,,0,0,0,,{\fscy96.7\fscx85.09\fax-0.03\blur0.58\an4\frz16.01\frx358\fry0\pos(803.61,102.58)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:12.08,0:11:12.13,Sinal2,,0,0,0,,{\fscy96.54\fscx84.96\fax-0.03\blur0.58\an4\frz16.01\frx358\fry0\pos(802.38,102.32)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:12.13,0:11:12.17,Sinal2,,0,0,0,,{\fscy96.4\fscx84.83\fax-0.03\blur0.58\an4\frz16.01\frx358\fry0\pos(801.16,102.04)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:12.17,0:11:12.21,Sinal2,,0,0,0,,{\fscy96.24\fscx84.69\fax-0.03\blur0.58\an4\frz16.01\frx358\fry0\pos(799.93,101.79)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:12.21,0:11:12.25,Sinal2,,0,0,0,,{\fscy96.1\fscx84.56\fax-0.03\blur0.58\an4\frz16.01\frx358\fry0\pos(798.72,101.53)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:12.25,0:11:12.29,Sinal2,,0,0,0,,{\fscy95.94\fscx84.43\fax-0.03\blur0.58\an4\frz16.01\frx358\fry0\pos(797.5,101.28)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:12.29,0:11:12.33,Sinal2,,0,0,0,,{\fscy95.8\fscx84.3\fax-0.03\blur0.57\an4\frz16.01\frx358\fry0\pos(796.29,101)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:12.33,0:11:12.38,Sinal2,,0,0,0,,{\fscy95.65\fscx84.17\fax-0.03\blur0.57\an4\frz16.01\frx358\fry0\pos(795.08,100.75)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:12.38,0:11:12.42,Sinal2,,0,0,0,,{\fscy95.5\fscx84.04\fax-0.03\blur0.57\an4\frz16.01\frx358\fry0\pos(793.88,100.47)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:12.42,0:11:12.46,Sinal2,,0,0,0,,{\fscy95.35\fscx83.91\fax-0.03\blur0.57\an4\frz16.01\frx358\fry0\pos(792.68,100.23)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:12.46,0:11:12.50,Sinal2,,0,0,0,,{\fscy95.2\fscx83.78\fax-0.03\blur0.57\an4\frz16.01\frx358\fry0\pos(791.48,99.97)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:12.50,0:11:12.54,Sinal2,,0,0,0,,{\fscy95.06\fscx83.65\fax-0.03\blur0.57\an4\frz16.01\frx358\fry0\pos(790.29,99.72)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:12.54,0:11:12.58,Sinal2,,0,0,0,,{\fscy94.91\fscx83.52\fax-0.03\blur0.57\an4\frz16.01\frx358\fry0\pos(789.1,99.46)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:12.58,0:11:12.63,Sinal2,,0,0,0,,{\fscy94.76\fscx83.39\fax-0.03\blur0.57\an4\frz16.01\frx358\fry0\pos(787.92,99.22)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:12.63,0:11:12.67,Sinal2,,0,0,0,,{\fscy94.62\fscx83.27\fax-0.03\blur0.57\an4\frz16.01\frx358\fry0\pos(786.74,98.95)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:12.67,0:11:12.71,Sinal2,,0,0,0,,{\fscy94.48\fscx83.14\fax-0.03\blur0.57\an4\frz16.01\frx358\fry0\pos(785.56,98.7)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:12.71,0:11:12.75,Sinal2,,0,0,0,,{\fscy94.33\fscx83.01\fax-0.03\blur0.57\an4\frz16.01\frx358\fry0\pos(784.38,98.46)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:12.75,0:11:12.79,Sinal2,,0,0,0,,{\fscy94.19\fscx82.89\fax-0.03\blur0.57\an4\frz16.01\frx358\fry0\pos(783.21,98.2)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:12.79,0:11:12.83,Sinal2,,0,0,0,,{\fscy94.05\fscx82.76\fax-0.03\blur0.56\an4\frz16.01\frx358\fry0\pos(782.04,97.95)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:12.83,0:11:12.88,Sinal2,,0,0,0,,{\fscy93.9\fscx82.63\fax-0.03\blur0.56\an4\frz16.01\frx358\fry0\pos(780.89,97.71)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:12.88,0:11:12.92,Sinal2,,0,0,0,,{\fscy93.77\fscx82.52\fax-0.03\blur0.56\an4\frz16.01\frx358\fry0\pos(779.72,97.43)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:12.92,0:11:12.96,Sinal2,,0,0,0,,{\fscy93.62\fscx82.38\fax-0.03\blur0.56\an4\frz16.01\frx358\fry0\pos(778.56,97.2)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:12.96,0:11:13.00,Sinal2,,0,0,0,,{\fscy93.48\fscx82.26\fax-0.03\blur0.56\an4\frz16.01\frx358\fry0\pos(777.42,96.95)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:13.00,0:11:13.04,Sinal2,,0,0,0,,{\fscy93.33\fscx82.13\fax-0.03\blur0.56\an4\frz16.01\frx358\fry0\pos(776.26,96.71)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:13.04,0:11:13.08,Sinal2,,0,0,0,,{\fscy93.2\fscx82.01\fax-0.03\blur0.56\an4\frz16.01\frx358\fry0\pos(775.11,96.46)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:13.08,0:11:13.13,Sinal2,,0,0,0,,{\fscy93.05\fscx81.89\fax-0.03\blur0.56\an4\frz16.01\frx358\fry0\pos(773.98,96.22)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:13.13,0:11:13.17,Sinal2,,0,0,0,,{\fscy92.91\fscx81.76\fax-0.03\blur0.56\an4\frz16.01\frx358\fry0\pos(772.83,95.98)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:13.17,0:11:13.21,Sinal2,,0,0,0,,{\fscy92.78\fscx81.64\fax-0.03\blur0.56\an4\frz16.01\frx358\fry0\pos(771.69,95.73)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:13.21,0:11:13.25,Sinal2,,0,0,0,,{\fscy92.63\fscx81.52\fax-0.03\blur0.56\an4\frz16.01\frx358\fry0\pos(770.56,95.49)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:13.25,0:11:13.29,Sinal2,,0,0,0,,{\fscy92.5\fscx81.4\fax-0.03\blur0.55\an4\frz16.01\frx358\fry0\pos(769.43,95.25)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:13.29,0:11:13.34,Sinal2,,0,0,0,,{\fscy92.36\fscx81.28\fax-0.03\blur0.55\an4\frz16.01\frx358\fry0\pos(768.31,95)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:13.34,0:11:13.38,Sinal2,,0,0,0,,{\fscy92.22\fscx81.16\fax-0.03\blur0.55\an4\frz16.01\frx358\fry0\pos(767.19,94.76)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:13.38,0:11:13.42,Sinal2,,0,0,0,,{\fscy92.09\fscx81.04\fax-0.03\blur0.55\an4\frz16.01\frx358\fry0\pos(766.07,94.53)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:13.42,0:11:13.46,Sinal2,,0,0,0,,{\fscy91.95\fscx80.92\fax-0.03\blur0.55\an4\frz16.01\frx358\fry0\pos(764.95,94.29)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:13.46,0:11:13.50,Sinal2,,0,0,0,,{\fscy91.81\fscx80.8\fax-0.03\blur0.55\an4\frz16.01\frx358\fry0\pos(763.84,94.04)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:13.50,0:11:13.54,Sinal2,,0,0,0,,{\fscy91.68\fscx80.68\fax-0.03\blur0.55\an4\frz16.01\frx358\fry0\pos(762.73,93.81)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:13.54,0:11:13.59,Sinal2,,0,0,0,,{\fscy91.54\fscx80.55\fax-0.03\blur0.55\an4\frz16.01\frx358\fry0\pos(761.62,93.57)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:13.59,0:11:13.63,Sinal2,,0,0,0,,{\fscy91.4\fscx80.43\fax-0.03\blur0.55\an4\frz16.01\frx358\fry0\pos(760.52,93.34)}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:11.17,0:11:11.21,Sinal2,,0,0,0,,{\fscy100\fscx88\fax-0.03\blur0.6\an4\c&H050709&\pos(774.38,484.3)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:11.21,0:11:11.25,Sinal2,,0,0,0,,{\fscy99.84\fscx87.86\fax-0.03\blur0.6\an4\c&H050709&\pos(773.16,483.4)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:11.25,0:11:11.29,Sinal2,,0,0,0,,{\fscy99.67\fscx87.71\fax-0.03\blur0.6\an4\c&H050709&\pos(771.94,482.51)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:11.29,0:11:11.33,Sinal2,,0,0,0,,{\fscy99.51\fscx87.57\fax-0.03\blur0.6\an4\c&H050709&\pos(770.72,481.63)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:11.33,0:11:11.37,Sinal2,,0,0,0,,{\fscy99.35\fscx87.43\fax-0.03\blur0.6\an4\c&H050709&\pos(769.51,480.75)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:11.37,0:11:11.42,Sinal2,,0,0,0,,{\fscy99.19\fscx87.29\fax-0.03\blur0.6\an4\c&H050709&\pos(768.3,479.87)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:11.42,0:11:11.46,Sinal2,,0,0,0,,{\fscy99.03\fscx87.15\fax-0.03\blur0.59\an4\c&H050709&\pos(767.09,478.99)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:11.46,0:11:11.50,Sinal2,,0,0,0,,{\fscy98.88\fscx87.01\fax-0.03\blur0.59\an4\c&H050709&\pos(765.89,478.11)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:11.50,0:11:11.54,Sinal2,,0,0,0,,{\fscy98.71\fscx86.87\fax-0.03\blur0.59\an4\c&H050709&\pos(764.69,477.24)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:11.54,0:11:11.58,Sinal2,,0,0,0,,{\fscy98.56\fscx86.73\fax-0.03\blur0.59\an4\c&H050709&\pos(763.5,476.39)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:11.58,0:11:11.63,Sinal2,,0,0,0,,{\fscy98.4\fscx86.59\fax-0.03\blur0.59\an4\c&H050709&\pos(762.31,475.5)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:11.63,0:11:11.67,Sinal2,,0,0,0,,{\fscy98.24\fscx86.45\fax-0.03\blur0.59\an4\c&H050709&\pos(761.12,474.65)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:11.67,0:11:11.71,Sinal2,,0,0,0,,{\fscy98.08\fscx86.31\fax-0.03\blur0.59\an4\c&H050709&\pos(759.94,473.79)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:11.71,0:11:11.75,Sinal2,,0,0,0,,{\fscy97.93\fscx86.18\fax-0.03\blur0.59\an4\c&H050709&\pos(758.76,472.92)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:11.75,0:11:11.79,Sinal2,,0,0,0,,{\fscy97.77\fscx86.04\fax-0.03\blur0.59\an4\c&H050709&\pos(757.59,472.07)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:11.79,0:11:11.83,Sinal2,,0,0,0,,{\fscy97.62\fscx85.9\fax-0.03\blur0.59\an4\c&H050709&\pos(756.41,471.22)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:11.83,0:11:11.88,Sinal2,,0,0,0,,{\fscy97.46\fscx85.76\fax-0.03\blur0.58\an4\c&H050709&\pos(755.24,470.36)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:11.88,0:11:11.92,Sinal2,,0,0,0,,{\fscy97.31\fscx85.64\fax-0.03\blur0.58\an4\c&H050709&\pos(754.08,469.53)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:11.92,0:11:11.96,Sinal2,,0,0,0,,{\fscy97.16\fscx85.5\fax-0.03\blur0.58\an4\c&H050709&\pos(752.92,468.68)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:11.96,0:11:12.00,Sinal2,,0,0,0,,{\fscy97\fscx85.36\fax-0.03\blur0.58\an4\c&H050709&\pos(751.77,467.84)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:12.00,0:11:12.04,Sinal2,,0,0,0,,{\fscy96.85\fscx85.23\fax-0.03\blur0.58\an4\c&H050709&\pos(750.61,466.99)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:12.04,0:11:12.08,Sinal2,,0,0,0,,{\fscy96.7\fscx85.09\fax-0.03\blur0.58\an4\c&H050709&\pos(749.46,466.16)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:12.08,0:11:12.13,Sinal2,,0,0,0,,{\fscy96.54\fscx84.96\fax-0.03\blur0.58\an4\c&H050709&\pos(748.32,465.32)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:12.13,0:11:12.17,Sinal2,,0,0,0,,{\fscy96.4\fscx84.83\fax-0.03\blur0.58\an4\c&H050709&\pos(747.18,464.49)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:12.17,0:11:12.21,Sinal2,,0,0,0,,{\fscy96.24\fscx84.69\fax-0.03\blur0.58\an4\c&H050709&\pos(746.04,463.66)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:12.21,0:11:12.25,Sinal2,,0,0,0,,{\fscy96.1\fscx84.56\fax-0.03\blur0.58\an4\c&H050709&\pos(744.9,462.85)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:12.25,0:11:12.29,Sinal2,,0,0,0,,{\fscy95.94\fscx84.43\fax-0.03\blur0.58\an4\c&H050709&\pos(743.77,462.01)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:12.29,0:11:12.33,Sinal2,,0,0,0,,{\fscy95.8\fscx84.3\fax-0.03\blur0.57\an4\c&H050709&\pos(742.64,461.2)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:12.33,0:11:12.38,Sinal2,,0,0,0,,{\fscy95.65\fscx84.17\fax-0.03\blur0.57\an4\c&H050709&\pos(741.52,460.38)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:12.38,0:11:12.42,Sinal2,,0,0,0,,{\fscy95.5\fscx84.04\fax-0.03\blur0.57\an4\c&H050709&\pos(740.39,459.56)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:12.42,0:11:12.46,Sinal2,,0,0,0,,{\fscy95.35\fscx83.91\fax-0.03\blur0.57\an4\c&H050709&\pos(739.28,458.75)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:12.46,0:11:12.50,Sinal2,,0,0,0,,{\fscy95.2\fscx83.78\fax-0.03\blur0.57\an4\c&H050709&\pos(738.17,457.93)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:12.50,0:11:12.54,Sinal2,,0,0,0,,{\fscy95.06\fscx83.65\fax-0.03\blur0.57\an4\c&H050709&\pos(737.06,457.13)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:12.54,0:11:12.58,Sinal2,,0,0,0,,{\fscy94.91\fscx83.52\fax-0.03\blur0.57\an4\c&H050709&\pos(735.95,456.34)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:12.58,0:11:12.63,Sinal2,,0,0,0,,{\fscy94.76\fscx83.39\fax-0.03\blur0.57\an4\c&H050709&\pos(734.85,455.53)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:12.63,0:11:12.67,Sinal2,,0,0,0,,{\fscy94.62\fscx83.27\fax-0.03\blur0.57\an4\c&H050709&\pos(733.75,454.73)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:12.67,0:11:12.71,Sinal2,,0,0,0,,{\fscy94.48\fscx83.14\fax-0.03\blur0.57\an4\c&H050709&\pos(732.65,453.94)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:12.71,0:11:12.75,Sinal2,,0,0,0,,{\fscy94.33\fscx83.01\fax-0.03\blur0.57\an4\c&H050709&\pos(731.56,453.14)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:12.75,0:11:12.79,Sinal2,,0,0,0,,{\fscy94.19\fscx82.89\fax-0.03\blur0.57\an4\c&H050709&\pos(730.47,452.36)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:12.79,0:11:12.83,Sinal2,,0,0,0,,{\fscy94.05\fscx82.76\fax-0.03\blur0.56\an4\c&H050709&\pos(729.38,451.56)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:12.83,0:11:12.88,Sinal2,,0,0,0,,{\fscy93.9\fscx82.63\fax-0.03\blur0.56\an4\c&H050709&\pos(728.31,450.77)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:12.88,0:11:12.92,Sinal2,,0,0,0,,{\fscy93.77\fscx82.52\fax-0.03\blur0.56\an4\c&H050709&\pos(727.21,450.01)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:12.92,0:11:12.96,Sinal2,,0,0,0,,{\fscy93.62\fscx82.38\fax-0.03\blur0.56\an4\c&H050709&\pos(726.14,449.21)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:12.96,0:11:13.00,Sinal2,,0,0,0,,{\fscy93.48\fscx82.26\fax-0.03\blur0.56\an4\c&H050709&\pos(725.07,448.44)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:13.00,0:11:13.04,Sinal2,,0,0,0,,{\fscy93.33\fscx82.13\fax-0.03\blur0.56\an4\c&H050709&\pos(723.99,447.64)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:13.04,0:11:13.08,Sinal2,,0,0,0,,{\fscy93.2\fscx82.01\fax-0.03\blur0.56\an4\c&H050709&\pos(722.92,446.88)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:13.08,0:11:13.13,Sinal2,,0,0,0,,{\fscy93.05\fscx81.89\fax-0.03\blur0.56\an4\c&H050709&\pos(721.87,446.1)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:13.13,0:11:13.17,Sinal2,,0,0,0,,{\fscy92.91\fscx81.76\fax-0.03\blur0.56\an4\c&H050709&\pos(720.79,445.33)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:13.17,0:11:13.21,Sinal2,,0,0,0,,{\fscy92.78\fscx81.64\fax-0.03\blur0.56\an4\c&H050709&\pos(719.74,444.56)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:13.21,0:11:13.25,Sinal2,,0,0,0,,{\fscy92.63\fscx81.52\fax-0.03\blur0.56\an4\c&H050709&\pos(718.68,443.79)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:13.25,0:11:13.29,Sinal2,,0,0,0,,{\fscy92.5\fscx81.4\fax-0.03\blur0.55\an4\c&H050709&\pos(717.64,443.03)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:13.29,0:11:13.34,Sinal2,,0,0,0,,{\fscy92.36\fscx81.28\fax-0.03\blur0.55\an4\c&H050709&\pos(716.59,442.28)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:13.34,0:11:13.38,Sinal2,,0,0,0,,{\fscy92.22\fscx81.16\fax-0.03\blur0.55\an4\c&H050709&\pos(715.54,441.51)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:13.38,0:11:13.42,Sinal2,,0,0,0,,{\fscy92.09\fscx81.04\fax-0.03\blur0.55\an4\c&H050709&\pos(714.5,440.78)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:13.42,0:11:13.46,Sinal2,,0,0,0,,{\fscy91.95\fscx80.92\fax-0.03\blur0.55\an4\c&H050709&\pos(713.46,440.02)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:13.46,0:11:13.50,Sinal2,,0,0,0,,{\fscy91.81\fscx80.8\fax-0.03\blur0.55\an4\c&H050709&\pos(712.43,439.26)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:13.50,0:11:13.54,Sinal2,,0,0,0,,{\fscy91.68\fscx80.68\fax-0.03\blur0.55\an4\c&H050709&\pos(711.39,438.52)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:13.54,0:11:13.59,Sinal2,,0,0,0,,{\fscy91.54\fscx80.55\fax-0.03\blur0.55\an4\c&H050709&\pos(710.36,437.75)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:13.59,0:11:13.63,Sinal2,,0,0,0,,{\fscy91.4\fscx80.43\fax-0.03\blur0.55\an4\c&H050709&\pos(709.34,437.01)\frx356\fry358\frz15.59}Genma Saotome
+Dialogue: 0,0:11:13.65,0:11:17.40,Sinal2,,0,0,0,,{\fs11\fax-0.06\blur0.6\an4\c&H504D4A&\frz13.91\pos(952.12,56.574)\frx358\fry358}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:13.65,0:11:17.40,Sinal2,,0,0,0,,{\fs12\fax-0.1\blur0.6\an4\c&H484743&\frx358\fry356\frz13.2\pos(922.878,189.116)}Genma Saotome
+Dialogue: 0,0:11:17.40,0:11:17.53,Sinal2,,0,0,0,,{\fscx90\fs7\fax-0.06\blur0.6\an4\c&H504D4A&\pos(930.447,69.374)\frx10\fry32\frz4.016}Starting today,\NI have a\Npart-time job
+Dialogue: 0,0:11:17.40,0:11:17.53,Sinal2,,0,0,0,,{\fscx70\fs13\fax0.05\blur0.6\an4\c&H484743&\frx0\fry26\frz5.109\pos(920.191,191.355)}Genma Saotome
+Dialogue: 0,0:11:17.65,0:11:17.78,Sinal2,,0,0,0,,{\fs33\fax-0.12\blur0.5\c&H494743&\pos(919.636,161.689)\frz29.35\frx8\fry314}Wrong
+Dialogue: 0,0:11:17.78,0:11:19.15,Sinal2,,0,0,0,,{\fs36\fax-0.09\blur0.5\c&H494743&\frz13.16\frx4\fry356\pos(923.636,160.8)}Wrong
+Dialogue: 0,0:11:19.15,0:11:19.64,Sinal2,,0,0,0,,{\fs36\fax-0.09\blur0.5\c&H494743&\frz13.16\frx4\fry356\pos(925.414,162.578)}Wrong
+Dialogue: 0,0:15:59.45,0:15:59.50,Sinal4,,0,0,0,,{\fscy100\fscx88\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1669.34,237.87)}Pandas \Ncan't talk!
+Dialogue: 0,0:15:59.50,0:15:59.54,Sinal4,,0,0,0,,{\fscy100\fscx88\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1666.84,239.35)}Pandas \Ncan't talk!
+Dialogue: 0,0:15:59.54,0:15:59.58,Sinal4,,0,0,0,,{\fscy100\fscx88\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1666.56,240.05)}Pandas \Ncan't talk!
+Dialogue: 0,0:15:59.58,0:15:59.62,Sinal4,,0,0,0,,{\fscy100\fscx88\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1664.05,241.54)}Pandas \Ncan't talk!
+Dialogue: 0,0:15:59.62,0:15:59.66,Sinal4,,0,0,0,,{\fscy100\fscx88\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1657.8,241.55)}Pandas \Ncan't talk!
+Dialogue: 0,0:15:59.66,0:15:59.70,Sinal4,,0,0,0,,{\fscy100\fscx88\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1655.3,243.06)}Pandas \Ncan't talk!
+Dialogue: 0,0:15:59.70,0:15:59.75,Sinal4,,0,0,0,,{\fscy100\fscx88\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1656.83,248.73)}Pandas \Ncan't talk!
+Dialogue: 0,0:15:59.75,0:15:59.79,Sinal4,,0,0,0,,{\fscy100\fscx88\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1654.37,250.18)}Pandas \Ncan't talk!
+Dialogue: 0,0:15:59.79,0:15:59.83,Sinal4,,0,0,0,,{\fscy100\fscx88\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1647.29,251.69)}Pandas \Ncan't talk!
+Dialogue: 0,0:15:59.83,0:15:59.87,Sinal4,,0,0,0,,{\fscy100\fscx88\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1644.79,253.19)}Pandas \Ncan't talk!
+Dialogue: 0,0:15:59.87,0:15:59.91,Sinal4,,0,0,0,,{\fscy100\fscx88\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1646.32,250.33)}Pandas \Ncan't talk!
+Dialogue: 0,0:15:59.91,0:15:59.95,Sinal4,,0,0,0,,{\fscy99.99\fscx88\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1643.82,251.83)}Pandas \Ncan't talk!
+Dialogue: 0,0:15:59.95,0:16:00.00,Sinal4,,0,0,0,,{\fscy100\fscx88\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1638.62,253.85)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:00.00,0:16:00.04,Sinal4,,0,0,0,,{\fscy100\fscx88\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1636.13,255.34)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:00.04,0:16:00.08,Sinal4,,0,0,0,,{\fscy100\fscx88\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1638.06,257.38)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:00.08,0:16:00.12,Sinal4,,0,0,0,,{\fscy100\fscx88\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1635.56,258.88)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:00.12,0:16:00.16,Sinal4,,0,0,0,,{\fscy100\fscx88\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1628.27,261.14)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:00.16,0:16:00.21,Sinal4,,0,0,0,,{\fscy100\fscx88\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1625.78,262.63)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:00.21,0:16:00.25,Sinal4,,0,0,0,,{\fscy99.99\fscx88\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1628.62,265.26)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:00.25,0:16:00.29,Sinal4,,0,0,0,,{\fscy99.99\fscx87.99\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1626.13,266.74)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:00.29,0:16:00.33,Sinal4,,0,0,0,,{\fscy99.99\fscx87.99\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1617.69,265.51)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:00.33,0:16:00.37,Sinal4,,0,0,0,,{\fscy99.99\fscx87.99\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1615.2,267)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:00.37,0:16:00.41,Sinal4,,0,0,0,,{\fscy99.99\fscx87.99\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1616.13,271.31)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:00.41,0:16:00.46,Sinal4,,0,0,0,,{\fscy99.99\fscx87.99\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1613.65,272.81)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:00.46,0:16:00.50,Sinal4,,0,0,0,,{\fscy100\fscx88\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1606.62,277.27)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:00.50,0:16:00.54,Sinal4,,0,0,0,,{\fscy99.99\fscx87.99\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1604.12,278.75)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:00.54,0:16:00.58,Sinal4,,0,0,0,,{\fscy99.99\fscx87.99\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1608.33,274.92)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:00.58,0:16:00.62,Sinal4,,0,0,0,,{\fscy99.99\fscx87.99\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1605.84,276.4)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:00.62,0:16:00.66,Sinal4,,0,0,0,,{\fscy99.99\fscx87.99\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1598.01,280.53)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:00.66,0:16:00.71,Sinal4,,0,0,0,,{\fscy99.99\fscx87.99\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1595.51,282.03)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:00.71,0:16:00.75,Sinal4,,0,0,0,,{\fscy99.99\fscx87.99\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1597.92,284.56)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:00.75,0:16:00.79,Sinal4,,0,0,0,,{\fscy99.99\fscx87.99\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1595.43,286.06)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:00.79,0:16:00.83,Sinal4,,0,0,0,,{\fscy99.99\fscx87.99\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1586.71,289.21)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:00.83,0:16:00.87,Sinal4,,0,0,0,,{\fscy99.99\fscx87.99\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1584.23,290.68)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:00.87,0:16:00.91,Sinal4,,0,0,0,,{\fscy99.99\fscx87.99\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1586.82,288.97)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:00.91,0:16:00.96,Sinal4,,0,0,0,,{\fscy99.99\fscx87.99\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1584.37,290.45)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:00.96,0:16:01.00,Sinal4,,0,0,0,,{\fscy99.98\fscx87.99\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1577.73,288.09)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:01.00,0:16:01.04,Sinal4,,0,0,0,,{\fscy99.99\fscx87.99\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1575.3,289.56)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:01.04,0:16:01.08,Sinal4,,0,0,0,,{\fscy99.98\fscx87.99\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1576.37,291.72)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:01.08,0:16:01.12,Sinal4,,0,0,0,,{\fscy99.98\fscx87.99\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1573.89,293.21)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:01.12,0:16:01.16,Sinal4,,0,0,0,,{\fscy99.98\fscx87.98\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1568.17,300.69)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:01.16,0:16:01.21,Sinal4,,0,0,0,,{\fscy99.99\fscx87.99\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1565.72,302.17)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:01.21,0:16:01.25,Sinal4,,0,0,0,,{\fscy99.98\fscx87.98\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1567.25,301.69)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:01.25,0:16:01.29,Sinal4,,0,0,0,,{\fscy99.98\fscx87.98\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1564.82,303.14)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:01.29,0:16:01.33,Sinal4,,0,0,0,,{\fscy100\fscx88\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1557.68,302.48)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:01.33,0:16:01.37,Sinal4,,0,0,0,,{\fscy99.99\fscx87.99\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1555.2,303.92)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:01.37,0:16:01.41,Sinal4,,0,0,0,,{\fscy99.97\fscx87.97\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1556.75,307.04)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:01.41,0:16:01.46,Sinal4,,0,0,0,,{\fscy99.97\fscx87.97\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1554.3,308.5)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:01.46,0:16:01.50,Sinal4,,0,0,0,,{\fscy99.98\fscx87.99\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1549.65,310.27)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:01.50,0:16:01.54,Sinal4,,0,0,0,,{\fscy99.99\fscx87.99\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1547.23,311.73)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:01.54,0:16:01.58,Sinal4,,0,0,0,,{\fscy100.03\fscx88.02\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1548.32,308.8)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:01.58,0:16:01.62,Sinal4,,0,0,0,,{\fscy100.04\fscx88.04\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1545.92,310.26)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:01.62,0:16:01.66,Sinal4,,0,0,0,,{\fscy100.05\fscx88.04\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1538.05,314.18)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:01.66,0:16:01.71,Sinal4,,0,0,0,,{\fscy100.05\fscx88.04\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1535.66,315.63)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:01.71,0:16:01.75,Sinal4,,0,0,0,,{\fscy99.98\fscx87.98\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1536.97,316.78)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:01.75,0:16:01.79,Sinal4,,0,0,0,,{\fscy99.99\fscx87.99\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1534.57,318.25)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:01.79,0:16:01.83,Sinal4,,0,0,0,,{\fscy100.03\fscx88.02\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1529.67,318.39)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:01.83,0:16:01.87,Sinal4,,0,0,0,,{\fscy100.03\fscx88.03\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1527.25,319.84)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:01.87,0:16:01.92,Sinal4,,0,0,0,,{\fscy99.97\fscx87.98\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1528.01,320.33)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:01.92,0:16:01.96,Sinal4,,0,0,0,,{\fscy99.98\fscx87.98\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1525.57,321.8)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:01.96,0:16:02.00,Sinal4,,0,0,0,,{\fscy99.96\fscx87.97\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1520.92,328.81)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:02.00,0:16:02.04,Sinal4,,0,0,0,,{\fscy99.98\fscx87.98\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1518.54,330.27)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:02.04,0:16:02.08,Sinal4,,0,0,0,,{\fscy99.93\fscx87.94\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1517.66,332.51)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:02.08,0:16:02.12,Sinal4,,0,0,0,,{\fscy99.94\fscx87.95\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1515.27,333.96)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:02.12,0:16:02.17,Sinal4,,0,0,0,,{\fscy99.97\fscx87.97\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1511.53,330.3)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:02.17,0:16:02.21,Sinal4,,0,0,0,,{\fscy99.98\fscx87.98\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1509.11,331.75)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:02.21,0:16:02.25,Sinal4,,0,0,0,,{\fscy99.97\fscx87.97\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1507.47,338.81)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:02.25,0:16:02.29,Sinal4,,0,0,0,,{\fscy99.97\fscx87.98\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1505.07,340.29)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:02.29,0:16:02.33,Sinal4,,0,0,0,,{\fscy99.98\fscx87.98\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1498.4,341.7)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:02.33,0:16:02.37,Sinal4,,0,0,0,,{\fscy99.99\fscx87.99\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1495.97,343.16)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:02.37,0:16:02.42,Sinal4,,0,0,0,,{\fscy100\fscx88\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1498.89,338.1)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:02.42,0:16:02.46,Sinal4,,0,0,0,,{\fscy100.01\fscx88.01\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1496.47,339.56)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:02.46,0:16:02.50,Sinal4,,0,0,0,,{\fscy100.03\fscx88.03\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1492.28,341.1)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:02.50,0:16:02.54,Sinal4,,0,0,0,,{\fscy100.05\fscx88.04\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1489.89,342.56)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:02.54,0:16:02.58,Sinal4,,0,0,0,,{\fscy100.02\fscx88.02\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1488.48,350.3)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:02.58,0:16:02.62,Sinal4,,0,0,0,,{\fscy100.04\fscx88.03\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1486.08,351.75)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:02.62,0:16:02.67,Sinal4,,0,0,0,,{\fscy100.05\fscx88.05\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1480.62,350.23)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:02.67,0:16:02.71,Sinal4,,0,0,0,,{\fscy100.07\fscx88.06\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1478.24,351.69)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:02.71,0:16:02.75,Sinal4,,0,0,0,,{\fscy100.02\fscx88.01\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1479.52,351.67)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:02.75,0:16:02.79,Sinal4,,0,0,0,,{\fscy100.03\fscx88.03\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1477.19,353.13)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:02.79,0:16:02.83,Sinal4,,0,0,0,,{\fscy100.01\fscx88.01\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1472.18,359.39)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:02.83,0:16:02.87,Sinal4,,0,0,0,,{\fscy100.02\fscx88.02\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1469.76,360.87)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:02.87,0:16:02.92,Sinal4,,0,0,0,,{\fscy100.06\fscx88.05\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1469.59,358.22)}Pandas \Ncan't talk!
+Dialogue: 0,0:16:02.92,0:16:02.96,Sinal4,,0,0,0,,{\fscy100.08\fscx88.07\fax0.05\blur0.8\fs75\c&H222828&\frz338.7\frx2\fry0\pos(1467.19,359.68)}Pandas \Ncan't talk!
+Dialogue: 0,0:18:10.47,0:18:10.51,Sinal4,,0,0,0,,{\blur0.5\fs48\frx4\fry4\frz14.55\pos(436.446,-37.774)}I'm genma \Nsaotome.
+Dialogue: 0,0:18:10.51,0:18:10.55,Sinal4,,0,0,0,,{\blur0.5\fs47\frx4\fry4\frz14.55\pos(482.446,3.226)}I'm genma \Nsaotome.
+Dialogue: 0,0:18:10.55,0:18:10.60,Sinal4,,0,0,0,,{\blur0.5\fs46\frx4\fry4\frz14.55\pos(519.875,27.512)}I'm genma \Nsaotome.
+Dialogue: 0,0:18:10.60,0:18:10.72,Sinal4,,0,0,0,,{\blur0.5\fs45\frx4\fry4\pos(540.134,51.2)\frz14.55}I'm genma \Nsaotome.
+Dialogue: 0,0:18:10.72,0:18:12.43,Sinal4,,0,0,0,,{\blur0.5\fs45\frz18.73\pos(543.334,72)\frx4\fry4}I'm genma \Nsaotome.
+Dialogue: 0,0:18:50.39,0:18:50.43,Sinal5,,0,0,0,,{\fs70\blur0.5\fsp4\frz17.97\c&H5A5A5A&\1a&HB1&\pos(1987.219,127.657)}I'm over here.
+Dialogue: 0,0:18:50.43,0:18:50.47,Sinal5,,0,0,0,,{\fs67\blur0.5\fsp4\frz17.97\c&H5A5A5A&\1a&H94&\pos(1835.219,169.257)}I'm over here.
+Dialogue: 0,0:18:50.47,0:18:50.51,Sinal5,,0,0,0,,{\fs63\blur0.5\fsp4\frz17.97\c&H444444&\1a&H77&\pos(1696.019,207.657)}I'm over here.
+Dialogue: 0,0:18:50.51,0:18:50.55,Sinal5,,0,0,0,,{\fs59\blur0.5\fsp4\frz17.97\c&H393D40&\1a&H4E&\pos(1572.819,246.057)}I'm over here.
+Dialogue: 0,0:18:50.55,0:18:50.59,Sinal5,,0,0,0,,{\fs57\blur0.5\fsp4\frz17.97\c&H393D40&\1a&H2F&\pos(1467.219,274.857)}I'm over here.
+Dialogue: 0,0:18:50.59,0:18:50.64,Sinal5,,0,0,0,,{\fs54\blur0.5\fsp4\frz17.97\c&H393D40&\1a&H22&\pos(1384.019,300.457)}I'm over here.
+Dialogue: 0,0:18:50.64,0:18:50.68,Sinal5,,0,0,0,,{\blur0.5\fsp4\frz17.97\c&H393D40&\1a&H2C&\pos(1321.886,318.057)}I'm over here.
+Dialogue: 0,0:18:50.68,0:18:50.72,Sinal5,,0,0,0,,{\blur0.5\fsp4\frz17.97\c&H363D3C&\pos(1275.486,329.257)\1a&H19&}I'm over here.
+Dialogue: 0,0:18:50.72,0:18:51.89,Sinal5,,0,0,0,,{\blur0.5\fsp4\frz17.97\c&H363D3C&\pos(1248.286,335.657)}I'm over here.
+Dialogue: 0,0:11:48.68,0:11:48.81,Sinal6,,0,0,0,,{\fax-0.03\fscx90\blur0.6\fs24\c&H313132&\frz335.2\pos(806.064,910.856)\frx8\fry356}Pressure points
+Dialogue: 0,0:11:48.81,0:11:48.93,Sinal6,,0,0,0,,{\fscx94\blur0.5\fs28\fax-0.23\c&H313132&\frx10\fry356\frz357\pos(767.398,681.524)}Pressure points
+Dialogue: 0,0:11:48.93,0:11:49.06,Sinal6,,0,0,0,,{\fscx94\blur0.5\fs28\fax-0.13\c&H313132&\frz5.555\frx0\fry358\pos(711.398,534.096)}Pressure points
+Dialogue: 0,0:11:49.06,0:11:49.18,Sinal6,,0,0,0,,{\blur0.5\fs30\fax-0.05\c&H313132&\frz9.627\frx2\fry358\pos(686.636,460.636)}Pressure points
+Dialogue: 0,0:11:49.18,0:11:51.93,Sinal6,,0,0,0,,{\blur0.5\fs30\fax-0.04\c&H313132&\pos(645.091,409.091)\frz11.45\frx358\fry0}Pressure points
+Dialogue: 0,0:21:13.58,0:21:19.00,Sinal7,,0,0,0,,{\fax-0.02\fsp-0.5\blur0.6\frz292\pos(570.111,650.667)}Chiropractic
+Dialogue: 0,0:21:19.00,0:21:19.13,Sinal7,,0,0,0,,{\fscy105\fax0.02\fsp-0.5\blur0.6\frz289.6\pos(578.254,646.953)}Chiropractic
+Dialogue: 0,0:21:19.13,0:21:19.25,Sinal7,,0,0,0,,{\fscx90\fscy105\fax0.02\fsp-0.5\blur0.6\frz289.6\pos(578.254,648.953)}Chiropractic
+Dialogue: 0,0:21:19.25,0:21:19.38,Sinal7,,0,0,0,,{\fax-0.02\fsp-0.5\blur0.6\frz292\pos(572.397,649.524)}Chiropractic
+Dialogue: 0,0:21:19.38,0:21:20.05,Sinal7,,0,0,0,,{\fax-0.02\fsp-0.5\blur0.6\frz292\pos(570.111,650.667)}Chiropractic
+Dialogue: 0,0:02:07.51,0:02:12.52,Título,,0,0,0,,{\fad(468,490)\blur0.5\pos(1382.591,913.534)}BECAUSE THERE'S SOMEONE HE LIKES
+Comment: 99,0:02:07.73,0:02:10.44,Sign,,0,0,0,,{\an8}BECAUSE THERE'S SOMEONE HE LIKES
+Comment: 99,0:07:45.86,0:07:47.32,Sign,,0,0,0,,{\an8}OSTEOPATHIC CLINIC\NCHIROPRACTOR
+Comment: 99,0:07:47.40,0:07:48.53,Sign,,0,0,0,,{\an8}ACUPUNCTURE - ACUPRESSURE
+Comment: 99,0:10:55.96,0:10:57.76,Sign,,0,0,0,,{\an8}ANYTHING GOES MARTIAL ARTS\NTENDO DOJO
+Comment: 99,0:11:11.15,0:11:12.61,Sign,,0,0,0,,{\an8}STARTING TODAY,\NI HAVE A PART-TIME JOB.
+Comment: 99,0:11:12.69,0:11:13.52,Sign,,0,0,0,,{\an8}GENMA SAOTOME
+Comment: 99,0:11:17.61,0:11:18.53,Default,,0,0,0,,WRONG!
+Comment: 99,0:15:59.43,0:16:01.27,Sign,,0,0,0,,{\an8}AAARGH! PANDAS CAN'T TALK!
+Comment: 99,0:18:10.44,0:18:11.48,Sign,,0,0,0,,{\an8}I SAID I'M RANMA'S POP!
+Comment: 99,0:18:50.35,0:18:51.19,Sign,,0,0,0,,{\an8}HEY! OVER HERE!
+Comment: 99,0:21:18.00,0:21:19.92,Sign,,0,0,0,,{\an8}CHIROPRACTIC
+
