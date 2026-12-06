@@ -1,0 +1,414 @@
+[Script Info]
+Title: English (US)
+Original Script: Kitsune-HentaiBot [http://www.crunchyroll.com/user/HentaiBot]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+Timer: 0.0000
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,60,60,18,1
+Style: sign_generic,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,2,10,10,10,1
+Style: sign_stat_screen_header_dark,Arial,24,&H00CCFBF9,&H000000FF,&H00386472,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,10,10,10,1
+Style: sign_skill_acquired_text,Arial,20,&H00295D5D,&H000000FF,&H00E6FDFC,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,10,10,10,1
+Style: sign_item_header,Arial,15,&H001F3B3D,&H000000FF,&H00E6FDFC,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,10,10,10,1
+Style: sign_item_description,Arial,15,&H00304847,&H000000FF,&H00E6FDFC,&H00000000,0,0,0,0,100,100,0,0,1,1,0,2,10,10,10,1
+Style: monster_name,Arial,20,&H0096F0F7,&H000000FF,&H001C676B,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,10,10,10,1
+Style: location_text,Arial,22,&H00FCFDFB,&H000000FF,&H00262724,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.17,0:00:05.51,Default,Musudan,0,0,0,,Rumors of the Kingdom of Barcula
+Dialogue: 0,0:00:05.51,0:00:08.34,Default,Musudan,0,0,0,,using magical devices to purify their sewage
+Dialogue: 0,0:00:08.34,0:00:10.80,Default,Musudan,0,0,0,,have reached our lands of Sidonia.
+Dialogue: 0,0:00:11.09,0:00:14.47,Default,Musudan,0,0,0,,The Church of Divine Light \Nhas issued an appeal
+Dialogue: 0,0:00:14.47,0:00:18.31,Default,Musudan,0,0,0,,to the Holy Empire of Sidonia's \NPope on this matter.
+Dialogue: 0,0:00:18.73,0:00:24.02,Default,Musudan,0,0,0,,They claim that light magic is a gift from \NGod bestowed upon the Church of Divine Light,
+Dialogue: 0,0:00:24.48,0:00:27.36,Default,Musudan,0,0,0,,and, as such, purification magic
+Dialogue: 0,0:00:27.36,0:00:30.36,Default,Musudan,0,0,0,,falls under the purview\Nof the Church of Divine Light.
+Dialogue: 0,0:00:30.36,0:00:31.49,Default,King,0,0,0,,What does this mean?
+Dialogue: 0,0:00:33.03,0:00:35.95,Default,Musudan,0,0,0,,They have said, "The purification \Nmagic circle and its patent"
+Dialogue: 0,0:00:35.95,0:00:38.79,Default,Musudan,0,0,0,,"are to be turned over to the Church."
+Dialogue: 0,0:00:39.79,0:00:42.83,Default,King,0,0,0,,If the power is a gift from their god,
+Dialogue: 0,0:00:42.83,0:00:46.63,Default,King,0,0,0,,then the Church can just make \Nthe magic circle themselves.
+Dialogue: 0,0:00:47.59,0:00:50.51,Default,Musudan,0,0,0,,Th-The Pope has also added,
+Dialogue: 0,0:00:50.51,0:00:55.97,Default,Musudan,0,0,0,,"Using our sacred purification magic on a \Nmagical toilet is inexcusable."
+Dialogue: 0,0:00:55.97,0:00:59.48,Default,Musudan,0,0,0,,Therefore, "You are to \Npromptly turn over the one"
+Dialogue: 0,0:00:59.48,0:01:04.56,Default,Musudan,0,0,0,,"who created this purifying magical device\N to the Holy Empire of Sidonia."
+Dialogue: 0,0:01:04.56,0:01:05.94,Default,King,0,0,0,,I refuse.
+Dialogue: 0,0:01:06.90,0:01:12.07,Default,Musudan,0,0,0,,The Pope is considering recalling all \Nof the Church of Divine Light's priests
+Dialogue: 0,0:01:12.07,0:01:14.70,Default,Musudan,0,0,0,,who reside in the Kingdom of Barcula!
+Dialogue: 0,0:01:14.70,0:01:17.99,Default,King,0,0,0,,Please, by all means, recall them.
+Dialogue: 0,0:01:19.45,0:01:23.08,Default,King,0,0,0,,We shall not stop you.
+Dialogue: 1,0:02:55.51,0:03:00.51,sign_generic,Title,0,0,0,,{\an1\c&H5B15BE&\3c&HF2D7F8&\b1\bord1\fs22\pos(390,340)\fade(400,400)}Episode 6\NA Drake Horse Appears
+Dialogue: 0,0:02:55.51,0:03:00.51,sign_generic,Title,0,0,0,,{\an1\c&H5B02E2&\3c&H997168&\b1\shad00.25\bord2\fs22\pos(390,340)\fade(400,400)}Episode 6\NA Drake Horse Appears
+Dialogue: 0,0:02:55.72,0:02:57.93,Default,Takumi,0,0,0,,{\an8}Was that really okay...
+Dialogue: 0,0:02:58.14,0:03:02.39,Default,Takumi,0,0,0,,{\an8}to take such a hard stance \Nwith Sidonia's messenger?
+Dialogue: 0,0:03:02.39,0:03:04.48,Default,Papek,0,0,0,,It's not a problem.
+Dialogue: 0,0:03:04.48,0:03:08.06,Default,Takumi,0,0,0,,But doesn't that mean turning \Nthe Church against us?
+Dialogue: 0,0:03:08.06,0:03:12.86,Default,Papek,0,0,0,,Mr. Takumi, you might not know this \Nsince you're from a rural town,
+Dialogue: 0,0:03:12.86,0:03:17.66,Default,Papek,0,0,0,,but there's another religion aside from the \NChurch of Divine Light in this kingdom.
+Dialogue: 0,0:03:17.66,0:03:21.12,Default,Takumi,0,0,0,,Oh, the Church of Creation, right?
+Dialogue: 0,0:03:21.12,0:03:22.79,Default,Papek,0,0,0,,Oh? I'm surprised you know about it.
+Dialogue: 0,0:03:22.79,0:03:26.75,Default,Papek,0,0,0,,Yes, the Church of Creation that \Nworships the Goddess Nolyn.
+Dialogue: 0,0:03:26.75,0:03:31.67,Default,Takumi,0,0,0,,Um, if the Church of Creation \Nworships Lady Nolyn,
+Dialogue: 0,0:03:31.67,0:03:34.46,Default,Takumi,0,0,0,,then what god does the \NChurch of Divine Light worship?
+Dialogue: 0,0:03:34.46,0:03:38.43,Default,Papek,0,0,0,,I believe that would be Anat.
+Dialogue: 0,0:03:38.43,0:03:39.84,Default,Takumi,0,0,0,,Anat?
+Dialogue: 0,0:03:39.84,0:03:44.85,Default,Papek,0,0,0,,Setting that aside, the Kingdom of Barcula \Nupholds freedom of religion,
+Dialogue: 0,0:03:44.85,0:03:48.44,Default,Papek,0,0,0,,so it has many believers in the \Nlong-standing Church of Creation.
+Dialogue: 0,0:03:48.69,0:03:52.90,Default,Papek,0,0,0,,For one thing, the Church of Creation's \Npriests administer recovery magic
+Dialogue: 0,0:03:52.90,0:03:55.61,Default,Papek,0,0,0,,for little more than a show of appreciation.
+Dialogue: 0,0:03:55.86,0:04:01.45,Default,Takumi,0,0,0,,And in contrast, the priests of the Church of\N Divine Light charge hefty fees, I take it?
+Dialogue: 0,0:04:01.45,0:04:02.32,Default,Papek,0,0,0,,Yes.
+Dialogue: 0,0:04:02.58,0:04:08.00,Default,Takumi,0,0,0,,And the Church of Divine Light is bring propped up \Nby the Holy Empire of Sidonia, right?
+Dialogue: 0,0:04:08.00,0:04:14.09,Default,Papek,0,0,0,,So, what brings me here today is \Na request for you, Mr. Takumi.
+Dialogue: 0,0:04:08.37,0:04:11.17,Default,Takumi,0,0,0,,{\i1\an8}It would be wise to avoid \Ngetting involved with them.
+Dialogue: 0,0:04:14.55,0:04:15.67,Default,Takumi,0,0,0,,A request?
+Dialogue: 0,0:04:15.67,0:04:16.88,Default,Papek,0,0,0,,Well...
+Dialogue: 0,0:04:16.88,0:04:20.43,Default,Papek,0,0,0,,I went through our lord, Marquis Godwin,
+Dialogue: 0,0:04:20.43,0:04:22.85,Default,Papek,0,0,0,,to offer His Royal Majesty \Nsamples of your toilet
+Dialogue: 0,0:04:22.85,0:04:25.77,Default,Papek,0,0,0,,with its purification magic,\Nas well as your refrigerator,
+Dialogue: 0,0:04:25.77,0:04:27.35,Default,Papek,0,0,0,,so, well...
+Dialogue: 0,0:04:28.10,0:04:34.06,Default,Papek,0,0,0,,He's ordered that the Marquis and\N I shall bring you to meet him!
+Dialogue: 0,0:04:34.06,0:04:36.19,Default,Takumi,0,0,0,,H-Hold on a minute!
+Dialogue: 0,0:04:36.19,0:04:41.16,Default,Papek,0,0,0,,Of course, His Royal Majesty will \Nnot be angry if you refuse!
+Dialogue: 0,0:04:41.16,0:04:44.74,Default,Papek,0,0,0,,So it's up to you, Mr. Takumi!
+Dialogue: 0,0:04:44.74,0:04:48.70,Default,Sofia,0,0,0,,To the royal capital, Bakilatos?
+Dialogue: 0,0:04:48.70,0:04:49.91,Default,Takumi,0,0,0,,Yes.
+Dialogue: 0,0:04:49.91,0:04:55.54,Default,Takumi,0,0,0,,His Royal Majesty has protected me from the \NHoly Empire of Sidonia's interference,
+Dialogue: 0,0:04:55.54,0:04:58.34,Default,Takumi,0,0,0,,so it seemed rude to refuse.
+Dialogue: 0,0:04:58.34,0:05:01.05,Default,Takumi,0,0,0,,Could I ask you two to come with me?
+Dialogue: 0,0:05:01.05,0:05:02.26,Default,Sofia,0,0,0,,Of course.
+Dialogue: 0,0:05:02.26,0:05:05.26,Default,Maria,0,0,0,,It's my first time visiting \Nthe royal capital!
+Dialogue: 0,0:05:05.26,0:05:07.81,Default,Maria,0,0,0,,Have you been before, Sofia?
+Dialogue: 0,0:05:07.81,0:05:10.27,Default,Sofia,0,0,0,,No, it will be a first for me, too.
+Dialogue: 0,0:05:10.27,0:05:12.77,Default,Maple,0,0,0,,It's a first for me, too!
+Dialogue: 0,0:05:13.23,0:05:15.36,Default,Takumi,0,0,0,,We'll be heading out in a week.
+Dialogue: 0,0:05:15.36,0:05:18.61,Default,Takumi,0,0,0,,We'll need to get a lot of \Nthings ready in the meantime.
+Dialogue: 0,0:05:18.86,0:05:21.82,Default,Maria,0,0,0,,How long does it take to \Nreach the royal capital?
+Dialogue: 0,0:05:21.82,0:05:24.91,Default,Takumi,0,0,0,,They said it's about seven days \Nby monster horse carriage.
+Dialogue: 0,0:05:24.91,0:05:29.45,Default,Maria,0,0,0,,Then I'll need to prepare \Nplenty of food, too!
+Dialogue: 0,0:05:29.79,0:05:31.54,Default,Takumi,0,0,0,,I'll leave that to you, Maria.
+Dialogue: 0,0:05:31.54,0:05:35.00,Default,Maria,0,0,0,,Leave all the housework to me!
+Dialogue: 0,0:05:35.00,0:05:38.80,Default,Takumi,0,0,0,,Also, I'm thinking of making \Nnew cloaks for you two.
+Dialogue: 0,0:05:38.80,0:05:40.84,Default,Sofia,0,0,0,,Cloaks?
+Dialogue: 0,0:05:41.47,0:05:45.85,Default,Takumi,0,0,0,,I had Papek secure some \Ndark element magical stones for me.
+Dialogue: 0,0:05:46.14,0:05:49.93,Default,Takumi,0,0,0,,With those, I can enchant \Nthe cloaks with Block Perception.
+Dialogue: 0,0:05:49.93,0:05:52.02,Default,Sofia,0,0,0,,Block Perception...
+Dialogue: 0,0:05:52.02,0:05:54.65,Default,Sofia,0,0,0,,That would certainly be useful in combat.
+Dialogue: 0,0:05:55.27,0:05:57.69,Default,Takumi,0,0,0,,Also, if you wear them in town,
+Dialogue: 0,0:05:57.69,0:06:02.49,Default,Takumi,0,0,0,,then I think it'll help you two \Navoid being accosted by bad people.
+Dialogue: 0,0:06:02.82,0:06:04.57,Default,Maria,0,0,0,,You know...
+Dialogue: 0,0:06:04.57,0:06:08.70,Default,Maria,0,0,0,,I think Mr. Takumi isn't valuing \Nhimself highly enough.
+Dialogue: 0,0:06:08.70,0:06:10.20,Default,Sofia,0,0,0,,I agree.
+Dialogue: 0,0:06:10.20,0:06:11.70,Default,Sofia,0,0,0,,He has good looks to start with,
+Dialogue: 0,0:06:11.70,0:06:15.33,Default,Sofia,0,0,0,,and then there's his talent and \Nstrong capability as a producer.
+Dialogue: 0,0:06:15.33,0:06:17.46,Default,Sofia,0,0,0,,Add onto that his disposition, and—
+Dialogue: 0,0:06:17.88,0:06:18.88,Default,Sofia,0,0,0,,Wh-What?
+Dialogue: 0,0:06:18.88,0:06:20.84,Default,Maria,0,0,0,,Oh-ho...
+Dialogue: 0,0:06:21.59,0:06:25.84,Default,Sofia,0,0,0,,I-I'm just stating why he's \Nwonderful as a master!
+Dialogue: 0,0:06:25.84,0:06:28.43,Default,Maria,0,0,0,,Sure, sure.
+Dialogue: 0,0:06:28.43,0:06:32.18,Default,Sofia,0,0,0,,H-Hey! There's Black Buffalo\N meat over there!
+Dialogue: 0,0:06:32.39,0:06:35.77,Default,Maria,0,0,0,,Sofia, you're so love-struck!
+Dialogue: 0,0:06:43.28,0:06:46.24,Default,Nolyn,0,0,0,,Where's your offering?
+Dialogue: 0,0:06:48.20,0:06:49.58,Default,Takumi,0,0,0,,Lady Nolyn.
+Dialogue: 0,0:06:49.58,0:06:51.24,Default,Nolyn,0,0,0,,Hey, Takumi!
+Dialogue: 0,0:06:51.24,0:06:52.45,Default,Nolyn,0,0,0,,It's been a while.
+Dialogue: 0,0:06:52.45,0:06:54.62,Default,Nolyn,0,0,0,,I hear you're heading to the royal capital.
+Dialogue: 0,0:06:54.62,0:06:57.17,Default,Nolyn,0,0,0,,Are you here to pray for safe travels?
+Dialogue: 0,0:06:57.33,0:06:59.92,Default,Nolyn,0,0,0,,And you didn't bring an offering?
+Dialogue: 0,0:06:59.92,0:07:01.75,Default,Takumi,0,0,0,,I have some questions.
+Dialogue: 0,0:07:02.25,0:07:05.72,Default,Takumi,0,0,0,,The goddess of the Church of \NDivine Light is called Anat, right?
+Dialogue: 0,0:07:05.72,0:07:06.76,Default,Nolyn,0,0,0,,That's right.
+Dialogue: 0,0:07:06.76,0:07:12.60,Default,Takumi,0,0,0,,Is she a goddess separate from you?
+Dialogue: 0,0:07:12.85,0:07:15.81,Default,Nolyn,0,0,0,,Ugh. I'm the {\i1}only{\i0} goddess.
+Dialogue: 0,0:07:15.81,0:07:18.44,Default,Takumi,0,0,0,,Then who is Anat?
+Dialogue: 0,0:07:18.44,0:07:21.15,Default,Nolyn,0,0,0,,Well, you'll learn that in due time.
+Dialogue: 0,0:07:21.15,0:07:22.57,Default,Takumi,0,0,0,,In due time?
+Dialogue: 0,0:07:22.57,0:07:23.65,Default,Nolyn,0,0,0,,What's this?
+Dialogue: 0,0:07:23.65,0:07:24.86,Default,Nolyn,0,0,0,,Are you curious?
+Dialogue: 0,0:07:25.36,0:07:31.45,Default,Takumi,0,0,0,,It feels like the Holy Empire of Sidonia\N has been drawing closer to me.
+Dialogue: 0,0:07:31.45,0:07:37.67,Default,Takumi,0,0,0,,You mentioned before that some of your blessing \Nwould come undone depending on my actions.
+Dialogue: 0,0:07:37.67,0:07:38.29,Default,Nolyn,0,0,0,,Yeah.
+Dialogue: 0,0:07:38.29,0:07:41.84,Default,Takumi,0,0,0,,Was the interference from \NSidonia because of that?
+Dialogue: 0,0:07:41.84,0:07:43.25,Default,Nolyn,0,0,0,,It wasn't.
+Dialogue: 0,0:07:43.25,0:07:48.05,Default,Nolyn,0,0,0,,Sidonia is the reason that you're \Nhere in Mildgard in the first place.
+Dialogue: 0,0:07:48.05,0:07:50.55,Default,Nolyn,0,0,0,,So that goes beyond the level \Nof a blessing's power.
+Dialogue: 0,0:07:50.55,0:07:52.47,Default,Takumi,0,0,0,,I see.
+Dialogue: 0,0:07:52.47,0:07:57.27,Default,Takumi,0,0,0,,Oh, so what's become of the \Nheroes summoned by Sidonia?
+Dialogue: 0,0:07:57.27,0:08:00.73,Default,Takumi,0,0,0,,Normally that would cause \Nquite the commotion.
+Dialogue: 0,0:08:00.73,0:08:02.44,Default,Nolyn,0,0,0,,The truth is...
+Dialogue: 0,0:08:02.44,0:08:06.11,Default,Nolyn,0,0,0,,I messed with time when \NI sent you on your way.
+Dialogue: 0,0:08:06.11,0:08:09.20,Default,Nolyn,0,0,0,,I sent you to one year before\N the summoning of the heroes.
+Dialogue: 0,0:08:09.20,0:08:09.91,Default,Takumi,0,0,0,,Huh?!
+Dialogue: 0,0:08:09.91,0:08:13.37,Default,Takumi,0,0,0,,You mean they haven't \Nbeen summoned yet?!
+Dialogue: 0,0:08:13.37,0:08:16.33,Default,Nolyn,0,0,0,,Yeah. Not for another few months.
+Dialogue: 0,0:08:16.33,0:08:17.66,Default,Takumi,0,0,0,,Hold on a minute!
+Dialogue: 0,0:08:17.66,0:08:20.17,Default,Takumi,0,0,0,,Why go to the trouble of sending me\N a year before the summoning?!
+Dialogue: 0,0:08:20.17,0:08:21.83,Default,Nolyn,0,0,0,,Time's up, Iruma.
+Dialogue: 0,0:08:21.83,0:08:24.92,Default,Takumi,0,0,0,,This isn't visiting hours at a prison.
+Dialogue: 0,0:08:25.21,0:08:26.71,Default,Nolyn,0,0,0,,Well, see you later!
+Dialogue: 0,0:08:26.71,0:08:28.76,Default,Nolyn,0,0,0,,Next time, bring an offering!
+Dialogue: 0,0:08:28.76,0:08:30.51,Default,Nolyn,0,0,0,,I like sweets!
+Dialogue: 0,0:08:30.51,0:08:33.18,Default,Takumi,0,0,0,,Wait, you haven't answered my question—
+Dialogue: 0,0:08:38.52,0:08:42.23,Default,Takumi,0,0,0,,{\i1}I feel like she dodged the question.
+Dialogue: 0,0:08:42.48,0:08:46.03,Default,Takumi,0,0,0,,{\i1}Well, I'm not planning \Non meeting the heroes,
+Dialogue: 0,0:08:46.03,0:08:47.44,Default,Takumi,0,0,0,,{\i1}so I guess it doesn't matter to me.
+Dialogue: 0,0:08:47.82,0:08:51.82,location_text,Sign,0,0,0,,{\blur1\pos(320,285)\fade(0,500)}Holy Empire of Sidonia\N10 Months After Takumi's Present Time
+Dialogue: 0,0:08:49.65,0:08:52.03,Default,Packard,0,0,0,,{\an8}That's it, Sir Akira!
+Dialogue: 0,0:08:53.78,0:08:55.37,Default,Packard,0,0,0,,Wonderful!
+Dialogue: 0,0:08:55.37,0:09:00.00,Default,Packard,0,0,0,,If I were one second slower, \NI would have lost my life.
+Dialogue: 0,0:09:00.00,0:09:02.04,Default,Akira,0,0,0,,You're quite the flatterer.
+Dialogue: 0,0:09:02.04,0:09:03.50,Default,Packard,0,0,0,,No, no.
+Dialogue: 0,0:09:03.50,0:09:08.09,Default,Packard,0,0,0,,The growth you've achieved in these past \Nfew weeks has been astonishing, Sir Akira.
+Dialogue: 1,0:09:11.01,0:09:18.22,sign_item_header,Sign,0,0,0,,{\bord0\pos(532,184)}Presence Concealing\NCloak
+Dialogue: 0,0:09:11.01,0:09:18.22,sign_generic,Sign,0,0,0,,{\an8\bord0\p1\fscy220\alpha&H10&\c&HE8FDFC&\pos(532.1,155.2)}m 0 0 l 150 0 150 12 0 12
+Dialogue: 1,0:09:11.01,0:09:18.22,sign_item_description,Sign,0,0,0,,{\bord0\an1\b1\fs13\pos(461.9,241.2)}Cloak created from from\Ncloth woven from mythril\Nand an Arachne's\Nspecial silk.
+Dialogue: 0,0:09:11.01,0:09:18.22,sign_generic,Sign,0,0,0,,{\an8\bord0\p1\fscy220\alpha&H10&\c&HE8FDFC&\pos(531.1,187.4)}m 0 0 l 150 0 150 26 0 26
+Dialogue: 1,0:09:11.01,0:09:18.22,sign_stat_screen_header_dark,Sign,0,0,0,,{\fs13\pos(509.4,265.6)}Enchantments
+Dialogue: 0,0:09:11.01,0:09:18.22,sign_generic,Sign,0,0,0,,{\an8\bord0\p1\fscy220\alpha&H10&\c&H3A636A&\pos(511.5,253.4)}m 0 0 l 65 0 65 6 0 6
+Dialogue: 1,0:09:11.01,0:09:18.22,sign_stat_screen_header_dark,Sign,0,0,0,,{\an1\c&HD6FAFD&\3c&H526870&\b1\bord1\fs9\pos(471.801,319.399)}• Block Perception\N• Enhanced Stealth\N• Enhanced Physical\NResistance\N• Auto Temperature Regulation
+Dialogue: 0,0:09:11.01,0:09:18.22,sign_generic,Sign,0,0,0,,{\an8\bord0\p1\fscy220\alpha&H10&\c&H4D676C&\pos(533.3,274.4)}m 0 0 l 120 0 120 21 0 21
+Dialogue: 0,0:09:11.01,0:09:13.26,Default,Maria,0,0,0,,Wow!
+Dialogue: 0,0:09:18.18,0:09:20.06,Default,Maple,0,0,0,,They match Master's!
+Dialogue: 0,0:09:20.06,0:09:22.69,Default,Sofia,0,0,0,,That's far too brazen.
+Dialogue: 0,0:09:22.69,0:09:25.90,Default,Takumi,0,0,0,,Huh? You don't like the design?
+Dialogue: 0,0:09:25.90,0:09:28.23,Default,Sofia,0,0,0,,No, I do like it!
+Dialogue: 0,0:09:28.23,0:09:29.61,Default,Maria,0,0,0,,They're lovely!
+Dialogue: 0,0:09:29.90,0:09:31.45,Default,Takumi,0,0,0,,Then I'm glad to hear it.
+Dialogue: 0,0:09:31.45,0:09:34.32,Default,Takumi,0,0,0,,You two look good no matter \Nwhat you wear.
+Dialogue: 0,0:09:34.32,0:09:37.08,Default,Maria,0,0,0,,No, no, now you're going too far!
+Dialogue: 0,0:09:38.49,0:09:41.25,Default,Takumi,0,0,0,,{\i1}Did I say something inappropriate again?!
+Dialogue: 0,0:09:41.83,0:09:43.75,Default,Maria,0,0,0,,Huh?!
+Dialogue: 0,0:09:44.00,0:09:46.71,Default,Maria,0,0,0,,You're {\i1}making{\i0} a carriage?!
+Dialogue: 0,0:09:46.71,0:09:48.71,Default,Takumi,0,0,0,,Thinking long-term,
+Dialogue: 0,0:09:49.00,0:09:53.68,Default,Takumi,0,0,0,,I figure it's better to build a comfortable one\N for myself instead of borrowing one every time.
+Dialogue: 0,0:09:53.93,0:09:57.10,Default,Takumi,0,0,0,,I can make the carriage, \Nbut we don't have a monster horse.
+Dialogue: 0,0:09:57.10,0:09:59.64,Default,Takumi,0,0,0,,I'll just have to borrow \None from the guild.
+Dialogue: 0,0:10:01.14,0:10:02.73,Default,Maria,0,0,0,,Mr. Takumi.
+Dialogue: 0,0:10:02.73,0:10:08.36,Default,Maria,0,0,0,,Do you know why Bolton is called \Nthe "Town of Adventurers"?
+Dialogue: 0,0:10:08.36,0:10:09.36,Default,Takumi,0,0,0,,No...
+Dialogue: 0,0:10:09.36,0:10:12.74,Default,Takumi,0,0,0,,It's actually my first time \Nlearning that it's called that.
+Dialogue: 0,0:10:15.74,0:10:20.41,Default,Maria,0,0,0,,I can't believe I assumed you \Nknew something when you didn't!
+Dialogue: 0,0:10:21.12,0:10:25.92,Default,Maria,0,0,0,,I'm just a chilly toilet pretending \Nto be a refrigerator!
+Dialogue: 0,0:10:26.25,0:10:28.17,Default,Takumi,0,0,0,,Another toilet metaphor?
+Dialogue: 0,0:10:28.17,0:10:30.63,Default,Takumi,0,0,0,,So, why is it called that?
+Dialogue: 0,0:10:30.63,0:10:33.42,Default,Maria,0,0,0,,Remember the Forest of Death outside Bolton?
+Dialogue: 0,0:10:33.42,0:10:35.93,Default,Maria,0,0,0,,There are many other areas \Nlike that monsters inhabit.
+Dialogue: 0,0:10:35.93,0:10:39.47,Default,Maria,0,0,0,,There are even unicorns and drake horses, \Nwhich compared to monster horses,
+Dialogue: 0,0:10:39.47,0:10:41.18,Default,Maria,0,0,0,,are far faster and stronger!
+Dialogue: 0,0:10:41.18,0:10:43.39,Default,Maria,0,0,0,,I hear there are griffons, too!
+Dialogue: 0,0:10:53.24,0:10:56.66,Default,Takumi,0,0,0,,Are drake horses significantly \Nfaster than monster horses?
+Dialogue: 0,0:10:56.66,0:10:57.53,Default,Sofia,0,0,0,,Yes.
+Dialogue: 0,0:10:57.53,0:10:59.70,Default,Sofia,0,0,0,,They possess far greater speed and stamina
+Dialogue: 0,0:10:59.70,0:11:02.20,Default,Sofia,0,0,0,,than monster horses, plus they're tough.
+Dialogue: 0,0:11:02.20,0:11:05.21,Default,Takumi,0,0,0,,Is that because they're a \Ntype of dragon monster?
+Dialogue: 0,0:11:05.21,0:11:07.50,Default,Maria,0,0,0,,No, they're not dragon monsters.
+Dialogue: 0,0:11:07.50,0:11:09.67,Default,Maria,0,0,0,,They apparently look pretty much\N like ordinary horses.
+Dialogue: 0,0:11:09.67,0:11:13.71,Default,Sofia,0,0,0,,The distinct difference between them \Nand horses is their rhino-like horn,
+Dialogue: 0,0:11:13.71,0:11:17.34,Default,Sofia,0,0,0,,and the fact that their bodies are \Ncovered in scales like a dragon.
+Dialogue: 0,0:11:17.84,0:11:19.09,Default,Takumi,0,0,0,,I see.
+Dialogue: 0,0:11:19.09,0:11:20.47,Default,Takumi,0,0,0,,So that's where the name comes from.
+Dialogue: 0,0:11:20.47,0:11:24.43,Default,Maple,0,0,0,,Master, Sofia, Maria!
+Dialogue: 0,0:11:24.43,0:11:26.52,Default,Maple,0,0,0,,Hurry, hurry!
+Dialogue: 0,0:11:26.85,0:11:28.90,Default,Sofia,0,0,0,,Maple's really excited.
+Dialogue: 0,0:11:28.90,0:11:32.52,Default,Takumi,0,0,0,,Maybe she's happy that she \Nmight get another like her.
+Dialogue: 0,0:11:32.52,0:11:35.11,Default,Maria,0,0,0,,Huh?! Maple!
+Dialogue: 0,0:11:35.11,0:11:38.32,Default,Maria,0,0,0,,Don't you already have me?!
+Dialogue: 0,0:11:41.70,0:11:43.04,Default,Sofia,0,0,0,,A Bush Wolf!
+Dialogue: 0,0:11:44.45,0:11:47.08,Default,Maria,0,0,0,,Huh? It passed right by us.
+Dialogue: 0,0:11:47.08,0:11:49.67,Default,Takumi,0,0,0,,It's thanks to our cloaks' Block Perception!
+Dialogue: 0,0:11:49.67,0:11:54.59,Default,Takumi,0,0,0,,If they can deceive a Bush Wolf's nose, \Nthen these cloaks are really good.
+Dialogue: 0,0:11:55.01,0:11:57.38,Default,Sofia,0,0,0,,That's true. Although...
+Dialogue: 0,0:11:58.05,0:11:59.05,Default,Takumi,0,0,0,,Huh?!
+Dialogue: 0,0:11:59.05,0:12:04.64,Default,Saofia,0,0,0,,It might be to remove the cloaks \Nand fight in order for us to train.
+Dialogue: 0,0:12:04.64,0:12:08.44,Default,Takumi,0,0,0,,{\i1}Ah, her weird switch has flipped again.
+Dialogue: 0,0:12:12.56,0:12:15.03,Default,Takumi,0,0,0,,Wow. In one blow.
+Dialogue: 0,0:12:15.03,0:12:17.15,Default,Maria,0,0,0,,We got some extra meat!
+Dialogue: 0,0:12:17.15,0:12:20.99,Default,Maria,0,0,0,,I can dry the meat and\Nadd it to our supplies!
+Dialogue: 0,0:12:20.99,0:12:23.12,Default,Maple,0,0,0,,Let's hurry up!
+Dialogue: 0,0:12:23.12,0:12:24.20,Default,Takumi,0,0,0,,Yeah.
+Dialogue: 0,0:12:25.33,0:12:27.04,Default,Sofia,0,0,0,,That's a Treant.
+Dialogue: 0,0:12:27.04,0:12:28.79,Default,Sofia,0,0,0,,It's dead.
+Dialogue: 0,0:12:28.79,0:12:31.33,Default,Takumi,0,0,0,,It's okay to take this, right?
+Dialogue: 0,0:12:31.79,0:12:34.92,Default,Takumi,0,0,0,,We need Treant wood to make the carriage.
+Dialogue: 0,0:12:34.92,0:12:37.88,Default,Takumi,0,0,0,,I was thinking of buying \Nsome from Papek, but...
+Dialogue: 0,0:12:37.88,0:12:42.26,Default,Takumi,0,0,0,,A Treant this big will provide \Nenough wood for the whole carriage.
+Dialogue: 0,0:12:42.26,0:12:43.55,Default,Sofia,0,0,0,,I'll help you.
+Dialogue: 0,0:12:43.55,0:12:45.47,Default,Maple,0,0,0,,Master!
+Dialogue: 0,0:12:45.47,0:12:47.89,Default,Maria,0,0,0,,Meat, meat!
+Dialogue: 0,0:12:47.89,0:12:52.10,Default,Takumi,0,0,0,,Wood, wood!
+Dialogue: 0,0:12:52.40,0:12:55.57,Default,Maple,0,0,0,,Jeez, I'm going on ahead.
+Dialogue: 0,0:13:00.90,0:13:04.87,Default,Maple,0,0,0,,There are lots of tree monsters on the ground.
+Dialogue: 0,0:13:05.99,0:13:07.54,Default,Maple,0,0,0,,Is something there?
+Dialogue: 0,0:13:14.08,0:13:15.46,Default,Maple,0,0,0,,Wow!
+Dialogue: 0,0:13:23.26,0:13:26.35,Default,Maple,0,0,0,,Are you injured?
+Dialogue: 0,0:13:47.33,0:13:51.37,Default,Maple,0,0,0,,I'm Maple. I have an amazing master.
+Dialogue: 0,0:13:51.37,0:13:53.25,Default,Maple,0,0,0,,He'll heal you.
+Dialogue: 0,0:13:59.21,0:14:01.21,Default,Maple,0,0,0,,Did these things hurt you?
+Dialogue: 0,0:14:08.06,0:14:10.85,Default,Maple,0,0,0,,Wait here. I'll call my master.
+Dialogue: 0,0:14:12.35,0:14:14.35,Default,Maple,0,0,0,,Stay away!
+Dialogue: 0,0:14:29.49,0:14:31.83,Default,Maple,0,0,0,,{\i1}Master! Master!
+Dialogue: 0,0:14:34.16,0:14:36.67,Default,Maple,0,0,0,,{\i1}Why isn't he responding?!
+Dialogue: 0,0:14:37.29,0:14:40.21,Default,Maple,0,0,0,,{\i1}Master was so focused on those trees.
+Dialogue: 0,0:14:40.88,0:14:43.30,Default,Maple,0,0,0,,{\i1}They all... They all...
+Dialogue: 0,0:14:43.30,0:14:45.09,Default,Maple,0,0,0,,{\i1}I'm sure...
+Dialogue: 0,0:14:45.09,0:14:48.35,Default,Maple,0,0,0,,{\i1}they all forgot about me and went home.
+Dialogue: 0,0:15:00.90,0:15:02.28,Default,Maple,0,0,0,,Master...
+Dialogue: 0,0:15:03.61,0:15:06.61,Default,Maple,0,0,0,,Master... you dummy.
+Dialogue: 0,0:15:07.70,0:15:10.58,Default,Maple,0,0,0,,Stupid master!
+Dialogue: 0,0:15:14.45,0:15:16.92,Default,Maple,0,0,0,,{\i1}I... can't!
+Dialogue: 0,0:15:27.30,0:15:28.43,Default,Maple,0,0,0,,Master?
+Dialogue: 0,0:15:28.84,0:15:29.80,Default,Takumi,0,0,0,,Maple.
+Dialogue: 0,0:15:30.68,0:15:32.81,Default,Maple,0,0,0,,Master!
+Dialogue: 0,0:15:34.14,0:15:35.77,Default,Takumi,0,0,0,,You did well.
+Dialogue: 0,0:15:36.35,0:15:38.23,Default,Maple,0,0,0,,Master!
+Dialogue: 0,0:15:38.48,0:15:39.86,Default,Sofia,0,0,0,,I'm glad you're safe.
+Dialogue: 0,0:15:39.86,0:15:41.31,Default,Maria,0,0,0,,Maple!
+Dialogue: 0,0:15:41.31,0:15:42.65,Default,Maple,0,0,0,,Everyone!
+Dialogue: 0,0:15:42.65,0:15:44.11,Default,Maple,0,0,0,,I called for you!
+Dialogue: 0,0:15:44.11,0:15:46.74,Default,Maple,0,0,0,,I called for you, Master!
+Dialogue: 0,0:15:46.74,0:15:47.78,Default,Takumi,0,0,0,,I'm sorry.
+Dialogue: 0,0:15:48.20,0:15:49.49,Default,Takumi,0,0,0,,This was in the way.
+Dialogue: 0,0:15:49.49,0:15:53.70,Default,Sofia,0,0,0,,While weaving these threads into multiple \Nlayers created a sturdy defense,
+Dialogue: 0,0:15:53.70,0:15:55.91,Default,Sofia,0,0,0,,they seem to have blocked mana as well.
+Dialogue: 0,0:15:56.33,0:16:00.17,Default,Takumi,0,0,0,,I figured something was wrong the\Nmoment I felt our mana link drop,
+Dialogue: 0,0:16:00.17,0:16:02.00,Default,Takumi,0,0,0,,so I followed the trail it left.
+Dialogue: 0,0:16:02.96,0:16:04.38,Default,Takumi,0,0,0,,Sorry I was late.
+Dialogue: 0,0:16:04.38,0:16:05.63,Default,Takumi,0,0,0,,You must have been scared.
+Dialogue: 0,0:16:05.63,0:16:07.59,Default,Maple,0,0,0,,Master!
+Dialogue: 0,0:16:07.59,0:16:09.26,Default,Maria,0,0,0,,Th-This girl...
+Dialogue: 0,0:16:09.26,0:16:12.80,Default,Maria,0,0,0,,She's a drake horse, isn't she?
+Dialogue: 0,0:16:12.80,0:16:15.10,Default,Takumi,0,0,0,,She must have passed out \Nfrom her serious wounds.
+Dialogue: 0,0:16:13.01,0:16:15.10,monster_name,Sign,0,0,0,,{\pos(137,39)}Drake Horse
+Dialogue: 0,0:16:13.01,0:16:15.10,sign_stat_screen_header_dark,Sign,0,0,0,,{\fs18\pos(96,107)}Condition
+Dialogue: 0,0:16:13.01,0:16:15.10,sign_generic,Sign,0,0,0,,{\an1\c&H4632C8&\3c&HE8FBFF&\fs16\bord2\b1\pos(144.333,144.667)}Severely Wounded\NUnconscious
+Dialogue: 0,0:16:15.56,0:16:17.77,Default,Maple,0,0,0,,Please, Master!
+Dialogue: 0,0:16:17.77,0:16:19.98,Default,Maple,0,0,0,,You {\i1}have{\i0} to save her!
+Dialogue: 0,0:16:19.98,0:16:21.06,Default,Takumi,0,0,0,,I see.
+Dialogue: 0,0:16:21.06,0:16:23.40,Default,Takumi,0,0,0,,You were trying to protect her, huh?
+Dialogue: 0,0:16:23.40,0:16:24.44,Default,Takumi,0,0,0,,Alright.
+Dialogue: 0,0:16:28.15,0:16:29.53,Default,Takumi,0,0,0,,She repelled me?!
+Dialogue: 0,0:16:29.53,0:16:33.33,Default,Sofia,0,0,0,,Maybe's she's just that wary \Neven while unconscious.
+Dialogue: 0,0:16:33.33,0:16:34.37,Default,Maple,0,0,0,,No way!
+Dialogue: 0,0:16:34.37,0:16:35.79,Default,Maple,0,0,0,,She's going to die!
+Dialogue: 0,0:16:36.79,0:16:38.96,Default,Sofia,0,0,0,,I sense other monsters approaching.
+Dialogue: 0,0:16:38.96,0:16:40.42,Default,Sofia,0,0,0,,Staying here much longer is dangerous.
+Dialogue: 0,0:16:40.42,0:16:44.09,Default,Maple,0,0,0,,Master! Don't leave her behind! Please!
+Dialogue: 0,0:16:44.09,0:16:45.05,Default,Takumi,0,0,0,,Don't worry.
+Dialogue: 0,0:16:45.05,0:16:46.38,Default,Takumi,0,0,0,,I'm not leaving her behind.
+Dialogue: 0,0:16:48.38,0:16:50.63,Default,Sofia,0,0,0,,You're putting her in \Nyour pocket dimension?!
+Dialogue: 0,0:16:50.63,0:16:53.76,Default,Takumi,0,0,0,,Maple, stay with her until I call for you.
+Dialogue: 0,0:16:54.01,0:16:54.80,Default,Maple,0,0,0,,Okay!
+Dialogue: 0,0:16:56.72,0:16:58.14,Default,Sofia,0,0,0,,That's reckless!
+Dialogue: 0,0:16:58.14,0:17:01.44,Default,Sofia,0,0,0,,You can't put an advanced monster \Nin there without a familiar pact!
+Dialogue: 0,0:17:01.44,0:17:05.94,Default,Sofia,0,0,0,,Doing so will put intense \Nstrain on your body!
+Dialogue: 0,0:17:05.94,0:17:09.78,Default,Takumi,0,0,0,,I-It's fine, it's fine...
+Dialogue: 0,0:17:11.07,0:17:17.12,Default,Takumi,0,0,0,,I'll drink a potion and recover.
+Dialogue: 0,0:17:18.37,0:17:19.87,Default,Sofia,0,0,0,,Mr. Takumi!
+Dialogue: 0,0:17:22.67,0:17:25.92,Default,Maria,0,0,0,,It's been over twelve hours \Nand he still hasn't woken.
+Dialogue: 0,0:17:25.92,0:17:27.38,Default,Sofia,0,0,0,,Of course not.
+Dialogue: 0,0:17:27.71,0:17:29.17,Default,Sofia,0,0,0,,Even though he's asleep,
+Dialogue: 0,0:17:29.17,0:17:32.84,Default,Sofia,0,0,0,,he's still maintaining that pocket \Ndimension despite its high strain.
+Dialogue: 0,0:17:33.05,0:17:35.80,Default,Maria,0,0,0,,Maple isn't coming out, either.
+Dialogue: 0,0:17:35.80,0:17:39.27,Default,Sofia,0,0,0,,That's probably because\NMr. Takumi hasn't summoned her,
+Dialogue: 0,0:17:39.27,0:17:41.35,Default,Sofia,0,0,0,,and the drake horse is still frightened.
+Dialogue: 0,0:17:41.94,0:17:43.81,Default,Sofia,0,0,0,,Unless Maple opens it,
+Dialogue: 0,0:17:43.81,0:17:46.77,Default,Sofia,0,0,0,,the pocket dimension will keep \Nholding that drake horse,
+Dialogue: 0,0:17:46.77,0:17:49.44,Default,Sofia,0,0,0,,and Mr. Takumi will slowly wither away.
+Dialogue: 0,0:17:50.44,0:17:52.15,Default,Sofia,0,0,0,,We have to do something.
+Dialogue: 0,0:17:52.49,0:17:53.86,Default,Maria,0,0,0,,Like what?
+Dialogue: 0,0:17:53.86,0:17:55.66,Default,Sofia,0,0,0,,Before he withers away...
+Dialogue: 0,0:17:59.45,0:18:01.16,Default,Maria,0,0,0,,Sofia?!
+Dialogue: 0,0:18:01.71,0:18:03.96,Default,Sofia,0,0,0,,{\i1}Follow Mr. Takumi's mana, and...
+Dialogue: 0,0:18:04.46,0:18:05.42,Default,Sofia,0,0,0,,{\i1}Maple?
+Dialogue: 0,0:18:07.13,0:18:09.80,Default,Sofia,0,0,0,,{\i1}Maple, can you hear me?
+Dialogue: 0,0:18:09.80,0:18:11.17,Default,Sofia,0,0,0,,{\i1}Maple!
+Dialogue: 0,0:18:11.17,0:18:12.63,Default,Maple,0,0,0,,Sofia?
+Dialogue: 0,0:18:12.63,0:18:14.38,Default,Sofia,0,0,0,,{\i1}How is she?
+Dialogue: 0,0:18:14.38,0:18:17.35,Default,Maple,0,0,0,,She's still frightened.
+Dialogue: 0,0:18:17.35,0:18:19.43,Default,Sofia,0,0,0,,{\i1}Can you get her out of there?
+Dialogue: 0,0:18:19.43,0:18:22.89,Default,Maple,0,0,0,,She might become more confused if she \Nsuddenly pops out somewhere unfamiliar.
+Dialogue: 0,0:18:23.44,0:18:27.40,Default,Sofia,0,0,0,,{\i1}Still, we can't heal her \Nif she doesn't come out.
+Dialogue: 0,0:18:27.40,0:18:30.07,Default,Sofia,0,0,0,,{\i1}Mr. Takumi will remain unconscious, too.
+Dialogue: 0,0:18:30.44,0:18:31.53,Default,Maple,0,0,0,,Yeah.
+Dialogue: 0,0:18:31.53,0:18:35.20,Default,Sofia,0,0,0,,{\i1}Can you make the same barrier of \Nthread you used in the forest?
+Dialogue: 0,0:18:35.20,0:18:38.78,Default,Sofia,0,0,0,,{\i1}The drake horse's fears may be \Nassuaged if she can't see past it.
+Dialogue: 0,0:18:39.62,0:18:41.95,Default,Maple,0,0,0,,Oh, right.
+Dialogue: 0,0:18:41.95,0:18:43.12,Default,Maple,0,0,0,,Got it!
+Dialogue: 0,0:18:44.41,0:18:45.58,Default,Maple,0,0,0,,{\i1}I'll do it!
+Dialogue: 0,0:18:45.58,0:18:47.29,Default,Maple,0,0,0,,{\i1}I'll take her out in the garden!
+Dialogue: 0,0:18:48.96,0:18:50.21,Default,Maria,0,0,0,,Sofia?
+Dialogue: 0,0:18:50.21,0:18:51.50,Default,Maria,0,0,0,,Where are you going?
+Dialogue: 0,0:18:51.50,0:18:53.05,Default,Sofia,0,0,0,,The Papek Company.
+Dialogue: 0,0:18:53.72,0:18:55.76,Default,Sofia,0,0,0,,I'll buy some medicinal \Nherbs for monsters.
+Dialogue: 0,0:18:55.76,0:18:58.43,Default,Maria,0,0,0,,Please let me handle that errand!
+Dialogue: 0,0:18:58.43,0:19:04.27,Default,Maria,0,0,0,,Sofia, please stay with Mr. Takumi \Nso you're here when he wakes!
+Dialogue: 0,0:19:04.27,0:19:05.77,Default,Maria,0,0,0,,I'm heading off!
+Dialogue: 0,0:19:09.73,0:19:13.74,Default,Takumi,0,0,0,,{\i1}Ah, that's warm.
+Dialogue: 0,0:19:14.15,0:19:15.70,Default,Sofia,0,0,0,,{\i1}Mr. Takumi.
+Dialogue: 0,0:19:16.20,0:19:18.03,Default,Sofia,0,0,0,,{\i1}Please wake up already.
+Dialogue: 0,0:19:19.03,0:19:22.20,Default,Maria,0,0,0,,{\i1}I've prepared delicious soup for you!
+Dialogue: 0,0:19:22.20,0:19:25.58,Default,Maple,0,0,0,,{\i1}Master! You sleepyhead!
+Dialogue: 0,0:19:25.58,0:19:27.62,Default,Takumi,0,0,0,,{\i1}Oh... yeah.
+Dialogue: 0,0:19:28.17,0:19:29.58,Default,Takumi,0,0,0,,{\i1}I need to wake up.
+Dialogue: 0,0:19:36.09,0:19:38.01,Default,Takumi,0,0,0,,{\i1}That warmth...
+Dialogue: 0,0:19:44.64,0:19:47.19,Default,Sofia,0,0,0,,Mr. Takumi!
+Dialogue: 0,0:19:47.19,0:19:48.31,Default,Takumi,0,0,0,,Good morning.
+Dialogue: 0,0:19:48.73,0:19:51.15,Default,Takumi,0,0,0,,It sounds like you've all \Nbeen doing your best.
+Dialogue: 0,0:19:51.15,0:19:54.65,Default,Takumi,0,0,0,,I'm glad I have you all.
+Dialogue: 0,0:19:55.36,0:19:58.20,Default,Takumi,0,0,0,,Now, I need to go see to that drake horse.
+Dialogue: 0,0:19:59.99,0:20:02.53,Default,Maple,0,0,0,,Master, come in!
+Dialogue: 0,0:20:07.75,0:20:09.83,Default,Maple,0,0,0,,He's the one I've been telling you about.
+Dialogue: 0,0:20:09.83,0:20:11.71,Default,Maple,0,0,0,,The one who'll save you.
+Dialogue: 0,0:20:11.71,0:20:13.75,Default,Takumi,0,0,0,,{\i1}She's recovered quite a bit.
+Dialogue: 0,0:20:13.75,0:20:17.05,Default,Takumi,0,0,0,,{\i1}Maple did her best to treat her.
+Dialogue: 0,0:20:17.05,0:20:18.09,Default,Takumi,0,0,0,,{\i1}In that case...
+Dialogue: 0,0:20:18.63,0:20:21.09,Default,Takumi,0,0,0,,It looks like you and Maple \Nare good friends now.
+Dialogue: 0,0:20:21.09,0:20:23.76,Default,Takumi,0,0,0,,Would you like to be my friend, too?
+Dialogue: 0,0:20:23.76,0:20:25.14,Default,Maple,0,0,0,,Please.
+Dialogue: 0,0:20:27.85,0:20:30.77,sign_skill_acquired_text,Sign,0,0,0,,{\fs20\pos(274.267,310)}Tame {\c&H96F0F7&\3c&H1C676B&\b1\bord1.5}Drake Horse{\c&H295D5D&\3c&HE6FDFC&}?
+Dialogue: 0,0:20:36.28,0:20:38.32,monster_name,Sign,0,0,0,,{\pos(229.6,88)}Drake Horse
+Dialogue: 0,0:20:36.28,0:20:38.32,sign_skill_acquired_text,Sign,0,0,0,,{\pos(401.6,88)}tamed
+Dialogue: 0,0:20:37.03,0:20:38.32,Default,Maple,0,0,0,,Master?
+Dialogue: 0,0:20:38.74,0:20:39.78,Default,Takumi,0,0,0,,There!
+Dialogue: 0,0:20:42.95,0:20:44.66,Default,Takumi,0,0,0,,{\i1}High Heal!
+Dialogue: 0,0:21:03.55,0:21:05.85,Default,Takumi,0,0,0,,Thanks to all the hard work\Nyou all put in,
+Dialogue: 0,0:21:06.31,0:21:08.48,Default,Takumi,0,0,0,,we have a new companion.
+Dialogue: 0,0:21:08.73,0:21:11.48,Default,Maple,0,0,0,,Master, what about her name?
+Dialogue: 0,0:21:11.48,0:21:12.77,Default,Takumi,0,0,0,,Let's see...
+Dialogue: 0,0:21:12.77,0:21:16.15,Default,Takumi,0,0,0,,I named you Maple because \Nthe pattern on your abdomen
+Dialogue: 0,0:21:16.15,0:21:18.11,Default,Takumi,0,0,0,,resembles a maple leaf, didn't I?
+Dialogue: 0,0:21:18.90,0:21:22.24,Default,Maple,0,0,0,,Then name her after a leaf, too!
+Dialogue: 0,0:21:27.99,0:21:29.04,Default,Takumi,0,0,0,,Camellia.
+Dialogue: 0,0:21:29.04,0:21:30.37,Default,Maple,0,0,0,,Camellia?
+Dialogue: 0,0:21:30.37,0:21:31.16,Default,Takumi,0,0,0,,Yeah.
+Dialogue: 0,0:21:31.16,0:21:33.50,Default,Takumi,0,0,0,,It's a tree that retains \Nits leaves all year round,
+Dialogue: 0,0:21:33.79,0:21:36.34,Default,Takumi,0,0,0,,and it blooms with\Nred and white flowers.
+Dialogue: 0,0:21:36.67,0:21:38.80,Default,Maria,0,0,0,,What a lovely name!
+Dialogue: 0,0:21:38.80,0:21:39.67,Default,Sofia,0,0,0,,Yeah.
+Dialogue: 0,0:21:39.67,0:21:42.18,Default,Maple,0,0,0,,Camellia! Good for you!
+Dialogue: 0,0:21:42.72,0:21:46.22,Default,Maple,0,0,0,,You know, I was so lonely when I was \Ninjured and all alone in the forest.
+Dialogue: 0,0:21:46.22,0:21:48.14,Default,Maple,0,0,0,,I was sad and scared...
+Dialogue: 0,0:21:48.14,0:21:50.02,Default,Maple,0,0,0,,But then Master rescued me...
+Dialogue: 0,0:21:50.02,0:21:52.60,Default,Maple,0,0,0,,Then I was really, really happy!
+Dialogue: 0,0:21:52.60,0:21:55.06,Default,Maple,0,0,0,,So I wanted to help you.
+Dialogue: 0,0:21:55.06,0:21:57.44,Default,Maria,0,0,0,,Okay! Let's have some food!
+Dialogue: 0,0:21:57.73,0:22:00.61,Default,Maria,0,0,0,,I just finished making something delicious!
+Dialogue: 0,0:22:00.61,0:22:03.32,Default,Takumi,0,0,0,,I'm starving!
+Dialogue: 0,0:22:03.32,0:22:05.82,Default,Sofia,0,0,0,,That's because you haven't\Neaten for a full day.
+Dialogue: 0,0:22:05.82,0:22:08.66,Default,Maple,0,0,0,,I'm hungry, too!
+

@@ -1,0 +1,444 @@
+[Script Info]
+Title: English (US)
+Original Script: Kitsune-HentaiBot [http://www.crunchyroll.com/user/HentaiBot]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+Timer: 0.0000
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,60,60,18,1
+Style: Flashback,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00013E12,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,60,60,18,1
+Style: sign_generic,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,2,10,10,10,1
+Style: sign_screen_button_dark,Arial,18,&H00CBFBFB,&H000000FF,&H003D7176,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,10,10,10,1
+Style: sign_stat_screen_header_dark,Arial,24,&H00CCFBF9,&H000000FF,&H00386472,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,10,10,10,1
+Style: sign_stat_screen_stat_name,Arial,24,&H00215A61,&H000000FF,&H00DDF4F7,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,10,10,10,1
+Style: sign_skill_acquired_skill,Arial,24,&H00E5FFFF,&H000000FF,&H00386472,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,10,10,10,1
+Style: sign_skill_acquired_text,Arial,24,&H00295D5D,&H000000FF,&H00E6FDFC,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.25,0:00:03.46,Default,Sofia,0,0,0,,Go home.
+Dialogue: 0,0:00:03.46,0:00:06.17,Default,Sofia,0,0,0,,I don't know how you got in here,
+Dialogue: 0,0:00:06.67,0:00:09.43,Default,Sofia,0,0,0,,but this is no place for a child like you.
+Dialogue: 1,0:01:43.23,0:01:47.90,sign_generic,Screen,0,0,0,,{\an1\c&H5B02E2&\3c&HF2D7F8&\b1\bord1\fs18\pos(440,340)\fade(400,500)}Episode 3\NContracts and Oaths
+Dialogue: 0,0:01:43.23,0:01:47.90,sign_generic,Screen,0,0,0,,{\an1\c&H5B02E2&\3c&H997168&\b1\shad00.25\bord2\fs18\pos(440,340)\fade(400,500)}Episode 3\NContracts and Oaths
+Dialogue: 0,0:01:44.31,0:01:48.19,Default,Mulan,0,0,0,,{\an8}I'm the owner of this \Ntrading company, Mulan.
+Dialogue: 0,0:01:48.19,0:01:50.86,Default,Papek,0,0,0,,This is Mr. Takumi Iruma.
+Dialogue: 0,0:01:50.86,0:01:52.95,Default,Papek,0,0,0,,He's looking for a slave.
+Dialogue: 0,0:01:52.95,0:01:54.86,Default,Takumi,0,0,0,,P-Pleased to meet you.
+Dialogue: 0,0:01:54.86,0:02:01.16,Default,Papek,0,0,0,,Though Mr. Takumi here is reluctant \Nto make use of a slave contract.
+Dialogue: 0,0:02:01.16,0:02:02.58,Default,Mulan,0,0,0,,Reluctant?
+Dialogue: 0,0:02:02.96,0:02:08.25,Default,Takumi,0,0,0,,Contracting a slave is something that just \Nwasn't done in the land I was born in.
+Dialogue: 0,0:02:08.25,0:02:09.63,Default,Mulan,0,0,0,,I see.
+Dialogue: 0,0:02:09.63,0:02:13.47,Default,Mulan,0,0,0,,It's true that if you would be to \Nform a contract with a slave,
+Dialogue: 0,0:02:13.47,0:02:16.09,Default,Mulan,0,0,0,,that slave would be bound to your service.
+Dialogue: 0,0:02:16.09,0:02:17.05,Default,Takumi,0,0,0,,Uh-huh...
+Dialogue: 0,0:02:17.05,0:02:20.72,Default,Mulan,0,0,0,,However, here in the \NKingdom of Barcula at least,
+Dialogue: 0,0:02:20.72,0:02:23.39,Default,Mulan,0,0,0,,slaves' rights are protected.
+Dialogue: 0,0:02:23.68,0:02:28.73,Default,Takumi,0,0,0,,{\i1}The general gist of the slave contract \Nthat she explained to me went like this:
+Dialogue: 0,0:02:29.90,0:02:32.82,Default,Takumi,0,0,0,,{\i1}The owner pledges to honor \Nthe slave's general rights
+Dialogue: 0,0:02:32.82,0:02:35.78,Default,Takumi,0,0,0,,{\i1}and provide food, clothing, and shelter.
+Dialogue: 0,0:02:36.24,0:02:40.03,Default,Takumi,0,0,0,,{\i1}Both parties are forbidden from causing \Nlife-threatening harm to one another.
+Dialogue: 0,0:02:40.03,0:02:43.12,Default,Takumi,0,0,0,,{\i1}Forcing the slave to perform actions not \Noutlined in the contract is forbidden.
+Dialogue: 0,0:02:43.50,0:02:48.13,Default,Takumi,0,0,0,,{\i1}The slave is prohibited from sharing \Ninformation about their owner to others.
+Dialogue: 0,0:02:48.96,0:02:53.05,Default,Takumi,0,0,0,,{\i1}Now I see. That's different from \Nwhat I imagined for a slave.
+Dialogue: 0,0:02:53.05,0:02:58.18,Default,Mulan,0,0,0,,Now, allow me to explain the \Ncommon types of contracts.
+Dialogue: 0,0:02:58.18,0:03:01.81,Default,Mulan,0,0,0,,Those who become slaves due to \Ndebt, regardless of reason,
+Dialogue: 0,0:03:01.81,0:03:04.89,Default,Mulan,0,0,0,,form a contract that lasts \Nuntil they repay their debts.
+Dialogue: 0,0:03:05.39,0:03:11.11,Default,Mulan,0,0,0,,Criminals can accept a contract in order to \Nreform and secure a means to earn a living.
+Dialogue: 0,0:03:11.11,0:03:17.07,Default,Mulan,0,0,0,,Prisoners of war can accept a \Ncontract to earn a place to live.
+Dialogue: 0,0:03:17.07,0:03:19.95,Default,Mulan,0,0,0,,There are also contracts formed \Nwith those attacked and captured
+Dialogue: 0,0:03:19.95,0:03:23.54,Default,Mulan,0,0,0,,by thieves or bandits who illegally \Nforced them into slavery.
+Dialogue: 0,0:03:23.54,0:03:25.16,Default,Mulan,0,0,0,,Those are the common ones.
+Dialogue: 0,0:03:25.16,0:03:30.00,Default,Papek,0,0,0,,For Mr. Takumi, it would be preferable \Nto have one of the war slaves,
+Dialogue: 0,0:03:30.00,0:03:32.96,Default,Papek,0,0,0,,since they cannot be freed without \Ntheir master's permission.
+Dialogue: 0,0:03:32.96,0:03:34.96,Default,Mulan,0,0,0,,May I ask why?
+Dialogue: 0,0:03:34.96,0:03:35.67,Default,Takumi,0,0,0,,Oh!
+Dialogue: 0,0:03:35.67,0:03:41.80,Default,Papek,0,0,0,,Mr. Iruma is a producer with skill and \Ntalent that others cannot hope to mimic!
+Dialogue: 0,0:03:41.80,0:03:45.14,Default,Mulan,0,0,0,,Mr. Iruma, what is {\i1}your{\i0} opinion?
+Dialogue: 0,0:03:45.14,0:03:47.35,Default,Takumi,0,0,0,,I {\i1}am{\i0} a producer,
+Dialogue: 0,0:03:47.35,0:03:50.65,Default,Takumi,0,0,0,,so I'd like to focus on my \Nwork as much as possible,
+Dialogue: 0,0:03:50.65,0:03:53.36,Default,Takumi,0,0,0,,but I also have to fulfill quests \Nfrom the Adventurer's Guild,
+Dialogue: 0,0:03:53.36,0:03:56.61,Default,Takumi,0,0,0,,and I'm currently struggling \Nto handle my daily affairs.
+Dialogue: 0,0:03:57.24,0:04:00.70,Default,Takumi,0,0,0,,I'd like to have someone who can manage \Nthe mansion I'm currently living in,
+Dialogue: 0,0:04:00.70,0:04:03.08,Default,Takumi,0,0,0,,and help handle all of the housework.
+Dialogue: 0,0:04:03.58,0:04:06.62,Default,Takumi,0,0,0,,I also have many skills that \Nshould be kept confidential,
+Dialogue: 0,0:04:06.62,0:04:09.29,Default,Takumi,0,0,0,,so I can't promise that \Ntrouble won't find me.
+Dialogue: 0,0:04:09.67,0:04:13.84,Default,Takumi,0,0,0,,On top of that, I imagine I will venture into\N dangerous places to gather materials,
+Dialogue: 0,0:04:13.84,0:04:16.09,Default,Takumi,0,0,0,,so in addition to protecting me,
+Dialogue: 0,0:04:16.09,0:04:20.05,Default,Takumi,0,0,0,,it would be nice if they're able to fight \Nand accompany me during such harvests.
+Dialogue: 0,0:04:20.05,0:04:22.97,Default,Mulan,0,0,0,,Managing a mansion and combat \Nplus bodyguard work...
+Dialogue: 0,0:04:23.39,0:04:26.02,Default,Mulan,0,0,0,,That means you're looking for two slaves, then.
+Dialogue: 0,0:04:27.85,0:04:30.02,Default,Maria,0,0,0,,P-Pardon me.
+Dialogue: 0,0:04:33.40,0:04:34.94,Default,Maria,0,0,0,,I'm Maria!
+Dialogue: 0,0:04:34.94,0:04:38.90,Default,Mulan,0,0,0,,Maria was kidnapped by bandits when she \Nwas very young and has no family left.
+Dialogue: 0,0:04:38.90,0:04:43.87,Default,Mulan,0,0,0,,We've trained in reading, writing, \Ncalculations, and general housekeeping.
+Dialogue: 0,0:04:43.87,0:04:46.04,Default,Mulan,0,0,0,,This is Mr. Takumi Iruma.
+Dialogue: 0,0:04:46.04,0:04:48.83,Default,Mulan,0,0,0,,He's looking for someone \Nwho can manage a mansion.
+Dialogue: 0,0:04:49.37,0:04:50.54,Default,Maria,0,0,0,,Yes!
+Dialogue: 0,0:04:50.54,0:04:55.00,Default,Takumi,0,0,0,,Uh, the mansion has a living room, \Ndining room, and kitchen on the first floor.
+Dialogue: 0,0:04:55.00,0:04:57.92,Default,Takumi,0,0,0,,The second floor has four \Nbedrooms and a bathroom.
+Dialogue: 0,0:04:57.92,0:05:00.05,Default,Takumi,0,0,0,,Would that be hard to handle by yourself?
+Dialogue: 0,0:05:01.05,0:05:04.72,Default,Maria,0,0,0,,I should be able to handle \Nthat many rooms by myself!
+Dialogue: 0,0:05:04.72,0:05:06.31,Default,Takumi,0,0,0,,I'm glad to hear it.
+Dialogue: 0,0:05:06.31,0:05:07.52,Default,Maria,0,0,0,,What is it?
+Dialogue: 0,0:05:07.52,0:05:13.23,Default,Takumi,0,0,0,,Well, I figure someone as cute as you \Nwould have plenty of takers, so well...
+Dialogue: 0,0:05:13.23,0:05:15.06,Default,Takumi,0,0,0,,why are you still available?
+Dialogue: 0,0:05:15.06,0:05:17.40,Default,Maria,0,0,0,,C-Cute?!
+Dialogue: 0,0:05:18.19,0:05:20.36,Default,Takumi,0,0,0,,Th-That was inappropriate of me!
+Dialogue: 0,0:05:20.36,0:05:25.49,Default,Maria,0,0,0,,Um! I can only do general housekeeping!
+Dialogue: 0,0:05:25.49,0:05:27.58,Default,Takumi,0,0,0,,Yes, that's what I want...
+Dialogue: 0,0:05:27.58,0:05:29.33,Default,Maria,0,0,0,,I can't do anything else!
+Dialogue: 0,0:05:29.62,0:05:31.04,Default,Takumi,0,0,0,,"Anything else"?
+Dialogue: 0,0:05:31.04,0:05:35.25,Default,Maria,0,0,0,,L-Like, well... sleeping with you.
+Dialogue: 0,0:05:37.71,0:05:40.76,Default,Maria,0,0,0,,Or sleeping with you!  Or sleeping with you!
+Dialogue: 0,0:05:40.76,0:05:41.80,Default,Takumi,0,0,0,,No, no, no!
+Dialogue: 0,0:05:41.80,0:05:43.55,Default,Takumi,0,0,0,,I don't need that from you!
+Dialogue: 0,0:05:43.55,0:05:46.14,Default,Maria,0,0,0,,Are you okay with me just \Nhandling housekeeping?!
+Dialogue: 0,0:05:46.14,0:05:47.60,Default,Takumi,0,0,0,,Of course!
+Dialogue: 0,0:05:47.60,0:05:49.35,Default,Maria,0,0,0,,Even though you can't sleep with me?!
+Dialogue: 0,0:05:49.35,0:05:51.06,Default,Takumi,0,0,0,,That would be wrong!
+Dialogue: 0,0:05:51.39,0:05:56.27,Default,Mulan,0,0,0,,Then shall we proceed with \Nyour contract with Maria?
+Dialogue: 0,0:05:56.27,0:05:58.98,Default,Takumi,0,0,0,,Yes! If Maria's is agreeable.
+Dialogue: 0,0:05:58.98,0:06:01.74,Default,Maria,0,0,0,,Th-Thank you for having me!
+Dialogue: 0,0:06:02.40,0:06:05.41,Default,Mulan,0,0,0,,Now, as for the other one \Nyou're looking for...
+Dialogue: 0,0:06:05.82,0:06:08.87,Default,Mulan,0,0,0,,Unfortunately, we don't have \Nany war slaves right now.
+Dialogue: 0,0:06:09.33,0:06:11.58,Default,Maria,0,0,0,,But you have Sofia, don't you?
+Dialogue: 0,0:06:11.58,0:06:14.54,Default,Mulan,0,0,0,,This isn't something for you to butt in on.
+Dialogue: 0,0:06:14.54,0:06:15.79,Default,Maria,0,0,0,,But—
+Dialogue: 0,0:06:15.79,0:06:18.25,Default,Mulan,0,0,0,,Return to your room and \Nready your belongings.
+Dialogue: 0,0:06:18.92,0:06:20.00,Default,Maria,0,0,0,,Yes...
+Dialogue: 0,0:06:23.38,0:06:25.01,Default,Takumi,0,0,0,,Is there someone?
+Dialogue: 0,0:06:25.01,0:06:27.51,Default,Mulan,0,0,0,,Yes. Though she has problems.
+Dialogue: 0,0:06:28.43,0:06:29.51,Default,Takumi,0,0,0,,{\i1}What's this?
+Dialogue: 0,0:06:29.51,0:06:31.02,Default,Takumi,0,0,0,,{\i1}I'm really curious now.
+Dialogue: 0,0:06:31.56,0:06:34.98,Default,Mulan,0,0,0,,We will contact you as soon as we find \Nsomeone who meets your criteria, Mr. Iruma.
+Dialogue: 0,0:06:34.14,0:06:36.35,Default,Takumi,0,0,0,,{\an8}Would it be possible to meet her?
+Dialogue: 0,0:06:36.73,0:06:37.69,Default,Mulan,0,0,0,,Huh?
+Dialogue: 0,0:06:38.48,0:06:40.36,Default,Takumi,0,0,0,,{\i1}Maybe this is due to...
+Dialogue: 0,0:06:39.73,0:06:42.03,sign_skill_acquired_text,Sign,0,0,0,,{\fs22\pos(230,309)}Passive Skill
+Dialogue: 0,0:06:39.73,0:06:42.03,sign_skill_acquired_skill,Sign,0,0,0,,{\fs22\pos(361,309)}Intuition
+Dialogue: 0,0:06:40.36,0:06:41.73,Default,Takumi,0,0,0,,{\i1}my Intuition skill?
+Dialogue: 0,0:06:42.61,0:06:45.65,Default,Takumi,0,0,0,,{\i1}I have a strong urge telling \Nme not to back down.
+Dialogue: 0,0:06:46.36,0:06:48.20,Default,Takumi,0,0,0,,{\i1}There was Maria's expression, too.
+Dialogue: 0,0:06:48.95,0:06:52.29,Default,Takumi,0,0,0,,{\i1}At any rate... I'll try \Nfollowing these instincts.
+Dialogue: 0,0:06:58.63,0:07:00.59,Default,Mulan,0,0,0,,She was captured during the war
+Dialogue: 0,0:07:00.92,0:07:05.80,Default,Mulan,0,0,0,,between the Kingdom of Triaria and the\N Kingdom of Yughur roughly 50 years ago.
+Dialogue: 0,0:07:05.80,0:07:07.26,Default,Takumi,0,0,0,,{\i1}Fifty{\i0} years ago?!
+Dialogue: 0,0:07:07.55,0:07:10.30,Default,Mulan,0,0,0,,The Kingdom of Yughur was a nation of elves.
+Dialogue: 0,0:07:10.30,0:07:14.98,Default,Mulan,0,0,0,,For various reasons, she has not formed \Na contract with anyone thus far.
+Dialogue: 0,0:07:14.98,0:07:16.44,Default,Takumi,0,0,0,,Like what?
+Dialogue: 0,0:07:16.44,0:07:19.56,Default,Mulan,0,0,0,,She has a large scar on her left ear.
+Dialogue: 0,0:07:19.56,0:07:22.78,Default,Mulan,0,0,0,,Also, her right hand and left leg \N have impaired movement.
+Dialogue: 0,0:07:22.78,0:07:25.57,Default,Mulan,0,0,0,,Although not so impaired as to\N cause issues with her daily life.
+Dialogue: 0,0:07:26.40,0:07:32.87,Default,Mulan,0,0,0,,She's also had the elemental magic and \Nsprite magic unique to elves sealed away.
+Dialogue: 0,0:07:33.20,0:07:36.62,Default,Mulan,0,0,0,,She was likely placed \Nunder some kind of curse.
+Dialogue: 0,0:07:36.62,0:07:40.29,Default,Mulan,0,0,0,,These are all fatal flaws \Nfor a main combatant.
+Dialogue: 0,0:07:40.75,0:07:45.55,Default,Takumi,0,0,0,,Um, may I speak with her for a bit?
+Dialogue: 0,0:07:48.01,0:07:49.01,Default,Mulan,0,0,0,,As you wish.
+Dialogue: 0,0:07:49.01,0:07:50.55,Default,Sofia,0,0,0,,Mulan!
+Dialogue: 0,0:07:50.55,0:07:53.43,Default,Mulan,0,0,0,,Take care not to be rude to our customer.
+Dialogue: 0,0:07:58.48,0:08:00.15,Default,Takumi,0,0,0,,My name is Takumi.
+Dialogue: 0,0:08:00.98,0:08:06.57,Default,Sofia,0,0,0,,As she just explained, \NI won't be of any use to you.
+Dialogue: 0,0:08:06.57,0:08:08.53,Default,Takumi,0,0,0,,Please excuse me.
+Dialogue: 0,0:08:08.53,0:08:10.53,Default,Saofia,0,0,0,,Wh-What are you—?!
+Dialogue: 0,0:08:11.49,0:08:14.58,Default,Takumi,0,0,0,,{\i1\an8}I'm not a fan of peeking \Nat others' status, but...
+Dialogue: 0,0:08:15.95,0:08:20.92,sign_stat_screen_header_dark,Sign,0,0,0,,{\an8\bord0\p1\fscy220\alpha&H50&\c&HB8E0E2&\pos(107.667,241.667)}m 0 0 l 26 0 26 50 0 50
+Dialogue: 0,0:08:15.95,0:08:20.92,sign_stat_screen_header_dark,Sign,0,0,0,,{\an8\bord0\p1\fscy220\alpha&H50&\c&HB8E0E2&\pos(151,307)}m 0 0 l 80 0 80 20 0 20
+Dialogue: 0,0:08:15.95,0:08:20.92,sign_stat_screen_header_dark,Sign,0,0,0,,{\an8\bord0\p1\fscy220\alpha&H50&\c&HB8E0E2&\pos(307,329)}m 0 0 l 100 0 100 10 0 10
+Dialogue: 0,0:08:15.95,0:08:20.92,sign_stat_screen_header_dark,Sign,0,0,0,,{\an8\bord0\p1\fscy220\alpha&H50&\c&H4D7078&\pos(231,253.667)}m 0 0 l 25 0 25 5 0 5
+Dialogue: 0,0:08:15.95,0:08:20.92,sign_stat_screen_header_dark,Sign,0,0,0,,{\an8\bord0\p1\fscy220\alpha&H50&\c&HB8E0E2&\pos(461,252.333)}m 0 0 l 25 0 25 5 0 5
+Dialogue: 0,0:08:15.95,0:08:20.92,sign_stat_screen_header_dark,Sign,0,0,0,,{\an8\bord0\p1\fscy220\alpha&H50&\c&HB8E0E2&\pos(483.666,284.333)}m 0 0 l 250 0 250 40 0 40
+Dialogue: 0,0:08:15.95,0:08:20.92,sign_stat_screen_header_dark,Sign,0,0,0,,{\fs12\pos(62.5,264)}Name
+Dialogue: 0,0:08:15.95,0:08:20.92,sign_stat_screen_stat_name,Sign,0,0,0,,{\fs15\bord1\pos(131.333,265.333)}Sofia Sylphid
+Dialogue: 0,0:08:15.95,0:08:20.92,sign_screen_button_dark,Sign,0,0,0,,{\fs12\pos(62.5,282)}Race
+Dialogue: 0,0:08:15.95,0:08:20.92,sign_stat_screen_stat_name,Sign,0,0,0,,{\fs13\bord1\pos(100.667,283.334)}Elf
+Dialogue: 0,0:08:15.95,0:08:20.92,sign_stat_screen_stat_name,Sign,0,0,0,,{\fs12\bord1\pos(103.333,301.334)}82Yrs
+Dialogue: 0,0:08:15.95,0:08:20.92,sign_screen_button_dark,Sign,0,0,0,,{\fs12\pos(62.667,299.5)}Age
+Dialogue: 0,0:08:15.95,0:08:20.92,sign_screen_button_dark,Sign,0,0,0,,{\fs12\pos(143,300)}Level
+Dialogue: 0,0:08:15.95,0:08:20.92,sign_screen_button_dark,Sign,0,0,0,,{\fs12\pos(62.5,318)}Job
+Dialogue: 0,0:08:15.95,0:08:20.92,sign_stat_screen_stat_name,Sign,0,0,0,,{\an1\fs12\bord1\pos(88.666,354.001)}Sprite Mage {\c&H7CB9BF&\3c&H215A61&}Lv60\N{\c&H215A61&\3c&HDDF4F7&}Knight {\c&H7CB9BF&\3c&H215A61&}Lv20\N{\c&H215A61&\3c&HDDF4F7&}(Warrior {\c&H7CB9BF&\3c&H215A61&}Lv80{\c&H215A61&\3c&HDDF4F7&},\NHunter {\c&H7CB9BF&\3c&H215A61&}Lv67{\c&H215A61&\3c&HDDF4F7&})
+Dialogue: 1,0:08:15.95,0:08:20.92,sign_stat_screen_header_dark,Sign,0,0,0,,{\fs12\pos(231,265)}VIT
+Dialogue: 0,0:08:15.95,0:08:20.92,sign_stat_screen_header_dark,Sign,0,0,0,,{\fs12\pos(303,265)}STA
+Dialogue: 0,0:08:15.95,0:08:20.92,sign_stat_screen_header_dark,Sign,0,0,0,,{\fs12\pos(231,282.5)}MANA
+Dialogue: 0,0:08:15.95,0:08:20.92,sign_stat_screen_header_dark,Sign,0,0,0,,{\fs12\pos(303,282.5)}DEX
+Dialogue: 0,0:08:15.95,0:08:20.92,sign_stat_screen_header_dark,Sign,0,0,0,,{\fs12\pos(231,300.5)}STR
+Dialogue: 0,0:08:15.95,0:08:20.92,sign_stat_screen_header_dark,Sign,0,0,0,,{\fs12\pos(303,300.5)}INT
+Dialogue: 0,0:08:15.95,0:08:20.92,sign_stat_screen_header_dark,Sign,0,0,0,,{\fs12\pos(231,318)}AGI
+Dialogue: 0,0:08:15.95,0:08:20.92,sign_stat_screen_header_dark,Sign,0,0,0,,{\fs12\pos(231,343)}CND
+Dialogue: 0,0:08:15.95,0:08:20.92,sign_stat_screen_stat_name,Sign,0,0,0,,{\bord1\an1\fs12\pos(255.999,350.667)}Limbs Impaired,\NCurse of Exorcism
+Dialogue: 0,0:08:15.95,0:08:20.92,sign_screen_button_dark,Sign,0,0,0,,{\fs12\pos(405.333,264.666)}Unique Skills
+Dialogue: 1,0:08:15.95,0:08:20.92,sign_stat_screen_stat_name,Sign,0,0,0,,{\an1\bord1\fs12\pos(447.333,268)}Fairy\NEyes
+Dialogue: 0,0:08:15.95,0:08:20.92,sign_screen_button_dark,Sign,0,0,0,,{\fs12\pos(519.334,264.666)}Passive Skills
+Dialogue: 0,0:08:15.95,0:08:20.92,sign_stat_screen_stat_name,Sign,0,0,0,,{\an1\fs12\bord1\pos(560.001,277.334)}Intuition\N{\c&H7CB9BF&\3c&H215A61&}Lv3
+Dialogue: 0,0:08:15.95,0:08:20.92,sign_screen_button_dark,Sign,0,0,0,,{\fs12\pos(416.667,282.5)}Active Skills
+Dialogue: 0,0:08:15.95,0:08:20.92,sign_stat_screen_stat_name,Sign,0,0,0,,{\an1\bord1\fs11\pos(371.334,358)}Swordsmanship {\c&H7CB9BF&\3c&H215A61&}Lv7{\c&H215A61&\3c&HDDF4F7&}, Shieldmanship {\c&H7CB9BF&\3c&H215A61&}Lv5{\c&H215A61&\3c&HDDF4F7&},\NSpearmanship {\c&H7CB9BF&\3c&H215A61&}Lv6{\c&H215A61&\3c&HDDF4F7&}, Bowmanship {\c&H7CB9BF&\3c&H215A61&}Lv6{\c&H215A61&\3c&HDDF4F7&},\NMartial Arts {\c&H7CB9BF&\3c&H215A61&}Lv4{\c&H215A61&\3c&HDDF4F7&}, Enemy Detection {\c&H7CB9BF&\3c&H215A61&}Lv2{\c&H215A61&\3c&HDDF4F7&},\NSense Presence {\c&H7CB9BF&\3c&H215A61&}Lv2{\c&H215A61&\3c&HDDF4F7&}, Stealth {\c&H7CB9BF&\3c&H215A61&}Lv2{\c&H215A61&\3c&HDDF4F7&},\NPhysical Enhancement {\c&H7CB9BF&\3c&H215A61&}Lv4{\c&H215A61&\3c&HDDF4F7&}, Sense Magic {\c&H7CB9BF&\3c&H215A61&}Lv6{\c&H215A61&\3c&HDDF4F7&},\NMana Manipulation {\c&H7CB9BF&\3c&H215A61&}Lv5{\c&H215A61&\3c&HDDF4F7&}, Sprite Magic {\c&H7CB9BF&\3c&H215A61&}Lv8{\c&H215A61&\3c&HDDF4F7&},\NWater Magic {\c&H7CB9BF&\3c&H215A61&}Lv5{\c&H215A61&\3c&HDDF4F7&}, Wind Magic {\c&H7CB9BF&\3c&H215A61&}Lv6
+Dialogue: 0,0:08:16.66,0:08:20.42,Default,Takumi,0,0,0,,{\i1\an8}This woman is {\i0}crazy{\i1} strong!
+Dialogue: 0,0:08:20.92,0:08:25.38,sign_generic,Sign,0,0,0,,{\an8\bord0\p1\fscy220\alpha&H30&\c&HA4C3D1&\pos(307,215)}m 0 0 l 200 0 200 60 0 60
+Dialogue: 0,0:08:20.92,0:08:25.38,sign_stat_screen_header_dark,Sign,0,0,0,,{\fs18\pos(307,241)}Notes
+Dialogue: 0,0:08:20.92,0:08:25.38,sign_skill_acquired_text,Sign,0,0,0,,{\an1\fs18\pos(215,338)}Due to limb impairment,\N{\c&H412AA1&}all Stats are reduced by\N100{\c&H295D5D&}. Due to Curse of\NExorcism, mana cannot\Nbe used.
+Dialogue: 0,0:08:21.29,0:08:25.38,Default,Takumi,0,0,0,,{\i1\an8}If I'm able to heal the impairment \Nin her limbs and dispel the curse...
+Dialogue: 0,0:08:25.38,0:08:27.63,Default,Takumi,0,0,0,,{\i1\an8}then she'll actually an \Nimmediate fighting asset!
+Dialogue: 0,0:08:30.09,0:08:33.05,Default,Mulan,0,0,0,,What do you think, after talking with her?
+Dialogue: 0,0:08:33.05,0:08:33.93,Default,Takumi,0,0,0,,Yes!
+Dialogue: 0,0:08:35.18,0:08:37.43,Default,Takumi,0,0,0,,I want to form a contract with her.
+Dialogue: 0,0:08:37.43,0:08:40.27,Default,Sofia,0,0,0,,You heard her, though! I can't fight!
+Dialogue: 0,0:08:40.81,0:08:44.23,Default,Takumi,0,0,0,,I just need to do something about \Nthe reason behind that, right?
+Dialogue: 0,0:08:46.90,0:08:48.40,Default,Mulan,0,0,0,,Mr. Iruma!
+Dialogue: 0,0:08:48.40,0:08:53.28,Default,Mulan,0,0,0,,You're saying you can do something about the \Nissues that have shackled her for over 50 years?
+Dialogue: 0,0:08:53.28,0:08:54.16,Default,Takumi,0,0,0,,Yes!
+Dialogue: 0,0:08:54.74,0:08:57.87,Default,Takumi,0,0,0,,I'm almost at the level I need.
+Dialogue: 0,0:09:02.25,0:09:03.75,Default,Mulan,0,0,0,,Interesting!
+Dialogue: 0,0:09:03.75,0:09:07.80,Default,Mulan,0,0,0,,Then I'll happily entrust \NSofia to you, Mr. Iruma.
+Dialogue: 0,0:09:07.80,0:09:09.38,Default,Sofia,0,0,0,,Mulan!
+Dialogue: 0,0:09:09.38,0:09:14.76,Default,Takumi,0,0,0,,Oh, Sofia, please be honest and let us know \Nif you absolutely can't stand me or something!
+Dialogue: 0,0:09:16.93,0:09:20.85,Default,Sofia,0,0,0,,There's no need for you to \Nconfirm a slave's wishes.
+Dialogue: 0,0:09:26.11,0:09:27.57,Default,Mulan,0,0,0,,Everything is in order.
+Dialogue: 0,0:09:27.57,0:09:29.94,Default,Mulan,0,0,0,,That concludes all the office paperwork.
+Dialogue: 0,0:09:31.57,0:09:35.28,Default,Maria,0,0,0,,Master, I'm truly so very grateful!
+Dialogue: 0,0:09:35.28,0:09:36.03,Default,Takumi,0,0,0,,Huh?
+Dialogue: 0,0:09:36.70,0:09:40.20,Default,Maria,0,0,0,,I'm so happy that you're \Ncontracting Sofia along with me!
+Dialogue: 0,0:09:43.00,0:09:48.09,Default,Mulan,0,0,0,,Now then, let's cast the magic \Nas proof of the contract.
+Dialogue: 0,0:10:12.69,0:10:15.32,Default,Mulan,0,0,0,,The contract is now complete.
+Dialogue: 0,0:10:15.57,0:10:19.99,Default,Maria,0,0,0,,Master, I'll work hard so that you'll \Nkeep me for many long years.
+Dialogue: 0,0:10:19.99,0:10:21.54,Default,Takumi,0,0,0,,No, that's fine!
+Dialogue: 0,0:10:21.95,0:10:25.25,Default,Sofia,0,0,0,,Master, thank you for having me.
+Dialogue: 0,0:10:25.46,0:10:30.46,Default,Takumi,0,0,0,,Oh, no, thank you for \Njoining me, Sofia, Maria.
+Dialogue: 0,0:10:30.92,0:10:32.92,Default,Sofia,0,0,0,,Please stop being so polite \Nand respectful with us.
+Dialogue: 0,0:10:32.92,0:10:36.34,Default,Takumi,0,0,0,,Oh, right! Got it.
+Dialogue: 0,0:10:35.38,0:10:37.89,Default,Mulan,0,0,0,,{\i1\an8}Looks like you've found a good master,
+Dialogue: 0,0:10:38.47,0:10:40.68,Default,Mulan,0,0,0,,{\i1\an8}Sofia and Maria.
+Dialogue: 0,0:10:42.77,0:10:44.14,Default,Takumi,0,0,0,,I'm home—
+Dialogue: 0,0:10:45.31,0:10:46.90,Default,Maple,0,0,0,,{\i1}Welcome home!
+Dialogue: 0,0:10:47.44,0:10:48.86,Default,Maria,0,0,0,,Master?!
+Dialogue: 0,0:10:49.23,0:10:51.19,Default,Sofia,0,0,0,,Maria! That's a monster!
+Dialogue: 0,0:10:51.19,0:10:52.44,Default,Takumi,0,0,0,,Wait! Wait!
+Dialogue: 0,0:10:52.44,0:10:54.03,Default,Takumi,0,0,0,,She's my pet!
+Dialogue: 0,0:10:54.03,0:10:55.70,Default,Takumi,0,0,0,,Her name is Maple!
+Dialogue: 0,0:10:55.70,0:10:58.24,Default,Takumi,0,0,0,,Maple, this is Sofia and Maria.
+Dialogue: 0,0:10:58.24,0:11:00.03,Default,Takumi,0,0,0,,They'll be living with us starting today.
+Dialogue: 0,0:11:00.03,0:11:01.58,Default,Maple,0,0,0,,{\i1}Live with us?
+Dialogue: 0,0:11:01.58,0:11:04.91,Default,Sofia,0,0,0,,You have a Killer Spider... as a pet?
+Dialogue: 0,0:11:06.58,0:11:08.58,Default,Takumi,0,0,0,,Would you like to use this room?
+Dialogue: 0,0:11:09.00,0:11:10.71,Default,Maria,0,0,0,,It's a nice room.
+Dialogue: 0,0:11:10.71,0:11:12.46,Default,Takumi,0,0,0,,The room next door can be Maria's.
+Dialogue: 0,0:11:12.46,0:11:14.97,Default,Maria,0,0,0,,Huh? We each get our own room?!
+Dialogue: 0,0:11:15.22,0:11:16.18,Default,Takumi,0,0,0,,Yeah.
+Dialogue: 0,0:11:16.18,0:11:18.43,Default,Sofia,0,0,0,,We couldn't. That's far too luxurious.
+Dialogue: 0,0:11:18.43,0:11:23.02,Default,Takumi,0,0,0,,There are plenty of rooms in this mansion, \Nso it'd help me if you used some.
+Dialogue: 0,0:11:23.77,0:11:26.39,Default,Takumi,0,0,0,,In here, there's a large bath!
+Dialogue: 0,0:11:26.39,0:11:29.35,Default,Takumi,0,0,0,,Once you're done unpacking, \Nyou can use it whenever you like.
+Dialogue: 0,0:11:29.35,0:11:30.94,Default,Maria,0,0,0,,Use the bath?!
+Dialogue: 0,0:11:30.94,0:11:33.23,Default,Sofia,0,0,0,,Then you should use it first, Master.
+Dialogue: 0,0:11:33.23,0:11:37.32,Default,Takumi,0,0,0,,Hm, but I don't really have \Na set time I take my bath.
+Dialogue: 0,0:11:37.57,0:11:42.03,Default,Takumi,0,0,0,,Besides, the bath uses a magical device \Nto constantly keep it clean,
+Dialogue: 0,0:11:42.03,0:11:44.37,Default,Takumi,0,0,0,,so it doesn't matter what who uses it first.
+Dialogue: 0,0:11:48.00,0:11:49.71,Default,Maria,0,0,0,,The water's so nice!
+Dialogue: 0,0:11:50.04,0:11:55.26,Default,Maria,0,0,0,,Honestly, I thought Madame Mulan \Nwould never let you go.
+Dialogue: 0,0:11:55.84,0:11:59.18,Default,Maria,0,0,0,,She's never given a customer \Nher agreement before,
+Dialogue: 0,0:11:59.18,0:12:01.35,Default,Maria,0,0,0,,no matter how much money\Nshe was offered for you.
+Dialogue: 0,0:12:01.72,0:12:04.85,Default,Maria,0,0,0,,Yet Mulan has acknowledged this master.
+Dialogue: 0,0:12:06.02,0:12:08.69,Default,Maria,0,0,0,,I'm glad! He seems like a kind person!
+Dialogue: 0,0:12:09.65,0:12:11.06,Default,Maria,0,0,0,,Sofia?
+Dialogue: 0,0:12:12.06,0:12:16.94,Default,Sofia,0,0,0,,I caught a glance of the contract Mulan \Nprepared at the trading company.
+Dialogue: 0,0:12:17.95,0:12:21.16,Default,Sofia,0,0,0,,Most of our master's entries were blank.
+Dialogue: 0,0:12:21.16,0:12:23.24,Default,Sofia,0,0,0,,Even his birthplace and lineage.
+Dialogue: 0,0:12:23.49,0:12:24.99,Default,Maria,0,0,0,,They were blank?
+Dialogue: 0,0:12:24.99,0:12:29.33,Default,Sofia,0,0,0,,If he's concealing that much, then there are \Neither some special circumstances at work,
+Dialogue: 0,0:12:29.71,0:12:31.79,Default,Sofia,0,0,0,,or sharing more would bring trouble.
+Dialogue: 0,0:12:34.63,0:12:36.67,Default,Sofia,0,0,0,,{\i1}What is he thinking?
+Dialogue: 0,0:12:42.55,0:12:44.47,Default,Maria,0,0,0,,Th-This is...
+Dialogue: 0,0:12:44.47,0:12:46.01,Default,Takumi,0,0,0,,Yeah, it's dinner.
+Dialogue: 0,0:12:47.27,0:12:49.23,Default,Takumi,0,0,0,,Maria? What's wrong?
+Dialogue: 0,0:12:49.23,0:12:52.52,Default,Maria,0,0,0,,M-My job!
+Dialogue: 0,0:12:52.52,0:12:53.11,Default,Takumi,0,0,0,,Huh?!
+Dialogue: 0,0:12:53.11,0:12:54.19,Default,Maria,0,0,0,,And yet!
+Dialogue: 0,0:12:54.19,0:12:56.40,Default,Maria,0,0,0,,And yet you did it all, Master!
+Dialogue: 0,0:12:56.78,0:12:59.86,Default,Maria,0,0,0,,Now I'm just a toilet in clothing!
+Dialogue: 0,0:12:59.86,0:13:03.16,Default,Maria,0,0,0,,No! I'm even lower than that!
+Dialogue: 0,0:13:03.78,0:13:06.91,Default,Takumi,0,0,0,,L-Look, it's just because \Ntoday's your first day here!
+Dialogue: 0,0:13:06.91,0:13:09.33,Default,Takumi,0,0,0,,I'll ask you to handle it \Nstarting tomorrow, Maria!
+Dialogue: 0,0:13:09.33,0:13:10.21,Default,Takumi,0,0,0,,Okay?
+Dialogue: 0,0:13:10.21,0:13:13.17,Default,Maria,0,0,0,,Please let me start with \Nthe cleanup afterwards!
+Dialogue: 0,0:13:13.17,0:13:15.84,Default,Takumi,0,0,0,,Yes, happily! For now, let's eat!
+Dialogue: 0,0:13:16.42,0:13:19.55,Default,Sofia,0,0,0,,You're having us sit with you for meals?
+Dialogue: 0,0:13:20.09,0:13:22.09,Default,Sofia,0,0,0,,That would be considered rude.
+Dialogue: 0,0:13:22.38,0:13:26.97,Default,Takumi,0,0,0,,Listen, I don't want to do everything \Nseparate just because you're serving me.
+Dialogue: 0,0:13:26.97,0:13:31.10,Default,Takumi,0,0,0,,I understand you might be hesitant, \Nbut I'd be happy if you went along with it.
+Dialogue: 0,0:13:31.10,0:13:34.94,Default,Maria,0,0,0,,Um, if that's how you feel, Master.
+Dialogue: 0,0:13:34.94,0:13:40.40,Default,Takumi,0,0,0,,Also, I'm not really used to being called "Master," \Nso could you just call me by name?
+Dialogue: 0,0:13:40.86,0:13:43.28,Default,Sofia,0,0,0,,Is that an order?
+Dialogue: 0,0:13:43.91,0:13:47.33,Default,Takumi,0,0,0,,No, nothing major like that.
+Dialogue: 0,0:13:47.33,0:13:49.08,Default,Takumi,0,0,0,,Just, if you could.
+Dialogue: 0,0:13:49.08,0:13:50.83,Default,Maria,0,0,0,,Then, Mr. Takumi!
+Dialogue: 0,0:13:50.83,0:13:53.12,Default,Takumi,0,0,0,,Yeah. Now, let's eat up!
+Dialogue: 0,0:13:53.12,0:13:55.46,Default,Maria,0,0,0,,Yes! Thank you for the food!
+Dialogue: 0,0:13:56.59,0:13:58.55,sign_generic,Screen,0,0,0,,{\c&HFCFDFB&\3c&H262724&\b1\bord1.5\fs22\pos(320,304)}Papek Trading Company
+Dialogue: 0,0:13:58.80,0:14:02.01,Default,Papek,0,0,0,,Here are the items you ordered.
+Dialogue: 0,0:14:02.01,0:14:07.22,Default,Papek,0,0,0,,I've wrapped them very securely, \Nso please be careful when handling them.
+Dialogue: 0,0:14:07.60,0:14:08.81,Default,Takumi,0,0,0,,I understand.
+Dialogue: 0,0:14:08.81,0:14:10.18,Default,Takumi,0,0,0,,Thank you very much.
+Dialogue: 0,0:14:16.52,0:14:18.82,Default,Takumi,0,0,0,,Is that a church?
+Dialogue: 0,0:14:21.82,0:14:23.90,Default,Takumi,0,0,0,,I never noticed it before.
+Dialogue: 0,0:14:30.95,0:14:32.33,Default,Takumi,0,0,0,,Lady Nolyn.
+Dialogue: 0,0:14:35.04,0:14:38.09,Default,Takumi,0,0,0,,{\i1}Thank you so much for all your blessings.
+Dialogue: 0,0:14:39.21,0:14:41.34,Default,Takumi,0,0,0,,{\i1}Though...
+Dialogue: 0,0:14:41.63,0:14:46.68,Default,Takumi,0,0,0,,{\i1}I've heard the Holy Empire of Sidonia \Ncontrols the religion of this country,
+Dialogue: 0,0:14:47.05,0:14:50.06,Default,Takumi,0,0,0,,{\i1}so why were you badmouthing \NSidonia, Lady Nolyn?
+Dialogue: 0,0:14:50.60,0:14:52.31,Default,Nolyn,0,0,0,,Because I'm not a part of it.
+Dialogue: 0,0:14:53.56,0:14:55.73,Default,Nolyn,0,0,0,,Been a while, Takumi!
+Dialogue: 0,0:14:55.73,0:14:59.69,Default,Takumi,0,0,0,,L-Lady Nolyn?! H-How?!
+Dialogue: 0,0:14:59.98,0:15:02.86,Default,Nolyn,0,0,0,,You offered me your prayer, \Nso I called you up nice and quick!
+Dialogue: 0,0:15:02.86,0:15:04.24,Default,Takumi,0,0,0,,Nice and quick?
+Dialogue: 0,0:15:04.24,0:15:07.36,Default,Nolyn,0,0,0,,So I'll answer your question \Nnice and quick, too.
+Dialogue: 0,0:15:07.36,0:15:10.78,Default,Nolyn,0,0,0,,I have nothing to do with Sidonia \Nand their Church of Divine Light.
+Dialogue: 0,0:15:11.66,0:15:12.58,Default,Takumi,0,0,0,,Huh?
+Dialogue: 0,0:15:13.12,0:15:15.62,Default,Takumi,0,0,0,,{\i1}According to her nice and quick explanation,
+Dialogue: 0,0:15:15.62,0:15:17.92,Default,Takumi,0,0,0,,{\i1}there are two religions in this world:
+Dialogue: 0,0:15:17.92,0:15:20.59,Default,Takumi,0,0,0,,{\i1}the Church of Creation and \Nthe Church of Divine Light.
+Dialogue: 0,0:15:21.46,0:15:25.13,Default,Takumi,0,0,0,,{\i1}The Church of Creation has always \Nworshiped Lady Nolyn from the start.
+Dialogue: 0,0:15:25.13,0:15:29.59,Default,Takumi,0,0,0,,{\i1}The Church of Divine Light was created later,\N along with its god that doesn't exist.
+Dialogue: 0,0:15:30.14,0:15:34.47,Default,Takumi,0,0,0,,{\i1}After its founding, the Holy Empire \Nof Sidonia used forceful means
+Dialogue: 0,0:15:34.47,0:15:37.44,Default,Takumi,0,0,0,,{\i1}to rapidly spread the influence \Nof the Church of Divine Light,
+Dialogue: 0,0:15:37.44,0:15:39.77,Default,Takumi,0,0,0,,{\i1}and they opposed the Church of Creation,
+Dialogue: 0,0:15:39.77,0:15:45.44,Default,Takumi,0,0,0,,{\i1}but Lady Nolyn said she wouldn't interfere \Nin all the petty affairs of humanity.
+Dialogue: 0,0:15:46.49,0:15:51.24,Default,Takumi,0,0,0,,{\i1}So, as a result, Sidonia was able to activate \Ntheir otherworlder summoning spell,
+Dialogue: 0,0:15:51.24,0:15:55.33,Default,Takumi,0,0,0,,{\i1}and that led to the accident where someone \Nlike me—who wasn't a target—got summoned, too.
+Dialogue: 0,0:15:55.33,0:15:58.92,Default,Nolyn,0,0,0,,L-Like I said! That's why \NI gave you my super blessing!
+Dialogue: 0,0:15:59.58,0:16:04.30,Default,Nolyn,0,0,0,,Takumi, while the blessing I granted \Nas an apology will last forever...
+Dialogue: 0,0:16:04.63,0:16:06.84,Default,Nolyn,0,0,0,,As you expand your world,
+Dialogue: 0,0:16:06.84,0:16:11.39,Default,Nolyn,0,0,0,,the part of the blessing that helped you \Ngrow and meet people will come undone.
+Dialogue: 0,0:16:11.80,0:16:12.55,Default,Takumi,0,0,0,,Huh?
+Dialogue: 0,0:16:13.35,0:16:18.10,Default,Nolyn,0,0,0,,To make it simple, your tutorial for \Nbeginners is nearly over.
+Dialogue: 0,0:16:18.56,0:16:21.69,Default,Nolyn,0,0,0,,You'll find yourself hitting walls \Nwhen it would have been easier before,
+Dialogue: 0,0:16:21.69,0:16:26.32,Default,Nolyn,0,0,0,,and you might start encountering those \Nwith ill intent who would do you harm.
+Dialogue: 0,0:16:26.32,0:16:27.90,Default,Takumi,0,0,0,,{\i1}I see.
+Dialogue: 0,0:16:27.90,0:16:29.57,Default,Takumi,0,0,0,,{\i1}It did feel too perfectly orchestrated
+Dialogue: 0,0:16:29.57,0:16:32.12,Default,Takumi,0,0,0,,{\i1}with all the nice people and \Nplaces I've encountered so far.
+Dialogue: 0,0:16:32.12,0:16:34.58,Default,Takumi,0,0,0,,{\i1}So it was all thanks to her blessing.
+Dialogue: 0,0:16:36.24,0:16:39.62,Default,Nolyn,0,0,0,,Everything is up to you now, Takumi.
+Dialogue: 0,0:16:40.50,0:16:46.17,Default,Takumi,0,0,0,,{\i1}That means it's up to me to determine \Nhow events play out from now on, huh?
+Dialogue: 0,0:16:50.93,0:16:53.89,sign_generic,Screen,0,0,0,,{\c&HFCFDFB&\3c&H0D100D&\b1\bord1.5\fs22\pos(320,304)}The Holy Empire of Sidonia, One Year Later
+Dialogue: 0,0:16:57.39,0:17:00.81,Default,Walbarr,0,0,0,,How are the heroes we summoned?
+Dialogue: 0,0:17:00.81,0:17:06.40,Default,Musudan,0,0,0,,The three are currently training \Nwith Sir Homer and Sir Packard.
+Dialogue: 0,0:17:06.82,0:17:09.53,Default,Walbarr,0,0,0,,It was quite a undertaking\N to summon these heroes.
+Dialogue: 0,0:17:09.53,0:17:12.53,Default,Walbarr,0,0,0,,We'll need them to become \Na great strength for us.
+Dialogue: 0,0:17:12.82,0:17:17.91,Default,Musudan,0,0,0,,They were hesitant due to their \Nconfusion following their summoning,
+Dialogue: 0,0:17:17.91,0:17:23.00,Default,Musudan,0,0,0,,but I think they've grown more positive about\N aiding us after Lady Elizabeth's persuasion.
+Dialogue: 0,0:17:27.13,0:17:28.26,Default,Packard,0,0,0,,Not enough!
+Dialogue: 0,0:17:28.26,0:17:30.51,Default,Packard,0,0,0,,Drive it in harder, Sir Akira!
+Dialogue: 0,0:17:32.80,0:17:34.01,Default,Packard,0,0,0,,Sir Yamato!
+Dialogue: 0,0:17:34.01,0:17:36.60,Default,Packard,0,0,0,,If you keep that up, then you'll \Nfall on the battlefield!
+Dialogue: 0,0:17:37.35,0:17:39.31,Default,Homer,0,0,0,,Is that all you've got?
+Dialogue: 0,0:17:41.73,0:17:42.73,Flashback,Judge,0,0,0,,Point!
+Dialogue: 0,0:17:44.90,0:17:48.28,Flashback,Voice,0,0,0,,Our favorite to win, Yamato, \Njust lost to a first-year.
+Dialogue: 0,0:17:48.28,0:17:51.70,Flashback,Voice,0,0,0,,He's finished.
+Dialogue: 0,0:17:52.61,0:17:53.78,Default,Yamato,0,0,0,,I'm...
+Dialogue: 0,0:17:54.49,0:17:56.12,Default,Yamato,0,0,0,,not done yet!
+Dialogue: 0,0:17:56.12,0:17:58.49,Default,Packard,0,0,0,,{\i1}Now that's how a hero should be!
+Dialogue: 0,0:17:59.33,0:18:01.58,Default,Homer,0,0,0,,Now, you too, Lady Akane.
+Dialogue: 0,0:18:01.58,0:18:04.50,Default,Akane,0,0,0,,I don't really like violence.
+Dialogue: 0,0:18:04.50,0:18:06.42,Default,Elizabeth,0,0,0,,This is not violence.
+Dialogue: 0,0:18:08.21,0:18:10.63,Default,Elizabeth,0,0,0,,This is the strength needed \Nto save our world.
+Dialogue: 0,0:18:10.96,0:18:12.80,Default,Akira,0,0,0,,Don't worry, Akane.
+Dialogue: 0,0:18:13.80,0:18:16.76,Default,Akira,0,0,0,,No matter what happens, I'll protect you!
+Dialogue: 0,0:18:17.26,0:18:19.72,Default,Elizabeth,0,0,0,,Such a reliable ally.
+Dialogue: 0,0:18:20.60,0:18:23.39,Default,Akane,0,0,0,,{\i1}This woman is dangerous!
+Dialogue: 0,0:18:25.02,0:18:26.27,Default,Takumi,0,0,0,,I'm home—
+Dialogue: 0,0:18:27.15,0:18:29.15,Default,Maple,0,0,0,,{\i1}Welcome home!
+Dialogue: 0,0:18:30.32,0:18:33.11,Default,Maria,0,0,0,,Mr. Takumi! Are you okay?!
+Dialogue: 0,0:18:33.11,0:18:34.78,Default,Takumi,0,0,0,,I-I'm alright.
+Dialogue: 0,0:18:36.36,0:18:37.91,Default,Takumi,0,0,0,,{\i1}Into Item Box!
+Dialogue: 0,0:18:41.24,0:18:44.75,Default,Takumi,0,0,0,,Uh, I'm going to hole up \Nin my workshop for a bit,
+Dialogue: 0,0:18:44.75,0:18:46.92,Default,Takumi,0,0,0,,so you three have dinner without me.
+Dialogue: 0,0:18:46.92,0:18:48.25,Default,Maria,0,0,0,,{\an8}Understood.
+Dialogue: 0,0:18:47.38,0:18:49.21,Default,Sofia,0,0,0,,{\i1}That package...
+Dialogue: 0,0:18:50.55,0:18:52.13,Default,Sofia,0,0,0,,{\i1}was wrapped in magical wrapping paper.
+Dialogue: 0,0:18:53.17,0:18:54.80,Default,Sofia,0,0,0,,{\i1}What is he hiding?
+Dialogue: 0,0:19:00.51,0:19:03.27,Default,Takumi,0,0,0,,This is quite the...
+Dialogue: 0,0:19:04.43,0:19:05.98,Default,Takumi,0,0,0,,Okay! Next!
+Dialogue: 0,0:19:12.36,0:19:16.82,Default,Takumi,0,0,0,,Heal and Cure!
+Dialogue: 0,0:19:17.74,0:19:19.91,Default,Takumi,0,0,0,,Th-This is crazy, isn't it?!
+Dialogue: 0,0:19:19.91,0:19:21.91,Default,Takumi,0,0,0,,But I have to do it!
+Dialogue: 0,0:19:22.49,0:19:24.75,Default,Takumi,0,0,0,,I have to level up my skill!
+Dialogue: 0,0:19:25.08,0:19:27.67,Default,Takumi,0,0,0,,Man, what Maria did was cruel, too.
+Dialogue: 0,0:19:29.71,0:19:31.21,Default,Takumi,0,0,0,,Sofia?!
+Dialogue: 0,0:19:34.30,0:19:38.59,Default,Sofia,0,0,0,,What are you planning to do to Maria?!
+Dialogue: 0,0:19:38.93,0:19:45.31,Default,Sofia,0,0,0,,I-If anything happens to Maria, I'll—
+Dialogue: 0,0:19:45.98,0:19:47.44,Default,Takumi,0,0,0,,Sofia?!
+Dialogue: 0,0:19:49.02,0:19:51.48,sign_stat_screen_header_dark,Screen,0,0,0,,{\fs18\pos(405,29)\frz348.4}Condition
+Dialogue: 0,0:19:49.02,0:19:51.48,sign_skill_acquired_text,Screen,0,0,0,,{\c&H509C83&\fs18\frz346.9\pos(422,117)}Extreme Exhaustion
+Dialogue: 0,0:19:49.02,0:19:51.48,sign_skill_acquired_text,Screen,0,0,0,,{\an1\c&H4B7B7F&\fs18\frz346.9\pos(333,155)}Wounded Left Hand\N(Light Wound)
+Dialogue: 0,0:19:49.60,0:19:51.48,Default,Takumi,0,0,0,,{\i1}Exhaustion?!
+Dialogue: 0,0:19:51.48,0:19:54.36,Default,Takumi,0,0,0,,{\i1}For now, I should at least treat \Nthe injury to her left hand.
+Dialogue: 0,0:19:56.99,0:20:00.16,Default,Takumi,0,0,0,,{\i1}Even though it's a light wound, \Nthis resistance is incredible!
+Dialogue: 0,0:20:00.16,0:20:03.03,Default,Takumi,0,0,0,,{\i1}Is this because of the curse on her?
+Dialogue: 0,0:20:08.42,0:20:10.21,Default,Takumi,0,0,0,,I managed to heal it.
+Dialogue: 0,0:20:09.92,0:20:12.34,sign_skill_acquired_text,Screen,0,0,0,,{\fs20\pos(60,72)}Skill
+Dialogue: 0,0:20:09.92,0:20:12.34,sign_skill_acquired_skill,Screen,0,0,0,,{\fs20\pos(159,72)}Light Magic
+Dialogue: 0,0:20:09.92,0:20:12.34,sign_skill_acquired_text,Screen,0,0,0,,{\fs20\pos(326,72)}has Leveled Up
+Dialogue: 0,0:20:11.21,0:20:12.34,Default,Takumi,0,0,0,,Yes!
+Dialogue: 0,0:20:13.09,0:20:15.84,Default,Takumi,0,0,0,,Has she been like this for a while?
+Dialogue: 0,0:20:15.84,0:20:16.72,Default,Maria,0,0,0,,Yes.
+Dialogue: 0,0:20:16.72,0:20:21.30,Default,Maria,0,0,0,,Suddenly moving around or getting too \Nexcited will leave her extremely tired.
+Dialogue: 0,0:20:21.30,0:20:25.06,Default,Takumi,0,0,0,,It's likely due to the curse on her.
+Dialogue: 0,0:20:27.81,0:20:28.98,Default,Takumi,0,0,0,,Dispel.
+Dialogue: 0,0:20:32.31,0:20:33.86,Default,Takumi,0,0,0,,Extra Heal.
+Dialogue: 0,0:20:49.71,0:20:53.50,Default,Takumi,0,0,0,,Sofia should be able to \Nfight like she could before.
+Dialogue: 0,0:20:58.97,0:21:00.43,Default,Maria,0,0,0,,Sofia!
+Dialogue: 0,0:21:00.43,0:21:03.34,Default,Maria,0,0,0,,How do you feel? \NDoes anything hurt?
+Dialogue: 0,0:21:04.05,0:21:07.81,Default,Sofia,0,0,0,,No... My body actually feels light.
+Dialogue: 0,0:21:08.14,0:21:09.73,Default,Maria,0,0,0,,Thank goodness!
+Dialogue: 0,0:21:09.73,0:21:12.52,Default,Sofia,0,0,0,,What am I... doing here?
+Dialogue: 0,0:21:12.52,0:21:15.02,Default,Maria,0,0,0,,Mr. Takumi carried you up here!
+Dialogue: 0,0:21:15.44,0:21:16.94,Default,Sofia,0,0,0,,Maria, run!
+Dialogue: 0,0:21:16.94,0:21:19.74,Default,Sofia,0,0,0,,That man isn't the man you think he is!
+Dialogue: 0,0:21:19.74,0:21:23.45,Default,Maria,0,0,0,,Yes! He's an even better \Nperson than I imagined!
+Dialogue: 0,0:21:23.45,0:21:25.91,Default,Sofia,0,0,0,,What?! Has he seduced you?!
+Dialogue: 0,0:21:25.91,0:21:28.08,Default,Maria,0,0,0,,Sofia. Your left ear.
+Dialogue: 0,0:21:28.70,0:21:29.83,Default,Sofia,0,0,0,,Huh?
+Dialogue: 0,0:21:29.83,0:21:31.00,Default,Sofia,0,0,0,,{\i1}It can't be!
+Dialogue: 0,0:21:35.75,0:21:38.38,Default,Sofia,0,0,0,,{\i1}My magic is... back?
+Dialogue: 0,0:21:38.38,0:21:40.34,Default,Maria,0,0,0,,You're all cured!
+Dialogue: 0,0:21:40.34,0:21:42.26,Default,Maria,0,0,0,,I'm truly so happy!
+Dialogue: 0,0:21:43.72,0:21:45.55,Default,Sofia,0,0,0,,{\i1}I'm... cured?
+Dialogue: 0,0:21:47.22,0:21:49.77,Default,Takumi,0,0,0,,Are you okay to be up and about already?
+Dialogue: 0,0:21:49.77,0:21:52.98,Default,Sofia,0,0,0,,Maria said this was all thanks to you.
+Dialogue: 0,0:21:53.73,0:21:56.52,Default,Takumi,0,0,0,,Uh... let me explain properly.
+Dialogue: 0,0:21:57.02,0:22:01.49,Default,Takumi,0,0,0,,{\i1}I explained how I needed one \Nmore level in my light magic skill
+Dialogue: 0,0:22:01.49,0:22:03.53,Default,Takumi,0,0,0,,{\i1}in order to dispel the curse placed on her.
+Dialogue: 0,0:22:04.24,0:22:06.70,Default,Takumi,0,0,0,,{\i1\an8}I also explained that the \Nfluid in those bottles
+Dialogue: 0,0:22:06.70,0:22:10.75,Default,Takumi,0,0,0,,{\i1\an8}was extracted from the highly poisonous \NNenum herbs which I procured from Papek.
+Dialogue: 0,0:22:11.08,0:22:15.92,Default,Takumi,0,0,0,,{\i1\an8}I said I was using it to raise my level by \Nrepeatedly applying it to a wound and casting Heal.
+Dialogue: 0,0:22:16.88,0:22:20.80,Default,Takumi,0,0,0,,{\i1\an8}Then I explained how healing her\Nexhaustion leveled up my skill
+Dialogue: 0,0:22:20.80,0:22:24.22,Default,Takumi,0,0,0,,{\i1\an8}and made me able to use Extra Heal.
+Dialogue: 0,0:22:25.22,0:22:28.10,Default,Sofia,0,0,0,,And when you said Maria was cruel?
+Dialogue: 0,0:22:28.35,0:22:32.02,Default,Takumi,0,0,0,,Oh, she thought some\Nmedicinal herbs I organized
+Dialogue: 0,0:22:32.02,0:22:34.31,Default,Takumi,0,0,0,,were trash and threw them out.
+Dialogue: 0,0:22:34.64,0:22:37.90,Default,Sofia,0,0,0,,Why did you do such a dangerous thing?
+Dialogue: 0,0:22:39.61,0:22:41.03,Default,Takumi,0,0,0,,I told you, didn't I?
+Dialogue: 0,0:22:41.03,0:22:42.69,Default,Takumi,0,0,0,,I'd take care of it.
+Dialogue: 0,0:22:52.16,0:22:54.16,Default,Takumi,0,0,0,,Huh? Huh?! Wh-What?!
+Dialogue: 0,0:22:54.16,0:22:56.75,Default,Takumi,0,0,0,,Uh, I guess... I guess I'm sorry!
+Dialogue: 0,0:22:57.96,0:22:58.79,Default,Takumi,0,0,0,,Huh?!
+Dialogue: 0,0:22:58.79,0:22:59.92,Default,Takumi,0,0,0,,Sofia?!
+Dialogue: 0,0:23:00.46,0:23:03.84,Default,Sofia,0,0,0,,I, Sofia Sylphid,
+Dialogue: 0,0:23:03.84,0:23:09.51,Default,Sofia,0,0,0,,hereby swear my lifelong \Nloyalty to you, Takumi Iruma.
+Dialogue: 0,0:23:12.93,0:23:15.23,Default,Takumi,0,0,0,,Once again, I'm happy to have you.
+Dialogue: 0,0:23:16.02,0:23:18.27,Default,Sofia,0,0,0,,Yes, Master.
+Dialogue: 0,0:23:22.48,0:23:23.86,Default,Nolyn,0,0,0,,Good, good.
+Dialogue: 0,0:23:36.46,0:23:40.25,Default,Nolyn,0,0,0,,And in Mildgard... roughly one year later...
+
