@@ -1,0 +1,381 @@
+[Script Info]
+Title: English (US)
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,75,75,20,1
+Style: Top,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,8,75,75,20,1
+Style: Internal,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,-1,0,0,100,100,0,0,1,1.2,0.5,2,75,75,20,1
+Style: Internal Top,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,-1,0,0,100,100,0,0,1,1.2,0.5,8,75,75,20,1
+Style: Flashback,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,75,75,20,1
+Style: Flashback Top,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,8,75,75,20,1
+Style: Sign,Arial,20,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,0,0,8,10,10,20,1
+Style: Eptitle,Verdana,24,&H00D0A033,&H000000FF,&H00FFFFFF,&H00000000,-1,-1,0,0,100,100,0,0,1,1,0,2,0,0,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.00,0:00:04.50,Sign,text (left),0,0,0,,{\fs16\bord2\c&HFFFFFF&\3c&H73AF75&\frx28\fry0\fscx59\fscy79\pos(274,265)\frz78.7}Let's play with friends in the forest park! \NHow many flowers can you gather?
+Dialogue: 0,0:00:02.00,0:00:04.50,Sign,text (right),0,0,0,,{\fs19\bord2\c&HFFFFFF&\3c&H4BB450&\frx28\fry350\pos(402,247)\frz83.93}Start!
+Dialogue: 0,0:00:04.50,0:00:06.06,Default,Takuma,0,0,0,,A three.
+Dialogue: 0,0:00:12.55,0:00:16.01,Default,Koshiro,0,0,0,,Asahi-cho, Asahi-cho...
+Dialogue: 0,0:00:16.52,0:00:18.95,Default,Takuma,0,0,0,,Next is Mamoru-kun's turn.
+Dialogue: 0,0:00:18.95,0:00:21.15,Default,Takuma,0,0,0,,I'll roll the dice for him.
+Dialogue: 0,0:00:20.26,0:00:23.89,Sign,text,0,0,0,,{\fs16\bord2\c&H61A1D7&\3c&HCBE2E7&\frx40\fry358\pos(80,336)}Goal!
+Dialogue: 0,0:00:21.15,0:00:23.30,Default,Mamoru,0,0,0,,I'll do it!
+Dialogue: 0,0:00:23.89,0:00:25.29,Sign,text,0,0,0,,{\c&HC04E1E&\bord1\blur4\frx14\fry36\3c&HFFFFFF&\4c&HFFFFFF&\frz346.9\pos(237,53)}Asahi {\c&H3A3AB6&}Supermarket
+Dialogue: 0,0:00:25.76,0:00:29.27,Default,Koshiro,0,0,0,,Asahi-cho, district 4...
+Dialogue: 0,0:00:29.54,0:00:30.71,Sign,text,0,0,0,,{\c&HC04E1E&\bord1\blur4\frx14\fry36\3c&HFFFFFF&\4c&HFFFFFF&\frz346.9\pos(237,53)}Asahi {\c&H3A3AB6&}Supermarket
+Dialogue: 0,0:00:41.58,0:00:43.36,Default,Takuma,0,0,0,,Watch out, Mina-chan!
+Dialogue: 0,0:00:44.58,0:00:45.66,Default,Mina,0,0,0,,A six.
+Dialogue: 0,0:00:46.08,0:00:48.30,Default,Takuma,0,0,0,,No, wait, wait!
+Dialogue: 0,0:00:48.96,0:00:50.37,Default,Takuma,0,0,0,,It's too dark to tell.
+Dialogue: 0,0:00:54.22,0:00:57.53,Default,Mina,0,0,0,,I want to charge a bit, so \NI will be in sleep mode.
+Dialogue: 0,0:00:57.53,0:00:59.72,Default,Mina,0,0,0,,Please touch my hand when you come home.
+Dialogue: 0,0:01:00.13,0:01:01.89,Default,Takuma,0,0,0,,Sure thing.
+Dialogue: 0,0:01:02.62,0:01:04.73,Default,Takuma,0,0,0,,Okay, I'll go buy a fluorescent bulb.
+Dialogue: 0,0:01:04.73,0:01:06.42,Default,Mina,0,0,0,,See you later.
+Dialogue: 0,0:01:13.23,0:01:16.36,Sign,text,0,0,0,,{\fscx60\fscy68\frx8\fry22\c&H373738&\move(515,96,435,96,29,3116)\frz350.6}Luminous Asahi
+Dialogue: 0,0:01:17.41,0:01:19.48,Default,Koshiro,0,0,0,,Luminous Asahi.
+Dialogue: 0,0:02:51.10,0:02:54.52,Eptitle,text,0,0,0,,{\fade(700,500)\bord2\fs20\blur1\c&HD0A033&\pos(129.804,302.12)}#11{\c&H965FE1&} This{\c&HD0A033&} Is My {\c&H965FE1&}Wife
+Dialogue: 0,0:02:58.29,0:02:59.80,Default,Koshiro,0,0,0,,Is he not home?
+Dialogue: 0,0:03:04.52,0:03:06.43,Default,Koshiro,0,0,0,,Takuma-kun, you here?
+Dialogue: 0,0:03:08.63,0:03:10.81,Default,Koshiro,0,0,0,,Takuma-kun?
+Dialogue: 0,0:03:11.73,0:03:14.99,Default,Koshiro,0,0,0,,Is nobody home? That's not safe.
+Dialogue: 0,0:03:15.56,0:03:19.89,Default,Koshiro,0,0,0,,The door being unlocked must \Nmean he's coming back soon.
+Dialogue: 0,0:03:21.44,0:03:25.15,Default,Koshiro,0,0,0,,I think I'll let myself in and surprise him.
+Dialogue: 0,0:03:27.83,0:03:29.83,Default,Koshiro,0,0,0,,The light won't turn on?
+Dialogue: 0,0:03:30.33,0:03:32.83,Default,Koshiro,0,0,0,,Huh? There's no bulb.
+Dialogue: 0,0:03:41.12,0:03:43.33,Default,Koshiro,0,0,0,,There's something there?
+Dialogue: 0,0:03:53.25,0:03:57.23,Default,Koshiro,0,0,0,,O-Oh, it's a robot.
+Dialogue: 0,0:03:59.11,0:04:00.23,Default,Koshiro,0,0,0,,It's solid.
+Dialogue: 0,0:04:01.72,0:04:06.77,Default,Koshiro,0,0,0,,But wouldn't his girlfriend not like \Nhaving a girl-shaped robot around?
+Dialogue: 0,0:04:06.77,0:04:10.74,Default,Koshiro,0,0,0,,And does he really have a \Ngirlfriend in the first place?
+Dialogue: 0,0:04:13.55,0:04:17.93,Flashback,Akari,0,0,0,,Oh, this looks like a good date \Nspot for Onii-chan and Mina-san!
+Dialogue: 0,0:04:17.93,0:04:21.13,Default,Koshiro,0,0,0,,Akari was making it sound like he does.
+Dialogue: 0,0:04:21.52,0:04:25.25,Default,Koshiro,0,0,0,,Well, maybe I misheard her after all.
+Dialogue: 0,0:04:25.25,0:04:28.39,Default,Koshiro,0,0,0,,He seems to take after me—\Nnot popular with the ladies.
+Dialogue: 0,0:04:28.39,0:04:31.48,Default,Koshiro,0,0,0,,But Takuma, living on his own, huh?
+Dialogue: 0,0:04:31.48,0:04:33.64,Default,Koshiro,0,0,0,,Time sure does fly.
+Dialogue: 0,0:04:33.89,0:04:36.64,Default,Koshiro,0,0,0,,Oh, I wonder if he's eating properly.
+Dialogue: 0,0:04:38.04,0:04:41.34,Default,Koshiro,0,0,0,,I used to fix meals for him back in the day.
+Dialogue: 0,0:04:42.40,0:04:45.32,Default,Koshiro,0,0,0,,There's raw eggs, meat, and vegetables.
+Dialogue: 0,0:04:45.32,0:04:48.91,Default,Koshiro,0,0,0,,The fridge contents tell me \Nhe cooks on a regular basis.
+Dialogue: 0,0:04:50.15,0:04:54.41,Default,Koshiro,0,0,0,,Wait, maybe it's that robot \Nthat's doing the cooking?
+Dialogue: 0,0:04:58.24,0:05:01.09,Default,Koshiro,0,0,0,,The freezer's well stocked, too.
+Dialogue: 0,0:05:02.17,0:05:04.63,Default,Koshiro,0,0,0,,Is this the robot's writing?
+Dialogue: 0,0:05:02.17,0:05:05.17,Sign,text,0,0,0,,{\fnComic Sans MS\b0\c&H453033&\frz351.4\move(252,203,258,196,26,2988)}Chicken
+Dialogue: 0,0:05:05.58,0:05:08.53,Default,Koshiro,0,0,0,,I guess he eats the robot's \Ncooking all the time.
+Dialogue: 0,0:05:09.17,0:05:10.07,Default,Koshiro,0,0,0,,Right!
+Dialogue: 0,0:05:13.23,0:05:16.87,Default,Koshiro,0,0,0,,I'm gonna make something tastier \Nthan that robot ever would.
+Dialogue: 0,0:05:18.82,0:05:20.52,Default,Mina,0,0,0,,What kind of something?
+Dialogue: 0,0:05:31.48,0:05:32.95,Default,Mina,0,0,0,,Are you all right?
+Dialogue: 0,0:05:33.74,0:05:35.45,Default,Koshiro,0,0,0,,The robot?!
+Dialogue: 0,0:05:35.92,0:05:37.96,Default,Mina,0,0,0,,Did I inadvertently frighten you?
+Dialogue: 0,0:05:38.46,0:05:41.21,Default,Koshiro,0,0,0,,It must have started up at some point.
+Dialogue: 0,0:05:42.03,0:05:46.84,Default,Mina,0,0,0,,I spoke up because I concluded \Nyou had woken me, Koshiro-sama.
+Dialogue: 0,0:05:47.34,0:05:50.84,Default,Koshiro,0,0,0,,H-How do you know my name?!
+Dialogue: 0,0:05:51.12,0:05:53.60,Default,Mina,0,0,0,,Takuma-sama informed me.
+Dialogue: 0,0:05:53.60,0:05:56.95,Default,Mina,0,0,0,,Minegishi Koshiro, age 42. Single.
+Dialogue: 0,0:05:56.95,0:06:00.59,Default,Mina,0,0,0,,You run a bar called Magokoro \Nin a neighboring town.
+Dialogue: 0,0:06:00.59,0:06:02.05,Default,Koshiro,0,0,0,,Uh, wha?
+Dialogue: 0,0:06:02.05,0:06:03.61,Default,Koshiro,0,0,0,,Wait, wait.
+Dialogue: 0,0:06:03.61,0:06:06.86,Default,Koshiro,0,0,0,,Why would Takuma tell a robot all that?
+Dialogue: 0,0:06:07.23,0:06:11.12,Default,Mina,0,0,0,,Because I am Takuma-sama's wife.
+Dialogue: 0,0:06:14.72,0:06:16.12,Default,Takuma,0,0,0,,We're home.
+Dialogue: 0,0:06:16.63,0:06:19.87,Default,Takuma,0,0,0,,Mamoru-kun's charge ran out along the way.
+Dialogue: 0,0:06:23.17,0:06:25.26,Default,Takuma,0,0,0,,This smell...
+Dialogue: 0,0:06:25.93,0:06:27.13,Default,Takuma,0,0,0,,Mina-chan?
+Dialogue: 0,0:06:27.67,0:06:29.40,Default,Mina,0,0,0,,Welcome home.
+Dialogue: 0,0:06:29.40,0:06:30.88,Default,Koshiro,0,0,0,,Welcome home.
+Dialogue: 0,0:06:31.18,0:06:32.26,Default,Takuma,0,0,0,,Huh?!
+Dialogue: 0,0:06:32.78,0:06:34.01,Default,Takuma,0,0,0,,Uncle?!
+Dialogue: 0,0:06:34.01,0:06:35.14,Default,Koshiro,0,0,0,,Hey.
+Dialogue: 0,0:06:35.14,0:06:37.02,Default,Takuma,0,0,0,,Wh-What're you doing here?!
+Dialogue: 0,0:06:37.24,0:06:39.52,Default,Koshiro,0,0,0,,Thought I'd surprise you.
+Dialogue: 0,0:06:40.19,0:06:42.05,Default,Takuma,0,0,0,,Did you stop by for any other reason?
+Dialogue: 0,0:06:42.05,0:06:45.19,Default,Koshiro,0,0,0,,Well, hey, never mind that.
+Dialogue: 0,0:06:45.19,0:06:48.11,Default,Koshiro,0,0,0,,I made you some omelet rice.
+Dialogue: 0,0:06:48.11,0:06:50.28,Default,Takuma,0,0,0,,Wow! This takes me back!
+Dialogue: 0,0:06:50.28,0:06:52.12,Default,Takuma,0,0,0,,Thanks, Uncle!
+Dialogue: 0,0:06:52.52,0:06:54.53,Default,Takuma,0,0,0,,I'd love some.
+Dialogue: 0,0:06:57.57,0:07:01.92,Default,Takuma,0,0,0,,So good! I haven't had your \Nomelet rice in forever!
+Dialogue: 0,0:07:01.92,0:07:06.42,Default,Koshiro,0,0,0,,Yeah, you know? You really \Ndo like the way I make it.
+Dialogue: 0,0:07:07.02,0:07:10.10,Default,Mina,0,0,0,,Anticipated rating based \Non Takuma-sama's response:
+Dialogue: 0,0:07:11.56,0:07:12.99,Default,Mina,0,0,0,,98.
+Dialogue: 0,0:07:14.77,0:07:17.18,Default,Koshiro,0,0,0,,Say what, now?
+Dialogue: 0,0:07:17.18,0:07:19.40,Default,Takuma,0,0,0,,I-It's nothing.
+Dialogue: 0,0:07:19.40,0:07:20.68,Default,Koshiro,0,0,0,,Oh no?
+Dialogue: 0,0:07:22.39,0:07:23.69,Default,Koshiro,0,0,0,,By the way, Takuma.
+Dialogue: 0,0:07:24.27,0:07:27.69,Default,Koshiro,0,0,0,,Isn't this a bit in poor taste?
+Dialogue: 0,0:07:28.65,0:07:29.69,Default,Takuma,0,0,0,,"This"?
+Dialogue: 0,0:07:29.69,0:07:34.94,Default,Koshiro,0,0,0,,If you keep playing house with a robot this \Nway, you'll never ever find a girlfriend.
+Dialogue: 0,0:07:35.40,0:07:38.20,Default,Takuma,0,0,0,,P-Playing house?
+Dialogue: 0,0:07:38.20,0:07:40.10,Default,Koshiro,0,0,0,,Uh, well...
+Dialogue: 0,0:07:41.43,0:07:46.36,Default,Koshiro,0,0,0,,Based on what the robot was saying, \Nit's convinced it's your wife.
+Dialogue: 0,0:07:46.36,0:07:49.81,Default,Koshiro,0,0,0,,That seemed kind of, you know, awful.
+Dialogue: 0,0:07:49.81,0:07:51.22,Default,Takuma,0,0,0,,Awful?
+Dialogue: 0,0:07:51.22,0:07:56.12,Default,Koshiro,0,0,0,,If this is a game to you, or you're doing \Nthis sort of thing to console yourself,
+Dialogue: 0,0:07:56.12,0:07:57.49,Default,Koshiro,0,0,0,,you should cut it out.
+Dialogue: 0,0:07:57.49,0:07:59.72,Default,Takuma,0,0,0,,Well, except...
+Dialogue: 0,0:07:59.72,0:08:03.10,Default,Mina,0,0,0,,It is Takuma-sama who is \Nconvinced we are married.
+Dialogue: 0,0:08:03.59,0:08:06.86,Default,Mina,0,0,0,,It is necessary for me to \Nrespond to that desire.
+Dialogue: 0,0:08:07.15,0:08:10.61,Default,Takuma,0,0,0,,My feelings about this are serious. I mean...
+Dialogue: 0,0:08:11.89,0:08:17.31,Default,Takuma,0,0,0,,I'd like us to be married \Nfor life, as equals.
+Dialogue: 0,0:08:17.31,0:08:20.59,Default,Koshiro,0,0,0,,No, that's not what I'm \Ntalking about right now.
+Dialogue: 0,0:08:21.64,0:08:23.93,Default,Koshiro,0,0,0,,You can just get divorced.
+Dialogue: 0,0:08:23.93,0:08:24.58,Default,Takuma,0,0,0,,Huh?
+Dialogue: 0,0:08:25.41,0:08:28.55,Default,Koshiro,0,0,0,,If you try getting married \Nand it doesn't work out,
+Dialogue: 0,0:08:28.55,0:08:30.63,Default,Koshiro,0,0,0,,divorce is the most sound option.
+Dialogue: 0,0:08:30.91,0:08:33.70,Default,Koshiro,0,0,0,,It's just that once you're separated,
+Dialogue: 0,0:08:33.70,0:08:38.64,Default,Koshiro,0,0,0,,won't it go from being in a human-equivalent \Nrelationship to being just a robot?
+Dialogue: 0,0:08:38.64,0:08:44.64,Default,Koshiro,0,0,0,,That means it'll only be treated as equal \Nto a human while it's married to you.
+Dialogue: 0,0:08:44.97,0:08:48.40,Default,Koshiro,0,0,0,,I think that's tremendously unfair.
+Dialogue: 0,0:08:49.18,0:08:53.53,Default,Koshiro,0,0,0,,Takuma, I'm saying this because you're \Nmy nephew and I care about you.
+Dialogue: 0,0:08:53.89,0:08:55.51,Default,Koshiro,0,0,0,,From my point of view,
+Dialogue: 0,0:08:55.51,0:09:00.76,Default,Koshiro,0,0,0,,you seem quite content to reap \Nthe benefits of that unfairness.
+Dialogue: 0,0:09:01.09,0:09:03.54,Default,Koshiro,0,0,0,,I find that awfully disturbing.
+Dialogue: 0,0:09:09.97,0:09:14.55,Default,Koshiro,0,0,0,,If you say this robot is your wife, \Ntake that sort of thing into account too.
+Dialogue: 0,0:09:15.19,0:09:18.05,Default,Koshiro,0,0,0,,I think it's {\i1}because{\i0} it \Ndoesn't matter to other people
+Dialogue: 0,0:09:18.42,0:09:20.55,Default,Koshiro,0,0,0,,that you at least have to consider it.
+Dialogue: 0,0:09:22.60,0:09:23.81,Default,Mina,0,0,0,,Koshiro-sama.
+Dialogue: 0,0:09:30.01,0:09:33.94,Default,Mina,0,0,0,,I am myself, whether I am \Nwith Takuma-sama or not.
+Dialogue: 0,0:09:35.44,0:09:37.34,Default,Takuma,0,0,0,,M-Mina-chan!
+Dialogue: 0,0:09:38.83,0:09:40.30,Default,Takuma,0,0,0,,Uncle!
+Dialogue: 1,0:09:40.30,0:09:45.70,Default,Mina,0,0,0,,How Takuma-sama associates \Nwith me is between us.
+Dialogue: 0,0:09:46.10,0:09:48.96,Default,Koshiro,0,0,0,,Huh? Do robots get angry?!
+Dialogue: 0,0:09:56.51,0:09:57.97,Default,Mina,0,0,0,,I am not angry.
+Dialogue: 0,0:09:58.23,0:10:02.52,Default,Mina,0,0,0,,A married man has no need \Nto take a new lover.
+Dialogue: 0,0:10:02.52,0:10:04.63,Default,Mina,0,0,0,,Please remember all this.
+Dialogue: 0,0:10:07.39,0:10:08.98,Default,Koshiro,0,0,0,,Sorry, sorry.
+Dialogue: 0,0:10:09.41,0:10:10.98,Default,Koshiro,0,0,0,,My bad.
+Dialogue: 0,0:10:22.99,0:10:24.60,Default,Mamoru,0,0,0,,Mina.
+Dialogue: 0,0:10:24.60,0:10:25.76,Default,Mina,0,0,0,,What is it?
+Dialogue: 0,0:10:26.22,0:10:28.63,Default,Mamoru,0,0,0,,What's Takuma doing?
+Dialogue: 0,0:10:28.63,0:10:30.37,Default,Mina,0,0,0,,Probably thinking.
+Dialogue: 0,0:10:30.73,0:10:36.00,Default,Mina,0,0,0,,He has ceased his external activities \Nin order to focus his thoughts inward.
+Dialogue: 0,0:10:36.00,0:10:37.13,Default,Mamoru,0,0,0,,What?
+Dialogue: 0,0:10:37.13,0:10:38.55,Default,Mina,0,0,0,,At times like this,
+Dialogue: 0,0:10:38.55,0:10:43.14,Default,Mina,0,0,0,,the right thing to do is wait quietly \Nuntil Takuma-sama makes up his mind.
+Dialogue: 0,0:10:43.67,0:10:45.14,Default,Mamoru,0,0,0,,Quietly?
+Dialogue: 0,0:10:45.55,0:10:47.88,Default,Mina,0,0,0,,Shh. It means, do not talk.
+Dialogue: 0,0:10:47.88,0:10:51.14,Default,Mamoru,0,0,0,,Got it! Won't talk!
+Dialogue: 0,0:10:52.31,0:10:53.40,Default,Takuma,0,0,0,,Okay.
+Dialogue: 0,0:10:58.05,0:10:59.47,Default,Takuma,0,0,0,,Mina-chan!
+Dialogue: 0,0:10:59.47,0:11:00.62,Default,Mina,0,0,0,,Yes, what is it?
+Dialogue: 0,0:11:01.01,0:11:05.40,Default,Takuma,0,0,0,,I'd like us to go to my parents' \Nplace so I can introduce you.
+Dialogue: 0,0:11:05.77,0:11:06.91,Default,Takuma,0,0,0,,Is that okay?
+Dialogue: 0,0:11:07.36,0:11:08.91,Default,Mina,0,0,0,,Very well.
+Dialogue: 0,0:11:11.70,0:11:12.92,Default,Takuma,0,0,0,,Thank you.
+Dialogue: 0,0:11:14.62,0:11:16.51,Default,Mina,0,0,0,,Should I change clothes?
+Dialogue: 0,0:11:17.05,0:11:18.05,Default,Takuma,0,0,0,,Change clothes?
+Dialogue: 0,0:11:19.26,0:11:23.67,Default,Mina,0,0,0,,A better outward appearance should \Nmore ably highlight my capabilities.
+Dialogue: 0,0:11:24.85,0:11:26.56,Default,Takuma,0,0,0,,S-Sure.
+Dialogue: 0,0:11:27.17,0:11:28.73,Default,Mina,0,0,0,,Does something look amiss?
+Dialogue: 0,0:11:28.73,0:11:31.32,Default,Takuma,0,0,0,,Uh, no. It's wonderful.
+Dialogue: 0,0:11:34.69,0:11:35.66,Default,Takuma,0,0,0,,Okay.
+Dialogue: 0,0:11:35.66,0:11:36.62,Default,Takuma,0,0,0,,Ready to go?
+Dialogue: 0,0:11:36.96,0:11:37.94,Default,Mina,0,0,0,,Yes.
+Dialogue: 0,0:11:38.61,0:11:40.29,Default,Mamoru,0,0,0,,Where we going?
+Dialogue: 0,0:11:40.29,0:11:43.91,Default,Mina,0,0,0,,We are taking a train to go \Nsee Takuma-sama's parents.
+Dialogue: 0,0:11:43.91,0:11:46.67,Default,Mina,0,0,0,,There we will show them our capabilities.
+Dialogue: 0,0:11:46.67,0:11:48.62,Default,Mamoru,0,0,0,,What's a train?
+Dialogue: 0,0:11:48.62,0:11:52.21,Default,Mina,0,0,0,,A train is an electric vehicle \Nthat runs along a track.
+Dialogue: 0,0:11:52.51,0:11:54.48,Default,Mamoru,0,0,0,,What are parents?
+Dialogue: 0,0:11:57.02,0:12:08.72,Sign,text (left),0,0,0,,{\fade(700,000)\bord1\pos(208,187)}Mother
+Dialogue: 0,0:11:57.02,0:12:08.72,Sign,text (right),0,0,0,,{\fade(700,000)\bord1\pos(425,181)}Father
+Dialogue: 0,0:11:57.60,0:12:00.40,Default,Mina,0,0,0,,They are Takuma-sama's manufacturers.
+Dialogue: 0,0:11:59.77,0:12:08.72,Sign,text (top left),0,0,0,,{\fade(700,000)\bord2\pos(208,14)\b0}Kosugi Emi
+Dialogue: 0,0:11:59.77,0:12:08.72,Sign,text (top right),0,0,0,,{\fade(700,000)\bord2\b0\pos(421,12)}Kosugi Daisuke
+Dialogue: 0,0:12:00.40,0:12:05.82,Default,Mina,0,0,0,,His parents are his mother, Kosugi Emi-sama, \Nand his father, Kosugi Daisuke-sama.
+Dialogue: 0,0:12:06.16,0:12:08.72,Default,Mina,0,0,0,,Takuma-sama is the child of both.
+Dialogue: 0,0:12:08.96,0:12:14.48,Default,Mamoru,0,0,0,,Takuma said I was like a child.\NDid he manufacture me?
+Dialogue: 0,0:12:14.80,0:12:17.45,Default,Mina,0,0,0,,No, he did not produce or build you.
+Dialogue: 0,0:12:17.45,0:12:20.43,Default,Mina,0,0,0,,I earned you, as my privilege.
+Dialogue: 0,0:12:21.17,0:12:26.24,Default,Mina,0,0,0,,Human beings often find it \Ndifficult to think rationally.
+Dialogue: 0,0:12:26.24,0:12:28.98,Default,Mina,0,0,0,,That is why they require \Nrobotic assistance.
+Dialogue: 0,0:12:28.98,0:12:30.74,Default,Mamoru,0,0,0,,Let's do our best to help.
+Dialogue: 0,0:12:30.99,0:12:32.11,Default,Mina,0,0,0,,Yes, indeed.
+Dialogue: 0,0:12:32.48,0:12:33.53,Default,Takuma,0,0,0,,Ready to go?
+Dialogue: 0,0:12:33.53,0:12:34.19,Default,Mina,0,0,0,,Yes.
+Dialogue: 0,0:12:38.00,0:12:41.00,Default,Mamoru,0,0,0,,Train! Train! So fast!
+Dialogue: 0,0:12:41.00,0:12:43.43,Default,Mamoru,0,0,0,,Wow! Wow! Wow! Wow!
+Dialogue: 0,0:12:43.43,0:12:47.94,Default,Mina,0,0,0,,Mamoru, it is advisable to \Nbe quiet in public places.
+Dialogue: 0,0:12:47.94,0:12:49.16,Default,Mina,0,0,0,,Shh.
+Dialogue: 0,0:12:49.16,0:12:51.14,Default,Mamoru,0,0,0,,Oh, quietly again.
+Dialogue: 0,0:12:51.69,0:12:54.48,Default,Mina,0,0,0,,Yes. Please enter sleep mode for a while.
+Dialogue: 0,0:13:09.41,0:13:12.41,Sign,text,0,0,0,,{\fnTimes New Roman\bord2\frx10\fry36\pos(42.286,84)\frz341.1\c&H000000&\3c&HD9D7C4&}Kosugi
+Dialogue: 0,0:13:13.41,0:13:16.92,Sign,text,0,0,0,,{\fnTimes New Roman\fs12\bord2\c&H000000&\pos(434.822,110.111)\3c&HD9D7C4&}Kosugi
+Dialogue: 0,0:13:15.62,0:13:16.92,Default,Emi,0,0,0,,Coming.
+Dialogue: 0,0:13:18.22,0:13:20.92,Default,Emi,0,0,0,,Ah, there you are! Welcome home!
+Dialogue: 0,0:13:20.92,0:13:22.30,Default,Takuma,0,0,0,,Thanks.
+Dialogue: 0,0:13:22.30,0:13:25.42,Default,Emi,0,0,0,,You surprised us, saying you were \Ncoming home all of a sudden.
+Dialogue: 0,0:13:25.67,0:13:28.73,Default,Emi,0,0,0,,And so, this girl is your wife?
+Dialogue: 0,0:13:28.73,0:13:31.43,Default,Mina,0,0,0,,How do you do? My name is Mina.
+Dialogue: 0,0:13:31.94,0:13:35.36,Default,Emi,0,0,0,,Well, isn't she cute. And well put-together.
+Dialogue: 0,0:13:35.36,0:13:40.56,Default,Mina,0,0,0,,Yes, my model has the highest \Nprice-performance ratio of the series.
+Dialogue: 0,0:13:40.56,0:13:41.69,Default,Emi,0,0,0,,Huh.
+Dialogue: 0,0:13:42.14,0:13:45.10,Default,Emi,0,0,0,,Nice to meet you. \NCan you do handshakes?
+Dialogue: 0,0:13:45.10,0:13:48.03,Default,Mina,0,0,0,,I can. Nice to meet you too.
+Dialogue: 0,0:13:48.52,0:13:49.70,Default,Emi,0,0,0,,Solid!
+Dialogue: 0,0:13:49.96,0:13:54.10,Default,Emi,0,0,0,,Dear, it's Takuma! Takuma's come home!
+Dialogue: 0,0:13:57.19,0:13:59.44,Default,Daisuke,0,0,0,,Hey, welcome home!
+Dialogue: 0,0:14:00.08,0:14:01.97,Default,Takuma,0,0,0,,Th-Thanks.
+Dialogue: 0,0:14:01.97,0:14:03.58,Default,Daisuke,0,0,0,,You hanging in there?
+Dialogue: 0,0:14:03.58,0:14:05.32,Default,Takuma,0,0,0,,Y-Yeah.
+Dialogue: 0,0:14:05.32,0:14:08.17,Default,Takuma,0,0,0,,Uh, so, this is...
+Dialogue: 0,0:14:08.61,0:14:11.34,Default,Daisuke,0,0,0,,Hey! Come on inside.
+Dialogue: 0,0:14:11.34,0:14:13.03,Default,Emi,0,0,0,,Yes, do come in!
+Dialogue: 0,0:14:22.16,0:14:24.82,Default,Mina,0,0,0,,Nice to meet you. I am Mina.
+Dialogue: 0,0:14:24.82,0:14:27.11,Default,Daisuke,0,0,0,,Nice to meet you too.
+Dialogue: 0,0:14:27.91,0:14:30.61,Default,Daisuke,0,0,0,,By the way, is work going well?
+Dialogue: 0,0:14:30.61,0:14:32.62,Default,Takuma,0,0,0,,Y-Yeah.
+Dialogue: 0,0:14:32.98,0:14:36.52,Default,Daisuke,0,0,0,,Good, good! You can't beat that!
+Dialogue: 0,0:14:41.13,0:14:43.13,Default,Takuma,0,0,0,,D-Dad.
+Dialogue: 0,0:14:43.68,0:14:44.45,Default,Daisuke,0,0,0,,Huh?
+Dialogue: 0,0:14:45.00,0:14:46.66,Default,Takuma,0,0,0,,U-Um...
+Dialogue: 0,0:14:52.37,0:14:54.14,Default,Emi,0,0,0,,I'll make some tea.
+Dialogue: 0,0:14:57.81,0:14:59.61,Default,Daisuke,0,0,0,,So, I hear you're married?
+Dialogue: 0,0:15:00.63,0:15:01.42,Default,Mina,0,0,0,,Yes.
+Dialogue: 0,0:15:02.99,0:15:04.96,Default,Daisuke,0,0,0,,Well, you know how it is.
+Dialogue: 0,0:15:04.96,0:15:08.65,Default,Daisuke,0,0,0,,That's between you two, \Nso do as you see fit.
+Dialogue: 0,0:15:08.65,0:15:10.97,Default,Takuma,0,0,0,,Uh, r-right.
+Dialogue: 0,0:15:12.67,0:15:16.59,Default,Emi,0,0,0,,As long as you're content, \Nthat's good enough for us.
+Dialogue: 0,0:15:16.59,0:15:17.66,Default,Daisuke,0,0,0,,Yeah.
+Dialogue: 0,0:15:19.16,0:15:24.26,Default,Emi,0,0,0,,We never held out much hope you'd \Nhave a normal marriage anyway.
+Dialogue: 0,0:15:27.05,0:15:28.17,Default,Takuma,0,0,0,,I see now.
+Dialogue: 0,0:15:28.17,0:15:31.31,Default,Daisuke,0,0,0,,Would love it if you had \Nsome children, though.
+Dialogue: 0,0:15:31.31,0:15:32.75,Default,Emi,0,0,0,,Oh, you.
+Dialogue: 0,0:15:34.74,0:15:39.02,Internal,Takuma,0,0,0,,To them, Mina-chan just \Nlooks like an appliance.
+Dialogue: 0,0:15:39.02,0:15:40.68,Internal,Takuma,0,0,0,,Because she literally is one.
+Dialogue: 0,0:15:41.39,0:15:45.18,Internal,Takuma,0,0,0,,And because I can't have a \Nrelationship with a human woman,
+Dialogue: 0,0:15:45.18,0:15:49.94,Internal,Takuma,0,0,0,,I'm a pathetic son who's sidestepping \Nmy loneliness with a robot girl.
+Dialogue: 0,0:15:50.42,0:15:52.80,Internal,Takuma,0,0,0,,It's hard to say they're wrong.
+Dialogue: 0,0:15:54.01,0:15:58.95,Internal,Takuma,0,0,0,,Whatever about me, but I wish they \Nwould treat Mina-chan better.
+Dialogue: 0,0:15:59.69,0:16:00.82,Internal,Takuma,0,0,0,,How do I make that happen?
+Dialogue: 0,0:16:02.19,0:16:05.58,Default,Emi,0,0,0,,You'll stay the night, won't you? \NI'll prepare a bath.
+Dialogue: 0,0:16:06.94,0:16:07.98,Default,Mina,0,0,0,,Emi-sama.
+Dialogue: 0,0:16:09.00,0:16:13.47,Default,Mina,0,0,0,,Would it be all right if I used the kitchen \Nlater to make dinner for Takuma-sama?
+Dialogue: 0,0:16:13.78,0:16:16.52,Default,Emi,0,0,0,,Huh? Yes, of course!
+Dialogue: 0,0:16:16.52,0:16:20.24,Default,Emi,0,0,0,,Oh, in that case, could we ask \Nyou to make enough for us, too?
+Dialogue: 0,0:16:20.80,0:16:22.23,Default,Mina,0,0,0,,Very well.
+Dialogue: 0,0:16:22.52,0:16:25.02,Default,Emi,0,0,0,,Use anything in the fridge.
+Dialogue: 0,0:16:25.02,0:16:25.77,Default,Mina,0,0,0,,All right.
+Dialogue: 0,0:16:33.14,0:16:34.89,Default,Emi,0,0,0,,Thank you, Takuma.
+Dialogue: 0,0:16:34.89,0:16:35.74,Default,Takuma,0,0,0,,Sure.
+Dialogue: 0,0:16:37.64,0:16:38.99,Default,Takuma,0,0,0,,Hey, Mom.
+Dialogue: 0,0:16:40.59,0:16:46.94,Default,Takuma,0,0,0,,With Mina-chan, she can keep running almost \Nindefinitely as long as there's sunlight.
+Dialogue: 0,0:16:46.94,0:16:47.88,Default,Takuma,0,0,0,,Isn't that amazing?
+Dialogue: 0,0:16:48.31,0:16:50.88,Default,Emi,0,0,0,,Even though she's a robot \Nwho cooks at home?
+Dialogue: 0,0:16:51.32,0:16:53.38,Default,Takuma,0,0,0,,Y-Yeah.
+Dialogue: 0,0:16:53.69,0:16:56.89,Default,Takuma,0,0,0,,And sometimes, she makes dishes \Nthat aren't in her registry.
+Dialogue: 0,0:16:57.19,0:16:58.72,Default,Emi,0,0,0,,Oh, she does?
+Dialogue: 0,0:16:59.06,0:17:01.78,Default,Emi,0,0,0,,Want me to file a complaint \Nwith the manufacturer?
+Dialogue: 0,0:17:01.78,0:17:04.23,Default,Takuma,0,0,0,,No, that's not what I meant.
+Dialogue: 0,0:17:04.87,0:17:07.23,Default,Takuma,0,0,0,,Also, well...
+Dialogue: 0,0:17:07.83,0:17:11.11,Default,Takuma,0,0,0,,Sometimes she squeezes me \Nso hard, I think...
+Dialogue: 0,0:17:14.02,0:17:15.61,Default,Takuma,0,0,0,,I might break.
+Dialogue: 0,0:17:16.07,0:17:17.41,Default,Emi,0,0,0,,Is {\i1}she{\i0} broken?
+Dialogue: 0,0:17:17.41,0:17:19.62,Default,Takuma,0,0,0,,Sh-She's not broken!
+Dialogue: 0,0:17:20.24,0:17:22.97,Default,Takuma,0,0,0,,And, she also has...
+Dialogue: 0,0:17:22.97,0:17:23.69,Default,Takuma,0,0,0,,Oh!
+Dialogue: 0,0:17:23.69,0:17:28.75,Default,Takuma,0,0,0,,She has an insulation function, so if I \Nwant a warm towel, it doesn't take long!
+Dialogue: 0,0:17:29.09,0:17:31.00,Default,Emi,0,0,0,,Oh, that's handy.
+Dialogue: 0,0:17:31.35,0:17:32.80,Default,Takuma,0,0,0,,Yeah, yeah!
+Dialogue: 0,0:17:32.80,0:17:34.26,Default,Takuma,0,0,0,,It's han—
+Dialogue: 0,0:17:35.51,0:17:36.15,Internal,Takuma,0,0,0,,Huh?
+Dialogue: 0,0:17:36.15,0:17:39.09,Internal,Takuma,0,0,0,,What've I been saying?
+Dialogue: 0,0:17:40.26,0:17:46.02,Internal,Takuma,0,0,0,,All I'm doing is bragging about how \Ngreat an appliance Mina-chan is.
+Dialogue: 0,0:17:48.56,0:17:53.15,Internal,Takuma,0,0,0,,I'll never manage to improve their \Nperspective on her this way.
+Dialogue: 0,0:17:55.64,0:17:56.39,Internal,Takuma,0,0,0,,No.
+Dialogue: 0,0:17:56.99,0:17:58.63,Internal,Takuma,0,0,0,,There's no need to fret over it.
+Dialogue: 0,0:17:59.11,0:18:03.36,Internal,Takuma,0,0,0,,I just have to get them to understand \NMina-chan's the best wife in the world!
+Dialogue: 0,0:18:04.78,0:18:07.66,Internal,Takuma,0,0,0,,But how?
+Dialogue: 0,0:18:07.66,0:18:10.74,Flashback,Daisuke,0,0,0,,Would love it if you had \Nsome children, though.
+Dialogue: 0,0:18:10.74,0:18:12.42,Flashback,Emi,0,0,0,,Oh, you.
+Dialogue: 0,0:18:15.02,0:18:16.80,Flashback,Mamoru,0,0,0,,Takuma!
+Dialogue: 0,0:18:17.37,0:18:20.12,Default,Takuma,0,0,0,,That's right, Mamoru-kun!
+Dialogue: 0,0:18:20.12,0:18:21.64,Default,Takuma,0,0,0,,I'll show him to them!
+Dialogue: 0,0:18:21.64,0:18:23.81,Default,Takuma,0,0,0,,I bet I can get them with cuteness!
+Dialogue: 0,0:18:24.66,0:18:26.06,Default,Takuma,0,0,0,,Mamoru-kun!
+Dialogue: 0,0:18:26.54,0:18:28.96,Default,Mina,0,0,0,,His battery ran out, and he is charging.
+Dialogue: 0,0:18:30.70,0:18:34.07,Internal,Takuma,0,0,0,,Discussing this stuff with my \Nparents tires me out like crazy.
+Dialogue: 0,0:18:34.57,0:18:36.47,Default,Mina,0,0,0,,I will go make dinner.
+Dialogue: 0,0:18:36.47,0:18:38.49,Default,Takuma,0,0,0,,Tell me if anything comes up.
+Dialogue: 0,0:18:38.49,0:18:39.57,Default,Mina,0,0,0,,All right.
+Dialogue: 0,0:18:43.07,0:18:46.83,Internal,Takuma,0,0,0,,I know what they said, but I \Nwonder if they're disappointed.
+Dialogue: 0,0:18:48.08,0:18:52.79,Internal,Takuma,0,0,0,,But I've decided to \Nlive with Mina-chan!
+Dialogue: 0,0:18:55.07,0:18:56.96,Internal,Takuma,0,0,0,,Even if I can't get them to understand,
+Dialogue: 0,0:18:57.43,0:18:59.22,Internal,Takuma,0,0,0,,I've got to put my foot down!
+Dialogue: 0,0:19:02.36,0:19:04.20,Default,Emi,0,0,0,,Beer, beer...
+Dialogue: 0,0:19:15.19,0:19:16.11,Default,Mina,0,0,0,,Hello.
+Dialogue: 0,0:19:17.25,0:19:19.17,Default,Mina,0,0,0,,I am making dinner.
+Dialogue: 0,0:19:19.68,0:19:22.99,Default,Mina,0,0,0,,I apologize for startling you.
+Dialogue: 0,0:19:22.99,0:19:26.37,Default,Emi,0,0,0,,Y-You don't turn on the lights?
+Dialogue: 0,0:19:26.37,0:19:30.75,Default,Mina,0,0,0,,The light from my eyes is enough for \Nme to discern the visual situation,
+Dialogue: 0,0:19:30.75,0:19:32.71,Default,Mina,0,0,0,,so I do not need that illumination.
+Dialogue: 0,0:19:32.71,0:19:33.88,Default,Emi,0,0,0,,Oh, okay!
+Dialogue: 0,0:19:34.15,0:19:36.35,Default,Emi,0,0,0,,Robots are amazing!
+Dialogue: 0,0:19:38.17,0:19:41.08,Default,Emi,0,0,0,,Uh, what? You see a bug?
+Dialogue: 0,0:19:41.08,0:19:42.55,Default,Mina,0,0,0,,Is there a bug?
+Dialogue: 0,0:19:42.55,0:19:43.91,Default,Emi,0,0,0,,There isn't one?
+Dialogue: 0,0:19:43.91,0:19:45.89,Default,Mina,0,0,0,,I do not see one.
+Dialogue: 0,0:19:46.18,0:19:47.65,Default,Emi,0,0,0,,By the way...
+Dialogue: 0,0:19:48.82,0:19:51.39,Default,Emi,0,0,0,,What smells so good? Curry?
+Dialogue: 0,0:19:51.39,0:19:53.96,Default,Mina,0,0,0,,Yes. It just finished.
+Dialogue: 0,0:19:54.77,0:19:58.28,Default,Emi,0,0,0,,Thanks for always cooking for Takuma.
+Dialogue: 0,0:19:58.64,0:20:00.10,Default,Mina,0,0,0,,No problem.
+Dialogue: 0,0:20:00.10,0:20:01.78,Default,Emi,0,0,0,,Do you enjoy cooking?
+Dialogue: 0,0:20:02.10,0:20:05.42,Default,Mina,0,0,0,,I make food for the sake \Nof my owner's health.
+Dialogue: 0,0:20:05.42,0:20:07.78,Default,Mina,0,0,0,,That is what I was born to do, so I do it.
+Dialogue: 0,0:20:08.27,0:20:10.97,Default,Mina,0,0,0,,I have never done so based \Non whether I enjoy it.
+Dialogue: 0,0:20:10.97,0:20:12.62,Default,Emi,0,0,0,,You mean it's your job?
+Dialogue: 0,0:20:12.95,0:20:14.17,Default,Mina,0,0,0,,In effect.
+Dialogue: 0,0:20:15.56,0:20:18.29,Default,Emi,0,0,0,,Right. It's like that for me too.
+Dialogue: 0,0:20:18.77,0:20:22.80,Default,Emi,0,0,0,,Even when I'd rather do anything else,\N I find a way to power through.
+Dialogue: 0,0:20:23.08,0:20:25.26,Default,Mina,0,0,0,,That is praiseworthy, Emi-sama.
+Dialogue: 0,0:20:25.26,0:20:26.43,Default,Emi,0,0,0,,Oh yeah?
+Dialogue: 0,0:20:26.75,0:20:28.15,Default,Emi,0,0,0,,Thanks.
+Dialogue: 0,0:20:29.75,0:20:33.69,Default,Emi,0,0,0,,Is there anything hard about \Nbeing... married... to Takuma?
+Dialogue: 0,0:20:34.10,0:20:38.44,Default,Mina,0,0,0,,I am not designed to be a wife, \Nso there are difficulties at times.
+Dialogue: 0,0:20:38.44,0:20:41.60,Default,Emi,0,0,0,,Yeah, yeah, that's true.
+Dialogue: 0,0:20:42.07,0:20:43.70,Default,Emi,0,0,0,,You got that right!
+Dialogue: 0,0:20:43.94,0:20:45.70,Default,Emi,0,0,0,,It's like that for humans too.
+Dialogue: 0,0:20:47.16,0:20:51.50,Default,Emi,0,0,0,,Nobody's made to be a wife or a husband.
+Dialogue: 0,0:20:52.90,0:20:54.37,Default,Mina,0,0,0,,Is that the case?
+Dialogue: 0,0:20:54.37,0:20:55.21,Default,Emi,0,0,0,,It is.
+Dialogue: 0,0:20:55.21,0:21:00.56,Default,Emi,0,0,0,,And despite that, we try to live together \Nas a single unit called a family.
+Dialogue: 0,0:21:00.56,0:21:02.04,Default,Mina,0,0,0,,That {\i1}is{\i0} challenging.
+Dialogue: 0,0:21:02.04,0:21:03.46,Default,Emi,0,0,0,,It sure is.
+Dialogue: 0,0:21:03.46,0:21:07.22,Default,Emi,0,0,0,,There are all sorts of problems when \Npeople decide to live together.
+Dialogue: 0,0:21:08.44,0:21:11.75,Default,Emi,0,0,0,,Sometimes it even seems like the \Nentire family is against you.
+Dialogue: 0,0:21:12.08,0:21:14.18,Default,Mina,0,0,0,,What is required for it to work well?
+Dialogue: 0,0:21:16.84,0:21:18.00,Default,Emi,0,0,0,,Effort.
+Dialogue: 0,0:21:19.78,0:21:23.88,Default,Emi,0,0,0,,Only effort finally makes us into a family.
+Dialogue: 0,0:21:23.88,0:21:25.90,Default,Mina,0,0,0,,I have some experience with effort.
+Dialogue: 0,0:21:27.36,0:21:29.49,Default,Emi,0,0,0,,Then you'll be okay.
+Dialogue: 0,0:21:30.08,0:21:30.81,Default,Mina,0,0,0,,Yes.
+Dialogue: 0,0:21:31.24,0:21:33.75,Default,Takuma/Emi/Daisuke,0,0,0,,Time to eat!
+Dialogue: 0,0:21:37.83,0:21:39.88,Default,Emi,0,0,0,,Holy cow, this is good!
+Dialogue: 0,0:21:41.33,0:21:43.38,Default,Daisuke,0,0,0,,Yeah, it's yummy!
+Dialogue: 0,0:21:43.75,0:21:45.54,Default,Takuma,0,0,0,,I-I know, right!
+Dialogue: 0,0:21:45.54,0:21:48.26,Default,Takuma,0,0,0,,See! See! Mina-chan's the best!
+Dialogue: 0,0:21:50.87,0:21:52.15,Default,Emi,0,0,0,,Another bug?
+Dialogue: 0,0:21:56.68,0:22:01.79,Default,Emi,0,0,0,,But really, I've never had curry \Nas good as this, Miko-chan!
+Dialogue: 0,0:22:01.79,0:22:02.92,Default,Mina,0,0,0,,It is "Mina."
+Dialogue: 0,0:23:36.35,0:23:40.27,Eptitle,text,0,0,0,,{\fade(700,500)\bord2\fs20\blur1\c&HD0A033&\pos(321.804,150.12)}#12 My{\c&H965FE1&} Wife{\c&HD0A033&} Is The {\c&H965FE1&}Best
+Dialogue: 0,0:23:36.44,0:23:37.36,Default,Takuma/Mina,0,0,0,,Next time.
+Dialogue: 0,0:23:37.36,0:23:39.55,Default,Takuma/Mina,0,0,0,,My wife is the best.
+
+

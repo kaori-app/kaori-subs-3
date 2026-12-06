@@ -1,0 +1,388 @@
+[Script Info]
+Title: English (US)
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,75,75,20,1
+Style: Top,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,8,75,75,20,1
+Style: Internal,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,-1,0,0,100,100,0,0,1,1.2,0.5,2,75,75,20,1
+Style: Internal Top,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,-1,0,0,100,100,0,0,1,1.2,0.5,8,75,75,20,1
+Style: Flashback,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,75,75,20,1
+Style: Flashback Top,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,8,75,75,20,1
+Style: Sign,Arial,20,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,0,0,8,10,10,20,1
+Style: Eptitle,Verdana,24,&H00D0A033,&H000000FF,&H00FFFFFF,&H00000000,-1,-1,0,0,100,100,0,0,1,1,0,2,0,0,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:19.23,0:00:20.39,Default,Takuma,0,0,0,,Mina-chan.
+Dialogue: 0,0:00:20.66,0:00:22.58,Default,Takuma,0,0,0,,Want to go out somewhere?
+Dialogue: 0,0:00:22.58,0:00:23.75,Default,Takuma,0,0,0,,Like, for a picnic?
+Dialogue: 0,0:00:25.01,0:00:26.65,Default,Mina,0,0,0,,Where will we go?
+Dialogue: 0,0:00:26.65,0:00:31.28,Default,Takuma,0,0,0,,Oh... to a nearby park, \Nfor instance?
+Dialogue: 0,0:00:31.28,0:00:34.53,Sign,text,0,0,0,,{\fs10\c&H9A9A9A&\frx0\fry342\frz359\move(391.323,232.8,394.4,236.492,21,3232)}Asahi-cho Nature Park
+Dialogue: 0,0:00:31.53,0:00:33.94,Default,Mina,0,0,0,,You mean Asahi-cho Nature Park?
+Dialogue: 0,0:00:33.94,0:00:34.53,Default,Takuma,0,0,0,,Yeah.
+Dialogue: 0,0:00:34.53,0:00:37.78,Sign,text,0,0,0,,{\fs14\bord2\c&HFFFFFF&\3c&H043211&\frx4\fry4\move(466.667,116,487.111,102.667,24,3236)}Park Map
+Dialogue: 0,0:00:35.20,0:00:37.78,Default,Mina,0,0,0,,That is about twenty minutes \Nfrom home, on foot.
+Dialogue: 0,0:00:38.30,0:00:42.67,Default,Mina,0,0,0,,On a full battery, I can walk \Nfor about thirty minutes.
+Dialogue: 0,0:00:42.67,0:00:45.57,Default,Takuma,0,0,0,,Oh, whoops. \NYou'd never make it home.
+Dialogue: 0,0:00:45.57,0:00:46.77,Default,Mina,0,0,0,,However.
+Dialogue: 0,0:00:46.77,0:00:47.79,Default,Takuma,0,0,0,,However?
+Dialogue: 0,0:00:47.79,0:00:53.55,Default,Mina,0,0,0,,My standard equipment includes a \Nhigh-performance solar energy unit,
+Dialogue: 0,0:00:53.55,0:00:57.34,Default,Mina,0,0,0,,so I can walk forever provided \Nthe weather remains clear.
+Dialogue: 0,0:00:57.15,0:01:02.56,Sign,text,0,0,0,,{\fade(500,000)\fs30\bord3\i1\c&H0000FF&\3c&H000000&\frz15.98\pos(339.2,47.2)}So there.
+Dialogue: 0,0:00:57.67,0:00:59.51,Default,Takuma,0,0,0,,Oh, wow!
+Dialogue: 0,0:00:59.95,0:01:02.56,Default,Takuma,0,0,0,,But aren't you forgetting\Nabout nighttime?
+Dialogue: 0,0:01:04.75,0:01:06.52,Sign,text,0,0,0,,{\fade(500,000)\fs30\blur1\bord2\c&HD53F00&\3c&H878787&\fnComic Sans MS\frz7.477\fscx112\fscy140\pos(90.867,66.2)}Disappointed
+Dialogue: 0,0:01:05.10,0:01:06.52,Default,Mina,0,0,0,,I did forget.
+Dialogue: 0,0:01:07.51,0:01:10.72,Default,Mina,0,0,0,,My lack of previous \Noutdoor experience
+Dialogue: 0,0:01:10.72,0:01:13.81,Default,Mina,0,0,0,,seems to have rendered\Nmy simulation inaccurate.
+Dialogue: 0,0:01:13.81,0:01:15.10,Default,Takuma,0,0,0,,That makes sense.
+Dialogue: 0,0:01:15.45,0:01:16.78,Internal,Takuma,0,0,0,,Is she disappointed?
+Dialogue: 0,0:01:18.60,0:01:21.06,Default,Mina,0,0,0,,Then let us go soon, while \Nthere is still daylight.
+Dialogue: 0,0:01:21.06,0:01:22.40,Default,Takuma,0,0,0,,Wait, wait!
+Dialogue: 0,0:01:22.40,0:01:24.50,Default,Takuma,0,0,0,,I meant we could picnic tomorrow.
+Dialogue: 0,0:01:24.50,0:01:27.25,Default,Takuma,0,0,0,,I mean, look, it's raining today.
+Dialogue: 0,0:01:28.31,0:01:33.00,Sign,text,0,0,0,,{\fade(500,000)\fs30\blur1\bord2\c&HF0B297&\3c&H242424&\fnComic Sans MS\fscx112\fscy140\frz5.482\move(292,248,430,246,590,4677)}Disappointed
+Dialogue: 0,0:01:28.82,0:01:30.27,Default,Mina,0,0,0,,Very well.
+Dialogue: 0,0:01:31.39,0:01:33.00,Internal,Takuma,0,0,0,,She{\b1} is{\b0} disappointed.
+Dialogue: 0,0:01:33.00,0:01:36.20,Default,Takuma,0,0,0,,H-Here's hoping the \Nweather's nice tomorrow.
+Dialogue: 0,0:01:36.20,0:01:37.01,Default,Mina,0,0,0,,Yes.
+Dialogue: 0,0:03:07.16,0:03:10.62,Eptitle,text,0,0,0,,{\fade(700,500)\fs16\blur1\pos(173.237,303.037)}#02{\c&H965FE1&} I{\c&HD0A033&} Went {\c&H965FE1&}Outdoors {\c&HD0A033&}with My Wife
+Dialogue: 0,0:03:10.62,0:03:11.98,Default,Takuma,0,0,0,,There.
+Dialogue: 0,0:03:11.98,0:03:13.46,Default,Takuma,0,0,0,,Ready to go?
+Dialogue: 0,0:03:13.46,0:03:16.00,Default,Mina,0,0,0,,Takuma-sama, let me carry the bag.
+Dialogue: 0,0:03:16.00,0:03:17.81,Default,Takuma,0,0,0,,No, I can manage.
+Dialogue: 0,0:03:19.15,0:03:24.07,Internal,Takuma,0,0,0,,Mina-chan packed this, \Nbut what all did she put in here?
+Dialogue: 0,0:03:24.34,0:03:27.88,Default,Mina,0,0,0,,A bit of extra weight will not \Nalter my energy consumption.
+Dialogue: 0,0:03:28.42,0:03:31.51,Default,Takuma,0,0,0,,Let the guy do this sort of thing.
+Dialogue: 0,0:03:32.09,0:03:36.09,Default,Mina,0,0,0,,Carrying capacity \Nand gender are unrelated.
+Dialogue: 0,0:03:36.72,0:03:39.00,Default,Mina,0,0,0,,Are you sure you wish to carry it?
+Dialogue: 0,0:03:39.00,0:03:40.12,Default,Takuma,0,0,0,,It's fine.
+Dialogue: 0,0:03:46.14,0:03:48.85,Default,high school girl 1,0,0,0,,Hey, a robot! She's cute!
+Dialogue: 0,0:03:48.85,0:03:50.73,Default,high school girl 1,0,0,0,,You don't see this type often.
+Dialogue: 0,0:03:50.73,0:03:52.64,Default,high school girl 2,0,0,0,,Doesn't have much of \Nan expression, huh?
+Dialogue: 0,0:03:52.64,0:03:54.20,Default,high school girl 1,0,0,0,,She does, doesn't she?
+Dialogue: 0,0:03:54.20,0:03:55.56,Default,high school girl 2,0,0,0,,{\i1}Does{\i0} she?
+Dialogue: 0,0:03:55.56,0:03:57.02,Default,high school girl 1,0,0,0,,Sure she does.
+Dialogue: 0,0:03:57.33,0:04:00.85,Default,high school girl 2,0,0,0,,She's probably for indoor \Nuses. Chores and such.
+Dialogue: 0,0:04:00.85,0:04:02.59,Default,high school girl 1,0,0,0,,I wonder what she's doing outside.
+Dialogue: 0,0:04:06.90,0:04:10.34,Default,high school girl 1,0,0,0,,But you know that math \Ntest from the other day?
+Dialogue: 0,0:04:10.34,0:04:11.14,Default,Mina,0,0,0,,Takuma-sama.
+Dialogue: 0,0:04:12.43,0:04:14.87,Default,Mina,0,0,0,,Please walk a little slower.
+Dialogue: 0,0:04:14.87,0:04:16.81,Default,Mina,0,0,0,,I do not excel at walking.
+Dialogue: 0,0:04:17.76,0:04:19.73,Default,Takuma,0,0,0,,S-Sorry, I wasn't...
+Dialogue: 0,0:04:22.15,0:04:24.43,Default,Mina,0,0,0,,Takuma-sama, are you all right?
+Dialogue: 0,0:04:25.34,0:04:26.90,Default,Mina,0,0,0,,Your face looks red.
+Dialogue: 0,0:04:28.35,0:04:30.68,Default,Mina,0,0,0,,Should we cancel the picnic?
+Dialogue: 0,0:04:30.68,0:04:32.79,Default,Takuma,0,0,0,,No, I'm fine, I'm fine.
+Dialogue: 0,0:04:42.19,0:04:44.39,Default,Takuma,0,0,0,,Let's... hold hands.
+Dialogue: 0,0:04:44.79,0:04:46.14,Default,Takuma,0,0,0,,The cars are danger...
+Dialogue: 0,0:04:46.14,0:04:47.74,Default,Takuma,0,0,0,,I mean, if we—
+Dialogue: 0,0:04:47.74,0:04:49.07,Default,Mina,0,0,0,,Very well.
+Dialogue: 0,0:04:52.35,0:04:53.70,Default,Mina,0,0,0,,Let us proceed.
+Dialogue: 0,0:04:57.96,0:05:00.21,Sign,text,0,0,0,,{\fs15\c&H47474D&\frx0\fry342\b0\frz1.068\move(259.555,212.89,254.222,214.668,24,2234)}Asahi-cho Nature Park
+Dialogue: 0,0:05:00.74,0:05:04.36,Default,Takuma,0,0,0,,Let's see. Want to have \Nlunch at Kotori Square?
+Dialogue: 0,0:05:04.36,0:05:07.50,Default,Mina,0,0,0,,Yes, I will prepare food \Nat Kotori Square.
+Dialogue: 0,0:05:07.50,0:05:08.51,Default,Takuma,0,0,0,,Mhm.
+Dialogue: 0,0:05:08.51,0:05:10.85,Internal,Takuma,0,0,0,,Huh? "Prepare"?
+Dialogue: 0,0:05:10.85,0:05:12.66,Sign,text,0,0,0,,{\fs15\frx10\fry4\frz358.7\move(166,118,166,-16,22,1732)}Kotori\NSquare
+Dialogue: 0,0:05:15.18,0:05:16.54,Sign,text (bottle),0,0,0,,{\bord3\blur2\frx0\fry336\frz353.6\c&H174406&\3c&H80B08D&\move(416,78,416,-8,29,1322)}Tea
+Dialogue: 0,0:05:15.18,0:05:18.00,Sign,text (jar),0,0,0,,{\bord2\frx34\fry340\b0\frz350.2\move(242,187,243,-9,29,2824)}Tofu
+Dialogue: 0,0:05:15.18,0:05:18.69,Sign,text (jar),0,0,0,,{\bord2\frx34\fry340\frz346.7\move(257,266,255,24,29,3491)}Rice
+Dialogue: 0,0:05:15.59,0:05:18.69,Internal,Takuma,0,0,0,,Ingredients and kitchen implements.
+Dialogue: 0,0:05:15.96,0:05:18.67,Sign,text (ham packet),0,0,0,,{\fs13\frz60.06\c&H125204&\move(541,309,538,122,0,2669)}Processed\NHam
+Dialogue: 0,0:05:20.30,0:05:21.71,Default,Takuma,0,0,0,,A gas stove?
+Dialogue: 0,0:05:22.03,0:05:26.70,Default,Mina,0,0,0,,I packed the items necessary to prepare\Nany menu item you frequently eat.
+Dialogue: 0,0:05:26.94,0:05:28.43,Default,Takuma,0,0,0,,Mina-chan.
+Dialogue: 0,0:05:28.43,0:05:29.12,Default,Mina,0,0,0,,Yes?
+Dialogue: 0,0:05:29.51,0:05:32.81,Default,Takuma,0,0,0,,Uh, could you read that sign over there?
+Dialogue: 0,0:05:32.01,0:05:37.58,Sign,text (red),0,0,0,,{\an8\bord3\3c&HBCDAC4&\c&H191AA2&}Not Allowed\N{\c&H000000&}The use of open flames and dangerous substances\Nis strictly prohibited. (Fireworks, barbecue, etc.)
+Dialogue: 0,0:05:32.81,0:05:37.58,Default,Mina,0,0,0,,It says "The use of open flames and \Ndangerous substances is strictly prohibited."
+Dialogue: 0,0:05:37.95,0:05:38.67,Default,Takuma,0,0,0,,Yeah.
+Dialogue: 0,0:05:39.15,0:05:41.93,Default,Mina,0,0,0,,A gas stove is an open flame and dangerous.
+Dialogue: 0,0:05:42.27,0:05:44.31,Default,Mina,0,0,0,,We must follow the rules.
+Dialogue: 0,0:05:44.31,0:05:45.09,Default,Takuma,0,0,0,,Uh-huh.
+Dialogue: 0,0:05:45.53,0:05:47.32,Sign,text,0,0,0,,{\fade(500,400)\fs30\blur1\bord2\c&HFFFFFF&\3c&H595959&\fnComic Sans MS\fscx112\fscy140\frz5.482\pos(148,227)}Disappointed
+Dialogue: 0,0:05:45.92,0:05:47.58,Default,Mina,0,0,0,,I have failed.
+Dialogue: 0,0:05:47.58,0:05:49.09,Default,Takuma,0,0,0,,Oh, no, no.
+Dialogue: 0,0:05:49.47,0:05:52.10,Default,Takuma,0,0,0,,Don't sweat it. It's not a failure.
+Dialogue: 0,0:05:52.10,0:05:55.46,Default,Takuma,0,0,0,,Let's think of some dishes \Nthat don't require fire.
+Dialogue: 0,0:05:55.81,0:05:57.21,Default,Mina,0,0,0,,Very well.
+Dialogue: 0,0:05:57.21,0:05:59.10,Default,Takuma,0,0,0,,Let's see, for starters...
+Dialogue: 0,0:05:59.10,0:06:02.23,Default,Takuma,0,0,0,,Rice is out, so... bread!
+Dialogue: 0,0:06:02.23,0:06:03.51,Default,Mina,0,0,0,,There is also ham.
+Dialogue: 0,0:06:05.15,0:06:06.52,Default,Takuma,0,0,0,,Done!
+Dialogue: 0,0:06:06.52,0:06:07.37,Default,Mina,0,0,0,,Yes.
+Dialogue: 0,0:06:07.37,0:06:08.86,Default,Takuma,0,0,0,,Time to eat.
+Dialogue: 0,0:06:11.54,0:06:12.83,Default,Takuma,0,0,0,,It's good!
+Dialogue: 0,0:06:13.09,0:06:16.70,Default,Takuma,0,0,0,,You know, I'm impressed the eggs \Nand tomatoes weren't crushed.
+Dialogue: 0,0:06:16.99,0:06:19.90,Default,Mina,0,0,0,,I did not put the fragile \Ningredients in the backpack.
+Dialogue: 0,0:06:23.67,0:06:25.30,Default,Mina,0,0,0,,I put them in here.
+Dialogue: 0,0:06:26.07,0:06:30.63,Default,Takuma,0,0,0,,Whoa, that's kind of exciting.
+Dialogue: 0,0:06:31.07,0:06:33.70,Default,Mina,0,0,0,,I also brought a plastic \Nbottle, for after the meal.
+Dialogue: 0,0:06:35.53,0:06:37.43,Default,Takuma,0,0,0,,It's cold!
+Dialogue: 0,0:06:37.43,0:06:40.25,Default,Takuma,0,0,0,,You have a built-in fridge. That's amazing.
+Dialogue: 0,0:06:40.59,0:06:41.94,Default,Mina,0,0,0,,It is amazing?
+Dialogue: 0,0:06:41.94,0:06:43.69,Default,Takuma,0,0,0,,Sure! Plenty amazing!
+Dialogue: 0,0:06:44.68,0:06:47.69,Default,Mina,0,0,0,,With some effort, I can \Nalso heat water to 158˚.
+Dialogue: 0,0:06:47.69,0:06:49.19,Default,Takuma,0,0,0,,It's like you're a teapot!
+Dialogue: 0,0:06:50.23,0:06:53.28,Default,Takuma,0,0,0,,I wonder, could you make something \Nwith that warming feature?
+Dialogue: 0,0:06:53.28,0:06:54.20,Default,Mina,0,0,0,,Yes.
+Dialogue: 0,0:07:00.36,0:07:03.87,Default,Mina,0,0,0,,By heating an egg in low-temperature \Nhot water for thirty minutes,
+Dialogue: 0,0:07:03.87,0:07:05.71,Default,Mina,0,0,0,,I can make a hot spring egg.
+Dialogue: 0,0:07:09.04,0:07:10.55,Default,Mina,0,0,0,,I will put forth the effort.
+Dialogue: 0,0:07:14.82,0:07:16.80,Default,Takuma,0,0,0,,Wh-What's going on with your hair?
+Dialogue: 0,0:07:18.03,0:07:21.52,Default,Mina,0,0,0,,I increased the efficiency \Nof my solar energy unit.
+Dialogue: 0,0:07:21.52,0:07:23.09,Default,Mina,0,0,0,,Is there some problem?
+Dialogue: 0,0:07:23.09,0:07:25.61,Default,Takuma,0,0,0,,No, it's good! It's totally good!
+Dialogue: 0,0:07:25.61,0:07:27.39,Default,Mina,0,0,0,,It is totally good?
+Dialogue: 0,0:07:27.39,0:07:28.24,Default,Takuma,0,0,0,,It is!
+Dialogue: 0,0:07:28.75,0:07:31.34,Default,Mina,0,0,0,,Commencing warming procedure, then.
+Dialogue: 0,0:07:38.43,0:07:40.04,Default,Takuma,0,0,0,,Y-You okay?
+Dialogue: 0,0:07:40.04,0:07:42.84,Default,Takuma,0,0,0,,I've never heard your \Nvoice sound like this.
+Dialogue: 0,0:07:42.84,0:07:47.50,Default,Mina,0,0,0,,Because I am allocating as many resources \Nas possible to my warming feature,
+Dialogue: 0,0:07:47.50,0:07:53.01,Default,Mina,0,0,0,,it seems I cannot fully limit noise \Nfrom coming through my speaker.
+Dialogue: 0,0:07:55.18,0:07:57.35,Internal,Takuma,0,0,0,,It's never occurred to me,
+Dialogue: 0,0:07:57.35,0:08:01.52,Internal,Takuma,0,0,0,,but there's a girl who'll "vibrate" for me.
+Dialogue: 0,0:08:01.52,0:08:03.97,Default,Takuma,0,0,0,,That's so adorable.
+Dialogue: 0,0:08:01.52,0:08:05.02,Sign,text,0,0,0,,{\fade(000,000)\fs30\blur1\bord2\c&H1819E4&\3c&HC2C2C2&\fnComic Sans MS\fscx112\fscy140\frz16.29\pos(530,47)}Touched
+Dialogue: 0,0:08:05.58,0:08:08.16,Default,Mina,0,0,0,,As the internal item has reached 149˚,
+Dialogue: 0,0:08:08.16,0:08:10.51,Default,Mina,0,0,0,,I have automatically switched \Nto insulation mode.
+Dialogue: 0,0:08:11.26,0:08:13.65,Default,Mina,0,0,0,,There should no longer be noise in my speech.
+Dialogue: 0,0:08:13.65,0:08:15.03,Default,Takuma,0,0,0,,Hey, you're right.
+Dialogue: 0,0:08:18.63,0:08:21.91,Default,Takuma,0,0,0,,Do you prefer to have \Nyour hair up, Mina-chan?
+Dialogue: 0,0:08:22.50,0:08:26.47,Default,Mina,0,0,0,,I had that hairstyle not due to \Npreference, but as a factory setting.
+Dialogue: 0,0:08:26.92,0:08:30.50,Default,Mina,0,0,0,,But I do find its high efficiency desirable.
+Dialogue: 0,0:08:30.50,0:08:31.92,Default,Takuma,0,0,0,,Gotcha.
+Dialogue: 0,0:08:31.92,0:08:36.68,Default,Mina,0,0,0,,Although, today I discovered something that's \Ndesirable despite its poor efficiency.
+Dialogue: 0,0:08:37.08,0:08:38.99,Default,Takuma,0,0,0,,Huh? What's that?
+Dialogue: 0,0:08:38.99,0:08:41.23,Default,Mina,0,0,0,,Eating outdoors.
+Dialogue: 0,0:08:42.33,0:08:45.64,Default,Mina,0,0,0,,I do not know the reason, \Nbut I find it nice.
+Dialogue: 0,0:08:50.34,0:08:51.39,Default,Mina,0,0,0,,It is time.
+Dialogue: 0,0:08:55.09,0:08:55.89,Default,Mina,0,0,0,,Here you are.
+Dialogue: 0,0:08:55.89,0:08:57.82,Default,Takuma,0,0,0,,Th-Thank you.
+Dialogue: 0,0:09:01.41,0:09:02.83,Default,Takuma,0,0,0,,That's great!
+Dialogue: 0,0:09:03.15,0:09:04.34,Default,Mina,0,0,0,,Good.
+Dialogue: 0,0:09:05.33,0:09:08.78,Default,Takuma,0,0,0,,I'm so happy I get to \Nlive with you, Mina-chan.
+Dialogue: 0,0:09:12.67,0:09:15.30,Default,Takuma,0,0,0,,That really did taste great.
+Dialogue: 0,0:09:15.30,0:09:17.91,Default,Mina,0,0,0,,Good. I will go wash the dishes.
+Dialogue: 0,0:09:17.91,0:09:19.10,Default,Takuma,0,0,0,,Oh, I'll help.
+Dialogue: 0,0:09:19.10,0:09:21.68,Default,Mina,0,0,0,,That will reduce efficiency, \Nso please remain seated.
+Dialogue: 0,0:09:22.36,0:09:23.34,Default,Takuma,0,0,0,,Okay...
+Dialogue: 0,0:09:28.25,0:09:29.35,Default,Mina,0,0,0,,Takuma-sama.
+Dialogue: 0,0:09:31.63,0:09:34.86,Default,Mina,0,0,0,,You are happy to be \Nable to live with me?
+Dialogue: 0,0:09:36.95,0:09:38.11,Default,Takuma,0,0,0,,Yeah.
+Dialogue: 0,0:09:42.07,0:09:42.91,Default,Takuma,0,0,0,,What?
+Dialogue: 0,0:09:45.48,0:09:47.02,Internal,Takuma,0,0,0,,I'm glad we came here.
+Dialogue: 0,0:09:50.31,0:09:53.19,Default,Takuma,0,0,0,,Uh oh! It started raining!
+Dialogue: 0,0:10:00.75,0:10:01.78,Default,Takuma,0,0,0,,Crap!
+Dialogue: 0,0:10:17.27,0:10:18.45,Default,Takuma,0,0,0,,Mina!
+Dialogue: 0,0:10:22.61,0:10:23.55,Default,Takuma,0,0,0,,Mina-chan!
+Dialogue: 0,0:10:29.22,0:10:30.60,Default,Takuma,0,0,0,,Mina-chan, you okay?!
+Dialogue: 0,0:10:31.07,0:10:32.17,Default,Takuma,0,0,0,,Mina-chan!
+Dialogue: 0,0:10:33.53,0:10:34.72,Default,Mina,0,0,0,,Takuma-sama.
+Dialogue: 0,0:10:37.39,0:10:38.67,Default,Takuma,0,0,0,,Mina-chan.
+Dialogue: 0,0:10:39.07,0:10:43.85,Default,Mina,0,0,0,,My battery level has fallen below \N15%, so I went into power-save mode.
+Dialogue: 0,0:10:43.85,0:10:47.56,Default,Mina,0,0,0,,I cannot make any major \Nmovements until I recharge.
+Dialogue: 0,0:10:47.56,0:10:49.57,Default,Takuma,0,0,0,,Is it okay that you're wet?!
+Dialogue: 0,0:10:49.57,0:10:54.31,Default,Mina,0,0,0,,That is no problem. My waterproof \Nrating is level eight.
+Dialogue: 0,0:10:54.54,0:10:57.57,Default,Takuma,0,0,0,,How protective is level eight?
+Dialogue: 0,0:10:57.57,0:11:00.19,Default,Mina,0,0,0,,I can make fried rice underwater.
+Dialogue: 0,0:11:00.99,0:11:01.67,Default,Takuma,0,0,0,,Yeah.
+Dialogue: 0,0:11:02.05,0:11:03.01,Default,Takuma,0,0,0,,I mean, no.
+Dialogue: 0,0:11:03.01,0:11:05.31,Default,Takuma,0,0,0,,Fried rice has no waterproofing feature.
+Dialogue: 0,0:11:06.23,0:11:07.58,Default,Mina,0,0,0,,This is true.
+Dialogue: 0,0:11:09.11,0:11:11.20,Default,Takuma,0,0,0,,For now, let's find some shelter.
+Dialogue: 0,0:11:12.55,0:11:15.84,Default,Mina,0,0,0,,I have no experience making \Nfried rice underwater,
+Dialogue: 0,0:11:15.84,0:11:19.06,Default,Mina,0,0,0,,which seems to have rendered \Nmy simulation inaccurate.
+Dialogue: 0,0:11:20.14,0:11:21.47,Default,Takuma,0,0,0,,Got it.
+Dialogue: 0,0:11:31.05,0:11:34.31,Internal,Takuma,0,0,0,,It comes as no surprise, but \NMina-chan's quite heavy.
+Dialogue: 0,0:11:34.77,0:11:36.04,Internal,Takuma,0,0,0,,My legs ache.
+Dialogue: 0,0:11:38.63,0:11:40.72,Default,Takuma,0,0,0,,I'll dry you off.
+Dialogue: 0,0:11:40.72,0:11:42.56,Default,Mina,0,0,0,,I am fine.
+Dialogue: 0,0:11:42.56,0:11:45.95,Default,Takuma,0,0,0,,Even at waterproof level eight, \NI still need to wipe you dry.
+Dialogue: 0,0:11:47.05,0:11:48.22,Default,Mina,0,0,0,,Takuma-sama.
+Dialogue: 0,0:11:49.24,0:11:52.71,Default,Takuma,0,0,0,,Don't want to risk water getting \Nin and causing real trouble.
+Dialogue: 0,0:11:53.15,0:11:54.33,Default,Mina,0,0,0,,Takuma-sama.
+Dialogue: 0,0:11:55.04,0:11:55.78,Default,Takuma,0,0,0,,What?
+Dialogue: 0,0:11:56.09,0:11:58.45,Default,Mina,0,0,0,,Please leave me and return home.
+Dialogue: 0,0:11:58.45,0:11:59.07,Default,Takuma,0,0,0,,Huh?!
+Dialogue: 0,0:11:59.55,0:12:01.32,Default,Mina,0,0,0,,The sun is going down,
+Dialogue: 0,0:12:01.32,0:12:05.53,Default,Mina,0,0,0,,and I cannot operate while the rainy weather \Nhampers power generation efficiency.
+Dialogue: 0,0:12:05.53,0:12:07.27,Default,Mina,0,0,0,,I will enter sleep mode here.
+Dialogue: 0,0:12:07.76,0:12:12.76,Default,Mina,0,0,0,,Tomorrow morning, solar power generation \Nshould allow me to walk again.
+Dialogue: 0,0:12:13.23,0:12:14.50,Default,Takuma,0,0,0,,Mina-chan...
+Dialogue: 0,0:12:14.50,0:12:18.79,Default,Mina,0,0,0,,Please leave me face down, to \Nincrease generation efficiency.
+Dialogue: 0,0:12:19.23,0:12:22.38,Default,Mina,0,0,0,,Preferably outside, where I \Nwill be in direct sunlight.
+Dialogue: 0,0:12:22.38,0:12:24.13,Default,Takuma,0,0,0,,That's too unsettling.
+Dialogue: 0,0:12:28.43,0:12:30.29,Default,Takuma,0,0,0,,I'll sleep here, too.
+Dialogue: 0,0:12:30.85,0:12:35.98,Default,Mina,0,0,0,,Sleeping outside involves \Nhealth risks. Please go home.
+Dialogue: 0,0:12:35.98,0:12:37.06,Default,Takuma,0,0,0,,But...
+Dialogue: 0,0:12:37.06,0:12:40.05,Default,Mina,0,0,0,,It is my responsibility \Nthat I cannot move.
+Dialogue: 0,0:12:40.47,0:12:43.31,Default,Mina,0,0,0,,I will not burden you.
+Dialogue: 0,0:12:46.75,0:12:50.61,Default,Takuma,0,0,0,,Fine. Once you're in sleep mode, \NI'll place you face down and leave.
+Dialogue: 0,0:12:50.61,0:12:51.71,Default,Takuma,0,0,0,,All right?
+Dialogue: 0,0:12:51.71,0:12:52.31,Default,Mina,0,0,0,,Yes.
+Dialogue: 0,0:13:00.54,0:13:02.85,Default,Takuma,0,0,0,,M-Mina-chan.
+Dialogue: 0,0:13:02.85,0:13:03.63,Default,Mina,0,0,0,,Yes?
+Dialogue: 0,0:13:04.67,0:13:09.66,Default,Takuma,0,0,0,,I-Is it okay if I... \Nw-wipe your torso, too?
+Dialogue: 0,0:13:11.20,0:13:15.83,Default,Mina,0,0,0,,You are my owner, so you \Nhave every right to decide.
+Dialogue: 0,0:13:16.32,0:13:17.63,Default,Mina,0,0,0,,You do not need permission.
+Dialogue: 0,0:13:21.99,0:13:24.34,Default,Takuma,0,0,0,,I {\i1}want{\i0} permission.
+Dialogue: 0,0:13:25.04,0:13:26.28,Default,Mina,0,0,0,,Why?
+Dialogue: 0,0:13:26.28,0:13:27.35,Default,Takuma,0,0,0,,"Why"?
+Dialogue: 0,0:13:27.99,0:13:35.16,Default,Takuma,0,0,0,,You're... well... my precious wife, so I \Ndon't want to do anything against your will.
+Dialogue: 0,0:13:35.16,0:13:36.35,Default,Takuma,0,0,0,,Not ever.
+Dialogue: 0,0:13:40.55,0:13:44.02,Default,Takuma,0,0,0,,You don't mind it if I touch your body?
+Dialogue: 0,0:13:44.02,0:13:45.67,Default,Mina,0,0,0,,I do not mind.
+Dialogue: 0,0:13:45.67,0:13:46.95,Default,Takuma,0,0,0,,Okay, then I'll wipe.
+Dialogue: 0,0:13:47.31,0:13:49.81,Default,Mina,0,0,0,,Please do it after you wipe yourself dry.
+Dialogue: 0,0:13:53.55,0:13:57.30,Default,Mina,0,0,0,,My body's waterproof rating is level eight.
+Dialogue: 0,0:13:57.30,0:13:58.57,Default,Takuma,0,0,0,,Yeah, I know.
+Dialogue: 0,0:14:03.95,0:14:05.01,Default,Takuma,0,0,0,,Mina-chan.
+Dialogue: 0,0:14:05.56,0:14:06.99,Default,Takuma,0,0,0,,Are you already in sleep mode?
+Dialogue: 0,0:14:09.96,0:14:12.34,Default,Takuma,0,0,0,,Good thing it's not a cold time of year.
+Dialogue: 0,0:14:14.90,0:14:17.54,Default,Takuma,0,0,0,,I just said "good."
+Dialogue: 0,0:14:54.97,0:14:57.67,Default,Mina,0,0,0,,Takuma-sama, you are a liar.
+Dialogue: 0,0:15:08.87,0:15:12.53,Default,Takuma,0,0,0,,The ankake spaghetti \Nyou make is so tasty.
+Dialogue: 0,0:15:12.53,0:15:14.50,Default,Mina,0,0,0,,How tasty is it?
+Dialogue: 0,0:15:15.69,0:15:17.62,Default,Takuma,0,0,0,,It's in my top three.
+Dialogue: 0,0:15:17.62,0:15:19.73,Default,Mina,0,0,0,,Is it truly tasty?
+Dialogue: 0,0:15:19.73,0:15:20.62,Default,Takuma,0,0,0,,Huh?
+Dialogue: 0,0:15:20.62,0:15:24.04,Default,Takuma,0,0,0,,Yeah, I really mean it. It's good.
+Dialogue: 0,0:15:24.41,0:15:26.63,Internal,Takuma,0,0,0,,She sure is laying into me.
+Dialogue: 0,0:15:26.93,0:15:29.81,Default,Takuma,0,0,0,,I really am glad you're around, Mina-chan.
+Dialogue: 0,0:15:29.81,0:15:31.29,Default,Mina,0,0,0,,Is that true?
+Dialogue: 0,0:15:31.29,0:15:32.13,Default,Takuma,0,0,0,,Huh?
+Dialogue: 0,0:15:32.13,0:15:35.40,Default,Mina,0,0,0,,Is it true? It is not a lie?
+Dialogue: 0,0:15:38.64,0:15:40.89,Default,Takuma,0,0,0,,Oh, is that why?
+Dialogue: 0,0:15:43.75,0:15:47.42,Flashback,Takuma,0,0,0,,Fine. Once you're in sleep mode, \NI'll place you face down and leave.
+Dialogue: 0,0:15:48.90,0:15:51.50,Default,Takuma,0,0,0,,I know I lied to you yesterday!
+Dialogue: 0,0:15:51.92,0:15:55.91,Default,Takuma,0,0,0,,Sorry! I couldn't leave you there, and \Nit was hard to convince you, so...
+Dialogue: 0,0:15:56.23,0:15:58.52,Default,Mina,0,0,0,,Deviations are arising in my simulations.
+Dialogue: 0,0:15:58.52,0:16:00.66,Default,Mina,0,0,0,,Please lie as little as possible.
+Dialogue: 0,0:16:00.99,0:16:02.58,Default,Takuma,0,0,0,,You forgive me?
+Dialogue: 0,0:16:02.58,0:16:05.76,Default,Mina,0,0,0,,How would I go about forgiving you?
+Dialogue: 0,0:16:05.35,0:16:08.17,Sign,text,0,0,0,,{\an8\fade(500,000)\bord1\c&HFFB0F1&\3c&H393A8E&}I will do whatever is within my power.
+Dialogue: 0,0:16:08.17,0:16:10.96,Default,Takuma,0,0,0,,You know, you got pretty soaked. \NIs that okay?
+Dialogue: 0,0:16:11.55,0:16:14.42,Default,Mina,0,0,0,,A self-inspection revealed no issues.
+Dialogue: 0,0:16:14.42,0:16:16.34,Default,Takuma,0,0,0,,Okay. That's good.
+Dialogue: 0,0:16:16.34,0:16:18.95,Default,Mina,0,0,0,,But there is one item of concern.
+Dialogue: 0,0:16:18.95,0:16:20.47,Default,Takuma,0,0,0,,What is it?
+Dialogue: 0,0:16:20.78,0:16:23.56,Default,Mina,0,0,0,,When I was heating the egg yesterday,
+Dialogue: 0,0:16:23.56,0:16:25.91,Default,Mina,0,0,0,,I inferred the weather was \Nworsening based on the
+Dialogue: 0,0:16:25.91,0:16:27.98,Default,Mina,0,0,0,,decline in my power-generating efficiency.
+Dialogue: 0,0:16:28.42,0:16:32.49,Internal,Mina,0,0,0,,If I continue this way, my charge \Nwill run out, I will be immobilized,
+Dialogue: 0,0:16:32.79,0:16:36.37,Internal,Mina,0,0,0,,and Takuma-sama might injure himself \Ntrying to transport my heavy body.
+Dialogue: 0,0:16:36.37,0:16:42.63,Default,Mina,0,0,0,,But at the time, I could not stop \Nmyself from heating the egg.
+Dialogue: 0,0:16:43.76,0:16:46.50,Default,Mina,0,0,0,,There might be a fault in my programming.
+Dialogue: 0,0:16:47.38,0:16:50.54,Default,Mina,0,0,0,,I will consult with the \Nonline support center and—
+Dialogue: 0,0:16:50.54,0:16:51.94,Default,Takuma,0,0,0,,No, I like that about you!
+Dialogue: 0,0:16:51.94,0:16:53.05,Default,Takuma,0,0,0,,Don't fix it!
+Dialogue: 0,0:16:55.06,0:16:56.30,Default,Mina,0,0,0,,Very well.
+Dialogue: 0,0:16:59.87,0:17:00.64,Default,senpai,0,0,0,,Oh?
+Dialogue: 0,0:17:00.64,0:17:03.19,Default,senpai,0,0,0,,A box lunch today? Nice.
+Dialogue: 0,0:17:03.19,0:17:04.75,Default,Takuma,0,0,0,,Ah, yes.
+Dialogue: 0,0:17:04.75,0:17:08.53,Default,senpai,0,0,0,,Looks full of love, as they say. \NYou find yourself a girlfriend?
+Dialogue: 0,0:17:08.53,0:17:10.00,Default,Takuma,0,0,0,,Oh, no...
+Dialogue: 0,0:17:10.93,0:17:13.98,Default,Takuma,0,0,0,,You could say she's an appliance. \NA housekeeping robot.
+Dialogue: 0,0:17:13.98,0:17:16.91,Default,senpai,0,0,0,,Wow, robots these days are incredible.
+Dialogue: 0,0:17:17.43,0:17:18.75,Default,senpai,0,0,0,,That looks really good.
+Dialogue: 0,0:17:18.75,0:17:20.91,Default,senpai,0,0,0,,Would you mind if I tried a piece?
+Dialogue: 0,0:17:21.51,0:17:22.67,Default,Takuma,0,0,0,,Go ahead.
+Dialogue: 0,0:17:22.67,0:17:24.16,Default,senpai,0,0,0,,Thanks.
+Dialogue: 0,0:17:28.48,0:17:29.65,Default,senpai,0,0,0,,What's up?
+Dialogue: 0,0:17:29.65,0:17:32.35,Default,Takuma,0,0,0,,Oh, just, your ring.
+Dialogue: 0,0:17:32.35,0:17:33.63,Default,senpai,0,0,0,,Oh, this?
+Dialogue: 0,0:17:34.35,0:17:37.12,Default,senpai,0,0,0,,My wife picked it out. Nice, huh?
+Dialogue: 0,0:17:37.12,0:17:39.67,Default,senpai,0,0,0,,I've got no eye for things like this.
+Dialogue: 0,0:17:43.30,0:17:44.64,Default,Takuma,0,0,0,,That {\i1}is{\i0} nice.
+Dialogue: 0,0:17:50.13,0:17:51.93,Default,Takuma,0,0,0,,Um, Senpai?
+Dialogue: 0,0:17:53.23,0:17:54.45,Default,Takuma,0,0,0,,My housekeeper...
+Dialogue: 0,0:17:54.45,0:17:57.65,Default,Takuma,0,0,0,,Earlier, I made her sound like \Nshe's just an appliance.
+Dialogue: 0,0:17:59.17,0:18:00.66,Default,Takuma,0,0,0,,But she's the best.
+Dialogue: 0,0:18:00.89,0:18:04.13,Default,Takuma,0,0,0,,The truth is, I care for \Nher like she's family.
+Dialogue: 0,0:18:05.18,0:18:06.36,Default,senpai,0,0,0,,Is that so?
+Dialogue: 0,0:18:06.36,0:18:07.15,Default,Takuma,0,0,0,,Yes.
+Dialogue: 0,0:18:10.78,0:18:12.54,Default,senpai,0,0,0,,Well, good.
+Dialogue: 0,0:18:14.12,0:18:18.52,Default,senpai,0,0,0,,Given how much that box lunch \Nsaid she cares about you,
+Dialogue: 0,0:18:18.52,0:18:20.05,Default,senpai,0,0,0,,if you were to treat her \Nlike an appliance...
+Dialogue: 0,0:18:20.05,0:18:21.33,Default,senpai,0,0,0,,that'd be a problem.
+Dialogue: 0,0:18:23.39,0:18:24.56,Default,senpai,0,0,0,,So, yeah.
+Dialogue: 0,0:18:24.56,0:18:25.92,Default,senpai,0,0,0,,Family, huh?
+Dialogue: 0,0:18:29.19,0:18:30.06,Default,Takuma,0,0,0,,Yes.
+Dialogue: 0,0:18:32.31,0:18:36.32,Sign,text (left ad; top),0,0,0,,{\fs17\bord2\blur2\frz4.598\c&H8F8F8F&\move(221,13,181,14,29,3991)}Three minutes from a station!!\N{\fs15}Ask us about purchasing a condo.
+Dialogue: 0,0:18:47.68,0:18:49.79,Default,Takuma,0,0,0,,Mina-chan, here.
+Dialogue: 0,0:18:53.16,0:18:55.55,Default,Takuma,0,0,0,,It's meant to be a wedding ring.
+Dialogue: 0,0:18:55.55,0:18:57.12,Default,Takuma,0,0,0,,Not that it's expensive.
+Dialogue: 0,0:18:57.12,0:19:01.12,Default,Mina,0,0,0,,It indicates that the person \Nwearing it is married?
+Dialogue: 0,0:19:01.12,0:19:01.77,Default,Takuma,0,0,0,,Yeah.
+Dialogue: 0,0:19:07.24,0:19:09.36,Default,Takuma,0,0,0,,M-May I put it on you?
+Dialogue: 0,0:19:10.19,0:19:10.96,Default,Mina,0,0,0,,Yes.
+Dialogue: 0,0:19:26.98,0:19:31.58,Internal,alarm voice,0,0,0,,Error code H-29. Foreign \Nmaterial attached to finger.
+Dialogue: 0,0:19:31.58,0:19:34.01,Internal,alarm voice,0,0,0,,Please remove it immediately.
+Dialogue: 0,0:19:34.01,0:19:36.88,Default,Takuma,0,0,0,,Wh-What's that synthesized voice?
+Dialogue: 0,0:19:36.88,0:19:39.08,Default,Mina,0,0,0,,It is a hygiene-related warning.
+Dialogue: 0,0:19:40.09,0:19:43.57,Default,Takuma,0,0,0,,You're a food-prep robot, so I \Nguess those rules are strict.
+Dialogue: 0,0:19:43.57,0:19:46.15,Default,Takuma,0,0,0,,Oh well, so much for—
+Dialogue: 0,0:19:46.15,0:19:46.72,Default,Takuma,0,0,0,,Ow!
+Dialogue: 0,0:19:48.68,0:19:53.53,Default,Mina,0,0,0,,Takuma-sama, you were saying you wish \Nto care for me as if I were human.
+Dialogue: 0,0:19:53.53,0:19:54.50,Default,Takuma,0,0,0,,Yeah...
+Dialogue: 0,0:19:54.50,0:19:58.48,Default,Mina,0,0,0,,Taking something from a human is theft.
+Dialogue: 0,0:20:03.65,0:20:06.79,Default,Takuma,0,0,0,,A-All right. I won't steal it.
+Dialogue: 0,0:20:11.22,0:20:12.62,Default,Takuma,0,0,0,,Will that work?
+Dialogue: 0,0:20:13.25,0:20:15.12,Default,Mina,0,0,0,,No problem.
+Dialogue: 0,0:20:15.51,0:20:16.85,Default,Takuma,0,0,0,,Good.
+Dialogue: 0,0:20:16.85,0:20:21.39,Default,Mina,0,0,0,,I will now go into charge mode. If \Nyou need anything, please summon me.
+Dialogue: 0,0:20:21.39,0:20:22.13,Default,Takuma,0,0,0,,Okay.
+Dialogue: 0,0:20:30.39,0:20:32.39,Sign,text,0,0,0,,{\c&HFFFFFF&\b0\pos(322,190)}30 minutes later
+Dialogue: 0,0:20:37.66,0:20:39.02,Internal,Takuma,0,0,0,,She's still looking at it.
+Dialogue: 0,0:20:39.70,0:20:43.90,Default,Mina,0,0,0,,It was written online that couples \Nwear wedding rings together.
+Dialogue: 0,0:20:44.25,0:20:46.74,Default,Mina,0,0,0,,Do you not have a ring, Takuma-sama?
+Dialogue: 0,0:20:46.74,0:20:47.67,Default,Takuma,0,0,0,,I do.
+Dialogue: 0,0:20:50.63,0:20:53.03,Default,Takuma,0,0,0,,Mine has no gemstone.
+Dialogue: 0,0:20:54.25,0:20:56.04,Default,Mina,0,0,0,,That is unfortunate.
+Dialogue: 0,0:20:57.17,0:20:59.21,Default,Takuma,0,0,0,,Do you like sparkly things?
+Dialogue: 0,0:20:59.21,0:21:01.75,Default,Mina,0,0,0,,I do not fully grasp the \Nconcepts of "like" and "love."
+Dialogue: 0,0:21:02.10,0:21:04.98,Default,Mina,0,0,0,,But for some reason, I keep looking at it.
+Dialogue: 0,0:21:04.98,0:21:06.01,Default,Takuma,0,0,0,,Gotcha.
+Dialogue: 0,0:21:06.38,0:21:08.49,Default,Takuma,0,0,0,,I'm glad I chose these rings.
+Dialogue: 0,0:21:08.81,0:21:11.06,Default,Mina,0,0,0,,You like these rings?
+Dialogue: 0,0:21:12.11,0:21:12.74,Default,Takuma,0,0,0,,Yeah.
+Dialogue: 0,0:23:00.58,0:23:01.44,Sign,text (big),0,0,0,,{\c&HFFFFFF&\frx36\fry6\frz7.523\pos(285,68)}Akari
+Dialogue: 0,0:23:00.58,0:23:01.44,Sign,text (small),0,0,0,,{\fs15\c&HCFCFD3&\frx36\fry6\frz7.523\b0\pos(302,128)}Cell phone
+Dialogue: 0,0:23:01.44,0:23:06.21,Sign,text (big),0,0,0,,{\c&HFFFFFF&\frx36\fry6\frz7.523\pos(282,65)}Akari
+Dialogue: 0,0:23:01.44,0:23:06.21,Sign,text (small),0,0,0,,{\fs15\c&HCFCFD3&\frx36\fry6\frz7.523\b0\pos(306,138.857)}Ongoing call
+Dialogue: 0,0:23:01.99,0:23:03.63,Default,Mina,0,0,0,,Hello, Kosugi residence.
+Dialogue: 0,0:23:03.99,0:23:05.32,Default,Akari,0,0,0,,Uh, hello?
+Dialogue: 0,0:23:05.78,0:23:09.35,Default,Akari,0,0,0,,Huh? Is this Kosugi Takuma's cell?
+Dialogue: 0,0:23:10.01,0:23:13.47,Default,Mina,0,0,0,,Yes. My master is \Ncurrently out shopping.
+Dialogue: 0,0:23:13.47,0:23:14.72,Default,Akari,0,0,0,,Huh? "Mas—"
+Dialogue: 0,0:23:14.72,0:23:19.73,Sign,text (big),0,0,0,,{\fs35\c&HFFFFFF&\frx36\fry6\pos(238.333,80)\frz21.76}Akari
+Dialogue: 0,0:23:14.72,0:23:19.73,Sign,text (small),0,0,0,,{\fs25\c&HCFCFD3&\frx36\fry6\b0\frz23.31\move(327.333,212.19,342,228.19,26,4989)}Ongoing call
+Dialogue: 0,0:23:15.15,0:23:19.73,Default,Akari,0,0,0,,U-Um, wh-who might you be?
+Dialogue: 0,0:23:19.73,0:23:21.55,Default,Mina,0,0,0,,My name is Mina.
+Dialogue: 0,0:23:21.55,0:23:22.98,Default,Akari,0,0,0,,Mina-san...
+Dialogue: 0,0:23:22.98,0:23:24.11,Default,Mina,0,0,0,,Takuma-sama and I—
+Dialogue: 0,0:23:24.11,0:23:24.98,Default,Akari,0,0,0,,"Sama"?!
+Dialogue: 0,0:23:24.98,0:23:29.17,Default,Mina,0,0,0,,We are not legally married, but our \Nrelationship is similar to marriage.
+Dialogue: 0,0:23:29.99,0:23:32.99,Sign,text (big),0,0,0,,{\fs35\c&HFFFFFF&\frx36\fry6\frz21.76\move(238.333,80,245,104,21,2441)}Akari
+Dialogue: 0,0:23:29.99,0:23:32.99,Sign,text (small),0,0,0,,{\fs25\c&HCFCFD3&\frx36\fry6\b0\frz23.31\move(332,233.333,358.667,268,21,2899)}Ongoing call
+Dialogue: 0,0:23:35.38,0:23:36.32,Default,Mina,0,0,0,,Next time.
+Dialogue: 0,0:23:36.32,0:23:38.68,Default,Takuma,0,0,0,,My wife met my sister.
+Dialogue: 0,0:23:36.43,0:23:40.27,Eptitle,text,0,0,0,,{\fade(700,500)\bord2\fs18\blur1\pos(323.582,149.564)}#03 {\c&H965FE1&}My Wife{\c&HD0A033&} Met{\c&H965FE1&} My {\c&HD0A033&}Sister
+
+

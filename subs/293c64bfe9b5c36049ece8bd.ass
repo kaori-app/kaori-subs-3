@@ -1,0 +1,450 @@
+[Script Info]
+Title: English (US)
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,75,75,20,1
+Style: Top,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,8,75,75,20,1
+Style: Internal,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,-1,0,0,100,100,0,0,1,1.2,0.5,2,75,75,20,1
+Style: Internal Top,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,-1,0,0,100,100,0,0,1,1.2,0.5,8,75,75,20,1
+Style: Flashback,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,75,75,20,1
+Style: Flashback Top,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,8,75,75,20,1
+Style: Sign,Arial,20,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,0,0,8,10,10,20,1
+Style: Eptitle,Verdana,24,&H00D0A033,&H000000FF,&H00FFFFFF,&H00000000,-1,-1,0,0,100,100,0,0,1,1,0,2,0,0,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.25,0:00:06.13,Sign,text (orange background),0,0,0,,{\bord1\c&H191AA2&\fscx45\fscy50\frz106\move(397.6,290.4,396,189.6,23,2859)}Potato Chips\N{\bord2\c&H19D8EA&\3c&HA1261E&}Lightly salted
+Dialogue: 0,0:00:09.63,0:00:11.16,Internal,Mina,0,0,0,,Hello, Kosugi residence.
+Dialogue: 0,0:00:12.41,0:00:13.60,Default,Akari,0,0,0,,Uh, hello?
+Dialogue: 0,0:00:13.60,0:00:16.87,Default,Akari,0,0,0,,Huh? Is this Kosugi Takuma's cell?
+Dialogue: 0,0:00:16.87,0:00:20.28,Internal,Mina,0,0,0,,Yes. My master is \Ncurrently out shopping.
+Dialogue: 0,0:00:20.28,0:00:22.06,Default,Akari,0,0,0,,Huh? "Mas..."
+Dialogue: 0,0:00:22.06,0:00:25.06,Default,Akari,0,0,0,,U-Um, wh-who might you be?
+Dialogue: 0,0:00:25.33,0:00:27.21,Internal,Mina,0,0,0,,My name is Mina.
+Dialogue: 0,0:00:27.21,0:00:28.93,Default,Akari,0,0,0,,Mina-san...
+Dialogue: 0,0:00:28.93,0:00:30.14,Internal,Mina,0,0,0,,Takuma-sama and I—
+Dialogue: 0,0:00:30.14,0:00:31.47,Default,Akari,0,0,0,,"Sama"?!
+Dialogue: 0,0:00:31.47,0:00:35.82,Internal,Mina,0,0,0,,We are not legally married, but our \Nrelationship is similar to marriage.
+Dialogue: 0,0:00:44.91,0:00:50.17,Sign,text (big),0,0,0,,{\fs35\c&HFFFFFF&\b0\frz9.431\move(284,85,289,85,29,5243)}Onii-chan
+Dialogue: 0,0:00:44.91,0:00:50.17,Sign,text (small),0,0,0,,{\fs15\c&HCFCFD3&\b0\move(323,216,324,199,29,5243)\frz10.65}Ongoing call
+Dialogue: 0,0:00:45.43,0:00:50.17,Internal,Mina,0,0,0,,As a wife, I concluded it was best \Nto answer my husband's phone.
+Dialogue: 0,0:00:50.17,0:00:52.92,Default,Akari,0,0,0,,Y-Yes. I would say so.
+Dialogue: 0,0:00:53.28,0:00:56.42,Default,Akari,0,0,0,,I-I'm Kosugi Takuma's \Nlittle sister, Akari.
+Dialogue: 0,0:00:56.42,0:00:59.63,Default,Akari,0,0,0,,W-Would it be okay if I \Nstopped by to say hello?
+Dialogue: 0,0:00:59.63,0:01:03.74,Internal,Mina,0,0,0,,No problem. May I ask \Nwhat the occasion is?
+Dialogue: 0,0:01:03.74,0:01:05.43,Default,Akari,0,0,0,,Oh, n-nothing in particular!
+Dialogue: 0,0:01:05.43,0:01:07.44,Sign,text (big),0,0,0,,{\fs30\c&HFFFFFF&\b0\frz9.431\pos(305.6,49.6)}Onii-chan
+Dialogue: 0,0:01:05.43,0:01:07.44,Sign,text (small),0,0,0,,{\fs10\c&HCFCFD3&\b0\\frz10.65\pos(327.2,144.8)}Ongoing call
+Dialogue: 0,0:01:05.74,0:01:06.96,Default,Akari,0,0,0,,B-Bye!
+Dialogue: 0,0:01:12.86,0:01:14.99,Sign,text (big),0,0,0,,{\fs15\c&HFFFFFF&\b0\frx36\fry356\frz336\move(379,167,385.286,196.143,24,2109)}Akari
+Dialogue: 0,0:01:12.86,0:01:14.99,Sign,text (small),0,0,0,,{\fs09\c&HFFFFFF&\b0\frx36\fry356\frz332.5\move(348.381,198.762,360.017,217.671,24,2068)}Call ended
+Dialogue: 0,0:01:16.67,0:01:17.95,Default,Takuma,0,0,0,,I'm home.
+Dialogue: 0,0:01:18.95,0:01:20.84,Default,Takuma,0,0,0,,Huh? My smartphone?
+Dialogue: 0,0:01:20.84,0:01:21.95,Default,Takuma,0,0,0,,Did something happen?
+Dialogue: 0,0:01:23.73,0:01:25.41,Default,Mina,0,0,0,,Nothing in particular, it seems.
+Dialogue: 0,0:02:58.28,0:03:01.74,Eptitle,text,0,0,0,,{\fade(700,500)\fs19\blur1\pos(179.582,303.746)}#03 {\c&H965FE1&}My Wife{\c&HD0A033&} Met{\c&H965FE1&} My {\c&HD0A033&}Sister
+Dialogue: 0,0:03:00.17,0:03:02.34,Top,Takuma,0,0,0,,Yup, this is the stuff.
+Dialogue: 0,0:03:11.16,0:03:13.73,Sign,text (big),0,0,0,,{\fs25\c&HFFFFFF&\b0\frz8.748\move(437.715,309.143,320.001,38.286,9,551)}Akari
+Dialogue: 0,0:03:11.25,0:03:13.73,Sign,text (small),0,0,0,,{\fs15\c&HFFFFFF&\b0\frz8.317\move(426.286,320.572,336,114.858,2,461)}Cell phone
+Dialogue: 0,0:03:12.03,0:03:13.13,Default,Takuma,0,0,0,,It's Akari.
+Dialogue: 0,0:03:14.06,0:03:15.25,Default,Takuma,0,0,0,,Hello.
+Dialogue: 0,0:03:15.25,0:03:17.09,Internal,Akari,0,0,0,,I'm coming over today.
+Dialogue: 0,0:03:17.09,0:03:18.57,Default,Takuma,0,0,0,,Why, all of a sudden?
+Dialogue: 0,0:03:18.80,0:03:20.85,Internal,Akari,0,0,0,,As if you have to ask!
+Dialogue: 0,0:03:20.85,0:03:23.18,Internal,Akari,0,0,0,,Don't you have \Nsomething to say to me?
+Dialogue: 0,0:03:23.18,0:03:25.42,Default,Takuma,0,0,0,,Um... Do I?
+Dialogue: 0,0:03:25.42,0:03:27.79,Internal,Akari,0,0,0,,Whatever! \NI'm coming over, anyway!
+Dialogue: 0,0:03:29.43,0:03:30.79,Default,Takuma,0,0,0,,She's mad?
+Dialogue: 0,0:03:30.79,0:03:32.71,Sign,text,0,0,0,,{\fs16\frx20\fry30\frz348.2\c&H23233B&\move(306.286,122.857,334.286,122.857,23,1900)}Luminous Asahi
+Dialogue: 0,0:03:33.92,0:03:35.36,Default,Takuma,0,0,0,,I'm home.
+Dialogue: 0,0:03:39.94,0:03:41.47,Default,Mina,0,0,0,,Welcome home.
+Dialogue: 0,0:03:41.70,0:03:43.47,Default,Mina,0,0,0,,You are early.
+Dialogue: 0,0:03:43.47,0:03:44.60,Default,Takuma,0,0,0,,Yeah.
+Dialogue: 0,0:03:44.60,0:03:47.72,Default,Mina,0,0,0,,I have not made dinner yet. \NWhat should I do?
+Dialogue: 0,0:03:47.72,0:03:49.97,Default,Takuma,0,0,0,,Well, today...
+Dialogue: 0,0:03:51.68,0:03:55.98,Default,Takuma,0,0,0,,Actually, it turns out \Nsomeone's coming over.
+Dialogue: 0,0:03:58.35,0:03:59.48,Default,Takuma,0,0,0,,So, Mina-chan.
+Dialogue: 0,0:03:59.97,0:04:03.41,Default,Takuma,0,0,0,,Sorry to ask this, but could you \Nstay in here a little while?
+Dialogue: 0,0:04:07.92,0:04:09.30,Default,Mina,0,0,0,,Very well.
+Dialogue: 0,0:04:20.30,0:04:22.27,Default,Takuma,0,0,0,,I don't think they'll be here long.
+Dialogue: 0,0:04:22.27,0:04:23.66,Default,Mina,0,0,0,,Very well.
+Dialogue: 0,0:04:33.98,0:04:35.10,Default,Takuma,0,0,0,,Mina-chan!
+Dialogue: 0,0:04:35.10,0:04:36.09,Default,Takuma,0,0,0,,Mina-chan!
+Dialogue: 0,0:04:36.56,0:04:37.48,Default,Takuma,0,0,0,,Ow!
+Dialogue: 0,0:04:38.21,0:04:40.48,Default,Takuma,0,0,0,,Sorry. Forget it, come on out.
+Dialogue: 0,0:04:40.80,0:04:42.21,Default,Mina,0,0,0,,Very well.
+Dialogue: 0,0:04:44.60,0:04:47.34,Default,Takuma,0,0,0,,So, my sister is coming over.
+Dialogue: 0,0:04:47.34,0:04:49.04,Default,Takuma,0,0,0,,Are you okay with meeting her?
+Dialogue: 0,0:04:49.04,0:04:50.74,Default,Mina,0,0,0,,Very well.
+Dialogue: 0,0:04:51.09,0:04:53.16,Default,Mina,0,0,0,,According to information \Non the internet,
+Dialogue: 0,0:04:53.16,0:04:56.59,Default,Mina,0,0,0,,my husband's sister becomes \Nmy sister as well.
+Dialogue: 0,0:04:56.59,0:04:57.25,Default,Takuma,0,0,0,,Yeah.
+Dialogue: 0,0:04:57.25,0:05:01.25,Default,Mina,0,0,0,,How does one normally \Nbehave around a sister?
+Dialogue: 0,0:05:01.78,0:05:04.26,Default,Takuma,0,0,0,,You can say \Nwhatever you're thinking.
+Dialogue: 0,0:05:04.85,0:05:07.18,Default,Takuma,0,0,0,,No matter what \Nhappens, I'll be here.
+Dialogue: 0,0:05:07.18,0:05:08.63,Default,Mina,0,0,0,,Very well.
+Dialogue: 0,0:05:17.94,0:05:19.20,Default,Takuma,0,0,0,,H-Hi.
+Dialogue: 0,0:05:19.20,0:05:21.01,Default,Takuma,0,0,0,,Akari-chan, what brings you—
+Dialogue: 0,0:05:21.01,0:05:23.32,Default,Akari,0,0,0,,Onii-chan, you jerk!
+Dialogue: 0,0:05:24.44,0:05:25.86,Top,Takuma,0,0,0,,Hey!
+Dialogue: 0,0:05:24.82,0:05:27.12,Default,Akari,0,0,0,,Why didn't you tell me \Nyou have a girlfriend?!
+Dialogue: 0,0:05:27.12,0:05:29.79,Default,Akari,0,0,0,,And she's your \Ncommon-law {\i1}wife{\i0}, to boot?!
+Dialogue: 0,0:05:29.79,0:05:31.45,Default,Takuma,0,0,0,,Huh?! How do you know that?
+Dialogue: 0,0:05:31.74,0:05:34.75,Default,Akari,0,0,0,,This is low! Too low! You lech!
+Dialogue: 0,0:05:34.75,0:05:36.00,Default,Akari,0,0,0,,Where is sh—
+Dialogue: 0,0:05:36.00,0:05:37.11,Default,Mina,0,0,0,,Takuma-sama...
+Dialogue: 0,0:05:38.38,0:05:40.01,Default,Mina,0,0,0,,is a lecher?
+Dialogue: 0,0:05:42.21,0:05:46.20,Default,Mina,0,0,0,,Takuma-sama is abnormally \Ncurious about the opposite sex?
+Dialogue: 0,0:05:46.20,0:05:48.72,Default,Takuma,0,0,0,,Don't look up that word online!
+Dialogue: 0,0:05:49.11,0:05:51.03,Default,Akari,0,0,0,,A-A robot?
+Dialogue: 0,0:05:51.03,0:05:53.22,Default,Akari,0,0,0,,Onii-chan, you bought a robot?
+Dialogue: 0,0:05:53.45,0:05:55.39,Default,Takuma,0,0,0,,Here she is.
+Dialogue: 0,0:05:55.39,0:05:58.73,Default,Mina,0,0,0,,I am his common-law wife, \NMina. How do you do?
+Dialogue: 0,0:05:59.29,0:06:03.19,Internal,Akari,0,0,0,,Sh-She's adorable!
+Dialogue: 0,0:06:05.05,0:06:06.65,Internal,Akari,0,0,0,,I-I mean...!
+Dialogue: 0,0:06:07.09,0:06:09.62,Default,Akari,0,0,0,,B-But she's a robot!
+Dialogue: 0,0:06:09.62,0:06:10.53,Default,Akari,0,0,0,,Are you serious?
+Dialogue: 0,0:06:11.65,0:06:12.64,Default,Takuma,0,0,0,,I am.
+Dialogue: 0,0:06:13.23,0:06:16.62,Default,Takuma,0,0,0,,I'm in... love with her.
+Dialogue: 0,0:06:17.29,0:06:19.95,Default,Akari,0,0,0,,Oh, wow...
+Dialogue: 0,0:06:27.41,0:06:30.76,Default,Akari,0,0,0,,He's actually going \Nout with a robot?
+Dialogue: 0,0:06:30.76,0:06:33.02,Default,Akari,0,0,0,,Th-That is...
+Dialogue: 0,0:06:33.47,0:06:36.71,Default,Akari,0,0,0,,awesome!
+Dialogue: 0,0:06:36.08,0:06:38.48,Sign,text,0,0,0,,{\fade(700,000)\bord2\c&HFFFFFF&\3c&H9E58C3&\pos(331,245)}Has an interspecies love fetish.
+Dialogue: 0,0:06:39.02,0:06:44.98,Default,Akari,0,0,0,,A human married to \Na robot? That rules!
+Dialogue: 0,0:06:45.45,0:06:47.73,Default,Mina,0,0,0,,Was there some problem?
+Dialogue: 0,0:06:47.73,0:06:49.99,Default,Takuma,0,0,0,,No, it was fine.
+Dialogue: 0,0:06:50.77,0:06:53.24,Default,Takuma,0,0,0,,I decided not to \Nkeep it secret any longer.
+Dialogue: 0,0:06:53.69,0:06:56.00,Default,Takuma,0,0,0,,Anyway, I'll go after Akari \Nand discuss it with her.
+Dialogue: 0,0:06:56.32,0:06:57.74,Default,Mina,0,0,0,,Very well.
+Dialogue: 0,0:06:58.73,0:06:59.64,Default,Takuma,0,0,0,,Whoa!
+Dialogue: 0,0:07:00.70,0:07:02.64,Default,Akari,0,0,0,,Sorry, I lost my composure.
+Dialogue: 0,0:07:04.90,0:07:10.67,Default,Akari,0,0,0,,There's no rule that says you can't \Nlove a robot, so that itself is fine.
+Dialogue: 0,0:07:10.91,0:07:12.03,Default,Akari,0,0,0,,However!
+Dialogue: 0,0:07:12.03,0:07:13.56,Default,Akari,0,0,0,,If you're going to be \Nin love with my brother!
+Dialogue: 0,0:07:13.56,0:07:15.43,Default,Akari,0,0,0,,Not to mention, \Nbecome his wife!
+Dialogue: 0,0:07:15.66,0:07:19.10,Default,Akari,0,0,0,,You're going to have to \Ndefeat his sister first!
+Dialogue: 0,0:07:19.63,0:07:20.92,Default,Mina,0,0,0,,All right.
+Dialogue: 0,0:07:20.92,0:07:25.14,Default,Mina,0,0,0,,I must switch to bodyguard mode to \Nneutralize an opponent without causing injury,
+Dialogue: 0,0:07:25.14,0:07:27.68,Default,Mina,0,0,0,,so could I ask you \Nto attack Takuma-sama?
+Dialogue: 0,0:07:28.52,0:07:32.70,Default,Takuma,0,0,0,,Mina-chan, it's a figure of speech. \NShe means, talk her into it.
+Dialogue: 0,0:07:32.70,0:07:35.09,Default,Akari,0,0,0,,I want to know more about you!
+Dialogue: 0,0:07:35.09,0:07:38.77,Default,Akari,0,0,0,,Would you mind \Ntelling me some things?
+Dialogue: 0,0:07:38.77,0:07:40.26,Default,Mina,0,0,0,,No problem.
+Dialogue: 0,0:07:41.04,0:07:43.08,Default,Akari,0,0,0,,Okay, Onii-chan. \NFind someplace to go.
+Dialogue: 0,0:07:43.08,0:07:44.79,Default,Akari,0,0,0,,I'll call you afterwards.
+Dialogue: 0,0:07:44.79,0:07:46.08,Default,Takuma,0,0,0,,Huh? What for?
+Dialogue: 0,0:07:46.08,0:07:49.44,Default,Akari,0,0,0,,There are things we can only \Ndiscuss if it's us girls!
+Dialogue: 0,0:07:59.82,0:08:02.43,Internal,Akari,0,0,0,,Calm down. Calm down, Akari.
+Dialogue: 0,0:08:02.86,0:08:05.83,Internal,Akari,0,0,0,,Asking about someone else's \Nrelationship while you're worked up
+Dialogue: 0,0:08:05.83,0:08:07.27,Internal,Akari,0,0,0,,would be the height of rudeness!
+Dialogue: 0,0:08:07.75,0:08:10.91,Internal,Akari,0,0,0,,Feign calm, and glean as \Nmuch info as possible from
+Dialogue: 0,0:08:10.91,0:08:16.28,Internal,Akari,0,0,0,,whatever friendly questions \Na sister can ask a robot!
+Dialogue: 0,0:08:16.67,0:08:20.97,Internal,Akari,0,0,0,,Parse it all carefully \Nonce you get home, Akari!
+Dialogue: 0,0:08:21.98,0:08:24.26,Default,Akari,0,0,0,,So, you're designed for cooking.
+Dialogue: 0,0:08:24.26,0:08:28.25,Default,Mina,0,0,0,,I am a scaled-down version of \Nthe housework robot Super Mina.
+Dialogue: 0,0:08:28.25,0:08:31.50,Default,Akari,0,0,0,,That sounds great. I wish you \Ncould come by my house too.
+Dialogue: 0,0:08:31.50,0:08:33.58,Default,Mina,0,0,0,,I cannot. I have work to do.
+Dialogue: 0,0:08:33.58,0:08:37.26,Internal,Akari,0,0,0,,First, I'll focus on breaking \Nthe ice with small talk.
+Dialogue: 0,0:08:38.76,0:08:42.98,Default,Akari,0,0,0,,Mina-san, do you... \Nlove my brother?
+Dialogue: 0,0:08:43.34,0:08:46.93,Internal,Akari,0,0,0,,Yow! Oh no, I blurted out \Nexactly what I was thinking!
+Dialogue: 0,0:08:46.93,0:08:49.70,Default,Mina,0,0,0,,I do not really understand \Nthe concept of "love."
+Dialogue: 0,0:08:50.43,0:08:54.11,Default,Akari,0,0,0,,I guess maybe it means "that \Nperson alone is special."
+Dialogue: 0,0:08:54.36,0:08:59.16,Default,Akari,0,0,0,,Say I were your master. If I told you \Nto marry me, do you think you would?
+Dialogue: 0,0:08:59.16,0:09:02.63,Default,Mina,0,0,0,,Yes. I obey my master's commands \Nto whatever extent possible.
+Dialogue: 0,0:09:02.63,0:09:05.08,Default,Akari,0,0,0,,Oh, I didn't mean it like that.
+Dialogue: 0,0:09:05.35,0:09:11.59,Default,Akari,0,0,0,,Okay, picture being married to me, \Nversus married life with my brother.
+Dialogue: 0,0:09:11.87,0:09:13.53,Default,Akari,0,0,0,,Which do you think is better?
+Dialogue: 0,0:09:14.70,0:09:17.05,Default,Mina,0,0,0,,Living with Takuma-sama.
+Dialogue: 0,0:09:21.38,0:09:22.91,Default,Mina,0,0,0,,Are you all right?
+Dialogue: 0,0:09:22.91,0:09:24.56,Default,Akari,0,0,0,,I-I'm fine.
+Dialogue: 0,0:09:24.56,0:09:26.94,Default,Akari,0,0,0,,S-So, why is that?
+Dialogue: 0,0:09:26.94,0:09:29.03,Default,Akari,0,0,0,,Why would you prefer him?
+Dialogue: 0,0:09:29.03,0:09:33.66,Default,Mina,0,0,0,,I have so little data on you, Akari-sama, \Nthat I was unable to simulate it.
+Dialogue: 0,0:09:33.66,0:09:36.46,Default,Akari,0,0,0,,Oh, so that's why...
+Dialogue: 0,0:09:36.91,0:09:40.70,Default,Akari,0,0,0,,Okay, imagine there's a runaway \Ntrolley flying along at high speed.
+Dialogue: 0,0:09:40.93,0:09:43.96,Default,Akari,0,0,0,,Onii-chan is standing there \Non the track, spacing out,
+Dialogue: 0,0:09:43.96,0:09:46.19,Default,Akari,0,0,0,,and the trolley's going to kill him!
+Dialogue: 0,0:09:46.19,0:09:48.90,Default,Mina,0,0,0,,Why is he spacing out \Nin a place like that?
+Dialogue: 0,0:09:49.46,0:09:54.79,Default,Akari,0,0,0,,A-Anyhow, you're right next to the \Ntrack switch, and you can save him!
+Dialogue: 0,0:09:54.79,0:09:59.11,Default,Akari,0,0,0,,But standing on the other track, spacing \Nout, is some older dude you don't know!
+Dialogue: 0,0:09:59.11,0:10:01.97,Default,Akari,0,0,0,,So! Will you switch the tracks?!
+Dialogue: 0,0:10:02.29,0:10:05.92,Default,Mina,0,0,0,,My programming does not \Nallow me to endanger anyone,
+Dialogue: 0,0:10:05.92,0:10:07.98,Default,Mina,0,0,0,,so I suspect I would \Nnot touch the switch.
+Dialogue: 0,0:10:07.98,0:10:09.52,Default,Akari,0,0,0,,The trolley is closing in!
+Dialogue: 0,0:10:09.52,0:10:12.98,Default,Akari,0,0,0,,Are you okay with just letting it \Nslam into my brother and kill him?!
+Dialogue: 0,0:10:12.98,0:10:18.99,Default,Mina,0,0,0,,No trolleys exist in Takuma-sama's daily \Nlife, so I cannot foresee such a situation.
+Dialogue: 0,0:10:18.99,0:10:20.49,Default,Mina,0,0,0,,Takuma-sama...
+Dialogue: 0,0:10:21.70,0:10:22.75,Default,Mina,0,0,0,,is safe.
+Dialogue: 0,0:10:25.66,0:10:28.87,Internal,Akari,0,0,0,,Figuring out how \Na robot feels isn't easy.
+Dialogue: 0,0:10:28.87,0:10:30.03,Default,Mina,0,0,0,,Akari-sama.
+Dialogue: 0,0:10:30.53,0:10:32.65,Default,Mina,0,0,0,,May I ask a question too?
+Dialogue: 0,0:10:32.65,0:10:33.25,Default,Akari,0,0,0,,What is it?
+Dialogue: 0,0:10:33.53,0:10:37.51,Default,Mina,0,0,0,,Takuma-sama said previously \Nthat he loves me.
+Dialogue: 0,0:10:37.51,0:10:40.99,Default,Mina,0,0,0,,Does that mean that I, \Nindividually, am special?
+Dialogue: 0,0:10:40.99,0:10:42.76,Default,Akari,0,0,0,,Huh? Y-Yeah.
+Dialogue: 0,0:10:42.76,0:10:47.24,Default,Mina,0,0,0,,For instance, even if Super Mina \Nand I cost the same amount,
+Dialogue: 0,0:10:47.24,0:10:49.02,Default,Mina,0,0,0,,does that mean Takuma-sama \Nwould purchase me?
+Dialogue: 0,0:10:50.18,0:10:52.97,Default,Akari,0,0,0,,Y-Yeah! He'd definitely choose you!
+Dialogue: 0,0:10:52.97,0:10:54.02,Internal,Akari,0,0,0,,Wait, is this...?
+Dialogue: 0,0:10:54.02,0:10:57.85,Default,Mina,0,0,0,,I see, then he \Nwould suffer a loss.
+Dialogue: 0,0:10:57.85,0:10:59.85,Default,Akari,0,0,0,,No, it's {\i1}not{\i0} a loss!
+Dialogue: 0,0:10:59.85,0:11:03.03,Default,Akari,0,0,0,,You have some other value with \Nwhich nothing else compares!
+Dialogue: 0,0:11:03.03,0:11:04.15,Default,Akari,0,0,0,,And that's...
+Dialogue: 0,0:11:04.15,0:11:05.11,Default,Akari,0,0,0,,That's...
+Dialogue: 0,0:11:06.63,0:11:08.04,Default,Akari,0,0,0,,l-love!
+Dialogue: 0,0:11:08.81,0:11:10.31,Default,Mina,0,0,0,,Are you all right?
+Dialogue: 0,0:11:11.12,0:11:13.04,Default,Akari,0,0,0,,M-Maybe not!
+Dialogue: 0,0:11:20.54,0:11:22.55,Top,Akari,0,0,0,,Are you interested in being fashionable?
+Dialogue: 0,0:11:20.54,0:11:24.98,Internal,Akari,0,0,0,,During our conversation, I think I \Nfigured out why Takuma fell for her.
+Dialogue: 0,0:11:22.55,0:11:24.98,Top,Mina,0,0,0,,What is being fashionable?
+Dialogue: 0,0:11:24.98,0:11:30.68,Internal,Akari,0,0,0,,It sucked that he bought Mina-san at a \Nsecond-hand shop, but it's also thrilling.
+Dialogue: 0,0:11:25.47,0:11:27.81,Top,Akari,0,0,0,,Making yourself look as nice as you can.
+Dialogue: 0,0:11:28.19,0:11:30.68,Top,Mina,0,0,0,,That always happens during maintenance.
+Dialogue: 0,0:11:31.65,0:11:36.05,Top,Akari,0,0,0,,I'm not really into it either, but I \Nfigure this situation calls for it.
+Dialogue: 0,0:11:31.65,0:11:37.00,Internal,Akari,0,0,0,,I'd like to find out all sorts \Nof things, but some seem taboo.
+Dialogue: 0,0:11:36.05,0:11:37.00,Top,Mina,0,0,0,,I see.
+Dialogue: 0,0:11:37.00,0:11:40.73,Default,Akari,0,0,0,,Oh, by the way. What was \Nyour former owner like?
+Dialogue: 0,0:11:41.13,0:11:43.57,Internal,Akari,0,0,0,,Or so I thought, but I \Njust blurted one out...
+Dialogue: 0,0:11:43.79,0:11:45.68,Default,Mina,0,0,0,,I can hardly remember.
+Dialogue: 0,0:11:46.16,0:11:49.11,Default,Mina,0,0,0,,Information about my former \Nowner is nearly all encrypted,
+Dialogue: 0,0:11:49.11,0:11:50.58,Default,Mina,0,0,0,,and impossible to reference.
+Dialogue: 0,0:11:50.58,0:11:51.87,Default,Akari,0,0,0,,Is that so.
+Dialogue: 0,0:11:51.87,0:11:56.84,Default,Mina,0,0,0,,Based on data fragments, I surmise that \Nwhile my former owner did purchase me,
+Dialogue: 0,0:11:56.84,0:12:00.41,Default,Mina,0,0,0,,they were apparently dissatisfied with my \Nmachine-like body, my lack of expression,
+Dialogue: 0,0:12:00.41,0:12:04.09,Default,Mina,0,0,0,,and that I could not exhibit \Nhuman-like behavior.
+Dialogue: 0,0:12:05.96,0:12:08.24,Default,Mina,0,0,0,,They sold me to a second-hand shop
+Dialogue: 0,0:12:08.24,0:12:11.10,Default,Mina,0,0,0,,and put that money towards\N purchasing a Super Mina.
+Dialogue: 0,0:12:11.53,0:12:13.64,Default,Akari,0,0,0,,Th-That's unforgivable.
+Dialogue: 0,0:12:14.06,0:12:19.35,Default,Mina,0,0,0,,When I think of it in this way, I conclude \Nit is good that I am the cheap edition.
+Dialogue: 0,0:12:19.35,0:12:20.85,Default,Akari,0,0,0,,Huh? Why's that?
+Dialogue: 0,0:12:20.85,0:12:25.16,Default,Mina,0,0,0,,Were I not incomplete, I would probably \Nstill be with my former owner,
+Dialogue: 0,0:12:25.59,0:12:28.04,Default,Mina,0,0,0,,and would never have \Nmet Takuma-sama.
+Dialogue: 0,0:12:35.35,0:12:39.92,Default,Mina,0,0,0,,Then, I also would never have \Nreceived this diamond ring.
+Dialogue: 0,0:12:39.92,0:12:41.39,Default,Akari,0,0,0,,Diamond?!
+Dialogue: 0,0:12:41.39,0:12:44.22,Default,Mina,0,0,0,,Nor would I be \NTakuma-sama's common-law wife,
+Dialogue: 0,0:12:44.22,0:12:46.18,Default,Mina,0,0,0,,nor would we have gone on a picnic.
+Dialogue: 0,0:12:47.02,0:12:50.11,Default,Mina,0,0,0,,It is good that I am the cheap edition.
+Dialogue: 0,0:12:51.80,0:12:52.93,Default,Akari,0,0,0,,Yeah.
+Dialogue: 0,0:12:52.93,0:12:55.04,Default,Akari,0,0,0,,Are you having any trouble right now?
+Dialogue: 0,0:12:55.04,0:12:56.94,Default,Akari,0,0,0,,If there's anything I can do, I'll do it.
+Dialogue: 0,0:12:57.23,0:13:00.60,Default,Mina,0,0,0,,I want a Mina Series Deluxe Option Set.
+Dialogue: 0,0:13:00.60,0:13:01.44,Default,Akari,0,0,0,,How much is that?
+Dialogue: 0,0:13:01.44,0:13:03.59,Sign,text (left half),0,0,0,,{\bord2\c&H6A0960&\pos(170.909,238.909)}Mina Series
+Dialogue: 0,0:13:01.44,0:13:03.59,Sign,text (right half; upper right corner),0,0,0,,{\fs15\pos(535,6)}Ichijo Robotics Inc.
+Dialogue: 0,0:13:01.44,0:13:03.59,Sign,text (right half; pink text on white background),0,0,0,,{\fs18\pos(474,55)\c&H9721D5&}Mina Series
+Dialogue: 0,0:13:01.44,0:13:03.59,Sign,text (right half; white text),0,0,0,,{\bord2\fs15\c&HFFFFFF&\3c&H329A2B&\pos(478,188)}DX Option Set
+Dialogue: 0,0:13:01.44,0:13:03.59,Sign,text (lower right; small),0,0,0,,{\an1\fs10\bord4\3c&H8BE194&\pos(361.637,322.636)}Your adorable Mina-chan can have super-special\N functions added?! Introducing the dreamlike \NDX Option Set!!! The price is ¥7,500,000. \NWe can have her upgraded soon after you order. \N*Please contact Customer Service for further info.
+Dialogue: 0,0:13:01.90,0:13:03.93,Default,Mina,0,0,0,,¥7,500,000.
+Dialogue: 0,0:13:04.53,0:13:06.28,Default,Akari,0,0,0,,Sorry, I can't afford that.
+Dialogue: 0,0:13:06.59,0:13:09.14,Default,Mina,0,0,0,,Then I want a memory card.
+Dialogue: 0,0:13:08.97,0:13:11.62,Sign,text (right half; upper right corner),0,0,0,,{\fade(700,000)\fs15\pos(535,6)}Ichijo Robotics Inc.
+Dialogue: 0,0:13:09.14,0:13:11.62,Top,Akari,0,0,0,,Oh, I have the kind for digital cameras.
+Dialogue: 0,0:13:09.30,0:13:11.62,Sign,text (right half; under "128GB"),0,0,0,,{\c&H9721D5&\pos(473.143,167.429)}SD card
+Dialogue: 0,0:13:09.30,0:13:11.62,Sign,text (lower right; small),0,0,0,,{\an1\fs10\bord4\3c&H9DE3EC&\pos(359.86,327.08)}Our 128GB SD card is a user-friendly balance \Nbetween storage capacity and price. It makes for \Na great low-cost gift. ★ And this memory card will \Nmake your adorable Mina-chan very happy. We will \Nship it as soon as you order. *Please contact \NCustomer Service for further info.
+Dialogue: 0,0:13:11.62,0:13:12.67,Default,Akari,0,0,0,,Here.
+Dialogue: 0,0:13:12.67,0:13:15.17,Default,Mina,0,0,0,,You are sure that I can have it?
+Dialogue: 0,0:13:16.08,0:13:17.57,Default,Mina,0,0,0,,Thank you.
+Dialogue: 0,0:13:17.57,0:13:18.98,Default,Akari,0,0,0,,Don't mention it.
+Dialogue: 0,0:13:18.98,0:13:20.28,Default,Akari,0,0,0,,But for what do—
+Dialogue: 0,0:13:22.19,0:13:23.93,Default,Mina,0,0,0,,I will save a backup.
+Dialogue: 0,0:13:26.81,0:13:29.55,Default,Akari,0,0,0,,Listen, you and Onii-chan...
+Dialogue: 0,0:13:29.93,0:13:31.49,Default,Akari,0,0,0,,You're husband and wife, right?
+Dialogue: 0,0:13:31.49,0:13:34.64,Default,Mina,0,0,0,,Not legally, but we are married.
+Dialogue: 0,0:13:35.01,0:13:39.71,Default,Akari,0,0,0,,A-Are you... \Nphysically intimate, {\i1}that{\i0} way?
+Dialogue: 0,0:13:40.67,0:13:43.07,Internal,Akari,0,0,0,,Sex drive is in overdrive.
+Dialogue: 0,0:13:43.36,0:13:44.35,Default,Mina,0,0,0,,Akari-sama.
+Dialogue: 0,0:13:44.35,0:13:47.07,Default,Akari,0,0,0,,I-I'm sorry, \Nthat was a weird question!
+Dialogue: 0,0:13:47.07,0:13:51.95,Default,Mina,0,0,0,,As we are married, I sleep in \Nthe same futon as Takuma-sama.
+Dialogue: 0,0:13:52.66,0:13:56.71,Default,Mina,0,0,0,,There are times when our \Nbodies come into contact.
+Dialogue: 0,0:13:57.20,0:13:59.60,Default,Mina,0,0,0,,Does this count as physical intimacy?
+Dialogue: 0,0:13:59.60,0:14:03.96,Default,Akari,0,0,0,,I-It sure does!
+Dialogue: 0,0:14:09.23,0:14:12.37,Default,Takuma,0,0,0,,I wonder what they're talking about.
+Dialogue: 0,0:14:15.44,0:14:17.73,Internal,Akari,0,0,0,,My heart runneth over.
+Dialogue: 0,0:14:21.71,0:14:23.88,Default,Mina,0,0,0,,May I ask another favor?
+Dialogue: 0,0:14:23.88,0:14:24.73,Default,Akari,0,0,0,,Of course.
+Dialogue: 0,0:14:25.17,0:14:29.86,Default,Mina,0,0,0,,I want you to hold on to this data, \Nin case anything happens.
+Dialogue: 0,0:14:29.86,0:14:31.37,Default,Akari,0,0,0,,I get it.
+Dialogue: 0,0:14:31.37,0:14:34.74,Default,Akari,0,0,0,,But this can't be big \Nenough for a full backup.
+Dialogue: 0,0:14:35.14,0:14:40.45,Default,Mina,0,0,0,,No problem. The data necessary for a \Nrestoration is automatically stored on a server.
+Dialogue: 0,0:14:40.45,0:14:41.50,Default,Akari,0,0,0,,Oh, okay.
+Dialogue: 0,0:14:42.05,0:14:44.73,Internal,Akari,0,0,0,,Then, what's this?
+Dialogue: 0,0:14:47.00,0:14:47.76,Default,Akari,0,0,0,,All right.
+Dialogue: 0,0:14:48.41,0:14:50.08,Default,Akari,0,0,0,,I'll look after it.
+Dialogue: 0,0:14:50.08,0:14:51.51,Default,Mina,0,0,0,,I am in your hands.
+Dialogue: 0,0:14:53.65,0:14:55.91,Internal,Akari,0,0,0,,This was a gift from someone else, but...
+Dialogue: 0,0:14:55.91,0:14:57.14,Sign,text,0,0,0,,{\pos(346.667,266.222)\c&HFFFFFF&}It was in her bag the whole time.
+Dialogue: 0,0:14:57.14,0:14:58.51,Default,Mina,0,0,0,,What is this?
+Dialogue: 0,0:14:58.51,0:15:00.37,Default,Akari,0,0,0,,It's called solid perfume.
+Dialogue: 0,0:15:00.37,0:15:02.90,Default,Akari,0,0,0,,It comes in all sorts of scents.
+Dialogue: 0,0:15:02.90,0:15:06.52,Default,Akari,0,0,0,,You take a little, and spread \Nit on your wrist or wherever.
+Dialogue: 0,0:15:08.53,0:15:11.57,Default,Akari,0,0,0,,And a pleasant-smelling girl is born!
+Dialogue: 0,0:15:11.57,0:15:13.53,Default,Mina,0,0,0,,A pleasant-smelling girl.
+Dialogue: 0,0:15:13.77,0:15:14.88,Default,Akari,0,0,0,,Want to try some?
+Dialogue: 0,0:15:14.88,0:15:15.78,Default,Mina,0,0,0,,I will.
+Dialogue: 0,0:15:16.07,0:15:17.97,Default,Akari,0,0,0,,Take a little...
+Dialogue: 0,0:15:21.77,0:15:24.08,Internal Top,voice,0,0,0,,Foreign material attached to finger.
+Dialogue: 0,0:15:24.08,0:15:26.30,Internal Top,voice,0,0,0,,Please remove it immediately.
+Dialogue: 0,0:15:26.30,0:15:27.54,Default,Akari,0,0,0,,What's going on?
+Dialogue: 0,0:15:27.54,0:15:29.67,Default,Mina,0,0,0,,It is a hygiene-related warning.
+Dialogue: 0,0:15:30.00,0:15:33.31,Default,Mina,0,0,0,,It will happen continuously \Nif I spread this on my wrist.
+Dialogue: 0,0:15:33.68,0:15:36.14,Default,Akari,0,0,0,,S-Spread it somewhere else!
+Dialogue: 0,0:15:41.64,0:15:44.84,Internal,Akari,0,0,0,,This precious memory \Nmight be lost someday.
+Dialogue: 0,0:15:44.84,0:15:46.49,Internal,Akari,0,0,0,,I can't tell Onii-chan about it.
+Dialogue: 0,0:15:46.91,0:15:48.19,Internal,Akari,0,0,0,,I'm sure it contains...
+Dialogue: 0,0:15:48.19,0:15:50.19,Sign,text (large),0,0,0,,{\an8\bord2\fs25\c&HADADB5&\b0\3c&H353535&}Onii-chan - Cell phone
+Dialogue: 0,0:15:50.88,0:15:52.52,Default,Akari,0,0,0,,Hello, Onii-chan?
+Dialogue: 0,0:15:52.52,0:15:54.38,Default,Akari,0,0,0,,You can come home now.
+Dialogue: 0,0:15:54.70,0:15:55.40,Default,Akari,0,0,0,,Yeah.
+Dialogue: 0,0:16:00.69,0:16:02.14,Default,Takuma,0,0,0,,I'm home.
+Dialogue: 0,0:16:02.14,0:16:04.71,Default,Mina,0,0,0,,Welcome home, Takuma-sama.
+Dialogue: 0,0:16:04.99,0:16:06.39,Default,Takuma,0,0,0,,Akari left?
+Dialogue: 0,0:16:06.39,0:16:07.18,Default,Mina,0,0,0,,Yes.
+Dialogue: 0,0:16:07.18,0:16:10.46,Default,Takuma,0,0,0,,She could have tried \Nsome of your food first.
+Dialogue: 0,0:16:10.99,0:16:12.97,Default,Takuma,0,0,0,,What did you and she talk about?
+Dialogue: 0,0:16:15.71,0:16:19.97,Default,Mina,0,0,0,,Conversation between girls is secret. Shh.
+Dialogue: 0,0:16:24.05,0:16:26.07,Default,Takuma,0,0,0,,Did you mean to do this?
+Dialogue: 0,0:16:27.35,0:16:29.82,Default,Mina,0,0,0,,It is secret. Shh.
+Dialogue: 0,0:16:31.14,0:16:33.87,Default,Takuma,0,0,0,,W-Well, secret {\i1}is{\i0} secret.
+Dialogue: 0,0:16:34.32,0:16:37.81,Default,Mina,0,0,0,,Dinner will be ready soon, \Nso please wait a bit.
+Dialogue: 0,0:16:37.81,0:16:38.32,Default,Takuma,0,0,0,,Sure.
+Dialogue: 0,0:16:46.39,0:16:47.51,Default,Mina,0,0,0,,Takuma-sama.
+Dialogue: 0,0:16:48.33,0:16:50.63,Default,Mina,0,0,0,,It is dangerous to approach during cooking.
+Dialogue: 0,0:16:51.23,0:16:52.63,Default,Takuma,0,0,0,,Sorry to get in your way.
+Dialogue: 0,0:16:52.63,0:16:55.40,Default,Mina,0,0,0,,It is no problem, provided \Nyou say something first.
+Dialogue: 0,0:16:56.63,0:17:00.00,Default,Takuma,0,0,0,,Can I eat a little later?
+Dialogue: 0,0:17:00.00,0:17:01.54,Default,Mina,0,0,0,,No problem.
+Dialogue: 0,0:17:08.47,0:17:10.65,Default,Takuma,0,0,0,,Wh-What was that sound?
+Dialogue: 0,0:17:10.65,0:17:13.44,Default,Mina,0,0,0,,A message has arrived from Akari-sama.
+Dialogue: 0,0:17:14.25,0:17:16.19,Default,Takuma,0,0,0,,You exchanged IDs?
+Dialogue: 0,0:17:16.19,0:17:19.52,Top,Mina,0,0,0,,Yes, she is giving me some advice.
+Dialogue: 0,0:17:16.34,0:17:17.13,Sign,text (white),0,0,0,,{\an1\fs25\bord5\blur2\pos(391,312)}Did Onii-chan \Neat the carrots?
+Dialogue: 0,0:17:17.13,0:17:18.91,Sign,text (white),0,0,0,,{\an1\fs25\bord5\blur2\pos(390,140)}Did Onii-chan \Neat the carrots?
+Dialogue: 0,0:17:17.13,0:17:18.91,Sign,text (green),0,0,0,,{\an1\fs25\bord5\blur2\3c&H99E0A3&\pos(339,307)}Yes. He seemed pleased \Nwith the added honey.
+Dialogue: 0,0:17:18.91,0:17:19.05,Sign,text (white),0,0,0,,{\an1\fs25\bord5\blur2\pos(96,277)}That's good.♥
+Dialogue: 0,0:17:19.05,0:17:19.80,Sign,text (white),0,0,0,,{\an1\fs25\bord5\blur2\pos(98,201)}That's good.♥
+Dialogue: 0,0:17:19.05,0:17:19.80,Sign,text (green),0,0,0,,{\an1\fs25\bord5\blur2\3c&HA2EABC&\pos(110.4,306)}It is an effective source \Nof vitamin A.
+Dialogue: 0,0:17:19.80,0:17:21.72,Sign,text (white),0,0,0,,{\fade(000,700)\an1\fs25\bord5\blur2\pos(97,63)}That's good.♥
+Dialogue: 0,0:17:19.80,0:17:21.72,Sign,text (green),0,0,0,,{\fade(000,700)\an1\fs25\bord5\blur2\3c&HA2EABC&\pos(109.4,169)}It is an effective source \Nof vitamin A.
+Dialogue: 0,0:17:19.80,0:17:21.72,Sign,text (white),0,0,0,,{\fade(000,700)\an1\fs25\bord5\blur2\pos(113,307)}Oh yeah, \NI forgot to mention \Nthis before...
+Dialogue: 0,0:17:19.95,0:17:21.07,Default,Takuma,0,0,0,,Huh.
+Dialogue: 0,0:17:21.95,0:17:23.30,Default,Takuma,0,0,0,,What sort of things did you—
+Dialogue: 0,0:17:23.30,0:17:24.26,Default,Mina,0,0,0,,Takuma-sama.
+Dialogue: 0,0:17:24.79,0:17:28.72,Default,Mina,0,0,0,,Is your birthday May 21st?
+Dialogue: 0,0:17:28.72,0:17:30.02,Default,Takuma,0,0,0,,Y-Yeah.
+Dialogue: 0,0:17:31.66,0:17:32.73,Default,Takuma,0,0,0,,What's up?
+Dialogue: 0,0:17:32.73,0:17:34.30,Default,Mina,0,0,0,,A surprise.
+Dialogue: 0,0:17:35.42,0:17:37.30,Default,Mina,0,0,0,,I want it to be a secret.
+Dialogue: 0,0:17:37.30,0:17:38.75,Default,Takuma,0,0,0,,Huh.
+Dialogue: 0,0:17:38.75,0:17:40.55,Internal,Takuma,0,0,0,,She's planning to surprise me.
+Dialogue: 0,0:17:41.48,0:17:44.49,Default,Takuma,0,0,0,,On that note, do you have \Na birthday, Mina-chan?
+Dialogue: 0,0:17:44.49,0:17:46.21,Default,Mina,0,0,0,,Not as a fixed date, no.
+Dialogue: 0,0:17:46.73,0:17:49.94,Default,Takuma,0,0,0,,Okay. Maybe we should pick one.
+Dialogue: 0,0:17:49.94,0:17:52.23,Default,Takuma,0,0,0,,Do you know what day you were made?
+Dialogue: 0,0:17:52.23,0:17:55.74,Default,Mina,0,0,0,,I was manufactured four \Nyears ago, on December 12th.
+Dialogue: 0,0:17:55.74,0:17:58.25,Default,Takuma,0,0,0,,Then that day's your birthday.
+Dialogue: 0,0:17:58.25,0:17:59.45,Default,Mina,0,0,0,,Is it?
+Dialogue: 0,0:17:59.45,0:18:00.40,Default,Takuma,0,0,0,,Mhm.
+Dialogue: 0,0:18:01.70,0:18:02.72,Default,Takuma,0,0,0,,A message?
+Dialogue: 0,0:18:02.72,0:18:03.42,Default,Mina,0,0,0,,Yes.
+Dialogue: 0,0:18:03.42,0:18:04.70,Default,Takuma,0,0,0,,What are you discussing?
+Dialogue: 0,0:18:05.03,0:18:07.56,Default,Mina,0,0,0,,Conversation between girls is secret.
+Dialogue: 0,0:18:07.56,0:18:09.09,Default,Takuma,0,0,0,,I'm so curious.
+Dialogue: 0,0:18:10.63,0:18:14.14,Default,Mina,0,0,0,,I received a piece of \Nadvice regarding you.
+Dialogue: 0,0:18:14.14,0:18:15.71,Default,Takuma,0,0,0,,What is it?
+Dialogue: 0,0:18:15.71,0:18:21.16,Default,Mina,0,0,0,,She said that smelling someone's hair for \N21 minutes straight is downright creepy.
+Dialogue: 0,0:18:21.16,0:18:24.22,Default,Takuma,0,0,0,,That's not advice, it's a comment.
+Dialogue: 0,0:18:24.22,0:18:26.03,Default,Mina,0,0,0,,It is a comment?
+Dialogue: 0,0:18:26.03,0:18:29.10,Internal,Takuma,0,0,0,,I had her mute her outgoing \Nand incoming alerts.
+Dialogue: 0,0:18:33.84,0:18:34.98,Default,Takuma,0,0,0,,I'm home.
+Dialogue: 0,0:18:35.40,0:18:37.03,Default,Mina,0,0,0,,Welcome home.
+Dialogue: 0,0:18:38.27,0:18:40.24,Default,Takuma,0,0,0,,What's for dinner tonight?
+Dialogue: 0,0:18:48.74,0:18:50.00,Default,Mina,0,0,0,,Are you all right?
+Dialogue: 0,0:18:50.00,0:18:52.50,Default,Takuma,0,0,0,,Wh-What are you wearing?
+Dialogue: 0,0:18:52.50,0:18:54.82,Default,Mina,0,0,0,,Akari-sama bought it for me.
+Dialogue: 0,0:18:54.82,0:18:57.26,Default,Takuma,0,0,0,,Oh yeah, she said something about that.
+Dialogue: 0,0:18:57.40,0:19:00.19,Sign,text (upper left),0,0,0,,{\fade(700,500)\bord3\blur2\c&HFFFFFF&\pos(241,98)\frz11.53\b0\3c&H584A49&}Akari
+Dialogue: 0,0:18:57.40,0:19:00.19,Sign,text (white),0,0,0,,{\fade(700,500)\an1\fs15\bord5\blur2\frz13.99\frx10\fry8\pos(252,200)}Can I go shopping \Nwith Mina-chan?
+Dialogue: 0,0:18:57.40,0:19:00.19,Sign,text (green),0,0,0,,{\fade(700,500)\an1\fs15\bord5\blur2\frx10\fry8\pos(394,246)\frz16.29\3c&HD0F1DD&}Sure. \NI'll let her \Nknow.
+Dialogue: 0,0:19:02.76,0:19:04.63,Default,Takuma,0,0,0,,Oww...
+Dialogue: 0,0:19:05.28,0:19:06.26,Default,Takuma,0,0,0,,H-Hey...
+Dialogue: 0,0:19:10.83,0:19:13.38,Default,Takuma,0,0,0,,You look really good!
+Dialogue: 0,0:19:13.38,0:19:14.91,Default,Mina,0,0,0,,This is to your taste?
+Dialogue: 0,0:19:14.91,0:19:15.83,Default,Takuma,0,0,0,,Yeah!
+Dialogue: 0,0:19:15.83,0:19:17.44,Default,Mina,0,0,0,,That is good to hear.
+Dialogue: 0,0:19:18.08,0:19:20.24,Default,Mina,0,0,0,,As there are many more clothes.
+Dialogue: 0,0:19:20.78,0:19:21.79,Default,Takuma,0,0,0,,Whoa!
+Dialogue: 0,0:19:22.45,0:19:25.16,Default,Mina,0,0,0,,Could you tell me which \Narticles are your favorites?
+Dialogue: 0,0:19:30.86,0:19:32.20,Default,Takuma,0,0,0,,Hello, Akari?
+Dialogue: 0,0:19:32.20,0:19:33.36,Internal,Akari,0,0,0,,What?
+Dialogue: 0,0:19:33.36,0:19:36.64,Default,Akari,0,0,0,,Thanks for buying so much \Nfor her. I'll pay you back.
+Dialogue: 0,0:19:36.64,0:19:40.80,Default,Akari,0,0,0,,Nah, shopping with Mina-san \Nis all sorts of fun.
+Dialogue: 0,0:19:41.28,0:19:44.57,Default,Akari,0,0,0,,The relationship you \Ntwo have is adorable.
+Dialogue: 0,0:19:44.57,0:19:47.23,Default,Akari,0,0,0,,Sorry to poke my nose \Ninto your personal life.
+Dialogue: 0,0:19:47.23,0:19:49.14,Internal,Takuma,0,0,0,,I don't really mind.
+Dialogue: 0,0:19:49.14,0:19:50.06,Internal,Takuma,0,0,0,,Except I do.
+Dialogue: 0,0:19:50.87,0:19:53.26,Default,Takuma,0,0,0,,Keep on teaching her stuff.
+Dialogue: 0,0:19:53.26,0:19:58.82,Default,Takuma,0,0,0,,When Mina-chan does things I don't \Nsee coming, it makes me happy.
+Dialogue: 0,0:19:59.27,0:20:04.81,Default,Takuma,0,0,0,,When someone learns all about the world, \Nand still decides they like me the best,
+Dialogue: 0,0:20:04.81,0:20:06.15,Default,Takuma,0,0,0,,aren't they the one I marry?
+Dialogue: 0,0:20:07.41,0:20:09.83,Default,Takuma,0,0,0,,And so, to that end...
+Dialogue: 0,0:20:15.00,0:20:16.46,Internal,Akari,0,0,0,,Wh-What's wrong?!
+Dialogue: 0,0:20:16.46,0:20:18.11,Default,Mina,0,0,0,,I will try on other clothes.
+Dialogue: 0,0:20:18.11,0:20:19.70,Default,Takuma,0,0,0,,W-Wait a minute!
+Dialogue: 0,0:20:19.70,0:20:22.52,Default,Takuma,0,0,0,,Don't undress {\i1}here{\i0}!
+Dialogue: 0,0:20:23.72,0:20:29.72,Sign,text (upper left yellow),0,0,0,,{\bord2\pos(63,15)\c&H19D8EA&\3c&H907317&}Asaobi
+Dialogue: 0,0:20:23.72,0:20:29.72,Sign,text (upper left; white background),0,0,0,,{\bord2\fs10\pos(191,23)}Seeking {\c&H9721D5&}100 {\c&H000000&}happy married couples!!\N{\c&HFFFFFF&\3c&HBF5F84&}To convey the words "Thank you"
+Dialogue: 0,0:20:23.72,0:20:29.72,Sign,text (lower right),0,0,0,,{\fs17\bord2\shad2\c&H9721D5&\4c&H000000&\pos(436,256)}What's the key {\shad0\c&H000000&}to a happy relationship?!
+Dialogue: 0,0:20:25.75,0:20:29.23,Default,TV announcer,0,0,0,,The key to a happy relationship \Nis all about bathing together!
+Dialogue: 0,0:20:29.72,0:20:33.23,Internal,TV announcer,0,0,0,,All you couples out there, \Ntry sharing a bath!
+Dialogue: 0,0:20:33.56,0:20:35.88,Default,Takuma,0,0,0,,A shared bath sounds great.
+Dialogue: 0,0:20:35.88,0:20:38.14,Default,Takuma,0,0,0,,I'd love to try that.
+Dialogue: 0,0:20:38.14,0:20:40.21,Default,Mina,0,0,0,,Shall we bathe together?
+Dialogue: 0,0:20:40.21,0:20:43.24,Default,Takuma,0,0,0,,Huh?! Y-You could handle that?
+Dialogue: 0,0:20:43.24,0:20:50.46,Default,Mina,0,0,0,,My model has cleared temperature \Nresistance tests from -57˚C to 98˚C.
+Dialogue: 0,0:20:50.94,0:20:53.75,Default,Mina,0,0,0,,The heat of a bath will pose no challenge.
+Dialogue: 0,0:20:54.60,0:20:57.50,Default,Mina,0,0,0,,The Mina Series is uncompromising \Nwhen it comes to water resistance.
+Dialogue: 0,0:20:57.50,0:21:00.02,Default,Mina,0,0,0,,The top model, Super Mina,
+Dialogue: 0,0:20:59.23,0:21:06.26,Sign,text,0,0,0,,{\bord2}Congrats on a successful crossing!
+Dialogue: 0,0:21:00.02,0:21:04.91,Default,Mina,0,0,0,,passed a durability test by traversing the \Nbottom of the Akashi Straight on foot.
+Dialogue: 0,0:21:04.91,0:21:06.26,Default,Takuma,0,0,0,,That's {\i1}too{\i0} uncompromising.
+Dialogue: 0,0:21:06.26,0:21:08.45,Default,Mina,0,0,0,,In terms of getting into a bath,
+Dialogue: 0,0:21:08.45,0:21:11.76,Default,Mina,0,0,0,,one could say I am far more \Nsuitable than a human woman.
+Dialogue: 0,0:21:12.21,0:21:14.37,Default,Takuma,0,0,0,,O-Okay then...
+Dialogue: 0,0:21:14.37,0:21:15.90,Default,Takuma,0,0,0,,I mean... shall we?
+Dialogue: 0,0:21:15.90,0:21:17.02,Default,Mina,0,0,0,,Yes.
+Dialogue: 0,0:21:18.25,0:21:21.79,Default,Mina,0,0,0,,It was suggested on television \Nearlier that we scrub one another.
+Dialogue: 0,0:21:21.79,0:21:24.78,Default,Takuma,0,0,0,,L-Let's just take things \None step at a time.
+Dialogue: 0,0:21:25.23,0:21:26.67,Default,Mina,0,0,0,,Very well.
+Dialogue: 0,0:21:28.32,0:21:30.28,Internal,Takuma,0,0,0,,Oh man, this is wild.
+Dialogue: 0,0:21:30.28,0:21:32.66,Default,Mina,0,0,0,,Takuma-sama, what is the matter?
+Dialogue: 0,0:21:32.66,0:21:34.29,Default,Takuma,0,0,0,,Oh, n-nothing.
+Dialogue: 0,0:21:36.70,0:21:38.44,Internal,Takuma,0,0,0,,Two minutes in, and I was dizzy.
+Dialogue: 0,0:21:38.44,0:21:39.52,Default,Mina,0,0,0,,Takuma-sama.
+Dialogue: 0,0:21:40.79,0:21:44.27,Internal,Takuma,0,0,0,,B-baggy loungewear!
+Dialogue: 0,0:21:45.37,0:21:46.73,Default,Takuma,0,0,0,,What's wrong?
+Dialogue: 0,0:21:46.73,0:21:48.02,Default,Mina,0,0,0,,My abdomen.
+Dialogue: 0,0:21:48.02,0:21:49.39,Default,Takuma,0,0,0,,Huh? Are you okay?
+Dialogue: 0,0:21:51.24,0:21:55.07,Default,Mina,0,0,0,,I apologize. It seems my thermal \Ncompartment was open slightly.
+Dialogue: 0,0:21:55.07,0:21:56.63,Default,Takuma,0,0,0,,Is your body okay?
+Dialogue: 0,0:21:56.63,0:21:57.94,Default,Mina,0,0,0,,No problem.
+Dialogue: 0,0:21:59.56,0:22:00.87,Default,Takuma,0,0,0,,That's good!
+Dialogue: 0,0:22:01.30,0:22:02.12,Default,Mina,0,0,0,,Yes.
+Dialogue: 0,0:23:35.89,0:23:36.67,Default,Mina,0,0,0,,Next time.
+Dialogue: 0,0:23:36.47,0:23:40.27,Eptitle,text,0,0,0,,{\fade(700,500)\bord2\fs20\blur1\pos(323.582,149.564)}#04 {\c&H965FE1&}My Wife{\c&HD0A033&} Changed {\c&H965FE1&}into a {\c&HD0A033&}Swimsuit
+Dialogue: 0,0:23:36.67,0:23:39.13,Default,Takuma,0,0,0,,If my wife changed into a swimsuit.
+
+
