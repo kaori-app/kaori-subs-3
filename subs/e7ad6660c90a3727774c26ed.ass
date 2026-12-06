@@ -1,0 +1,786 @@
+[Script Info]
+Title: Fune wo Amu 02
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1280
+PlayResY: 720
+LayoutResX: 1280
+LayoutResY: 720
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,ITC Stone Sans Std Medium,50,&H00F8F8FB,&H000000FF,&H001E2D15,&HB4000000,-1,0,0,0,100,100,0,0,1,2.7,1.25,2,90,90,35,1
+Style: signs,ITC Stone Sans Std Medium,50,&H00F8F8FB,&H000000FF,&H001E2D15,&HB4000000,-1,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: title,Day Roman,50,&H00F8F8FB,&H000000FF,&H001E2D15,&HB4000000,-1,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: OP,Iskoola Pota,35,&H00980005,&H000000FF,&H00FFFFFF,&HB4000000,-1,0,0,0,95,100,0,0,1,0,0,3,40,40,20,1
+Style: OP bottom,Iskoola Pota,35,&H00FFFFFF,&H000000FF,&H00FFFFFF,&HB4000000,-1,0,0,0,95,100,0,0,1,2,0,3,40,40,20,1
+Style: ED,Latienne Becker Med,45,&H00FFFFFF,&H000000FF,&H00422011,&HB4000000,0,-1,0,0,100,100,0,0,1,0,0,1,35,35,15,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.00,0:00:04.92,title,,0,0,0,,{\pos(640,150)\fscx175\fscy175\c&HE6E6E6&\blur0.7\t(2920,0,2,\c&HFFFFFF&\alpha&HFF&)}Encounter
+Dialogue: 0,0:00:06.84,0:00:09.18,signs,,0,0,0,,{\pos(461,118)\fscx36\fscy36\fnPlaytime With Hot Toddies\fsp1\b0\shad1.5\c&H7CDEFB&\4c&H3F769A&\4a&H78&\blur0.65}G{\c&H77DEFB&\4c&H3B7194&}a{\c&H72DFFC&\4c&H386C8F&}r{\c&H6CDFFC&\4c&H346789&}d{\c&H67DFFC&\4c&H306283&}e{\c&H62E0FC&\4c&H2C5D7E&}n {\c&H58E0FD&\4c&H255472&}o{\c&H53E1FD&\4c&H214F6D&}f {\c&H48E1FE&\4c&H1A4561&}S{\c&H43E2FE&\4c&H16405C&}e{\c&H3EE2FE&\4c&H123B56&}v{\c&H43E2FE&\4c&H16405C&}e{\c&H49E2FD&\4c&H1A4561&}n {\c&H53E3FD&\4c&H214F6D&}T{\c&H59E3FC&\4c&H255472&}r{\c&H5EE3FC&\4c&H285878&}e{\c&H63E3FC&\4c&H2C5D7E&}a{\c&H69E3FB&\4c&H306283&}s{\c&H6EE4FB&\4c&H346789&}u{\c&H73E4FB&\4c&H386C8F&}r{\c&H79E4FA&\4c&H3B7194&}e{\c&H7EE4FA&\4c&H3F769A&}s
+Dialogue: 5,0:00:07.30,0:00:09.18,Default,,0,0,0,,Sir! Here you go.
+Dialogue: 5,0:00:09.84,0:00:11.01,Default,,0,0,0,,Thank you.
+Dialogue: 5,0:00:11.89,0:00:15.93,Default,,0,0,0,,Now that we all have drinks, let's raise our glasses!
+Dialogue: 5,0:00:15.93,0:00:16.93,Default,,0,0,0,,Hold on.
+Dialogue: 5,0:00:17.27,0:00:18.89,Default,,0,0,0,,We need to introduce everyone first.
+Dialogue: 5,0:00:19.69,0:00:20.77,Default,,0,0,0,,You're right.
+Dialogue: 5,0:00:21.90,0:00:22.98,Default,,0,0,0,,Let me reintroduce myself.
+Dialogue: 5,0:00:23.36,0:00:26.03,Default,,0,0,0,,I'm the editor-in-chief of the \NDictionary Editorial Department, Araki.
+Dialogue: 5,0:00:26.03,0:00:29.74,Default,,0,0,0,,I'm retiring soon, but I'll be sure to pop by as much as I can.
+Dialogue: 5,0:00:29.74,0:00:31.78,Default,,0,0,0,,We're going to miss him.
+Dialogue: 5,0:00:31.78,0:00:34.53,Default,,0,0,0,,Nishioka is... well, as you can see.
+Dialogue: 5,0:00:34.53,0:00:36.54,Default,,0,0,0,,That's it?!
+Dialogue: 5,0:00:36.54,0:00:38.45,Default,,0,0,0,,And over there is Sasaki.
+Dialogue: 5,0:00:38.45,0:00:42.75,Default,,0,0,0,,She's a contract worker mostly in charge of organizing and sorting documents.
+Dialogue: 5,0:00:42.75,0:00:44.04,Default,,0,0,0,,I'm Sasaki.
+Dialogue: 5,0:00:45.50,0:00:46.63,Default,,0,0,0,,I'm Majime.
+Dialogue: 5,0:00:46.63,0:00:48.84,Default,,0,0,0,,And this is Mr. Matsumoto.
+Dialogue: 5,0:00:48.84,0:00:53.05,Default,,0,0,0,,He supervises most of the dictionaries we publish.
+Dialogue: 5,0:00:53.05,0:00:56.35,Default,,0,0,0,,I'm Matsumoto. Pleased to meet you.
+Dialogue: 5,0:00:56.64,0:00:57.72,Default,,0,0,0,,I'm Majime.
+Dialogue: 5,0:00:57.72,0:00:59.23,Default,,0,0,0,,The pleasure is mine.
+Dialogue: 5,0:00:59.23,0:01:01.56,Default,,0,0,0,,Majime, loosen up a little!
+Dialogue: 5,0:01:01.56,0:01:04.77,Default,,0,0,0,,This is {\i1}your{\i0} welcoming party, so stop being so nervous.
+Dialogue: 5,0:01:04.77,0:01:07.57,Default,,0,0,0,,Right. I'm sorry.
+Dialogue: 5,0:01:14.20,0:01:15.12,Default,,0,0,0,,What is it?
+Dialogue: 5,0:01:15.12,0:01:17.70,Default,,0,0,0,,Oh, it's nothing. Just...
+Dialogue: 5,0:01:18.08,0:01:19.66,Default,,0,0,0,,Oh, this?
+Dialogue: 5,0:01:19.66,0:01:21.54,Default,,0,0,0,,It's my vocabulary list.
+Dialogue: 5,0:01:21.54,0:01:26.75,Default,,0,0,0,,Whenever I find a new word or meaning, I write it down in this list.
+Dialogue: 5,0:01:27.34,0:01:29.63,Default,,0,0,0,,I've been doing it for years now.
+Dialogue: 5,0:01:29.63,0:01:31.38,Default,,0,0,0,,I can't leave without it.
+Dialogue: 5,0:01:34.01,0:01:45.02,Default,chapter,0,0,0,,{OP}
+Dialogue: 0,0:01:45.02,0:01:48.48,title,,0,0,0,,{\pos(640,20)\c&H000000&\alpha&HFF&\blur3\t(0,400,\alpha&H00&\blur0.5)}T{\alpha&HFF&\blur3\t(101,501,\alpha&H00&\blur0.5)}h{\alpha&HFF&\blur3\t(202,602,\alpha&H00&\blur0.5)}e {\alpha&HFF&\blur3\t(303,703,\alpha&H00&\blur0.5)}G{\alpha&HFF&\blur3\t(404,804,\alpha&H00&\blur0.5)}r{\alpha&HFF&\blur3\t(505,905,\alpha&H00&\blur0.5)}e{\alpha&HFF&\blur3\t(606,1006,\alpha&H00&\blur0.5)}a{\alpha&HFF&\blur3\t(708,1108,\alpha&H00&\blur0.5)}t {\alpha&HFF&\blur3\t(809,1209,\alpha&H00&\blur0.5)}P{\alpha&HFF&\blur3\t(910,1310,\alpha&H00&\blur0.5)}a{\alpha&HFF&\blur3\t(1011,1411,\alpha&H00&\blur0.5)}s{\alpha&HFF&\blur3\t(1112,1512,\alpha&H00&\blur0.5)}s{\alpha&HFF&\blur3\t(1213,1613,\alpha&H00&\blur0.5)}a{\alpha&HFF&\blur3\t(1314,1714,\alpha&H00&\blur0.5)}g{\alpha&HFF&\blur3\t(1416,1816,\alpha&H00&\blur0.5)}e
+Dialogue: 1,0:01:48.48,0:01:51.24,OP,,0,0,0,,{\alpha&HFF&\blur0.45\t(0,120,\alpha&H00&)\t(2250,2370,\alpha&HFF&)}O{\alpha&HFF&\t(16,136,\alpha&H00&)\t(2266,2386,\alpha&HFF&)}n {\alpha&HFF&\t(33,153,\alpha&H00&)\t(2283,2403,\alpha&HFF&)}a {\alpha&HFF&\t(49,169,\alpha&H00&)\t(2299,2419,\alpha&HFF&)}q{\alpha&HFF&\t(66,186,\alpha&H00&)\t(2316,2436,\alpha&HFF&)}u{\alpha&HFF&\t(82,202,\alpha&H00&)\t(2332,2452,\alpha&HFF&)}i{\alpha&HFF&\t(99,219,\alpha&H00&)\t(2349,2469,\alpha&HFF&)}e{\alpha&HFF&\t(115,235,\alpha&H00&)\t(2365,2485,\alpha&HFF&)}t {\alpha&HFF&\t(132,252,\alpha&H00&)\t(2382,2502,\alpha&HFF&)}d{\alpha&HFF&\t(148,268,\alpha&H00&)\t(2398,2518,\alpha&HFF&)}r{\alpha&HFF&\t(165,285,\alpha&H00&)\t(2415,2535,\alpha&HFF&)}e{\alpha&HFF&\t(181,301,\alpha&H00&)\t(2431,2551,\alpha&HFF&)}a{\alpha&HFF&\t(198,318,\alpha&H00&)\t(2448,2568,\alpha&HFF&)}m{\alpha&HFF&\t(214,334,\alpha&H00&)\t(2464,2584,\alpha&HFF&)}l{\alpha&HFF&\t(231,351,\alpha&H00&)\t(2481,2601,\alpha&HFF&)}i{\alpha&HFF&\t(247,367,\alpha&H00&)\t(2497,2617,\alpha&HFF&)}k{\alpha&HFF&\t(264,384,\alpha&H00&)\t(2514,2634,\alpha&HFF&)}e {\alpha&HFF&\t(280,400,\alpha&H00&)\t(2530,2650,\alpha&HFF&)}m{\alpha&HFF&\t(297,417,\alpha&H00&)\t(2547,2667,\alpha&HFF&)}o{\alpha&HFF&\t(313,433,\alpha&H00&)\t(2563,2683,\alpha&HFF&)}r{\alpha&HFF&\t(330,450,\alpha&H00&)\t(2580,2700,\alpha&HFF&)}n{\alpha&HFF&\t(346,466,\alpha&H00&)\t(2596,2716,\alpha&HFF&)}i{\alpha&HFF&\t(363,483,\alpha&H00&)\t(2613,2733,\alpha&HFF&)}n{\alpha&HFF&\t(380,500,\alpha&H00&)\t(2630,2750,\alpha&HFF&)}g
+Dialogue: 0,0:01:48.48,0:01:51.24,OP bottom,,0,0,0,,{\alpha&HFF&\blur0.45\t(0,120,\alpha&H00&)\t(2250,2370,\alpha&HFF&)}O{\alpha&HFF&\t(16,136,\alpha&H00&)\t(2266,2386,\alpha&HFF&)}n {\alpha&HFF&\t(33,153,\alpha&H00&)\t(2283,2403,\alpha&HFF&)}a {\alpha&HFF&\t(49,169,\alpha&H00&)\t(2299,2419,\alpha&HFF&)}q{\alpha&HFF&\t(66,186,\alpha&H00&)\t(2316,2436,\alpha&HFF&)}u{\alpha&HFF&\t(82,202,\alpha&H00&)\t(2332,2452,\alpha&HFF&)}i{\alpha&HFF&\t(99,219,\alpha&H00&)\t(2349,2469,\alpha&HFF&)}e{\alpha&HFF&\t(115,235,\alpha&H00&)\t(2365,2485,\alpha&HFF&)}t {\alpha&HFF&\t(132,252,\alpha&H00&)\t(2382,2502,\alpha&HFF&)}d{\alpha&HFF&\t(148,268,\alpha&H00&)\t(2398,2518,\alpha&HFF&)}r{\alpha&HFF&\t(165,285,\alpha&H00&)\t(2415,2535,\alpha&HFF&)}e{\alpha&HFF&\t(181,301,\alpha&H00&)\t(2431,2551,\alpha&HFF&)}a{\alpha&HFF&\t(198,318,\alpha&H00&)\t(2448,2568,\alpha&HFF&)}m{\alpha&HFF&\t(214,334,\alpha&H00&)\t(2464,2584,\alpha&HFF&)}l{\alpha&HFF&\t(231,351,\alpha&H00&)\t(2481,2601,\alpha&HFF&)}i{\alpha&HFF&\t(247,367,\alpha&H00&)\t(2497,2617,\alpha&HFF&)}k{\alpha&HFF&\t(264,384,\alpha&H00&)\t(2514,2634,\alpha&HFF&)}e {\alpha&HFF&\t(280,400,\alpha&H00&)\t(2530,2650,\alpha&HFF&)}m{\alpha&HFF&\t(297,417,\alpha&H00&)\t(2547,2667,\alpha&HFF&)}o{\alpha&HFF&\t(313,433,\alpha&H00&)\t(2563,2683,\alpha&HFF&)}r{\alpha&HFF&\t(330,450,\alpha&H00&)\t(2580,2700,\alpha&HFF&)}n{\alpha&HFF&\t(346,466,\alpha&H00&)\t(2596,2716,\alpha&HFF&)}i{\alpha&HFF&\t(363,483,\alpha&H00&)\t(2613,2733,\alpha&HFF&)}n{\alpha&HFF&\t(380,500,\alpha&H00&)\t(2630,2750,\alpha&HFF&)}g
+Dialogue: 1,0:01:51.24,0:01:54.86,OP,,0,0,0,,{\alpha&HFF&\blur0.45\t(0,120,\alpha&H00&)\t(2890,3010,\alpha&HFF&)}T{\alpha&HFF&\t(11,131,\alpha&H00&)\t(2901,3021,\alpha&HFF&)}h{\alpha&HFF&\t(23,143,\alpha&H00&)\t(2913,3033,\alpha&HFF&)}e {\alpha&HFF&\t(35,155,\alpha&H00&)\t(2925,3045,\alpha&HFF&)}c{\alpha&HFF&\t(47,167,\alpha&H00&)\t(2937,3057,\alpha&HFF&)}r{\alpha&HFF&\t(59,179,\alpha&H00&)\t(2949,3069,\alpha&HFF&)}i{\alpha&HFF&\t(71,191,\alpha&H00&)\t(2961,3081,\alpha&HFF&)}m{\alpha&HFF&\t(83,203,\alpha&H00&)\t(2973,3093,\alpha&HFF&)}s{\alpha&HFF&\t(95,215,\alpha&H00&)\t(2985,3105,\alpha&HFF&)}o{\alpha&HFF&\t(106,226,\alpha&H00&)\t(2996,3116,\alpha&HFF&)}n {\alpha&HFF&\t(118,238,\alpha&H00&)\t(3008,3128,\alpha&HFF&)}s{\alpha&HFF&\t(130,250,\alpha&H00&)\t(3020,3140,\alpha&HFF&)}k{\alpha&HFF&\t(142,262,\alpha&H00&)\t(3032,3152,\alpha&HFF&)}y {\alpha&HFF&\t(154,274,\alpha&H00&)\t(3044,3164,\alpha&HFF&)}s{\alpha&HFF&\t(166,286,\alpha&H00&)\t(3056,3176,\alpha&HFF&)}h{\alpha&HFF&\t(178,298,\alpha&H00&)\t(3068,3188,\alpha&HFF&)}i{\alpha&HFF&\t(190,310,\alpha&H00&)\t(3080,3200,\alpha&HFF&)}n{\alpha&HFF&\t(202,322,\alpha&H00&)\t(3092,3212,\alpha&HFF&)}e{\alpha&HFF&\t(213,333,\alpha&H00&)\t(3103,3223,\alpha&HFF&)}s {\alpha&HFF&\t(225,345,\alpha&H00&)\t(3115,3235,\alpha&HFF&)}t{\alpha&HFF&\t(237,357,\alpha&H00&)\t(3127,3247,\alpha&HFF&)}h{\alpha&HFF&\t(249,369,\alpha&H00&)\t(3139,3259,\alpha&HFF&)}r{\alpha&HFF&\t(261,381,\alpha&H00&)\t(3151,3271,\alpha&HFF&)}o{\alpha&HFF&\t(273,393,\alpha&H00&)\t(3163,3283,\alpha&HFF&)}u{\alpha&HFF&\t(285,405,\alpha&H00&)\t(3175,3295,\alpha&HFF&)}g{\alpha&HFF&\t(297,417,\alpha&H00&)\t(3187,3307,\alpha&HFF&)}h {\alpha&HFF&\t(309,429,\alpha&H00&)\t(3199,3319,\alpha&HFF&)}t{\alpha&HFF&\t(320,440,\alpha&H00&)\t(3210,3330,\alpha&HFF&)}h{\alpha&HFF&\t(332,452,\alpha&H00&)\t(3222,3342,\alpha&HFF&)}e {\alpha&HFF&\t(344,464,\alpha&H00&)\t(3234,3354,\alpha&HFF&)}w{\alpha&HFF&\t(356,476,\alpha&H00&)\t(3246,3366,\alpha&HFF&)}i{\alpha&HFF&\t(368,488,\alpha&H00&)\t(3258,3378,\alpha&HFF&)}n{\alpha&HFF&\t(380,500,\alpha&H00&)\t(3270,3390,\alpha&HFF&)}d{\alpha&HFF&\t(392,512,\alpha&H00&)\t(3282,3402,\alpha&HFF&)}o{\alpha&HFF&\t(404,524,\alpha&H00&)\t(3294,3414,\alpha&HFF&)}w {\alpha&HFF&\t(416,536,\alpha&H00&)\t(3306,3426,\alpha&HFF&)}a{\alpha&HFF&\t(427,547,\alpha&H00&)\t(3317,3437,\alpha&HFF&)}n{\alpha&HFF&\t(439,559,\alpha&H00&)\t(3329,3449,\alpha&HFF&)}d {\alpha&HFF&\t(451,571,\alpha&H00&)\t(3341,3461,\alpha&HFF&)}r{\alpha&HFF&\t(463,583,\alpha&H00&)\t(3353,3473,\alpha&HFF&)}e{\alpha&HFF&\t(475,595,\alpha&H00&)\t(3365,3485,\alpha&HFF&)}f{\alpha&HFF&\t(487,607,\alpha&H00&)\t(3377,3497,\alpha&HFF&)}l{\alpha&HFF&\t(499,619,\alpha&H00&)\t(3389,3509,\alpha&HFF&)}e{\alpha&HFF&\t(511,631,\alpha&H00&)\t(3401,3521,\alpha&HFF&)}c{\alpha&HFF&\t(523,643,\alpha&H00&)\t(3413,3533,\alpha&HFF&)}t{\alpha&HFF&\t(534,654,\alpha&H00&)\t(3424,3544,\alpha&HFF&)}s {\alpha&HFF&\t(546,666,\alpha&H00&)\t(3436,3556,\alpha&HFF&)}o{\alpha&HFF&\t(558,678,\alpha&H00&)\t(3448,3568,\alpha&HFF&)}f{\alpha&HFF&\t(570,690,\alpha&H00&)\t(3460,3580,\alpha&HFF&)}f {\alpha&HFF&\t(582,702,\alpha&H00&)\t(3472,3592,\alpha&HFF&)}m{\alpha&HFF&\t(594,714,\alpha&H00&)\t(3484,3604,\alpha&HFF&)}y {\alpha&HFF&\t(606,726,\alpha&H00&)\t(3496,3616,\alpha&HFF&)}p{\alpha&HFF&\t(618,738,\alpha&H00&)\t(3508,3628,\alpha&HFF&)}e{\alpha&HFF&\t(630,750,\alpha&H00&)\t(3520,3640,\alpha&HFF&)}n
+Dialogue: 0,0:01:51.24,0:01:54.86,OP bottom,,0,0,0,,{\alpha&HFF&\blur0.45\t(0,120,\alpha&H00&)\t(2890,3010,\alpha&HFF&)}T{\alpha&HFF&\t(11,131,\alpha&H00&)\t(2901,3021,\alpha&HFF&)}h{\alpha&HFF&\t(23,143,\alpha&H00&)\t(2913,3033,\alpha&HFF&)}e {\alpha&HFF&\t(35,155,\alpha&H00&)\t(2925,3045,\alpha&HFF&)}c{\alpha&HFF&\t(47,167,\alpha&H00&)\t(2937,3057,\alpha&HFF&)}r{\alpha&HFF&\t(59,179,\alpha&H00&)\t(2949,3069,\alpha&HFF&)}i{\alpha&HFF&\t(71,191,\alpha&H00&)\t(2961,3081,\alpha&HFF&)}m{\alpha&HFF&\t(83,203,\alpha&H00&)\t(2973,3093,\alpha&HFF&)}s{\alpha&HFF&\t(95,215,\alpha&H00&)\t(2985,3105,\alpha&HFF&)}o{\alpha&HFF&\t(106,226,\alpha&H00&)\t(2996,3116,\alpha&HFF&)}n {\alpha&HFF&\t(118,238,\alpha&H00&)\t(3008,3128,\alpha&HFF&)}s{\alpha&HFF&\t(130,250,\alpha&H00&)\t(3020,3140,\alpha&HFF&)}k{\alpha&HFF&\t(142,262,\alpha&H00&)\t(3032,3152,\alpha&HFF&)}y {\alpha&HFF&\t(154,274,\alpha&H00&)\t(3044,3164,\alpha&HFF&)}s{\alpha&HFF&\t(166,286,\alpha&H00&)\t(3056,3176,\alpha&HFF&)}h{\alpha&HFF&\t(178,298,\alpha&H00&)\t(3068,3188,\alpha&HFF&)}i{\alpha&HFF&\t(190,310,\alpha&H00&)\t(3080,3200,\alpha&HFF&)}n{\alpha&HFF&\t(202,322,\alpha&H00&)\t(3092,3212,\alpha&HFF&)}e{\alpha&HFF&\t(213,333,\alpha&H00&)\t(3103,3223,\alpha&HFF&)}s {\alpha&HFF&\t(225,345,\alpha&H00&)\t(3115,3235,\alpha&HFF&)}t{\alpha&HFF&\t(237,357,\alpha&H00&)\t(3127,3247,\alpha&HFF&)}h{\alpha&HFF&\t(249,369,\alpha&H00&)\t(3139,3259,\alpha&HFF&)}r{\alpha&HFF&\t(261,381,\alpha&H00&)\t(3151,3271,\alpha&HFF&)}o{\alpha&HFF&\t(273,393,\alpha&H00&)\t(3163,3283,\alpha&HFF&)}u{\alpha&HFF&\t(285,405,\alpha&H00&)\t(3175,3295,\alpha&HFF&)}g{\alpha&HFF&\t(297,417,\alpha&H00&)\t(3187,3307,\alpha&HFF&)}h {\alpha&HFF&\t(309,429,\alpha&H00&)\t(3199,3319,\alpha&HFF&)}t{\alpha&HFF&\t(320,440,\alpha&H00&)\t(3210,3330,\alpha&HFF&)}h{\alpha&HFF&\t(332,452,\alpha&H00&)\t(3222,3342,\alpha&HFF&)}e {\alpha&HFF&\t(344,464,\alpha&H00&)\t(3234,3354,\alpha&HFF&)}w{\alpha&HFF&\t(356,476,\alpha&H00&)\t(3246,3366,\alpha&HFF&)}i{\alpha&HFF&\t(368,488,\alpha&H00&)\t(3258,3378,\alpha&HFF&)}n{\alpha&HFF&\t(380,500,\alpha&H00&)\t(3270,3390,\alpha&HFF&)}d{\alpha&HFF&\t(392,512,\alpha&H00&)\t(3282,3402,\alpha&HFF&)}o{\alpha&HFF&\t(404,524,\alpha&H00&)\t(3294,3414,\alpha&HFF&)}w {\alpha&HFF&\t(416,536,\alpha&H00&)\t(3306,3426,\alpha&HFF&)}a{\alpha&HFF&\t(427,547,\alpha&H00&)\t(3317,3437,\alpha&HFF&)}n{\alpha&HFF&\t(439,559,\alpha&H00&)\t(3329,3449,\alpha&HFF&)}d {\alpha&HFF&\t(451,571,\alpha&H00&)\t(3341,3461,\alpha&HFF&)}r{\alpha&HFF&\t(463,583,\alpha&H00&)\t(3353,3473,\alpha&HFF&)}e{\alpha&HFF&\t(475,595,\alpha&H00&)\t(3365,3485,\alpha&HFF&)}f{\alpha&HFF&\t(487,607,\alpha&H00&)\t(3377,3497,\alpha&HFF&)}l{\alpha&HFF&\t(499,619,\alpha&H00&)\t(3389,3509,\alpha&HFF&)}e{\alpha&HFF&\t(511,631,\alpha&H00&)\t(3401,3521,\alpha&HFF&)}c{\alpha&HFF&\t(523,643,\alpha&H00&)\t(3413,3533,\alpha&HFF&)}t{\alpha&HFF&\t(534,654,\alpha&H00&)\t(3424,3544,\alpha&HFF&)}s {\alpha&HFF&\t(546,666,\alpha&H00&)\t(3436,3556,\alpha&HFF&)}o{\alpha&HFF&\t(558,678,\alpha&H00&)\t(3448,3568,\alpha&HFF&)}f{\alpha&HFF&\t(570,690,\alpha&H00&)\t(3460,3580,\alpha&HFF&)}f {\alpha&HFF&\t(582,702,\alpha&H00&)\t(3472,3592,\alpha&HFF&)}m{\alpha&HFF&\t(594,714,\alpha&H00&)\t(3484,3604,\alpha&HFF&)}y {\alpha&HFF&\t(606,726,\alpha&H00&)\t(3496,3616,\alpha&HFF&)}p{\alpha&HFF&\t(618,738,\alpha&H00&)\t(3508,3628,\alpha&HFF&)}e{\alpha&HFF&\t(630,750,\alpha&H00&)\t(3520,3640,\alpha&HFF&)}n
+Dialogue: 1,0:01:54.86,0:02:01.16,OP,,0,0,0,,{\alpha&HFF&\blur0.45\t(0,120,\alpha&H00&)\t(5540,5660,\alpha&HFF&)}I{\alpha&HFF&\t(11,131,\alpha&H00&)\t(5551,5671,\alpha&HFF&)}n {\alpha&HFF&\t(22,142,\alpha&H00&)\t(5562,5682,\alpha&HFF&)}t{\alpha&HFF&\t(34,154,\alpha&H00&)\t(5574,5694,\alpha&HFF&)}h{\alpha&HFF&\t(45,165,\alpha&H00&)\t(5585,5705,\alpha&HFF&)}e {\alpha&HFF&\t(57,177,\alpha&H00&)\t(5597,5717,\alpha&HFF&)}v{\alpha&HFF&\t(68,188,\alpha&H00&)\t(5608,5728,\alpha&HFF&)}i{\alpha&HFF&\t(80,200,\alpha&H00&)\t(5620,5740,\alpha&HFF&)}v{\alpha&HFF&\t(91,211,\alpha&H00&)\t(5631,5751,\alpha&HFF&)}i{\alpha&HFF&\t(103,223,\alpha&H00&)\t(5643,5763,\alpha&HFF&)}d {\alpha&HFF&\t(114,234,\alpha&H00&)\t(5654,5774,\alpha&HFF&)}c{\alpha&HFF&\t(126,246,\alpha&H00&)\t(5666,5786,\alpha&HFF&)}l{\alpha&HFF&\t(137,257,\alpha&H00&)\t(5677,5797,\alpha&HFF&)}a{\alpha&HFF&\t(148,268,\alpha&H00&)\t(5688,5808,\alpha&HFF&)}t{\alpha&HFF&\t(160,280,\alpha&H00&)\t(5700,5820,\alpha&HFF&)}t{\alpha&HFF&\t(171,291,\alpha&H00&)\t(5711,5831,\alpha&HFF&)}e{\alpha&HFF&\t(183,303,\alpha&H00&)\t(5723,5843,\alpha&HFF&)}r {\alpha&HFF&\t(194,314,\alpha&H00&)\t(5734,5854,\alpha&HFF&)}o{\alpha&HFF&\t(206,326,\alpha&H00&)\t(5746,5866,\alpha&HFF&)}f {\alpha&HFF&\t(217,337,\alpha&H00&)\t(5757,5877,\alpha&HFF&)}t{\alpha&HFF&\t(229,349,\alpha&H00&)\t(5769,5889,\alpha&HFF&)}h{\alpha&HFF&\t(240,360,\alpha&H00&)\t(5780,5900,\alpha&HFF&)}e {\alpha&HFF&\t(252,372,\alpha&H00&)\t(5792,5912,\alpha&HFF&)}n{\alpha&HFF&\t(263,383,\alpha&H00&)\t(5803,5923,\alpha&HFF&)}i{\alpha&HFF&\t(274,394,\alpha&H00&)\t(5814,5934,\alpha&HFF&)}g{\alpha&HFF&\t(286,406,\alpha&H00&)\t(5826,5946,\alpha&HFF&)}h{\alpha&HFF&\t(297,417,\alpha&H00&)\t(5837,5957,\alpha&HFF&)}t{\alpha&HFF&\t(309,429,\alpha&H00&)\t(5849,5969,\alpha&HFF&)}, {\alpha&HFF&\t(320,440,\alpha&H00&)\t(5860,5980,\alpha&HFF&)}I {\alpha&HFF&\t(332,452,\alpha&H00&)\t(5872,5992,\alpha&HFF&)}w{\alpha&HFF&\t(343,463,\alpha&H00&)\t(5883,6003,\alpha&HFF&)}a{\alpha&HFF&\t(355,475,\alpha&H00&)\t(5895,6015,\alpha&HFF&)}n{\alpha&HFF&\t(366,486,\alpha&H00&)\t(5906,6026,\alpha&HFF&)}d{\alpha&HFF&\t(378,498,\alpha&H00&)\t(5918,6038,\alpha&HFF&)}e{\alpha&HFF&\t(389,509,\alpha&H00&)\t(5929,6049,\alpha&HFF&)}r {\alpha&HFF&\t(400,520,\alpha&H00&)\t(5940,6060,\alpha&HFF&)}b{\alpha&HFF&\t(412,532,\alpha&H00&)\t(5952,6072,\alpha&HFF&)}e{\alpha&HFF&\t(423,543,\alpha&H00&)\t(5963,6083,\alpha&HFF&)}t{\alpha&HFF&\t(435,555,\alpha&H00&)\t(5975,6095,\alpha&HFF&)}w{\alpha&HFF&\t(446,566,\alpha&H00&)\t(5986,6106,\alpha&HFF&)}e{\alpha&HFF&\t(458,578,\alpha&H00&)\t(5998,6118,\alpha&HFF&)}e{\alpha&HFF&\t(469,589,\alpha&H00&)\t(6009,6129,\alpha&HFF&)}n {\alpha&HFF&\t(481,601,\alpha&H00&)\t(6021,6141,\alpha&HFF&)}c{\alpha&HFF&\t(492,612,\alpha&H00&)\t(6032,6152,\alpha&HFF&)}i{\alpha&HFF&\t(504,624,\alpha&H00&)\t(6044,6164,\alpha&HFF&)}t{\alpha&HFF&\t(515,635,\alpha&H00&)\t(6055,6175,\alpha&HFF&)}i{\alpha&HFF&\t(526,646,\alpha&H00&)\t(6066,6186,\alpha&HFF&)}e{\alpha&HFF&\t(538,658,\alpha&H00&)\t(6078,6198,\alpha&HFF&)}s {\alpha&HFF&\t(549,669,\alpha&H00&)\t(6089,6209,\alpha&HFF&)}l{\alpha&HFF&\t(561,681,\alpha&H00&)\t(6101,6221,\alpha&HFF&)}i{\alpha&HFF&\t(572,692,\alpha&H00&)\t(6112,6232,\alpha&HFF&)}k{\alpha&HFF&\t(584,704,\alpha&H00&)\t(6124,6244,\alpha&HFF&)}e {\alpha&HFF&\t(595,715,\alpha&H00&)\t(6135,6255,\alpha&HFF&)}a {\alpha&HFF&\t(607,727,\alpha&H00&)\t(6147,6267,\alpha&HFF&)}c{\alpha&HFF&\t(618,738,\alpha&H00&)\t(6158,6278,\alpha&HFF&)}a{\alpha&HFF&\t(630,750,\alpha&H00&)\t(6170,6290,\alpha&HFF&)}t
+Dialogue: 0,0:01:54.86,0:02:01.16,OP bottom,,0,0,0,,{\alpha&HFF&\blur0.45\t(0,120,\alpha&H00&)\t(5540,5660,\alpha&HFF&)}I{\alpha&HFF&\t(11,131,\alpha&H00&)\t(5551,5671,\alpha&HFF&)}n {\alpha&HFF&\t(22,142,\alpha&H00&)\t(5562,5682,\alpha&HFF&)}t{\alpha&HFF&\t(34,154,\alpha&H00&)\t(5574,5694,\alpha&HFF&)}h{\alpha&HFF&\t(45,165,\alpha&H00&)\t(5585,5705,\alpha&HFF&)}e {\alpha&HFF&\t(57,177,\alpha&H00&)\t(5597,5717,\alpha&HFF&)}v{\alpha&HFF&\t(68,188,\alpha&H00&)\t(5608,5728,\alpha&HFF&)}i{\alpha&HFF&\t(80,200,\alpha&H00&)\t(5620,5740,\alpha&HFF&)}v{\alpha&HFF&\t(91,211,\alpha&H00&)\t(5631,5751,\alpha&HFF&)}i{\alpha&HFF&\t(103,223,\alpha&H00&)\t(5643,5763,\alpha&HFF&)}d {\alpha&HFF&\t(114,234,\alpha&H00&)\t(5654,5774,\alpha&HFF&)}c{\alpha&HFF&\t(126,246,\alpha&H00&)\t(5666,5786,\alpha&HFF&)}l{\alpha&HFF&\t(137,257,\alpha&H00&)\t(5677,5797,\alpha&HFF&)}a{\alpha&HFF&\t(148,268,\alpha&H00&)\t(5688,5808,\alpha&HFF&)}t{\alpha&HFF&\t(160,280,\alpha&H00&)\t(5700,5820,\alpha&HFF&)}t{\alpha&HFF&\t(171,291,\alpha&H00&)\t(5711,5831,\alpha&HFF&)}e{\alpha&HFF&\t(183,303,\alpha&H00&)\t(5723,5843,\alpha&HFF&)}r {\alpha&HFF&\t(194,314,\alpha&H00&)\t(5734,5854,\alpha&HFF&)}o{\alpha&HFF&\t(206,326,\alpha&H00&)\t(5746,5866,\alpha&HFF&)}f {\alpha&HFF&\t(217,337,\alpha&H00&)\t(5757,5877,\alpha&HFF&)}t{\alpha&HFF&\t(229,349,\alpha&H00&)\t(5769,5889,\alpha&HFF&)}h{\alpha&HFF&\t(240,360,\alpha&H00&)\t(5780,5900,\alpha&HFF&)}e {\alpha&HFF&\t(252,372,\alpha&H00&)\t(5792,5912,\alpha&HFF&)}n{\alpha&HFF&\t(263,383,\alpha&H00&)\t(5803,5923,\alpha&HFF&)}i{\alpha&HFF&\t(274,394,\alpha&H00&)\t(5814,5934,\alpha&HFF&)}g{\alpha&HFF&\t(286,406,\alpha&H00&)\t(5826,5946,\alpha&HFF&)}h{\alpha&HFF&\t(297,417,\alpha&H00&)\t(5837,5957,\alpha&HFF&)}t{\alpha&HFF&\t(309,429,\alpha&H00&)\t(5849,5969,\alpha&HFF&)}, {\alpha&HFF&\t(320,440,\alpha&H00&)\t(5860,5980,\alpha&HFF&)}I {\alpha&HFF&\t(332,452,\alpha&H00&)\t(5872,5992,\alpha&HFF&)}w{\alpha&HFF&\t(343,463,\alpha&H00&)\t(5883,6003,\alpha&HFF&)}a{\alpha&HFF&\t(355,475,\alpha&H00&)\t(5895,6015,\alpha&HFF&)}n{\alpha&HFF&\t(366,486,\alpha&H00&)\t(5906,6026,\alpha&HFF&)}d{\alpha&HFF&\t(378,498,\alpha&H00&)\t(5918,6038,\alpha&HFF&)}e{\alpha&HFF&\t(389,509,\alpha&H00&)\t(5929,6049,\alpha&HFF&)}r {\alpha&HFF&\t(400,520,\alpha&H00&)\t(5940,6060,\alpha&HFF&)}b{\alpha&HFF&\t(412,532,\alpha&H00&)\t(5952,6072,\alpha&HFF&)}e{\alpha&HFF&\t(423,543,\alpha&H00&)\t(5963,6083,\alpha&HFF&)}t{\alpha&HFF&\t(435,555,\alpha&H00&)\t(5975,6095,\alpha&HFF&)}w{\alpha&HFF&\t(446,566,\alpha&H00&)\t(5986,6106,\alpha&HFF&)}e{\alpha&HFF&\t(458,578,\alpha&H00&)\t(5998,6118,\alpha&HFF&)}e{\alpha&HFF&\t(469,589,\alpha&H00&)\t(6009,6129,\alpha&HFF&)}n {\alpha&HFF&\t(481,601,\alpha&H00&)\t(6021,6141,\alpha&HFF&)}c{\alpha&HFF&\t(492,612,\alpha&H00&)\t(6032,6152,\alpha&HFF&)}i{\alpha&HFF&\t(504,624,\alpha&H00&)\t(6044,6164,\alpha&HFF&)}t{\alpha&HFF&\t(515,635,\alpha&H00&)\t(6055,6175,\alpha&HFF&)}i{\alpha&HFF&\t(526,646,\alpha&H00&)\t(6066,6186,\alpha&HFF&)}e{\alpha&HFF&\t(538,658,\alpha&H00&)\t(6078,6198,\alpha&HFF&)}s {\alpha&HFF&\t(549,669,\alpha&H00&)\t(6089,6209,\alpha&HFF&)}l{\alpha&HFF&\t(561,681,\alpha&H00&)\t(6101,6221,\alpha&HFF&)}i{\alpha&HFF&\t(572,692,\alpha&H00&)\t(6112,6232,\alpha&HFF&)}k{\alpha&HFF&\t(584,704,\alpha&H00&)\t(6124,6244,\alpha&HFF&)}e {\alpha&HFF&\t(595,715,\alpha&H00&)\t(6135,6255,\alpha&HFF&)}a {\alpha&HFF&\t(607,727,\alpha&H00&)\t(6147,6267,\alpha&HFF&)}c{\alpha&HFF&\t(618,738,\alpha&H00&)\t(6158,6278,\alpha&HFF&)}a{\alpha&HFF&\t(630,750,\alpha&H00&)\t(6170,6290,\alpha&HFF&)}t
+Dialogue: 1,0:02:01.25,0:02:03.54,OP,,0,0,0,,{\an1\c&H31DCF8&\blur0.45\fad(236,0)}Deep thoughts
+Dialogue: 0,0:02:01.25,0:02:03.54,OP bottom,,0,0,0,,{\an1\1a&HFF&\blur0.45\fad(236,0)\t(191,236,\1a&H00&)}Deep thoughts
+Dialogue: 1,0:02:02.41,0:02:04.71,OP,,0,0,0,,{\c&H4031F1&\blur0.45\fad(274,0)}A flexible conception
+Dialogue: 0,0:02:02.41,0:02:04.71,OP bottom,,0,0,0,,{\1a&HFF&\blur0.45\fad(274,0)\t(229,274,\1a&H00&)}A flexible conception
+Dialogue: 1,0:02:03.54,0:02:05.96,OP,,0,0,0,,{\an1\c&HF0619C&\blur0.45}Foreseeable aspirations
+Dialogue: 0,0:02:03.54,0:02:05.96,OP bottom,,0,0,0,,{\an1\blur0.45}Foreseeable aspirations
+Dialogue: 1,0:02:04.71,0:02:05.96,OP,,0,0,0,,{\c&H1BCC13&\blur0.45}Distant memories
+Dialogue: 0,0:02:04.71,0:02:05.96,OP bottom,,0,0,0,,{\blur0.45}Distant memories
+Dialogue: 1,0:02:05.96,0:02:07.59,OP,,0,0,0,,{\c&HF29818&\blur0.45}Unruly hair
+Dialogue: 0,0:02:05.96,0:02:07.59,OP bottom,,0,0,0,,{\blur0.45}Unruly hair
+Dialogue: 1,0:02:07.59,0:02:08.71,OP,,0,0,0,,{\c&HF8DC49&\blur0.45}A narrow mind
+Dialogue: 0,0:02:07.59,0:02:08.71,OP bottom,,0,0,0,,{\blur0.45}A narrow mind
+Dialogue: 1,0:02:08.71,0:02:09.96,OP,,0,0,0,,{\c&HF19817&\blur0.45}A large circle of friends
+Dialogue: 0,0:02:08.71,0:02:09.96,OP bottom,,0,0,0,,{\blur0.45}A large circle of friends
+Dialogue: 1,0:02:09.96,0:02:11.34,OP,,0,0,0,,{\c&H2594F3&\blur0.45}A long silence
+Dialogue: 0,0:02:09.96,0:02:11.34,OP bottom,,0,0,0,,{\blur0.45}A long silence
+Dialogue: 1,0:02:11.34,0:02:12.84,OP,,0,0,0,,{\c&H1B1C1B&\blur0.45}A short greeting
+Dialogue: 0,0:02:11.34,0:02:12.84,OP bottom,,0,0,0,,{\blur0.45}A short greeting
+Dialogue: 1,0:02:12.84,0:02:14.09,OP,,0,0,0,,{\c&H813347&\blur0.45}Tone of voice
+Dialogue: 0,0:02:12.84,0:02:14.09,OP bottom,,0,0,0,,{\blur0.45}Tone of voice
+Dialogue: 1,0:02:14.09,0:02:17.39,OP,,0,0,0,,{\alpha&HFF&\blur0.45\t(0,120,\alpha&H00&)\t(2790,2910,\alpha&HFF&)}T{\alpha&HFF&\t(10,130,\alpha&H00&)\t(2800,2920,\alpha&HFF&)}h{\alpha&HFF&\t(21,141,\alpha&H00&)\t(2811,2931,\alpha&HFF&)}e {\alpha&HFF&\t(32,152,\alpha&H00&)\t(2822,2942,\alpha&HFF&)}l{\alpha&HFF&\t(43,163,\alpha&H00&)\t(2833,2953,\alpha&HFF&)}i{\alpha&HFF&\t(54,174,\alpha&H00&)\t(2844,2964,\alpha&HFF&)}g{\alpha&HFF&\t(65,185,\alpha&H00&)\t(2855,2975,\alpha&HFF&)}h{\alpha&HFF&\t(76,196,\alpha&H00&)\t(2866,2986,\alpha&HFF&)}t {\alpha&HFF&\t(86,206,\alpha&H00&)\t(2876,2996,\alpha&HFF&)}i{\alpha&HFF&\t(97,217,\alpha&H00&)\t(2887,3007,\alpha&HFF&)}n {\alpha&HFF&\t(108,228,\alpha&H00&)\t(2898,3018,\alpha&HFF&)}o{\alpha&HFF&\t(119,239,\alpha&H00&)\t(2909,3029,\alpha&HFF&)}u{\alpha&HFF&\t(130,250,\alpha&H00&)\t(2920,3040,\alpha&HFF&)}r {\alpha&HFF&\t(141,261,\alpha&H00&)\t(2931,3051,\alpha&HFF&)}e{\alpha&HFF&\t(152,272,\alpha&H00&)\t(2942,3062,\alpha&HFF&)}y{\alpha&HFF&\t(162,282,\alpha&H00&)\t(2952,3072,\alpha&HFF&)}e{\alpha&HFF&\t(173,293,\alpha&H00&)\t(2963,3083,\alpha&HFF&)}s {\alpha&HFF&\t(184,304,\alpha&H00&)\t(2974,3094,\alpha&HFF&)}t{\alpha&HFF&\t(195,315,\alpha&H00&)\t(2985,3105,\alpha&HFF&)}h{\alpha&HFF&\t(206,326,\alpha&H00&)\t(2996,3116,\alpha&HFF&)}a{\alpha&HFF&\t(217,337,\alpha&H00&)\t(3007,3127,\alpha&HFF&)}t {\alpha&HFF&\t(228,348,\alpha&H00&)\t(3018,3138,\alpha&HFF&)}s{\alpha&HFF&\t(238,358,\alpha&H00&)\t(3028,3148,\alpha&HFF&)}l{\alpha&HFF&\t(249,369,\alpha&H00&)\t(3039,3159,\alpha&HFF&)}i{\alpha&HFF&\t(260,380,\alpha&H00&)\t(3050,3170,\alpha&HFF&)}g{\alpha&HFF&\t(271,391,\alpha&H00&)\t(3061,3181,\alpha&HFF&)}h{\alpha&HFF&\t(282,402,\alpha&H00&)\t(3072,3192,\alpha&HFF&)}t{\alpha&HFF&\t(293,413,\alpha&H00&)\t(3083,3203,\alpha&HFF&)}l{\alpha&HFF&\t(304,424,\alpha&H00&)\t(3094,3214,\alpha&HFF&)}y {\alpha&HFF&\t(314,434,\alpha&H00&)\t(3104,3224,\alpha&HFF&)}d{\alpha&HFF&\t(325,445,\alpha&H00&)\t(3115,3235,\alpha&HFF&)}i{\alpha&HFF&\t(336,456,\alpha&H00&)\t(3126,3246,\alpha&HFF&)}f{\alpha&HFF&\t(347,467,\alpha&H00&)\t(3137,3257,\alpha&HFF&)}f{\alpha&HFF&\t(358,478,\alpha&H00&)\t(3148,3268,\alpha&HFF&)}e{\alpha&HFF&\t(369,489,\alpha&H00&)\t(3159,3279,\alpha&HFF&)}r{\alpha&HFF&\t(380,500,\alpha&H00&)\t(3170,3290,\alpha&HFF&)}s
+Dialogue: 0,0:02:14.09,0:02:17.39,OP bottom,,0,0,0,,{\alpha&HFF&\blur0.45\t(0,120,\alpha&H00&)\t(2790,2910,\alpha&HFF&)}T{\alpha&HFF&\t(10,130,\alpha&H00&)\t(2800,2920,\alpha&HFF&)}h{\alpha&HFF&\t(21,141,\alpha&H00&)\t(2811,2931,\alpha&HFF&)}e {\alpha&HFF&\t(32,152,\alpha&H00&)\t(2822,2942,\alpha&HFF&)}l{\alpha&HFF&\t(43,163,\alpha&H00&)\t(2833,2953,\alpha&HFF&)}i{\alpha&HFF&\t(54,174,\alpha&H00&)\t(2844,2964,\alpha&HFF&)}g{\alpha&HFF&\t(65,185,\alpha&H00&)\t(2855,2975,\alpha&HFF&)}h{\alpha&HFF&\t(76,196,\alpha&H00&)\t(2866,2986,\alpha&HFF&)}t {\alpha&HFF&\t(86,206,\alpha&H00&)\t(2876,2996,\alpha&HFF&)}i{\alpha&HFF&\t(97,217,\alpha&H00&)\t(2887,3007,\alpha&HFF&)}n {\alpha&HFF&\t(108,228,\alpha&H00&)\t(2898,3018,\alpha&HFF&)}o{\alpha&HFF&\t(119,239,\alpha&H00&)\t(2909,3029,\alpha&HFF&)}u{\alpha&HFF&\t(130,250,\alpha&H00&)\t(2920,3040,\alpha&HFF&)}r {\alpha&HFF&\t(141,261,\alpha&H00&)\t(2931,3051,\alpha&HFF&)}e{\alpha&HFF&\t(152,272,\alpha&H00&)\t(2942,3062,\alpha&HFF&)}y{\alpha&HFF&\t(162,282,\alpha&H00&)\t(2952,3072,\alpha&HFF&)}e{\alpha&HFF&\t(173,293,\alpha&H00&)\t(2963,3083,\alpha&HFF&)}s {\alpha&HFF&\t(184,304,\alpha&H00&)\t(2974,3094,\alpha&HFF&)}t{\alpha&HFF&\t(195,315,\alpha&H00&)\t(2985,3105,\alpha&HFF&)}h{\alpha&HFF&\t(206,326,\alpha&H00&)\t(2996,3116,\alpha&HFF&)}a{\alpha&HFF&\t(217,337,\alpha&H00&)\t(3007,3127,\alpha&HFF&)}t {\alpha&HFF&\t(228,348,\alpha&H00&)\t(3018,3138,\alpha&HFF&)}s{\alpha&HFF&\t(238,358,\alpha&H00&)\t(3028,3148,\alpha&HFF&)}l{\alpha&HFF&\t(249,369,\alpha&H00&)\t(3039,3159,\alpha&HFF&)}i{\alpha&HFF&\t(260,380,\alpha&H00&)\t(3050,3170,\alpha&HFF&)}g{\alpha&HFF&\t(271,391,\alpha&H00&)\t(3061,3181,\alpha&HFF&)}h{\alpha&HFF&\t(282,402,\alpha&H00&)\t(3072,3192,\alpha&HFF&)}t{\alpha&HFF&\t(293,413,\alpha&H00&)\t(3083,3203,\alpha&HFF&)}l{\alpha&HFF&\t(304,424,\alpha&H00&)\t(3094,3214,\alpha&HFF&)}y {\alpha&HFF&\t(314,434,\alpha&H00&)\t(3104,3224,\alpha&HFF&)}d{\alpha&HFF&\t(325,445,\alpha&H00&)\t(3115,3235,\alpha&HFF&)}i{\alpha&HFF&\t(336,456,\alpha&H00&)\t(3126,3246,\alpha&HFF&)}f{\alpha&HFF&\t(347,467,\alpha&H00&)\t(3137,3257,\alpha&HFF&)}f{\alpha&HFF&\t(358,478,\alpha&H00&)\t(3148,3268,\alpha&HFF&)}e{\alpha&HFF&\t(369,489,\alpha&H00&)\t(3159,3279,\alpha&HFF&)}r{\alpha&HFF&\t(380,500,\alpha&H00&)\t(3170,3290,\alpha&HFF&)}s
+Dialogue: 1,0:02:17.39,0:02:20.56,OP,,0,0,0,,{\an1\alpha&HFF&\blur0.45\t(0,120,\alpha&H00&)\t(2670,2790,\alpha&HFF&)}T{\alpha&HFF&\t(10,130,\alpha&H00&)\t(2680,2800,\alpha&HFF&)}r{\alpha&HFF&\t(20,140,\alpha&H00&)\t(2690,2810,\alpha&HFF&)}a{\alpha&HFF&\t(30,150,\alpha&H00&)\t(2700,2820,\alpha&HFF&)}c{\alpha&HFF&\t(41,161,\alpha&H00&)\t(2711,2831,\alpha&HFF&)}e{\alpha&HFF&\t(51,171,\alpha&H00&)\t(2721,2841,\alpha&HFF&)}s {\alpha&HFF&\t(61,181,\alpha&H00&)\t(2731,2851,\alpha&HFF&)}o{\alpha&HFF&\t(71,191,\alpha&H00&)\t(2741,2861,\alpha&HFF&)}f {\alpha&HFF&\t(82,202,\alpha&H00&)\t(2752,2872,\alpha&HFF&)}f{\alpha&HFF&\t(92,212,\alpha&H00&)\t(2762,2882,\alpha&HFF&)}r{\alpha&HFF&\t(102,222,\alpha&H00&)\t(2772,2892,\alpha&HFF&)}i{\alpha&HFF&\t(112,232,\alpha&H00&)\t(2782,2902,\alpha&HFF&)}e{\alpha&HFF&\t(123,243,\alpha&H00&)\t(2793,2913,\alpha&HFF&)}n{\alpha&HFF&\t(133,253,\alpha&H00&)\t(2803,2923,\alpha&HFF&)}d{\alpha&HFF&\t(143,263,\alpha&H00&)\t(2813,2933,\alpha&HFF&)}s{\alpha&HFF&\t(154,274,\alpha&H00&)\t(2824,2944,\alpha&HFF&)}h{\alpha&HFF&\t(164,284,\alpha&H00&)\t(2834,2954,\alpha&HFF&)}i{\alpha&HFF&\t(174,294,\alpha&H00&)\t(2844,2964,\alpha&HFF&)}p {\alpha&HFF&\t(184,304,\alpha&H00&)\t(2854,2974,\alpha&HFF&)}t{\alpha&HFF&\t(195,315,\alpha&H00&)\t(2865,2985,\alpha&HFF&)}h{\alpha&HFF&\t(205,325,\alpha&H00&)\t(2875,2995,\alpha&HFF&)}a{\alpha&HFF&\t(215,335,\alpha&H00&)\t(2885,3005,\alpha&HFF&)}t{\alpha&HFF&\t(225,345,\alpha&H00&)\t(2895,3015,\alpha&HFF&)}'{\alpha&HFF&\t(236,356,\alpha&H00&)\t(2906,3026,\alpha&HFF&)}s {\alpha&HFF&\t(246,366,\alpha&H00&)\t(2916,3036,\alpha&HFF&)}n{\alpha&HFF&\t(256,376,\alpha&H00&)\t(2926,3046,\alpha&HFF&)}o{\alpha&HFF&\t(267,387,\alpha&H00&)\t(2937,3057,\alpha&HFF&)}t {\alpha&HFF&\t(277,397,\alpha&H00&)\t(2947,3067,\alpha&HFF&)}i{\alpha&HFF&\t(287,407,\alpha&H00&)\t(2957,3077,\alpha&HFF&)}n {\alpha&HFF&\t(297,417,\alpha&H00&)\t(2967,3087,\alpha&HFF&)}t{\alpha&HFF&\t(308,428,\alpha&H00&)\t(2978,3098,\alpha&HFF&)}h{\alpha&HFF&\t(318,438,\alpha&H00&)\t(2988,3108,\alpha&HFF&)}e {\alpha&HFF&\t(328,448,\alpha&H00&)\t(2998,3118,\alpha&HFF&)}t{\alpha&HFF&\t(338,458,\alpha&H00&)\t(3008,3128,\alpha&HFF&)}r{\alpha&HFF&\t(349,469,\alpha&H00&)\t(3019,3139,\alpha&HFF&)}e{\alpha&HFF&\t(359,479,\alpha&H00&)\t(3029,3149,\alpha&HFF&)}a{\alpha&HFF&\t(369,489,\alpha&H00&)\t(3039,3159,\alpha&HFF&)}t{\alpha&HFF&\t(380,500,\alpha&H00&)\t(3050,3170,\alpha&HFF&)}y
+Dialogue: 0,0:02:17.39,0:02:20.56,OP bottom,,0,0,0,,{\an1\alpha&HFF&\blur0.45\t(0,120,\alpha&H00&)\t(2670,2790,\alpha&HFF&)}T{\alpha&HFF&\t(10,130,\alpha&H00&)\t(2680,2800,\alpha&HFF&)}r{\alpha&HFF&\t(20,140,\alpha&H00&)\t(2690,2810,\alpha&HFF&)}a{\alpha&HFF&\t(30,150,\alpha&H00&)\t(2700,2820,\alpha&HFF&)}c{\alpha&HFF&\t(41,161,\alpha&H00&)\t(2711,2831,\alpha&HFF&)}e{\alpha&HFF&\t(51,171,\alpha&H00&)\t(2721,2841,\alpha&HFF&)}s {\alpha&HFF&\t(61,181,\alpha&H00&)\t(2731,2851,\alpha&HFF&)}o{\alpha&HFF&\t(71,191,\alpha&H00&)\t(2741,2861,\alpha&HFF&)}f {\alpha&HFF&\t(82,202,\alpha&H00&)\t(2752,2872,\alpha&HFF&)}f{\alpha&HFF&\t(92,212,\alpha&H00&)\t(2762,2882,\alpha&HFF&)}r{\alpha&HFF&\t(102,222,\alpha&H00&)\t(2772,2892,\alpha&HFF&)}i{\alpha&HFF&\t(112,232,\alpha&H00&)\t(2782,2902,\alpha&HFF&)}e{\alpha&HFF&\t(123,243,\alpha&H00&)\t(2793,2913,\alpha&HFF&)}n{\alpha&HFF&\t(133,253,\alpha&H00&)\t(2803,2923,\alpha&HFF&)}d{\alpha&HFF&\t(143,263,\alpha&H00&)\t(2813,2933,\alpha&HFF&)}s{\alpha&HFF&\t(154,274,\alpha&H00&)\t(2824,2944,\alpha&HFF&)}h{\alpha&HFF&\t(164,284,\alpha&H00&)\t(2834,2954,\alpha&HFF&)}i{\alpha&HFF&\t(174,294,\alpha&H00&)\t(2844,2964,\alpha&HFF&)}p {\alpha&HFF&\t(184,304,\alpha&H00&)\t(2854,2974,\alpha&HFF&)}t{\alpha&HFF&\t(195,315,\alpha&H00&)\t(2865,2985,\alpha&HFF&)}h{\alpha&HFF&\t(205,325,\alpha&H00&)\t(2875,2995,\alpha&HFF&)}a{\alpha&HFF&\t(215,335,\alpha&H00&)\t(2885,3005,\alpha&HFF&)}t{\alpha&HFF&\t(225,345,\alpha&H00&)\t(2895,3015,\alpha&HFF&)}'{\alpha&HFF&\t(236,356,\alpha&H00&)\t(2906,3026,\alpha&HFF&)}s {\alpha&HFF&\t(246,366,\alpha&H00&)\t(2916,3036,\alpha&HFF&)}n{\alpha&HFF&\t(256,376,\alpha&H00&)\t(2926,3046,\alpha&HFF&)}o{\alpha&HFF&\t(267,387,\alpha&H00&)\t(2937,3057,\alpha&HFF&)}t {\alpha&HFF&\t(277,397,\alpha&H00&)\t(2947,3067,\alpha&HFF&)}i{\alpha&HFF&\t(287,407,\alpha&H00&)\t(2957,3077,\alpha&HFF&)}n {\alpha&HFF&\t(297,417,\alpha&H00&)\t(2967,3087,\alpha&HFF&)}t{\alpha&HFF&\t(308,428,\alpha&H00&)\t(2978,3098,\alpha&HFF&)}h{\alpha&HFF&\t(318,438,\alpha&H00&)\t(2988,3108,\alpha&HFF&)}e {\alpha&HFF&\t(328,448,\alpha&H00&)\t(2998,3118,\alpha&HFF&)}t{\alpha&HFF&\t(338,458,\alpha&H00&)\t(3008,3128,\alpha&HFF&)}r{\alpha&HFF&\t(349,469,\alpha&H00&)\t(3019,3139,\alpha&HFF&)}e{\alpha&HFF&\t(359,479,\alpha&H00&)\t(3029,3149,\alpha&HFF&)}a{\alpha&HFF&\t(369,489,\alpha&H00&)\t(3039,3159,\alpha&HFF&)}t{\alpha&HFF&\t(380,500,\alpha&H00&)\t(3050,3170,\alpha&HFF&)}y
+Dialogue: 1,0:02:20.56,0:02:26.77,OP,,0,0,0,,{\alpha&HFF&\blur0.45\t(0,120,\alpha&H00&)\t(5480,5600,\alpha&HFF&)}I{\alpha&HFF&\t(17,137,\alpha&H00&)\t(5497,5617,\alpha&HFF&)}n {\alpha&HFF&\t(35,155,\alpha&H00&)\t(5515,5635,\alpha&HFF&)}t{\alpha&HFF&\t(52,172,\alpha&H00&)\t(5532,5652,\alpha&HFF&)}h{\alpha&HFF&\t(70,190,\alpha&H00&)\t(5550,5670,\alpha&HFF&)}e {\alpha&HFF&\t(87,207,\alpha&H00&)\t(5567,5687,\alpha&HFF&)}o{\alpha&HFF&\t(105,225,\alpha&H00&)\t(5585,5705,\alpha&HFF&)}c{\alpha&HFF&\t(122,242,\alpha&H00&)\t(5602,5722,\alpha&HFF&)}e{\alpha&HFF&\t(140,260,\alpha&H00&)\t(5620,5740,\alpha&HFF&)}a{\alpha&HFF&\t(157,277,\alpha&H00&)\t(5637,5757,\alpha&HFF&)}n {\alpha&HFF&\t(175,295,\alpha&H00&)\t(5655,5775,\alpha&HFF&)}t{\alpha&HFF&\t(192,312,\alpha&H00&)\t(5672,5792,\alpha&HFF&)}h{\alpha&HFF&\t(210,330,\alpha&H00&)\t(5690,5810,\alpha&HFF&)}a{\alpha&HFF&\t(227,347,\alpha&H00&)\t(5707,5827,\alpha&HFF&)}t {\alpha&HFF&\t(245,365,\alpha&H00&)\t(5725,5845,\alpha&HFF&)}s{\alpha&HFF&\t(262,382,\alpha&H00&)\t(5742,5862,\alpha&HFF&)}w{\alpha&HFF&\t(280,400,\alpha&H00&)\t(5760,5880,\alpha&HFF&)}e{\alpha&HFF&\t(297,417,\alpha&H00&)\t(5777,5897,\alpha&HFF&)}e{\alpha&HFF&\t(315,435,\alpha&H00&)\t(5795,5915,\alpha&HFF&)}p{\alpha&HFF&\t(332,452,\alpha&H00&)\t(5812,5932,\alpha&HFF&)}s {\alpha&HFF&\t(350,470,\alpha&H00&)\t(5830,5950,\alpha&HFF&)}t{\alpha&HFF&\t(367,487,\alpha&H00&)\t(5847,5967,\alpha&HFF&)}h{\alpha&HFF&\t(385,505,\alpha&H00&)\t(5865,5985,\alpha&HFF&)}e {\alpha&HFF&\t(402,522,\alpha&H00&)\t(5882,6002,\alpha&HFF&)}s{\alpha&HFF&\t(420,540,\alpha&H00&)\t(5900,6020,\alpha&HFF&)}a{\alpha&HFF&\t(437,557,\alpha&H00&)\t(5917,6037,\alpha&HFF&)}n{\alpha&HFF&\t(455,575,\alpha&H00&)\t(5935,6055,\alpha&HFF&)}d {\alpha&HFF&\t(472,592,\alpha&H00&)\t(5952,6072,\alpha&HFF&)}o{\alpha&HFF&\t(490,610,\alpha&H00&)\t(5970,6090,\alpha&HFF&)}f {\alpha&HFF&\t(507,627,\alpha&H00&)\t(5987,6107,\alpha&HFF&)}e{\alpha&HFF&\t(525,645,\alpha&H00&)\t(6005,6125,\alpha&HFF&)}t{\alpha&HFF&\t(542,662,\alpha&H00&)\t(6022,6142,\alpha&HFF&)}e{\alpha&HFF&\t(560,680,\alpha&H00&)\t(6040,6160,\alpha&HFF&)}r{\alpha&HFF&\t(577,697,\alpha&H00&)\t(6057,6177,\alpha&HFF&)}n{\alpha&HFF&\t(595,715,\alpha&H00&)\t(6075,6195,\alpha&HFF&)}i{\alpha&HFF&\t(612,732,\alpha&H00&)\t(6092,6212,\alpha&HFF&)}t{\alpha&HFF&\t(630,750,\alpha&H00&)\t(6110,6230,\alpha&HFF&)}y
+Dialogue: 0,0:02:20.56,0:02:26.77,OP bottom,,0,0,0,,{\alpha&HFF&\blur0.45\t(0,120,\alpha&H00&)\t(5480,5600,\alpha&HFF&)}I{\alpha&HFF&\t(17,137,\alpha&H00&)\t(5497,5617,\alpha&HFF&)}n {\alpha&HFF&\t(35,155,\alpha&H00&)\t(5515,5635,\alpha&HFF&)}t{\alpha&HFF&\t(52,172,\alpha&H00&)\t(5532,5652,\alpha&HFF&)}h{\alpha&HFF&\t(70,190,\alpha&H00&)\t(5550,5670,\alpha&HFF&)}e {\alpha&HFF&\t(87,207,\alpha&H00&)\t(5567,5687,\alpha&HFF&)}o{\alpha&HFF&\t(105,225,\alpha&H00&)\t(5585,5705,\alpha&HFF&)}c{\alpha&HFF&\t(122,242,\alpha&H00&)\t(5602,5722,\alpha&HFF&)}e{\alpha&HFF&\t(140,260,\alpha&H00&)\t(5620,5740,\alpha&HFF&)}a{\alpha&HFF&\t(157,277,\alpha&H00&)\t(5637,5757,\alpha&HFF&)}n {\alpha&HFF&\t(175,295,\alpha&H00&)\t(5655,5775,\alpha&HFF&)}t{\alpha&HFF&\t(192,312,\alpha&H00&)\t(5672,5792,\alpha&HFF&)}h{\alpha&HFF&\t(210,330,\alpha&H00&)\t(5690,5810,\alpha&HFF&)}a{\alpha&HFF&\t(227,347,\alpha&H00&)\t(5707,5827,\alpha&HFF&)}t {\alpha&HFF&\t(245,365,\alpha&H00&)\t(5725,5845,\alpha&HFF&)}s{\alpha&HFF&\t(262,382,\alpha&H00&)\t(5742,5862,\alpha&HFF&)}w{\alpha&HFF&\t(280,400,\alpha&H00&)\t(5760,5880,\alpha&HFF&)}e{\alpha&HFF&\t(297,417,\alpha&H00&)\t(5777,5897,\alpha&HFF&)}e{\alpha&HFF&\t(315,435,\alpha&H00&)\t(5795,5915,\alpha&HFF&)}p{\alpha&HFF&\t(332,452,\alpha&H00&)\t(5812,5932,\alpha&HFF&)}s {\alpha&HFF&\t(350,470,\alpha&H00&)\t(5830,5950,\alpha&HFF&)}t{\alpha&HFF&\t(367,487,\alpha&H00&)\t(5847,5967,\alpha&HFF&)}h{\alpha&HFF&\t(385,505,\alpha&H00&)\t(5865,5985,\alpha&HFF&)}e {\alpha&HFF&\t(402,522,\alpha&H00&)\t(5882,6002,\alpha&HFF&)}s{\alpha&HFF&\t(420,540,\alpha&H00&)\t(5900,6020,\alpha&HFF&)}a{\alpha&HFF&\t(437,557,\alpha&H00&)\t(5917,6037,\alpha&HFF&)}n{\alpha&HFF&\t(455,575,\alpha&H00&)\t(5935,6055,\alpha&HFF&)}d {\alpha&HFF&\t(472,592,\alpha&H00&)\t(5952,6072,\alpha&HFF&)}o{\alpha&HFF&\t(490,610,\alpha&H00&)\t(5970,6090,\alpha&HFF&)}f {\alpha&HFF&\t(507,627,\alpha&H00&)\t(5987,6107,\alpha&HFF&)}e{\alpha&HFF&\t(525,645,\alpha&H00&)\t(6005,6125,\alpha&HFF&)}t{\alpha&HFF&\t(542,662,\alpha&H00&)\t(6022,6142,\alpha&HFF&)}e{\alpha&HFF&\t(560,680,\alpha&H00&)\t(6040,6160,\alpha&HFF&)}r{\alpha&HFF&\t(577,697,\alpha&H00&)\t(6057,6177,\alpha&HFF&)}n{\alpha&HFF&\t(595,715,\alpha&H00&)\t(6075,6195,\alpha&HFF&)}i{\alpha&HFF&\t(612,732,\alpha&H00&)\t(6092,6212,\alpha&HFF&)}t{\alpha&HFF&\t(630,750,\alpha&H00&)\t(6110,6230,\alpha&HFF&)}y
+Dialogue: 1,0:02:27.81,0:02:34.03,OP,,0,0,0,,{\alpha&HFF&\blur0.45\t(0,120,\alpha&H00&)\t(5460,5580,\alpha&HFF&)}S{\alpha&HFF&\t(11,131,\alpha&H00&)\t(5471,5591,\alpha&HFF&)}w{\alpha&HFF&\t(22,142,\alpha&H00&)\t(5482,5602,\alpha&HFF&)}e{\alpha&HFF&\t(34,154,\alpha&H00&)\t(5494,5614,\alpha&HFF&)}p{\alpha&HFF&\t(45,165,\alpha&H00&)\t(5505,5625,\alpha&HFF&)}t {\alpha&HFF&\t(57,177,\alpha&H00&)\t(5517,5637,\alpha&HFF&)}a{\alpha&HFF&\t(68,188,\alpha&H00&)\t(5528,5648,\alpha&HFF&)}n{\alpha&HFF&\t(80,200,\alpha&H00&)\t(5540,5660,\alpha&HFF&)}d {\alpha&HFF&\t(91,211,\alpha&H00&)\t(5551,5671,\alpha&HFF&)}s{\alpha&HFF&\t(103,223,\alpha&H00&)\t(5563,5683,\alpha&HFF&)}u{\alpha&HFF&\t(114,234,\alpha&H00&)\t(5574,5694,\alpha&HFF&)}n{\alpha&HFF&\t(126,246,\alpha&H00&)\t(5586,5706,\alpha&HFF&)}k {\alpha&HFF&\t(137,257,\alpha&H00&)\t(5597,5717,\alpha&HFF&)}i{\alpha&HFF&\t(148,268,\alpha&H00&)\t(5608,5728,\alpha&HFF&)}n {\alpha&HFF&\t(160,280,\alpha&H00&)\t(5620,5740,\alpha&HFF&)}t{\alpha&HFF&\t(171,291,\alpha&H00&)\t(5631,5751,\alpha&HFF&)}h{\alpha&HFF&\t(183,303,\alpha&H00&)\t(5643,5763,\alpha&HFF&)}e {\alpha&HFF&\t(194,314,\alpha&H00&)\t(5654,5774,\alpha&HFF&)}w{\alpha&HFF&\t(206,326,\alpha&H00&)\t(5666,5786,\alpha&HFF&)}a{\alpha&HFF&\t(217,337,\alpha&H00&)\t(5677,5797,\alpha&HFF&)}v{\alpha&HFF&\t(229,349,\alpha&H00&)\t(5689,5809,\alpha&HFF&)}e{\alpha&HFF&\t(240,360,\alpha&H00&)\t(5700,5820,\alpha&HFF&)}s {\alpha&HFF&\t(252,372,\alpha&H00&)\t(5712,5832,\alpha&HFF&)}w{\alpha&HFF&\t(263,383,\alpha&H00&)\t(5723,5843,\alpha&HFF&)}i{\alpha&HFF&\t(274,394,\alpha&H00&)\t(5734,5854,\alpha&HFF&)}t{\alpha&HFF&\t(286,406,\alpha&H00&)\t(5746,5866,\alpha&HFF&)}h {\alpha&HFF&\t(297,417,\alpha&H00&)\t(5757,5877,\alpha&HFF&)}s{\alpha&HFF&\t(309,429,\alpha&H00&)\t(5769,5889,\alpha&HFF&)}p{\alpha&HFF&\t(320,440,\alpha&H00&)\t(5780,5900,\alpha&HFF&)}a{\alpha&HFF&\t(332,452,\alpha&H00&)\t(5792,5912,\alpha&HFF&)}r{\alpha&HFF&\t(343,463,\alpha&H00&)\t(5803,5923,\alpha&HFF&)}s{\alpha&HFF&\t(355,475,\alpha&H00&)\t(5815,5935,\alpha&HFF&)}e {\alpha&HFF&\t(366,486,\alpha&H00&)\t(5826,5946,\alpha&HFF&)}o{\alpha&HFF&\t(378,498,\alpha&H00&)\t(5838,5958,\alpha&HFF&)}p{\alpha&HFF&\t(389,509,\alpha&H00&)\t(5849,5969,\alpha&HFF&)}p{\alpha&HFF&\t(400,520,\alpha&H00&)\t(5860,5980,\alpha&HFF&)}o{\alpha&HFF&\t(412,532,\alpha&H00&)\t(5872,5992,\alpha&HFF&)}s{\alpha&HFF&\t(423,543,\alpha&H00&)\t(5883,6003,\alpha&HFF&)}i{\alpha&HFF&\t(435,555,\alpha&H00&)\t(5895,6015,\alpha&HFF&)}t{\alpha&HFF&\t(446,566,\alpha&H00&)\t(5906,6026,\alpha&HFF&)}e{\alpha&HFF&\t(458,578,\alpha&H00&)\t(5918,6038,\alpha&HFF&)}s {\alpha&HFF&\t(469,589,\alpha&H00&)\t(5929,6049,\alpha&HFF&)}a{\alpha&HFF&\t(481,601,\alpha&H00&)\t(5941,6061,\alpha&HFF&)}n{\alpha&HFF&\t(492,612,\alpha&H00&)\t(5952,6072,\alpha&HFF&)}d {\alpha&HFF&\t(504,624,\alpha&H00&)\t(5964,6084,\alpha&HFF&)}s{\alpha&HFF&\t(515,635,\alpha&H00&)\t(5975,6095,\alpha&HFF&)}i{\alpha&HFF&\t(526,646,\alpha&H00&)\t(5986,6106,\alpha&HFF&)}m{\alpha&HFF&\t(538,658,\alpha&H00&)\t(5998,6118,\alpha&HFF&)}i{\alpha&HFF&\t(549,669,\alpha&H00&)\t(6009,6129,\alpha&HFF&)}l{\alpha&HFF&\t(561,681,\alpha&H00&)\t(6021,6141,\alpha&HFF&)}a{\alpha&HFF&\t(572,692,\alpha&H00&)\t(6032,6152,\alpha&HFF&)}r{\alpha&HFF&\t(584,704,\alpha&H00&)\t(6044,6164,\alpha&HFF&)}i{\alpha&HFF&\t(595,715,\alpha&H00&)\t(6055,6175,\alpha&HFF&)}t{\alpha&HFF&\t(607,727,\alpha&H00&)\t(6067,6187,\alpha&HFF&)}i{\alpha&HFF&\t(618,738,\alpha&H00&)\t(6078,6198,\alpha&HFF&)}e{\alpha&HFF&\t(630,750,\alpha&H00&)\t(6090,6210,\alpha&HFF&)}s
+Dialogue: 0,0:02:27.81,0:02:34.03,OP bottom,,0,0,0,,{\alpha&HFF&\blur0.45\t(0,120,\alpha&H00&)\t(5460,5580,\alpha&HFF&)}S{\alpha&HFF&\t(11,131,\alpha&H00&)\t(5471,5591,\alpha&HFF&)}w{\alpha&HFF&\t(22,142,\alpha&H00&)\t(5482,5602,\alpha&HFF&)}e{\alpha&HFF&\t(34,154,\alpha&H00&)\t(5494,5614,\alpha&HFF&)}p{\alpha&HFF&\t(45,165,\alpha&H00&)\t(5505,5625,\alpha&HFF&)}t {\alpha&HFF&\t(57,177,\alpha&H00&)\t(5517,5637,\alpha&HFF&)}a{\alpha&HFF&\t(68,188,\alpha&H00&)\t(5528,5648,\alpha&HFF&)}n{\alpha&HFF&\t(80,200,\alpha&H00&)\t(5540,5660,\alpha&HFF&)}d {\alpha&HFF&\t(91,211,\alpha&H00&)\t(5551,5671,\alpha&HFF&)}s{\alpha&HFF&\t(103,223,\alpha&H00&)\t(5563,5683,\alpha&HFF&)}u{\alpha&HFF&\t(114,234,\alpha&H00&)\t(5574,5694,\alpha&HFF&)}n{\alpha&HFF&\t(126,246,\alpha&H00&)\t(5586,5706,\alpha&HFF&)}k {\alpha&HFF&\t(137,257,\alpha&H00&)\t(5597,5717,\alpha&HFF&)}i{\alpha&HFF&\t(148,268,\alpha&H00&)\t(5608,5728,\alpha&HFF&)}n {\alpha&HFF&\t(160,280,\alpha&H00&)\t(5620,5740,\alpha&HFF&)}t{\alpha&HFF&\t(171,291,\alpha&H00&)\t(5631,5751,\alpha&HFF&)}h{\alpha&HFF&\t(183,303,\alpha&H00&)\t(5643,5763,\alpha&HFF&)}e {\alpha&HFF&\t(194,314,\alpha&H00&)\t(5654,5774,\alpha&HFF&)}w{\alpha&HFF&\t(206,326,\alpha&H00&)\t(5666,5786,\alpha&HFF&)}a{\alpha&HFF&\t(217,337,\alpha&H00&)\t(5677,5797,\alpha&HFF&)}v{\alpha&HFF&\t(229,349,\alpha&H00&)\t(5689,5809,\alpha&HFF&)}e{\alpha&HFF&\t(240,360,\alpha&H00&)\t(5700,5820,\alpha&HFF&)}s {\alpha&HFF&\t(252,372,\alpha&H00&)\t(5712,5832,\alpha&HFF&)}w{\alpha&HFF&\t(263,383,\alpha&H00&)\t(5723,5843,\alpha&HFF&)}i{\alpha&HFF&\t(274,394,\alpha&H00&)\t(5734,5854,\alpha&HFF&)}t{\alpha&HFF&\t(286,406,\alpha&H00&)\t(5746,5866,\alpha&HFF&)}h {\alpha&HFF&\t(297,417,\alpha&H00&)\t(5757,5877,\alpha&HFF&)}s{\alpha&HFF&\t(309,429,\alpha&H00&)\t(5769,5889,\alpha&HFF&)}p{\alpha&HFF&\t(320,440,\alpha&H00&)\t(5780,5900,\alpha&HFF&)}a{\alpha&HFF&\t(332,452,\alpha&H00&)\t(5792,5912,\alpha&HFF&)}r{\alpha&HFF&\t(343,463,\alpha&H00&)\t(5803,5923,\alpha&HFF&)}s{\alpha&HFF&\t(355,475,\alpha&H00&)\t(5815,5935,\alpha&HFF&)}e {\alpha&HFF&\t(366,486,\alpha&H00&)\t(5826,5946,\alpha&HFF&)}o{\alpha&HFF&\t(378,498,\alpha&H00&)\t(5838,5958,\alpha&HFF&)}p{\alpha&HFF&\t(389,509,\alpha&H00&)\t(5849,5969,\alpha&HFF&)}p{\alpha&HFF&\t(400,520,\alpha&H00&)\t(5860,5980,\alpha&HFF&)}o{\alpha&HFF&\t(412,532,\alpha&H00&)\t(5872,5992,\alpha&HFF&)}s{\alpha&HFF&\t(423,543,\alpha&H00&)\t(5883,6003,\alpha&HFF&)}i{\alpha&HFF&\t(435,555,\alpha&H00&)\t(5895,6015,\alpha&HFF&)}t{\alpha&HFF&\t(446,566,\alpha&H00&)\t(5906,6026,\alpha&HFF&)}e{\alpha&HFF&\t(458,578,\alpha&H00&)\t(5918,6038,\alpha&HFF&)}s {\alpha&HFF&\t(469,589,\alpha&H00&)\t(5929,6049,\alpha&HFF&)}a{\alpha&HFF&\t(481,601,\alpha&H00&)\t(5941,6061,\alpha&HFF&)}n{\alpha&HFF&\t(492,612,\alpha&H00&)\t(5952,6072,\alpha&HFF&)}d {\alpha&HFF&\t(504,624,\alpha&H00&)\t(5964,6084,\alpha&HFF&)}s{\alpha&HFF&\t(515,635,\alpha&H00&)\t(5975,6095,\alpha&HFF&)}i{\alpha&HFF&\t(526,646,\alpha&H00&)\t(5986,6106,\alpha&HFF&)}m{\alpha&HFF&\t(538,658,\alpha&H00&)\t(5998,6118,\alpha&HFF&)}i{\alpha&HFF&\t(549,669,\alpha&H00&)\t(6009,6129,\alpha&HFF&)}l{\alpha&HFF&\t(561,681,\alpha&H00&)\t(6021,6141,\alpha&HFF&)}a{\alpha&HFF&\t(572,692,\alpha&H00&)\t(6032,6152,\alpha&HFF&)}r{\alpha&HFF&\t(584,704,\alpha&H00&)\t(6044,6164,\alpha&HFF&)}i{\alpha&HFF&\t(595,715,\alpha&H00&)\t(6055,6175,\alpha&HFF&)}t{\alpha&HFF&\t(607,727,\alpha&H00&)\t(6067,6187,\alpha&HFF&)}i{\alpha&HFF&\t(618,738,\alpha&H00&)\t(6078,6198,\alpha&HFF&)}e{\alpha&HFF&\t(630,750,\alpha&H00&)\t(6090,6210,\alpha&HFF&)}s
+Dialogue: 1,0:02:34.03,0:02:40.33,OP,,0,0,0,,{\alpha&HFF&\blur0.45\t(0,120,\alpha&H00&)\t(5550,5670,\alpha&HFF&)}C{\alpha&HFF&\t(12,132,\alpha&H00&)\t(5562,5682,\alpha&HFF&)}l{\alpha&HFF&\t(25,145,\alpha&H00&)\t(5575,5695,\alpha&HFF&)}a{\alpha&HFF&\t(37,157,\alpha&H00&)\t(5587,5707,\alpha&HFF&)}s{\alpha&HFF&\t(50,170,\alpha&H00&)\t(5600,5720,\alpha&HFF&)}h{\alpha&HFF&\t(63,183,\alpha&H00&)\t(5613,5733,\alpha&HFF&)}i{\alpha&HFF&\t(75,195,\alpha&H00&)\t(5625,5745,\alpha&HFF&)}n{\alpha&HFF&\t(88,208,\alpha&H00&)\t(5638,5758,\alpha&HFF&)}g {\alpha&HFF&\t(100,220,\alpha&H00&)\t(5650,5770,\alpha&HFF&)}a{\alpha&HFF&\t(113,233,\alpha&H00&)\t(5663,5783,\alpha&HFF&)}n{\alpha&HFF&\t(126,246,\alpha&H00&)\t(5676,5796,\alpha&HFF&)}d {\alpha&HFF&\t(138,258,\alpha&H00&)\t(5688,5808,\alpha&HFF&)}e{\alpha&HFF&\t(151,271,\alpha&H00&)\t(5701,5821,\alpha&HFF&)}x{\alpha&HFF&\t(163,283,\alpha&H00&)\t(5713,5833,\alpha&HFF&)}a{\alpha&HFF&\t(176,296,\alpha&H00&)\t(5726,5846,\alpha&HFF&)}c{\alpha&HFF&\t(189,309,\alpha&H00&)\t(5739,5859,\alpha&HFF&)}t {\alpha&HFF&\t(201,321,\alpha&H00&)\t(5751,5871,\alpha&HFF&)}o{\alpha&HFF&\t(214,334,\alpha&H00&)\t(5764,5884,\alpha&HFF&)}p{\alpha&HFF&\t(226,346,\alpha&H00&)\t(5776,5896,\alpha&HFF&)}p{\alpha&HFF&\t(239,359,\alpha&H00&)\t(5789,5909,\alpha&HFF&)}o{\alpha&HFF&\t(252,372,\alpha&H00&)\t(5802,5922,\alpha&HFF&)}s{\alpha&HFF&\t(264,384,\alpha&H00&)\t(5814,5934,\alpha&HFF&)}i{\alpha&HFF&\t(277,397,\alpha&H00&)\t(5827,5947,\alpha&HFF&)}t{\alpha&HFF&\t(289,409,\alpha&H00&)\t(5839,5959,\alpha&HFF&)}e{\alpha&HFF&\t(302,422,\alpha&H00&)\t(5852,5972,\alpha&HFF&)}s {\alpha&HFF&\t(315,435,\alpha&H00&)\t(5865,5985,\alpha&HFF&)}b{\alpha&HFF&\t(327,447,\alpha&H00&)\t(5877,5997,\alpha&HFF&)}e{\alpha&HFF&\t(340,460,\alpha&H00&)\t(5890,6010,\alpha&HFF&)}c{\alpha&HFF&\t(352,472,\alpha&H00&)\t(5902,6022,\alpha&HFF&)}o{\alpha&HFF&\t(365,485,\alpha&H00&)\t(5915,6035,\alpha&HFF&)}m{\alpha&HFF&\t(378,498,\alpha&H00&)\t(5928,6048,\alpha&HFF&)}e {\alpha&HFF&\t(390,510,\alpha&H00&)\t(5940,6060,\alpha&HFF&)}r{\alpha&HFF&\t(403,523,\alpha&H00&)\t(5953,6073,\alpha&HFF&)}e{\alpha&HFF&\t(415,535,\alpha&H00&)\t(5965,6085,\alpha&HFF&)}s{\alpha&HFF&\t(428,548,\alpha&H00&)\t(5978,6098,\alpha&HFF&)}o{\alpha&HFF&\t(441,561,\alpha&H00&)\t(5991,6111,\alpha&HFF&)}l{\alpha&HFF&\t(453,573,\alpha&H00&)\t(6003,6123,\alpha&HFF&)}v{\alpha&HFF&\t(466,586,\alpha&H00&)\t(6016,6136,\alpha&HFF&)}e{\alpha&HFF&\t(478,598,\alpha&H00&)\t(6028,6148,\alpha&HFF&)}d {\alpha&HFF&\t(491,611,\alpha&H00&)\t(6041,6161,\alpha&HFF&)}a{\alpha&HFF&\t(504,624,\alpha&H00&)\t(6054,6174,\alpha&HFF&)}n{\alpha&HFF&\t(516,636,\alpha&H00&)\t(6066,6186,\alpha&HFF&)}d {\alpha&HFF&\t(529,649,\alpha&H00&)\t(6079,6199,\alpha&HFF&)}c{\alpha&HFF&\t(541,661,\alpha&H00&)\t(6091,6211,\alpha&HFF&)}o{\alpha&HFF&\t(554,674,\alpha&H00&)\t(6104,6224,\alpha&HFF&)}n{\alpha&HFF&\t(567,687,\alpha&H00&)\t(6117,6237,\alpha&HFF&)}n{\alpha&HFF&\t(579,699,\alpha&H00&)\t(6129,6249,\alpha&HFF&)}e{\alpha&HFF&\t(592,712,\alpha&H00&)\t(6142,6262,\alpha&HFF&)}c{\alpha&HFF&\t(604,724,\alpha&H00&)\t(6154,6274,\alpha&HFF&)}t{\alpha&HFF&\t(617,737,\alpha&H00&)\t(6167,6287,\alpha&HFF&)}e{\alpha&HFF&\t(630,750,\alpha&H00&)\t(6180,6300,\alpha&HFF&)}d
+Dialogue: 0,0:02:34.03,0:02:40.33,OP bottom,,0,0,0,,{\alpha&HFF&\blur0.45\t(0,120,\alpha&H00&)\t(5550,5670,\alpha&HFF&)}C{\alpha&HFF&\t(12,132,\alpha&H00&)\t(5562,5682,\alpha&HFF&)}l{\alpha&HFF&\t(25,145,\alpha&H00&)\t(5575,5695,\alpha&HFF&)}a{\alpha&HFF&\t(37,157,\alpha&H00&)\t(5587,5707,\alpha&HFF&)}s{\alpha&HFF&\t(50,170,\alpha&H00&)\t(5600,5720,\alpha&HFF&)}h{\alpha&HFF&\t(63,183,\alpha&H00&)\t(5613,5733,\alpha&HFF&)}i{\alpha&HFF&\t(75,195,\alpha&H00&)\t(5625,5745,\alpha&HFF&)}n{\alpha&HFF&\t(88,208,\alpha&H00&)\t(5638,5758,\alpha&HFF&)}g {\alpha&HFF&\t(100,220,\alpha&H00&)\t(5650,5770,\alpha&HFF&)}a{\alpha&HFF&\t(113,233,\alpha&H00&)\t(5663,5783,\alpha&HFF&)}n{\alpha&HFF&\t(126,246,\alpha&H00&)\t(5676,5796,\alpha&HFF&)}d {\alpha&HFF&\t(138,258,\alpha&H00&)\t(5688,5808,\alpha&HFF&)}e{\alpha&HFF&\t(151,271,\alpha&H00&)\t(5701,5821,\alpha&HFF&)}x{\alpha&HFF&\t(163,283,\alpha&H00&)\t(5713,5833,\alpha&HFF&)}a{\alpha&HFF&\t(176,296,\alpha&H00&)\t(5726,5846,\alpha&HFF&)}c{\alpha&HFF&\t(189,309,\alpha&H00&)\t(5739,5859,\alpha&HFF&)}t {\alpha&HFF&\t(201,321,\alpha&H00&)\t(5751,5871,\alpha&HFF&)}o{\alpha&HFF&\t(214,334,\alpha&H00&)\t(5764,5884,\alpha&HFF&)}p{\alpha&HFF&\t(226,346,\alpha&H00&)\t(5776,5896,\alpha&HFF&)}p{\alpha&HFF&\t(239,359,\alpha&H00&)\t(5789,5909,\alpha&HFF&)}o{\alpha&HFF&\t(252,372,\alpha&H00&)\t(5802,5922,\alpha&HFF&)}s{\alpha&HFF&\t(264,384,\alpha&H00&)\t(5814,5934,\alpha&HFF&)}i{\alpha&HFF&\t(277,397,\alpha&H00&)\t(5827,5947,\alpha&HFF&)}t{\alpha&HFF&\t(289,409,\alpha&H00&)\t(5839,5959,\alpha&HFF&)}e{\alpha&HFF&\t(302,422,\alpha&H00&)\t(5852,5972,\alpha&HFF&)}s {\alpha&HFF&\t(315,435,\alpha&H00&)\t(5865,5985,\alpha&HFF&)}b{\alpha&HFF&\t(327,447,\alpha&H00&)\t(5877,5997,\alpha&HFF&)}e{\alpha&HFF&\t(340,460,\alpha&H00&)\t(5890,6010,\alpha&HFF&)}c{\alpha&HFF&\t(352,472,\alpha&H00&)\t(5902,6022,\alpha&HFF&)}o{\alpha&HFF&\t(365,485,\alpha&H00&)\t(5915,6035,\alpha&HFF&)}m{\alpha&HFF&\t(378,498,\alpha&H00&)\t(5928,6048,\alpha&HFF&)}e {\alpha&HFF&\t(390,510,\alpha&H00&)\t(5940,6060,\alpha&HFF&)}r{\alpha&HFF&\t(403,523,\alpha&H00&)\t(5953,6073,\alpha&HFF&)}e{\alpha&HFF&\t(415,535,\alpha&H00&)\t(5965,6085,\alpha&HFF&)}s{\alpha&HFF&\t(428,548,\alpha&H00&)\t(5978,6098,\alpha&HFF&)}o{\alpha&HFF&\t(441,561,\alpha&H00&)\t(5991,6111,\alpha&HFF&)}l{\alpha&HFF&\t(453,573,\alpha&H00&)\t(6003,6123,\alpha&HFF&)}v{\alpha&HFF&\t(466,586,\alpha&H00&)\t(6016,6136,\alpha&HFF&)}e{\alpha&HFF&\t(478,598,\alpha&H00&)\t(6028,6148,\alpha&HFF&)}d {\alpha&HFF&\t(491,611,\alpha&H00&)\t(6041,6161,\alpha&HFF&)}a{\alpha&HFF&\t(504,624,\alpha&H00&)\t(6054,6174,\alpha&HFF&)}n{\alpha&HFF&\t(516,636,\alpha&H00&)\t(6066,6186,\alpha&HFF&)}d {\alpha&HFF&\t(529,649,\alpha&H00&)\t(6079,6199,\alpha&HFF&)}c{\alpha&HFF&\t(541,661,\alpha&H00&)\t(6091,6211,\alpha&HFF&)}o{\alpha&HFF&\t(554,674,\alpha&H00&)\t(6104,6224,\alpha&HFF&)}n{\alpha&HFF&\t(567,687,\alpha&H00&)\t(6117,6237,\alpha&HFF&)}n{\alpha&HFF&\t(579,699,\alpha&H00&)\t(6129,6249,\alpha&HFF&)}e{\alpha&HFF&\t(592,712,\alpha&H00&)\t(6142,6262,\alpha&HFF&)}c{\alpha&HFF&\t(604,724,\alpha&H00&)\t(6154,6274,\alpha&HFF&)}t{\alpha&HFF&\t(617,737,\alpha&H00&)\t(6167,6287,\alpha&HFF&)}e{\alpha&HFF&\t(630,750,\alpha&H00&)\t(6180,6300,\alpha&HFF&)}d
+Dialogue: 1,0:02:40.33,0:02:41.16,OP,,0,0,0,,{\c&HF29819&\blur0.45}Reference
+Dialogue: 0,0:02:40.33,0:02:41.16,OP bottom,,0,0,0,,{\blur0.45}Reference
+Dialogue: 1,0:02:41.16,0:02:41.91,OP,,0,0,0,,{\c&HA7A8A7&\blur0.45}Conclusion
+Dialogue: 0,0:02:41.16,0:02:41.91,OP bottom,,0,0,0,,{\blur0.45}Conclusion
+Dialogue: 1,0:02:41.91,0:02:42.70,OP,,0,0,0,,{\c&H2494F3&\blur0.45}I'll gather words
+Dialogue: 0,0:02:41.91,0:02:42.70,OP bottom,,0,0,0,,{\blur0.45}I'll gather words
+Dialogue: 1,0:02:42.70,0:02:43.41,OP,,0,0,0,,{\c&H7F3246&\blur0.45}that have
+Dialogue: 0,0:02:42.70,0:02:43.41,OP bottom,,0,0,0,,{\blur0.45}that have
+Dialogue: 1,0:02:43.41,0:02:44.33,OP,,0,0,0,,{\c&H0E3D71&\blur0.45}scattered
+Dialogue: 0,0:02:43.41,0:02:44.33,OP bottom,,0,0,0,,{\blur0.45}scattered
+Dialogue: 1,0:02:44.33,0:02:44.91,OP,,0,0,0,,{\c&HEBA5B0&\blur0.45}over
+Dialogue: 0,0:02:44.33,0:02:44.91,OP bottom,,0,0,0,,{\blur0.45}over
+Dialogue: 1,0:02:44.91,0:02:45.71,OP,,0,0,0,,{\c&H59201A&\blur0.45}many
+Dialogue: 0,0:02:44.91,0:02:45.71,OP bottom,,0,0,0,,{\blur0.45}many
+Dialogue: 1,0:02:45.71,0:02:46.96,OP,,0,0,0,,{\c&HF39919&\blur0.45}months and years
+Dialogue: 0,0:02:45.71,0:02:46.96,OP bottom,,0,0,0,,{\blur0.45}months and years
+Dialogue: 1,0:02:46.96,0:02:53.21,OP,,0,0,0,,{\alpha&HFF&\blur0.45\t(0,120,\alpha&H00&)\t(5510,5630,\alpha&HFF&)}W{\alpha&HFF&\t(9,129,\alpha&H00&)\t(5519,5639,\alpha&HFF&)}i{\alpha&HFF&\t(18,138,\alpha&H00&)\t(5528,5648,\alpha&HFF&)}t{\alpha&HFF&\t(27,147,\alpha&H00&)\t(5537,5657,\alpha&HFF&)}h {\alpha&HFF&\t(36,156,\alpha&H00&)\t(5546,5666,\alpha&HFF&)}t{\alpha&HFF&\t(45,165,\alpha&H00&)\t(5555,5675,\alpha&HFF&)}h{\alpha&HFF&\t(54,174,\alpha&H00&)\t(5564,5684,\alpha&HFF&)}e {\alpha&HFF&\t(63,183,\alpha&H00&)\t(5573,5693,\alpha&HFF&)}f{\alpha&HFF&\t(73,193,\alpha&H00&)\t(5583,5703,\alpha&HFF&)}r{\alpha&HFF&\t(82,202,\alpha&H00&)\t(5592,5712,\alpha&HFF&)}a{\alpha&HFF&\t(91,211,\alpha&H00&)\t(5601,5721,\alpha&HFF&)}g{\alpha&HFF&\t(100,220,\alpha&H00&)\t(5610,5730,\alpha&HFF&)}r{\alpha&HFF&\t(109,229,\alpha&H00&)\t(5619,5739,\alpha&HFF&)}a{\alpha&HFF&\t(118,238,\alpha&H00&)\t(5628,5748,\alpha&HFF&)}n{\alpha&HFF&\t(127,247,\alpha&H00&)\t(5637,5757,\alpha&HFF&)}t {\alpha&HFF&\t(136,256,\alpha&H00&)\t(5646,5766,\alpha&HFF&)}s{\alpha&HFF&\t(146,266,\alpha&H00&)\t(5656,5776,\alpha&HFF&)}e{\alpha&HFF&\t(155,275,\alpha&H00&)\t(5665,5785,\alpha&HFF&)}a {\alpha&HFF&\t(164,284,\alpha&H00&)\t(5674,5794,\alpha&HFF&)}b{\alpha&HFF&\t(173,293,\alpha&H00&)\t(5683,5803,\alpha&HFF&)}r{\alpha&HFF&\t(182,302,\alpha&H00&)\t(5692,5812,\alpha&HFF&)}e{\alpha&HFF&\t(191,311,\alpha&H00&)\t(5701,5821,\alpha&HFF&)}e{\alpha&HFF&\t(200,320,\alpha&H00&)\t(5710,5830,\alpha&HFF&)}z{\alpha&HFF&\t(210,330,\alpha&H00&)\t(5720,5840,\alpha&HFF&)}e{\alpha&HFF&\t(219,339,\alpha&H00&)\t(5729,5849,\alpha&HFF&)}, {\alpha&HFF&\t(228,348,\alpha&H00&)\t(5738,5858,\alpha&HFF&)}t{\alpha&HFF&\t(237,357,\alpha&H00&)\t(5747,5867,\alpha&HFF&)}h{\alpha&HFF&\t(246,366,\alpha&H00&)\t(5756,5876,\alpha&HFF&)}e {\alpha&HFF&\t(255,375,\alpha&H00&)\t(5765,5885,\alpha&HFF&)}c{\alpha&HFF&\t(264,384,\alpha&H00&)\t(5774,5894,\alpha&HFF&)}o{\alpha&HFF&\t(273,393,\alpha&H00&)\t(5783,5903,\alpha&HFF&)}n{\alpha&HFF&\t(283,403,\alpha&H00&)\t(5793,5913,\alpha&HFF&)}n{\alpha&HFF&\t(292,412,\alpha&H00&)\t(5802,5922,\alpha&HFF&)}e{\alpha&HFF&\t(301,421,\alpha&H00&)\t(5811,5931,\alpha&HFF&)}c{\alpha&HFF&\t(310,430,\alpha&H00&)\t(5820,5940,\alpha&HFF&)}t{\alpha&HFF&\t(319,439,\alpha&H00&)\t(5829,5949,\alpha&HFF&)}i{\alpha&HFF&\t(328,448,\alpha&H00&)\t(5838,5958,\alpha&HFF&)}o{\alpha&HFF&\t(337,457,\alpha&H00&)\t(5847,5967,\alpha&HFF&)}n {\alpha&HFF&\t(346,466,\alpha&H00&)\t(5856,5976,\alpha&HFF&)}t{\alpha&HFF&\t(356,476,\alpha&H00&)\t(5866,5986,\alpha&HFF&)}h{\alpha&HFF&\t(365,485,\alpha&H00&)\t(5875,5995,\alpha&HFF&)}a{\alpha&HFF&\t(374,494,\alpha&H00&)\t(5884,6004,\alpha&HFF&)}t {\alpha&HFF&\t(383,503,\alpha&H00&)\t(5893,6013,\alpha&HFF&)}r{\alpha&HFF&\t(392,512,\alpha&H00&)\t(5902,6022,\alpha&HFF&)}e{\alpha&HFF&\t(401,521,\alpha&H00&)\t(5911,6031,\alpha&HFF&)}s{\alpha&HFF&\t(410,530,\alpha&H00&)\t(5920,6040,\alpha&HFF&)}t{\alpha&HFF&\t(420,540,\alpha&H00&)\t(5930,6050,\alpha&HFF&)}s {\alpha&HFF&\t(429,549,\alpha&H00&)\t(5939,6059,\alpha&HFF&)}o{\alpha&HFF&\t(438,558,\alpha&H00&)\t(5948,6068,\alpha&HFF&)}n {\alpha&HFF&\t(447,567,\alpha&H00&)\t(5957,6077,\alpha&HFF&)}t{\alpha&HFF&\t(456,576,\alpha&H00&)\t(5966,6086,\alpha&HFF&)}h{\alpha&HFF&\t(465,585,\alpha&H00&)\t(5975,6095,\alpha&HFF&)}e {\alpha&HFF&\t(474,594,\alpha&H00&)\t(5984,6104,\alpha&HFF&)}s{\alpha&HFF&\t(483,603,\alpha&H00&)\t(5993,6113,\alpha&HFF&)}e{\alpha&HFF&\t(493,613,\alpha&H00&)\t(6003,6123,\alpha&HFF&)}a{\alpha&HFF&\t(502,622,\alpha&H00&)\t(6012,6132,\alpha&HFF&)}s{\alpha&HFF&\t(511,631,\alpha&H00&)\t(6021,6141,\alpha&HFF&)}h{\alpha&HFF&\t(520,640,\alpha&H00&)\t(6030,6150,\alpha&HFF&)}o{\alpha&HFF&\t(529,649,\alpha&H00&)\t(6039,6159,\alpha&HFF&)}r{\alpha&HFF&\t(538,658,\alpha&H00&)\t(6048,6168,\alpha&HFF&)}e {\alpha&HFF&\t(547,667,\alpha&H00&)\t(6057,6177,\alpha&HFF&)}b{\alpha&HFF&\t(556,676,\alpha&H00&)\t(6066,6186,\alpha&HFF&)}e{\alpha&HFF&\t(566,686,\alpha&H00&)\t(6076,6196,\alpha&HFF&)}c{\alpha&HFF&\t(575,695,\alpha&H00&)\t(6085,6205,\alpha&HFF&)}o{\alpha&HFF&\t(584,704,\alpha&H00&)\t(6094,6214,\alpha&HFF&)}m{\alpha&HFF&\t(593,713,\alpha&H00&)\t(6103,6223,\alpha&HFF&)}e{\alpha&HFF&\t(602,722,\alpha&H00&)\t(6112,6232,\alpha&HFF&)}s {\alpha&HFF&\t(611,731,\alpha&H00&)\t(6121,6241,\alpha&HFF&)}o{\alpha&HFF&\t(620,740,\alpha&H00&)\t(6130,6250,\alpha&HFF&)}n{\alpha&HFF&\t(630,750,\alpha&H00&)\t(6140,6260,\alpha&HFF&)}e
+Dialogue: 0,0:02:46.96,0:02:53.21,OP bottom,,0,0,0,,{\alpha&HFF&\blur0.45\t(0,120,\alpha&H00&)\t(5510,5630,\alpha&HFF&)}W{\alpha&HFF&\t(9,129,\alpha&H00&)\t(5519,5639,\alpha&HFF&)}i{\alpha&HFF&\t(18,138,\alpha&H00&)\t(5528,5648,\alpha&HFF&)}t{\alpha&HFF&\t(27,147,\alpha&H00&)\t(5537,5657,\alpha&HFF&)}h {\alpha&HFF&\t(36,156,\alpha&H00&)\t(5546,5666,\alpha&HFF&)}t{\alpha&HFF&\t(45,165,\alpha&H00&)\t(5555,5675,\alpha&HFF&)}h{\alpha&HFF&\t(54,174,\alpha&H00&)\t(5564,5684,\alpha&HFF&)}e {\alpha&HFF&\t(63,183,\alpha&H00&)\t(5573,5693,\alpha&HFF&)}f{\alpha&HFF&\t(73,193,\alpha&H00&)\t(5583,5703,\alpha&HFF&)}r{\alpha&HFF&\t(82,202,\alpha&H00&)\t(5592,5712,\alpha&HFF&)}a{\alpha&HFF&\t(91,211,\alpha&H00&)\t(5601,5721,\alpha&HFF&)}g{\alpha&HFF&\t(100,220,\alpha&H00&)\t(5610,5730,\alpha&HFF&)}r{\alpha&HFF&\t(109,229,\alpha&H00&)\t(5619,5739,\alpha&HFF&)}a{\alpha&HFF&\t(118,238,\alpha&H00&)\t(5628,5748,\alpha&HFF&)}n{\alpha&HFF&\t(127,247,\alpha&H00&)\t(5637,5757,\alpha&HFF&)}t {\alpha&HFF&\t(136,256,\alpha&H00&)\t(5646,5766,\alpha&HFF&)}s{\alpha&HFF&\t(146,266,\alpha&H00&)\t(5656,5776,\alpha&HFF&)}e{\alpha&HFF&\t(155,275,\alpha&H00&)\t(5665,5785,\alpha&HFF&)}a {\alpha&HFF&\t(164,284,\alpha&H00&)\t(5674,5794,\alpha&HFF&)}b{\alpha&HFF&\t(173,293,\alpha&H00&)\t(5683,5803,\alpha&HFF&)}r{\alpha&HFF&\t(182,302,\alpha&H00&)\t(5692,5812,\alpha&HFF&)}e{\alpha&HFF&\t(191,311,\alpha&H00&)\t(5701,5821,\alpha&HFF&)}e{\alpha&HFF&\t(200,320,\alpha&H00&)\t(5710,5830,\alpha&HFF&)}z{\alpha&HFF&\t(210,330,\alpha&H00&)\t(5720,5840,\alpha&HFF&)}e{\alpha&HFF&\t(219,339,\alpha&H00&)\t(5729,5849,\alpha&HFF&)}, {\alpha&HFF&\t(228,348,\alpha&H00&)\t(5738,5858,\alpha&HFF&)}t{\alpha&HFF&\t(237,357,\alpha&H00&)\t(5747,5867,\alpha&HFF&)}h{\alpha&HFF&\t(246,366,\alpha&H00&)\t(5756,5876,\alpha&HFF&)}e {\alpha&HFF&\t(255,375,\alpha&H00&)\t(5765,5885,\alpha&HFF&)}c{\alpha&HFF&\t(264,384,\alpha&H00&)\t(5774,5894,\alpha&HFF&)}o{\alpha&HFF&\t(273,393,\alpha&H00&)\t(5783,5903,\alpha&HFF&)}n{\alpha&HFF&\t(283,403,\alpha&H00&)\t(5793,5913,\alpha&HFF&)}n{\alpha&HFF&\t(292,412,\alpha&H00&)\t(5802,5922,\alpha&HFF&)}e{\alpha&HFF&\t(301,421,\alpha&H00&)\t(5811,5931,\alpha&HFF&)}c{\alpha&HFF&\t(310,430,\alpha&H00&)\t(5820,5940,\alpha&HFF&)}t{\alpha&HFF&\t(319,439,\alpha&H00&)\t(5829,5949,\alpha&HFF&)}i{\alpha&HFF&\t(328,448,\alpha&H00&)\t(5838,5958,\alpha&HFF&)}o{\alpha&HFF&\t(337,457,\alpha&H00&)\t(5847,5967,\alpha&HFF&)}n {\alpha&HFF&\t(346,466,\alpha&H00&)\t(5856,5976,\alpha&HFF&)}t{\alpha&HFF&\t(356,476,\alpha&H00&)\t(5866,5986,\alpha&HFF&)}h{\alpha&HFF&\t(365,485,\alpha&H00&)\t(5875,5995,\alpha&HFF&)}a{\alpha&HFF&\t(374,494,\alpha&H00&)\t(5884,6004,\alpha&HFF&)}t {\alpha&HFF&\t(383,503,\alpha&H00&)\t(5893,6013,\alpha&HFF&)}r{\alpha&HFF&\t(392,512,\alpha&H00&)\t(5902,6022,\alpha&HFF&)}e{\alpha&HFF&\t(401,521,\alpha&H00&)\t(5911,6031,\alpha&HFF&)}s{\alpha&HFF&\t(410,530,\alpha&H00&)\t(5920,6040,\alpha&HFF&)}t{\alpha&HFF&\t(420,540,\alpha&H00&)\t(5930,6050,\alpha&HFF&)}s {\alpha&HFF&\t(429,549,\alpha&H00&)\t(5939,6059,\alpha&HFF&)}o{\alpha&HFF&\t(438,558,\alpha&H00&)\t(5948,6068,\alpha&HFF&)}n {\alpha&HFF&\t(447,567,\alpha&H00&)\t(5957,6077,\alpha&HFF&)}t{\alpha&HFF&\t(456,576,\alpha&H00&)\t(5966,6086,\alpha&HFF&)}h{\alpha&HFF&\t(465,585,\alpha&H00&)\t(5975,6095,\alpha&HFF&)}e {\alpha&HFF&\t(474,594,\alpha&H00&)\t(5984,6104,\alpha&HFF&)}s{\alpha&HFF&\t(483,603,\alpha&H00&)\t(5993,6113,\alpha&HFF&)}e{\alpha&HFF&\t(493,613,\alpha&H00&)\t(6003,6123,\alpha&HFF&)}a{\alpha&HFF&\t(502,622,\alpha&H00&)\t(6012,6132,\alpha&HFF&)}s{\alpha&HFF&\t(511,631,\alpha&H00&)\t(6021,6141,\alpha&HFF&)}h{\alpha&HFF&\t(520,640,\alpha&H00&)\t(6030,6150,\alpha&HFF&)}o{\alpha&HFF&\t(529,649,\alpha&H00&)\t(6039,6159,\alpha&HFF&)}r{\alpha&HFF&\t(538,658,\alpha&H00&)\t(6048,6168,\alpha&HFF&)}e {\alpha&HFF&\t(547,667,\alpha&H00&)\t(6057,6177,\alpha&HFF&)}b{\alpha&HFF&\t(556,676,\alpha&H00&)\t(6066,6186,\alpha&HFF&)}e{\alpha&HFF&\t(566,686,\alpha&H00&)\t(6076,6196,\alpha&HFF&)}c{\alpha&HFF&\t(575,695,\alpha&H00&)\t(6085,6205,\alpha&HFF&)}o{\alpha&HFF&\t(584,704,\alpha&H00&)\t(6094,6214,\alpha&HFF&)}m{\alpha&HFF&\t(593,713,\alpha&H00&)\t(6103,6223,\alpha&HFF&)}e{\alpha&HFF&\t(602,722,\alpha&H00&)\t(6112,6232,\alpha&HFF&)}s {\alpha&HFF&\t(611,731,\alpha&H00&)\t(6121,6241,\alpha&HFF&)}o{\alpha&HFF&\t(620,740,\alpha&H00&)\t(6130,6250,\alpha&HFF&)}n{\alpha&HFF&\t(630,750,\alpha&H00&)\t(6140,6260,\alpha&HFF&)}e
+Dialogue: 5,0:03:03.98,0:03:05.18,Default,chapter,0,0,0,,{Episode}
+Dialogue: 5,0:03:05.18,0:03:09.40,Default,,0,0,0,,Anyway, I bet you're disappointed to transfer to the Dictionary Editorial Department.
+Dialogue: 5,0:03:10.02,0:03:12.19,Default,,0,0,0,,It doesn't have a very glamorous image.
+Dialogue: 5,0:03:12.19,0:03:14.61,Default,,0,0,0,,I mean, not that it's exactly unjustified.
+Dialogue: 5,0:03:14.61,0:03:17.36,Default,,0,0,0,,Oh, I'm not disappointed. I like dictionaries.
+Dialogue: 5,0:03:17.36,0:03:18.87,Default,,0,0,0,,Majime?
+Dialogue: 5,0:03:20.78,0:03:22.33,Default,,0,0,0,,What are you doing?!
+Dialogue: 5,0:03:22.33,0:03:24.62,Default,,0,0,0,,It's because you started talking to him.
+Dialogue: 5,0:03:24.62,0:03:26.25,Default,,0,0,0,,Wait, it's my fault?
+Dialogue: 5,0:03:26.91,0:03:28.12,Default,,0,0,0,,I'm so sorry.
+Dialogue: 5,0:03:28.96,0:03:30.67,Default,,0,0,0,,Did you get any on you?
+Dialogue: 5,0:03:30.67,0:03:31.63,Default,,0,0,0,,No.
+Dialogue: 5,0:03:32.59,0:03:33.71,Default,,0,0,0,,I'm so sorry.
+Dialogue: 5,0:03:34.88,0:03:38.09,Default,,0,0,0,,How is he going to get any work done like that?
+Dialogue: 5,0:03:42.18,0:03:45.93,Default,,0,0,0,,I heard you majored in linguistics at university.
+Dialogue: 5,0:03:45.93,0:03:48.31,Default,,0,0,0,,Were you always interested in words?
+Dialogue: 5,0:03:48.31,0:03:50.61,Default,,0,0,0,,Yes, but it was all just information.
+Dialogue: 5,0:03:50.61,0:03:54.78,Default,,0,0,0,,I was really interested in the word "dog" as a kid.
+Dialogue: 5,0:03:54.78,0:03:56.69,Default,,0,0,0,,Dog? You mean the animal?
+Dialogue: 5,0:03:56.69,0:03:57.53,Default,,0,0,0,,Yes.
+Dialogue: 5,0:03:57.82,0:04:02.24,Default,,0,0,0,,Dogs have been mankind's faithful companion since ancient times.
+Dialogue: 5,0:04:02.24,0:04:06.00,Default,,0,0,0,,But what about the phrases \N"going to the dogs" or "die like a dog"?
+Dialogue: 5,0:04:07.66,0:04:09.71,Default,,0,0,0,,You're asking me?
+Dialogue: 5,0:04:12.75,0:04:14.92,Default,,0,0,0,,Honestly, what am I going to do with you?
+Dialogue: 5,0:04:15.67,0:04:17.09,Default,,0,0,0,,What about you, Majime?
+Dialogue: 5,0:04:17.84,0:04:19.80,Default,,0,0,0,,Um...
+Dialogue: 5,0:04:22.18,0:04:24.39,Default,,0,0,0,,Going to the dogs means to deteriorate.
+Dialogue: 5,0:04:24.39,0:04:26.89,Default,,0,0,0,,Die like a dog would mean to die shamefully.
+Dialogue: 5,0:04:26.89,0:04:32.98,Default,,0,0,0,,The word dog is often figuratively used in a negative connotation, I believe.
+Dialogue: 5,0:04:34.44,0:04:38.32,Default,,0,0,0,,The word dog has many meanings and conjures as many images.
+Dialogue: 5,0:04:38.32,0:04:42.37,Default,,0,0,0,,I was so fascinated by it that I became obsessed with words.
+Dialogue: 5,0:04:45.62,0:04:47.54,Default,,0,0,0,,C'mon, Araki.
+Dialogue: 5,0:04:47.54,0:04:50.29,Default,,0,0,0,,Could we not talk about words today?
+Dialogue: 5,0:04:50.29,0:04:52.42,Default,,0,0,0,,Hey, do you have a girlfriend, Majime?
+Dialogue: 5,0:04:53.50,0:04:54.92,Default,,0,0,0,,No.
+Dialogue: 5,0:04:55.42,0:04:57.92,Default,,0,0,0,,Then I'll set you up on a group date.
+Dialogue: 5,0:04:57.92,0:04:59.63,Default,,0,0,0,,Give me your cell phone number.
+Dialogue: 5,0:04:59.63,0:05:01.13,Default,,0,0,0,,Hey, Nishioka!
+Dialogue: 5,0:05:02.26,0:05:03.76,Default,,0,0,0,,I don't have one.
+Dialogue: 5,0:05:03.76,0:05:05.14,Default,,0,0,0,,What? Why?!
+Dialogue: 5,0:05:05.51,0:05:09.48,Default,,0,0,0,,I returned the company phone I'd been using for my sales position.
+Dialogue: 5,0:05:09.48,0:05:10.89,Default,,0,0,0,,Isn't that inconvenient?
+Dialogue: 5,0:05:10.89,0:05:12.14,Default,,0,0,0,,No, not especially.
+Dialogue: 5,0:05:12.14,0:05:15.19,Default,,0,0,0,,Then how do you usually stay in contact?
+Dialogue: 5,0:05:15.19,0:05:19.07,Default,,0,0,0,,There's nobody I need to contact on a regular basis,
+Dialogue: 5,0:05:19.07,0:05:21.61,Default,,0,0,0,,and there's a communal phone at my lodging.
+Dialogue: 5,0:05:22.11,0:05:24.24,Default,,0,0,0,,Is that really the issue here?
+Dialogue: 5,0:05:24.53,0:05:27.20,Default,,0,0,0,,Then how about your hobbies?
+Dialogue: 5,0:05:27.20,0:05:28.95,Default,,0,0,0,,Hobbies?
+Dialogue: 5,0:05:30.58,0:05:34.83,Default,,0,0,0,,If I had to say, it would be observing people getting on escalators.
+Dialogue: 5,0:05:34.83,0:05:35.50,Default,,0,0,0,,What?
+Dialogue: 5,0:05:36.59,0:05:38.34,Default,,0,0,0,,Is that fun?
+Dialogue: 5,0:05:38.34,0:05:39.42,Default,,0,0,0,,Yes.
+Dialogue: 5,0:05:39.42,0:05:45.22,Default,,0,0,0,,During my commute, whenever I get off the train and onto the platform, I purposefully walk slow.
+Dialogue: 5,0:05:46.55,0:05:50.52,Default,,0,0,0,,The other passengers walk past me and rush toward the escalator.
+Dialogue: 5,0:05:50.98,0:05:55.86,Default,,0,0,0,,The people naturally converge into two lines as if they were being controlled.
+Dialogue: 5,0:05:56.69,0:05:58.82,Default,,0,0,0,,It's patient and systematic.
+Dialogue: 5,0:05:59.53,0:06:03.45,Default,,0,0,0,,It's a beautiful sight that makes me not even mind the morning rush.
+Dialogue: 5,0:06:08.78,0:06:10.20,Default,,0,0,0,,Araki.
+Dialogue: 5,0:06:10.66,0:06:11.37,Default,,0,0,0,,Yes.
+Dialogue: 5,0:06:12.75,0:06:13.71,Default,,0,0,0,,Majime.
+Dialogue: 5,0:06:15.04,0:06:19.75,Default,,0,0,0,,Do you know why we're trying to create a new dictionary?
+Dialogue: 5,0:06:21.63,0:06:22.38,Default,,0,0,0,,No.
+Dialogue: 5,0:06:23.80,0:06:27.18,Default,,0,0,0,,A dictionary is a ship that navigates an ocean of words.
+Dialogue: 5,0:06:27.72,0:06:34.89,Default,,0,0,0,,Without words, you cannot express your thoughts or be able to have any sort of deep understanding of others.
+Dialogue: 5,0:06:35.31,0:06:39.90,Default,,0,0,0,,People board the ship we call dictionaries and find the perfect words
+Dialogue: 5,0:06:39.90,0:06:43.74,Default,,0,0,0,,to gather the small lights floating to the top of the dark waters.
+Dialogue: 5,0:06:43.74,0:06:45.82,Default,,0,0,0,,Words are lights.
+Dialogue: 5,0:06:46.41,0:06:51.29,Default,,0,0,0,,But in the ever-changing world, unable to find the right words,
+Dialogue: 5,0:06:51.58,0:06:56.67,Default,,0,0,0,,there are those who lead troubled lives caged with their own trapped feelings.
+Dialogue: 5,0:06:56.67,0:07:00.88,Default,,0,0,0,,We need a ship people like that can feel safe boarding.
+Dialogue: 5,0:07:01.71,0:07:05.63,Default,,0,0,0,,That is the dictionary we are trying to create.
+Dialogue: 5,0:07:07.39,0:07:10.85,Default,,0,0,0,,Written with characters meaning "to cross the vast ocean,"
+Dialogue: 0,0:07:07.39,0:07:11.14,signs,,0,0,0,,{\pos(640,123)\fnGunny Rewritten\b0\c&H25292A&\blur0.65\fad(0,269)}The Great Passage
+Dialogue: 1,0:07:10.18,0:07:11.18,signs,,0,0,0,,{\move(640,123,640,120,858,1000)\fscx108\fscy108\fnGunny Rewritten\b0\bord5\c&HFFFFFF&\3c&HFFFFFF&\be1\fad(566,0)\t(0,983,\blur8\3a&H30&)\t(816,983,\c&HE0C8A0&\3c&HE0C8A0&)}The Great Passage
+Dialogue: 2,0:07:10.18,0:07:11.18,signs,,0,0,0,,{\move(640,123,640,120,858,1000)\fscx108\fscy108\fnGunny Rewritten\b0\c&HFFFFFF&\blur3\fad(483,0)\t(0,983,\blur1.1)}The Great Passage
+Dialogue: 3,0:07:10.18,0:07:11.18,signs,,0,0,0,,{\move(640,123,640,120,858,1000)\fscx108\fscy108\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur5\fad(483,0)\t(0,983,\blur3)}The Great Passage
+Dialogue: 5,0:07:10.85,0:07:12.89,Default,,0,0,0,,it's called {\i1}The Great Passage{\i0}.
+Dialogue: 1,0:07:11.18,0:07:11.22,signs,,0,0,0,,{=25}{\pos(639.99,119)\fscx108.46\fscy108.46\fnGunny Rewritten\b0\bord5.02\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:11.18,0:07:11.22,signs,,0,0,0,,{=24}{\pos(639.99,119)\fscx108.46\fscy108.46\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:11.18,0:07:11.22,signs,,0,0,0,,{=23}{\pos(639.99,119)\fscx108.46\fscy108.46\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:11.22,0:07:11.26,signs,,0,0,0,,{=25}{\pos(639.95,117.94)\fscx108.93\fscy108.93\fnGunny Rewritten\b0\bord5.04\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:11.22,0:07:11.26,signs,,0,0,0,,{=24}{\pos(639.95,117.94)\fscx108.93\fscy108.93\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:11.22,0:07:11.26,signs,,0,0,0,,{=23}{\pos(639.95,117.94)\fscx108.93\fscy108.93\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:11.26,0:07:11.31,signs,,0,0,0,,{=25}{\pos(639.92,116.92)\fscx109.4\fscy109.4\fnGunny Rewritten\b0\bord5.06\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:11.26,0:07:11.31,signs,,0,0,0,,{=24}{\pos(639.92,116.92)\fscx109.4\fscy109.4\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:11.26,0:07:11.31,signs,,0,0,0,,{=23}{\pos(639.92,116.92)\fscx109.4\fscy109.4\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:11.31,0:07:11.35,signs,,0,0,0,,{=25}{\pos(639.9,115.88)\fscx109.86\fscy109.86\fnGunny Rewritten\b0\bord5.09\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:11.31,0:07:11.35,signs,,0,0,0,,{=24}{\pos(639.9,115.88)\fscx109.86\fscy109.86\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:11.31,0:07:11.35,signs,,0,0,0,,{=23}{\pos(639.9,115.88)\fscx109.86\fscy109.86\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:11.35,0:07:11.39,signs,,0,0,0,,{=25}{\pos(639.88,114.87)\fscx110.31\fscy110.31\fnGunny Rewritten\b0\bord5.11\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:11.35,0:07:11.39,signs,,0,0,0,,{=24}{\pos(639.88,114.87)\fscx110.31\fscy110.31\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:11.35,0:07:11.39,signs,,0,0,0,,{=23}{\pos(639.88,114.87)\fscx110.31\fscy110.31\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:11.39,0:07:11.43,signs,,0,0,0,,{=25}{\pos(639.85,113.84)\fscx110.77\fscy110.77\fnGunny Rewritten\b0\bord5.13\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:11.39,0:07:11.43,signs,,0,0,0,,{=24}{\pos(639.85,113.84)\fscx110.77\fscy110.77\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:11.39,0:07:11.43,signs,,0,0,0,,{=23}{\pos(639.85,113.84)\fscx110.77\fscy110.77\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:11.43,0:07:11.47,signs,,0,0,0,,{=25}{\pos(639.84,112.84)\fscx111.23\fscy111.23\fnGunny Rewritten\b0\bord5.15\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:11.43,0:07:11.47,signs,,0,0,0,,{=24}{\pos(639.84,112.84)\fscx111.23\fscy111.23\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:11.43,0:07:11.47,signs,,0,0,0,,{=23}{\pos(639.84,112.84)\fscx111.23\fscy111.23\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:11.47,0:07:11.51,signs,,0,0,0,,{=25}{\pos(639.81,111.83)\fscx111.69\fscy111.69\fnGunny Rewritten\b0\bord5.17\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:11.47,0:07:11.51,signs,,0,0,0,,{=24}{\pos(639.81,111.83)\fscx111.69\fscy111.69\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:11.47,0:07:11.51,signs,,0,0,0,,{=23}{\pos(639.81,111.83)\fscx111.69\fscy111.69\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:11.51,0:07:11.56,signs,,0,0,0,,{=25}{\pos(639.8,110.85)\fscx112.13\fscy112.13\fnGunny Rewritten\b0\bord5.19\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:11.51,0:07:11.56,signs,,0,0,0,,{=24}{\pos(639.8,110.85)\fscx112.13\fscy112.13\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:11.51,0:07:11.56,signs,,0,0,0,,{=23}{\pos(639.8,110.85)\fscx112.13\fscy112.13\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:11.56,0:07:11.60,signs,,0,0,0,,{=25}{\pos(639.77,109.88)\fscx112.57\fscy112.57\fnGunny Rewritten\b0\bord5.21\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:11.56,0:07:11.60,signs,,0,0,0,,{=24}{\pos(639.77,109.88)\fscx112.57\fscy112.57\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:11.56,0:07:11.60,signs,,0,0,0,,{=23}{\pos(639.77,109.88)\fscx112.57\fscy112.57\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:11.60,0:07:11.64,signs,,0,0,0,,{=25}{\pos(639.76,108.9)\fscx113.01\fscy113.01\fnGunny Rewritten\b0\bord5.23\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:11.60,0:07:11.64,signs,,0,0,0,,{=24}{\pos(639.76,108.9)\fscx113.01\fscy113.01\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:11.60,0:07:11.64,signs,,0,0,0,,{=23}{\pos(639.76,108.9)\fscx113.01\fscy113.01\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:11.64,0:07:11.68,signs,,0,0,0,,{=25}{\pos(639.74,107.94)\fscx113.45\fscy113.45\fnGunny Rewritten\b0\bord5.25\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:11.64,0:07:11.68,signs,,0,0,0,,{=24}{\pos(639.74,107.94)\fscx113.45\fscy113.45\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:11.64,0:07:11.68,signs,,0,0,0,,{=23}{\pos(639.74,107.94)\fscx113.45\fscy113.45\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:11.68,0:07:11.72,signs,,0,0,0,,{=25}{\pos(639.71,107)\fscx113.87\fscy113.87\fnGunny Rewritten\b0\bord5.27\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:11.68,0:07:11.72,signs,,0,0,0,,{=24}{\pos(639.71,107)\fscx113.87\fscy113.87\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:11.68,0:07:11.72,signs,,0,0,0,,{=23}{\pos(639.71,107)\fscx113.87\fscy113.87\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:11.72,0:07:11.76,signs,,0,0,0,,{=25}{\pos(639.68,106.05)\fscx114.3\fscy114.3\fnGunny Rewritten\b0\bord5.29\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:11.72,0:07:11.76,signs,,0,0,0,,{=24}{\pos(639.68,106.05)\fscx114.3\fscy114.3\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:11.72,0:07:11.76,signs,,0,0,0,,{=23}{\pos(639.68,106.05)\fscx114.3\fscy114.3\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:11.76,0:07:11.81,signs,,0,0,0,,{=25}{\pos(639.65,105.12)\fscx114.72\fscy114.72\fnGunny Rewritten\b0\bord5.31\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:11.76,0:07:11.81,signs,,0,0,0,,{=24}{\pos(639.65,105.12)\fscx114.72\fscy114.72\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:11.76,0:07:11.81,signs,,0,0,0,,{=23}{\pos(639.65,105.12)\fscx114.72\fscy114.72\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:11.81,0:07:11.85,signs,,0,0,0,,{=25}{\pos(639.64,104.19)\fscx115.14\fscy115.14\fnGunny Rewritten\b0\bord5.33\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:11.81,0:07:11.85,signs,,0,0,0,,{=24}{\pos(639.64,104.19)\fscx115.14\fscy115.14\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:11.81,0:07:11.85,signs,,0,0,0,,{=23}{\pos(639.64,104.19)\fscx115.14\fscy115.14\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:11.85,0:07:11.89,signs,,0,0,0,,{=25}{\pos(639.63,103.32)\fscx115.54\fscy115.54\fnGunny Rewritten\b0\bord5.35\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:11.85,0:07:11.89,signs,,0,0,0,,{=24}{\pos(639.63,103.32)\fscx115.54\fscy115.54\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:11.85,0:07:11.89,signs,,0,0,0,,{=23}{\pos(639.63,103.32)\fscx115.54\fscy115.54\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:11.89,0:07:11.93,signs,,0,0,0,,{=25}{\pos(639.6,102.38)\fscx115.97\fscy115.97\fnGunny Rewritten\b0\bord5.37\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:11.89,0:07:11.93,signs,,0,0,0,,{=24}{\pos(639.6,102.38)\fscx115.97\fscy115.97\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:11.89,0:07:11.93,signs,,0,0,0,,{=23}{\pos(639.6,102.38)\fscx115.97\fscy115.97\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:11.93,0:07:11.97,signs,,0,0,0,,{=25}{\pos(639.58,101.5)\fscx116.36\fscy116.36\fnGunny Rewritten\b0\bord5.39\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:11.93,0:07:11.97,signs,,0,0,0,,{=24}{\pos(639.58,101.5)\fscx116.36\fscy116.36\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:11.93,0:07:11.97,signs,,0,0,0,,{=23}{\pos(639.58,101.5)\fscx116.36\fscy116.36\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:11.97,0:07:12.01,signs,,0,0,0,,{=25}{\pos(639.55,100.64)\fscx116.75\fscy116.75\fnGunny Rewritten\b0\bord5.41\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:11.97,0:07:12.01,signs,,0,0,0,,{=24}{\pos(639.55,100.64)\fscx116.75\fscy116.75\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:11.97,0:07:12.01,signs,,0,0,0,,{=23}{\pos(639.55,100.64)\fscx116.75\fscy116.75\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:12.01,0:07:12.06,signs,,0,0,0,,{=25}{\pos(639.54,99.76)\fscx117.15\fscy117.15\fnGunny Rewritten\b0\bord5.42\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:12.01,0:07:12.06,signs,,0,0,0,,{=24}{\pos(639.54,99.76)\fscx117.15\fscy117.15\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:12.01,0:07:12.06,signs,,0,0,0,,{=23}{\pos(639.54,99.76)\fscx117.15\fscy117.15\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:12.06,0:07:12.10,signs,,0,0,0,,{=25}{\pos(639.54,98.94)\fscx117.52\fscy117.52\fnGunny Rewritten\b0\bord5.44\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:12.06,0:07:12.10,signs,,0,0,0,,{=24}{\pos(639.54,98.94)\fscx117.52\fscy117.52\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:12.06,0:07:12.10,signs,,0,0,0,,{=23}{\pos(639.54,98.94)\fscx117.52\fscy117.52\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:12.10,0:07:12.14,signs,,0,0,0,,{=25}{\pos(639.51,98.14)\fscx117.89\fscy117.89\fnGunny Rewritten\b0\bord5.46\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:12.10,0:07:12.14,signs,,0,0,0,,{=24}{\pos(639.51,98.14)\fscx117.89\fscy117.89\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:12.10,0:07:12.14,signs,,0,0,0,,{=23}{\pos(639.51,98.14)\fscx117.89\fscy117.89\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:12.14,0:07:12.18,signs,,0,0,0,,{=25}{\pos(639.49,97.3)\fscx118.26\fscy118.26\fnGunny Rewritten\b0\bord5.48\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:12.14,0:07:12.18,signs,,0,0,0,,{=24}{\pos(639.49,97.3)\fscx118.26\fscy118.26\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:12.14,0:07:12.18,signs,,0,0,0,,{=23}{\pos(639.49,97.3)\fscx118.26\fscy118.26\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:12.18,0:07:12.22,signs,,0,0,0,,{=25}{\pos(639.46,96.53)\fscx118.61\fscy118.61\fnGunny Rewritten\b0\bord5.49\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:12.18,0:07:12.22,signs,,0,0,0,,{=24}{\pos(639.46,96.53)\fscx118.61\fscy118.61\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:12.18,0:07:12.22,signs,,0,0,0,,{=23}{\pos(639.46,96.53)\fscx118.61\fscy118.61\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:12.22,0:07:12.26,signs,,0,0,0,,{=25}{\pos(639.46,95.73)\fscx118.98\fscy118.98\fnGunny Rewritten\b0\bord5.51\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:12.22,0:07:12.26,signs,,0,0,0,,{=24}{\pos(639.46,95.73)\fscx118.98\fscy118.98\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:12.22,0:07:12.26,signs,,0,0,0,,{=23}{\pos(639.46,95.73)\fscx118.98\fscy118.98\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:12.26,0:07:12.31,signs,,0,0,0,,{=25}{\pos(639.44,94.93)\fscx119.34\fscy119.34\fnGunny Rewritten\b0\bord5.53\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:12.26,0:07:12.31,signs,,0,0,0,,{=24}{\pos(639.44,94.93)\fscx119.34\fscy119.34\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:12.26,0:07:12.31,signs,,0,0,0,,{=23}{\pos(639.44,94.93)\fscx119.34\fscy119.34\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:12.31,0:07:12.35,signs,,0,0,0,,{=25}{\pos(639.43,94.18)\fscx119.68\fscy119.68\fnGunny Rewritten\b0\bord5.54\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:12.31,0:07:12.35,signs,,0,0,0,,{=24}{\pos(639.43,94.18)\fscx119.68\fscy119.68\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:12.31,0:07:12.35,signs,,0,0,0,,{=23}{\pos(639.43,94.18)\fscx119.68\fscy119.68\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:12.35,0:07:12.39,signs,,0,0,0,,{=25}{\pos(639.41,93.45)\fscx120.01\fscy120.01\fnGunny Rewritten\b0\bord5.56\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:12.35,0:07:12.39,signs,,0,0,0,,{=24}{\pos(639.41,93.45)\fscx120.01\fscy120.01\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:12.35,0:07:12.39,signs,,0,0,0,,{=23}{\pos(639.41,93.45)\fscx120.01\fscy120.01\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:12.39,0:07:12.43,signs,,0,0,0,,{=25}{\pos(639.39,92.69)\fscx120.35\fscy120.35\fnGunny Rewritten\b0\bord5.57\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:12.39,0:07:12.43,signs,,0,0,0,,{=24}{\pos(639.39,92.69)\fscx120.35\fscy120.35\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:12.39,0:07:12.43,signs,,0,0,0,,{=23}{\pos(639.39,92.69)\fscx120.35\fscy120.35\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:12.43,0:07:12.47,signs,,0,0,0,,{=25}{\pos(639.38,92)\fscx120.66\fscy120.66\fnGunny Rewritten\b0\bord5.59\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:12.43,0:07:12.47,signs,,0,0,0,,{=24}{\pos(639.38,92)\fscx120.66\fscy120.66\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:12.43,0:07:12.47,signs,,0,0,0,,{=23}{\pos(639.38,92)\fscx120.66\fscy120.66\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:12.47,0:07:12.52,signs,,0,0,0,,{=25}{\pos(639.37,91.34)\fscx120.96\fscy120.96\fnGunny Rewritten\b0\bord5.6\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:12.47,0:07:12.52,signs,,0,0,0,,{=24}{\pos(639.37,91.34)\fscx120.96\fscy120.96\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:12.47,0:07:12.52,signs,,0,0,0,,{=23}{\pos(639.37,91.34)\fscx120.96\fscy120.96\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:12.52,0:07:12.56,signs,,0,0,0,,{=25}{\pos(639.36,90.64)\fscx121.27\fscy121.27\fnGunny Rewritten\b0\bord5.61\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:12.52,0:07:12.56,signs,,0,0,0,,{=24}{\pos(639.36,90.64)\fscx121.27\fscy121.27\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:12.52,0:07:12.56,signs,,0,0,0,,{=23}{\pos(639.36,90.64)\fscx121.27\fscy121.27\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:12.56,0:07:12.60,signs,,0,0,0,,{=25}{\pos(639.34,90.03)\fscx121.55\fscy121.55\fnGunny Rewritten\b0\bord5.63\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:12.56,0:07:12.60,signs,,0,0,0,,{=24}{\pos(639.34,90.03)\fscx121.55\fscy121.55\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:12.56,0:07:12.60,signs,,0,0,0,,{=23}{\pos(639.34,90.03)\fscx121.55\fscy121.55\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:12.60,0:07:12.64,signs,,0,0,0,,{=25}{\pos(639.33,89.41)\fscx121.83\fscy121.83\fnGunny Rewritten\b0\bord5.64\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:12.60,0:07:12.64,signs,,0,0,0,,{=24}{\pos(639.33,89.41)\fscx121.83\fscy121.83\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:12.60,0:07:12.64,signs,,0,0,0,,{=23}{\pos(639.33,89.41)\fscx121.83\fscy121.83\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:12.64,0:07:12.68,signs,,0,0,0,,{=25}{\pos(639.32,88.84)\fscx122.09\fscy122.09\fnGunny Rewritten\b0\bord5.65\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:12.64,0:07:12.68,signs,,0,0,0,,{=24}{\pos(639.32,88.84)\fscx122.09\fscy122.09\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:12.64,0:07:12.68,signs,,0,0,0,,{=23}{\pos(639.32,88.84)\fscx122.09\fscy122.09\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:12.68,0:07:12.72,signs,,0,0,0,,{=25}{\pos(639.32,88.29)\fscx122.34\fscy122.34\fnGunny Rewritten\b0\bord5.66\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:12.68,0:07:12.72,signs,,0,0,0,,{=24}{\pos(639.32,88.29)\fscx122.34\fscy122.34\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:12.68,0:07:12.72,signs,,0,0,0,,{=23}{\pos(639.32,88.29)\fscx122.34\fscy122.34\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:12.72,0:07:12.77,signs,,0,0,0,,{=25}{\pos(639.3,87.77)\fscx122.57\fscy122.57\fnGunny Rewritten\b0\bord5.67\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:12.72,0:07:12.77,signs,,0,0,0,,{=24}{\pos(639.3,87.77)\fscx122.57\fscy122.57\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:12.72,0:07:12.77,signs,,0,0,0,,{=23}{\pos(639.3,87.77)\fscx122.57\fscy122.57\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:12.77,0:07:12.81,signs,,0,0,0,,{=25}{\pos(639.29,87.29)\fscx122.79\fscy122.79\fnGunny Rewritten\b0\bord5.68\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:12.77,0:07:12.81,signs,,0,0,0,,{=24}{\pos(639.29,87.29)\fscx122.79\fscy122.79\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:12.77,0:07:12.81,signs,,0,0,0,,{=23}{\pos(639.29,87.29)\fscx122.79\fscy122.79\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:12.81,0:07:12.85,signs,,0,0,0,,{=25}{\pos(639.28,86.82)\fscx123.01\fscy123.01\fnGunny Rewritten\b0\bord5.69\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:12.81,0:07:12.85,signs,,0,0,0,,{=24}{\pos(639.28,86.82)\fscx123.01\fscy123.01\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:12.81,0:07:12.85,signs,,0,0,0,,{=23}{\pos(639.28,86.82)\fscx123.01\fscy123.01\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:12.85,0:07:12.89,signs,,0,0,0,,{=25}{\pos(639.27,86.41)\fscx123.19\fscy123.19\fnGunny Rewritten\b0\bord5.7\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:12.85,0:07:12.89,signs,,0,0,0,,{=24}{\pos(639.27,86.41)\fscx123.19\fscy123.19\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:12.85,0:07:12.89,signs,,0,0,0,,{=23}{\pos(639.27,86.41)\fscx123.19\fscy123.19\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:12.89,0:07:12.93,signs,,0,0,0,,{=25}{\pos(639.26,86.07)\fscx123.34\fscy123.34\fnGunny Rewritten\b0\bord5.71\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:12.89,0:07:12.93,signs,,0,0,0,,{=24}{\pos(639.26,86.07)\fscx123.34\fscy123.34\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:12.89,0:07:12.93,signs,,0,0,0,,{=23}{\pos(639.26,86.07)\fscx123.34\fscy123.34\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 5,0:07:12.89,0:07:16.85,Default,,0,0,0,,We are creating a ship to cross the vast ocean of words.
+Dialogue: 1,0:07:12.93,0:07:12.97,signs,,0,0,0,,{=25}{\pos(639.25,85.74)\fscx123.5\fscy123.5\fnGunny Rewritten\b0\bord5.72\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:12.93,0:07:12.97,signs,,0,0,0,,{=24}{\pos(639.25,85.74)\fscx123.5\fscy123.5\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:12.93,0:07:12.97,signs,,0,0,0,,{=23}{\pos(639.25,85.74)\fscx123.5\fscy123.5\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:12.97,0:07:13.02,signs,,0,0,0,,{=25}{\pos(639.25,85.47)\fscx123.62\fscy123.62\fnGunny Rewritten\b0\bord5.72\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:12.97,0:07:13.02,signs,,0,0,0,,{=24}{\pos(639.25,85.47)\fscx123.62\fscy123.62\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:12.97,0:07:13.02,signs,,0,0,0,,{=23}{\pos(639.25,85.47)\fscx123.62\fscy123.62\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:13.02,0:07:13.06,signs,,0,0,0,,{=25}{\pos(639.24,85.23)\fscx123.73\fscy123.73\fnGunny Rewritten\b0\bord5.73\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:13.02,0:07:13.06,signs,,0,0,0,,{=24}{\pos(639.24,85.23)\fscx123.73\fscy123.73\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:13.02,0:07:13.06,signs,,0,0,0,,{=23}{\pos(639.24,85.23)\fscx123.73\fscy123.73\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:13.06,0:07:13.10,signs,,0,0,0,,{=25}{\pos(639.24,85.13)\fscx123.78\fscy123.78\fnGunny Rewritten\b0\bord5.73\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:13.06,0:07:13.10,signs,,0,0,0,,{=24}{\pos(639.24,85.13)\fscx123.78\fscy123.78\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:13.06,0:07:13.10,signs,,0,0,0,,{=23}{\pos(639.24,85.13)\fscx123.78\fscy123.78\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:13.10,0:07:13.14,signs,,0,0,0,,{=25}{\pos(639.24,84.98)\fscx123.84\fscy123.84\fnGunny Rewritten\b0\bord5.73\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:13.10,0:07:13.14,signs,,0,0,0,,{=24}{\pos(639.24,84.98)\fscx123.84\fscy123.84\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:13.10,0:07:13.14,signs,,0,0,0,,{=23}{\pos(639.24,84.98)\fscx123.84\fscy123.84\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:13.14,0:07:13.18,signs,,0,0,0,,{=25}{\pos(639.25,84.96)\fscx123.85\fscy123.85\fnGunny Rewritten\b0\bord5.73\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:13.14,0:07:13.18,signs,,0,0,0,,{=24}{\pos(639.25,84.96)\fscx123.85\fscy123.85\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:13.14,0:07:13.18,signs,,0,0,0,,{=23}{\pos(639.25,84.96)\fscx123.85\fscy123.85\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:13.18,0:07:13.22,signs,,0,0,0,,{=25}{\pos(639.25,84.95)\fscx123.86\fscy123.86\fnGunny Rewritten\b0\bord5.73\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&}The Great Passage
+Dialogue: 2,0:07:13.18,0:07:13.22,signs,,0,0,0,,{=24}{\pos(639.25,84.95)\fscx123.86\fscy123.86\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1}The Great Passage
+Dialogue: 3,0:07:13.18,0:07:13.22,signs,,0,0,0,,{=23}{\pos(639.25,84.95)\fscx123.86\fscy123.86\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3}The Great Passage
+Dialogue: 1,0:07:13.22,0:07:14.14,signs,,0,0,0,,{=25}{\pos(639.25,84.94)\fscx123.86\fscy123.86\fnGunny Rewritten\b0\bord5.73\c&HE0C8A0&\3c&HE0C8A0&\blur8\3a&H30&\fad(0,725)}The Great Passage
+Dialogue: 2,0:07:13.22,0:07:14.14,signs,,0,0,0,,{=24}{\pos(639.25,84.94)\fscx123.86\fscy123.86\fnGunny Rewritten\b0\c&HFFFFFF&\blur1.1\fad(0,725)}The Great Passage
+Dialogue: 3,0:07:13.22,0:07:14.14,signs,,0,0,0,,{=23}{\pos(639.25,84.94)\fscx123.86\fscy123.86\fnGunny Rewritten\b0\c&HFFFFFF&\1a&H96&\blur3\fad(0,725)}The Great Passage
+Dialogue: 5,0:07:16.85,0:07:23.53,Default,,0,0,0,,Proactively inclusive of new words with clear and concise definitions.
+Dialogue: 5,0:07:24.19,0:07:29.45,Default,,0,0,0,,All in order to make {\i1}The Great Passage{\i0}\N a dictionary that brings people together.
+Dialogue: 5,0:07:29.78,0:07:33.12,Default,,0,0,0,,One of Mr. Matsumoto's faults is that his stories tend to run long.
+Dialogue: 5,0:07:33.58,0:07:36.83,Default,,0,0,0,,To sum it up, what's a dictionary?
+Dialogue: 5,0:07:36.83,0:07:39.38,Default,,0,0,0,,How many years have you been with the Dictionary Editorial Department?
+Dialogue: 5,0:07:39.38,0:07:40.58,Default,,0,0,0,,It's fine.
+Dialogue: 5,0:07:41.34,0:07:43.42,Default,,0,0,0,,Let me think...
+Dialogue: 5,0:07:43.75,0:07:51.10,Default,,0,0,0,,To sum it up, a tool that can help assist everyone to understand one another.
+Dialogue: 5,0:07:51.10,0:07:52.81,Default,,0,0,0,,Well, that's pretty lofty.
+Dialogue: 5,0:07:54.10,0:07:56.81,Default,,0,0,0,,Would you help me create it?
+Dialogue: 5,0:07:58.81,0:07:59.77,Default,,0,0,0,,All right!
+Dialogue: 5,0:08:00.27,0:08:04.02,Default,,0,0,0,,On that note, how about we raise our glasses again!
+Dialogue: 5,0:08:04.02,0:08:06.03,Default,,0,0,0,,Honestly, you're so hopeless...
+Dialogue: 5,0:08:06.03,0:08:08.53,Default,,0,0,0,,I think it's nice.
+Dialogue: 5,0:08:08.53,0:08:10.53,Default,,0,0,0,,Not to be presumptuous,
+Dialogue: 5,0:08:10.82,0:08:12.78,Default,,0,0,0,,but I will take the lead here.
+Dialogue: 5,0:08:16.58,0:08:19.71,Default,,0,0,0,,To the Dictionary Editorial Department's voyage!
+Dialogue: 5,0:08:20.00,0:08:21.33,Default,,0,0,0,,Cheers!
+Dialogue: 5,0:08:21.71,0:08:23.46,Default,,0,0,0,,Cheers.
+Dialogue: 5,0:08:26.80,0:08:30.18,Default,,0,0,0,,Majime, use the desk next to Nishioka.
+Dialogue: 5,0:08:30.18,0:08:30.97,Default,,0,0,0,,Okay.
+Dialogue: 5,0:08:30.97,0:08:32.05,Default,,0,0,0,,Listen carefully.
+Dialogue: 5,0:08:32.05,0:08:34.97,Default,,0,0,0,,Dictionary making starts by gathering words.
+Dialogue: 5,0:08:35.56,0:08:38.93,Default,,0,0,0,,Everyday conversations, billboards,\N tonight's TV show or radio program—
+Dialogue: 5,0:08:39.44,0:08:41.44,Default,,0,0,0,,I want you to gather the words from everywhere
+Dialogue: 5,0:08:42.06,0:08:45.65,Default,,0,0,0,,and write them down in this \Nvocabulary list with examples.
+Dialogue: 5,0:08:45.65,0:08:46.65,Default,,0,0,0,,Okay.
+Dialogue: 5,0:08:47.65,0:08:48.99,Default,,0,0,0,,Is there anything else?
+Dialogue: 5,0:08:48.99,0:08:51.66,Default,,0,0,0,,First, I'll have you select some entry words.
+Dialogue: 5,0:08:52.03,0:08:56.62,Default,,0,0,0,,{\i1}Kojien{\i0}, {\i1}Daijirin{\i0}, and {\i1}Daijisen{\i0} are the big three medium-sized dictionaries like {\i1}The Great Passage{\i0}.
+Dialogue: 5,0:08:56.62,0:08:59.83,Default,,0,0,0,,If the word is listed in all three, it gets two circles.
+Dialogue: 5,0:08:59.83,0:09:03.00,Default,,0,0,0,,If it's listed in two of them, it's a single circle.
+Dialogue: 5,0:09:03.00,0:09:06.09,Default,,0,0,0,,If it's only listed in one, mark it with a triangle.
+Dialogue: 5,0:09:06.09,0:09:09.22,Default,,0,0,0,,Mark them down in the corner of the vocabulary list.
+Dialogue: 5,0:09:09.22,0:09:11.22,Default,,0,0,0,,What are the marks for?
+Dialogue: 5,0:09:11.22,0:09:13.72,Default,,0,0,0,,Of the words we've gathered in our lists,
+Dialogue: 5,0:09:13.72,0:09:17.56,Default,,0,0,0,,we want to see what words we'd like as entry words for {\i1}The Great Passage{\i0}.
+Dialogue: 5,0:09:18.02,0:09:22.19,Default,,0,0,0,,Currently, we're planning around \N230,000 words for {\i1}The Great Passage{\i0}.
+Dialogue: 5,0:09:22.19,0:09:25.19,Default,,0,0,0,,Two circles mean we will use it, barring something significant.
+Dialogue: 5,0:09:25.19,0:09:29.11,Default,,0,0,0,,As you go down from circle to triangle, it becomes less likely to be included.
+Dialogue: 5,0:09:29.53,0:09:34.41,Default,,0,0,0,,But the real issue are the words with no markings that aren't in any of the dictionaries.
+Dialogue: 5,0:09:34.41,0:09:40.00,Default,,0,0,0,,{\i1}The Great Passage{\i0} will change depending on which of those words we choose to use.
+Dialogue: 5,0:09:40.87,0:09:44.25,Default,,0,0,0,,But this work takes forever.
+Dialogue: 5,0:09:44.25,0:09:46.63,Default,,0,0,0,,It's because you always take breaks.
+Dialogue: 5,0:09:46.63,0:09:47.96,Default,,0,0,0,,No way!
+Dialogue: 5,0:09:47.96,0:09:51.09,Default,,0,0,0,,I mean, look at all of these words.
+Dialogue: 5,0:09:51.09,0:09:53.84,Default,,0,0,0,,Will we actually get {\i1}The Great Passage{\i0} finished?
+Dialogue: 5,0:09:53.84,0:09:56.80,Default,,0,0,0,,It'll take at least ten years.
+Dialogue: 5,0:09:56.80,0:09:58.18,Default,,0,0,0,,Ten years?!
+Dialogue: 0,0:09:56.80,0:09:56.85,signs,,0,0,0,,{=4}{\pos(547,584)\fscx44\fscy44\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:56.80,0:09:56.85,signs,,0,0,0,,{=5}{\pos(640,160)\fscx56\fscy56\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:56.85,0:09:56.89,signs,,0,0,0,,{=4}{\pos(546.94,584.23)\fscx44.03\fscy44.03\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:56.85,0:09:56.89,signs,,0,0,0,,{=5}{\pos(639.99,159.95)\fscx56.04\fscy56.04\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:56.89,0:09:56.93,signs,,0,0,0,,{=4}{\pos(546.83,584.46)\fscx44.04\fscy44.04\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:56.89,0:09:56.93,signs,,0,0,0,,{=5}{\pos(639.97,159.95)\fscx56.07\fscy56.07\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:56.93,0:09:56.97,signs,,0,0,0,,{=4}{\pos(546.72,584.67)\fscx44.05\fscy44.05\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:56.93,0:09:56.97,signs,,0,0,0,,{=5}{\pos(639.97,159.88)\fscx56.11\fscy56.11\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:56.97,0:09:57.01,signs,,0,0,0,,{=4}{\pos(546.63,584.92)\fscx44.07\fscy44.07\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:56.97,0:09:57.01,signs,,0,0,0,,{=5}{\pos(639.95,159.85)\fscx56.15\fscy56.15\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:57.01,0:09:57.05,signs,,0,0,0,,{=4}{\pos(546.52,585.14)\fscx44.09\fscy44.09\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:57.01,0:09:57.05,signs,,0,0,0,,{=5}{\pos(639.93,159.85)\fscx56.18\fscy56.18\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:57.05,0:09:57.10,signs,,0,0,0,,{=4}{\pos(546.4,585.38)\fscx44.1\fscy44.1\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:57.05,0:09:57.10,signs,,0,0,0,,{=5}{\pos(639.92,159.81)\fscx56.22\fscy56.22\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:57.10,0:09:57.14,signs,,0,0,0,,{=4}{\pos(546.33,585.59)\fscx44.12\fscy44.12\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:57.10,0:09:57.14,signs,,0,0,0,,{=5}{\pos(639.9,159.74)\fscx56.26\fscy56.26\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:57.14,0:09:57.18,signs,,0,0,0,,{=4}{\pos(546.25,585.84)\fscx44.16\fscy44.16\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:57.14,0:09:57.18,signs,,0,0,0,,{=5}{\pos(639.89,159.71)\fscx56.3\fscy56.3\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:57.18,0:09:57.22,signs,,0,0,0,,{=4}{\pos(546.18,586.09)\fscx44.19\fscy44.19\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:57.18,0:09:57.22,signs,,0,0,0,,{=5}{\pos(639.86,159.69)\fscx56.33\fscy56.33\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:57.22,0:09:57.26,signs,,0,0,0,,{=4}{\pos(546.09,586.35)\fscx44.21\fscy44.21\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:57.22,0:09:57.26,signs,,0,0,0,,{=5}{\pos(639.84,159.69)\fscx56.36\fscy56.36\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:57.26,0:09:57.30,signs,,0,0,0,,{=4}{\pos(546,586.57)\fscx44.23\fscy44.23\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:57.26,0:09:57.30,signs,,0,0,0,,{=5}{\pos(639.83,159.64)\fscx56.41\fscy56.41\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:57.30,0:09:57.35,signs,,0,0,0,,{=4}{\pos(545.91,586.81)\fscx44.25\fscy44.25\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:57.30,0:09:57.35,signs,,0,0,0,,{=5}{\pos(639.8,159.65)\fscx56.43\fscy56.43\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:57.35,0:09:57.39,signs,,0,0,0,,{=4}{\pos(545.82,587.05)\fscx44.27\fscy44.27\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:57.35,0:09:57.39,signs,,0,0,0,,{=5}{\pos(639.77,159.66)\fscx56.46\fscy56.46\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:57.39,0:09:57.43,signs,,0,0,0,,{=4}{\pos(545.71,587.31)\fscx44.29\fscy44.29\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:57.39,0:09:57.43,signs,,0,0,0,,{=5}{\pos(639.76,159.61)\fscx56.5\fscy56.5\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:57.43,0:09:57.47,signs,,0,0,0,,{=4}{\pos(545.57,587.49)\fscx44.28\fscy44.28\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:57.43,0:09:57.47,signs,,0,0,0,,{=5}{\pos(639.75,159.55)\fscx56.54\fscy56.54\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:57.47,0:09:57.51,signs,,0,0,0,,{=4}{\pos(545.46,587.7)\fscx44.28\fscy44.28\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:57.47,0:09:57.51,signs,,0,0,0,,{=5}{\pos(639.73,159.5)\fscx56.59\fscy56.59\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:57.51,0:09:57.56,signs,,0,0,0,,{=4}{\pos(545.4,587.97)\fscx44.32\fscy44.32\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:57.51,0:09:57.56,signs,,0,0,0,,{=5}{\pos(639.71,159.55)\fscx56.6\fscy56.6\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:57.56,0:09:57.60,signs,,0,0,0,,{=4}{\pos(545.38,588.25)\fscx44.37\fscy44.37\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:57.56,0:09:57.60,signs,,0,0,0,,{=5}{\pos(639.71,159.48)\fscx56.65\fscy56.65\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:57.60,0:09:57.64,signs,,0,0,0,,{=4}{\pos(545.33,588.5)\fscx44.41\fscy44.41\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:57.60,0:09:57.64,signs,,0,0,0,,{=5}{\pos(639.67,159.48)\fscx56.68\fscy56.68\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:57.64,0:09:57.68,signs,,0,0,0,,{=4}{\pos(545.28,588.73)\fscx44.44\fscy44.44\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:57.64,0:09:57.68,signs,,0,0,0,,{=5}{\pos(639.66,159.41)\fscx56.73\fscy56.73\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:57.68,0:09:57.72,signs,,0,0,0,,{=4}{\pos(545.24,588.98)\fscx44.48\fscy44.48\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:57.68,0:09:57.72,signs,,0,0,0,,{=5}{\pos(639.64,159.4)\fscx56.76\fscy56.76\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:57.72,0:09:57.76,signs,,0,0,0,,{=4}{\pos(545.17,589.24)\fscx44.51\fscy44.51\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:57.72,0:09:57.76,signs,,0,0,0,,{=5}{\pos(639.61,159.39)\fscx56.79\fscy56.79\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:57.76,0:09:57.81,signs,,0,0,0,,{=4}{\pos(545.08,589.48)\fscx44.53\fscy44.53\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:57.76,0:09:57.81,signs,,0,0,0,,{=5}{\pos(639.58,159.38)\fscx56.82\fscy56.82\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:57.81,0:09:57.85,signs,,0,0,0,,{=4}{\pos(544.99,589.72)\fscx44.55\fscy44.55\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:57.81,0:09:57.85,signs,,0,0,0,,{=5}{\pos(639.58,159.32)\fscx56.87\fscy56.87\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:57.85,0:09:57.89,signs,,0,0,0,,{=4}{\pos(544.84,589.92)\fscx44.54\fscy44.54\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:57.85,0:09:57.89,signs,,0,0,0,,{=5}{\pos(639.57,159.26)\fscx56.91\fscy56.91\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:57.89,0:09:57.93,signs,,0,0,0,,{=4}{\pos(544.69,590.14)\fscx44.54\fscy44.54\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:57.89,0:09:57.93,signs,,0,0,0,,{=5}{\pos(639.54,159.24)\fscx56.95\fscy56.95\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:57.93,0:09:57.97,signs,,0,0,0,,{=4}{\pos(544.61,590.4)\fscx44.57\fscy44.57\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:57.93,0:09:57.97,signs,,0,0,0,,{=5}{\pos(639.52,159.24)\fscx56.98\fscy56.98\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:57.97,0:09:58.01,signs,,0,0,0,,{=4}{\pos(544.53,590.66)\fscx44.6\fscy44.6\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:57.97,0:09:58.01,signs,,0,0,0,,{=5}{\pos(639.51,159.18)\fscx57.03\fscy57.03\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:58.01,0:09:58.06,signs,,0,0,0,,{=4}{\pos(544.42,590.86)\fscx44.61\fscy44.61\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:58.01,0:09:58.06,signs,,0,0,0,,{=5}{\pos(639.49,159.16)\fscx57.06\fscy57.06\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:58.06,0:09:58.10,signs,,0,0,0,,{=4}{\pos(544.32,591.11)\fscx44.63\fscy44.63\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:58.06,0:09:58.10,signs,,0,0,0,,{=5}{\pos(639.48,159.09)\fscx57.11\fscy57.11\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:58.10,0:09:58.14,signs,,0,0,0,,{=4}{\pos(544.25,591.39)\fscx44.68\fscy44.68\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:58.10,0:09:58.14,signs,,0,0,0,,{=5}{\pos(639.46,159.09)\fscx57.14\fscy57.14\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:58.14,0:09:58.18,signs,,0,0,0,,{=4}{\pos(544.22,591.66)\fscx44.72\fscy44.72\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:58.14,0:09:58.18,signs,,0,0,0,,{=5}{\pos(639.46,159.03)\fscx57.18\fscy57.18\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:58.18,0:09:58.22,signs,,0,0,0,,{=4}{\pos(544.14,591.88)\fscx44.74\fscy44.74\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:58.18,0:09:58.22,signs,,0,0,0,,{=5}{\pos(639.43,159.04)\fscx57.21\fscy57.21\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:58.22,0:09:58.26,signs,,0,0,0,,{=4}{\pos(544.05,592.13)\fscx44.77\fscy44.77\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:58.22,0:09:58.26,signs,,0,0,0,,{=5}{\pos(639.42,158.98)\fscx57.25\fscy57.25\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:58.26,0:09:58.31,signs,,0,0,0,,{=4}{\pos(543.99,592.37)\fscx44.79\fscy44.79\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:58.26,0:09:58.31,signs,,0,0,0,,{=5}{\pos(639.4,158.98)\fscx57.28\fscy57.28\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:58.31,0:09:58.35,signs,,0,0,0,,{=4}{\pos(543.88,592.64)\fscx44.82\fscy44.82\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:58.31,0:09:58.35,signs,,0,0,0,,{=5}{\pos(639.38,158.93)\fscx57.32\fscy57.32\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:58.35,0:09:58.39,signs,,0,0,0,,{=4}{\pos(543.83,592.87)\fscx44.84\fscy44.84\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:58.35,0:09:58.39,signs,,0,0,0,,{=5}{\pos(639.37,158.88)\fscx57.37\fscy57.37\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:58.39,0:09:58.43,signs,,0,0,0,,{=4}{\pos(543.71,593.11)\fscx44.86\fscy44.86\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:58.39,0:09:58.43,signs,,0,0,0,,{=5}{\pos(639.34,158.87)\fscx57.4\fscy57.4\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:58.43,0:09:58.47,signs,,0,0,0,,{=4}{\pos(543.66,593.39)\fscx44.91\fscy44.91\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:58.43,0:09:58.47,signs,,0,0,0,,{=5}{\pos(639.31,158.82)\fscx57.44\fscy57.44\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:58.47,0:09:58.51,signs,,0,0,0,,{=4}{\pos(543.59,593.7)\fscx44.95\fscy44.95\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:58.47,0:09:58.51,signs,,0,0,0,,{=5}{\pos(639.31,158.8)\fscx57.48\fscy57.48\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:58.51,0:09:58.56,signs,,0,0,0,,{=4}{\pos(543.53,593.9)\fscx44.98\fscy44.98\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:58.51,0:09:58.56,signs,,0,0,0,,{=5}{\pos(639.34,158.74)\fscx57.51\fscy57.51\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:58.56,0:09:58.60,signs,,0,0,0,,{=4}{\pos(543.18,596.35)\fscx44.9\fscy44.9\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:58.56,0:09:58.60,signs,,0,0,0,,{=5}{\pos(639.09,162.31)\fscx57.33\fscy57.33\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:58.60,0:09:58.64,signs,,0,0,0,,{=4}{\pos(543.09,596.59)\fscx44.93\fscy44.93\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:58.60,0:09:58.64,signs,,0,0,0,,{=5}{\pos(639.09,162.27)\fscx57.38\fscy57.38\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:58.64,0:09:58.68,signs,,0,0,0,,{=4}{\pos(543.02,596.83)\fscx44.96\fscy44.96\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:58.64,0:09:58.68,signs,,0,0,0,,{=5}{\pos(639.08,162.24)\fscx57.42\fscy57.42\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:58.68,0:09:58.72,signs,,0,0,0,,{=4}{\pos(542.61,599.38)\fscx44.96\fscy44.96\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:58.68,0:09:58.72,signs,,0,0,0,,{=5}{\pos(638.56,165.14)\fscx57.41\fscy57.41\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:58.72,0:09:58.76,signs,,0,0,0,,{=4}{\pos(542.55,599.63)\fscx45.01\fscy45.01\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:58.72,0:09:58.76,signs,,0,0,0,,{=5}{\pos(638.56,165.1)\fscx57.44\fscy57.44\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:58.76,0:09:58.81,signs,,0,0,0,,{=4}{\pos(542.49,599.87)\fscx45.03\fscy45.03\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:58.76,0:09:58.81,signs,,0,0,0,,{=5}{\pos(638.54,165.04)\fscx57.48\fscy57.48\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:58.81,0:09:58.85,signs,,0,0,0,,{=4}{\pos(542.36,600.11)\fscx45.03\fscy45.03\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:58.81,0:09:58.85,signs,,0,0,0,,{=5}{\pos(638.52,165.02)\fscx57.52\fscy57.52\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:58.85,0:09:58.89,signs,,0,0,0,,{=4}{\pos(542.34,602.26)\fscx45.11\fscy45.11\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:58.85,0:09:58.89,signs,,0,0,0,,{=5}{\pos(638.65,167.13)\fscx57.46\fscy57.46\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:58.89,0:09:58.93,signs,,0,0,0,,{=4}{\pos(542.17,602.39)\fscx45.07\fscy45.07\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:58.89,0:09:58.93,signs,,0,0,0,,{=5}{\pos(638.67,167.06)\fscx57.5\fscy57.5\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:58.93,0:09:58.97,signs,,0,0,0,,{=4}{\pos(542.1,602.68)\fscx45.11\fscy45.11\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:58.93,0:09:58.97,signs,,0,0,0,,{=5}{\pos(638.67,167.02)\fscx57.54\fscy57.54\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:58.97,0:09:59.01,signs,,0,0,0,,{=4}{\pos(542.03,602.97)\fscx45.16\fscy45.16\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:58.97,0:09:59.01,signs,,0,0,0,,{=5}{\pos(638.67,166.96)\fscx57.6\fscy57.6\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:59.01,0:09:59.06,signs,,0,0,0,,{=4}{\pos(542.11,603.46)\fscx45.3\fscy45.3\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:59.01,0:09:59.06,signs,,0,0,0,,{=5}{\pos(638.65,167.67)\fscx57.42\fscy57.42\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:59.06,0:09:59.10,signs,,0,0,0,,{=4}{\pos(542.11,603.8)\fscx45.37\fscy45.37\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:59.06,0:09:59.10,signs,,0,0,0,,{=5}{\pos(638.64,167.62)\fscx57.48\fscy57.48\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:59.10,0:09:59.14,signs,,0,0,0,,{=4}{\pos(541.97,604.01)\fscx45.36\fscy45.36\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:59.10,0:09:59.14,signs,,0,0,0,,{=5}{\pos(638.63,167.56)\fscx57.51\fscy57.51\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 5,0:09:59.14,0:10:01.39,Default,,0,0,0,,I wonder what I'll be doing in ten years.
+Dialogue: 0,0:09:59.14,0:09:59.18,signs,,0,0,0,,{=4}{\pos(541.89,604.28)\fscx45.4\fscy45.4\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:59.14,0:09:59.18,signs,,0,0,0,,{=5}{\pos(638.62,167.51)\fscx57.55\fscy57.55\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:59.18,0:09:59.22,signs,,0,0,0,,{=4}{\pos(541.5,605.57)\fscx45.45\fscy45.45\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:59.18,0:09:59.22,signs,,0,0,0,,{=5}{\pos(638.78,168.74)\fscx57.53\fscy57.53\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:59.22,0:09:59.27,signs,,0,0,0,,{=4}{\pos(541.42,605.84)\fscx45.5\fscy45.5\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:59.22,0:09:59.27,signs,,0,0,0,,{=5}{\pos(638.78,168.69)\fscx57.57\fscy57.57\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:59.27,0:09:59.31,signs,,0,0,0,,{=4}{\pos(541.43,606.11)\fscx45.56\fscy45.56\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:59.27,0:09:59.31,signs,,0,0,0,,{=5}{\pos(638.79,168.61)\fscx57.62\fscy57.62\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:59.31,0:09:59.35,signs,,0,0,0,,{=4}{\pos(541.29,606.32)\fscx45.55\fscy45.55\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:59.31,0:09:59.35,signs,,0,0,0,,{=5}{\pos(638.77,168.58)\fscx57.66\fscy57.66\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:59.35,0:09:59.39,signs,,0,0,0,,{=4}{\pos(541.16,606.56)\fscx45.56\fscy45.56\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:59.35,0:09:59.39,signs,,0,0,0,,{=5}{\pos(638.77,168.53)\fscx57.71\fscy57.71\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:59.39,0:09:59.43,signs,,0,0,0,,{=4}{\pos(541.14,606.85)\fscx45.61\fscy45.61\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:59.39,0:09:59.43,signs,,0,0,0,,{=5}{\pos(638.75,168.49)\fscx57.74\fscy57.74\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:59.43,0:09:59.47,signs,,0,0,0,,{=4}{\pos(541.02,607.08)\fscx45.62\fscy45.62\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:59.43,0:09:59.47,signs,,0,0,0,,{=5}{\pos(638.74,168.48)\fscx57.78\fscy57.78\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:59.47,0:09:59.52,signs,,0,0,0,,{=4}{\pos(540.91,607.32)\fscx45.63\fscy45.63\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:59.47,0:09:59.52,signs,,0,0,0,,{=5}{\pos(638.72,168.44)\fscx57.82\fscy57.82\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:59.52,0:09:59.56,signs,,0,0,0,,{=4}{\pos(540.79,607.58)\fscx45.66\fscy45.66\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:59.52,0:09:59.56,signs,,0,0,0,,{=5}{\pos(638.7,168.45)\fscx57.85\fscy57.85\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:59.56,0:09:59.60,signs,,0,0,0,,{=4}{\pos(540.7,607.87)\fscx45.68\fscy45.68\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:59.56,0:09:59.60,signs,,0,0,0,,{=5}{\pos(638.69,168.41)\fscx57.89\fscy57.89\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:59.60,0:09:59.64,signs,,0,0,0,,{=4}{\pos(540.64,608.12)\fscx45.71\fscy45.71\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:59.60,0:09:59.64,signs,,0,0,0,,{=5}{\pos(638.66,168.37)\fscx57.94\fscy57.94\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:59.64,0:09:59.68,signs,,0,0,0,,{=4}{\pos(540.56,608.38)\fscx45.75\fscy45.75\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:59.64,0:09:59.68,signs,,0,0,0,,{=5}{\pos(638.63,168.38)\fscx57.97\fscy57.97\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:59.68,0:09:59.72,signs,,0,0,0,,{=4}{\pos(540.49,608.67)\fscx45.78\fscy45.78\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:59.68,0:09:59.72,signs,,0,0,0,,{=5}{\pos(638.62,168.33)\fscx58.02\fscy58.02\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:59.72,0:09:59.77,signs,,0,0,0,,{=4}{\pos(540.43,608.96)\fscx45.83\fscy45.83\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:59.72,0:09:59.77,signs,,0,0,0,,{=5}{\pos(638.6,168.34)\fscx58.05\fscy58.05\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:59.77,0:09:59.81,signs,,0,0,0,,{=4}{\pos(540.32,609.2)\fscx45.84\fscy45.84\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:59.77,0:09:59.81,signs,,0,0,0,,{=5}{\pos(638.59,168.3)\fscx58.09\fscy58.09\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:59.81,0:09:59.85,signs,,0,0,0,,{=4}{\pos(540.21,609.45)\fscx45.86\fscy45.86\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:59.81,0:09:59.85,signs,,0,0,0,,{=5}{\pos(638.58,168.25)\fscx58.14\fscy58.14\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:59.85,0:09:59.89,signs,,0,0,0,,{=4}{\pos(540.17,609.75)\fscx45.92\fscy45.92\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:59.85,0:09:59.89,signs,,0,0,0,,{=5}{\pos(638.55,168.28)\fscx58.16\fscy58.16\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:59.89,0:09:59.93,signs,,0,0,0,,{=4}{\pos(540.15,610.06)\fscx45.98\fscy45.98\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:59.89,0:09:59.93,signs,,0,0,0,,{=5}{\pos(638.52,168.24)\fscx58.2\fscy58.2\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:59.93,0:09:59.97,signs,,0,0,0,,{=4}{\pos(540.06,610.31)\fscx46\fscy46\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:59.93,0:09:59.97,signs,,0,0,0,,{=5}{\pos(638.51,168.21)\fscx58.25\fscy58.25\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:09:59.97,0:10:00.02,signs,,0,0,0,,{=4}{\pos(539.97,610.56)\fscx46.02\fscy46.02\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:09:59.97,0:10:00.02,signs,,0,0,0,,{=5}{\pos(638.49,168.17)\fscx58.29\fscy58.29\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:10:00.02,0:10:00.06,signs,,0,0,0,,{=4}{\pos(539.93,610.85)\fscx46.06\fscy46.06\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:10:00.02,0:10:00.06,signs,,0,0,0,,{=5}{\pos(638.47,168.13)\fscx58.33\fscy58.33\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:10:00.06,0:10:00.10,signs,,0,0,0,,{=4}{\pos(539.86,611.12)\fscx46.08\fscy46.08\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:10:00.06,0:10:00.10,signs,,0,0,0,,{=5}{\pos(638.44,168.1)\fscx58.37\fscy58.37\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:10:00.10,0:10:00.14,signs,,0,0,0,,{=4}{\pos(539.79,611.38)\fscx46.11\fscy46.11\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:10:00.10,0:10:00.14,signs,,0,0,0,,{=5}{\pos(638.43,168.1)\fscx58.41\fscy58.41\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:10:00.14,0:10:00.18,signs,,0,0,0,,{=4}{\pos(539.68,611.64)\fscx46.14\fscy46.14\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:10:00.14,0:10:00.18,signs,,0,0,0,,{=5}{\pos(638.41,168.1)\fscx58.44\fscy58.44\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:10:00.18,0:10:00.22,signs,,0,0,0,,{=4}{\pos(539.6,611.93)\fscx46.17\fscy46.17\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:10:00.18,0:10:00.22,signs,,0,0,0,,{=5}{\pos(638.39,168.08)\fscx58.48\fscy58.48\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:10:00.22,0:10:00.27,signs,,0,0,0,,{=4}{\pos(539.52,612.22)\fscx46.21\fscy46.21\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:10:00.22,0:10:00.27,signs,,0,0,0,,{=5}{\pos(638.37,168.06)\fscx58.51\fscy58.51\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:10:00.27,0:10:00.31,signs,,0,0,0,,{=4}{\pos(539.49,612.52)\fscx46.27\fscy46.27\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:10:00.27,0:10:00.31,signs,,0,0,0,,{=5}{\pos(638.36,168.01)\fscx58.56\fscy58.56\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:10:00.31,0:10:00.35,signs,,0,0,0,,{=4}{\pos(539.39,612.76)\fscx46.29\fscy46.29\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:10:00.31,0:10:00.35,signs,,0,0,0,,{=5}{\pos(638.34,168.01)\fscx58.6\fscy58.6\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:10:00.35,0:10:00.39,signs,,0,0,0,,{=4}{\pos(539.27,613.03)\fscx46.32\fscy46.32\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:10:00.35,0:10:00.39,signs,,0,0,0,,{=5}{\pos(638.32,167.96)\fscx58.64\fscy58.64\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:10:00.39,0:10:00.43,signs,,0,0,0,,{=4}{\pos(539.22,613.32)\fscx46.37\fscy46.37\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:10:00.39,0:10:00.43,signs,,0,0,0,,{=5}{\pos(638.3,167.93)\fscx58.68\fscy58.68\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:10:00.43,0:10:00.47,signs,,0,0,0,,{=4}{\pos(539.11,613.61)\fscx46.4\fscy46.4\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:10:00.43,0:10:00.47,signs,,0,0,0,,{=5}{\pos(638.28,167.89)\fscx58.73\fscy58.73\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:10:00.47,0:10:00.52,signs,,0,0,0,,{=4}{\pos(538.96,613.85)\fscx46.4\fscy46.4\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:10:00.47,0:10:00.52,signs,,0,0,0,,{=5}{\pos(638.26,167.89)\fscx58.76\fscy58.76\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:10:00.52,0:10:00.56,signs,,0,0,0,,{=4}{\pos(538.89,614.13)\fscx46.43\fscy46.43\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:10:00.52,0:10:00.56,signs,,0,0,0,,{=5}{\pos(638.23,167.87)\fscx58.8\fscy58.8\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:10:00.56,0:10:00.60,signs,,0,0,0,,{=4}{\pos(538.82,614.43)\fscx46.47\fscy46.47\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:10:00.56,0:10:00.60,signs,,0,0,0,,{=5}{\pos(638.23,167.82)\fscx58.85\fscy58.85\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:10:00.60,0:10:00.64,signs,,0,0,0,,{=4}{\pos(538.71,614.69)\fscx46.48\fscy46.48\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:10:00.60,0:10:00.64,signs,,0,0,0,,{=5}{\pos(638.2,167.79)\fscx58.89\fscy58.89\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:10:00.64,0:10:00.68,signs,,0,0,0,,{=4}{\pos(538.64,614.97)\fscx46.53\fscy46.53\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:10:00.64,0:10:00.68,signs,,0,0,0,,{=5}{\pos(638.2,167.76)\fscx58.94\fscy58.94\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:10:00.68,0:10:00.72,signs,,0,0,0,,{=4}{\pos(538.53,615.22)\fscx46.55\fscy46.55\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:10:00.68,0:10:00.72,signs,,0,0,0,,{=5}{\pos(638.17,167.74)\fscx58.97\fscy58.97\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:10:00.72,0:10:00.77,signs,,0,0,0,,{=4}{\pos(538.49,615.58)\fscx46.62\fscy46.62\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:10:00.72,0:10:00.77,signs,,0,0,0,,{=5}{\pos(638.16,167.71)\fscx59.01\fscy59.01\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:10:00.77,0:10:00.81,signs,,0,0,0,,{=4}{\pos(538.41,615.87)\fscx46.66\fscy46.66\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:10:00.77,0:10:00.81,signs,,0,0,0,,{=5}{\pos(638.13,167.7)\fscx59.05\fscy59.05\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:10:00.81,0:10:00.85,signs,,0,0,0,,{=4}{\pos(538.29,616.12)\fscx46.67\fscy46.67\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:10:00.81,0:10:00.85,signs,,0,0,0,,{=5}{\pos(638.1,167.68)\fscx59.09\fscy59.09\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:10:00.85,0:10:00.89,signs,,0,0,0,,{=4}{\pos(538.2,616.39)\fscx46.7\fscy46.7\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:10:00.85,0:10:00.89,signs,,0,0,0,,{=5}{\pos(638.09,167.64)\fscx59.13\fscy59.13\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:10:00.89,0:10:00.93,signs,,0,0,0,,{=4}{\pos(538.12,616.69)\fscx46.74\fscy46.74\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:10:00.89,0:10:00.93,signs,,0,0,0,,{=5}{\pos(638.09,167.63)\fscx59.17\fscy59.17\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:10:00.93,0:10:00.98,signs,,0,0,0,,{=4}{\pos(538.03,616.96)\fscx46.77\fscy46.77\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:10:00.93,0:10:00.98,signs,,0,0,0,,{=5}{\pos(638.06,167.61)\fscx59.21\fscy59.21\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:10:00.98,0:10:01.02,signs,,0,0,0,,{=4}{\pos(537.94,617.27)\fscx46.81\fscy46.81\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:10:00.98,0:10:01.02,signs,,0,0,0,,{=5}{\pos(638.04,167.58)\fscx59.26\fscy59.26\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:10:01.02,0:10:01.06,signs,,0,0,0,,{=4}{\pos(537.81,617.51)\fscx46.81\fscy46.81\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:10:01.02,0:10:01.06,signs,,0,0,0,,{=5}{\pos(638.02,167.54)\fscx59.3\fscy59.3\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:10:01.06,0:10:01.10,signs,,0,0,0,,{=4}{\pos(537.76,617.83)\fscx46.87\fscy46.87\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:10:01.06,0:10:01.10,signs,,0,0,0,,{=5}{\pos(638,167.53)\fscx59.33\fscy59.33\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:10:01.10,0:10:01.14,signs,,0,0,0,,{=4}{\pos(537.65,618.1)\fscx46.89\fscy46.89\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:10:01.10,0:10:01.14,signs,,0,0,0,,{=5}{\pos(637.98,167.49)\fscx59.38\fscy59.38\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:10:01.14,0:10:01.18,signs,,0,0,0,,{=4}{\pos(537.55,618.37)\fscx46.91\fscy46.91\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:10:01.14,0:10:01.18,signs,,0,0,0,,{=5}{\pos(637.96,167.46)\fscx59.42\fscy59.42\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:10:01.18,0:10:01.23,signs,,0,0,0,,{=4}{\pos(537.46,618.65)\fscx46.94\fscy46.94\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:10:01.18,0:10:01.23,signs,,0,0,0,,{=5}{\pos(637.94,167.42)\fscx59.47\fscy59.47\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:10:01.23,0:10:01.27,signs,,0,0,0,,{=4}{\pos(537.38,618.98)\fscx46.99\fscy46.99\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:10:01.23,0:10:01.27,signs,,0,0,0,,{=5}{\pos(637.91,167.39)\fscx59.5\fscy59.5\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:10:01.27,0:10:01.31,signs,,0,0,0,,{=4}{\pos(537.33,619.26)\fscx47.04\fscy47.04\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:10:01.27,0:10:01.31,signs,,0,0,0,,{=5}{\pos(637.88,167.34)\fscx59.55\fscy59.55\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:10:01.31,0:10:01.35,signs,,0,0,0,,{=4}{\pos(537.23,619.56)\fscx47.07\fscy47.07\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:10:01.31,0:10:01.35,signs,,0,0,0,,{=5}{\pos(637.85,167.3)\fscx59.59\fscy59.59\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 0,0:10:01.35,0:10:01.39,signs,,0,0,0,,{=4}{\pos(537.14,619.84)\fscx47.12\fscy47.12\frz359.8\c&H34374B&\blur0.65}Genbu Publishing
+Dialogue: 0,0:10:01.35,0:10:01.39,signs,,0,0,0,,{=5}{\pos(637.82,167.3)\fscx59.62\fscy59.62\frz359.8\c&H353758&\blur0.65}Vocabulary List
+Dialogue: 5,0:10:01.39,0:10:04.02,Default,,0,0,0,,Making this dictionary that whole time.
+Dialogue: 5,0:10:04.02,0:10:05.52,Default,,0,0,0,,What?!
+Dialogue: 5,0:10:05.52,0:10:06.77,Default,,0,0,0,,How sad's my life?
+Dialogue: 5,0:10:06.77,0:10:08.44,Default,,0,0,0,,I'll do my best!
+Dialogue: 5,0:10:09.11,0:10:10.99,Default,,0,0,0,,What?! Why?!
+Dialogue: 5,0:10:15.36,0:10:18.91,Default,,0,0,0,,That over there is the kitchen, \Nand the bathroom is right next to it.
+Dialogue: 5,0:10:19.49,0:10:24.50,Default,,0,0,0,,Sasaki keeps it clean for us, \Nbut try to tidy up when you can.
+Dialogue: 5,0:10:24.50,0:10:25.33,Default,,0,0,0,,Okay.
+Dialogue: 5,0:10:26.92,0:10:28.96,Default,,0,0,0,,It's an old building, isn't it?
+Dialogue: 5,0:10:28.96,0:10:30.09,Default,,0,0,0,,Yes.
+Dialogue: 5,0:10:30.09,0:10:31.67,Default,,0,0,0,,I mean, no.
+Dialogue: 5,0:10:34.09,0:10:38.89,Default,,0,0,0,,It may look like the Dictionary Editorial\N Department was relegated to the corner,
+Dialogue: 5,0:10:38.89,0:10:42.43,Default,,0,0,0,,but this was the main building \Naround the time I first started here.
+Dialogue: 5,0:10:42.43,0:10:44.94,Default,,0,0,0,,The company also put effort into making dictionaries.
+Dialogue: 5,0:10:44.94,0:10:48.23,Default,,0,0,0,,So we weren't relegated, we remained.
+Dialogue: 0,0:10:45.90,0:10:50.40,signs,,0,0,0,,{=1}{\move(863.18,477,767,477,29,4492)\fscx115\frz354.7\fax0.05\fnIwata Mincho Old Pro-En H\fsp1\c&H6C8179&\1a&H05&\blur0.75}D{\c&H6A7F77&}i{\c&H697C74&}c{\c&H677A72&}t{\c&H657870&}i{\c&H64756D&}o{\c&H62736B&}n{\c&H5B6B64&}a{\c&H54635C&}r{\c&H4C5B54&}y{\c&H45534D&} {\c&H404E48&}E{\c&H3C4843&}d{\c&H38433E&}i{\c&H333E38&}t{\c&H2E3833&}o{\c&H2A332E&}r{\c&H262D29&}i{\c&H212824&}a{\c&H202723&}l {\c&H1F2421&}D{\c&H1E2320&}e{\c&H1D221F&}p{\c&H1C211E&}a{\c&H1C201E&}r{\c&H1B1F1D&}t{\c&H1A1F1C&}m{\c&H191E1B&}e{\c&H191D1B&}n{\c&H181C1A&}t
+Dialogue: 5,0:10:48.23,0:10:50.40,Default,,0,0,0,,That's why we have to leave a dictionary behind as well.
+Dialogue: 5,0:10:50.40,0:10:53.69,Default,,0,0,0,,Although, this is just my own personal reasoning.
+Dialogue: 5,0:10:53.69,0:10:55.53,Default,,0,0,0,,I didn't...
+Dialogue: 5,0:10:56.36,0:10:59.20,Default,,0,0,0,,Now, all that's left is the reference room.
+Dialogue: 5,0:11:11.96,0:11:17.05,Default,,0,0,0,,These are the words Mr. Matsumoto and the \NDictionary Editorial Department have collected.
+Dialogue: 5,0:11:17.05,0:11:18.89,Default,,0,0,0,,There are over 900,000 words here.
+Dialogue: 5,0:11:19.35,0:11:21.14,Default,,0,0,0,,And it'll keep growing.
+Dialogue: 5,0:11:21.14,0:11:25.89,Default,,0,0,0,,We will select from among them the \Nwords we will add to {\i1}The Great Passage
+Dialogue: 5,0:11:25.89,0:11:29.61,Default,,0,0,0,,and compress them into a limited 80 mm thickness.
+Dialogue: 5,0:11:29.61,0:11:33.15,Default,,0,0,0,,And it'll be 230,000 words from the entry words alone...
+Dialogue: 5,0:11:33.15,0:11:34.07,Default,,0,0,0,,That's right.
+Dialogue: 5,0:11:34.36,0:11:37.36,Default,,0,0,0,,What's more, we have to add definitions to each one.
+Dialogue: 5,0:11:37.36,0:11:39.41,Default,,0,0,0,,It's real work.
+Dialogue: 5,0:11:42.08,0:11:43.33,Default,,0,0,0,,Hey, Majime.
+Dialogue: 5,0:11:44.37,0:11:48.04,Default,,0,0,0,,I don't believe that dictionaries \Nare necessarily the be-all, end-all.
+Dialogue: 5,0:11:48.87,0:11:50.96,Default,,0,0,0,,What do you mean?
+Dialogue: 5,0:11:51.29,0:11:54.80,Default,,0,0,0,,I just mean that they're made by people.
+Dialogue: 5,0:11:54.80,0:11:57.51,Default,,0,0,0,,You can't gather every word.
+Dialogue: 5,0:11:57.51,0:12:03.47,Default,,0,0,0,,And words are alive, \Nso their uses and nuances change with the times.
+Dialogue: 5,0:12:03.47,0:12:07.56,Default,,0,0,0,,When you think of it that way, \Nyou could say there's no correct definition.
+Dialogue: 5,0:12:07.85,0:12:11.77,Default,,0,0,0,,Even so, those who make dictionaries continue to try.
+Dialogue: 5,0:12:12.65,0:12:16.32,Default,,0,0,0,,At a glance, dictionaries may \Nseem like a cold list of letters,
+Dialogue: 5,0:12:16.32,0:12:20.16,Default,,0,0,0,,but actually, it took a lot of thought and care to make.
+Dialogue: 5,0:12:24.41,0:12:26.16,Default,,0,0,0,,That's amazing.
+Dialogue: 5,0:12:27.04,0:12:27.91,Default,,0,0,0,,Majime.
+Dialogue: 5,0:12:28.75,0:12:32.08,Default,,0,0,0,,Please give {\i1}The Great Passage{\i0} your passion.
+Dialogue: 5,0:12:34.46,0:12:37.59,Default,,0,0,0,,I know you must still be adjusting to your new environment.
+Dialogue: 5,0:12:38.47,0:12:40.26,Default,,0,0,0,,But if I could,
+Dialogue: 5,0:12:41.84,0:12:43.26,Default,,0,0,0,,if there's anything,
+Dialogue: 5,0:12:43.97,0:12:45.56,Default,,0,0,0,,something even I could do
+Dialogue: 5,0:12:46.02,0:12:49.14,Default,,0,0,0,,to help create this dictionary...
+Dialogue: 5,0:12:52.65,0:12:57.94,Default,,0,0,0,,When I heard your escalator story at your welcoming party, I knew it right then.
+Dialogue: 5,0:12:57.94,0:13:00.20,Default,,0,0,0,,You're suited to making dictionaries.
+Dialogue: 5,0:13:00.86,0:13:05.87,Default,,0,0,0,,The way these countless words are \Norderly collected into a single dictionary
+Dialogue: 5,0:13:05.87,0:13:08.66,Default,,0,0,0,,is similar to the people in your escalator story.
+Dialogue: 5,0:13:26.14,0:13:27.31,Default,,0,0,0,,Majime.
+Dialogue: 5,0:13:28.60,0:13:31.69,Default,,0,0,0,,Make a good dictionary.
+Dialogue: 5,0:13:32.14,0:13:36.32,Default,,0,0,0,,A ship that can carry a great number of people with peace of mind.
+Dialogue: 5,0:13:37.36,0:13:40.15,Default,,0,0,0,,And a ship that only you could build...
+Dialogue: 5,0:13:51.62,0:13:56.38,Default,,0,0,0,,{\an8}The train now approaching platform four is a local line to Nishi-Takashimadaira.
+Dialogue: 5,0:14:06.10,0:14:08.56,Default,,0,0,0,,{\an8}The train is now approaching platform four.
+Dialogue: 5,0:14:08.56,0:14:11.89,Default,,0,0,0,,{\an8}Please step back behind the white line and wait for the train to arrive.
+Dialogue: 5,0:14:10.06,0:14:12.81,Default,,0,0,0,,{\i1}A ship only I can build...
+Dialogue: 5,0:14:13.60,0:14:18.61,Default,,0,0,0,,{\i1}A ship that can carry a great number of people with peace of mind.
+Dialogue: 5,0:14:26.91,0:14:29.33,Default,,0,0,0,,Oh, welcome back, Micchan.
+Dialogue: 5,0:14:29.33,0:14:30.83,Default,,0,0,0,,I'm home.
+Dialogue: 5,0:14:32.50,0:14:35.33,Default,,0,0,0,,You seem a little down.
+Dialogue: 5,0:14:35.67,0:14:38.59,Default,,0,0,0,,Oh, it's nothing like that...
+Dialogue: 5,0:14:43.34,0:14:46.89,Default,,0,0,0,,We're already at the harvest moon this year.
+Dialogue: 5,0:14:46.89,0:14:49.85,Default,,0,0,0,,I really hate how fast time passes as you age.
+Dialogue: 5,0:14:50.56,0:14:53.23,Default,,0,0,0,,I didn't even remember until I saw the grass and dumplings.
+Dialogue: 5,0:14:53.73,0:14:57.90,Default,,0,0,0,,The moon still looks the same to me.
+Dialogue: 5,0:14:59.52,0:15:02.19,Default,,0,0,0,,Your food is always so good, Take.
+Dialogue: 5,0:15:02.19,0:15:05.20,Default,,0,0,0,,I didn't know you knew how to flatter!
+Dialogue: 5,0:15:05.20,0:15:06.61,Default,,0,0,0,,It's not flattery.
+Dialogue: 5,0:15:10.16,0:15:13.12,Default,,0,0,0,,Did it really seem like I was dispirited?
+Dialogue: 5,0:15:13.12,0:15:14.33,Default,,0,0,0,,It does.
+Dialogue: 5,0:15:15.33,0:15:17.33,Default,,0,0,0,,Is work hard?
+Dialogue: 5,0:15:17.33,0:15:19.13,Default,,0,0,0,,No...
+Dialogue: 5,0:15:19.13,0:15:21.80,Default,,0,0,0,,I actually transferred to the \NDictionary Editorial Department.
+Dialogue: 5,0:15:22.75,0:15:26.22,Default,,0,0,0,,Really? That seems perfect for you.
+Dialogue: 5,0:15:26.55,0:15:32.43,Default,,0,0,0,,I do like dictionaries, but unlike my sales job where I was often out by myself,
+Dialogue: 5,0:15:32.43,0:15:35.81,Default,,0,0,0,,creating a dictionary requires everyone to work together.
+Dialogue: 5,0:15:35.81,0:15:38.27,Default,,0,0,0,,What's the problem with that?
+Dialogue: 5,0:15:38.27,0:15:42.69,Default,,0,0,0,,To be frank, I'm worried I won't be able\N to fit in with the rest of the department.
+Dialogue: 5,0:15:42.69,0:15:49.07,Default,,0,0,0,,Also, I'm afraid that I'm just\N going to let everybody down.
+Dialogue: 5,0:15:49.07,0:15:53.29,Default,,0,0,0,,Honestly, having such childish worries at your age...
+Dialogue: 5,0:15:53.95,0:15:55.45,Default,,0,0,0,,Is it strange?
+Dialogue: 5,0:15:56.33,0:15:59.79,Default,,0,0,0,,No. It's very like you.
+Dialogue: 5,0:16:00.42,0:16:04.17,Default,,0,0,0,,You just want to get along with everyone at work.
+Dialogue: 5,0:16:04.17,0:16:07.30,Default,,0,0,0,,You want to get along and create a good dictionary.
+Dialogue: 5,0:16:07.30,0:16:08.68,Default,,0,0,0,,How did you know?
+Dialogue: 5,0:16:09.09,0:16:13.60,Default,,0,0,0,,Because you and I are bosom buddies.
+Dialogue: 5,0:16:14.85,0:16:18.94,Default,,0,0,0,,Bosom buddies...
+Dialogue: 0,0:16:21.86,0:16:23.36,signs,,0,0,0,,{\pos(606,242)\fscx67\fscy67\frz15.28\fax0.39\fnPen of Truth\b0\c&H4E3F4D&\1a&H0F&\blur0.8}bosom buddy
+Dialogue: 5,0:16:22.73,0:16:24.73,Default,,0,0,0,,Just be yourself.
+Dialogue: 0,0:16:23.36,0:16:23.48,signs,,0,0,0,,{\pos(606,242)\fscx67\fscy67\frz15.28\fax0.39\fnPen of Truth\b0\c&H4E3F4D&\1a&H0F&\blur0.8\clip(m 604 233 l 601 239 596 252 593 266 531 283 501 193 676 219 657 238 640 256 717 273 730 186 701 164)}bosom buddy
+Dialogue: 0,0:16:23.48,0:16:23.57,signs,,0,0,0,,{\pos(606,242)\fscx67\fscy67\frz15.28\fax0.39\fnPen of Truth\b0\c&H4E3F4D&\1a&H0F&\blur0.8\clip(m 612 230 l 608 239 605 251 599 266 511 277 521 202 695 214 685 228 674 243 661 257 729 281 742 182 621 149)}bosom buddy
+Dialogue: 0,0:16:23.57,0:16:24.11,signs,,0,0,0,,{\pos(606,242)\fscx67\fscy67\frz15.28\fax0.39\fnPen of Truth\b0\c&H4E3F4D&\1a&H0F&\blur0.8}bosom buddy
+Dialogue: 0,0:16:24.11,0:16:24.23,signs,,0,0,0,,{=0}{\pos(597.89,258.33)\fscx67\fscy67\frz14.35\fax0.4\fnPen of Truth\b0\c&H4E3F4D&\1a&H0F&\blur0.8}bosom buddy
+Dialogue: 0,0:16:24.23,0:16:24.36,signs,,0,0,0,,{=0}{\pos(594.28,275.41)\fscx67\fscy67\frz13.57\fax0.4\fnPen of Truth\b0\c&H4E3F4D&\1a&H0F&\blur0.8}bosom buddy
+Dialogue: 0,0:16:24.36,0:16:24.48,signs,,0,0,0,,{=0}{\pos(590.25,285.8)\fscx67\fscy67\frz12.81\fax0.41\fnPen of Truth\b0\c&H4E3F4D&\1a&H0F&\blur0.8}bosom buddy
+Dialogue: 0,0:16:24.48,0:16:24.61,signs,,0,0,0,,{=0}{\pos(587.04,288.66)\fscx67\fscy67\frz12.53\fax0.41\fnPen of Truth\b0\c&H4E3F4D&\1a&H0F&\blur0.8}bosom buddy
+Dialogue: 0,0:16:24.61,0:16:24.73,signs,,0,0,0,,{=0}{\pos(584.29,293.69)\fscx67\fscy67\frz12.21\fax0.42\fnPen of Truth\b0\c&H4E3F4D&\1a&H0F&\blur0.8}bosom buddy
+Dialogue: 5,0:16:25.15,0:16:28.36,Default,,0,0,0,,If someone asks you to change a light bulb, you will.
+Dialogue: 5,0:16:28.36,0:16:29.57,Default,,0,0,0,,Well, of course.
+Dialogue: 5,0:16:29.57,0:16:33.70,Default,,0,0,0,,If I invite you for dinner, you take me up on my offer.
+Dialogue: 5,0:16:34.28,0:16:38.75,Default,,0,0,0,,Just keep doing that. It's all about give and take.
+Dialogue: 5,0:16:38.75,0:16:41.71,Default,,0,0,0,,Not just with me, but with your coworkers too.
+Dialogue: 5,0:16:42.67,0:16:48.72,Default,,0,0,0,,If you work hard to express your feelings to them, everyone will work hard to accommodate you.
+Dialogue: 5,0:16:48.72,0:16:51.59,Default,,0,0,0,,That's how the world works.
+Dialogue: 5,0:17:00.44,0:17:01.81,Default,,0,0,0,,The bath is free.
+Dialogue: 5,0:17:01.81,0:17:03.06,Default,,0,0,0,,Oh, thank you.
+Dialogue: 5,0:17:03.06,0:17:06.78,Default,,0,0,0,,You should take a long, relaxing bath once in a while.
+Dialogue: 5,0:17:07.48,0:17:08.44,Default,,0,0,0,,Okay.
+Dialogue: 5,0:17:08.78,0:17:11.82,Default,,0,0,0,,You can't relax with just morning showers.
+Dialogue: 5,0:17:13.49,0:17:14.53,Default,,0,0,0,,Okay.
+Dialogue: 5,0:17:15.83,0:17:18.95,Default,,0,0,0,,Well, I'm heading for bed.
+Dialogue: 5,0:17:18.95,0:17:21.12,Default,,0,0,0,,Thank you for washing the dishes.
+Dialogue: 5,0:17:21.12,0:17:21.83,Default,,0,0,0,,No problem.
+Dialogue: 5,0:17:21.83,0:17:22.92,Default,,0,0,0,,Goodnight.
+Dialogue: 5,0:17:27.63,0:17:29.01,Default,,0,0,0,,Tiger...
+Dialogue: 5,0:17:39.47,0:17:40.98,Default,,0,0,0,,{\i1}Wanting to express myself.
+Dialogue: 5,0:17:40.98,0:17:43.48,Default,,0,0,0,,{\i1}Wanting to have a deep understanding of others.
+Dialogue: 5,0:17:44.23,0:17:46.86,Default,,0,0,0,,{\i1}Finding the perfect words.
+Dialogue: 5,0:17:47.77,0:17:51.53,Default,,0,0,0,,{\i1}What I can do for {\i0}The Great Passage{\i1}...
+Dialogue: 5,0:18:07.00,0:18:09.09,Default,,0,0,0,,Yes, hello?
+Dialogue: 5,0:18:09.09,0:18:11.42,Default,,0,0,0,,Oh, what is it?
+Dialogue: 5,0:18:11.42,0:18:13.63,Default,,0,0,0,,What? Now?!
+Dialogue: 5,0:18:14.43,0:18:18.22,Default,,0,0,0,,Well, I suppose that's okay, but...
+Dialogue: 5,0:18:21.18,0:18:22.81,Default,,0,0,0,,Okay.
+Dialogue: 5,0:18:22.81,0:18:25.73,Default,,0,0,0,,I'll be in bed.
+Dialogue: 5,0:18:26.90,0:18:30.15,Default,,0,0,0,,Okay. Okay. Be careful.
+Dialogue: 5,0:18:30.15,0:18:32.07,Default,,0,0,0,,Okay. Bye, then.
+Dialogue: 5,0:18:50.92,0:18:51.84,Default,,0,0,0,,Tiger?
+Dialogue: 5,0:19:38.30,0:19:39.72,Default,,0,0,0,,Tiger?
+Dialogue: 5,0:19:49.90,0:19:51.57,Default,,0,0,0,,There you are.
+Dialogue: 5,0:19:52.44,0:19:53.86,Default,,0,0,0,,I'm here to get you.
+Dialogue: 5,0:20:20.34,0:20:21.80,Default,,0,0,0,,Oh, you came to get me?
+Dialogue: 5,0:20:23.05,0:20:24.76,Default,,0,0,0,,That's so nice of you.
+Dialogue: 5,0:20:25.31,0:20:26.14,Default,chapter,0,0,0,,{ED}
+Dialogue: 0,0:20:26.14,0:20:28.94,title,,0,0,0,,{\pos(430,90)\c&HFFFFFF&\alpha&HFF&\blur0.45\t(0,200,\alpha&H00&)}E{\alpha&HFF&\t(66,266,\alpha&H00&)}n{\alpha&HFF&\t(133,333,\alpha&H00&)}c{\alpha&HFF&\t(200,400,\alpha&H00&)}o{\alpha&HFF&\t(267,467,\alpha&H00&)}u{\alpha&HFF&\t(334,534,\alpha&H00&)}n{\alpha&HFF&\t(401,601,\alpha&H00&)}t{\alpha&HFF&\t(468,668,\alpha&H00&)}e{\alpha&HFF&\t(535,735,\alpha&H00&)}r
+Dialogue: 0,0:20:27.64,0:20:28.94,title,,0,0,0,,{\pos(430,150)\fscx67\fscy67\c&HFFFFFF&\alpha&HFF&\blur0.45\t(0,250,\alpha&H00&)}t{\alpha&HFF&\t(8,258,\alpha&H00&)}o {\alpha&HFF&\t(17,267,\alpha&H00&)}m{\alpha&HFF&\t(25,275,\alpha&H00&)}e{\alpha&HFF&\t(34,284,\alpha&H00&)}e{\alpha&HFF&\t(42,292,\alpha&H00&)}t {\alpha&HFF&\t(51,301,\alpha&H00&)}w{\alpha&HFF&\t(59,309,\alpha&H00&)}i{\alpha&HFF&\t(68,318,\alpha&H00&)}t{\alpha&HFF&\t(76,326,\alpha&H00&)}h{\alpha&HFF&\t(85,335,\alpha&H00&)}o{\alpha&HFF&\t(93,343,\alpha&H00&)}u{\alpha&HFF&\t(102,352,\alpha&H00&)}t {\alpha&HFF&\t(111,361,\alpha&H00&)}e{\alpha&HFF&\t(119,369,\alpha&H00&)}x{\alpha&HFF&\t(128,378,\alpha&H00&)}p{\alpha&HFF&\t(136,386,\alpha&H00&)}e{\alpha&HFF&\t(145,395,\alpha&H00&)}c{\alpha&HFF&\t(153,403,\alpha&H00&)}t{\alpha&HFF&\t(162,412,\alpha&H00&)}i{\alpha&HFF&\t(170,420,\alpha&H00&)}n{\alpha&HFF&\t(179,429,\alpha&H00&)}g {\alpha&HFF&\t(187,437,\alpha&H00&)}o{\alpha&HFF&\t(196,446,\alpha&H00&)}r {\alpha&HFF&\t(204,454,\alpha&H00&)}i{\alpha&HFF&\t(213,463,\alpha&H00&)}n{\alpha&HFF&\t(222,472,\alpha&H00&)}t{\alpha&HFF&\t(230,480,\alpha&H00&)}e{\alpha&HFF&\t(239,489,\alpha&H00&)}n{\alpha&HFF&\t(247,497,\alpha&H00&)}d{\alpha&HFF&\t(256,506,\alpha&H00&)}i{\alpha&HFF&\t(264,514,\alpha&H00&)}n{\alpha&HFF&\t(273,523,\alpha&H00&)}g {\alpha&HFF&\t(281,531,\alpha&H00&)}t{\alpha&HFF&\t(290,540,\alpha&H00&)}o\N{\alpha&HFF&\t(298,548,\alpha&H00&)}"{\alpha&HFF&\t(307,557,\alpha&H00&)}I {\alpha&HFF&\t(315,565,\alpha&H00&)}e{\alpha&HFF&\t(324,574,\alpha&H00&)}n{\alpha&HFF&\t(333,583,\alpha&H00&)}c{\alpha&HFF&\t(341,591,\alpha&H00&)}o{\alpha&HFF&\t(350,600,\alpha&H00&)}u{\alpha&HFF&\t(358,608,\alpha&H00&)}n{\alpha&HFF&\t(367,617,\alpha&H00&)}t{\alpha&HFF&\t(375,625,\alpha&H00&)}e{\alpha&HFF&\t(384,634,\alpha&H00&)}r{\alpha&HFF&\t(392,642,\alpha&H00&)}e{\alpha&HFF&\t(401,651,\alpha&H00&)}d {\alpha&HFF&\t(409,659,\alpha&H00&)}h{\alpha&HFF&\t(418,668,\alpha&H00&)}a{\alpha&HFF&\t(426,676,\alpha&H00&)}r{\alpha&HFF&\t(435,685,\alpha&H00&)}d{\alpha&HFF&\t(444,694,\alpha&H00&)}s{\alpha&HFF&\t(452,702,\alpha&H00&)}h{\alpha&HFF&\t(461,711,\alpha&H00&)}i{\alpha&HFF&\t(469,719,\alpha&H00&)}p {\alpha&HFF&\t(478,728,\alpha&H00&)}a{\alpha&HFF&\t(486,736,\alpha&H00&)}f{\alpha&HFF&\t(495,745,\alpha&H00&)}t{\alpha&HFF&\t(503,753,\alpha&H00&)}e{\alpha&HFF&\t(512,762,\alpha&H00&)}r {\alpha&HFF&\t(520,770,\alpha&H00&)}w{\alpha&HFF&\t(529,779,\alpha&H00&)}a{\alpha&HFF&\t(537,787,\alpha&H00&)}n{\alpha&HFF&\t(546,796,\alpha&H00&)}d{\alpha&HFF&\t(555,805,\alpha&H00&)}e{\alpha&HFF&\t(563,813,\alpha&H00&)}r{\alpha&HFF&\t(572,822,\alpha&H00&)}i{\alpha&HFF&\t(580,830,\alpha&H00&)}n{\alpha&HFF&\t(589,839,\alpha&H00&)}g {\alpha&HFF&\t(597,847,\alpha&H00&)}a{\alpha&HFF&\t(606,856,\alpha&H00&)}r{\alpha&HFF&\t(614,864,\alpha&H00&)}o{\alpha&HFF&\t(623,873,\alpha&H00&)}u{\alpha&HFF&\t(631,881,\alpha&H00&)}n{\alpha&HFF&\t(640,890,\alpha&H00&)}d{\alpha&HFF&\t(649,899,\alpha&H00&)}"
+Dialogue: 0,0:20:28.94,0:20:33.90,title,,0,0,0,,{\pos(430,90)\c&HFFFFFF&\blur0.45\alpha&H00&\t(4710,4960,\alpha&HFF&)\alpha&H00&\t(4710,4960,\alpha&HFF&)}E{\alpha&H00&\t(4505,4755,\alpha&HFF&)}n{\alpha&H00&\t(4301,4551,\alpha&HFF&)}c{\alpha&H00&\t(4096,4346,\alpha&HFF&)}o{\alpha&H00&\t(3892,4142,\alpha&HFF&)}u{\alpha&H00&\t(3688,3938,\alpha&HFF&)}n{\alpha&H00&\t(3483,3733,\alpha&HFF&)}t{\alpha&H00&\t(3279,3529,\alpha&HFF&)}e{\alpha&H00&\t(3075,3325,\alpha&HFF&)}r
+Dialogue: 0,0:20:28.94,0:20:33.90,title,,0,0,0,,{\pos(430,150)\fscx67\fscy67\c&HFFFFFF&\blur0.45\alpha&H00&\t(4710,4960,\alpha&HFF&)}t{\alpha&H00&\t(4679,4929,\alpha&HFF&)}o {\alpha&H00&\t(4649,4899,\alpha&HFF&)}m{\alpha&H00&\t(4618,4868,\alpha&HFF&)}e{\alpha&H00&\t(4588,4838,\alpha&HFF&)}e{\alpha&H00&\t(4558,4808,\alpha&HFF&)}t {\alpha&H00&\t(4527,4777,\alpha&HFF&)}w{\alpha&H00&\t(4497,4747,\alpha&HFF&)}i{\alpha&H00&\t(4467,4717,\alpha&HFF&)}t{\alpha&H00&\t(4436,4686,\alpha&HFF&)}h{\alpha&H00&\t(4406,4656,\alpha&HFF&)}o{\alpha&H00&\t(4376,4626,\alpha&HFF&)}u{\alpha&H00&\t(4345,4595,\alpha&HFF&)}t {\alpha&H00&\t(4315,4565,\alpha&HFF&)}e{\alpha&H00&\t(4285,4535,\alpha&HFF&)}x{\alpha&H00&\t(4254,4504,\alpha&HFF&)}p{\alpha&H00&\t(4224,4474,\alpha&HFF&)}e{\alpha&H00&\t(4193,4443,\alpha&HFF&)}c{\alpha&H00&\t(4163,4413,\alpha&HFF&)}t{\alpha&H00&\t(4133,4383,\alpha&HFF&)}i{\alpha&H00&\t(4102,4352,\alpha&HFF&)}n{\alpha&H00&\t(4072,4322,\alpha&HFF&)}g {\alpha&H00&\t(4042,4292,\alpha&HFF&)}o{\alpha&H00&\t(4011,4261,\alpha&HFF&)}r {\alpha&H00&\t(3981,4231,\alpha&HFF&)}i{\alpha&H00&\t(3951,4201,\alpha&HFF&)}n{\alpha&H00&\t(3920,4170,\alpha&HFF&)}t{\alpha&H00&\t(3890,4140,\alpha&HFF&)}e{\alpha&H00&\t(3860,4110,\alpha&HFF&)}n{\alpha&H00&\t(3829,4079,\alpha&HFF&)}d{\alpha&H00&\t(3799,4049,\alpha&HFF&)}i{\alpha&H00&\t(3768,4018,\alpha&HFF&)}n{\alpha&H00&\t(3738,3988,\alpha&HFF&)}g {\alpha&H00&\t(3708,3958,\alpha&HFF&)}t{\alpha&H00&\t(3677,3927,\alpha&HFF&)}o\N{\alpha&H00&\t(3647,3897,\alpha&HFF&)}"{\alpha&H00&\t(3617,3867,\alpha&HFF&)}I {\alpha&H00&\t(3586,3836,\alpha&HFF&)}e{\alpha&H00&\t(3556,3806,\alpha&HFF&)}n{\alpha&H00&\t(3526,3776,\alpha&HFF&)}c{\alpha&H00&\t(3495,3745,\alpha&HFF&)}o{\alpha&H00&\t(3465,3715,\alpha&HFF&)}u{\alpha&H00&\t(3435,3685,\alpha&HFF&)}n{\alpha&H00&\t(3404,3654,\alpha&HFF&)}t{\alpha&H00&\t(3374,3624,\alpha&HFF&)}e{\alpha&H00&\t(3344,3594,\alpha&HFF&)}r{\alpha&H00&\t(3313,3563,\alpha&HFF&)}e{\alpha&H00&\t(3283,3533,\alpha&HFF&)}d {\alpha&H00&\t(3252,3502,\alpha&HFF&)}h{\alpha&H00&\t(3222,3472,\alpha&HFF&)}a{\alpha&H00&\t(3192,3442,\alpha&HFF&)}r{\alpha&H00&\t(3161,3411,\alpha&HFF&)}d{\alpha&H00&\t(3131,3381,\alpha&HFF&)}s{\alpha&H00&\t(3101,3351,\alpha&HFF&)}h{\alpha&H00&\t(3070,3320,\alpha&HFF&)}i{\alpha&H00&\t(3040,3290,\alpha&HFF&)}p {\alpha&H00&\t(3010,3260,\alpha&HFF&)}a{\alpha&H00&\t(2979,3229,\alpha&HFF&)}f{\alpha&H00&\t(2949,3199,\alpha&HFF&)}t{\alpha&H00&\t(2919,3169,\alpha&HFF&)}e{\alpha&H00&\t(2888,3138,\alpha&HFF&)}r {\alpha&H00&\t(2858,3108,\alpha&HFF&)}w{\alpha&H00&\t(2827,3077,\alpha&HFF&)}a{\alpha&H00&\t(2797,3047,\alpha&HFF&)}n{\alpha&H00&\t(2767,3017,\alpha&HFF&)}d{\alpha&H00&\t(2736,2986,\alpha&HFF&)}e{\alpha&H00&\t(2706,2956,\alpha&HFF&)}r{\alpha&H00&\t(2676,2926,\alpha&HFF&)}i{\alpha&H00&\t(2645,2895,\alpha&HFF&)}n{\alpha&H00&\t(2615,2865,\alpha&HFF&)}g {\alpha&H00&\t(2585,2835,\alpha&HFF&)}a{\alpha&H00&\t(2554,2804,\alpha&HFF&)}r{\alpha&H00&\t(2524,2774,\alpha&HFF&)}o{\alpha&H00&\t(2494,2744,\alpha&HFF&)}u{\alpha&H00&\t(2463,2713,\alpha&HFF&)}n{\alpha&H00&\t(2433,2683,\alpha&HFF&)}d{\alpha&H00&\t(2403,2653,\alpha&HFF&)}"
+Dialogue: 0,0:20:36.32,0:20:46.87,ED,,0,0,0,,{\blur0.45\fad(300,300)}"Hey, it's a full moon tonight"
+Dialogue: 0,0:20:47.62,0:20:58.34,ED,,0,0,0,,{\blur0.45\fad(300,300)}I tell you softly as you sleep
+Dialogue: 0,0:20:59.17,0:21:09.64,ED,,0,0,0,,{\blur0.45\fad(300,300)}Your gestures, attitude, and way of life
+Dialogue: 0,0:21:10.14,0:21:16.57,ED,,0,0,0,,{\blur0.45\fad(300,300)}Mean so much more to me than any word
+Dialogue: 0,0:21:16.57,0:21:22.36,ED,,0,0,0,,{\blur0.45\fad(300,0)}So please stay the way you are
+Dialogue: 0,0:21:22.36,0:21:22.86,ED,,0,0,0,,{\bord2.5\c&H422011&\blur0.45\fad(0,300)\t(200,245,\1a&HFF&)}So please stay the way you are
+Dialogue: 1,0:21:22.36,0:21:22.86,ED,,0,0,0,,{\blur0.45\fad(0,300)}So please stay the way you are
+Dialogue: 0,0:21:22.86,0:21:28.58,ED,,0,0,0,,{\bord2.5\c&H422011&\1a&HFF&\blur0.45\fad(300,300)\t(255,300,\1a&H00&)\t(5430,5475,\1a&HFF&)}I & I = You & I feel it
+Dialogue: 1,0:21:22.86,0:21:28.58,ED,,0,0,0,,{\blur0.45\fad(300,300)}I & I = You & I feel it
+Dialogue: 0,0:21:28.58,0:21:33.88,ED,,0,0,0,,{\bord2.5\c&H422011&\1a&HFF&\blur0.45\fad(300,300)\t(255,300,\1a&H00&)\t(4980,5025,\1a&HFF&)}Here with you, forever by your side
+Dialogue: 1,0:21:28.58,0:21:33.88,ED,,0,0,0,,{\blur0.45\fad(300,300)}Here with you, forever by your side
+Dialogue: 0,0:21:33.88,0:21:41.01,ED,,0,0,0,,{\bord2.5\c&H422011&\1a&HFF&\blur0.45\fad(300,300)\t(255,300,\1a&H00&)\t(6830,6875,\1a&HFF&)}I've loved you
+Dialogue: 1,0:21:33.88,0:21:41.01,ED,,0,0,0,,{\blur0.45\fad(300,300)}I've loved you
+Dialogue: 0,0:21:41.93,0:21:47.93,ED,,0,0,0,,{\bord2.5\c&H422011&\1a&HFF&\blur0.45\fad(300,300)\t(255,300,\1a&H00&)\t(5690,5735,\1a&HFF&)}Since the day we met
+Dialogue: 1,0:21:41.93,0:21:47.93,ED,,0,0,0,,{\blur0.45\fad(300,300)}Since the day we met
+Dialogue: 5,0:21:55.27,0:21:55.81,Default,chapter,0,0,0,,{Outro}
+Dialogue: 5,0:21:55.81,0:21:58.07,Default,,0,0,0,,{\i1}He doesn't like preserved eggs.
+Dialogue: 5,0:21:58.07,0:22:01.53,Default,,0,0,0,,{\i1}This piece is too greasy, so not good for his health.
+Dialogue: 5,0:22:01.53,0:22:02.65,Default,,0,0,0,,{\i1}Now it's perfect!
+Dialogue: 5,0:22:02.65,0:22:03.82,Default,,0,0,0,,I made a plate for you.
+Dialogue: 5,0:22:03.82,0:22:06.12,Default,,0,0,0,,He can be dedicated.
+Dialogue: 5,0:22:06.12,0:22:07.83,Default,,0,0,0,,It's my pleasure!
+Dialogue: 5,0:22:07.83,0:22:10.29,Default,,0,0,0,,When it suits him.
+
+[Aegisub Extradata]
+Data: 0,a-mo,e{"uuid"#00"62a752d4-7ab5-4c2e-b229-e04f40fb73d6"#00"originalText"#00"{\\c&H4E3F4D&\\fnPen of Truth\\b0\\blur0.75\\frz15.28\\fax0.39\\fscx67\\fscy67\\pos(606#00242)\\1a&H0F&}bosom buddy"}
+Data: 1,a-mo,e{"uuid"#00"12619b20-8a9d-40d0-8e15-efe5e9b71c8b"#00"originalText"#00"{\\fnIwata Mincho Old Pro-En H\\c&H6C8179&\\blur0.8\\frz354.7\\fsp1\\pos(767#00477)\\fax0.05\\fscx115\\fscy100}D{*\\c&H6A7F77&}i{*\\c&H697C74&}c{*\\c&H677A72&}t{*\\c&H657870&}i{*\\c&H64756D&}o{\\c&H62736B&}n{*\\c&H5B6B64&}a{*\\c&H54635C&}r{*\\c&H4C5B54&}y{\\c&H45534D&} {*\\c&H404E48&}E{*\\c&H3C4843&}d{*\\c&H38433E&}i{*\\c&H333E38&}t{*\\c&H2E3833&}o{*\\c&H2A332E&}r{*\\c&H262D29&}i{\\c&H212824&}a{*\\c&H202723&}l {*\\c&H1F2421&}D{*\\c&H1E2320&}e{\\c&H1D221F&}p{*\\c&H1C211E&}a{*\\c&H1C201E&}r{*\\c&H1B1F1D&}t{*\\c&H1A1F1C&}m{*\\c&H191E1B&}e{*\\c&H191D1B&}n{\\c&H181C1A&}t"}
+Data: 4,a-mo,e{"uuid"#00"ad75ccb0-271a-469d-8091-2f6938aeec79"#00"originalText"#00"{\\c&H34374B&\\blur0.65\\frz359.8\\fscx44\\fscy44\\pos(547#00584)}Genbu Publishing"}
+Data: 5,a-mo,e{"uuid"#00"e1a82e54-3e21-4abd-a908-9b4417f90e06"#00"originalText"#00"{\\c&H353758&\\fscx56\\fscy56\\blur0.65\\pos(640#00160)\\frz359.8}Vocabulary List"}
+Data: 23,a-mo,e{"uuid"#00"7fe0b0c7-dc66-4d30-b1f5-1d62172539f1"#00"originalText"#00"{\\c&HFFFFFF&\\blur3\\fnGunny Rewritten\\b0\\pos(640#00120)\\fscx108\\fscy108\\1a&H96&}The Great Passage"}
+Data: 24,a-mo,e{"uuid"#00"ee2baefd-0179-4f61-b143-518577d4590c"#00"originalText"#00"{\\c&HFFFFFF&\\blur1.1\\fnGunny Rewritten\\b0\\pos(640#00120)\\fscx108\\fscy108}The Great Passage"}
+Data: 25,a-mo,e{"uuid"#00"cb568259-8531-42bb-b869-99bda8a27191"#00"originalText"#00"{\\bord5\\be40\\c&HE0C8A0&\\3c&HE0C8A0&\\fnGunny Rewritten\\b0\\pos(640#00120)\\fscx108\\fscy108}The Great Passage"}
+Data: 26,a-mo,e{"uuid"#00"21e2a66a-8886-403c-83e5-3a88b618d1a5"#00"originalText"#00"{\\c&H4C39E9&\\frz11\\fsp2\\fnARKHAM\\blur0.75\\bord0\\pos(574#00342)}The word-chain game {\\c&H55FFFC&}begins"}
+Data: 27,a-mo,e{"uuid"#00"8bc665fd-2759-4203-812d-b16aff464b2d"#00"originalText"#00"{\\frz11\\fnARKHAM\\fsp2\\blur0.75\\bord1.2\\pos(574#00342)\\3c&H472A4C&\\c&H472A4C&}The word-chain game {\\3c&H99546F&\\c&H99546F&}begins"}
+
