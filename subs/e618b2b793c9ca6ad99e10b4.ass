@@ -1,0 +1,482 @@
+[Script Info]
+Title: HorribleSubs
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 848
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Super Lovers_Main,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: Super Lovers_Flashback,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,0
+Style: Super Lovers_Italics,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,1,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: Next_Time,Open Sans Semibold,30,&H00FFFFFF,&H000000FF,&H007F51E8,&H00000000,1,0,0,0,100,100,0,0,1,2,0,7,73,27,87,1
+Style: Notice_00:00(Ep 16),Open Sans Semibold,30,&H003A2D1D,&H000000FF,&H00EFEFEF,&H001707A8,1,0,0,0,100,100,0,0,1,2,0,8,13,13,60,1
+Style: Closed_00:00(Ep 16),Open Sans Semibold,21,&H00908887,&H000000FF,&H00EFEFEF,&H001707A8,1,0,0,0,100,100,0,0,1,2,0,8,13,13,140,1
+Style: Management_00:00(Ep 16),Open Sans Semibold,27,&H004A4B4B,&H000000FF,&H00EFEFEF,&H001707A8,1,0,0,0,100,100,0,0,1,2,0,2,13,13,80,1
+Style: Business_card_04:08(Ep 16),Open Sans Semibold,27,&H00FFFEFF,&H000000FF,&H00D5EDE9,&H001707A8,1,0,0,0,100,100,0,0,1,2,0,8,13,173,193,1
+Style: Psychosomatic_04:08(Ep 16),Open Sans Semibold,24,&H00FFFEFF,&H000000FF,&H00D5EDE9,&H001707A8,1,0,0,0,100,100,0,0,1,2,0,2,13,220,120,1
+Style: Mori_Kazushi_04:08(Ep 16),Open Sans Semibold,30,&H00FFFEFF,&H000000FF,&H00D5EDE9,&H001707A8,1,0,0,0,100,100,0,0,1,2,0,2,13,167,183,1
+Style: Hot_07:50(Ep 16),Open Sans Semibold,33,&H002931DC,&H000000FF,&H006CDFED,&H001707A8,1,0,0,0,100,100,0,0,1,0,0,8,480,13,133,1
+Style: Rage_09:01(Ep 16),Open Sans Semibold,36,&H00040606,&H000000FF,&H00E7E7E7,&H001707A8,1,0,0,0,100,100,0,0,1,2,0,1,67,13,200,1
+Style: Squeeze_09:47(Ep 16),Open Sans Semibold,36,&H0067AEE3,&H000000FF,&H00514A6C,&H001707A8,1,0,0,0,100,100,0,0,1,3,0,2,13,300,107,1
+Style: Creep_10:54(Ep 6),Open Sans Semibold,39,&H002D2628,&H000000FF,&H00A29F8B,&H001707A8,1,0,0,0,100,100,0,0,1,2,0,8,13,100,27,1
+Style: Hot_11:48(Ep 16),Open Sans Semibold,30,&H002D2628,&H000000FF,&H00FFF4E9,&H001707A8,1,0,0,0,100,100,0,0,1,2,0,7,400,27,56,1
+Style: It_smells_11:48(Ep 16),Open Sans Semibold,30,&H002D2628,&H000000FF,&H00FFF4E9,&H001707A8,1,0,0,0,100,100,0,0,1,2,0,7,27,573,40,1
+Style: It's_sticky_11:49(Ep 16),Open Sans Semibold,30,&H002D2628,&H000000FF,&H00FFF4E9,&H001707A8,1,0,0,0,100,100,0,0,1,2,0,1,93,27,160,1
+Style: Visual_Acuity_15:32(Ep 16),Open Sans Semibold,30,&H002F3131,&H000000FF,&H00EDEFEF,&H001707A8,1,0,0,0,100,100,0,0,1,2,0,9,27,27,213,1
+Style: The_result_15:51(Ep 16),Open Sans Semibold,39,&H00090706,&H000000FF,&H00EDEFEF,&H001707A8,1,0,0,0,100,100,0,0,1,2,0,8,473,13,100,1
+Style: Headbutt_18:59(Ep 16),Open Sans Semibold,36,&H00030300,&H000000FF,&H0011ABD2,&H001707A8,1,0,0,0,100,100,0,0,1,2,0,8,13,27,33,1
+Style: Left_19:31(Ep 16),Open Sans Semibold,30,&H0029051D,&H000000FF,&H00C35399,&H001707A8,1,0,0,0,100,100,0,0,1,2,0,3,13,653,100,1
+Style: Center_19:31(Ep 16),Open Sans Semibold,30,&H0029051D,&H000000FF,&H002E22D4,&H001707A8,1,0,0,0,100,100,0,0,1,2,0,2,267,320,147,1
+Style: Right_19:31(Ep 16),Open Sans Semibold,30,&H0029051D,&H000000FF,&H00B74352,&H001707A8,1,0,0,0,100,100,0,0,1,2,0,1,627,13,104,1
+Style: Top_right_20:09(Ep 16),Open Sans Semibold,30,&H004B1914,&H000000FF,&H00F0ADA4,&H001707A8,1,0,0,0,100,100,0,0,1,2,0,8,473,13,200,1
+Style: Top_left_20:09(Ep 16),Open Sans Semibold,30,&H004B1914,&H000000FF,&H00F0ADA4,&H001707A8,1,0,0,0,100,100,0,0,1,2,0,1,67,13,147,1
+Style: Clench_20:35(Ep 16),Open Sans Semibold,45,&H00090706,&H000000FF,&H00EDEFEF,&H0017BBE4,1,0,0,0,100,100,0,0,1,2,2,6,13,73,100,1
+Style: Rumble_20:45(Ep 16),Open Sans Semibold,36,&H003572E4,&H000000FF,&H00000344,&H001707A8,1,0,0,0,100,100,0,0,1,2,0,8,13,27,33,1
+Style: Chomp_21:08(Ep 16),Open Sans Semibold,45,&H003724D4,&H000000FF,&H0067B3E8,&H0017BBE4,1,0,0,0,100,100,0,0,1,3,0,9,13,73,100,1
+Style: Blood_21:12(Ep 16),Open Sans Semibold,30,&H001F242E,&H000000FF,&H005F3FC7,&H001707A8,1,0,0,0,100,100,0,0,1,2,0,8,13,113,107,1
+Style: Why_21:15(Ep 16),Open Sans Semibold,33,&H00C300C2,&H000000FF,&H00EAC6EE,&H001707A8,1,0,0,0,100,100,0,0,1,2,0,8,13,113,93,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.02,0:00:02.45,Super Lovers_Main,,0000,0000,0000,,Super Lovers Episode 16 "marine blue"
+Dialogue: 0,0:00:00.02,0:00:02.45,Notice_00:00(Ep 16),TEXT,0000,0000,0000,,A Notice to Our Customers
+Dialogue: 0,0:00:00.02,0:00:02.45,Closed_00:00(Ep 16),TEXT,0000,0000,0000,,The store will be closed while \Nour employees are on summer vacation.
+Dialogue: 0,0:00:00.02,0:00:02.45,Management_00:00(Ep 16),TEXT,0000,0000,0000,,Management
+Dialogue: 0,0:00:01.82,0:00:02.45,Super Lovers_Main,SHIMA,0000,0000,0000,,Huh?
+Dialogue: 0,0:00:03.02,0:00:04.67,Super Lovers_Main,SHIMA,0000,0000,0000,,Did our brother and Ren go out?
+Dialogue: 0,0:00:04.67,0:00:06.26,Super Lovers_Main,AKI,0000,0000,0000,,Yeah, to the hospital.
+Dialogue: 0,0:00:06.26,0:00:09.59,Super Lovers_Main,SHIMA,0000,0000,0000,,I thought his hand had gotten a lot better.
+Dialogue: 0,0:00:09.93,0:00:11.92,Super Lovers_Main,AKI,0000,0000,0000,,It's not that. It's his head.
+Dialogue: 0,0:00:11.92,0:00:14.15,Super Lovers_Main,SHIMA,0000,0000,0000,,Oh, right. His regular checkup.
+Dialogue: 0,0:00:14.15,0:00:15.62,Super Lovers_Main,SHIMA,0000,0000,0000,,Why did he suddenly decide to go?
+Dialogue: 0,0:00:15.62,0:00:19.25,Super Lovers_Main,SHIMA,0000,0000,0000,,Last time, he didn't go, even \Nthough he'd made an appointment.
+Dialogue: 0,0:00:19.25,0:00:23.10,Super Lovers_Main,AKI,0000,0000,0000,,He left without a fuss today. \NRen dragged him by the hand.
+Dialogue: 0,0:00:23.35,0:00:24.79,Super Lovers_Flashback,REN,0000,0000,0000,,We're going out.
+Dialogue: 0,0:00:24.79,0:00:27.03,Super Lovers_Flashback,HARU,0000,0000,0000,,Huh? What is this? A date?
+Dialogue: 0,0:00:27.81,0:00:30.73,Super Lovers_Main,SHIMA,0000,0000,0000,,Yeah, I can imagine that.
+Dialogue: 0,0:00:30.73,0:00:33.86,Super Lovers_Main,AKI,0000,0000,0000,,We were right to ask him to accompany him.
+Dialogue: 0,0:00:39.05,0:00:44.12,Super Lovers_Italics,MORI,0000,0000,0000,,Kaidou Haru was brought in on the brink \Nof death exactly seven years ago.
+Dialogue: 0,0:00:44.66,0:00:46.67,Super Lovers_Italics,MORI,0000,0000,0000,,His face was swollen from his injuries.
+Dialogue: 0,0:00:46.67,0:00:50.23,Super Lovers_Italics,MORI,0000,0000,0000,,It was so bad that not even \Nhis family recognized him.
+Dialogue: 0,0:00:50.69,0:00:54.13,Super Lovers_Italics,MORI,0000,0000,0000,,He finally awoke one month later.
+Dialogue: 0,0:00:55.36,0:00:58.84,Super Lovers_Main,MORI,0000,0000,0000,,It sure is hot again today.
+Dialogue: 0,0:00:58.84,0:01:01.02,Super Lovers_Main,MORI,0000,0000,0000,,Here. Take one.
+Dialogue: 0,0:01:03.15,0:01:03.97,Super Lovers_Italics,REN,0000,0000,0000,,Who is he?
+Dialogue: 0,0:02:35.53,0:02:37.26,Super Lovers_Main,DOCTOR,0000,0000,0000,,Kaidou?
+Dialogue: 0,0:02:37.26,0:02:37.78,Super Lovers_Main,HARU,0000,0000,0000,,Yes.
+Dialogue: 0,0:02:37.78,0:02:39.45,Super Lovers_Main,DOCTOR,0000,0000,0000,,Now I remember.
+Dialogue: 0,0:02:39.45,0:02:43.37,Super Lovers_Main,DOCTOR,0000,0000,0000,,You're that guy who made \Na mess of the nurse's station.
+Dialogue: 0,0:02:43.37,0:02:46.46,Super Lovers_Main,DOCTOR,0000,0000,0000,,You looked awful when you were brought in.
+Dialogue: 0,0:02:46.46,0:02:50.79,Super Lovers_Main,DOCTOR,0000,0000,0000,,But the moment the swelling in your face went \Ndown, all the nurses were fighting over you.
+Dialogue: 0,0:02:51.10,0:02:53.41,Super Lovers_Main,HARU,0000,0000,0000,,Um, I'm here for a regular checkup today.
+Dialogue: 0,0:02:53.41,0:02:54.97,Super Lovers_Main,DOCTOR,0000,0000,0000,,Oh, right.
+Dialogue: 0,0:02:55.34,0:02:59.57,Super Lovers_Main,DOCTOR,0000,0000,0000,,Though, you called it "regular," but this is \Nyour first one since you left the hospital.
+Dialogue: 0,0:02:59.57,0:03:00.30,Super Lovers_Main,HARU,0000,0000,0000,,Yes.
+Dialogue: 0,0:03:00.57,0:03:02.86,Super Lovers_Main,DOCTOR,0000,0000,0000,,Well, there's nothing wrong with you.
+Dialogue: 0,0:03:02.86,0:03:06.31,Super Lovers_Main,HARU,0000,0000,0000,,That's good news. Thank you very much.
+Dialogue: 0,0:03:06.31,0:03:08.81,Super Lovers_Main,DOCTOR,0000,0000,0000,,Not at first glance, anyway.
+Dialogue: 0,0:03:08.81,0:03:09.55,Super Lovers_Main,HARU,0000,0000,0000,,Huh?
+Dialogue: 0,0:03:10.02,0:03:14.23,Super Lovers_Main,DOCTOR,0000,0000,0000,,People often suffer amnesia after accidents.
+Dialogue: 0,0:03:14.23,0:03:17.78,Super Lovers_Main,DOCTOR,0000,0000,0000,,But when those lost memories return,
+Dialogue: 0,0:03:17.78,0:03:22.41,Super Lovers_Main,DOCTOR,0000,0000,0000,,the victims feel like they've \Nsuddenly gone back in time.
+Dialogue: 0,0:03:23.21,0:03:26.70,Super Lovers_Main,HARU,0000,0000,0000,,The accident was a shock,
+Dialogue: 0,0:03:27.05,0:03:28.70,Super Lovers_Main,HARU,0000,0000,0000,,but it's been seven years.
+Dialogue: 0,0:03:28.70,0:03:30.65,Super Lovers_Main,HARU,0000,0000,0000,,I can't keep letting it get me down.
+Dialogue: 0,0:03:30.65,0:03:33.66,Super Lovers_Main,DOCTOR,0000,0000,0000,,Yeah, and besides, that's not my job.
+Dialogue: 0,0:03:33.66,0:03:34.53,Super Lovers_Main,HARU,0000,0000,0000,,Huh?
+Dialogue: 0,0:03:34.53,0:03:37.46,Super Lovers_Main,DOCTOR,0000,0000,0000,,You have an appointment \Nwith Mori-sensei, right?
+Dialogue: 0,0:03:37.46,0:03:39.46,Super Lovers_Main,DOCTOR,0000,0000,0000,,He'll take care of the rest.
+Dialogue: 0,0:03:39.68,0:03:41.47,Super Lovers_Main,HARU,0000,0000,0000,,Take care of the rest?
+Dialogue: 0,0:03:42.25,0:03:43.63,Super Lovers_Main,MORI,0000,0000,0000,,Uh...
+Dialogue: 0,0:03:44.01,0:03:47.37,Super Lovers_Main,MORI,0000,0000,0000,,If you don't take it, it's going to melt.
+Dialogue: 0,0:03:47.37,0:03:51.36,Super Lovers_Main,REN,0000,0000,0000,,I don't accept food from strangers. \NI don't have any reason to.
+Dialogue: 0,0:03:52.24,0:03:56.40,Super Lovers_Main,MORI,0000,0000,0000,,Then let's say it's a treat \Nfrom Kashiwagi-sensei.
+Dialogue: 0,0:03:56.40,0:03:57.90,Super Lovers_Main,REN,0000,0000,0000,,You know Mikiko?
+Dialogue: 0,0:03:58.27,0:04:00.63,Super Lovers_Main,MORI,0000,0000,0000,,Everyone here knows her.
+Dialogue: 0,0:04:00.63,0:04:03.65,Super Lovers_Main,MORI,0000,0000,0000,,She's our hospital's lawyer.
+Dialogue: 0,0:04:03.86,0:04:04.92,Super Lovers_Main,REN,0000,0000,0000,,I see.
+Dialogue: 0,0:04:04.92,0:04:07.20,Super Lovers_Main,MORI,0000,0000,0000,,Oh, and this is who I am.
+Dialogue: 0,0:04:08.03,0:04:10.66,Business_card_04:08(Ep 16),TEXT,0000,0000,0000,,{\c&H4FA32F&}Psychotherapist
+Dialogue: 0,0:04:08.03,0:04:10.66,Mori_Kazushi_04:08(Ep 16),TEXT,0000,0000,0000,,{\c&H8F361E&}Mori Kazushi
+Dialogue: 0,0:04:08.03,0:04:10.66,Psychosomatic_04:08(Ep 16),TEXT,0000,0000,0000,,{\c&H8F361E&}Psychosomatic Medicine
+Dialogue: 0,0:04:09.14,0:04:10.66,Super Lovers_Main,REN,0000,0000,0000,,A psychotherapist?
+Dialogue: 0,0:04:11.28,0:04:13.34,Super Lovers_Main,MORI,0000,0000,0000,,Do you know what a counselor is?
+Dialogue: 0,0:04:13.34,0:04:16.29,Super Lovers_Main,REN,0000,0000,0000,,Oh, yeah. Is Haru your patient?
+Dialogue: 0,0:04:17.18,0:04:18.17,Super Lovers_Main,MORI,0000,0000,0000,,That's right.
+Dialogue: 0,0:04:18.17,0:04:21.80,Super Lovers_Main,REN,0000,0000,0000,,He's supposed to have a counseling \Nappointment after his checkup.
+Dialogue: 0,0:04:22.00,0:04:24.67,Super Lovers_Main,MORI,0000,0000,0000,,Well, he's one tough cookie...
+Dialogue: 0,0:04:24.67,0:04:26.51,Super Lovers_Main,HARU,0000,0000,0000,,Ren, thanks for waiting.
+Dialogue: 0,0:04:26.93,0:04:29.56,Super Lovers_Main,HARU,0000,0000,0000,,I paid my bill, so let's go home.
+Dialogue: 0,0:04:29.56,0:04:31.24,Super Lovers_Main,REN,0000,0000,0000,,That was quick.
+Dialogue: 0,0:04:31.24,0:04:34.78,Super Lovers_Main,HARU,0000,0000,0000,,Of course it was. \NThere's nothing wrong with me.
+Dialogue: 0,0:04:34.78,0:04:35.90,Super Lovers_Main,REN,0000,0000,0000,,What about counseling?
+Dialogue: 0,0:04:35.90,0:04:39.40,Super Lovers_Main,HARU,0000,0000,0000,,They said I don't have to come anymore \Nsince there's nothing wrong with me.
+Dialogue: 0,0:04:42.44,0:04:44.04,Super Lovers_Main,HARU,0000,0000,0000,,What is it? Are you hungry?
+Dialogue: 0,0:04:44.60,0:04:46.47,Super Lovers_Main,REN,0000,0000,0000,,You were right.
+Dialogue: 0,0:04:46.89,0:04:48.08,Super Lovers_Main,MORI,0000,0000,0000,,See?
+Dialogue: 0,0:04:49.43,0:04:51.66,Super Lovers_Main,MORI,0000,0000,0000,,Hey, Haru-kun. Long time, no see.
+Dialogue: 0,0:04:51.66,0:04:53.29,Super Lovers_Main,HARU,0000,0000,0000,,Huh?! No way! Why?!
+Dialogue: 0,0:04:53.84,0:04:58.79,Super Lovers_Main,REN,0000,0000,0000,,Apparently you've always been \Na good liar, but he's a pro, too.
+Dialogue: 0,0:04:59.33,0:05:03.43,Super Lovers_Main,REN,0000,0000,0000,,It's obvious you were trying \Nto skip your counseling session.
+Dialogue: 0,0:05:04.00,0:05:06.16,Super Lovers_Main,MORI,0000,0000,0000,,I couldn't wait, so I came to see you.
+Dialogue: 0,0:05:06.16,0:05:08.02,Super Lovers_Main,MORI,0000,0000,0000,,Shall we go?
+Dialogue: 0,0:05:08.02,0:05:08.89,Super Lovers_Main,HARU,0000,0000,0000,,W-Wait...
+Dialogue: 0,0:05:09.08,0:05:11.40,Super Lovers_Main,HARU,0000,0000,0000,,Ren! Ren!
+Dialogue: 0,0:05:09.52,0:05:11.19,Super Lovers_Main,REN,0000,0000,0000,,I'll wait until you're finished.
+Dialogue: 0,0:05:13.64,0:05:16.43,Super Lovers_Main,REN,0000,0000,0000,,Sorry, Haru. I have work.
+Dialogue: 0,0:05:16.43,0:05:17.90,Super Lovers_Main,REN,0000,0000,0000,,I'll be at Mikiko's place.
+Dialogue: 0,0:05:17.90,0:05:19.40,Super Lovers_Main,HARU,0000,0000,0000,,What?!
+Dialogue: 0,0:05:21.34,0:05:25.36,Super Lovers_Main,MORI,0000,0000,0000,,Was that your new younger brother?
+Dialogue: 0,0:05:25.36,0:05:29.91,Super Lovers_Main,HARU,0000,0000,0000,,Mori-sensei, I'm sure Mikiko-san\Nhas told you all about him.
+Dialogue: 0,0:05:29.91,0:05:32.03,Super Lovers_Main,HARU,0000,0000,0000,,What do they need \Nto hear from me now?
+Dialogue: 0,0:05:32.48,0:05:34.60,Super Lovers_Main,MORI,0000,0000,0000,,Don't be so mean.
+Dialogue: 0,0:05:34.60,0:05:36.28,Super Lovers_Main,MORI,0000,0000,0000,,This is a counseling session.
+Dialogue: 0,0:05:36.28,0:05:39.60,Super Lovers_Main,MORI,0000,0000,0000,,There's no point if we don't \Nspeak to each other directly.
+Dialogue: 0,0:05:39.60,0:05:41.54,Super Lovers_Main,MORI,0000,0000,0000,,I see you're as rebellious as ever.
+Dialogue: 0,0:05:42.21,0:05:44.61,Super Lovers_Main,MORI,0000,0000,0000,,Ren-kun, was it?
+Dialogue: 0,0:05:44.61,0:05:48.30,Super Lovers_Main,MORI,0000,0000,0000,,He's such a good boy, to accompany \Nhis brother to the hospital.
+Dialogue: 0,0:05:49.11,0:05:52.05,Super Lovers_Main,MORI,0000,0000,0000,,He doesn't seem like a modern-day boy, \Nbut that's part of his charm.
+Dialogue: 0,0:05:52.50,0:05:56.58,Super Lovers_Main,MORI,0000,0000,0000,,Above all, I can tell he loves \Nyou more than anything.
+Dialogue: 0,0:05:57.25,0:06:00.94,Super Lovers_Main,HARU,0000,0000,0000,,Ren is important to me, too. I love him.
+Dialogue: 0,0:06:00.94,0:06:04.59,Super Lovers_Main,HARU,0000,0000,0000,,It's really cute how he's \Nnot like a modern-day kid.
+Dialogue: 0,0:06:04.59,0:06:06.07,Super Lovers_Italics,MORI,0000,0000,0000,,Wow, he's totally in love with him.
+Dialogue: 0,0:06:07.05,0:06:10.07,Super Lovers_Main,MORI,0000,0000,0000,,By the way, I heard your \Nmemories have returned.
+Dialogue: 0,0:06:10.76,0:06:13.83,Super Lovers_Main,MORI,0000,0000,0000,,And your checkup didn't find \Nanything, either. That's good news.
+Dialogue: 0,0:06:14.16,0:06:16.33,Super Lovers_Main,HARU,0000,0000,0000,,Yeah, thanks.
+Dialogue: 0,0:06:16.66,0:06:19.36,Super Lovers_Main,MORI,0000,0000,0000,,You're taking care of your \Nthree school-aged brothers
+Dialogue: 0,0:06:19.36,0:06:22.35,Super Lovers_Main,MORI,0000,0000,0000,,and handling the housework while working.
+Dialogue: 0,0:06:22.35,0:06:23.84,Super Lovers_Main,MORI,0000,0000,0000,,You're a model older brother.
+Dialogue: 0,0:06:27.30,0:06:28.83,Super Lovers_Italics,MORI,0000,0000,0000,,This expression...
+Dialogue: 0,0:06:30.46,0:06:34.47,Super Lovers_Main,MORI,0000,0000,0000,,So why hasn't the family man and \Neldest brother of the Kaidou family
+Dialogue: 0,0:06:34.47,0:06:39.35,Super Lovers_Main,MORI,0000,0000,0000,,gone to visit his parents' graves even once?
+Dialogue: 0,0:06:40.59,0:06:42.86,Super Lovers_Main,MORI,0000,0000,0000,,Hello, Mikiko-san?
+Dialogue: 0,0:06:43.42,0:06:47.61,Super Lovers_Main,MORI,0000,0000,0000,,Sorry. It didn't go very well.
+Dialogue: 0,0:06:47.92,0:06:52.09,Super Lovers_Main,MIKIKO,0000,0000,0000,,Darn... Maybe taking Ren away \Nfrom him was a mistake.
+Dialogue: 0,0:06:52.09,0:06:54.87,Super Lovers_Main,MIKIKO,0000,0000,0000,,Was he too angry to talk?
+Dialogue: 0,0:06:55.36,0:06:58.52,Super Lovers_Main,MORI,0000,0000,0000,,He did tell me about his brothers.
+Dialogue: 0,0:06:59.03,0:07:02.88,Super Lovers_Main,MORI,0000,0000,0000,,Could you tell him to come \Nsee me if he ever feels like it?
+Dialogue: 0,0:07:03.22,0:07:06.15,Super Lovers_Italics,MORI,0000,0000,0000,,I'd like to talk to his \Nyoungest brother, too.
+Dialogue: 0,0:07:06.15,0:07:08.13,Super Lovers_Main,MIKIKO,0000,0000,0000,,What? Is there a problem?
+Dialogue: 0,0:07:08.13,0:07:10.38,Super Lovers_Italics,MORI,0000,0000,0000,,I have to respect my \Npatient's confidentiality.
+Dialogue: 0,0:07:10.78,0:07:11.75,Super Lovers_Main,MIKIKO,0000,0000,0000,,Sheesh!
+Dialogue: 0,0:07:11.75,0:07:13.89,Super Lovers_Italics,MORI,0000,0000,0000,,I'll call you later.
+Dialogue: 0,0:07:14.37,0:07:15.82,Super Lovers_Italics,MORI,0000,0000,0000,,Good grief.
+Dialogue: 0,0:07:15.82,0:07:19.27,Super Lovers_Italics,MORI,0000,0000,0000,,Anyway, those two seemed rather close
+Dialogue: 0,0:07:19.27,0:07:22.27,Super Lovers_Italics,MORI,0000,0000,0000,,for two boys who became \Nbrothers so recently.
+Dialogue: 0,0:07:23.20,0:07:27.49,Super Lovers_Main,HARU,0000,0000,0000,,So then Ren left without me!
+Dialogue: 0,0:07:27.49,0:07:28.78,Super Lovers_Main,HARU,0000,0000,0000,,Don't you think that's mean?
+Dialogue: 0,0:07:29.29,0:07:30.28,Super Lovers_Main,HARU,0000,0000,0000,,Don't you?
+Dialogue: 0,0:07:30.79,0:07:35.26,Super Lovers_Main,AKI,0000,0000,0000,,Hey, oldest brother.\NStop complaining to the family dog.
+Dialogue: 0,0:07:35.89,0:07:39.80,Super Lovers_Main,HARU,0000,0000,0000,,My brothers are so cold. \NDon't you think so, Tanuki?
+Dialogue: 0,0:07:39.80,0:07:43.29,Super Lovers_Main,SHIMA,0000,0000,0000,,Dogs don't like being smothered, Brother.
+Dialogue: 0,0:07:44.15,0:07:47.80,Super Lovers_Main,AKI,0000,0000,0000,,By the way, what's Ren \Ndoing for Mikiko-san?
+Dialogue: 0,0:07:49.05,0:07:54.30,Super Lovers_Main,HARU,0000,0000,0000,,Making copies and organizing \Ndocuments. Sometimes he interprets.
+Dialogue: 0,0:07:50.96,0:07:54.30,Hot_07:50(Ep 16),TEXT,0000,0000,0000,,Hot...
+Dialogue: 0,0:07:54.54,0:07:57.34,Super Lovers_Main,SHIMA,0000,0000,0000,,You got a clean bill of \Nhealth from your checkup
+Dialogue: 0,0:07:57.34,0:08:00.94,Super Lovers_Main,SHIMA,0000,0000,0000,,and took the day off \Nbecause of your injury,
+Dialogue: 0,0:08:01.67,0:08:04.36,Super Lovers_Main,SHIMA,0000,0000,0000,,but it's meaningless if Ren has work.
+Dialogue: 0,0:08:04.36,0:08:06.47,Super Lovers_Main,AKI,0000,0000,0000,,By the way, how's your hand?
+Dialogue: 0,0:08:06.47,0:08:10.82,Super Lovers_Main,HARU,0000,0000,0000,,Mostly healed. Your schedules for \Nthe week should be okay, right?
+Dialogue: 0,0:08:10.82,0:08:13.97,Super Lovers_Main,AKI,0000,0000,0000,,Yeah. Ren doesn't know \Nwhere we're going, right?
+Dialogue: 0,0:08:13.97,0:08:16.78,Super Lovers_Main,HARU,0000,0000,0000,,It's a surprise. Don't spoil it.
+Dialogue: 0,0:08:17.02,0:08:18.16,Super Lovers_Main,OTOMO,0000,0000,0000,,Oh, Ren-kun.
+Dialogue: 0,0:08:18.16,0:08:19.50,Super Lovers_Main,GIRL A,0000,0000,0000,,Perfect timing.
+Dialogue: 0,0:08:19.50,0:08:20.41,Super Lovers_Main,GIRL B,0000,0000,0000,,On your way home?
+Dialogue: 0,0:08:21.47,0:08:24.27,Super Lovers_Main,REN,0000,0000,0000,,Hello. Do you need something?
+Dialogue: 0,0:08:24.27,0:08:26.94,Super Lovers_Main,OTOMO,0000,0000,0000,,Well, the café has been closed for a while.
+Dialogue: 0,0:08:26.94,0:08:28.42,Super Lovers_Main,GIRL A,0000,0000,0000,,How is Haru-chan's injury?
+Dialogue: 0,0:08:29.03,0:08:32.42,Super Lovers_Main,REN,0000,0000,0000,,Haru's probably home already. I'll go get—
+Dialogue: 0,0:08:32.42,0:08:34.03,Super Lovers_Main,GIRL A,0000,0000,0000,,Oh, that's okay!
+Dialogue: 0,0:08:34.03,0:08:35.93,Super Lovers_Main,OTOMO,0000,0000,0000,,We wanted to talk to you!
+Dialogue: 0,0:08:36.20,0:08:39.29,Super Lovers_Main,GIRL B,0000,0000,0000,,We can't ask him this.
+Dialogue: 0,0:08:39.29,0:08:41.91,Super Lovers_Main,OTOMO,0000,0000,0000,,I'm sure Haru-chan would \Nfind a way out of answering.
+Dialogue: 0,0:08:41.91,0:08:44.69,Super Lovers_Main,GIRL A,0000,0000,0000,,He never tells us the truth.
+Dialogue: 0,0:08:45.01,0:08:49.19,Super Lovers_Main,ALL,0000,0000,0000,,Ren-kun, are Haru-chan and \Nthat Kiyoka woman dating?
+Dialogue: 0,0:08:50.91,0:08:51.69,Super Lovers_Main,REN,0000,0000,0000,,Huh?
+Dialogue: 0,0:08:52.44,0:08:54.19,Super Lovers_Main,REN,0000,0000,0000,,I don't think so.
+Dialogue: 0,0:08:54.19,0:08:57.70,Super Lovers_Main,OTOMO,0000,0000,0000,,What?! Then why did he \Nrefuse to meet my niece?
+Dialogue: 0,0:08:58.13,0:08:58.77,Super Lovers_Main,REN,0000,0000,0000,,Who knows?
+Dialogue: 0,0:08:58.77,0:09:00.31,Super Lovers_Main,GIRL A,0000,0000,0000,,What a problem...
+Dialogue: 0,0:09:00.31,0:09:03.70,Super Lovers_Main,GIRL A,0000,0000,0000,,{\a6}If I tell her I don't know why, \Nthen she'll yell at me.
+Dialogue: 0,0:09:01.20,0:09:09.21,Rage_09:01(Ep 16),TEXT,0000,0000,0000,,Rage\NRage
+Dialogue: 0,0:09:01.41,0:09:06.15,Super Lovers_Italics,REN,0000,0000,0000,,All the female attention \NHaru receives is nothing new,
+Dialogue: 0,0:09:06.15,0:09:08.44,Super Lovers_Italics,REN,0000,0000,0000,,but why do they have to keep coming?
+Dialogue: 0,0:09:08.44,0:09:09.21,Super Lovers_Main,HARU,0000,0000,0000,,Ren?
+Dialogue: 0,0:09:10.32,0:09:11.20,Super Lovers_Main,HARU,0000,0000,0000,,Welcome home.
+Dialogue: 0,0:09:11.20,0:09:12.73,Super Lovers_Main,HARU,0000,0000,0000,,What are you all doing here?
+Dialogue: 0,0:09:12.73,0:09:13.73,Super Lovers_Main,OTOMO,0000,0000,0000,,Oh, um...
+Dialogue: 0,0:09:13.73,0:09:14.97,Super Lovers_Main,GIRL A,0000,0000,0000,,Oh! We came to check up on you!
+Dialogue: 0,0:09:14.97,0:09:17.79,Super Lovers_Main,GIRL A,0000,0000,0000,,Haru-chan, that's from all of us!
+Dialogue: 0,0:09:17.79,0:09:20.58,Super Lovers_Main,GIRL B,0000,0000,0000,,We'll be back once you \Nreopen the café, okay?
+Dialogue: 0,0:09:20.58,0:09:21.32,Super Lovers_Main,HARU,0000,0000,0000,,What was that?
+Dialogue: 0,0:09:21.32,0:09:22.22,Super Lovers_Main,REN,0000,0000,0000,,Who knows?
+Dialogue: 0,0:09:23.27,0:09:26.40,Super Lovers_Main,HARU,0000,0000,0000,,Ren, are you working \Nevery day this week?
+Dialogue: 0,0:09:26.40,0:09:28.73,Super Lovers_Main,REN,0000,0000,0000,,No, not this week.
+Dialogue: 0,0:09:28.73,0:09:29.85,Super Lovers_Main,HARU,0000,0000,0000,,Really?
+Dialogue: 0,0:09:30.29,0:09:31.23,Super Lovers_Main,REN,0000,0000,0000,,What?
+Dialogue: 0,0:09:31.61,0:09:34.40,Super Lovers_Main,HARU,0000,0000,0000,,I'm taking the entire week \Noff work for summer break.
+Dialogue: 0,0:09:34.40,0:09:36.24,Super Lovers_Main,HARU,0000,0000,0000,,Don't you want to go somewhere, too?
+Dialogue: 0,0:09:36.46,0:09:37.86,Super Lovers_Main,REN,0000,0000,0000,,Not really.
+Dialogue: 0,0:09:38.51,0:09:40.96,Super Lovers_Main,HARU,0000,0000,0000,,Yeah, no, it's fine.
+Dialogue: 0,0:09:40.96,0:09:43.34,Super Lovers_Main,HARU,0000,0000,0000,,I expected you to say that.
+Dialogue: 0,0:09:46.39,0:09:47.12,Super Lovers_Main,HARU,0000,0000,0000,,Huh?
+Dialogue: 0,0:09:47.50,0:09:50.38,Squeeze_09:47(Ep 16),TEXT,0000,0000,0000,,Squeeze.
+Dialogue: 0,0:09:48.92,0:09:50.38,Super Lovers_Main,HARU,0000,0000,0000,,Uh... Ren?
+Dialogue: 0,0:09:51.02,0:09:52.43,Super Lovers_Main,HARU,0000,0000,0000,,I like what's going on,
+Dialogue: 0,0:09:52.43,0:09:55.51,Super Lovers_Main,HARU,0000,0000,0000,,but why are you hugging me with \Nsuch a scary look on your face?
+Dialogue: 0,0:09:55.51,0:09:57.38,Super Lovers_Main,REN,0000,0000,0000,,My face always looks like this.
+Dialogue: 0,0:09:57.74,0:10:01.64,Super Lovers_Main,HARU,0000,0000,0000,,Oh, did Ohtomo-san and her \Nfriends say something to you?
+Dialogue: 0,0:10:01.64,0:10:02.39,Super Lovers_Main,REN,0000,0000,0000,,Not really.
+Dialogue: 0,0:10:03.11,0:10:05.71,Super Lovers_Main,REN,0000,0000,0000,,They mostly talked about you.
+Dialogue: 0,0:10:05.71,0:10:06.39,Super Lovers_Main,HARU,0000,0000,0000,,Huh?
+Dialogue: 0,0:10:06.88,0:10:10.40,Super Lovers_Main,REN,0000,0000,0000,,Sorry I couldn't stay with you at the \Nhospital until you were finished.
+Dialogue: 0,0:10:13.28,0:10:17.15,Super Lovers_Main,HARU,0000,0000,0000,,It's fine. I can never say \Nno to Mikiko-san, either.
+Dialogue: 0,0:10:19.09,0:10:23.81,Super Lovers_Italics,HARU,0000,0000,0000,,No one's better at buttering \Nme up than this kid.
+Dialogue: 0,0:10:28.35,0:10:28.91,Super Lovers_Main,HARU,0000,0000,0000,,Huh?
+Dialogue: 0,0:10:29.37,0:10:32.57,Super Lovers_Main,HARU,0000,0000,0000,,What? You finally feel like \Nsleeping in here again?
+Dialogue: 0,0:10:32.57,0:10:37.88,Super Lovers_Main,REN,0000,0000,0000,,Your hand has mostly healed, \Nand your checkup didn't find anything.
+Dialogue: 0,0:10:38.16,0:10:41.51,Super Lovers_Main,HARU,0000,0000,0000,,So there's no reason for me \Nto sleep alone anymore.
+Dialogue: 0,0:10:41.51,0:10:42.44,Super Lovers_Main,REN,0000,0000,0000,,Yeah.
+Dialogue: 0,0:10:42.44,0:10:45.64,Super Lovers_Main,HARU,0000,0000,0000,,Sleeping alone was getting so lonely.
+Dialogue: 0,0:10:46.01,0:10:48.36,Super Lovers_Main,HARU,0000,0000,0000,,I thought about going to \Nyour room so many times.
+Dialogue: 0,0:10:49.18,0:10:52.55,Super Lovers_Main,REN,0000,0000,0000,,Haru, when can I have sex with you?
+Dialogue: 0,0:10:53.54,0:10:54.61,Super Lovers_Main,HARU,0000,0000,0000,,Wh-What?!
+Dialogue: 0,0:10:54.61,0:10:56.86,Creep_10:54(Ep 6),TEXT,0000,0000,0000,,Creep Creep
+Dialogue: 0,0:10:55.25,0:10:56.86,Super Lovers_Main,REN,0000,0000,0000,,I've heard men can have sex with—
+Dialogue: 0,0:10:56.86,0:10:58.61,Super Lovers_Main,HARU,0000,0000,0000,,Whoa, just shut up!
+Dialogue: 0,0:10:58.61,0:11:00.53,Super Lovers_Main,HARU,0000,0000,0000,,Go to sleep, you filthy little kid!
+Dialogue: 0,0:11:01.16,0:11:01.91,Super Lovers_Main,REN,0000,0000,0000,,What about sex?
+Dialogue: 0,0:11:01.91,0:11:03.12,Super Lovers_Main,HARU,0000,0000,0000,,No!
+Dialogue: 0,0:11:03.92,0:11:06.62,Super Lovers_Main,REN,0000,0000,0000,,Why? Because I'm a guy?
+Dialogue: 0,0:11:06.89,0:11:08.25,Super Lovers_Main,HARU,0000,0000,0000,,No.
+Dialogue: 0,0:11:08.58,0:11:09.70,Super Lovers_Main,REN,0000,0000,0000,,Then wh—
+Dialogue: 0,0:11:10.13,0:11:12.11,Super Lovers_Main,HARU,0000,0000,0000,,Because you're still a kid,
+Dialogue: 0,0:11:12.11,0:11:15.75,Super Lovers_Main,HARU,0000,0000,0000,,and you're so stupid and naïve, \Nit makes my head hurt.
+Dialogue: 0,0:11:18.26,0:11:19.38,Super Lovers_Main,HARU,0000,0000,0000,,You...
+Dialogue: 0,0:11:24.95,0:11:28.14,Super Lovers_Main,HARU,0000,0000,0000,,Where did you learn that trick?
+Dialogue: 0,0:11:28.59,0:11:32.22,Super Lovers_Main,HARU,0000,0000,0000,,I might ground you, \Ndepending on your answer.
+Dialogue: 0,0:11:32.22,0:11:33.02,Super Lovers_Main,REN,0000,0000,0000,,What?
+Dialogue: 0,0:11:33.82,0:11:35.52,Super Lovers_Main,REN,0000,0000,0000,,Are you stupid?
+Dialogue: 0,0:11:36.11,0:11:38.27,Super Lovers_Main,REN,0000,0000,0000,,They're all things you've done to me.
+Dialogue: 0,0:11:40.98,0:11:42.60,Super Lovers_Main,HARU,0000,0000,0000,,What's wrong with me?
+Dialogue: 0,0:11:42.60,0:11:43.63,Super Lovers_Main,HARU,0000,0000,0000,,I'm so embarrassed!
+Dialogue: 0,0:11:43.63,0:11:45.07,Super Lovers_Main,REN,0000,0000,0000,,Why are you getting embarrassed now?
+Dialogue: 0,0:11:47.83,0:11:50.63,Super Lovers_Main,REN,0000,0000,0000,,Haru, where are we?
+Dialogue: 0,0:11:48.62,0:11:54.58,Hot_11:48(Ep 16),TEXT,0000,0000,0000,,It's hot
+Dialogue: 0,0:11:49.04,0:11:54.58,It_smells_11:48(Ep 16),TEXT,0000,0000,0000,,It smells like seawater
+Dialogue: 0,0:11:49.50,0:11:54.58,It's_sticky_11:49(Ep 16),TEXT,0000,0000,0000,,It's sticky
+Dialogue: 0,0:11:51.16,0:11:54.58,Super Lovers_Main,HARU,0000,0000,0000,,Sorry... I brought you \Nto the beach as a surprise.
+Dialogue: 0,0:11:54.91,0:11:56.34,Super Lovers_Main,HARU,0000,0000,0000,,I'm sorry.
+Dialogue: 0,0:11:57.49,0:12:01.34,Super Lovers_Main,AKI,0000,0000,0000,,What? Ren still won't come out of that tent?
+Dialogue: 0,0:12:01.34,0:12:03.79,Super Lovers_Main,HARU,0000,0000,0000,,Isn't it your first time at the beach?
+Dialogue: 0,0:12:03.79,0:12:06.85,Super Lovers_Main,HARU,0000,0000,0000,,It's bigger than a lake. \NYou'll have fun swimming in it.
+Dialogue: 0,0:12:07.51,0:12:10.85,Super Lovers_Main,REN,0000,0000,0000,,Lake Louise is a hundred times \Nprettier than this place.
+Dialogue: 0,0:12:11.44,0:12:14.85,Super Lovers_Main,HARU,0000,0000,0000,,Who swims next to a glacier? That'd kill you!
+Dialogue: 0,0:12:15.37,0:12:18.82,Super Lovers_Main,NATSUO,0000,0000,0000,,How long are you guys \Ngoing to keep that up?
+Dialogue: 0,0:12:18.82,0:12:20.07,Super Lovers_Main,HARU,0000,0000,0000,,Natsuo?
+Dialogue: 0,0:12:20.07,0:12:23.10,Super Lovers_Main,NATSUO,0000,0000,0000,,Japan's food stands have evolved lately.
+Dialogue: 0,0:12:23.65,0:12:25.26,Super Lovers_Main,NATSUO,0000,0000,0000,,Here, Ren. You want some?
+Dialogue: 0,0:12:26.66,0:12:28.06,Super Lovers_Main,NATSUO,0000,0000,0000,,See? He came out.
+Dialogue: 0,0:12:28.06,0:12:30.91,Super Lovers_Main,HARU,0000,0000,0000,,Come to think of it, \Nhe hadn't had breakfast yet.
+Dialogue: 0,0:12:31.14,0:12:35.24,Super Lovers_Main,AKI,0000,0000,0000,,Huh? Bro, I thought you said Ikuyoshi \Nand Kiyoka were coming, too.
+Dialogue: 0,0:12:35.24,0:12:39.42,Super Lovers_Main,HARU,0000,0000,0000,,Yeah, Kiyo said she'd come \Nas part of a company trip.
+Dialogue: 0,0:12:39.68,0:12:40.96,Super Lovers_Main,HARU,0000,0000,0000,,I'll try calling her.
+Dialogue: 0,0:12:40.96,0:12:43.56,Super Lovers_Main,SHIMA,0000,0000,0000,,No, wait. That's probably them.
+Dialogue: 0,0:12:43.56,0:12:44.17,Super Lovers_Main,HARU,0000,0000,0000,,Huh?
+Dialogue: 0,0:12:53.39,0:12:54.69,Super Lovers_Main,HARU,0000,0000,0000,,Maybe I won't call.
+Dialogue: 0,0:12:55.47,0:12:57.25,Super Lovers_Main,IKU,0000,0000,0000,,I found Haru-san!
+Dialogue: 0,0:12:57.25,0:12:59.69,Super Lovers_Main,SHIMA,0000,0000,0000,,Seems like it's too late, though.
+Dialogue: 0,0:12:59.69,0:13:01.03,Super Lovers_Main,IKU,0000,0000,0000,,I glad I found you!
+Dialogue: 0,0:13:01.03,0:13:04.16,Super Lovers_Main,IKU,0000,0000,0000,,I was just thinking there's a group \Nof hot guys on the beach,
+Dialogue: 0,0:13:04.16,0:13:05.70,Super Lovers_Main,IKU,0000,0000,0000,,and it turned out to be you guys!
+Dialogue: 0,0:13:06.25,0:13:09.42,Super Lovers_Main,IKU,0000,0000,0000,,I'm glad you guys were so easy to find.
+Dialogue: 0,0:13:09.42,0:13:10.20,Super Lovers_Main,HARU,0000,0000,0000,,You, too.
+Dialogue: 0,0:13:10.44,0:13:12.76,Super Lovers_Main,KIYOKA,0000,0000,0000,,Haru, you're late.
+Dialogue: 0,0:13:12.76,0:13:15.66,Super Lovers_Main,HARU,0000,0000,0000,,Is this a company trip for \Nyour shop on Second Street?
+Dialogue: 0,0:13:15.66,0:13:17.39,Super Lovers_Main,KIYOKA,0000,0000,0000,,That's right.
+Dialogue: 0,0:13:17.39,0:13:20.93,Super Lovers_Main,KOKO,0000,0000,0000,,Oh, my, he's handsome!\NKiyoka, introduce us!
+Dialogue: 0,0:13:20.93,0:13:22.89,Super Lovers_Main,TAMAKI,0000,0000,0000,,I'm Tamaki.
+Dialogue: 0,0:13:22.89,0:13:23.89,Super Lovers_Main,HARU,0000,0000,0000,,Hello.
+Dialogue: 0,0:13:26.48,0:13:28.27,Super Lovers_Main,NATSUO,0000,0000,0000,,Why are you so unhappy?
+Dialogue: 0,0:13:28.65,0:13:33.09,Super Lovers_Main,REN,0000,0000,0000,,I'm not. I'm just tired because \NI was woken up early this morning
+Dialogue: 0,0:13:33.09,0:13:35.98,Super Lovers_Main,REN,0000,0000,0000,,and brought here without \Nbeing told where we were going.
+Dialogue: 0,0:13:36.29,0:13:38.11,Super Lovers_Main,NATSUO,0000,0000,0000,,You're one to talk.
+Dialogue: 0,0:13:38.11,0:13:40.71,Super Lovers_Main,NATSUO,0000,0000,0000,,You slept soundly in the car.
+Dialogue: 0,0:13:40.71,0:13:43.48,Super Lovers_Main,NATSUO,0000,0000,0000,,You didn't even notice \Nwhen I joined you guys.
+Dialogue: 0,0:13:44.11,0:13:46.52,Super Lovers_Main,KIYOKA,0000,0000,0000,,Haru, where are your sunglasses?
+Dialogue: 0,0:13:46.52,0:13:48.24,Super Lovers_Main,HARU,0000,0000,0000,,I forgot them in the car.
+Dialogue: 0,0:13:48.59,0:13:53.25,Super Lovers_Main,KIYOKA,0000,0000,0000,,You idiot. The sun will damage your eyes.
+Dialogue: 0,0:13:53.25,0:13:54.75,Super Lovers_Main,KIYOKA,0000,0000,0000,,Here, you can borrow mine.
+Dialogue: 0,0:13:54.75,0:13:56.00,Super Lovers_Main,HARU,0000,0000,0000,,Thanks.
+Dialogue: 0,0:13:56.00,0:13:57.99,Super Lovers_Main,NATSUO,0000,0000,0000,,Apparently they were friends in high school.
+Dialogue: 0,0:13:57.99,0:13:58.83,Super Lovers_Main,NATSUO,0000,0000,0000,,Are you jealous?
+Dialogue: 0,0:13:58.83,0:14:03.50,Super Lovers_Main,REN,0000,0000,0000,,Not really. Kiyoka's just a friend to him.
+Dialogue: 0,0:14:03.79,0:14:07.51,Super Lovers_Main,NATSUO,0000,0000,0000,,I guess. She's beautiful, but it's different.
+Dialogue: 0,0:14:08.57,0:14:12.62,Super Lovers_Main,REN,0000,0000,0000,,Kiyoka said Haru is a ladies' \Nman through and through.
+Dialogue: 0,0:14:12.62,0:14:14.04,Super Lovers_Main,REN,0000,0000,0000,,I agree.
+Dialogue: 0,0:14:14.47,0:14:16.52,Super Lovers_Main,NATSUO,0000,0000,0000,,But you're special?
+Dialogue: 0,0:14:18.22,0:14:20.02,Super Lovers_Main,NATSUO,0000,0000,0000,,Watch out for Haru.
+Dialogue: 0,0:14:20.47,0:14:24.30,Super Lovers_Main,NATSUO,0000,0000,0000,,His family's more important \Nto him than his lovers.
+Dialogue: 0,0:14:25.69,0:14:26.52,Super Lovers_Main,REN,0000,0000,0000,,Well—
+Dialogue: 0,0:14:26.52,0:14:27.28,Super Lovers_Main,HARU,0000,0000,0000,,Ren?
+Dialogue: 0,0:14:28.02,0:14:31.78,Super Lovers_Main,HARU,0000,0000,0000,,What, are you hungry? I made rice balls.
+Dialogue: 0,0:14:32.15,0:14:34.59,Super Lovers_Main,HARU,0000,0000,0000,,I'll put sunscreen on you while you eat.
+Dialogue: 0,0:14:34.89,0:14:38.79,Super Lovers_Main,NATSUO,0000,0000,0000,,Well, as long as you're his brother, \Nyou'll be his number one.
+Dialogue: 0,0:14:38.99,0:14:39.99,Super Lovers_Main,NATSUO,0000,0000,0000,,Good luck.
+Dialogue: 0,0:14:40.76,0:14:41.79,Super Lovers_Main,HARU,0000,0000,0000,,What?
+Dialogue: 0,0:14:44.94,0:14:48.75,Super Lovers_Main,HARU,0000,0000,0000,,Uh-oh. Active hosts sure do work fast.
+Dialogue: 0,0:14:49.56,0:14:51.20,Super Lovers_Main,REN,0000,0000,0000,,Were you like that, too?
+Dialogue: 0,0:14:51.20,0:14:51.80,Super Lovers_Main,HARU,0000,0000,0000,,Huh?!
+Dialogue: 0,0:14:51.80,0:14:53.71,Super Lovers_Main,HARU,0000,0000,0000,,Ren, that was someone else!
+Dialogue: 0,0:14:53.71,0:14:56.52,Super Lovers_Main,HARU,0000,0000,0000,,I'm not the same person now!
+Dialogue: 0,0:14:57.23,0:14:58.27,Super Lovers_Main,REN,0000,0000,0000,,So I'm right.
+Dialogue: 0,0:14:58.95,0:15:02.00,Super Lovers_Main,REN,0000,0000,0000,,Anyway, where did Aki and Shima go?
+Dialogue: 0,0:15:02.00,0:15:06.69,Super Lovers_Main,HARU,0000,0000,0000,,They went to buy snacks with Iku.
+Dialogue: 0,0:15:06.69,0:15:09.28,Super Lovers_Main,HARU,0000,0000,0000,,Let's go swimming when they get back.
+Dialogue: 0,0:15:12.42,0:15:13.72,Super Lovers_Main,HARU,0000,0000,0000,,Ren, what's wrong?
+Dialogue: 0,0:15:14.03,0:15:17.16,Super Lovers_Main,REN,0000,0000,0000,,This feels gross under my feet.
+Dialogue: 0,0:15:17.40,0:15:19.84,Super Lovers_Main,HARU,0000,0000,0000,,Oh, yeah. You'll get used to it.
+Dialogue: 0,0:15:20.89,0:15:22.94,Super Lovers_Main,HARU,0000,0000,0000,,Want to go out to sea?
+Dialogue: 0,0:15:22.94,0:15:26.05,Super Lovers_Main,HARU,0000,0000,0000,,It's crowded and hard \Nto swim in the shallows.
+Dialogue: 0,0:15:27.12,0:15:29.23,Super Lovers_Main,AKI,0000,0000,0000,,Did he say it was his \Nfirst time at the beach?
+Dialogue: 0,0:15:29.77,0:15:32.05,Super Lovers_Main,SHIMA,0000,0000,0000,,Oh, Ren's? That's what he said, right?
+Dialogue: 0,0:15:32.05,0:15:37.51,Visual_Acuity_15:32(Ep 16),TEXT,0000,0000,0000,,2.0 Visual Acuity
+Dialogue: 0,0:15:32.59,0:15:36.45,Super Lovers_Main,AKI,0000,0000,0000,,I thought I saw him being led out to sea.
+Dialogue: 0,0:15:37.11,0:15:40.81,Super Lovers_Main,SHIMA,0000,0000,0000,,I forgot to ask, but can Ren swim?
+Dialogue: 0,0:15:41.82,0:15:42.81,Super Lovers_Main,AKI,0000,0000,0000,,Dunno.
+Dialogue: 0,0:15:46.82,0:15:47.80,Super Lovers_Main,BOTH,0000,0000,0000,,Welcome back.
+Dialogue: 0,0:15:47.80,0:15:51.78,Super Lovers_Main,HARU,0000,0000,0000,,Ren, you should've \Ntold me you can't swim!
+Dialogue: 0,0:15:51.78,0:15:54.16,The_result_15:51(Ep 16),TEXT,0000,0000,0000,,The result.
+Dialogue: 0,0:15:52.21,0:15:53.16,Super Lovers_Main,SHIMA,0000,0000,0000,,The result...
+Dialogue: 0,0:15:55.05,0:15:55.78,Super Lovers_Main,HARU,0000,0000,0000,,There.
+Dialogue: 0,0:15:56.83,0:15:59.10,Super Lovers_Main,NATSUO,0000,0000,0000,,Shima, you're not going to swim?
+Dialogue: 0,0:15:59.10,0:16:00.72,Super Lovers_Main,SHIMA,0000,0000,0000,,I'm watching our stuff.
+Dialogue: 0,0:16:00.72,0:16:02.48,Super Lovers_Main,NATSUO,0000,0000,0000,,Why don't you go swim, then?
+Dialogue: 0,0:16:02.48,0:16:03.81,Super Lovers_Main,NATSUO,0000,0000,0000,,I'll switch with you.
+Dialogue: 0,0:16:04.66,0:16:06.79,Super Lovers_Main,SHIMA,0000,0000,0000,,Are you sure you don't \Nneed to stay with them?
+Dialogue: 0,0:16:06.79,0:16:09.70,Super Lovers_Main,NATSUO,0000,0000,0000,,It's fine. I gave them my club's card.
+Dialogue: 0,0:16:11.35,0:16:15.30,Super Lovers_Main,NATSUO,0000,0000,0000,,By the way, do you know a lady \Nlawyer named Kashiwagi something?
+Dialogue: 0,0:16:16.04,0:16:17.87,Super Lovers_Main,SHIMA,0000,0000,0000,,Mikiko-san? Of course I know her.
+Dialogue: 0,0:16:17.87,0:16:21.60,Super Lovers_Main,SHIMA,0000,0000,0000,,Not only is she our landlady, but she's \Nbeen looking after us for a long time.
+Dialogue: 0,0:16:21.60,0:16:23.81,Super Lovers_Main,NATSUO,0000,0000,0000,,She suddenly called me the other day.
+Dialogue: 0,0:16:24.65,0:16:26.82,Super Lovers_Main,NATSUO,0000,0000,0000,,She'd looked up my workplace, \Nmy current address,
+Dialogue: 0,0:16:26.82,0:16:30.52,Super Lovers_Main,NATSUO,0000,0000,0000,,and even my phone number. It was scary.
+Dialogue: 0,0:16:30.52,0:16:33.32,Super Lovers_Main,NATSUO,0000,0000,0000,,I thought she was trying \Nto collect on my dad's debt.
+Dialogue: 0,0:16:33.62,0:16:36.29,Super Lovers_Main,SHIMA,0000,0000,0000,,It wouldn't surprise me if she was.
+Dialogue: 0,0:16:37.74,0:16:42.13,Super Lovers_Main,NATSUO,0000,0000,0000,,That wasn't it, though. \NWe talked about your brother.
+Dialogue: 0,0:16:44.25,0:16:49.34,Super Lovers_Main,NATSUO,0000,0000,0000,,Apparently, Haru hasn't visited his \Nparents' graves once in seven years.
+Dialogue: 0,0:16:49.58,0:16:52.56,Super Lovers_Main,NATSUO,0000,0000,0000,,Not that I can criticize anyone.
+Dialogue: 0,0:16:52.56,0:16:54.94,Super Lovers_Main,SHIMA,0000,0000,0000,,His not going isn't a problem.
+Dialogue: 0,0:16:54.94,0:16:57.19,Super Lovers_Main,SHIMA,0000,0000,0000,,Aki and I can go.
+Dialogue: 0,0:16:58.29,0:17:00.34,Super Lovers_Main,NATSUO,0000,0000,0000,,Why don't you take him with you once?
+Dialogue: 0,0:17:00.34,0:17:02.01,Super Lovers_Main,NATSUO,0000,0000,0000,,Isn't Ren worried about it, too?
+Dialogue: 0,0:17:03.26,0:17:05.35,Super Lovers_Main,SHIMA,0000,0000,0000,,We don't talk about that.
+Dialogue: 0,0:17:06.38,0:17:08.79,Super Lovers_Main,SHIMA,0000,0000,0000,,It'd be a different story if Ren \Nsaid he wanted to go, though.
+Dialogue: 0,0:17:08.79,0:17:10.48,Super Lovers_Main,NATSUO,0000,0000,0000,,Don't you think it's strange?
+Dialogue: 0,0:17:10.48,0:17:11.86,Super Lovers_Main,SHIMA,0000,0000,0000,,There's nothing strange about it.
+Dialogue: 0,0:17:12.47,0:17:16.36,Super Lovers_Main,SHIMA,0000,0000,0000,,He thinks it's his fault our parents died.
+Dialogue: 0,0:17:17.01,0:17:19.74,Super Lovers_Main,SHIMA,0000,0000,0000,,Our grandparents said the same thing.
+Dialogue: 0,0:17:19.74,0:17:20.66,Super Lovers_Main,NATSUO,0000,0000,0000,,Yikes.
+Dialogue: 0,0:17:21.76,0:17:24.12,Super Lovers_Main,SHIMA,0000,0000,0000,,Ren feels responsible, too.
+Dialogue: 0,0:17:24.86,0:17:29.01,Super Lovers_Main,SHIMA,0000,0000,0000,,Our brother wouldn't have gone \Nto Canada if not for him,
+Dialogue: 0,0:17:29.01,0:17:32.04,Super Lovers_Main,SHIMA,0000,0000,0000,,so the accident wouldn't have happened.
+Dialogue: 0,0:17:32.04,0:17:33.99,Super Lovers_Main,NATSUO,0000,0000,0000,,What a pain in the ass.
+Dialogue: 0,0:17:33.99,0:17:35.63,Super Lovers_Main,NATSUO,0000,0000,0000,,It's not like it's their fault.
+Dialogue: 0,0:17:36.25,0:17:38.03,Super Lovers_Main,NATSUO,0000,0000,0000,,You should tell them that.
+Dialogue: 0,0:17:38.03,0:17:43.19,Super Lovers_Main,SHIMA,0000,0000,0000,,I can't. When he woke up \Nafter a month, Aki blamed him.
+Dialogue: 0,0:17:43.19,0:17:44.89,Super Lovers_Main,SHIMA,0000,0000,0000,,And I didn't stop him.
+Dialogue: 0,0:17:45.79,0:17:50.40,Super Lovers_Main,SHIMA,0000,0000,0000,,He disappeared for a while after that.
+Dialogue: 0,0:17:51.47,0:17:55.40,Super Lovers_Main,SHIMA,0000,0000,0000,,Neither Aki nor I want \Nto go through that again.
+Dialogue: 0,0:17:58.20,0:17:59.41,Super Lovers_Main,REN,0000,0000,0000,,Aki, what are you doing?
+Dialogue: 0,0:17:59.41,0:18:01.41,Super Lovers_Main,AKI,0000,0000,0000,,I'm getting you used to the water.
+Dialogue: 0,0:18:01.76,0:18:02.76,Super Lovers_Main,REN,0000,0000,0000,,Stop that!
+Dialogue: 0,0:18:02.76,0:18:06.41,Super Lovers_Main,AKI,0000,0000,0000,,You don't want to put your face in \Nthe water? What are you, a dog?
+Dialogue: 0,0:18:06.76,0:18:10.87,Super Lovers_Main,REN,0000,0000,0000,,There's no telling who's been in there! \NI don't want to put my face in it!
+Dialogue: 0,0:18:10.87,0:18:13.11,Super Lovers_Main,AKI,0000,0000,0000,,What do you think the ocean is?!
+Dialogue: 0,0:18:13.68,0:18:15.42,Super Lovers_Main,HARU,0000,0000,0000,,Okay, okay. That's enough.
+Dialogue: 0,0:18:15.82,0:18:18.21,Super Lovers_Main,HARU,0000,0000,0000,,Ren, you must be tired. Let's take a break.
+Dialogue: 0,0:18:18.21,0:18:19.93,Super Lovers_Main,IKU,0000,0000,0000,,There, there.
+Dialogue: 0,0:18:20.20,0:18:23.31,Super Lovers_Main,HARU,0000,0000,0000,,Shima's probably tired of waiting for...
+Dialogue: 0,0:18:29.82,0:18:30.57,Super Lovers_Main,REN,0000,0000,0000,,Haru?
+Dialogue: 0,0:18:31.08,0:18:32.87,Super Lovers_Main,REN,0000,0000,0000,,Haru? Haru!
+Dialogue: 0,0:18:41.27,0:18:42.07,Super Lovers_Main,AKI,0000,0000,0000,,Bro?
+Dialogue: 0,0:18:42.07,0:18:44.04,Super Lovers_Main,IKU,0000,0000,0000,,Ren Ren, are you okay?
+Dialogue: 0,0:18:44.33,0:18:47.45,Super Lovers_Main,HARU,0000,0000,0000,,You idiot, Aki! Did you see that?
+Dialogue: 0,0:18:48.52,0:18:51.17,Super Lovers_Main,HARU,0000,0000,0000,,Ren can do anything if he tries!
+Dialogue: 0,0:18:51.17,0:18:52.17,Super Lovers_Main,HARU,0000,0000,0000,,Right, Ren?
+Dialogue: 0,0:18:53.78,0:18:55.17,Super Lovers_Main,HARU,0000,0000,0000,,Ren, what's wrong?
+Dialogue: 0,0:18:55.69,0:18:57.48,Super Lovers_Main,HARU,0000,0000,0000,,Did you swallow sea water?
+Dialogue: 0,0:18:57.48,0:18:58.92,Super Lovers_Main,REN,0000,0000,0000,,You're unbelievable.
+Dialogue: 0,0:18:59.17,0:19:00.93,Headbutt_18:59(Ep 16),TEXT,0000,0000,0000,,Headbutt.
+Dialogue: 0,0:19:01.23,0:19:02.78,Super Lovers_Main,REN,0000,0000,0000,,And stay down there!
+Dialogue: 0,0:19:02.78,0:19:04.59,Super Lovers_Main,AKI,0000,0000,0000,,What an idiot.
+Dialogue: 0,0:19:06.68,0:19:07.27,Super Lovers_Main,KIYOKA,0000,0000,0000,,What?
+Dialogue: 0,0:19:07.61,0:19:12.02,Super Lovers_Main,KIYOKA,0000,0000,0000,,Are you stupid? There are some \Njokes you should never make.
+Dialogue: 0,0:19:12.36,0:19:14.67,Super Lovers_Main,KIYOKA,0000,0000,0000,,I can't believe you can't tell \Nwhich is which at your age.
+Dialogue: 0,0:19:14.67,0:19:18.92,Super Lovers_Main,HARU,0000,0000,0000,,I said I was sorry!
+Dialogue: 0,0:19:18.92,0:19:20.03,Super Lovers_Main,HARU,0000,0000,0000,,Where did he go?
+Dialogue: 0,0:19:20.03,0:19:24.53,Super Lovers_Main,SHIMA,0000,0000,0000,,I don't know. Ren's not a little kid.
+Dialogue: 0,0:19:24.53,0:19:26.54,Super Lovers_Main,HARU,0000,0000,0000,,Aw, jeez!
+Dialogue: 0,0:19:27.85,0:19:31.04,Super Lovers_Main,TAMAKI,0000,0000,0000,,Aren't there any better guys around?
+Dialogue: 0,0:19:31.04,0:19:34.68,Super Lovers_Main,TAMAKI,0000,0000,0000,,{\a6}What's wrong with all of them? \NThey're so frail.
+Dialogue: 0,0:19:31.04,0:19:39.05,Left_19:31(Ep 16),TEXT,0000,0000,0000,,Katrina
+Dialogue: 0,0:19:31.04,0:19:39.05,Center_19:31(Ep 16),TEXT,0000,0000,0000,,Koko
+Dialogue: 0,0:19:31.04,0:19:39.05,Right_19:31(Ep 16),TEXT,0000,0000,0000,,Tamaki
+Dialogue: 0,0:19:34.68,0:19:36.16,Super Lovers_Main,KATARINA,0000,0000,0000,,{\a6}Oh, stop.
+Dialogue: 0,0:19:36.16,0:19:39.05,Super Lovers_Main,KOKO,0000,0000,0000,,{\a6}I don't like musclebound idiots like you.
+Dialogue: 0,0:19:39.05,0:19:42.45,Super Lovers_Main,TAMAKI,0000,0000,0000,,I don't want someone who \Nlooks just like me, either!
+Dialogue: 0,0:19:42.45,0:19:47.81,Super Lovers_Main,TAMAKI,0000,0000,0000,,I want a slightly wizened man \Nwho doesn't fit in with society.
+Dialogue: 0,0:19:44.93,0:19:47.23,Super Lovers_Main,KATARINA,0000,0000,0000,,{\a6}Ren-kun, how's this? Is it good?
+Dialogue: 0,0:19:47.23,0:19:47.81,Super Lovers_Main,REN,0000,0000,0000,,{\a6}Yeah.
+Dialogue: 0,0:19:48.30,0:19:50.65,Super Lovers_Main,TAMAKI,0000,0000,0000,,But young boys are nice once in a while.
+Dialogue: 0,0:19:50.65,0:19:52.21,Super Lovers_Main,TAMAKI,0000,0000,0000,,He's so cute!
+Dialogue: 0,0:19:52.21,0:19:54.61,Super Lovers_Main,KATARINA,0000,0000,0000,,All your brothers are so handsome, too.
+Dialogue: 0,0:19:54.61,0:19:58.07,Super Lovers_Main,KOKO,0000,0000,0000,,You get to look at those faces \Nall the time. I'm so jealous.
+Dialogue: 0,0:19:58.51,0:20:00.81,Super Lovers_Main,REN,0000,0000,0000,,Haru spends most of his time in the café.
+Dialogue: 0,0:20:00.81,0:20:02.57,Super Lovers_Main,REN,0000,0000,0000,,You can come anytime.
+Dialogue: 0,0:20:02.82,0:20:05.32,Super Lovers_Main,ALL,0000,0000,0000,,Oh, my! You mean we can go?!
+Dialogue: 0,0:20:06.33,0:20:08.58,Super Lovers_Main,ALL,0000,0000,0000,,Ren-kun, you're such a good boy!
+Dialogue: 0,0:20:09.35,0:20:11.30,Super Lovers_Main,HARU,0000,0000,0000,,Ren, what are you doing?
+Dialogue: 0,0:20:09.70,0:20:13.58,Top_right_20:09(Ep 16),TEXT,0000,0000,0000,,{\fad(1,2335)}What is this?
+Dialogue: 0,0:20:09.70,0:20:13.58,Top_left_20:09(Ep 16),TEXT,0000,0000,0000,,{\fad(1,2335)}A brothel?!
+Dialogue: 0,0:20:15.50,0:20:16.59,Super Lovers_Main,HARU,0000,0000,0000,,Um...
+Dialogue: 0,0:20:16.95,0:20:20.10,Super Lovers_Main,HARU,0000,0000,0000,,I'm sorry, okay? \NWill you come back with me?
+Dialogue: 0,0:20:20.10,0:20:22.32,Super Lovers_Main,HARU,0000,0000,0000,,Everyone else is worried, too.
+Dialogue: 0,0:20:22.32,0:20:24.59,Super Lovers_Main,HARU,0000,0000,0000,,I'm really sorry!
+Dialogue: 0,0:20:24.87,0:20:29.20,Super Lovers_Main,TAMAKI,0000,0000,0000,,Men only apologize like that \Nwhen they're desperate.
+Dialogue: 0,0:20:29.20,0:20:32.05,Super Lovers_Main,KOKO,0000,0000,0000,,They only do it because \Nthey have no pride.
+Dialogue: 0,0:20:32.05,0:20:33.81,Super Lovers_Main,KATARINA,0000,0000,0000,,You should punish him.
+Dialogue: 0,0:20:33.81,0:20:35.85,Super Lovers_Main,HARU,0000,0000,0000,,Shut up, all of you!
+Dialogue: 0,0:20:35.90,0:20:37.36,Clench_20:35(Ep 16),TEXT,0000,0000,0000,,{\fad(1000,1)}Clench.
+Dialogue: 0,0:20:36.56,0:20:37.36,Super Lovers_Main,REN,0000,0000,0000,,That's right...
+Dialogue: 0,0:20:37.96,0:20:40.04,Super Lovers_Main,REN,0000,0000,0000,,I guess I could punish him.
+Dialogue: 0,0:20:40.04,0:20:42.43,Super Lovers_Main,REN,0000,0000,0000,,At this rate, you'll never \Nbe more than a mongrel.
+Dialogue: 0,0:20:42.43,0:20:45.86,Super Lovers_Main,HARU,0000,0000,0000,,Ren? Why are you raising your fist?
+Dialogue: 0,0:20:45.86,0:20:47.56,Super Lovers_Main,REN,0000,0000,0000,,Close your eyes.
+Dialogue: 0,0:20:45.86,0:20:51.37,Rumble_20:45(Ep 16),TEXT,0000,0000,0000,,Rumble
+Dialogue: 0,0:20:47.56,0:20:51.37,Super Lovers_Main,HARU,0000,0000,0000,,Okay, fine! But make it just one, okay?
+Dialogue: 0,0:21:00.72,0:21:03.01,Super Lovers_Italics,HARU,0000,0000,0000,,Uh... What?
+Dialogue: 0,0:21:03.01,0:21:07.15,Super Lovers_Italics,HARU,0000,0000,0000,,This is a rather delightful punishment...
+Dialogue: 0,0:21:08.28,0:21:08.89,Super Lovers_Main,HARU,0000,0000,0000,,Re—
+Dialogue: 0,0:21:08.89,0:21:10.14,Chomp_21:08(Ep 16),TEXT,0000,0000,0000,,Chomp
+Dialogue: 0,0:21:10.34,0:21:11.39,Super Lovers_Main,ALL,0000,0000,0000,,"Chomp"?
+Dialogue: 0,0:21:12.39,0:21:15.89,Blood_21:12(Ep 16),TEXT,0000,0000,0000,,Blood.
+Dialogue: 0,0:21:13.48,0:21:15.12,Super Lovers_Main,HARU,0000,0000,0000,,You bit my tongue!
+Dialogue: 0,0:21:15.89,0:21:17.77,Why_21:15(Ep 16),TEXT,0000,0000,0000,,Why did he kiss him?!
+Dialogue: 0,0:21:16.13,0:21:17.77,Super Lovers_Main,ALL,0000,0000,0000,,What a terrifying child!
+Dialogue: 0,0:21:19.58,0:21:23.24,Super Lovers_Main,AKI,0000,0000,0000,,Shima, Ren, we're going home.
+Dialogue: 0,0:21:24.98,0:21:27.48,Super Lovers_Main,SHIMA,0000,0000,0000,,Did something happen to his tongue?
+Dialogue: 0,0:21:27.48,0:21:29.13,Super Lovers_Main,REN,0000,0000,0000,,It's no big deal.
+Dialogue: 0,0:21:29.13,0:21:34.29,Super Lovers_Main,REN,0000,0000,0000,,Haruko told me before to use the \Ncarrot-and-stick method with Haru.
+Dialogue: 0,0:21:34.55,0:21:37.93,Super Lovers_Main,SHIMA,0000,0000,0000,,Oh, right. I think I know what you did.
+Dialogue: 0,0:21:38.34,0:21:39.79,Super Lovers_Main,TAMAKI,0000,0000,0000,,Ren-kun!
+Dialogue: 0,0:21:40.22,0:21:42.80,Super Lovers_Main,ALL,0000,0000,0000,,Ren-kun, see you next time!
+Dialogue: 0,0:21:43.13,0:21:44.76,Super Lovers_Main,ALL,0000,0000,0000,,Bye!
+Dialogue: 0,0:21:45.28,0:21:49.55,Super Lovers_Main,SHIMA,0000,0000,0000,,So, how was your first time at the beach?
+Dialogue: 0,0:21:51.93,0:21:56.28,Super Lovers_Main,REN,0000,0000,0000,,Next year, I'll learn to swim \Nso I can beat Haru.
+Dialogue: 0,0:21:56.28,0:21:58.95,Super Lovers_Main,SHIMA,0000,0000,0000,,Don't you think you're \Nsetting the bar too low?
+Dialogue: 0,0:23:30.11,0:23:40.36,Next_Time,TEXT,0000,0000,0000,,Next Time
+

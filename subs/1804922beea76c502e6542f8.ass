@@ -1,0 +1,525 @@
+[Script Info]
+Title: Big Order
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: BO,Caxton Bk BT,75,&H00FFFFFF,&H000019FF,&H00000000,&HBE000000,-1,0,0,0,100,100,0,0,1,3.6,0,2,120,120,60,0
+Style: BO_IT,Caxton Bk BT,75,&H00FFFFFF,&H000019FF,&H00000000,&HBE000000,-1,-1,0,0,100,100,0,0,1,3.6,0,2,120,120,60,0
+Style: BO_FB,Caxton Bk BT,75,&H00FFFFFF,&H000019FF,&H00230F00,&HBE000000,-1,0,0,0,100,100,0,0,1,3.6,0,2,120,120,60,0
+Style: BO_TOP,Caxton Bk BT,75,&H00FFFFFF,&H000019FF,&H00000000,&HBE000000,-1,0,0,0,100,100,0,0,1,3.6,0,8,120,120,60,0
+Style: Title_EP01,Tamayura-PseudoHandwriting,105,&H00FCFDFE,&H000019FF,&H00434241,&HBE000000,-1,0,0,0,100,200,0,0,1,3.6,0,5,0,0,0,0
+Style: Place_EP02,URLCANTMUXANDSINDALFCANTENCODE,78,&H00E7E4E3,&H000019FF,&H00000101,&H00000000,0,0,0,0,100,100,4.5,0,1,6,0,5,0,0,0,0
+Style: EN_ED_EP10,Painfresco,60,&H00312420,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,0,0,8,30,30,105,0
+Style: ROM_ED_EP10,Painfresco,60,&H00312420,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,0,0,8,30,30,24,0
+Style: DR_EP10,HelveticaNeueLT Std Extended,75,&H00101D06,&H000000FF,&H0040422E,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 9,0:00:01.70,0:00:02.58,BO_IT,Sena,0,0,0,,What if...
+Dialogue: 9,0:00:02.96,0:00:03.96,BO_IT,Sena,0,0,0,,What if...
+Dialogue: 9,0:00:09.96,0:00:12.63,BO_IT,Sena,0,0,0,,you could have \Nany wish granted?
+Dialogue: 9,0:00:21.10,0:00:23.64,BO_IT,Sena,0,0,0,,What would \Nyou wish for?
+Dialogue: 9,0:00:24.85,0:00:26.85,BO_IT,Hiiragi,0,0,0,,I deny this world!
+Dialogue: 9,0:00:27.36,0:00:29.77,BO,Nehara,0,0,0,,I'll stop him, even at the cost of my life.
+Dialogue: 9,0:00:30.07,0:00:32.28,BO,Ayahito,0,0,0,,I'll murder that damn Gennai!
+Dialogue: 9,0:00:32.82,0:00:35.32,BO_IT,Sena,0,0,0,,I bet everyone out there\N has their own, unique wishes.
+Dialogue: 9,0:00:35.95,0:00:41.45,BO_IT,Sena,0,0,0,,And I'm sure they're all wishes that\Neach of them considers irreplaceable.
+Dialogue: 9,0:00:45.92,0:00:49.34,BO_FB,Daisy,0,0,0,,Now, you are the first one, Sena.
+Dialogue: 9,0:00:49.96,0:00:52.17,BO_FB,Daisy,0,0,0,,What do you wish for?
+Dialogue: 9,0:00:53.92,0:00:55.13,BO_IT,Sena,0,0,0,,{\fad(0,764)}I...
+Dialogue: 9,0:00:57.26,0:00:58.89,BO_FB,Daisy,0,0,0,,What is your wish?
+Dialogue: 9,0:01:01.76,0:01:05.27,BO_IT,Sena,0,0,0,,My wish...
+Dialogue: 9,0:01:20.45,0:01:23.08,BO_FB,Daisy,0,0,0,,Now, Sena, state your wish.
+Dialogue: 9,0:01:23.70,0:01:25.91,BO_IT,Sena,0,0,0,,My wish!
+Dialogue: 9,0:01:29.25,0:01:29.92,BO_FB,Eiji,0,0,0,,Sena.
+Dialogue: 9,0:01:32.55,0:01:33.30,BO_FB,Eiji,0,0,45,,Here.
+Dialogue: 9,0:01:34.09,0:01:35.84,BO_FB,Eiji,0,0,45,,Today's your birthday, right?
+Dialogue: 9,0:01:36.47,0:01:37.76,BO,Sena,0,0,15,,Onii-chan...
+Dialogue: 9,0:01:38.59,0:01:39.59,BO_FB,Sena,0,0,15,,Onii-chan.
+Dialogue: 9,0:01:44.31,0:01:45.77,BO_FB,Sena,0,0,45,,Onii-chan...
+Dialogue: 9,0:01:51.36,0:01:52.57,BO,Sena,0,0,45,,Onii-chan...
+Dialogue: 0,0:01:53.07,0:01:53.65,DR_EP10,,0,0,0,,{\frz24.72\blur12\pos(1338,600)\c&H4F4D38&}Divorce registration{離婚届}
+Dialogue: 1,0:01:53.07,0:01:53.65,DR_EP10,,0,0,0,,{\frz24.72\blur7.5\pos(1338,600)\c&H3F422B&}Divorce registration{離婚届}
+Dialogue: 2,0:01:53.07,0:01:53.65,DR_EP10,,0,0,0,,{\frz24.72\blur3\pos(1338,600)\c&H262E16&}Divorce registration{離婚届}
+Dialogue: 3,0:01:53.07,0:01:53.65,DR_EP10,,0,0,0,,{\frz24.72\blur0.9\pos(1338,600)\c&H0D1C09&\1a&H2C&}Divorce registration{離婚届}
+Dialogue: 0,0:01:55.03,0:01:55.94,BO_FB,Sena,0,0,0,,{\i1}Onii-chan...
+Dialogue: 0,0:01:58.49,0:01:59.53,BO,Sena,0,0,0,,Onii-chan...
+Dialogue: 0,0:02:01.70,0:02:02.33,BO,Eiji,0,0,0,,Sena...
+Dialogue: 0,0:02:05.75,0:02:07.79,BO,Eiji,0,0,0,,Sena, why?
+Dialogue: 0,0:02:08.71,0:02:11.50,BO_TOP,Sena,0,0,0,,Onii-chan, I love you.
+Dialogue: 0,0:02:13.00,0:02:18.01,Title_EP01,,0,0,0,,{\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&}Order! Fight and Believe in Yourself!
+Dialogue: 1,0:02:13.00,0:02:18.01,Title_EP01,,0,0,0,,{\fax-0.16\pos(960,133.5)\blur0.9\bord0}Order! Fight and Believe in Yourself!
+Dialogue: 9,0:02:19.01,0:02:19.84,BO,Eiji,0,0,0,,No way...
+Dialogue: 9,0:02:20.55,0:02:21.64,BO,Eiji,0,0,0,,Why are you doing this?
+Dialogue: 9,0:02:23.85,0:02:24.93,BO,Sena,0,0,0,,Ten years ago,
+Dialogue: 9,0:02:24.93,0:02:27.68,BO,,0,0,0,,you didn't cause \N the Great Destruction, Onii-chan.
+Dialogue: 9,0:02:27.68,0:02:29.02,BO,,0,0,0,,I did.
+Dialogue: 9,0:02:29.02,0:02:30.73,BO,Sena,0,0,0,,We had it all backward.
+Dialogue: 9,0:02:30.73,0:02:32.86,BO,Eiji,0,0,0,,What do you mean by "backward"?
+Dialogue: 9,0:02:33.31,0:02:34.57,BO,Gennai,0,0,0,,There's no other meaning to it.
+Dialogue: 9,0:02:34.57,0:02:36.90,BO,Gennai,0,0,0,,It's exactly as Sena says.
+Dialogue: 9,0:02:37.53,0:02:39.82,BO,Gennai,0,0,0,,You didn't cause the Great Destruction.
+Dialogue: 9,0:02:40.61,0:02:41.57,BO,Gennai,0,0,0,,Sena did.
+Dialogue: 9,0:02:41.78,0:02:43.32,BO,Eiji,0,0,0,,That can't be true!
+Dialogue: 9,0:02:43.32,0:02:45.24,BO,,0,0,0,,If it is, then what about my memories?
+Dialogue: 9,0:02:45.99,0:02:47.91,BO,Daisy,0,0,0,,That's why I told you before.
+Dialogue: 9,0:02:48.58,0:02:51.83,BO_FB,Daisy,0,0,0,,You're still upset over what \Nhappened to your sister?
+Dialogue: 9,0:02:54.21,0:02:55.75,BO_FB,Daisy,0,0,0,,Let me tell you one thing.
+Dialogue: 9,0:02:55.75,0:02:59.30,BO_FB,Daisy,0,0,0,,You misremember what happened ten years ago.
+Dialogue: 9,0:03:01.34,0:03:03.39,BO,ID,0,0,0,,Don't remember!
+Dialogue: 9,0:03:03.80,0:03:04.51,BO,Eiji,0,0,0,,Again?
+Dialogue: 9,0:03:04.80,0:03:07.06,BO,Gennai,0,0,0,,You've shown yourself, Illegal Digger.
+Dialogue: 9,0:03:07.60,0:03:12.06,BO,Gennai,0,0,0,,Your avatar's appearance proves that\Nthe seal on your memories is weakening.
+Dialogue: 9,0:03:12.31,0:03:14.31,BO,Eiji,0,0,0,,What are you two saying?
+Dialogue: 9,0:03:14.31,0:03:17.98,BO,Eiji,0,0,0,,The Great Destruction was caused \Nby my power, Bind Dominator.
+Dialogue: 9,0:03:18.48,0:03:20.07,BO,Daisy,0,0,0,,You're mistaken.
+Dialogue: 9,0:03:20.07,0:03:22.91,BO,Daisy,0,0,0,,You stole Sena's power.
+Dialogue: 9,0:03:23.36,0:03:24.82,BO_IT,Gennai,0,0,0,,Order!
+Dialogue: 9,0:03:25.07,0:03:26.49,BO_IT,Gennai,0,0,0,,Mind Set!
+Dialogue: 9,0:03:29.29,0:03:31.00,BO,Gennai,0,0,0,,Remember, Eiji...
+Dialogue: 9,0:03:31.00,0:03:33.62,BO,Gennai,0,0,0,,Remember what you did ten years ago.
+Dialogue: 9,0:03:33.62,0:03:35.88,BO,Gennai,0,0,0,,Remember what Sena wished for!
+Dialogue: 9,0:03:35.88,0:03:37.46,BO,Eiji,0,0,0,,Sena's wish?
+Dialogue: 9,0:03:38.38,0:03:41.67,BO_FB,Sena,0,0,0,,My wish is to turn this into \N a world where Father, Mother,
+Dialogue: 9,0:03:41.67,0:03:46.43,BO_FB,Sena,0,0,0,,Onii-chan, and I can be together \N forever by dominating it!
+Dialogue: 9,0:03:53.39,0:03:57.90,BO,Daisy,0,0,0,,That wish mirrored Sena—\Npure, innocent, and genuine.
+Dialogue: 9,0:03:58.57,0:04:01.82,BO,Daisy,0,0,0,,But because it did, it birthed great power.
+Dialogue: 9,0:04:02.40,0:04:06.16,BO,Daisy,0,0,0,,The tragedy was that young Sena \Ncouldn't control that power.
+Dialogue: 9,0:04:07.20,0:04:09.33,BO,Daisy,0,0,0,,Thus, the Great Destruction occurred.
+Dialogue: 9,0:04:11.54,0:04:13.25,BO_FB,Sena,0,0,0,,It's my fault!
+Dialogue: 9,0:04:13.25,0:04:15.88,BO_FB,Sena,0,0,0,,This happened because of my wish!
+Dialogue: 9,0:04:16.33,0:04:19.88,BO_FB,Gennai,0,0,0,,I thought you would wish to be cured,
+Dialogue: 9,0:04:19.88,0:04:22.34,BO_FB,Gennai,0,0,0,,not something this audacious...
+Dialogue: 9,0:04:22.88,0:04:24.84,BO_FB,Gennai,0,0,0,,But the gate has opened.
+Dialogue: 9,0:04:25.55,0:04:26.68,BO_FB,Gennai,0,0,0,,You did it, Sena.
+Dialogue: 9,0:04:26.68,0:04:28.39,BO_FB,,0,0,0,,Your wish caused this.
+Dialogue: 9,0:04:28.64,0:04:29.43,BO_FB,Eiji,0,0,0,,Shut up.
+Dialogue: 9,0:04:29.68,0:04:31.43,BO_FB,Sena,0,0,0,,It's my fault!
+Dialogue: 9,0:04:31.43,0:04:32.85,BO_FB,Eiji,0,0,0,,It's not your fault!
+Dialogue: 9,0:04:33.39,0:04:35.69,BO_FB,Gennai,0,0,0,,The gate is closing, Sena!
+Dialogue: 9,0:04:36.06,0:04:36.85,BO_FB,Eiji,0,0,0,,Be quiet!
+Dialogue: 9,0:04:36.85,0:04:38.48,BO_FB,Eiji,0,0,0,,Sena's not to blame!
+Dialogue: 9,0:04:38.48,0:04:41.61,BO_FB,Sena,0,0,0,,If... If I had never existed...
+Dialogue: 9,0:04:41.61,0:04:42.57,BO_FB,Eiji,0,0,0,,No!
+Dialogue: 9,0:04:42.57,0:04:44.82,BO_FB,Daisy,0,0,0,,Next, it's your turn, Eiji.
+Dialogue: 9,0:04:45.78,0:04:47.37,BO_FB,Daisy,0,0,0,,What do you wish for?
+Dialogue: 9,0:04:47.87,0:04:48.91,BO_FB,Eiji,0,0,0,,I...
+Dialogue: 9,0:04:49.74,0:04:52.41,BO_FB,Eiji,0,0,0,,I don't want Sena to be sad, and...
+Dialogue: 9,0:04:53.00,0:04:55.50,BO_FB,Eiji,0,0,0,,I will take on all of Sena's sins!
+Dialogue: 9,0:04:56.54,0:04:58.50,BO_FB,Eiji,0,0,0,,I'll shoulder everything!
+Dialogue: 9,0:04:59.13,0:05:00.42,BO_FB,Eiji,0,0,0,,{\i1}Order!
+Dialogue: 9,0:05:00.75,0:05:03.76,BO_FB,Eiji,0,0,0,,{\i1}Illegal Memory Digger, Illegal Digger!
+Dialogue: 9,0:05:08.39,0:05:14.56,BO,Gennai,0,0,0,,And so, Eiji, you took Sena's memories \N and rewrote them. You stole her power.
+Dialogue: 9,0:05:15.06,0:05:20.15,BO,Gennai,0,0,0,,To distance her from the truth, \N you even made her forget her father's appearance.
+Dialogue: 9,0:05:20.65,0:05:21.98,BO,Eiji,0,0,0,,I-I...
+Dialogue: 9,0:05:22.44,0:05:24.65,BO,ID,0,0,0,,Don't remem—
+Dialogue: 9,0:05:27.74,0:05:28.70,BO,Eiji,0,0,0,,I remember.
+Dialogue: 9,0:05:29.24,0:05:30.24,BO,Eiji,0,0,0,,I...
+Dialogue: 9,0:05:30.70,0:05:33.66,BO,Sena,0,0,0,,Yes, I caused the Great Destruction.
+Dialogue: 0,0:05:36.37,0:05:37.33,DR_EP10,,0,0,0,,{\frz24.72\blur7.5\c&H4F4D38&\fs60\pos(1212,459)}Divorce registration{離婚届}
+Dialogue: 1,0:05:36.37,0:05:37.33,DR_EP10,,0,0,0,,{\frz24.72\blur4.5\c&H3F422B&\fs60\pos(1212,459)}Divorce registration{離婚届}
+Dialogue: 2,0:05:36.37,0:05:37.33,DR_EP10,,0,0,0,,{\frz24.72\blur2.7\c&H262E16&\fs60\pos(1212,459)}Divorce registration{離婚届}
+Dialogue: 3,0:05:36.37,0:05:37.33,DR_EP10,,0,0,0,,{\frz24.72\blur0.9\c&H0D1C09&\fs60\1a&H2C&\pos(1212,459)}Divorce registration{離婚届}
+Dialogue: 9,0:05:34.54,0:05:37.33,BO,Sena,0,0,0,,I didn't want Mother and Father to divorce
+Dialogue: 9,0:05:37.33,0:05:40.88,BO,Sena,0,0,0,,and tear the two of us apart.
+Dialogue: 9,0:05:40.88,0:05:43.84,BO,Sena,0,0,0,,So I tried to mimic our favorite,\NEvil Ranger, and dominate the world.
+Dialogue: 9,0:05:44.55,0:05:46.92,BO,Sena,0,0,0,,But look at what I did to it...
+Dialogue: 9,0:05:48.26,0:05:51.10,BO,Sena,0,0,0,,So I have to take responsibility for this.
+Dialogue: 9,0:05:51.72,0:05:52.81,BO,Eiji,0,0,0,,Sena...
+Dialogue: 9,0:05:53.22,0:05:55.35,BO,Sena,0,0,0,,I'm going to help Father.
+Dialogue: 9,0:05:56.18,0:05:59.69,BO,Sena,0,0,0,,I'll create a world in which \Neveryone's wishes come true.
+Dialogue: 9,0:05:59.69,0:06:02.82,BO,Sena,0,0,0,,If I open the gate,\Ntheir wishes will be granted.
+Dialogue: 9,0:06:03.19,0:06:05.99,BO,Sena,0,0,0,,Don't worry. I won't mess up this time.
+Dialogue: 9,0:06:06.53,0:06:07.74,BO,Eiji,0,0,0,,Don't do it, Sena!
+Dialogue: 9,0:06:07.74,0:06:09.41,BO,,0,0,0,,A world like that would be nothing but a lie!
+Dialogue: 9,0:06:09.86,0:06:12.83,BO,Sena,0,0,0,,You say that like my past \N ten years haven't been a lie.
+Dialogue: 9,0:06:13.70,0:06:17.96,BO,Sena,0,0,0,,You manipulated my memories \Nand made me live a different life.
+Dialogue: 9,0:06:18.41,0:06:21.38,BO,Sena,0,0,0,,If that isn't a lie, then what is it?
+Dialogue: 9,0:06:21.38,0:06:23.88,BO,Eiji,0,0,0,,I just didn't want you to suffer...
+Dialogue: 9,0:06:24.34,0:06:27.51,BO,Sena,0,0,0,,That doesn't change a thing.\N It was all a lie either way.
+Dialogue: 9,0:06:27.51,0:06:30.22,BO,Sena,0,0,0,,But I was on cloud nine...
+Dialogue: 9,0:06:30.93,0:06:36.77,BO,Sena,0,0,0,,I was so happy that you always \N treated me nicely and with so much care.
+Dialogue: 9,0:06:37.02,0:06:41.48,BO,Sena,0,0,0,,And in those ten years that\NI spent living a lie,
+Dialogue: 9,0:06:42.36,0:06:43.90,BO,Sena,0,0,0,,I gained these feelings
+Dialogue: 9,0:06:46.40,0:06:47.74,BO,,0,0,0,,that are unmistakably real.
+Dialogue: 9,0:06:48.19,0:06:49.40,BO,Eiji,0,0,0,,Sena...
+Dialogue: 9,0:06:49.78,0:06:53.74,BO,Sena,0,0,0,,With the Great Destruction, I brought\Nunhappiness to the entire world.
+Dialogue: 9,0:06:53.74,0:06:58.37,BO,Sena,0,0,0,,But once I open the gate, everyone can \Nlive happily in a new universe.
+Dialogue: 9,0:06:58.37,0:07:02.21,BO,Sena,0,0,0,,I'm going to make that world, \Njust like Evil Ranger did.
+Dialogue: 9,0:07:03.71,0:07:06.55,BO,Sena,0,0,0,,That is the only way I can atone.
+Dialogue: 9,0:07:06.92,0:07:09.97,BO,Eiji,0,0,0,,No, that's not atoning!
+Dialogue: 9,0:07:10.55,0:07:12.55,BO,Sena,0,0,0,,If only I hadn't ever realized...
+Dialogue: 9,0:07:15.22,0:07:17.60,BO,Sena,0,0,0,,Lies can also bring true happiness, you know.
+Dialogue: 9,0:07:18.22,0:07:20.77,BO,Sena,0,0,0,,Just like our ten years together...
+Dialogue: 9,0:07:21.94,0:07:22.60,BO,Eiji,0,0,0,,Wait—
+Dialogue: 9,0:07:24.23,0:07:28.36,BO,Sena,0,0,0,,Onii-chan, I will make you happy \Nin the new world, too.
+Dialogue: 9,0:07:29.24,0:07:29.74,BO,Eiji,0,0,0,,No!
+Dialogue: 9,0:07:29.99,0:07:33.20,BO,Sena,0,0,0,,Are you trying to distort my mind again?
+Dialogue: 9,0:07:37.99,0:07:38.91,BO_IT,Gennai,0,0,0,,Order!
+Dialogue: 9,0:07:38.91,0:07:41.79,BO_IT,Gennai,0,0,0,,Mind Set, Bind Dominator!
+Dialogue: 9,0:07:43.50,0:07:46.34,BO,Gennai,0,0,0,,Hatori, all goes as planned. Start it.
+Dialogue: 9,0:07:46.34,0:07:47.80,BO_IT,Hatori,0,0,0,,Roger that.
+Dialogue: 9,0:07:47.80,0:07:49.92,BO_IT,Hatori,0,0,0,,Starting sequence to open the gate.
+Dialogue: 9,0:07:52.17,0:07:53.84,BO,Eiji,0,0,0,,Damn it!
+Dialogue: 9,0:07:54.18,0:07:55.01,BO_IT,Gennai,0,0,0,,Order!
+Dialogue: 9,0:07:55.01,0:07:56.18,BO,Gennai,0,0,0,,Open the gate!
+Dialogue: 9,0:08:00.10,0:08:02.69,BO_IT,Eiji,0,0,0,,I couldn't save Sena...
+Dialogue: 9,0:08:02.69,0:08:05.56,BO,Gennai,0,0,0,,With Sena, who is recognized by\N the girl in the mental world,
+Dialogue: 9,0:08:05.56,0:08:09.28,BO,Gennai,0,0,0,,and Bind Dominator,\Nwhich originally belonged to Sena,
+Dialogue: 9,0:08:09.28,0:08:12.90,BO,Gennai,0,0,0,,the gate can be opened once more.
+Dialogue: 9,0:08:16.16,0:08:17.49,BO_IT,Eiji,0,0,0,,It's over.
+Dialogue: 9,0:08:20.08,0:08:22.54,BO,Daisy,0,0,0,,Are you giving up here, Eiji?
+Dialogue: 9,0:08:23.71,0:08:24.54,BO_IT,Eiji,0,0,0,,Daisy...
+Dialogue: 9,0:08:24.92,0:08:27.04,BO,Daisy,0,0,0,,This is no time for spacing out.
+Dialogue: 9,0:08:27.50,0:08:31.01,BO,Daisy,0,0,0,,You'll miss your final chance\N to turn things around.
+Dialogue: 9,0:08:40.77,0:08:43.18,BO,Rin,0,0,0,,Who said you could go and\Nnearly get yourself killed again?
+Dialogue: 9,0:08:45.60,0:08:47.27,BO,Rin,0,0,0,,I heard everything.
+Dialogue: 9,0:08:47.27,0:08:49.11,BO,Rin,0,0,0,,About the Great Destruction...
+Dialogue: 9,0:08:49.11,0:08:53.28,BO,Rin,0,0,0,,About how you stole Sena-chan's \Nmemories to bear her sins...
+Dialogue: 9,0:08:56.24,0:08:58.82,BO,Rin,0,0,0,,Now, let's go rescue Sena-chan.
+Dialogue: 9,0:08:59.87,0:09:01.95,BO,Rin,0,0,0,,What's wrong? \N Hurry up and stand.
+Dialogue: 9,0:09:02.45,0:09:03.58,BO,Rin,0,0,0,,Come on!
+Dialogue: 9,0:09:14.38,0:09:17.64,BO,Rin,0,0,0,,I did terrible things to you...
+Dialogue: 9,0:09:17.64,0:09:20.81,BO,Rin,0,0,0,,I hurt Sena-chan by trying to kill you.
+Dialogue: 9,0:09:20.81,0:09:25.94,BO,Rin,0,0,0,,Because I thought you were the one\Nwho killed my dear mother and father!
+Dialogue: 9,0:09:26.44,0:09:29.69,BO,Rin,0,0,0,,But that's no justification, is it?
+Dialogue: 9,0:09:29.69,0:09:31.98,BO,Rin,0,0,0,,I did something wrong...
+Dialogue: 9,0:09:34.86,0:09:38.11,BO,Rin,0,0,0,,I know this might not make up for it,
+Dialogue: 9,0:09:38.11,0:09:39.57,BO,Rin,0,0,0,,but please forgive me now.
+Dialogue: 9,0:09:40.32,0:09:43.24,BO,Rin,0,0,0,,I won't desire revenge anymore...
+Dialogue: 9,0:09:43.45,0:09:44.70,BO,Rin,0,0,0,,I'm sorry!
+Dialogue: 9,0:09:50.25,0:09:51.34,BO,Rin,0,0,0,,I'm sorry.
+Dialogue: 9,0:09:51.75,0:09:53.75,BO,Rin,0,0,0,,Eiji, I'm sorry...
+Dialogue: 9,0:09:54.55,0:09:57.63,BO,Rin,0,0,0,,I'll do anything I can for you...
+Dialogue: 9,0:09:57.63,0:09:58.93,BO,Rin,0,0,0,,I'll do anything!
+Dialogue: 9,0:09:59.26,0:10:00.34,BO,Rin,0,0,0,,So...
+Dialogue: 9,0:10:00.93,0:10:01.76,BO,Rin,0,0,0,,Come back to me!
+Dialogue: 9,0:10:03.06,0:10:04.22,BO,Rin,0,0,0,,Come back to me!
+Dialogue: 9,0:10:06.27,0:10:07.73,BO,Rin,0,0,0,,Come back to me.
+Dialogue: 9,0:10:12.44,0:10:13.36,BO,Eiji,0,0,0,,Rin...
+Dialogue: 9,0:10:13.36,0:10:16.53,BO,Eiji,0,0,0,,I'm sorry... I'm done for.
+Dialogue: 9,0:10:17.70,0:10:19.74,BO,Eiji,0,0,0,,Sena rejected me.
+Dialogue: 9,0:10:20.28,0:10:23.37,BO,Rin,0,0,0,,At this rate, Sena-chan will die.
+Dialogue: 9,0:10:23.99,0:10:25.04,BO,Eiji,0,0,0,,I know...
+Dialogue: 9,0:10:25.79,0:10:28.21,BO,Rin,0,0,0,,Are you just going to let her?
+Dialogue: 9,0:10:28.66,0:10:29.46,BO,Eiji,0,0,0,,I don't know.
+Dialogue: 9,0:10:30.00,0:10:35.09,BO,Rin,0,0,0,,You tricked Sena-chan and me,\Nand lived your life bearing her sins.
+Dialogue: 9,0:10:35.09,0:10:37.21,BO,Rin,0,0,0,,And now you're going to die just like that?
+Dialogue: 9,0:10:38.30,0:10:40.09,BO,Eiji,0,0,0,,Sena pushed me away.
+Dialogue: 9,0:10:40.43,0:10:41.47,BO,Eiji,0,0,0,,I can't...
+Dialogue: 9,0:10:42.14,0:10:43.60,BO,Rin,0,0,0,,I won't stand for that.
+Dialogue: 9,0:10:44.35,0:10:49.64,BO,Rin,0,0,0,,I'll make sure you take responsibility\Nfor lying if it's the last thing I do!
+Dialogue: 9,0:10:49.98,0:10:53.31,BO,Rin,0,0,0,,Right now, Sena-chan is just \Nlike you were ten years ago.
+Dialogue: 9,0:10:53.65,0:10:56.44,BO,Rin,0,0,0,,She's trying to bear the sin alone.\NShe's trying to die.
+Dialogue: 9,0:10:56.82,0:10:59.86,BO,Rin,0,0,0,,And you want to sit around\Nand do nothing?!
+Dialogue: 9,0:10:59.86,0:11:02.99,BO,Rin,0,0,0,,And you have the gall to say you love her?!
+Dialogue: 9,0:11:03.49,0:11:08.58,BO,Rin,0,0,0,,If you do love her, then fight for her,\Neven if she rejects you or pushes you away!
+Dialogue: 9,0:11:10.71,0:11:13.92,BO,Eiji,0,0,0,,I'm sorry for making you do this.
+Dialogue: 9,0:11:14.42,0:11:18.17,BO,Eiji,0,0,0,,Rin, let me dominate you once more.
+Dialogue: 9,0:11:22.43,0:11:27.22,BO,Rin,0,0,0,,My, don't you realize that \NI have you under my thumb?
+Dialogue: 9,0:11:27.81,0:11:30.02,BO,Rin,0,0,0,,I'll be the one dominating you.
+Dialogue: 9,0:11:32.48,0:11:33.90,BO,Eiji,0,0,0,,My wish is...
+Dialogue: 9,0:11:34.27,0:11:35.61,BO,Rin,0,0,0,,My wish is...
+Dialogue: 9,0:11:36.36,0:11:38.48,BO,Both,0,0,0,,To make Sena-chan happy!
+Dialogue: 9,0:11:52.96,0:11:56.71,BO,Komatsu,0,0,0,,A giant pillar of light has appeared \Nin Energy-Research City 2!
+Dialogue: 9,0:11:57.21,0:11:58.59,BO,Nene,0,0,0,,That is the gate.
+Dialogue: 9,0:11:59.09,0:12:01.84,BO,,0,0,0,,The door that grants people's wishes,
+Dialogue: 9,0:12:01.84,0:12:05.05,BO,Nene,0,0,0,,and the source of our power as Orders.
+Dialogue: 9,0:12:05.68,0:12:07.05,BO,Chiba,0,0,0,,That's the gate?
+Dialogue: 9,0:12:07.05,0:12:09.47,BO,Yamazaki,0,0,0,,The same one appeared ten years ago.
+Dialogue: 9,0:12:09.47,0:12:12.27,BO,Komatsu,0,0,0,,Then we're about to see another \NGreat Destruction?
+Dialogue: 9,0:12:12.81,0:12:15.40,BO_IT,Hatori,0,0,0,,Gate formation sequence complete.
+Dialogue: 9,0:12:15.40,0:12:17.90,BO_IT,Hatori,0,0,0,,The mental world and ours are connected.
+Dialogue: 9,0:12:17.90,0:12:18.90,BO,Gennai,0,0,0,,Good.
+Dialogue: 9,0:12:18.90,0:12:22.74,BO,Gennai,0,0,0,,Now we need only wait for her to appear.
+Dialogue: 9,0:12:22.74,0:12:23.70,BO,Gennai,0,0,0,,Isn't that right,
+Dialogue: 9,0:12:24.03,0:12:25.32,BO,Gennai,0,0,0,,Hiiragi-kun?
+Dialogue: 9,0:12:25.32,0:12:29.08,BO,Hiiragi,0,0,0,,We finally meet again, Gennai... \NNo, Director Hoshimiya.
+Dialogue: 9,0:12:29.70,0:12:31.50,BO,Hiiragi,0,0,0,,I'm disappointed in you.
+Dialogue: 9,0:12:32.08,0:12:34.67,BO,Hiiragi,0,0,0,,I can't believe I used \N to love and respect you.
+Dialogue: 9,0:12:35.42,0:12:37.79,BO,Gennai,0,0,0,,I'm the one who's disappointed.
+Dialogue: 9,0:12:38.17,0:12:40.88,BO,Gennai,0,0,0,,You're even more naïve than Eiji.
+Dialogue: 9,0:12:41.34,0:12:43.76,BO,Hiiragi,0,0,0,,I respected you...
+Dialogue: 9,0:12:43.76,0:12:46.30,BO,Hiiragi,0,0,0,,And I did everything \N I could for your research,
+Dialogue: 9,0:12:46.30,0:12:49.22,BO,Hiiragi,0,0,0,,to help realize your dream.
+Dialogue: 9,0:12:49.76,0:12:51.39,BO,Hiiragi,0,0,0,,Yet you betrayed me!
+Dialogue: 9,0:12:52.18,0:12:55.94,BO,Hiiragi,0,0,0,,Why didn't you use me\N in your first experiment?
+Dialogue: 9,0:12:55.94,0:12:58.73,BO,Hiiragi,0,0,0,,If you had, then I... I..
+Dialogue: 9,0:12:58.94,0:13:00.57,BO,Hiiragi,0,0,0,,For you...
+Dialogue: 9,0:13:00.57,0:13:02.40,BO,Nehara,0,0,0,,Colonel, leave the rest to me.
+Dialogue: 9,0:13:02.94,0:13:05.70,BO,Gennai,0,0,0,,My, my... Next, it's Nehara-kun?
+Dialogue: 9,0:13:06.28,0:13:08.70,BO,Gennai,0,0,0,,If I recall, your power is a suicide bomb,
+Dialogue: 9,0:13:08.70,0:13:13.33,BO,Gennai,0,0,0,,Apoptosis, that allows you to trade your \Nown life for your target's destruction.
+Dialogue: 9,0:13:13.83,0:13:16.12,BO,Nehara,0,0,0,,It's time to end all of this!
+Dialogue: 9,0:13:16.12,0:13:17.25,BO_IT,Nehara,0,0,0,,Order!
+Dialogue: 9,0:13:17.25,0:13:18.42,BO,,0,0,0,,Time stopped?
+Dialogue: 9,0:13:18.42,0:13:19.08,BO,Mari,0,0,0,,Why, you...
+Dialogue: 9,0:13:20.13,0:13:21.25,BO_IT,Mari,0,0,0,,Order!
+Dialogue: 9,0:13:21.75,0:13:24.92,BO_IT,Mari,0,0,0,,Distorting Light Beam, Curve—
+Dialogue: 9,0:13:25.17,0:13:26.30,BO,Hiiragi,0,0,0,,This is...
+Dialogue: 9,0:13:28.14,0:13:29.64,BO,Hiiragi,0,0,0,,Lieutenant Franc?
+Dialogue: 9,0:13:30.05,0:13:32.26,BO,Hiiragi,0,0,0,,Then I will deny everything!
+Dialogue: 9,0:13:32.26,0:13:33.31,BO_IT,Hiiragi,0,0,0,,Order!
+Dialogue: 9,0:13:34.06,0:13:37.27,BO_IT,Hiiragi,0,0,0,,Bullfinch-Swapping Ritual, \N Fact to Fiction!
+Dialogue: 9,0:13:38.15,0:13:42.15,BO,Hiiragi,0,0,0,,Nehara Taikei and Kunou Mari's \Nstopped time is a lie!
+Dialogue: 9,0:13:42.40,0:13:43.61,BO,Franc,0,0,0,,It's useless.
+Dialogue: 9,0:13:43.61,0:13:45.53,BO,Franc,0,0,0,,As long as their time is stopped,
+Dialogue: 9,0:13:45.53,0:13:48.49,BO,Franc,0,0,0,,they're unaffected by an Order's influence.
+Dialogue: 9,0:13:49.82,0:13:50.70,BO,Hiiragi,0,0,0,,In that case...
+Dialogue: 9,0:13:53.58,0:13:57.08,BO,Gennai,0,0,0,,Oh, well. Entertain them some, Jyuubei.
+Dialogue: 9,0:13:57.46,0:13:58.54,BO,Jyuubei,0,0,0,,Understood.
+Dialogue: 9,0:13:59.67,0:14:01.34,BO,Ayahito,0,0,0,,This one's trouble.
+Dialogue: 9,0:14:01.96,0:14:05.26,BO,Ayahito,0,0,0,,He can slice us up without getting close.
+Dialogue: 9,0:14:05.67,0:14:06.92,BO,Gennai,0,0,0,,Rest assured.
+Dialogue: 9,0:14:06.92,0:14:09.18,BO,Gennai,0,0,0,,Even if you die, your wish will be granted.
+Dialogue: 9,0:14:09.68,0:14:10.34,BO,Jyuubei,0,0,0,,Here I come.
+Dialogue: 9,0:14:13.35,0:14:14.18,BO,Hiiragi,0,0,0,,That's...
+Dialogue: 9,0:14:16.18,0:14:17.39,BO,Hiiragi,0,0,0,,Eiji?
+Dialogue: 9,0:14:17.81,0:14:18.81,BO,Eiji,0,0,0,,There's no time.
+Dialogue: 9,0:14:18.81,0:14:19.81,BO,Eiji,0,0,0,,We're going straight in!
+Dialogue: 9,0:14:20.31,0:14:22.77,BO,Eiji,0,0,0,,Sorry, Rin... Follow me!
+Dialogue: 9,0:14:23.07,0:14:24.27,BO,Rin,0,0,0,,What are you saying?
+Dialogue: 9,0:14:24.27,0:14:26.40,BO,Rin,0,0,0,,You can't do anything without me along.
+Dialogue: 9,0:14:27.15,0:14:27.90,BO_IT,Both,0,0,0,,Order!
+Dialogue: 9,0:14:28.32,0:14:32.32,BO_IT,,0,0,0,,Dominator, Add-On: Rebirth Fire!
+Dialogue: 9,0:14:35.54,0:14:36.91,BO_IT,Jyuubei,0,0,0,,Order!
+Dialogue: 9,0:14:36.91,0:14:38.58,BO_IT,Jyuubei,0,0,0,,Yagyuu Shinkage-style!
+Dialogue: 9,0:14:43.96,0:14:46.51,BO_IT,Jyuubei,0,0,0,,Double Dimension Sword!
+Dialogue: 9,0:14:49.17,0:14:50.84,BO,Jyuubei,0,0,0,,Namu Amida Butsu.
+Dialogue: 9,0:15:03.19,0:15:04.57,BO,Eiji,0,0,0,,Father!
+Dialogue: 9,0:15:04.94,0:15:05.69,BO_IT,Gennai,0,0,0,,Order!
+Dialogue: 9,0:15:06.94,0:15:07.90,BO_IT,Eiji,0,0,0,,Order!
+Dialogue: 9,0:15:11.24,0:15:12.78,BO,Eiji,0,0,0,,I will save Sena!
+Dialogue: 9,0:15:13.03,0:15:15.12,BO,Gennai,0,0,0,,I will grant Sena's wish!
+Dialogue: 9,0:15:15.53,0:15:16.79,BO,Eiji,0,0,0,,Obey me!
+Dialogue: 9,0:15:17.24,0:15:18.66,BO,Genna,0,0,0,,Obey me!
+Dialogue: 9,0:15:21.92,0:15:23.75,BO,Rin,0,0,0,,Franc, what are you doing?
+Dialogue: 9,0:15:24.17,0:15:28.42,BO,Franc,0,0,0,,If it means getting my family back,\NI'll do anything!
+Dialogue: 9,0:15:29.84,0:15:30.59,BO,Gennai,0,0,0,,Eiji,
+Dialogue: 9,0:15:31.22,0:15:33.51,BO,Gennai,0,0,0,,what are you fighting for?
+Dialogue: 9,0:15:33.84,0:15:34.72,BO,Gennai,0,0,0,,Accept it.
+Dialogue: 9,0:15:34.72,0:15:36.56,BO,Gennai,0,0,0,,Sena is the one who stabbed you!
+Dialogue: 9,0:15:37.10,0:15:40.93,BO,Gennai,0,0,0,,She's also the one who said she'd use\Nher remaining life to open the gate.
+Dialogue: 9,0:15:40.93,0:15:44.69,BO,Gennai,0,0,0,,The Sena you wish to save isn't here anymore!
+Dialogue: 9,0:15:44.69,0:15:47.19,BO,Eiji,0,0,0,,Shut up! None of that matters!
+Dialogue: 9,0:15:47.77,0:15:51.74,BO,Sena,0,0,0,,Just don't bother with me anymore, Onii-chan...
+Dialogue: 9,0:15:52.36,0:15:55.87,BO,Gennai,0,0,0,,What will you do with Sena \Nafter you take her home?
+Dialogue: 9,0:15:55.87,0:15:58.87,BO,Gennai,0,0,0,,How do you plan to support \Nwhat little life she has,
+Dialogue: 9,0:15:58.87,0:16:02.16,BO,Gennai,0,0,0,,with everyone in the world loathing \Nand working against you?
+Dialogue: 9,0:16:03.54,0:16:07.09,BO,Gennai,0,0,0,,Your methods can't save Sena.
+Dialogue: 9,0:16:07.54,0:16:09.30,BO,Gennai,0,0,0,,Do you get it now?
+Dialogue: 9,0:16:09.76,0:16:12.26,BO,Eiji,0,0,0,,That doesn't mean I can leave her.
+Dialogue: 9,0:16:12.80,0:16:16.85,BO,Eiji,0,0,0,,You can't see it from here,\Nbut Sena's crying.
+Dialogue: 9,0:16:16.85,0:16:20.22,BO,Eiji,0,0,0,,Do you understand what those \Ntears even mean, Father?
+Dialogue: 9,0:16:20.22,0:16:25.02,BO,Eiji,0,0,0,,Sena believes her illness\N is hurting you and me.
+Dialogue: 9,0:16:25.48,0:16:27.11,BO,Eiji,0,0,0,,She believes she's worthless.
+Dialogue: 9,0:16:27.11,0:16:32.61,BO,Eiji,0,0,0,,She's blaming herself for\N being a burden to others.
+Dialogue: 9,0:16:32.90,0:16:36.95,BO,Eiji,0,0,0,,So right now, she is crying for us!
+Dialogue: 9,0:16:37.57,0:16:40.08,BO,Eiji,0,0,0,,I can't abandon her when she's like that!
+Dialogue: 9,0:16:41.37,0:16:46.08,BO,Eiji,0,0,0,,I want to protect the real Hoshimiya Sena\N who's right here with us.
+Dialogue: 9,0:16:46.46,0:16:49.46,BO,Eiji,0,0,0,,The Hoshimiya Sena that's crying right there!
+Dialogue: 9,0:16:49.46,0:16:52.71,BO,Eiji,0,0,0,,I don't care about this\N fantasy land of yours!
+Dialogue: 9,0:16:53.76,0:16:55.09,BO,Gennai,0,0,0,,Stop it, Eiji.
+Dialogue: 9,0:16:55.09,0:16:57.47,BO,Gennai,0,0,0,,I'm the same.\N I want to protect Sena, too.
+Dialogue: 9,0:16:57.47,0:16:59.10,BO,Eiji,0,0,0,,We're not the same!
+Dialogue: 9,0:16:59.10,0:17:02.64,BO,Eiji,0,0,0,,If it costs Sena's life, what good \Nwill granting a wish do?!
+Dialogue: 9,0:17:02.64,0:17:04.69,BO,Gennai,0,0,0,,It's only a temporary sacrifice.
+Dialogue: 9,0:17:04.69,0:17:06.98,BO,Gennai,0,0,0,,Once this succeeds, all wishes come true!
+Dialogue: 9,0:17:07.31,0:17:10.94,BO,Eiji,0,0,0,,You're not trying to\N grant Sena's wish, Father!
+Dialogue: 9,0:17:10.94,0:17:13.44,BO,Eiji,0,0,0,,It's your own decade-old wish to fix things!
+Dialogue: 9,0:17:13.69,0:17:14.86,BO,Gennai,0,0,0,,I know.
+Dialogue: 9,0:17:15.49,0:17:17.20,BO,Eiji,0,0,0,,You're the one who needs to accept it!
+Dialogue: 9,0:17:17.53,0:17:21.74,BO,Eiji,0,0,0,,Accept that you failed!
+Dialogue: 9,0:17:24.83,0:17:25.54,BO,Hiiragi,0,0,0,,Now.
+Dialogue: 9,0:17:26.00,0:17:28.96,BO,Hiiragi,0,0,0,,Ayahito, launch another bullet at Franc!
+Dialogue: 9,0:17:28.96,0:17:29.75,BO,Ayahito,0,0,0,,Roger!
+Dialogue: 9,0:17:30.21,0:17:31.30,BO_IT,Ayahito,0,0,0,,Order!
+Dialogue: 9,0:17:32.63,0:17:34.38,BO,Hiiragi,0,0,0,,Franc can only stop time thrice.
+Dialogue: 9,0:17:37.09,0:17:40.01,BO,Hiiragi,0,0,0,,Mari's halted Curve Ray will shoot Gennai.
+Dialogue: 9,0:17:40.51,0:17:43.72,BO,Hiiragi,0,0,0,,Nehara's halted suicide bomb \Nwill destroy the gate.
+Dialogue: 9,0:17:44.02,0:17:46.89,BO,Hiiragi,0,0,0,,And my bullet will shoot Sena!
+Dialogue: 9,0:17:47.81,0:17:49.81,BO,Hiiragi,0,0,0,,So, to save yourself...
+Dialogue: 9,0:17:51.48,0:17:54.36,BO,Hiiragi,0,0,0,,What will you sacrifice to save yourself?!
+Dialogue: 9,0:18:04.08,0:18:05.04,BO,Eiji,0,0,0,,Father!
+Dialogue: 9,0:18:07.41,0:18:08.92,BO,Gennai,0,0,0,,Forgive me, Eiji.
+Dialogue: 9,0:18:08.92,0:18:11.08,BO,Gennai,0,0,0,,I knew it was foolish.
+Dialogue: 9,0:18:11.71,0:18:14.50,BO,Gennai,0,0,0,,But I still wanted to see it...
+Dialogue: 9,0:18:14.50,0:18:16.84,BO,Gennai,0,0,0,,A world where Sena could be happy.
+Dialogue: 9,0:18:17.22,0:18:19.43,BO,Eiji,0,0,0,,I don't think that's foolish.
+Dialogue: 9,0:18:20.47,0:18:23.56,BO,Gennai,0,0,0,,Take care of Sena, Eiji...
+Dialogue: 9,0:18:29.23,0:18:30.06,BO,Eiji,0,0,0,,Sena...
+Dialogue: 9,0:18:30.52,0:18:31.36,BO,Sena,0,0,0,,Onii-chan...
+Dialogue: 9,0:18:32.02,0:18:33.82,BO,Eiji,0,0,0,,Let's go home.
+Dialogue: 9,0:18:35.36,0:18:37.28,BO,Sena,0,0,0,,She's coming!
+Dialogue: 9,0:18:46.37,0:18:47.75,BO,Iyo,0,0,0,,What is that?
+Dialogue: 9,0:18:47.75,0:18:51.17,BO,Hiiragi,0,0,0,,The will of the other side, the mental world.
+Dialogue: 9,0:18:51.17,0:18:52.75,BO,Mari,0,0,0,,The mental world's will?
+Dialogue: 9,0:18:52.75,0:18:54.25,BO,Ayahito,0,0,0,,She's damned huge.
+Dialogue: 9,0:18:57.17,0:18:59.55,BO,Hatori,0,0,0,,Her size is hardly what matters!
+Dialogue: 9,0:18:59.55,0:19:04.55,BO,Hatori,0,0,0,,She connects all universes,\N granting all wishes.
+Dialogue: 9,0:19:04.55,0:19:06.35,BO,Hatori,0,0,0,,In other words, she's—
+Dialogue: 9,0:19:06.93,0:19:07.77,BO,Eiji,0,0,0,,God?
+Dialogue: 9,0:19:08.10,0:19:11.65,BO,Nehara,0,0,0,,Yes, she exists in an entirely different plane.
+Dialogue: 9,0:19:11.65,0:19:13.86,BO,Nehara,0,0,0,,She is the source of our power as Orders,
+Dialogue: 9,0:19:13.86,0:19:16.44,BO,Nehara,0,0,0,,the power to convert will into \Nenergy and matter!
+Dialogue: 9,0:19:16.65,0:19:17.15,BO_IT,Mari,0,0,0,,{\move(1209,873,1086,837,26,192)}Order!
+Dialogue: 9,0:19:17.15,0:19:17.53,BO_IT,Eiji,0,0,0,,Order!
+Dialogue: 9,0:19:17.53,0:19:18.15,BO_IT,Iyo,0,0,0,,{\an3}Order!
+Dialogue: 9,0:19:20.20,0:19:21.49,BO,Eiji,0,0,0,,I can't dominate her!
+Dialogue: 9,0:19:21.49,0:19:22.82,BO,Mari,0,0,0,,Physical attacks get nullified, too!
+Dialogue: 9,0:19:24.99,0:19:25.87,BO,Iyo,0,0,0,,A blank page?
+Dialogue: 9,0:19:26.28,0:19:28.79,BO,Hiiragi,0,0,0,,God surpasses the laws of causality.
+Dialogue: 9,0:19:28.79,0:19:30.54,BO,,0,0,0,,Her future is unobservable.
+Dialogue: 9,0:19:30.75,0:19:32.92,BO,Jyuubei,0,0,0,,What failure—
+Dialogue: 9,0:19:41.30,0:19:45.22,BO,Nene,0,0,0,,Her power will expand a world \N where wishes are granted.
+Dialogue: 9,0:19:45.72,0:19:48.06,BO,Nene,0,0,0,,In a world in which all wishes are granted,
+Dialogue: 9,0:19:48.43,0:19:50.89,BO,,0,0,0,,when will I ever dream?
+Dialogue: 9,0:19:51.48,0:19:52.89,BO,Rin,0,0,0,,What do we do, Eiji?
+Dialogue: 9,0:19:53.48,0:19:55.06,BO,Eiji,0,0,0,,We have to stop her somehow.
+Dialogue: 9,0:20:01.53,0:20:03.28,BO,Benkei,0,0,0,,I've come to aid you!
+Dialogue: 9,0:20:03.28,0:20:04.36,BO_IT,Benkei,0,0,0,,Order!
+Dialogue: 9,0:20:04.91,0:20:07.62,BO_IT,Benkei,0,0,0,,Aramitama, Battle On!
+Dialogue: 9,0:20:13.12,0:20:15.63,BO,Lorin,0,0,0,,Touching her is dangerous.
+Dialogue: 9,0:20:15.92,0:20:18.09,BO,Kagekiyo,0,0,0,,Tsk, how pathetic...
+Dialogue: 9,0:20:19.05,0:20:20.51,BO,Kagekiyo,0,0,0,,Let's go, Rock God!
+Dialogue: 9,0:20:24.30,0:20:25.43,BO,Eiji,0,0,0,,She stopped?
+Dialogue: 9,0:20:25.84,0:20:29.22,BO,Iyo,0,0,0,,Perhaps because it's a collection \Nof people's wills—their grudges?
+Dialogue: 9,0:20:29.64,0:20:33.19,BO,Hiiragi,0,0,0,,However, it's only temporarily buying time.
+Dialogue: 9,0:20:33.19,0:20:34.35,BO,Rin,0,0,0,,Then what do we do?
+Dialogue: 9,0:20:36.81,0:20:37.77,BO,Eiji,0,0,0,,Daisy!
+Dialogue: 9,0:20:38.19,0:20:39.57,BO,Eiji,0,0,0,,Daisy!
+Dialogue: 9,0:20:40.11,0:20:41.61,BO,Eiji,0,0,0,,Daisy!
+Dialogue: 9,0:20:43.03,0:20:44.53,BO,Daisy,0,0,0,,What is it, Eiji?
+Dialogue: 9,0:20:45.70,0:20:47.41,BO,Eiji,0,0,0,,Daisy, you...
+Dialogue: 9,0:20:48.07,0:20:52.33,BO,Daisy,0,0,0,,Since she's appeared,\N my job is nearly done.
+Dialogue: 9,0:20:52.70,0:20:53.46,BO,Eiji,0,0,0,,Daisy...
+Dialogue: 9,0:20:53.91,0:20:55.92,BO,Daisy,0,0,0,,Anyway, what do you need?
+Dialogue: 9,0:20:55.92,0:20:56.79,BO,Eiji,0,0,0,,Right.
+Dialogue: 9,0:20:56.79,0:21:00.96,BO,Eiji,0,0,0,,You said you set my power to \N one ten-thousandth of what it truly is?
+Dialogue: 9,0:21:00.96,0:21:02.01,BO,Daisy,0,0,0,,Yes.
+Dialogue: 9,0:21:02.01,0:21:03.76,BO,Eiji,0,0,0,,Can you return it to normal?
+Dialogue: 9,0:21:04.17,0:21:07.34,BO,Daisy,0,0,0,,Of course. Though if you lose control,
+Dialogue: 9,0:21:07.34,0:21:09.30,BO,Daisy,0,0,0,,you'll cause another Great Destruction.
+Dialogue: 9,0:21:09.51,0:21:11.22,BO,Eiji,0,0,0,,And if I can control it?
+Dialogue: 9,0:21:11.68,0:21:14.31,BO,Daisy,0,0,0,,You'll be able to dominate \Neverything as you wish.
+Dialogue: 9,0:21:14.31,0:21:17.85,BO,Daisy,0,0,0,,But the strength of your wish will determine \Nthe strength of your domination.
+Dialogue: 9,0:21:17.85,0:21:20.65,BO,Daisy,0,0,0,,It's up to you how far you can take it.
+Dialogue: 9,0:21:21.27,0:21:24.61,BO,Eiji,0,0,0,,I don't care...\N I'll dominate the entire world!
+Dialogue: 9,0:21:25.20,0:21:27.36,BO,Daisy,0,0,0,,Very well. Request received.
+Dialogue: 9,0:21:28.49,0:21:31.70,BO_IT,Daisy,0,0,0,,Hoshimiya Eiji, the rest is in your hands.
+Dialogue: 9,0:21:36.08,0:21:37.87,BO,Eiji,0,0,0,,Bend everything to my will!
+Dialogue: 9,0:21:38.38,0:21:39.88,BO_IT,Eiji,0,0,0,,Order!
+Dialogue: 9,0:21:44.01,0:21:45.09,BO,Eiji,0,0,0,,World!
+Dialogue: 9,0:21:45.63,0:21:46.88,BO,Sena,0,0,0,,Onii-chan?
+Dialogue: 9,0:21:47.88,0:21:50.55,BO,Eiji,0,0,0,,Become a world where Sena can be happy!
+Dialogue: 0,0:22:32.10,0:22:36.10,Place_EP02,Screen,0,0,0,,{\fad(521,517)\fsp3.75\c&H000101&\q2\blur0.75\3c&H000101&\pos(960,825)\1a&HFF&}United Nations Transitional Authority \NKyuushuu Area, Amakusa City
+Dialogue: 1,0:22:32.10,0:22:36.10,Place_EP02,Screen,0,0,0,,{\fad(521,517)\fsp3.75\c&HE5E5E6&\q2\blur0.75\bord0\3c&HE5E5E6&\pos(960,825)}United Nations Transitional Authority \NKyuushuu Area, Amakusa City
+Dialogue: 9,0:22:32.18,0:22:38.18,BO_TOP,Eiji,0,0,0,,{\i1}It was made clear that my father and \N the Hoshimiya Agency were behind the Great Destruction.
+Dialogue: 9,0:22:38.52,0:22:41.48,BO_IT,Eiji,0,0,0,,And that I was a victim, not a villain.
+Dialogue: 9,0:22:41.48,0:22:44.82,BO_IT,Eiji,0,0,0,,In fact, I became the hero\N who saved the world.
+Dialogue: 9,0:22:45.32,0:22:48.70,BO_IT,Eiji,0,0,0,,Since the gate was closed, \Nsevering access to the mental world,
+Dialogue: 9,0:22:49.03,0:22:53.87,BO_IT,Eiji,0,0,0,,Orders lost their powers, and peaceful days \N returned to the world once more.
+Dialogue: 9,0:22:54.33,0:22:57.79,BO_IT,Eiji,0,0,0,,One could say this is \N the world I wished for.
+Dialogue: 9,0:22:57.79,0:23:04.29,BO_IT,Eiji,0,0,0,,A wish I longed for, fought for, failed in \N the pursuit of, but still struggled to obtain.
+Dialogue: 9,0:23:04.29,0:23:09.05,BO_IT,Eiji,0,0,0,,It's hard to say it's perfect, but this is \N the world where real wishes come true.
+Dialogue: 9,0:23:09.59,0:23:12.14,BO,Rin,0,0,0,,Hey, Eiji, did you buy a present?
+Dialogue: 9,0:23:12.51,0:23:14.72,BO,Eiji,0,0,0,,Present? For what?
+Dialogue: 9,0:23:15.10,0:23:17.10,BO,Iyo,0,0,0,,Eiji-sama, have you forgotten?
+Dialogue: 9,0:23:17.10,0:23:19.89,BO,Iyo,0,0,0,,Today is Sena-sama's fourteenth birthday.
+Dialogue: 9,0:23:20.39,0:23:22.27,BO,Eiji,0,0,0,,Oh, it is?
+Dialogue: 9,0:23:22.27,0:23:24.15,BO,Rin,0,0,0,,You didn't remember?
+Dialogue: 9,0:23:25.86,0:23:27.44,BO,Daisy,0,0,0,,Welcome!
+Dialogue: 9,0:23:27.90,0:23:30.40,BO,Daisy,0,0,0,,Have you decided on your order?
+Dialogue: 9,0:23:30.74,0:23:34.45,BO,Eiji,0,0,0,,Oh, can we wait until my sister arrives?
+Dialogue: 9,0:23:37.16,0:23:38.62,BO,Daisy,0,0,0,,That's just like you.
+Dialogue: 9,0:23:39.04,0:23:40.00,BO,Eiji,0,0,0,,Huh?
+Dialogue: 9,0:23:40.00,0:23:43.00,BO,Rin,0,0,0,,Eiji, what will you do \N about the present?
+Dialogue: 9,0:23:43.00,0:23:45.04,BO,Eiji,0,0,0,,Is there a fancy shop \N around here?
+Dialogue: 9,0:23:46.88,0:23:48.55,BO,Sena,0,0,0,,Onii-chan!
+Dialogue: 9,0:23:52.72,0:23:53.68,BO,Eiji,0,0,0,,Shoot!
+Dialogue: 9,0:23:53.68,0:23:54.93,BO,Rin,0,0,0,,Seems it's too late.
+Dialogue: 9,0:23:54.93,0:23:56.05,BO,Eiji,0,0,0,,What should I do?
+Dialogue: 9,0:23:56.05,0:23:57.22,BO,Rin,0,0,0,,I don't know.
+Dialogue: 6,0:22:42.23,0:22:53.16,EN_ED_EP10,,0,0,0,,{\fad(100,100)\blur3\bord3\c&HFFFFFF&}Broken memories hurt, don't they?
+Dialogue: 6,0:22:42.23,0:22:53.16,ROM_ED_EP10,,0,0,0,,{\fad(100,100)\blur3\bord3\c&HFFFFFF&}itainda ne kowasareta omoide wa
+Dialogue: 7,0:22:42.23,0:22:53.16,EN_ED_EP10,,0,0,0,,{\fad(100,100)\blur1.2}Broken memories hurt, don't they?
+Dialogue: 7,0:22:42.23,0:22:53.16,ROM_ED_EP10,,0,0,0,,{\fad(100,100)\blur1.2}itainda ne kowasareta omoide wa
+Dialogue: 6,0:22:53.16,0:22:58.24,EN_ED_EP10,,0,0,0,,{\fad(100,100)\blur3\bord3\c&HFFFFFF&}I've been betrayed countless, countless times.
+Dialogue: 6,0:22:53.16,0:22:58.24,ROM_ED_EP10,,0,0,0,,{\fad(100,100)\blur3\bord3\c&HFFFFFF&}nandomo nandomo uragirareru
+Dialogue: 7,0:22:53.16,0:22:58.24,EN_ED_EP10,,0,0,0,,{\fad(100,100)\blur1.2}I've been betrayed countless, countless times.
+Dialogue: 7,0:22:53.16,0:22:58.24,ROM_ED_EP10,,0,0,0,,{\fad(100,100)\blur1.2}nandomo nandomo uragirareru
+Dialogue: 6,0:22:58.24,0:23:03.92,EN_ED_EP10,,0,0,0,,{\fad(100,100)\blur3\bord3\c&HFFFFFF&}But since I'm alive, it's okay to trust...
+Dialogue: 6,0:22:58.24,0:23:03.92,ROM_ED_EP10,,0,0,0,,{\fad(100,100)\blur3\bord3\c&HFFFFFF&}kedo shinjiteitai yo ikiteitai nara
+Dialogue: 7,0:22:58.24,0:23:03.92,EN_ED_EP10,,0,0,0,,{\fad(100,100)\blur1.2}But since I'm alive, it's okay to trust...
+Dialogue: 7,0:22:58.24,0:23:03.92,ROM_ED_EP10,,0,0,0,,{\fad(100,100)\blur1.2}kedo shinjiteitai yo ikiteitai nara
+Dialogue: 6,0:23:03.92,0:23:06.71,EN_ED_EP10,,0,0,0,,{\fad(100,100)\blur3\bord3\c&HFFFFFF&}Even if it's futile to have faith.
+Dialogue: 6,0:23:03.92,0:23:06.71,ROM_ED_EP10,,0,0,0,,{\fad(100,100)\blur3\bord3\c&HFFFFFF&}shinjitatte muda demo
+Dialogue: 7,0:23:03.92,0:23:06.71,EN_ED_EP10,,0,0,0,,{\fad(100,100)\blur1.2}Even if it's futile to have faith.
+Dialogue: 7,0:23:03.92,0:23:06.71,ROM_ED_EP10,,0,0,0,,{\fad(100,100)\blur1.2}shinjitatte muda demo
+Dialogue: 6,0:23:06.71,0:23:12.17,EN_ED_EP10,,0,0,0,,{\fad(100,100)\blur3\bord3\fsp-3\c&HFFFFFF&}I learned there's nothing in this world more isolating than myself.
+Dialogue: 6,0:23:06.71,0:23:12.17,ROM_ED_EP10,,0,0,0,,{\fad(100,100)\blur3\bord3\c&HFFFFFF&}watashi ijou no kodoku wa kono yo ni nai tte wakatta
+Dialogue: 7,0:23:06.71,0:23:12.17,EN_ED_EP10,,0,0,0,,{\fad(100,100)\blur1.2\fsp-3}I learned there's nothing in this world more isolating than myself.
+Dialogue: 7,0:23:06.71,0:23:12.17,ROM_ED_EP10,,0,0,0,,{\fad(100,100)\blur1.2}watashi ijou no kodoku wa kono yo ni nai tte wakatta
+Dialogue: 6,0:23:12.17,0:23:16.72,EN_ED_EP10,,0,0,0,,{\fad(100,100)\blur3\bord3\c&HFFFFFF&}But despite that, I'm still holding on to hope...
+Dialogue: 6,0:23:12.17,0:23:16.72,ROM_ED_EP10,,0,0,0,,{\fad(100,100)\blur3\bord3\c&HFFFFFF&}soredemo kibou o motteru nowa
+Dialogue: 7,0:23:12.17,0:23:16.72,EN_ED_EP10,,0,0,0,,{\fad(100,100)\blur1.2}But despite that, I'm still holding on to hope...
+Dialogue: 7,0:23:12.17,0:23:16.72,ROM_ED_EP10,,0,0,0,,{\fad(100,100)\blur1.2}soredemo kibou o motteru nowa
+Dialogue: 6,0:23:16.72,0:23:17.64,EN_ED_EP10,,0,0,0,,{\fad(100,100)\blur3\bord3\c&HFFFFFF&}It's funny.
+Dialogue: 6,0:23:16.72,0:23:17.64,ROM_ED_EP10,,0,0,0,,{\fad(100,100)\blur3\bord3\c&HFFFFFF&}waracchau
+Dialogue: 7,0:23:16.72,0:23:17.64,EN_ED_EP10,,0,0,0,,{\fad(100,100)\blur1.2}It's funny.
+Dialogue: 7,0:23:16.72,0:23:17.64,ROM_ED_EP10,,0,0,0,,{\fad(100,100)\blur1.2}waracchau
+Dialogue: 6,0:23:17.64,0:23:23.10,EN_ED_EP10,,0,0,0,,{\fad(100,100)\blur3\bord3\c&HFFFFFF&}It's like a habit. Maybe it's just for peace of mind?
+Dialogue: 6,0:23:17.64,0:23:23.10,ROM_ED_EP10,,0,0,0,,{\fad(100,100)\blur3\bord3\c&HFFFFFF&}shuukan mitai na mono kiyasume datte koto kana
+Dialogue: 7,0:23:17.64,0:23:23.10,EN_ED_EP10,,0,0,0,,{\fad(100,100)\blur1.2}It's like a habit. Maybe it's just for peace of mind?
+Dialogue: 7,0:23:17.64,0:23:23.10,ROM_ED_EP10,,0,0,0,,{\fad(100,100)\blur1.2}shuukan mitai na mono kiyasume datte koto kana
+Dialogue: 6,0:23:23.10,0:23:27.52,EN_ED_EP10,,0,0,0,,{\fad(100,100)\blur3\bord3\c&HFFFFFF&}Is this the end?
+Dialogue: 6,0:23:23.10,0:23:27.52,ROM_ED_EP10,,0,0,0,,{\fad(100,100)\blur3\bord3\c&HFFFFFF&}mohaya kore made
+Dialogue: 7,0:23:23.10,0:23:27.52,EN_ED_EP10,,0,0,0,,{\fad(100,100)\blur1.2}Is this the end?
+Dialogue: 7,0:23:23.10,0:23:27.52,ROM_ED_EP10,,0,0,0,,{\fad(100,100)\blur1.2}mohaya kore made
+Dialogue: 6,0:23:27.52,0:23:28.65,EN_ED_EP10,,0,0,0,,{\fad(100,100)\blur3\bord3\c&HFFFFFF&}End, world.
+Dialogue: 6,0:23:27.52,0:23:28.65,ROM_ED_EP10,,0,0,0,,{\fad(100,100)\blur3\bord3\c&HFFFFFF&}sekai oware
+Dialogue: 7,0:23:27.52,0:23:28.65,EN_ED_EP10,,0,0,0,,{\fad(100,100)\blur1.2}End, world.
+Dialogue: 7,0:23:27.52,0:23:28.65,ROM_ED_EP10,,0,0,0,,{\fad(100,100)\blur1.2}sekai oware
+Dialogue: 6,0:23:28.65,0:23:33.95,EN_ED_EP10,,0,0,0,,{\fad(100,100)\blur3\bord3\c&HFFFFFF&}I'm waiting... I can't wait... I've been waiting!
+Dialogue: 6,0:23:28.65,0:23:33.95,ROM_ED_EP10,,0,0,0,,{\fad(100,100)\blur3\bord3\c&HFFFFFF&}matteru... matteru... matteta na
+Dialogue: 7,0:23:28.65,0:23:33.95,EN_ED_EP10,,0,0,0,,{\fad(100,100)\blur1.2}I'm waiting... I can't wait... I've been waiting!
+Dialogue: 7,0:23:28.65,0:23:33.95,ROM_ED_EP10,,0,0,0,,{\fad(100,100)\blur1.2}matteru... matteru... matteta na
+Dialogue: 6,0:23:34.24,0:23:37.20,EN_ED_EP10,,0,0,0,,{\fad(100,100)\blur3\bord3\fsp-1.5\c&HFFFFFF&}I'm still sane, though, believe it or not. For now. Probably.
+Dialogue: 6,0:23:34.24,0:23:37.20,ROM_ED_EP10,,0,0,0,,{\fad(100,100)\blur3\bord3\c&HFFFFFF&}shouki dayo, kore demo ne tabun wa na
+Dialogue: 7,0:23:34.24,0:23:37.20,EN_ED_EP10,,0,0,0,,{\fad(100,100)\blur1.2\fsp-1.5}I'm still sane, though, believe it or not. For now. Probably.
+Dialogue: 7,0:23:34.24,0:23:37.20,ROM_ED_EP10,,0,0,0,,{\fad(100,100)\blur1.2}shouki dayo, kore demo ne tabun wa na
+Dialogue: 6,0:23:37.20,0:23:39.58,EN_ED_EP10,,0,0,0,,{\fad(100,100)\blur3\bord3\c&HFFFFFF&}Who gets to decide?
+Dialogue: 6,0:23:37.20,0:23:39.58,ROM_ED_EP10,,0,0,0,,{\fad(100,100)\blur3\bord3\c&HFFFFFF&}matte yo, kimeru na
+Dialogue: 7,0:23:37.20,0:23:39.58,EN_ED_EP10,,0,0,0,,{\fad(100,100)\blur1.2}Who gets to decide?
+Dialogue: 7,0:23:37.20,0:23:39.58,ROM_ED_EP10,,0,0,0,,{\fad(100,100)\blur1.2}matte yo, kimeru na
+Dialogue: 6,0:23:39.58,0:23:45.00,EN_ED_EP10,,0,0,0,,{\fad(100,100)\blur3\bord3\c&HFFFFFF&}I'm waiting... I can't wait... I've been waiting!
+Dialogue: 6,0:23:39.58,0:23:45.00,ROM_ED_EP10,,0,0,0,,{\fad(100,100)\blur3\bord3\c&HFFFFFF&}matteru... matteru... mattetanda yo
+Dialogue: 7,0:23:39.58,0:23:45.00,EN_ED_EP10,,0,0,0,,{\fad(100,100)\blur1.2}I'm waiting... I can't wait... I've been waiting!
+Dialogue: 7,0:23:39.58,0:23:45.00,ROM_ED_EP10,,0,0,0,,{\fad(100,100)\blur1.2}matteru... matteru... mattetanda yo
+Dialogue: 6,0:23:45.00,0:23:48.38,EN_ED_EP10,,0,0,0,,{\fad(100,100)\blur3\bord3\c&HFFFFFF&}I won't let it be called love.
+Dialogue: 6,0:23:45.00,0:23:48.38,ROM_ED_EP10,,0,0,0,,{\fad(100,100)\blur3\bord3\c&HFFFFFF&}fani da nante iwasenai
+Dialogue: 7,0:23:45.00,0:23:48.38,EN_ED_EP10,,0,0,0,,{\fad(100,100)\blur1.2}I won't let it be called love.
+Dialogue: 7,0:23:45.00,0:23:48.38,ROM_ED_EP10,,0,0,0,,{\fad(100,100)\blur1.2}fani da nante iwasenai
+Dialogue: 6,0:23:48.38,0:23:50.42,EN_ED_EP10,,0,0,0,,{\fad(100,100)\blur3\bord3\c&HFFFFFF&}That would be too convenient.
+Dialogue: 6,0:23:48.38,0:23:50.42,ROM_ED_EP10,,0,0,0,,{\fad(100,100)\blur3\bord3\c&HFFFFFF&}zutto yo, suki
+Dialogue: 7,0:23:48.38,0:23:50.42,EN_ED_EP10,,0,0,0,,{\fad(100,100)\blur1.2}That would be too convenient.
+Dialogue: 7,0:23:48.38,0:23:50.42,ROM_ED_EP10,,0,0,0,,{\fad(100,100)\blur1.2}zutto yo, suki
+Dialogue: 6,0:23:50.42,0:23:53.17,EN_ED_EP10,,0,0,0,,{\fad(100,100)\blur3\bord3\c&HFFFFFF&}It's just a pure obsession.
+Dialogue: 6,0:23:50.42,0:23:53.17,ROM_ED_EP10,,0,0,0,,{\fad(100,100)\blur3\bord3\c&HFFFFFF&}tada no shuuchaku dayo
+Dialogue: 7,0:23:50.42,0:23:53.17,EN_ED_EP10,,0,0,0,,{\fad(100,100)\blur1.2}It's just a pure obsession.
+Dialogue: 7,0:23:50.42,0:23:53.17,ROM_ED_EP10,,0,0,0,,{\fad(100,100)\blur1.2}tada no shuuchaku dayo
+Dialogue: 6,0:23:53.17,0:23:57.47,EN_ED_EP10,,0,0,0,,{\fad(100,100)\blur3\bord3\c&HFFFFFF&}Whitewashing things is so much fun.
+Dialogue: 6,0:23:53.17,0:23:57.47,ROM_ED_EP10,,0,0,0,,{\fad(100,100)\blur3\bord3\c&HFFFFFF&}yume ni nattemo tanoshimi dane
+Dialogue: 7,0:23:53.17,0:23:57.47,EN_ED_EP10,,0,0,0,,{\fad(100,100)\blur1.2}Whitewashing things is so much fun.
+Dialogue: 7,0:23:53.17,0:23:57.47,ROM_ED_EP10,,0,0,0,,{\fad(100,100)\blur1.2}yume ni nattemo tanoshimi dane
+Dialogue: 6,0:23:58.60,0:24:03.10,EN_ED_EP10,,0,0,0,,{\fad(100,100)\blur3\bord3\c&HFFFFFF&}It's fun to pretend I'm the only one who's pure.
+Dialogue: 6,0:23:58.60,0:24:03.10,ROM_ED_EP10,,0,0,0,,{\fad(100,100)\blur3\bord3\c&HFFFFFF&}jibunra kimaru kirai na furi tanoshimi dane
+Dialogue: 7,0:23:58.60,0:24:03.10,EN_ED_EP10,,0,0,0,,{\fad(100,100)\blur1.2}It's fun to pretend I'm the only one who's pure.
+Dialogue: 7,0:23:58.60,0:24:03.10,ROM_ED_EP10,,0,0,0,,{\fad(100,100)\blur1.2}jibunra kimaru kirai na furi tanoshimi dane
+

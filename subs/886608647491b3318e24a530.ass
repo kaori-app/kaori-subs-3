@@ -1,0 +1,452 @@
+[Script Info]
+Title: HorribleSubs
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 848
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: Signs,Open Sans Semibold,30,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,2,0,8,27,27,24,1
+Style: Konosuba_Main,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: Next_Time,Open Sans Semibold,30,&H00FFFFFF,&H000000FF,&H007F51E8,&H00000000,1,0,0,0,100,100,0,0,1,2,0,7,73,27,87,1
+Style: Konosuba_Italics,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,1,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: Konosuba_Flashback,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,0
+Style: Konosuba_Audio/Video,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,13,13,24,1
+Style: Gulp_05:05(Ep 10),Open Sans Semibold,45,&H003F839C,&H000000FF,&H000A0C29,&H0038A153,1,0,0,0,100,100,0,0,1,4,0,8,27,100,147,1
+Style: Disappointment_07:00(Ep 10),Open Sans Semibold,42,&H00DDB39C,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,13,13,24,1
+Style: Searching_11:34(Ep 10),Open Sans Semibold,39,&H00100609,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,8,213,13,24,1
+Style: What?_17:47(Ep 10),Open Sans Semibold,24,&H00100A01,&H000000FF,&H0099F0ED,&H001707A8,1,0,0,0,100,100,0,0,1,2,0,9,13,27,67,1
+Style: Finger_17:47(Ep 10),Open Sans Semibold,24,&H00100A01,&H000000FF,&H00C6EFEF,&H001707A8,1,0,0,0,100,100,0,0,1,2,0,7,27,13,293,1
+Style: Squeeze_18:20(Ep 10),Open Sans Semibold,42,&H009A62E0,&H000000FF,&H0078D7E9,&H0038A153,1,0,0,0,100,100,0,0,1,4,0,7,27,27,267,1
+Style: Rei_18:34(Ep 10),Open Sans Semibold,45,&H00613844,&H000000FF,&H00B4B270,&H0038A153,1,0,0,0,100,100,0,0,1,4,0,7,27,27,100,1
+Style: Trustee_19:39(Ep 10),Open Sans Semibold,24,&H00100A01,&H000000FF,&H00CAD6D8,&H001707A8,1,0,0,0,100,100,0,0,1,2,0,7,33,27,20,1
+Style: Harvard_Grad_20:20(Ep 10),Open Sans Semibold,30,&H001E2020,&H000000FF,&H00E9ED3C,&H001707A8,1,0,0,0,100,100,0,0,1,2,0,9,13,136,47,1
+Style: IQ_20:20(Ep 10),Open Sans Semibold,30,&H001E2020,&H000000FF,&H00E9ED3C,&H001707A8,1,0,0,0,100,100,0,0,1,2,0,8,267,13,144,1
+Style: Researcher_20:20(Ep 10),Open Sans Semibold,30,&H001E2020,&H000000FF,&H00E9ED3C,&H001707A8,1,0,0,0,100,100,0,0,1,2,0,2,400,13,212,1
+Style: Omitted_22:46(Ep 10),Open Sans Semibold,27,&H00463CCF,&H000000FF,&H00DAE1FA,&H001707A8,1,0,0,0,100,100,0,0,1,2,0,7,53,27,20,1
+Style: To_be_continued(Ep 10),Open Sans Semibold,36,&H0073FFFB,&H000000FF,&H00DFBE6F,&H00000000,1,0,0,0,100,100,0,0,1,2,0,3,27,87,140,1
+Style: Int'l_Airport_21:10(Ep 01),Open Sans Semibold,30,&H00787E45,&H000000FF,&H00DECBC7,&H00000000,1,0,0,0,100,100,0,0,1,2,0,8,47,27,24,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.45,0:00:03.53,Konosuba_Italics,HARU,0000,0000,0000,,The first time we met,
+Dialogue: 0,0:00:03.94,0:00:07.04,Konosuba_Italics,HARU,0000,0000,0000,,I saw a very thin boy standing before me.
+Dialogue: 0,0:00:07.66,0:00:10.79,Konosuba_Italics,HARU,0000,0000,0000,,After screaming at me not \Nto come near or touch him,
+Dialogue: 0,0:00:10.79,0:00:12.79,Konosuba_Italics,HARU,0000,0000,0000,,he didn't speak another word.
+Dialogue: 0,0:00:12.79,0:00:14.66,Konosuba_Italics,HARU,0000,0000,0000,,He wouldn't even look at me.
+Dialogue: 0,0:00:15.17,0:00:19.82,Konosuba_Italics,HARU,0000,0000,0000,,There was nothing lovable about \Nhis perpetually expressionless face.
+Dialogue: 0,0:00:20.61,0:00:24.74,Konosuba_Italics,HARU,0000,0000,0000,,But his gaze seemed to gaze \Ninto a person's depths.
+Dialogue: 0,0:00:24.74,0:00:27.95,Konosuba_Italics,HARU,0000,0000,0000,,Honestly, it made me really uncomfortable.
+Dialogue: 0,0:00:29.60,0:00:31.69,Konosuba_Main,HARU,0000,0000,0000,,Ren, it's morning. Wake up.
+Dialogue: 0,0:00:33.19,0:00:38.00,Konosuba_Italics,HARU,0000,0000,0000,,But in reality, now that I've seen \Npast his shell, I'm obsessed with him.
+Dialogue: 0,0:00:38.00,0:00:40.95,Konosuba_Italics,HARU,0000,0000,0000,,Even my excuse that I can't ignore him
+Dialogue: 0,0:00:40.95,0:00:43.45,Konosuba_Italics,HARU,0000,0000,0000,,because he's a child is wearing thin.
+Dialogue: 0,0:00:45.89,0:00:49.71,Konosuba_Main,SHIMA,0000,0000,0000,,Brother, don't you need \Nto go pick up Haruko-san?
+Dialogue: 0,0:00:50.06,0:00:53.71,Konosuba_Main,HARU,0000,0000,0000,,Nah. It's not her first time in Japan.
+Dialogue: 0,0:00:54.10,0:00:55.29,Konosuba_Main,REN,0000,0000,0000,,I could go meet her.
+Dialogue: 0,0:00:55.29,0:00:58.11,Konosuba_Main,HARU,0000,0000,0000,,No, you have school and I have work.
+Dialogue: 0,0:00:56.22,0:00:58.88,Konosuba_Main,AKI,0000,0000,0000,,If your mom's coming here,
+Dialogue: 0,0:00:58.88,0:01:01.72,Konosuba_Main,AKI,0000,0000,0000,,maybe I'll stay at the \NSagami house for a while.
+Dialogue: 0,0:01:01.96,0:01:02.97,Konosuba_Main,SHIMA,0000,0000,0000,,Aki?
+Dialogue: 0,0:01:03.27,0:01:07.13,Konosuba_Main,AKI,0000,0000,0000,,I've never met her before, \Nbut honestly, I don't like her.
+Dialogue: 0,0:01:07.13,0:01:09.98,Konosuba_Main,AKI,0000,0000,0000,,She never even came to see him \Nwhen he was in the hospital.
+Dialogue: 0,0:01:10.35,0:01:11.48,Konosuba_Main,SHIMA,0000,0000,0000,,But that was because...
+Dialogue: 0,0:01:11.70,0:01:15.49,Konosuba_Main,AKI,0000,0000,0000,,What's more important than your dying son?
+Dialogue: 0,0:01:16.86,0:01:20.34,Konosuba_Main,HARU,0000,0000,0000,,Ren, it's already 7:30. \NYou're going to be late.
+Dialogue: 0,0:01:20.34,0:01:21.03,Konosuba_Main,REN,0000,0000,0000,,I know.
+Dialogue: 0,0:01:21.38,0:01:26.04,Konosuba_Main,REN,0000,0000,0000,,Haru, if you hear from Haruko, call me. \NOr you can e-mail me.
+Dialogue: 0,0:01:26.19,0:01:27.50,Konosuba_Main,HARU,0000,0000,0000,,Got it.
+Dialogue: 0,0:01:27.50,0:01:29.52,Int'l_Airport_21:10(Ep 01),,0000,0000,0000,,International Airport
+Dialogue: 0,0:01:31.62,0:01:34.14,Konosuba_Italics,HARU,0000,0000,0000,,Then, even though it was summer,
+Dialogue: 0,0:01:34.14,0:01:37.46,Konosuba_Italics,HARU,0000,0000,0000,,a storm named Haruko-san arrived.
+Dialogue: 0,0:03:10.59,0:03:13.27,Konosuba_Main,JUUZEN,0000,0000,0000,,{\a6}Ren, why have you been fiddling \Nwith your phone all morning?
+Dialogue: 0,0:03:13.87,0:03:15.57,Konosuba_Main,JUUZEN,0000,0000,0000,,You're like a millennial.
+Dialogue: 0,0:03:15.57,0:03:19.78,Konosuba_Main,REN,0000,0000,0000,,I am a millennial. I know how to use a cell phone.
+Dialogue: 0,0:03:20.01,0:03:22.48,Konosuba_Main,JUUZEN,0000,0000,0000,,Are you e-mailing your brother?
+Dialogue: 0,0:03:22.48,0:03:25.83,Konosuba_Main,REN,0000,0000,0000,,I got an e-mail saying Shima's going to Narita.
+Dialogue: 0,0:03:25.83,0:03:27.28,Konosuba_Main,REN,0000,0000,0000,,I wanted to go.
+Dialogue: 0,0:03:27.67,0:03:30.15,Konosuba_Main,JUUZEN,0000,0000,0000,,Narita? Do you have someone coming to visit?
+Dialogue: 0,0:03:30.15,0:03:30.93,Konosuba_Main,REN,0000,0000,0000,,Haruko.
+Dialogue: 0,0:03:30.93,0:03:33.04,Konosuba_Main,JUUZEN,0000,0000,0000,,Who the hell is Haruko?
+Dialogue: 0,0:03:33.55,0:03:35.54,Konosuba_Main,REN,0000,0000,0000,,Haruko is Haru's mother.
+Dialogue: 0,0:03:35.88,0:03:39.20,Konosuba_Main,JUUZEN,0000,0000,0000,,Your brother's mom? She must be beautiful.
+Dialogue: 0,0:03:39.20,0:03:40.30,Konosuba_Main,REN,0000,0000,0000,,Of course.
+Dialogue: 0,0:03:40.30,0:03:40.97,Konosuba_Main,JUUZEN,0000,0000,0000,,Oh?
+Dialogue: 0,0:03:40.97,0:03:42.25,Konosuba_Main,REN,0000,0000,0000,,And she's smart, too.
+Dialogue: 0,0:03:42.25,0:03:43.16,Konosuba_Main,JUUZEN,0000,0000,0000,,Yeah?
+Dialogue: 0,0:03:43.16,0:03:45.47,Konosuba_Main,REN,0000,0000,0000,,When Haruko was my age,
+Dialogue: 0,0:03:45.47,0:03:48.56,Konosuba_Main,REN,0000,0000,0000,,she had already finished her doctoral degree.
+Dialogue: 0,0:03:49.40,0:03:51.07,Konosuba_Main,JUUZEN,0000,0000,0000,,Can I come see her?
+Dialogue: 0,0:03:51.07,0:03:52.22,Konosuba_Main,REN,0000,0000,0000,,No. I won't let you.
+Dialogue: 0,0:03:52.22,0:03:53.34,Konosuba_Main,JUUZEN,0000,0000,0000,,Why not?
+Dialogue: 0,0:03:53.34,0:03:53.98,Konosuba_Main,REN,0000,0000,0000,,There'll be less.
+Dialogue: 0,0:03:53.98,0:03:54.81,Konosuba_Main,JUUZEN,0000,0000,0000,,Less of what?
+Dialogue: 0,0:03:55.25,0:03:58.73,Konosuba_Main,SHIMA,0000,0000,0000,,Brother? Yeah, I'm in the arrival lounge now.
+Dialogue: 0,0:03:59.26,0:04:02.99,Konosuba_Main,SHIMA,0000,0000,0000,,Yeah. He showed me a photo, \Nbut it was an old one.
+Dialogue: 0,0:04:03.78,0:04:08.23,Konosuba_Main,SHIMA,0000,0000,0000,,If Haruko-san contacts you, \Ncan you have her call my cell phone?
+Dialogue: 0,0:04:09.45,0:04:12.04,Konosuba_Main,SHIMA,0000,0000,0000,,Actually, never mind. I think I found her.
+Dialogue: 0,0:04:12.87,0:04:14.97,Konosuba_Main,SHIMA,0000,0000,0000,,Wow... Just like the picture.
+Dialogue: 0,0:04:16.01,0:04:18.29,Konosuba_Main,SHIMA,0000,0000,0000,,Excuse me. You're Haruko-san, right?
+Dialogue: 0,0:04:18.64,0:04:19.41,Konosuba_Main,HARUKO,0000,0000,0000,,Who are you?
+Dialogue: 0,0:04:19.41,0:04:21.37,Konosuba_Main,SHIMA,0000,0000,0000,,I'm Kaidou Shima.
+Dialogue: 0,0:04:21.37,0:04:25.05,Konosuba_Main,SHIMA,0000,0000,0000,,Oh, here. Haru's on the line.
+Dialogue: 0,0:04:25.96,0:04:26.60,Konosuba_Main,HARU,0000,0000,0000,,Mom?
+Dialogue: 0,0:04:26.60,0:04:28.87,Konosuba_Main,HARUKO,0000,0000,0000,,I told you to call me Haruko-san, you idiot!
+Dialogue: 0,0:04:28.87,0:04:29.74,Konosuba_Main,HARU,0000,0000,0000,,Wha—
+Dialogue: 0,0:04:29.74,0:04:31.06,Konosuba_Italics,SHIMA,0000,0000,0000,,She hung up!
+Dialogue: 0,0:04:31.85,0:04:34.45,Konosuba_Italics,SHIMA,0000,0000,0000,,It's been seven years, \Nand that's how she treats her son!
+Dialogue: 0,0:04:34.45,0:04:38.31,Konosuba_Main,HARUKO,0000,0000,0000,,You're Shima, huh? Did you come \Nall the way here to meet me?
+Dialogue: 0,0:04:38.70,0:04:41.37,Konosuba_Main,HARUKO,0000,0000,0000,,Anyway, you've grown.
+Dialogue: 0,0:04:41.37,0:04:45.07,Konosuba_Main,HARUKO,0000,0000,0000,,I've only seen photos of you when you \Nwere little, but I didn't recognize you.
+Dialogue: 0,0:04:47.38,0:04:50.66,Konosuba_Main,SHIMA,0000,0000,0000,,Are you sure you should have hung up on him?
+Dialogue: 0,0:04:52.12,0:04:55.65,Konosuba_Main,HARUKO,0000,0000,0000,,Don't worry about it. \NAnyway, want to get some sushi?
+Dialogue: 0,0:04:52.41,0:04:56.08,Konosuba_Italics,SHIMA,0000,0000,0000,,{\a6}I think I understand why Ren likes her...
+Dialogue: 0,0:04:56.98,0:04:59.54,Konosuba_Main,KIYOKA,0000,0000,0000,,What? Your mom is coming?
+Dialogue: 0,0:04:59.93,0:05:02.89,Konosuba_Main,IKU,0000,0000,0000,,Didn't you say she was working overseas?
+Dialogue: 0,0:05:02.89,0:05:05.32,Konosuba_Main,IKU,0000,0000,0000,,Is she coming back to Japan for work?
+Dialogue: 0,0:05:05.09,0:05:06.09,Gulp_05:05(Ep 10),FX,0000,0000,0000,,Gulp
+Dialogue: 0,0:05:05.32,0:05:06.09,Konosuba_Main,HARU,0000,0000,0000,,Huh?
+Dialogue: 0,0:05:06.48,0:05:08.40,Konosuba_Main,HARU,0000,0000,0000,,Oh... I'm not sure...
+Dialogue: 0,0:05:08.40,0:05:09.85,Konosuba_Italics,HARU,0000,0000,0000,,And that's the question.
+Dialogue: 0,0:05:10.03,0:05:12.85,Konosuba_Italics,HARU,0000,0000,0000,,Why'd she come all the way from Switzerland
+Dialogue: 0,0:05:10.47,0:05:12.58,Konosuba_Main,KIYOKA,0000,0000,0000,,{\a6}You should've told me sooner.
+Dialogue: 0,0:05:12.58,0:05:14.46,Konosuba_Main,KIYOKA,0000,0000,0000,,{\a6}I need to mentally prepare myself.
+Dialogue: 0,0:05:12.85,0:05:15.65,Konosuba_Italics,HARU,0000,0000,0000,,when she's so busy, after \Njust one e-mail from Ren?
+Dialogue: 0,0:05:21.27,0:05:23.01,Konosuba_Main,HARU,0000,0000,0000,,But maybe...
+Dialogue: 0,0:05:23.01,0:05:25.24,Konosuba_Main,HARUKO,0000,0000,0000,,Does this mean you're in heat?
+Dialogue: 0,0:05:27.12,0:05:29.99,Konosuba_Main,HARUKO,0000,0000,0000,,If it's not just Ren, but you, too,
+Dialogue: 0,0:05:29.99,0:05:32.37,Konosuba_Main,HARUKO,0000,0000,0000,,then I'll have to re-discipline you.
+Dialogue: 0,0:05:32.70,0:05:33.96,Konosuba_Main,HARU,0000,0000,0000,,Welcome.
+Dialogue: 0,0:05:33.96,0:05:35.06,Konosuba_Main,KIYOKA,0000,0000,0000,,Whoa, she's beautiful!
+Dialogue: 0,0:05:35.06,0:05:36.12,Konosuba_Main,IKU,0000,0000,0000,,And young!
+Dialogue: 0,0:05:36.36,0:05:39.11,Konosuba_Italics,HARU,0000,0000,0000,,Does she... know?!
+Dialogue: 0,0:05:42.05,0:05:43.00,Konosuba_Main,REN,0000,0000,0000,,Haruko!
+Dialogue: 0,0:05:43.27,0:05:44.46,Konosuba_Main,REN,0000,0000,0000,,You're already here?
+Dialogue: 0,0:05:44.46,0:05:45.64,Konosuba_Main,HARUKO,0000,0000,0000,,I got here a while ago.
+Dialogue: 0,0:05:45.64,0:05:46.34,Konosuba_Main,REN,0000,0000,0000,,Haru!
+Dialogue: 0,0:05:47.06,0:05:50.89,Konosuba_Main,HARU,0000,0000,0000,,She got here before \NI could let you know. Sorry.
+Dialogue: 0,0:05:51.20,0:05:53.54,Konosuba_Main,REN,0000,0000,0000,,You seem well. That's great.
+Dialogue: 0,0:05:53.54,0:05:54.52,Konosuba_Main,HARUKO,0000,0000,0000,,So do you.
+Dialogue: 0,0:05:54.52,0:05:58.14,Konosuba_Main,REN,0000,0000,0000,,How long are you staying in Japan? \NI want to show you Tanuki.
+Dialogue: 0,0:05:58.14,0:06:00.01,Konosuba_Main,HARUKO,0000,0000,0000,,{\a6}It looks like a dog to me.
+Dialogue: 0,0:05:58.87,0:06:00.86,Konosuba_Main,SHIMA,0000,0000,0000,,I feel like his owner has arrived.
+Dialogue: 0,0:06:00.01,0:06:01.54,Konosuba_Main,REN,0000,0000,0000,,{\a6}His name is Tanuki.
+Dialogue: 0,0:06:00.86,0:06:02.86,Konosuba_Main,HARU,0000,0000,0000,,You're not wrong.
+Dialogue: 0,0:06:01.54,0:06:02.86,Konosuba_Main,HARUKO,0000,0000,0000,,{\a6}I see.
+Dialogue: 0,0:06:03.36,0:06:05.06,Konosuba_Main,HARUKO,0000,0000,0000,,Let me get a good look at your face.
+Dialogue: 0,0:06:05.84,0:06:08.57,Konosuba_Main,HARUKO,0000,0000,0000,,I thought you'd be small forever,
+Dialogue: 0,0:06:08.57,0:06:11.41,Konosuba_Main,HARUKO,0000,0000,0000,,but you've grown a lot while \NI haven't been around.
+Dialogue: 0,0:06:11.62,0:06:15.41,Konosuba_Main,HARUKO,0000,0000,0000,,Your voice has changed, too. \NAnd you talk a lot now.
+Dialogue: 0,0:06:16.77,0:06:18.12,Konosuba_Main,REN,0000,0000,0000,,Was I talking too much?
+Dialogue: 0,0:06:18.12,0:06:22.29,Konosuba_Main,HARUKO,0000,0000,0000,,You dork. Nobody said that at all.
+Dialogue: 0,0:06:22.29,0:06:25.84,Konosuba_Main,HARUKO,0000,0000,0000,,I like your voice. Talk more.
+Dialogue: 0,0:06:24.67,0:06:25.84,Konosuba_Main,SHIMA,0000,0000,0000,,That's it!
+Dialogue: 0,0:06:26.58,0:06:27.88,Konosuba_Main,HARU,0000,0000,0000,,What's wrong, Shima?
+Dialogue: 0,0:06:28.32,0:06:29.93,Konosuba_Main,SHIMA,0000,0000,0000,,Oh... Nothing.
+Dialogue: 0,0:06:30.36,0:06:34.53,Konosuba_Italics,SHIMA,0000,0000,0000,,I knew our brother was a natural airhead...
+Dialogue: 0,0:06:35.27,0:06:36.42,Konosuba_Italics,SHIMA,0000,0000,0000,,I guess it's hereditary.
+Dialogue: 0,0:06:37.35,0:06:39.17,Konosuba_Italics,SHIMA,0000,0000,0000,,Ren has turned into a cat.
+Dialogue: 0,0:06:40.86,0:06:44.69,Konosuba_Main,HARU,0000,0000,0000,,Ren, go get changed and wash your hands. \NIt's almost time for dinner.
+Dialogue: 0,0:06:44.96,0:06:46.08,Konosuba_Main,REN,0000,0000,0000,,Okay.
+Dialogue: 0,0:06:46.08,0:06:49.87,Konosuba_Main,HARUKO,0000,0000,0000,,Well, I'm going to rest at a hotel for today.
+Dialogue: 0,0:06:49.87,0:06:52.78,Konosuba_Main,HARUKO,0000,0000,0000,,Ren, I'll hear all of your stories later.
+Dialogue: 0,0:06:53.10,0:06:56.50,Konosuba_Main,REN,0000,0000,0000,,A hotel? You're not staying here?
+Dialogue: 0,0:06:56.50,0:06:59.83,Konosuba_Main,HARUKO,0000,0000,0000,,Yeah, right. I also came to \NJapan to work, you know.
+Dialogue: 0,0:07:00.14,0:07:02.17,Disappointment_07:00(Ep 10),FX,0000,0000,0000,,{\fad(458,1)}Disappointment
+Dialogue: 0,0:07:00.19,0:07:01.94,Konosuba_Main,REN,0000,0000,0000,,Oh...
+Dialogue: 0,0:07:03.72,0:07:09.15,Konosuba_Main,HARU,0000,0000,0000,,Well, you know, Ren... I'm sure \NHaruko-san is busy with work.
+Dialogue: 0,0:07:09.15,0:07:10.53,Konosuba_Main,SHIMA,0000,0000,0000,,Excuse me, Haruko-san...
+Dialogue: 0,0:07:10.97,0:07:14.87,Konosuba_Main,SHIMA,0000,0000,0000,,Aki's going to be staying with \Nour grandparents for a while,
+Dialogue: 0,0:07:14.87,0:07:18.47,Konosuba_Main,SHIMA,0000,0000,0000,,and I'll hardly be at home \Nbecause of school and work.
+Dialogue: 0,0:07:18.91,0:07:22.98,Konosuba_Main,SHIMA,0000,0000,0000,,And since Haru's busy with the café, too, \NI think Ren has been lonely lately.
+Dialogue: 0,0:07:23.33,0:07:24.60,Konosuba_Main,HARUKO,0000,0000,0000,,So what?
+Dialogue: 0,0:07:24.60,0:07:26.98,Konosuba_Main,SHIMA,0000,0000,0000,,If you don't mind our squalid household of men,
+Dialogue: 0,0:07:26.98,0:07:28.98,Konosuba_Main,SHIMA,0000,0000,0000,,would you be willing to say here?
+Dialogue: 0,0:07:28.27,0:07:30.80,Konosuba_Main,HARU,0000,0000,0000,,Oh, lord...
+Dialogue: 0,0:07:29.54,0:07:30.89,Konosuba_Main,SHIMA,0000,0000,0000,,Right, Ren?
+Dialogue: 0,0:07:30.89,0:07:32.49,Konosuba_Main,REN,0000,0000,0000,,Yeah.
+Dialogue: 0,0:07:34.31,0:07:36.87,Konosuba_Main,HARUKO,0000,0000,0000,,Fine. I'll cancel my hotel reservation.
+Dialogue: 0,0:07:37.91,0:07:38.99,Konosuba_Italics,HARUKO,0000,0000,0000,,Sheesh...
+Dialogue: 0,0:07:39.50,0:07:43.50,Konosuba_Italics,HARUKO,0000,0000,0000,,Someone's been teaching him to \Nact like a baby while I've been gone.
+Dialogue: 0,0:07:43.86,0:07:47.00,Konosuba_Main,SHIMA,0000,0000,0000,,Should we have Haruko-san \Nstay in the Japanese-style room?
+Dialogue: 0,0:07:47.18,0:07:51.47,Konosuba_Main,REN,0000,0000,0000,,She can use my room. \NI don't use it much, anyway.
+Dialogue: 0,0:07:51.87,0:07:55.47,Konosuba_Main,HARUKO,0000,0000,0000,,You don't use it? \NWhere on earth do you sleep?
+Dialogue: 0,0:07:55.85,0:07:57.58,Konosuba_Main,REN,0000,0000,0000,,Over there in Haru's room.
+Dialogue: 0,0:07:57.58,0:07:59.52,Konosuba_Main,HARUKO,0000,0000,0000,,I see...
+Dialogue: 0,0:07:59.52,0:08:01.77,Konosuba_Main,HARUKO,0000,0000,0000,,It looks like I will have to re-discipline you.
+Dialogue: 0,0:08:02.23,0:08:04.52,Konosuba_Main,HARU,0000,0000,0000,,Y-You've got it all wrong!
+Dialogue: 0,0:08:05.04,0:08:09.10,Konosuba_Main,REN,0000,0000,0000,,Haru's bed is big, and I don't \Nmove much in my sleep.
+Dialogue: 0,0:08:09.10,0:08:11.13,Konosuba_Main,HARU,0000,0000,0000,,Ren, shut up for a second!
+Dialogue: 0,0:08:11.13,0:08:12.03,Konosuba_Main,HARUKO,0000,0000,0000,,Sit!
+Dialogue: 0,0:08:13.73,0:08:16.28,Konosuba_Main,SHIMA,0000,0000,0000,,This isn't self-destruction. \NIt's... friendly fire?
+Dialogue: 0,0:08:16.86,0:08:19.79,Konosuba_Main,HARUKO,0000,0000,0000,,I was worried since you \Nsent me a weird e-mail,
+Dialogue: 0,0:08:20.20,0:08:23.83,Konosuba_Main,HARUKO,0000,0000,0000,,but there's no way Haru \Nwouldn't notice if you were sick.
+Dialogue: 0,0:08:23.83,0:08:24.75,Konosuba_Main,REN,0000,0000,0000,,That was...
+Dialogue: 0,0:08:24.98,0:08:26.79,Konosuba_Main,HARUKO,0000,0000,0000,,Were you able to resolve it?
+Dialogue: 0,0:08:27.31,0:08:30.30,Konosuba_Main,REN,0000,0000,0000,,Yeah. Sorry for making you worry.
+Dialogue: 0,0:08:30.30,0:08:33.88,Konosuba_Main,HARUKO,0000,0000,0000,,Don't worry about it. It's been \Na year and a half since I saw you.
+Dialogue: 0,0:08:34.28,0:08:36.30,Konosuba_Main,HARUKO,0000,0000,0000,,I wanted to see you again.
+Dialogue: 0,0:08:36.50,0:08:39.05,Konosuba_Main,HARUKO,0000,0000,0000,,Haru's memory seems to have returned, too.
+Dialogue: 0,0:08:39.71,0:08:43.14,Konosuba_Main,HARUKO,0000,0000,0000,,This reminds me of the summer seven \Nyears ago, when you were both at home.
+Dialogue: 0,0:08:44.91,0:08:49.57,Konosuba_Main,REN,0000,0000,0000,,If that's what you think, I don't think anything \Nhas changed between me and Haru.
+Dialogue: 0,0:08:49.92,0:08:53.59,Konosuba_Main,REN,0000,0000,0000,,In Haru's mind, I'm still that little boy.
+Dialogue: 0,0:08:54.63,0:08:56.40,Konosuba_Main,HARUKO,0000,0000,0000,,You don't want to be treated like a child?
+Dialogue: 0,0:08:56.82,0:08:58.07,Konosuba_Main,REN,0000,0000,0000,,I don't know.
+Dialogue: 0,0:08:58.46,0:09:00.75,Konosuba_Main,REN,0000,0000,0000,,Haru is quick to baby me,
+Dialogue: 0,0:09:00.75,0:09:03.86,Konosuba_Main,REN,0000,0000,0000,,but he says it's normal.
+Dialogue: 0,0:09:03.86,0:09:06.08,Konosuba_Main,HARUKO,0000,0000,0000,,Then there's nothing to worry about.
+Dialogue: 0,0:09:06.30,0:09:10.90,Konosuba_Main,HARUKO,0000,0000,0000,,He seems to be babying you, but he's \Nactually being dependent on you.
+Dialogue: 0,0:09:12.61,0:09:16.26,Konosuba_Main,HARUKO,0000,0000,0000,,Surely you've noticed by now \Nthat Haru likes to do that.
+Dialogue: 0,0:09:16.55,0:09:19.80,Konosuba_Main,REN,0000,0000,0000,,But why hasn't he said anything to you, then?
+Dialogue: 0,0:09:21.68,0:09:26.24,Konosuba_Main,HARUKO,0000,0000,0000,,Haru prefers you, both to depend on \Nand to be depended on.
+Dialogue: 0,0:09:30.60,0:09:34.07,Konosuba_Main,HARU,0000,0000,0000,,Ren, it's late. I'm about to go to bed.
+Dialogue: 0,0:09:36.36,0:09:38.97,Konosuba_Main,HARU,0000,0000,0000,,You were talking for quite a while.
+Dialogue: 0,0:09:38.97,0:09:41.43,Konosuba_Main,HARU,0000,0000,0000,,I guess you and Haruko-san are close.
+Dialogue: 0,0:09:41.93,0:09:43.81,Konosuba_Main,REN,0000,0000,0000,,There's something I find strange.
+Dialogue: 0,0:09:44.74,0:09:49.82,Konosuba_Main,REN,0000,0000,0000,,You and Haruko are mother and son, \Nbut you hardly see each other or talk.
+Dialogue: 0,0:09:49.82,0:09:53.64,Konosuba_Main,REN,0000,0000,0000,,It's not as if you don't get along, \Nthough, or that you don't care.
+Dialogue: 0,0:09:53.64,0:09:54.46,Konosuba_Main,HARU,0000,0000,0000,,Huh?
+Dialogue: 0,0:09:54.46,0:09:59.02,Konosuba_Main,HARU,0000,0000,0000,,Isn't this how most grown \Nmen and their mothers are?
+Dialogue: 0,0:09:59.02,0:10:02.62,Konosuba_Main,HARU,0000,0000,0000,,As long as you know the other \Nis doing well, it's fine.
+Dialogue: 0,0:10:02.62,0:10:04.22,Konosuba_Main,REN,0000,0000,0000,,Really?
+Dialogue: 0,0:10:04.22,0:10:08.57,Konosuba_Main,HARU,0000,0000,0000,,There's no such thing as a child \Nwho doesn't like their own parents.
+Dialogue: 0,0:10:08.94,0:10:13.50,Konosuba_Main,HARU,0000,0000,0000,,When she suddenly told me \Nto leave Canada for Japan,
+Dialogue: 0,0:10:13.50,0:10:16.86,Konosuba_Main,HARU,0000,0000,0000,,I was mad that she'd made \Nthe decision for me.
+Dialogue: 0,0:10:17.51,0:10:19.68,Konosuba_Main,HARU,0000,0000,0000,,But now I know she did it for my sake...
+Dialogue: 0,0:10:20.81,0:10:21.82,Konosuba_Main,HARU,0000,0000,0000,,What's wrong?
+Dialogue: 0,0:10:22.08,0:10:23.24,Konosuba_Main,REN,0000,0000,0000,,I'm going to sleep.
+Dialogue: 0,0:10:23.24,0:10:27.60,Konosuba_Main,HARU,0000,0000,0000,,Oh, so after I waited up for you, \Nyou don't want to talk to me?
+Dialogue: 0,0:10:26.11,0:10:30.66,Konosuba_Italics,REN,0000,0000,0000,,{\a6}These moments make me feel like Haru \Nand I are different in every way.
+Dialogue: 0,0:10:31.25,0:10:35.13,Konosuba_Italics,REN,0000,0000,0000,,{\a6}If what Haru says is true, \Nthen what am I doing here?
+Dialogue: 0,0:10:36.13,0:10:39.97,Konosuba_Main,HARU,0000,0000,0000,,Goodnight, Ren. It's great that \NHaruko-san came to visit, huh?
+Dialogue: 0,0:10:40.80,0:10:42.78,Konosuba_Main,REN,0000,0000,0000,,Was I acting that excited?
+Dialogue: 0,0:10:42.78,0:10:47.52,Konosuba_Main,HARU,0000,0000,0000,,It's been like you couldn't even see me lately.
+Dialogue: 0,0:10:47.52,0:10:48.57,Konosuba_Main,REN,0000,0000,0000,,Sorry.
+Dialogue: 0,0:10:49.14,0:10:51.66,Konosuba_Italics,REN,0000,0000,0000,,After all, I don't have anything.
+Dialogue: 0,0:10:52.25,0:10:54.44,Konosuba_Italics,REN,0000,0000,0000,,I guess my name means "zero" for a reason.
+Dialogue: 0,0:11:00.05,0:11:01.28,Konosuba_Main,AKI,0000,0000,0000,,Hey, welcome home.
+Dialogue: 0,0:11:01.53,0:11:04.58,Konosuba_Main,REN,0000,0000,0000,,Aki, I thought you weren't \Ncoming home for a while.
+Dialogue: 0,0:11:04.58,0:11:08.50,Konosuba_Main,AKI,0000,0000,0000,,What? It's my house. \NI can come home anytime I want.
+Dialogue: 0,0:11:09.08,0:11:11.46,Konosuba_Main,SHIMA,0000,0000,0000,,It's almost Brother's birthday.
+Dialogue: 0,0:11:11.85,0:11:16.29,Konosuba_Main,SHIMA,0000,0000,0000,,He's probably forgotten, but we were \Ntalking about doing something for him.
+Dialogue: 0,0:11:16.61,0:11:19.72,Konosuba_Main,AKI,0000,0000,0000,,He's always such a pain in the ass.
+Dialogue: 0,0:11:19.94,0:11:21.46,Konosuba_Main,REN,0000,0000,0000,,That's not a problem.
+Dialogue: 0,0:11:21.46,0:11:24.47,Konosuba_Main,AKI,0000,0000,0000,,Huh? You've already decided on something?
+Dialogue: 0,0:11:24.47,0:11:25.72,Konosuba_Main,AKI,0000,0000,0000,,What is it?
+Dialogue: 0,0:11:25.72,0:11:30.61,Konosuba_Main,REN,0000,0000,0000,,Haruko said everything Haru does for me \Nis something he wants done for him.
+Dialogue: 0,0:11:30.61,0:11:32.76,Konosuba_Main,SHIMA,0000,0000,0000,,Everything he does for you?
+Dialogue: 0,0:11:32.76,0:11:34.23,Konosuba_Main,REN,0000,0000,0000,,We can just do those things for him.
+Dialogue: 0,0:11:34.44,0:11:36.44,Searching_11:34(Ep 10),TEXT,0000,0000,0000,,Searching past...
+Dialogue: 0,0:11:37.65,0:11:41.53,Konosuba_Main,AKI,0000,0000,0000,,I can't do that! I can't kiss my brother!
+Dialogue: 0,0:11:41.53,0:11:42.77,Konosuba_Main,SHIMA,0000,0000,0000,,Aki, calm down.
+Dialogue: 0,0:11:42.77,0:11:45.95,Konosuba_Main,REN,0000,0000,0000,,I was just answering your question. \NWhy are you acting like that?
+Dialogue: 0,0:11:46.46,0:11:47.95,Konosuba_Main,SHIMA,0000,0000,0000,,By the way, what'd you do last year?
+Dialogue: 0,0:11:47.95,0:11:50.96,Konosuba_Main,REN,0000,0000,0000,,I made dinner. It was just curry, though.
+Dialogue: 0,0:11:50.96,0:11:52.46,Konosuba_Main,SHIMA,0000,0000,0000,,Ren's cooking...
+Dialogue: 0,0:11:52.46,0:11:55.00,Konosuba_Main,SHIMA,0000,0000,0000,,I bet he really enjoyed that.
+Dialogue: 0,0:11:55.25,0:11:57.71,Konosuba_Main,REN,0000,0000,0000,,Yeah. Since then, he's said...
+Dialogue: 0,0:11:58.24,0:12:00.01,Konosuba_Flashback,HARU,0000,0000,0000,,Your curry is the best.
+Dialogue: 0,0:12:00.24,0:12:02.62,Konosuba_Main,REN,0000,0000,0000,,...and hasn't made it again.
+Dialogue: 0,0:12:02.62,0:12:05.22,Konosuba_Main,AKI,0000,0000,0000,,No wonder he never makes us any.
+Dialogue: 0,0:12:05.48,0:12:07.39,Konosuba_Main,AKI,0000,0000,0000,,That's good enough for me.
+Dialogue: 0,0:12:07.39,0:12:10.45,Konosuba_Main,AKI,0000,0000,0000,,Let's throw a curry party for his birthday.
+Dialogue: 0,0:12:10.45,0:12:12.66,Konosuba_Main,SHIMA,0000,0000,0000,,You just want to eat it yourself.
+Dialogue: 0,0:12:12.66,0:12:13.38,Konosuba_Main,HARU,0000,0000,0000,,Ren.
+Dialogue: 0,0:12:14.02,0:12:14.67,Konosuba_Main,REN,0000,0000,0000,,What?
+Dialogue: 0,0:12:14.67,0:12:17.23,Konosuba_Main,HARU,0000,0000,0000,,Mikiko-san's at the house.
+Dialogue: 0,0:12:17.39,0:12:18.35,Konosuba_Main,REN,0000,0000,0000,,Mikiko?
+Dialogue: 0,0:12:18.35,0:12:22.65,Konosuba_Main,HARU,0000,0000,0000,,She must be here to see Haruko-san. \NCould you get some tea for them?
+Dialogue: 0,0:12:23.05,0:12:24.00,Konosuba_Main,REN,0000,0000,0000,,Okay.
+Dialogue: 0,0:12:25.04,0:12:27.62,Konosuba_Main,MIKIKO,0000,0000,0000,,I looked into that matter for you.
+Dialogue: 0,0:12:28.40,0:12:32.03,Konosuba_Main,MIKIKO,0000,0000,0000,,Finding people overseas \Nisn't my specialty, you know.
+Dialogue: 0,0:12:32.03,0:12:34.62,Konosuba_Main,HARUKO,0000,0000,0000,,I'll pay. And?
+Dialogue: 0,0:12:34.89,0:12:36.52,Konosuba_Main,MIKIKO,0000,0000,0000,,The body you were looking for
+Dialogue: 0,0:12:36.52,0:12:40.63,Konosuba_Main,MIKIKO,0000,0000,0000,,was processed as unidentified \Nten years ago in Seattle.
+Dialogue: 0,0:12:40.96,0:12:43.13,Konosuba_Main,MIKIKO,0000,0000,0000,,An Asian woman in her twenties.
+Dialogue: 0,0:12:43.33,0:12:46.94,Konosuba_Main,MIKIKO,0000,0000,0000,,Transported by ambulance from \Na motel in the outskirts of Seattle.
+Dialogue: 0,0:12:46.94,0:12:49.71,Konosuba_Main,MIKIKO,0000,0000,0000,,Died three days later of a drug overdose.
+Dialogue: 0,0:12:49.71,0:12:51.80,Konosuba_Main,MIKIKO,0000,0000,0000,,No ID on her.
+Dialogue: 0,0:12:51.80,0:12:54.64,Konosuba_Main,MIKIKO,0000,0000,0000,,Not on the missing persons list, either.
+Dialogue: 0,0:12:54.64,0:12:56.65,Konosuba_Main,MIKIKO,0000,0000,0000,,What about her case interests you?
+Dialogue: 0,0:12:57.22,0:13:01.18,Konosuba_Main,HARUKO,0000,0000,0000,,I met a newspaper reporter \Nwhile working in Seattle.
+Dialogue: 0,0:13:01.65,0:13:05.66,Konosuba_Main,HARUKO,0000,0000,0000,,His wife was Japanese and had been working \Nas a nurse until a few years earlier.
+Dialogue: 0,0:13:05.66,0:13:07.41,Konosuba_Main,HARUKO,0000,0000,0000,,She had a curious patient.
+Dialogue: 0,0:13:07.87,0:13:10.41,Konosuba_Main,MIKIKO,0000,0000,0000,,A patient? You mean...
+Dialogue: 0,0:13:10.77,0:13:13.13,Konosuba_Main,HARUKO,0000,0000,0000,,Before the woman died,
+Dialogue: 0,0:13:13.13,0:13:16.17,Konosuba_Main,HARUKO,0000,0000,0000,,she said in Japanese that \Nshe sold her child to buy drugs.
+Dialogue: 0,0:13:16.17,0:13:19.17,Konosuba_Main,MIKIKO,0000,0000,0000,,Oh, no... You don't mean her "child" is...
+Dialogue: 0,0:13:19.51,0:13:21.92,Konosuba_Main,HARUKO,0000,0000,0000,,The child's name was "Ren" or "Allen."
+Dialogue: 0,0:13:23.19,0:13:25.57,Konosuba_Main,HARUKO,0000,0000,0000,,She spoke with the police,
+Dialogue: 0,0:13:25.57,0:13:29.26,Konosuba_Main,HARUKO,0000,0000,0000,,but there were no signs that a child \Nhad been living in the motel with her,
+Dialogue: 0,0:13:29.26,0:13:31.52,Konosuba_Main,HARUKO,0000,0000,0000,,and nobody had seen one.
+Dialogue: 0,0:13:31.91,0:13:33.93,Konosuba_Main,HARUKO,0000,0000,0000,,But they'd always wondered about it.
+Dialogue: 0,0:13:34.18,0:13:37.23,Konosuba_Main,MIKIKO,0000,0000,0000,,For crying out loud... \NWhere and when was Ren found?
+Dialogue: 0,0:13:37.63,0:13:41.50,Konosuba_Main,HARUKO,0000,0000,0000,,In a small town thirty \Nkilometers east of Vancouver,
+Dialogue: 0,0:13:41.50,0:13:43.69,Konosuba_Main,HARUKO,0000,0000,0000,,three months after the woman died.
+Dialogue: 0,0:13:44.56,0:13:46.09,Konosuba_Main,MIKIKO,0000,0000,0000,,That's close.
+Dialogue: 0,0:13:46.55,0:13:48.70,Konosuba_Main,MIKIKO,0000,0000,0000,,Are you going to tell him about this?
+Dialogue: 0,0:13:48.91,0:13:53.16,Konosuba_Main,HARUKO,0000,0000,0000,,No. I wanted him to at least \Nknow his own background,
+Dialogue: 0,0:13:53.16,0:13:57.21,Konosuba_Main,HARUKO,0000,0000,0000,,but there's no proof, \Nand it's hardly a pleasant story.
+Dialogue: 0,0:13:57.54,0:14:01.46,Konosuba_Main,HARUKO,0000,0000,0000,,Besides, Ren never talks about what \Nhappened before he was taken in.
+Dialogue: 0,0:14:01.88,0:14:06.01,Konosuba_Main,HARUKO,0000,0000,0000,,If he doesn't want to remember, that's fine. \NIf he's forgotten, that's even better.
+Dialogue: 0,0:14:06.51,0:14:08.39,Konosuba_Main,HARUKO,0000,0000,0000,,He already has a family.
+Dialogue: 0,0:14:08.84,0:14:11.67,Konosuba_Main,HARUKO,0000,0000,0000,,The boy living here is "Kaidou Ren."
+Dialogue: 0,0:14:14.87,0:14:18.04,Konosuba_Italics,REN,0000,0000,0000,,I have hardly any memories from \Nbefore the orphanage took me in.
+Dialogue: 0,0:14:18.50,0:14:23.11,Konosuba_Italics,REN,0000,0000,0000,,Aside from my name and birthday, \Nthere weren't any questions I could answer.
+Dialogue: 0,0:14:23.56,0:14:27.59,Konosuba_Italics,REN,0000,0000,0000,,All I knew was that I was an unwanted child.
+Dialogue: 0,0:14:29.42,0:14:33.26,Konosuba_Italics,REN,0000,0000,0000,,Of everyone I'd ever met, \NHaru was the most persistent.
+Dialogue: 0,0:14:33.82,0:14:37.16,Konosuba_Italics,REN,0000,0000,0000,,So I hit, kicked,
+Dialogue: 0,0:14:37.54,0:14:39.96,Konosuba_Italics,REN,0000,0000,0000,,scratched, and bit.
+Dialogue: 0,0:14:42.31,0:14:45.95,Konosuba_Italics,REN,0000,0000,0000,,I didn't understand why he \Nacted that way toward me.
+Dialogue: 0,0:14:45.95,0:14:50.18,Konosuba_Italics,REN,0000,0000,0000,,It creeped me out. \NKind people frightened me...
+Dialogue: 0,0:14:51.65,0:14:53.18,Konosuba_Main,HARU,0000,0000,0000,,Ren, what's wrong?
+Dialogue: 0,0:14:54.25,0:14:55.68,Konosuba_Main,HARU,0000,0000,0000,,Was Haruko-san not there?
+Dialogue: 0,0:14:56.27,0:14:59.69,Konosuba_Main,REN,0000,0000,0000,,No, she was. They were talking about work.
+Dialogue: 0,0:14:59.69,0:15:02.70,Konosuba_Main,HARU,0000,0000,0000,,I see. You wouldn't want to bother them, then.
+Dialogue: 0,0:15:04.70,0:15:07.44,Konosuba_Main,HARU,0000,0000,0000,,Ren, seriously, what's wrong?
+Dialogue: 0,0:15:14.22,0:15:16.70,Konosuba_Main,HARU,0000,0000,0000,,Ren, where's this service coming from?
+Dialogue: 0,0:15:17.34,0:15:18.40,Konosuba_Main,HARU,0000,0000,0000,,Whoa...
+Dialogue: 0,0:15:18.88,0:15:22.00,Konosuba_Main,HARU,0000,0000,0000,,Right here? What's gotten into you?
+Dialogue: 0,0:15:23.38,0:15:25.19,Konosuba_Main,REN,0000,0000,0000,,Nothing. If you don't want to, that's fine.
+Dialogue: 0,0:15:25.19,0:15:26.46,Konosuba_Main,HARU,0000,0000,0000,,Hey, wait!
+Dialogue: 0,0:15:26.46,0:15:28.80,Konosuba_Main,HARU,0000,0000,0000,,Aw, jeez! Come with me!
+Dialogue: 0,0:15:29.54,0:15:32.08,Konosuba_Main,HARU,0000,0000,0000,,Nobody will be coming here for a while.
+Dialogue: 0,0:15:32.81,0:15:34.55,Konosuba_Main,REN,0000,0000,0000,,Haru, what about the café?
+Dialogue: 0,0:15:34.55,0:15:37.83,Konosuba_Main,HARU,0000,0000,0000,,Aki and Shima are here today. \NThey'll handle the rest.
+Dialogue: 0,0:15:38.23,0:15:39.06,Konosuba_Main,REN,0000,0000,0000,,I see.
+Dialogue: 0,0:15:40.35,0:15:41.72,Konosuba_Italics,HARU,0000,0000,0000,,Is he regressing to his childhood?
+Dialogue: 0,0:15:42.99,0:15:45.06,Konosuba_Main,HARU,0000,0000,0000,,Fine, fine. Do what you want.
+Dialogue: 0,0:15:45.31,0:15:49.96,Konosuba_Italics,HARU,0000,0000,0000,,Since the day he learned \NHaruko-san was coming to Japan,
+Dialogue: 0,0:15:49.96,0:15:53.32,Konosuba_Italics,HARU,0000,0000,0000,,it's felt like someone hit \Nthe reset button on him.
+Dialogue: 0,0:15:53.79,0:15:54.70,Konosuba_Main,REN,0000,0000,0000,,Haru...
+Dialogue: 0,0:15:55.76,0:15:59.33,Konosuba_Main,REN,0000,0000,0000,,Do I not have parents \Nbecause I'm a bad child?
+Dialogue: 0,0:16:01.78,0:16:03.51,Konosuba_Main,HARU,0000,0000,0000,,Huh? What are you—
+Dialogue: 0,0:16:03.51,0:16:04.96,Konosuba_Main,REN,0000,0000,0000,,I've always wondered.
+Dialogue: 0,0:16:05.84,0:16:08.09,Konosuba_Main,REN,0000,0000,0000,,It's not that I wanted my own parents.
+Dialogue: 0,0:16:08.62,0:16:10.88,Konosuba_Main,REN,0000,0000,0000,,I would rather have you instead.
+Dialogue: 0,0:16:11.26,0:16:16.10,Konosuba_Main,REN,0000,0000,0000,,But do I have these strange feelings \Nfor you because I don't have parents?
+Dialogue: 0,0:16:16.56,0:16:19.77,Konosuba_Main,REN,0000,0000,0000,,The Kaidous took me in
+Dialogue: 0,0:16:19.77,0:16:23.08,Konosuba_Main,REN,0000,0000,0000,,to be your younger brother, right?
+Dialogue: 0,0:16:23.81,0:16:27.86,Konosuba_Main,REN,0000,0000,0000,,Aki and Shima live with me \Nlike it's totally natural.
+Dialogue: 0,0:16:28.19,0:16:32.01,Konosuba_Main,REN,0000,0000,0000,,And Haruko, too... They accept me as "Kaidou Ren."
+Dialogue: 0,0:16:32.01,0:16:32.79,Konosuba_Main,HARU,0000,0000,0000,,Ren?
+Dialogue: 0,0:16:33.11,0:16:35.86,Konosuba_Main,REN,0000,0000,0000,,But I don't care about that!
+Dialogue: 0,0:16:36.21,0:16:37.95,Konosuba_Main,REN,0000,0000,0000,,I'm here because
+Dialogue: 0,0:16:37.95,0:16:41.67,Konosuba_Main,REN,0000,0000,0000,,I can only be by your side as "Kaidou Ren"!
+Dialogue: 0,0:16:41.67,0:16:42.51,Konosuba_Main,HARU,0000,0000,0000,,Ren...
+Dialogue: 0,0:16:44.05,0:16:47.30,Konosuba_Main,HARU,0000,0000,0000,,Okay, I get it. I understand.
+Dialogue: 0,0:16:49.23,0:16:52.93,Konosuba_Main,HARU,0000,0000,0000,,Did Haruko-san and Mikiko-san \Nsay something about you?
+Dialogue: 0,0:16:54.16,0:16:56.39,Konosuba_Main,HARU,0000,0000,0000,,If you don't want to tell me, \Nyou don't have to.
+Dialogue: 0,0:16:56.80,0:16:59.42,Konosuba_Main,HARU,0000,0000,0000,,Is it my fault?
+Dialogue: 0,0:16:59.42,0:17:03.39,Konosuba_Main,HARU,0000,0000,0000,,Is it because yesterday I said there's no such \Nthing as a child who hates their own parents?
+Dialogue: 0,0:17:03.61,0:17:04.59,Konosuba_Main,REN,0000,0000,0000,,No—
+Dialogue: 0,0:17:04.59,0:17:06.25,Konosuba_Main,HARU,0000,0000,0000,,Sorry, Ren.
+Dialogue: 0,0:17:06.25,0:17:10.26,Konosuba_Main,HARU,0000,0000,0000,,You were taken from your parents before \Nyou were old enough to understand.
+Dialogue: 0,0:17:10.63,0:17:14.17,Konosuba_Main,HARU,0000,0000,0000,,You didn't understand what it meant \Nto love or hate or be abandoned, right?
+Dialogue: 0,0:17:15.04,0:17:17.63,Konosuba_Main,HARU,0000,0000,0000,,I don't care which family you're a part of.
+Dialogue: 0,0:17:17.88,0:17:19.14,Konosuba_Main,HARU,0000,0000,0000,,Even if you're not a Kaidou,
+Dialogue: 0,0:17:19.14,0:17:24.10,Konosuba_Main,HARU,0000,0000,0000,,as long as you're still the serious \Nand stubborn Ren who loves me,
+Dialogue: 0,0:17:24.10,0:17:26.12,Konosuba_Main,HARU,0000,0000,0000,,I don't care whose kid you are.
+Dialogue: 0,0:17:26.82,0:17:31.67,Konosuba_Main,REN,0000,0000,0000,,The character in my name \Nwas given to me by Haruko.
+Dialogue: 0,0:17:32.43,0:17:34.35,Konosuba_Main,REN,0000,0000,0000,,Doesn't "rei" mean zero?
+Dialogue: 0,0:17:34.74,0:17:37.43,Konosuba_Main,REN,0000,0000,0000,,I thought it was perfect \Nfor me since I had nothing.
+Dialogue: 0,0:17:37.43,0:17:38.18,Konosuba_Main,HARU,0000,0000,0000,,Zero?
+Dialogue: 0,0:17:38.65,0:17:42.43,Konosuba_Main,HARU,0000,0000,0000,,Come to think of it, \NHaruko-san named me, too.
+Dialogue: 0,0:17:43.00,0:17:46.65,Konosuba_Main,HARU,0000,0000,0000,,Things had already fallen apart between \Nher and my dad when I was born.
+Dialogue: 0,0:17:47.19,0:17:49.34,Konosuba_Main,HARU,0000,0000,0000,,She couldn't be bothered anymore,
+Dialogue: 0,0:17:47.19,0:17:57.20,What?_17:47(Ep 10),TEXT,0000,0000,0000,,What? Cooking? \NLaundry? Housework?
+Dialogue: 0,0:17:47.19,0:17:57.20,Finger_17:47(Ep 10),TEXT,0000,0000,0000,,I'm not lifting a single \Nfinger to do any of that.
+Dialogue: 0,0:17:49.34,0:17:52.83,Konosuba_Main,HARU,0000,0000,0000,,so she named me "Haru" just like herself.
+Dialogue: 0,0:17:53.14,0:17:56.27,Konosuba_Main,HARU,0000,0000,0000,,Maybe it was supposed to be \Na way to get revenge, too.
+Dialogue: 0,0:17:56.27,0:17:57.20,Konosuba_Main,REN,0000,0000,0000,,Revenge?
+Dialogue: 0,0:17:57.44,0:18:00.18,Konosuba_Main,HARU,0000,0000,0000,,Every time my father called my name,
+Dialogue: 0,0:18:00.18,0:18:02.79,Konosuba_Main,HARU,0000,0000,0000,,he'd be reminded of the woman he left.
+Dialogue: 0,0:18:03.17,0:18:04.48,Konosuba_Main,REN,0000,0000,0000,,I don't get it.
+Dialogue: 0,0:18:04.48,0:18:05.45,Konosuba_Main,HARU,0000,0000,0000,,Why not?
+Dialogue: 0,0:18:05.45,0:18:08.78,Konosuba_Main,REN,0000,0000,0000,,Because your face is just like Haruko's.
+Dialogue: 0,0:18:09.17,0:18:12.69,Konosuba_Main,REN,0000,0000,0000,,Even if he didn't say your name, \Nhe'd remember her every time he saw you.
+Dialogue: 0,0:18:13.49,0:18:17.47,Konosuba_Main,REN,0000,0000,0000,,Every time I saw Haruko's face, \NI remembered you.
+Dialogue: 0,0:18:19.93,0:18:23.37,Konosuba_Main,HARU,0000,0000,0000,,Ren! You're seriously so cute!
+Dialogue: 0,0:18:20.53,0:18:25.93,Squeeze_18:20(Ep 10),FX,0000,0000,0000,,{\fad(834,1)}Squeeze
+Dialogue: 0,0:18:23.37,0:18:25.93,Konosuba_Main,HARU,0000,0000,0000,,To thank you, I'll tell you something special.
+Dialogue: 0,0:18:26.26,0:18:29.97,Konosuba_Main,HARU,0000,0000,0000,,Your name doesn't mean zero.
+Dialogue: 0,0:18:29.97,0:18:31.69,Konosuba_Main,REN,0000,0000,0000,,Then what does it mean?
+Dialogue: 0,0:18:31.69,0:18:36.51,Konosuba_Main,HARU,0000,0000,0000,,The character "rei" in Japanese \Nmeans "really small."
+Dialogue: 0,0:18:34.02,0:18:37.19,Rei_18:34(Ep 10),TEXT,0000,0000,0000,,Rei
+Dialogue: 0,0:18:36.87,0:18:38.57,Konosuba_Main,HARU,0000,0000,0000,,Sounds like something she'd do, right?
+Dialogue: 0,0:18:39.35,0:18:41.20,Konosuba_Main,HARU,0000,0000,0000,,You really were sma—
+Dialogue: 0,0:18:43.28,0:18:44.70,Konosuba_Main,REN,0000,0000,0000,,Haruko!
+Dialogue: 0,0:18:44.93,0:18:47.43,Konosuba_Main,HARUKO,0000,0000,0000,,What? I'm not an old woman.
+Dialogue: 0,0:18:47.43,0:18:49.45,Konosuba_Main,HARUKO,0000,0000,0000,,You don't have to shout. I can hear you.
+Dialogue: 0,0:18:49.45,0:18:51.08,Konosuba_Main,REN,0000,0000,0000,,My name...
+Dialogue: 0,0:18:51.08,0:18:54.59,Konosuba_Main,HARUKO,0000,0000,0000,,Your name? More importantly, we need to talk.
+Dialogue: 0,0:18:55.21,0:18:57.28,Konosuba_Main,HARUKO,0000,0000,0000,,I wasn't going to tell you,
+Dialogue: 0,0:18:57.93,0:19:00.59,Konosuba_Main,HARUKO,0000,0000,0000,,but I'm partly responsible, too.
+Dialogue: 0,0:19:00.93,0:19:03.36,Konosuba_Flashback,MIKIKO,0000,0000,0000,,{\i1}Are you going to tell him about this?
+Dialogue: 0,0:19:05.78,0:19:09.10,Konosuba_Main,HARUKO,0000,0000,0000,,"April 1. I took in Tanuki."
+Dialogue: 0,0:19:09.41,0:19:12.21,Konosuba_Main,HARUKO,0000,0000,0000,,"Haru says Tanuki isn't a raccoon dog,
+Dialogue: 0,0:19:12.21,0:19:15.36,Konosuba_Main,HARUKO,0000,0000,0000,,so I went to see the raccoon \Ndogs at the nearby zoo."
+Dialogue: 0,0:19:15.90,0:19:19.11,Konosuba_Main,HARUKO,0000,0000,0000,,"Tanuki is not a raccoon dog. \NTanuki is Tanuki."
+Dialogue: 0,0:19:19.11,0:19:21.20,Konosuba_Main,HARUKO,0000,0000,0000,,What's the deal with Tanuki?
+Dialogue: 0,0:19:21.20,0:19:23.37,Konosuba_Main,MIKI,0000,0000,0000,,Oh, my. Is that Ren's essay?
+Dialogue: 0,0:19:23.55,0:19:26.99,Konosuba_Main,HARUKO,0000,0000,0000,,You're too stupid. \NI have no idea what you're saying.
+Dialogue: 0,0:19:27.77,0:19:29.67,Konosuba_Main,REN,0000,0000,0000,,Don't go through my things!
+Dialogue: 0,0:19:30.76,0:19:35.43,Konosuba_Main,HARUKO,0000,0000,0000,,I thought a boy your age would have \Ndirty magazines under his bed.
+Dialogue: 0,0:19:35.43,0:19:37.98,Konosuba_Main,HARUKO,0000,0000,0000,,Why were you hiding that, Ren?
+Dialogue: 0,0:19:37.98,0:19:39.46,Konosuba_Main,REN,0000,0000,0000,,I can do what I want!
+Dialogue: 0,0:19:39.46,0:19:43.02,Konosuba_Main,HARUKO,0000,0000,0000,,Mikiko told me you're having \Nproblems with modern Japanese.
+Dialogue: 0,0:19:39.57,0:19:43.11,Trustee_19:39(Ep 10),TEXT,0000,0000,0000,,{\fad(167,292)}Souryou Academy \NBoard Member
+Dialogue: 0,0:19:43.42,0:19:45.47,Konosuba_Main,HARUKO,0000,0000,0000,,You have no trouble reading or listening,
+Dialogue: 0,0:19:45.47,0:19:48.64,Konosuba_Main,HARUKO,0000,0000,0000,,but when it comes to speaking and writing, \Nyou're worse than a grade school student.
+Dialogue: 0,0:19:48.64,0:19:50.96,Konosuba_Main,REN,0000,0000,0000,,It's not that bad...
+Dialogue: 0,0:19:50.96,0:19:53.62,Konosuba_Main,HARU,0000,0000,0000,,That's right. You're exceptional in other areas.
+Dialogue: 0,0:19:53.62,0:19:55.57,Konosuba_Main,HARUKO,0000,0000,0000,,Shut up, idiot.
+Dialogue: 0,0:19:55.57,0:19:58.92,Konosuba_Main,HARUKO,0000,0000,0000,,Ren, unlike your brother \Nbehind you, you're smart.
+Dialogue: 0,0:19:58.92,0:19:59.65,Konosuba_Main,HARU,0000,0000,0000,,So mean!
+Dialogue: 0,0:20:00.14,0:20:02.66,Konosuba_Main,HARUKO,0000,0000,0000,,All the people who have taught you before now
+Dialogue: 0,0:20:02.66,0:20:05.64,Konosuba_Main,HARUKO,0000,0000,0000,,have been exceptional scholars \Nwith doctoral degrees.
+Dialogue: 0,0:20:05.64,0:20:08.38,Konosuba_Main,HARUKO,0000,0000,0000,,Yet, apparently, your special lectures
+Dialogue: 0,0:20:08.38,0:20:11.16,Konosuba_Main,HARUKO,0000,0000,0000,,were suspended over a single essay.
+Dialogue: 0,0:20:11.33,0:20:14.92,Konosuba_Main,REN,0000,0000,0000,,M-My homeroom teacher said I lack emotion...
+Dialogue: 0,0:20:15.10,0:20:19.90,Konosuba_Main,HARUKO,0000,0000,0000,,I've been letting it slide since you \Nsaid you wanted to live with Haru,
+Dialogue: 0,0:20:20.05,0:20:22.42,Harvard_Grad_20:20(Ep 10),TEXT,0000,0000,0000,,Harvard Graduate
+Dialogue: 0,0:20:20.17,0:20:22.42,IQ_20:20(Ep 10),TEXT,0000,0000,0000,,IQ 185
+Dialogue: 0,0:20:20.21,0:20:22.42,Researcher_20:20(Ep 10),TEXT,0000,0000,0000,,Current CERN Researcher
+Dialogue: 0,0:20:20.38,0:20:22.42,Konosuba_Main,HARUKO,0000,0000,0000,,but this affects my pride.
+Dialogue: 0,0:20:22.66,0:20:24.93,Konosuba_Main,HARU,0000,0000,0000,,Wait, what are you talking about?
+Dialogue: 0,0:20:25.21,0:20:27.78,Konosuba_Main,HARUKO,0000,0000,0000,,It's never too late to start over.
+Dialogue: 0,0:20:27.78,0:20:31.43,Konosuba_Main,HARUKO,0000,0000,0000,,Fortunately, there are plenty of prestigious \Nschools in Switzerland, as well.
+Dialogue: 0,0:20:31.87,0:20:36.39,Konosuba_Main,HARUKO,0000,0000,0000,,The people who've taught you since you \Nwere little are members of CERN, too.
+Dialogue: 0,0:20:36.39,0:20:39.95,Konosuba_Main,HARUKO,0000,0000,0000,,The world's most exceptional \Nphysicists gather there.
+Dialogue: 0,0:20:39.95,0:20:41.96,Konosuba_Main,HARUKO,0000,0000,0000,,There's no better environment for you.
+Dialogue: 0,0:20:42.70,0:20:46.20,Konosuba_Main,HARUKO,0000,0000,0000,,I'm taking you back to Switzerland with me.
+Dialogue: 0,0:20:47.08,0:20:48.44,Konosuba_Main,HARU,0000,0000,0000,,What?!
+Dialogue: 0,0:20:48.98,0:20:50.95,Konosuba_Main,HARUKO,0000,0000,0000,,You got a problem with that?
+Dialogue: 0,0:20:51.82,0:20:55.13,Konosuba_Italics,HARU,0000,0000,0000,,How did it suddenly come to this?
+Dialogue: 0,0:22:27.51,0:22:28.82,Konosuba_Main,SHIMA,0000,0000,0000,,A scream?
+Dialogue: 0,0:22:28.82,0:22:31.51,Konosuba_Main,AKI,0000,0000,0000,,Bro's probably up to something stupid again.
+Dialogue: 0,0:22:31.93,0:22:35.52,Konosuba_Main,HARU,0000,0000,0000,,Ow! She punched me as hard as she could...
+Dialogue: 0,0:22:35.95,0:22:39.15,Konosuba_Main,REN,0000,0000,0000,,That's because you called \NHaruko a rotten old hag.
+Dialogue: 0,0:22:39.15,0:22:43.27,Konosuba_Main,HARU,0000,0000,0000,,Yeah, because she suddenly announced \Nthat she's taking you to Switzerland!
+Dialogue: 0,0:22:43.68,0:22:45.40,Konosuba_Flashback,HARU,0000,0000,0000,,What are you talking about, \Nyou rotten old ha—
+Dialogue: 0,0:22:46.21,0:22:47.86,Omitted_22:46(Ep 10),TEXT,0000,0000,0000,,{\fad(208,1)}The rest omitted.
+Dialogue: 0,0:22:48.40,0:22:51.34,Konosuba_Main,REN,0000,0000,0000,,Yeah, that was an impressive right straight.
+Dialogue: 0,0:22:52.13,0:22:53.59,Konosuba_Main,REN,0000,0000,0000,,It's okay.
+Dialogue: 0,0:22:53.59,0:22:57.79,Konosuba_Main,REN,0000,0000,0000,,I'm not going to Switzerland, \Nand I'm not leaving you.
+Dialogue: 0,0:22:57.99,0:22:58.87,Konosuba_Main,HARU,0000,0000,0000,,Ren...
+Dialogue: 0,0:22:59.79,0:23:01.28,Konosuba_Main,HARU,0000,0000,0000,,You're right.
+Dialogue: 0,0:23:01.28,0:23:05.27,Konosuba_Main,HARU,0000,0000,0000,,I can't imagine living without you.
+Dialogue: 0,0:23:05.27,0:23:08.05,Konosuba_Main,HARU,0000,0000,0000,,If you left me, I'd die of loneliness.
+Dialogue: 0,0:23:08.44,0:23:12.32,Konosuba_Main,MIKIKO,0000,0000,0000,,Die of loneliness? \NIs your oldest son a rabbit?
+Dialogue: 0,0:23:13.26,0:23:14.30,Konosuba_Main,HARUKO,0000,0000,0000,,Whatever.
+Dialogue: 0,0:23:14.62,0:23:16.71,Konosuba_Main,HARUKO,0000,0000,0000,,I'll be staying a while longer.
+Dialogue: 0,0:23:16.71,0:23:19.31,Konosuba_Main,HARUKO,0000,0000,0000,,Ren, you and I will have a \Nnice, long chat tomorrow.
+Dialogue: 0,0:23:19.75,0:23:20.54,Konosuba_Main,REN,0000,0000,0000,,Got it.
+Dialogue: 0,0:23:20.54,0:23:22.31,Konosuba_Main,HARU,0000,0000,0000,,Got what?
+Dialogue: 0,0:23:22.64,0:23:24.85,Konosuba_Italics,HARU,0000,0000,0000,,{\a6}Out of the pan and into the fire...
+Dialogue: 0,0:23:24.85,0:23:29.53,Konosuba_Italics,HARU,0000,0000,0000,,{\a6}I have a feeling the storm called \NHaruko-san is going to continue.
+Dialogue: 0,0:23:27.55,0:23:30.16,To_be_continued(Ep 10),TEXT,0000,0000,0000,,{\fad(458,1)}To be continued...?
+

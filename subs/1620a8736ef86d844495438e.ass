@@ -1,0 +1,820 @@
+[Script Info]
+Title: Big Order
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: BO,Caxton Bk BT,75,&H00FFFFFF,&H000019FF,&H00000000,&HBE000000,-1,0,0,0,100,100,0,0,1,3.6,0,2,120,120,60,0
+Style: BO_IT,Caxton Bk BT,75,&H00FFFFFF,&H000019FF,&H00000000,&HBE000000,-1,-1,0,0,100,100,0,0,1,3.6,0,2,120,120,60,0
+Style: BO_FB,Caxton Bk BT,75,&H00FFFFFF,&H000019FF,&H00230F00,&HBE000000,-1,0,0,0,100,100,0,0,1,3.6,0,2,120,120,60,0
+Style: Title_EP01,Tamayura-PseudoHandwriting,105,&H00FCFDFE,&H000019FF,&H00434241,&HBE000000,-1,0,0,0,100,200,0,0,1,3.6,0,5,0,0,0,0
+Style: Place_EP02,URLCANTMUXANDSINDALFCANTENCODE,78,&H00E7E4E3,&H000019FF,&H00000101,&H00000000,0,0,0,0,100,100,4.5,0,1,6,0,5,0,0,0,0
+Style: DOOC_EP09,Tamayura-PseudoHandwriting,45,&H00F4F5F4,&H000019FF,&H006A6C6A,&H00000000,0,0,0,0,55,100,0,0,1,0,0,5,0,0,0,0
+Style: BO_TOP,Caxton Bk BT,75,&H00FFFFFF,&H000019FF,&H00000000,&HBE000000,-1,0,0,0,100,100,0,0,1,3.6,0,8,120,120,60,0
+Style: ROM_OP,Fontastique,75,&H00FFFFFF,&H008335CE,&H00FFFFFF,&H80000000,0,0,0,0,100,100,0,0,1,4.5,0,8,75,75,6,1
+Style: EN_OP,Fontastique,75,&H00FFFFFF,&H008335CE,&H00FFFFFF,&H80000000,0,0,0,0,100,100,0,0,1,4.5,0,2,75,75,6,1
+Style: TV_EP09,Tamayura-PseudoHandwriting,45,&H00000000,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,0
+Style: BLOCK_EP09,Tamayura-PseudoHandwriting,60,&H00FBFCFE,&H00FBFCFE,&H00FBFCFE,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 9,0:00:00.62,0:00:04.00,BO_IT,Announ,0,0,0,,Yes, we're just over Osaka Castle. \NPlease take a look.
+Dialogue: 9,0:00:04.00,0:00:07.42,BO_IT,Announ,0,0,0,,As you see, some power has sliced it in two.
+Dialogue: 0,0:00:07.42,0:00:16.84,DOOC_EP09,Screen,0,0,0,,{\fax-0.25\blur0.9\bord2.25\frz8\pos(1122,268.5)\c&H6A6C6A&}Destruction of Osaka Castle
+Dialogue: 1,0:00:07.42,0:00:16.84,DOOC_EP09,Screen,0,0,0,,{\fax-0.25\blur0.9\bord0\frz8\pos(1122,268.5)}Destruction of Osaka Castle
+Dialogue: 2,0:00:07.42,0:00:16.84,DOOC_EP09,Screen,0,0,0,,{\fax-0.25\blur0.9\bord0\frz8\pos(1122,268.5)}Destruction of Osaka Castle
+Dialogue: 3,0:00:07.42,0:00:16.84,DOOC_EP09,Screen,0,0,0,,{\fax-0.25\blur0.9\bord0\frz8\pos(1122,268.5)}Destruction of Osaka Castle
+Dialogue: 9,0:00:07.75,0:00:10.17,BO_IT,Announ,0,0,0,,According to reports we've just received,
+Dialogue: 9,0:00:10.17,0:00:14.30,BO_IT,Announ,0,0,0,,In the Osaka Autonomous Region, \NOsaka Castle has begun to collapse,
+Dialogue: 9,0:00:14.30,0:00:16.84,BO_IT,Announ,0,0,0,,causing massive casualties, \Nwith deaths in the thousands.
+Dialogue: 9,0:00:17.14,0:00:18.76,BO_IT,Announ,0,0,0,,Just before Osaka Castle's collapse,
+Dialogue: 9,0:00:18.76,0:00:22.31,BO_IT,Announ,0,0,0,,cameras caught sight of Hoshimiya Eiji
+Dialogue: 9,0:00:22.31,0:00:24.77,BO_IT,Announ,0,0,0,,entering the tower via the elevator.
+Dialogue: 9,0:00:25.69,0:00:26.85,BO_IT,Announ,0,0,0,,Please take a look.
+Dialogue: 9,0:00:26.85,0:00:29.69,BO_IT,Announ,0,0,0,,The scene is an image of hell, \Nas police, firefighters,
+Dialogue: 9,0:00:29.69,0:00:33.82,BO_IT,Announ,0,0,0,,and other rescue workers struggle to \Nreach and transport the casualties!
+Dialogue: 9,0:00:34.74,0:00:35.53,BO_IT,Announ,0,0,0,,Prior to the collapse,
+Dialogue: 9,0:00:35.53,0:00:38.87,BO_IT,Announ,0,0,0,,UNIGM's Public Safety Division \NVice-Director Hoshimiya Gennai
+Dialogue: 9,0:00:38.87,0:00:44.25,BO_IT,Announ,0,0,0,,met with Hoshimiya Eiji's sister, \NHoshimiya Sena, in the tower.
+Dialogue: 0,0:00:44.25,0:00:49.67,TV_EP09,Screen,0,0,0,,{\blur1.5\fax0.05\c&H79787A&\frx0\fry2\frz358.7\pos(1500,259.5)}HQ Prime Minister
+Dialogue: 1,0:00:44.25,0:00:49.67,TV_EP09,Screen,0,0,0,,{\blur1.5\fax0.05\c&H242325&\frx0\fry2\frz358.7\pos(1500,259.5)}HQ Prime Minister
+Dialogue: 0,0:00:44.25,0:00:49.67,TV_EP09,Screen,0,0,0,,{\blur1.5\bord2.25\xshad3\yshad-0.75\fax0.03\frx0\fry2\frz359\fscx78\fscy100\pos(1545,367.5)\c&H1E1F39&\3c&H1E1F39&\4c&H1E1F39&}Emergency Press Conference
+Dialogue: 1,0:00:44.25,0:00:49.67,TV_EP09,Screen,0,0,0,,{\blur1.5\fax0.03\frx0\fry2\frz359\fscx78\fscy100\pos(1545,367.5)\c&H352DCB&}Emergency Press Conference
+Dialogue: 2,0:00:44.25,0:00:49.67,TV_EP09,Screen,0,0,0,,{\blur1.5\fax0.03\frx0\fry2\frz359\fscx78\fscy100\pos(1545,367.5)\c&H352DCB&}Emergency Press Conference
+Dialogue: 0,0:00:44.66,0:00:49.67,BO_IT,Announ,0,0,0,,Just now, UNIGM Tokyo's Prime \NMinister gave a press conference,
+Dialogue: 9,0:00:49.67,0:00:54.63,BO_IT,Announ,0,0,0,,asserting that Hoshimiya Eiji is the \Nringleader behind the castle's collapse.
+Dialogue: 0,0:00:50.13,0:00:50.17,BLOCK_EP09,Announ,0,0,0,,{\pos(726,-370.56)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:50.13,0:00:50.17,TV_EP09,Announ,0,0,0,,{\pos(727.5,-417.06)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:50.13,0:00:50.17,TV_EP09,Announ,0,0,0,,{\pos(727.5,-417.06)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:50.13,0:00:50.17,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,-345.06)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:50.17,0:00:50.21,BLOCK_EP09,Announ,0,0,0,,{\pos(726,-344.7)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:50.17,0:00:50.21,TV_EP09,Announ,0,0,0,,{\pos(727.5,-391.2)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:50.17,0:00:50.21,TV_EP09,Announ,0,0,0,,{\pos(727.5,-391.2)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:50.17,0:00:50.21,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,-319.2)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:50.21,0:00:50.26,BLOCK_EP09,Announ,0,0,0,,{\pos(726,-319.14)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:50.21,0:00:50.26,TV_EP09,Announ,0,0,0,,{\pos(727.5,-365.64)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:50.21,0:00:50.26,TV_EP09,Announ,0,0,0,,{\pos(727.5,-365.64)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:50.21,0:00:50.26,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,-293.64)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:50.26,0:00:50.30,BLOCK_EP09,Announ,0,0,0,,{\pos(726,-293.37)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:50.26,0:00:50.30,TV_EP09,Announ,0,0,0,,{\pos(727.5,-339.87)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:50.26,0:00:50.30,TV_EP09,Announ,0,0,0,,{\pos(727.5,-339.87)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:50.26,0:00:50.30,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,-267.87)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:50.30,0:00:50.34,BLOCK_EP09,Announ,0,0,0,,{\pos(726,-267.825)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:50.30,0:00:50.34,TV_EP09,Announ,0,0,0,,{\pos(727.5,-314.325)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:50.30,0:00:50.34,TV_EP09,Announ,0,0,0,,{\pos(727.5,-314.325)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:50.30,0:00:50.34,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,-242.325)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:50.34,0:00:50.38,BLOCK_EP09,Announ,0,0,0,,{\pos(726,-242.58)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:50.34,0:00:50.38,TV_EP09,Announ,0,0,0,,{\pos(727.5,-289.08)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:50.34,0:00:50.38,TV_EP09,Announ,0,0,0,,{\pos(727.5,-289.08)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:50.34,0:00:50.38,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,-217.08)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:50.38,0:00:50.42,BLOCK_EP09,Announ,0,0,0,,{\pos(726,-217.365)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:50.38,0:00:50.42,TV_EP09,Announ,0,0,0,,{\pos(727.5,-263.865)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:50.38,0:00:50.42,TV_EP09,Announ,0,0,0,,{\pos(727.5,-263.865)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:50.38,0:00:50.42,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,-191.865)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:50.42,0:00:50.46,BLOCK_EP09,Announ,0,0,0,,{\pos(726,-192.27)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:50.42,0:00:50.46,TV_EP09,Announ,0,0,0,,{\pos(727.5,-238.77)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:50.42,0:00:50.46,TV_EP09,Announ,0,0,0,,{\pos(727.5,-238.77)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:50.42,0:00:50.46,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,-166.77)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:50.46,0:00:50.51,BLOCK_EP09,Announ,0,0,0,,{\pos(726,-167.4)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:50.46,0:00:50.51,TV_EP09,Announ,0,0,0,,{\pos(727.5,-213.9)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:50.46,0:00:50.51,TV_EP09,Announ,0,0,0,,{\pos(727.5,-213.9)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:50.46,0:00:50.51,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,-141.9)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:50.51,0:00:50.55,BLOCK_EP09,Announ,0,0,0,,{\pos(726,-142.77)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:50.51,0:00:50.55,TV_EP09,Announ,0,0,0,,{\pos(727.5,-189.27)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:50.51,0:00:50.55,TV_EP09,Announ,0,0,0,,{\pos(727.5,-189.27)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:50.51,0:00:50.55,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,-117.27)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:50.55,0:00:50.59,BLOCK_EP09,Announ,0,0,0,,{\pos(726,-118.38)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:50.55,0:00:50.59,TV_EP09,Announ,0,0,0,,{\pos(727.5,-164.88)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:50.55,0:00:50.59,TV_EP09,Announ,0,0,0,,{\pos(727.5,-164.88)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:50.55,0:00:50.59,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,-92.88)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:50.59,0:00:50.63,BLOCK_EP09,Announ,0,0,0,,{\pos(726,-94.2)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:50.59,0:00:50.63,TV_EP09,Announ,0,0,0,,{\pos(727.5,-140.7)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:50.59,0:00:50.63,TV_EP09,Announ,0,0,0,,{\pos(727.5,-140.7)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:50.59,0:00:50.63,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,-68.7)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:50.63,0:00:50.67,BLOCK_EP09,Announ,0,0,0,,{\pos(726,-70.2)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:50.63,0:00:50.67,TV_EP09,Announ,0,0,0,,{\pos(727.5,-116.7)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:50.63,0:00:50.67,TV_EP09,Announ,0,0,0,,{\pos(727.5,-116.7)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:50.63,0:00:50.67,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,-44.7)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:50.67,0:00:50.71,BLOCK_EP09,Announ,0,0,0,,{\pos(726,-46.56)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:50.67,0:00:50.71,TV_EP09,Announ,0,0,0,,{\pos(727.5,-93.06)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:50.67,0:00:50.71,TV_EP09,Announ,0,0,0,,{\pos(727.5,-93.06)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:50.67,0:00:50.71,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,-21.06)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:50.71,0:00:50.76,BLOCK_EP09,Announ,0,0,0,,{\pos(726,-23.1)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:50.71,0:00:50.76,TV_EP09,Announ,0,0,0,,{\pos(727.5,-69.6)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:50.71,0:00:50.76,TV_EP09,Announ,0,0,0,,{\pos(727.5,-69.6)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:50.71,0:00:50.76,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,2.4)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:50.76,0:00:50.80,BLOCK_EP09,Announ,0,0,0,,{\pos(726,0)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:50.76,0:00:50.80,TV_EP09,Announ,0,0,0,,{\pos(727.5,-46.5)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:50.76,0:00:50.80,TV_EP09,Announ,0,0,0,,{\pos(727.5,-46.5)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:50.76,0:00:50.80,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,25.5)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:50.80,0:00:50.84,BLOCK_EP09,Announ,0,0,0,,{\pos(726,22.755)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:50.80,0:00:50.84,TV_EP09,Announ,0,0,0,,{\pos(727.5,-23.745)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:50.80,0:00:50.84,TV_EP09,Announ,0,0,0,,{\pos(727.5,-23.745)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:50.80,0:00:50.84,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,48.255)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:50.84,0:00:50.88,BLOCK_EP09,Announ,0,0,0,,{\pos(726,45.225)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:50.84,0:00:50.88,TV_EP09,Announ,0,0,0,,{\pos(727.5,-1.275)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:50.84,0:00:50.88,TV_EP09,Announ,0,0,0,,{\pos(727.5,-1.275)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:50.84,0:00:50.88,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,70.725)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:50.88,0:00:50.92,BLOCK_EP09,Announ,0,0,0,,{\pos(726,67.125)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:50.88,0:00:50.92,TV_EP09,Announ,0,0,0,,{\pos(727.5,20.625)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:50.88,0:00:50.92,TV_EP09,Announ,0,0,0,,{\pos(727.5,20.625)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:50.88,0:00:50.92,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,92.625)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:50.92,0:00:50.96,BLOCK_EP09,Announ,0,0,0,,{\pos(726,88.815)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:50.92,0:00:50.96,TV_EP09,Announ,0,0,0,,{\pos(727.5,42.315)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:50.92,0:00:50.96,TV_EP09,Announ,0,0,0,,{\pos(727.5,42.315)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:50.92,0:00:50.96,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,114.315)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:50.96,0:00:51.01,BLOCK_EP09,Announ,0,0,0,,{\pos(726,110.04)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:50.96,0:00:51.01,TV_EP09,Announ,0,0,0,,{\pos(727.5,63.54)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:50.96,0:00:51.01,TV_EP09,Announ,0,0,0,,{\pos(727.5,63.54)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:50.96,0:00:51.01,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,135.54)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:51.01,0:00:51.05,BLOCK_EP09,Announ,0,0,0,,{\pos(726,130.845)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:51.01,0:00:51.05,TV_EP09,Announ,0,0,0,,{\pos(727.5,84.345)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.01,0:00:51.05,TV_EP09,Announ,0,0,0,,{\pos(727.5,84.345)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.01,0:00:51.05,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,156.345)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:51.05,0:00:51.09,BLOCK_EP09,Announ,0,0,0,,{\pos(726,151.17)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:51.05,0:00:51.09,TV_EP09,Announ,0,0,0,,{\pos(727.5,104.67)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.05,0:00:51.09,TV_EP09,Announ,0,0,0,,{\pos(727.5,104.67)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.05,0:00:51.09,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,176.67)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:51.09,0:00:51.13,BLOCK_EP09,Announ,0,0,0,,{\pos(726,170.985)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:51.09,0:00:51.13,TV_EP09,Announ,0,0,0,,{\pos(727.5,124.485)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.09,0:00:51.13,TV_EP09,Announ,0,0,0,,{\pos(727.5,124.485)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.09,0:00:51.13,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,196.485)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:51.13,0:00:51.17,BLOCK_EP09,Announ,0,0,0,,{\pos(726,190.32)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:51.13,0:00:51.17,TV_EP09,Announ,0,0,0,,{\pos(727.5,143.82)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.13,0:00:51.17,TV_EP09,Announ,0,0,0,,{\pos(727.5,143.82)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.13,0:00:51.17,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,215.82)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:51.17,0:00:51.21,BLOCK_EP09,Announ,0,0,0,,{\pos(726,209.175)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:51.17,0:00:51.21,TV_EP09,Announ,0,0,0,,{\pos(727.5,162.675)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.17,0:00:51.21,TV_EP09,Announ,0,0,0,,{\pos(727.5,162.675)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.17,0:00:51.21,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,234.675)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:51.21,0:00:51.26,BLOCK_EP09,Announ,0,0,0,,{\pos(726,227.505)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:51.21,0:00:51.26,TV_EP09,Announ,0,0,0,,{\pos(727.5,181.005)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.21,0:00:51.26,TV_EP09,Announ,0,0,0,,{\pos(727.5,181.005)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.21,0:00:51.26,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,253.005)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:51.26,0:00:51.30,BLOCK_EP09,Announ,0,0,0,,{\pos(726,245.145)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:51.26,0:00:51.30,TV_EP09,Announ,0,0,0,,{\pos(727.5,198.645)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.26,0:00:51.30,TV_EP09,Announ,0,0,0,,{\pos(727.5,198.645)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.26,0:00:51.30,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,270.645)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:51.30,0:00:51.34,BLOCK_EP09,Announ,0,0,0,,{\pos(726,262.155)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:51.30,0:00:51.34,TV_EP09,Announ,0,0,0,,{\pos(727.5,215.655)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.30,0:00:51.34,TV_EP09,Announ,0,0,0,,{\pos(727.5,215.655)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.30,0:00:51.34,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,287.655)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:51.34,0:00:51.38,BLOCK_EP09,Announ,0,0,0,,{\pos(726,278.655)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:51.34,0:00:51.38,TV_EP09,Announ,0,0,0,,{\pos(727.5,232.155)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.34,0:00:51.38,TV_EP09,Announ,0,0,0,,{\pos(727.5,232.155)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.34,0:00:51.38,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,304.155)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:51.38,0:00:51.42,BLOCK_EP09,Announ,0,0,0,,{\pos(726,294.42)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:51.38,0:00:51.42,TV_EP09,Announ,0,0,0,,{\pos(727.5,247.92)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.38,0:00:51.42,TV_EP09,Announ,0,0,0,,{\pos(727.5,247.92)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.38,0:00:51.42,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,319.92)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:51.42,0:00:51.46,BLOCK_EP09,Announ,0,0,0,,{\pos(726,309.585)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:51.42,0:00:51.46,TV_EP09,Announ,0,0,0,,{\pos(727.5,263.085)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.42,0:00:51.46,TV_EP09,Announ,0,0,0,,{\pos(727.5,263.085)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.42,0:00:51.46,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,335.085)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:51.46,0:00:51.51,BLOCK_EP09,Announ,0,0,0,,{\pos(726,323.97)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:51.46,0:00:51.51,TV_EP09,Announ,0,0,0,,{\pos(727.5,277.47)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.46,0:00:51.51,TV_EP09,Announ,0,0,0,,{\pos(727.5,277.47)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.46,0:00:51.51,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,349.47)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:51.51,0:00:51.55,BLOCK_EP09,Announ,0,0,0,,{\pos(726,337.68)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:51.51,0:00:51.55,TV_EP09,Announ,0,0,0,,{\pos(727.5,291.18)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.51,0:00:51.55,TV_EP09,Announ,0,0,0,,{\pos(727.5,291.18)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.51,0:00:51.55,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,363.18)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:51.55,0:00:51.59,BLOCK_EP09,Announ,0,0,0,,{\pos(726,350.61)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:51.55,0:00:51.59,TV_EP09,Announ,0,0,0,,{\pos(727.5,304.11)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.55,0:00:51.59,TV_EP09,Announ,0,0,0,,{\pos(727.5,304.11)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.55,0:00:51.59,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,376.11)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:51.59,0:00:51.63,BLOCK_EP09,Announ,0,0,0,,{\pos(726,362.775)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:51.59,0:00:51.63,TV_EP09,Announ,0,0,0,,{\pos(727.5,316.275)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.59,0:00:51.63,TV_EP09,Announ,0,0,0,,{\pos(727.5,316.275)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.59,0:00:51.63,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,388.275)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:51.63,0:00:51.67,BLOCK_EP09,Announ,0,0,0,,{\pos(726,374.235)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:51.63,0:00:51.67,TV_EP09,Announ,0,0,0,,{\pos(727.5,327.735)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.63,0:00:51.67,TV_EP09,Announ,0,0,0,,{\pos(727.5,327.735)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.63,0:00:51.67,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,399.735)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:51.67,0:00:51.71,BLOCK_EP09,Announ,0,0,0,,{\pos(726,384.915)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:51.67,0:00:51.71,TV_EP09,Announ,0,0,0,,{\pos(727.5,338.415)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.67,0:00:51.71,TV_EP09,Announ,0,0,0,,{\pos(727.5,338.415)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.67,0:00:51.71,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,410.415)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:51.71,0:00:51.76,BLOCK_EP09,Announ,0,0,0,,{\pos(726,394.515)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:51.71,0:00:51.76,TV_EP09,Announ,0,0,0,,{\pos(727.5,348.015)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.71,0:00:51.76,TV_EP09,Announ,0,0,0,,{\pos(727.5,348.015)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.71,0:00:51.76,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,420.015)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:51.76,0:00:51.80,BLOCK_EP09,Announ,0,0,0,,{\pos(726,403.515)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:51.76,0:00:51.80,TV_EP09,Announ,0,0,0,,{\pos(727.5,357.015)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.76,0:00:51.80,TV_EP09,Announ,0,0,0,,{\pos(727.5,357.015)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.76,0:00:51.80,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,429.015)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:51.80,0:00:51.84,BLOCK_EP09,Announ,0,0,0,,{\pos(726,411.63)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:51.80,0:00:51.84,TV_EP09,Announ,0,0,0,,{\pos(727.5,365.13)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.80,0:00:51.84,TV_EP09,Announ,0,0,0,,{\pos(727.5,365.13)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.80,0:00:51.84,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,437.13)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:51.84,0:00:51.88,BLOCK_EP09,Announ,0,0,0,,{\pos(726,418.755)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:51.84,0:00:51.88,TV_EP09,Announ,0,0,0,,{\pos(727.5,372.255)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.84,0:00:51.88,TV_EP09,Announ,0,0,0,,{\pos(727.5,372.255)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.84,0:00:51.88,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,444.255)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:51.88,0:00:51.92,BLOCK_EP09,Announ,0,0,0,,{\pos(726,424.95)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:51.88,0:00:51.92,TV_EP09,Announ,0,0,0,,{\pos(727.5,378.45)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.88,0:00:51.92,TV_EP09,Announ,0,0,0,,{\pos(727.5,378.45)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.88,0:00:51.92,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,450.45)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:51.92,0:00:51.97,BLOCK_EP09,Announ,0,0,0,,{\pos(726,430.26)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:51.92,0:00:51.97,TV_EP09,Announ,0,0,0,,{\pos(727.5,383.76)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.92,0:00:51.97,TV_EP09,Announ,0,0,0,,{\pos(727.5,383.76)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.92,0:00:51.97,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,455.76)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:51.97,0:00:52.01,BLOCK_EP09,Announ,0,0,0,,{\pos(726,434.76)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:51.97,0:00:52.01,TV_EP09,Announ,0,0,0,,{\pos(727.5,388.26)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.97,0:00:52.01,TV_EP09,Announ,0,0,0,,{\pos(727.5,388.26)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:51.97,0:00:52.01,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,460.26)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:52.01,0:00:52.05,BLOCK_EP09,Announ,0,0,0,,{\pos(726,438.09)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:52.01,0:00:52.05,TV_EP09,Announ,0,0,0,,{\pos(727.5,391.59)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:52.01,0:00:52.05,TV_EP09,Announ,0,0,0,,{\pos(727.5,391.59)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:52.01,0:00:52.05,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,463.59)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:52.05,0:00:52.09,BLOCK_EP09,Announ,0,0,0,,{\pos(726,440.58)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:52.05,0:00:52.09,TV_EP09,Announ,0,0,0,,{\pos(727.5,394.08)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:52.05,0:00:52.09,TV_EP09,Announ,0,0,0,,{\pos(727.5,394.08)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:52.05,0:00:52.09,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,466.08)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:52.09,0:00:52.13,BLOCK_EP09,Announ,0,0,0,,{\pos(726,442.08)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:52.09,0:00:52.13,TV_EP09,Announ,0,0,0,,{\pos(727.5,395.58)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:52.09,0:00:52.13,TV_EP09,Announ,0,0,0,,{\pos(727.5,395.58)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:52.09,0:00:52.13,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,467.58)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:52.13,0:00:52.17,BLOCK_EP09,Announ,0,0,0,,{\pos(726,442.5)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:52.13,0:00:52.17,TV_EP09,Announ,0,0,0,,{\pos(727.5,396)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:52.13,0:00:52.17,TV_EP09,Announ,0,0,0,,{\pos(727.5,396)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:52.13,0:00:52.17,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\blur0.6\pos(727.5,468)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 0,0:00:52.17,0:00:52.88,BLOCK_EP09,Announ,0,0,0,,{\pos(726,442.5)\p1\blur1.5}m 4.5 0 l 486 0 486 141 0 141
+Dialogue: 1,0:00:52.17,0:00:52.88,TV_EP09,Announ,0,0,0,,{\pos(727.5,396)\fscx92\fscy126\c&H554E74&\3c&H554E74&\bord3\blur1.2}Osaka Castle Collapsed
+Dialogue: 2,0:00:52.17,0:00:52.88,TV_EP09,Announ,0,0,0,,{\pos(727.5,396)\fscx92\fscy126\c&H8478DE&\bord0\blur0.9}Osaka Castle Collapsed
+Dialogue: 2,0:00:52.17,0:00:52.88,TV_EP09,Announ,0,0,0,,{\fscx80\fscy80\c&HB4B4B4&\3c&HB4B4B4&\bord0\blur0.6\pos(727.5,468)\bord0.9}Hoshimiya Eiji is \N{\c&H95D1D8&\3c&HB4B4B4&\bord2.4}suspected of being involved
+Dialogue: 9,0:01:11.44,0:01:12.73,BO_IT,Iyo,0,0,0,,It's hot.
+Dialogue: 9,0:01:14.11,0:01:15.40,BO_IT,,0,0,0,,So this is Eiji-sama's...
+Dialogue: 9,0:01:15.61,0:01:18.66,BO,Eiji,0,0,0,,I-Iyo, if you go any further...
+Dialogue: 9,0:01:19.03,0:01:24.20,BO,Iyo,0,0,0,,Eiji-sama, regarding what I said in Izumo, \NI still haven't heard your answer.
+Dialogue: 9,0:01:24.66,0:01:25.83,BO,Iyo,0,0,0,,Eiji-sama,
+Dialogue: 9,0:01:26.29,0:01:27.33,BO,Iyo,0,0,0,,please answer me.
+Dialogue: 0,0:01:30.46,0:01:30.50,Title_EP01,,0,0,0,,{\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 1452 483 b 1650 180 2196 210 2463 471 l 2499 510 2565 582 1476 585)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.46,0:01:30.50,Title_EP01,,0,0,0,,{\4a&HC5&\3a&H1C&\2a&H1C&\1a&H1C&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 1449 483 b 1650 177 2196 210 2463 471 l 2499 510 2568 582 1476 588 m 1476 585 l 2565 582 2499 510 2463 471 b 2196 210 1650 180 1452 483)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.46,0:01:30.50,Title_EP01,,0,0,0,,{\4a&HCC&\3a&H39&\2a&H39&\1a&H39&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 1449 483 b 1647 177 2196 207 2466 468 l 2502 507 2571 585 1473 588 m 1476 588 l 2568 582 2499 510 2463 471 b 2196 210 1650 177 1449 483)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.46,0:01:30.50,Title_EP01,,0,0,0,,{\4a&HD4&\3a&H55&\2a&H55&\1a&H55&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 1446 483 b 1647 174 2199 207 2466 468 l 2502 507 2574 585 1473 591 m 1473 588 l 2571 585 2502 507 2466 468 b 2196 207 1647 177 1449 483)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.46,0:01:30.50,Title_EP01,,0,0,0,,{\4a&HDB&\3a&H71&\2a&H71&\1a&H71&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 1446 483 b 1647 174 2199 204 2466 468 l 2502 507 2580 588 1470 591 m 1473 591 l 2574 585 2502 507 2466 468 b 2199 207 1647 174 1446 483)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.46,0:01:30.50,Title_EP01,,0,0,0,,{\4a&HE2&\3a&H8E&\2a&H8E&\1a&H8E&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 1443 483 b 1647 171 2199 204 2469 465 l 2505 504 2583 588 1470 594 m 1470 591 l 2580 588 2502 507 2466 468 b 2199 204 1647 174 1446 483)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.46,0:01:30.50,Title_EP01,,0,0,0,,{\4a&HE9&\3a&HAA&\2a&HAA&\1a&HAA&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 1443 480 b 1644 171 2199 201 2469 465 l 2505 504 2586 591 1470 594 m 1470 594 l 2583 588 2505 504 2469 465 b 2199 204 1647 171 1443 483)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.46,0:01:30.50,Title_EP01,,0,0,0,,{\4a&HF1&\3a&HC6&\2a&HC6&\1a&HC6&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 1440 480 b 1644 168 2202 201 2472 465 l 2508 504 2589 591 1467 597 m 1470 594 l 2586 591 2505 504 2469 465 b 2199 201 1644 171 1443 480)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.46,0:01:30.50,Title_EP01,,0,0,0,,{\4a&HF8&\3a&HE3&\2a&HE3&\1a&HE3&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 1440 480 b 1644 168 2202 198 2472 462 l 2508 501 2592 594 1467 597 m 1467 597 l 2589 591 2508 504 2472 465 b 2202 201 1644 168 1440 480)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.46,0:01:30.50,Title_EP01,,0,0,0,,{\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 1452 483 b 1650 180 2196 210 2463 471 l 2499 510 2565 582 1476 585)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.46,0:01:30.50,Title_EP01,,0,0,0,,{\4a&HC5&\3a&H1C&\2a&H1C&\1a&H1C&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 1449 483 b 1650 177 2196 210 2463 471 l 2499 510 2568 582 1476 588 m 1476 585 l 2565 582 2499 510 2463 471 b 2196 210 1650 180 1452 483)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.46,0:01:30.50,Title_EP01,,0,0,0,,{\4a&HCC&\3a&H39&\2a&H39&\1a&H39&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 1449 483 b 1647 177 2196 207 2466 468 l 2502 507 2571 585 1473 588 m 1476 588 l 2568 582 2499 510 2463 471 b 2196 210 1650 177 1449 483)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.46,0:01:30.50,Title_EP01,,0,0,0,,{\4a&HD4&\3a&H55&\2a&H55&\1a&H55&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 1446 483 b 1647 174 2199 207 2466 468 l 2502 507 2574 585 1473 591 m 1473 588 l 2571 585 2502 507 2466 468 b 2196 207 1647 177 1449 483)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.46,0:01:30.50,Title_EP01,,0,0,0,,{\4a&HDB&\3a&H71&\2a&H71&\1a&H71&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 1446 483 b 1647 174 2199 204 2466 468 l 2502 507 2580 588 1470 591 m 1473 591 l 2574 585 2502 507 2466 468 b 2199 207 1647 174 1446 483)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.46,0:01:30.50,Title_EP01,,0,0,0,,{\4a&HE2&\3a&H8E&\2a&H8E&\1a&H8E&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 1443 483 b 1647 171 2199 204 2469 465 l 2505 504 2583 588 1470 594 m 1470 591 l 2580 588 2502 507 2466 468 b 2199 204 1647 174 1446 483)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.46,0:01:30.50,Title_EP01,,0,0,0,,{\4a&HE9&\3a&HAA&\2a&HAA&\1a&HAA&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 1443 480 b 1644 171 2199 201 2469 465 l 2505 504 2586 591 1470 594 m 1470 594 l 2583 588 2505 504 2469 465 b 2199 204 1647 171 1443 483)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.46,0:01:30.50,Title_EP01,,0,0,0,,{\4a&HF1&\3a&HC6&\2a&HC6&\1a&HC6&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 1440 480 b 1644 168 2202 201 2472 465 l 2508 504 2589 591 1467 597 m 1470 594 l 2586 591 2505 504 2469 465 b 2199 201 1644 171 1443 480)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.46,0:01:30.50,Title_EP01,,0,0,0,,{\4a&HF8&\3a&HE3&\2a&HE3&\1a&HE3&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 1440 480 b 1644 168 2202 198 2472 462 l 2508 501 2592 594 1467 597 m 1467 597 l 2589 591 2508 504 2472 465 b 2202 201 1644 168 1440 480)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.50,0:01:30.54,Title_EP01,,0,0,0,,{\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 1296 330 b 1362 210 1494 96 1656 69 l 2265 57 b 2448 126 2718 321 2820 537 l 1290 528)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.50,0:01:30.54,Title_EP01,,0,0,0,,{\4a&HC5&\3a&H1C&\2a&H1C&\1a&H1C&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 1296 330 b 1362 210 1494 96 1656 69 l 2265 54 b 2448 126 2718 321 2823 540 l 1287 528 m 1290 528 l 2820 537 b 2718 321 2448 126 2265 57 l 1656 69 b 1494 96 1362 210 1296 330)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.50,0:01:30.54,Title_EP01,,0,0,0,,{\4a&HCC&\3a&H39&\2a&H39&\1a&H39&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 1293 330 b 1359 207 1494 93 1656 66 l 2265 54 b 2448 123 2721 318 2826 540 l 1287 531 m 1287 528 l 2823 540 b 2718 321 2448 126 2265 54 l 1656 69 b 1494 96 1362 210 1296 330)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.50,0:01:30.54,Title_EP01,,0,0,0,,{\4a&HD4&\3a&H55&\2a&H55&\1a&H55&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 1293 330 b 1359 207 1491 93 1656 66 l 2265 51 b 2451 123 2721 318 2826 543 l 1284 531 m 1287 531 l 2826 540 b 2721 318 2448 123 2265 54 l 1656 66 b 1494 93 1359 207 1293 330)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.50,0:01:30.54,Title_EP01,,0,0,0,,{\4a&HDB&\3a&H71&\2a&H71&\1a&H71&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 1290 327 b 1356 207 1491 90 1656 63 l 2265 51 b 2451 120 2724 318 2829 543 l 1284 534 m 1284 531 l 2826 543 b 2721 318 2451 123 2265 51 l 1656 66 b 1491 93 1359 207 1293 330)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.50,0:01:30.54,Title_EP01,,0,0,0,,{\4a&HE2&\3a&H8E&\2a&H8E&\1a&H8E&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 1290 327 b 1356 204 1491 90 1656 63 l 2265 48 b 2451 120 2724 315 2832 546 l 1281 534 m 1284 534 l 2829 543 b 2724 318 2451 120 2265 51 l 1656 63 b 1491 90 1356 207 1290 327)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.50,0:01:30.54,Title_EP01,,0,0,0,,{\4a&HE9&\3a&HAA&\2a&HAA&\1a&HAA&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 1287 327 b 1356 204 1491 87 1656 60 l 2268 48 b 2451 117 2724 315 2835 546 l 1281 537 m 1281 534 l 2832 546 b 2724 315 2451 120 2265 48 l 1656 63 b 1491 90 1356 204 1290 327)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.50,0:01:30.54,Title_EP01,,0,0,0,,{\4a&HF1&\3a&HC6&\2a&HC6&\1a&HC6&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 1287 327 b 1353 204 1488 87 1656 60 l 2268 45 b 2454 117 2727 315 2838 549 l 1278 537 m 1281 537 l 2835 546 b 2724 315 2451 117 2268 48 l 1656 60 b 1491 87 1356 204 1287 327)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.50,0:01:30.54,Title_EP01,,0,0,0,,{\4a&HF8&\3a&HE3&\2a&HE3&\1a&HE3&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 1284 327 b 1353 201 1488 84 1656 57 l 2268 45 b 2454 114 2727 312 2838 549 l 1278 540 m 1278 537 l 2838 549 b 2727 315 2454 117 2268 45 l 1656 60 b 1488 87 1353 204 1287 327)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.50,0:01:30.54,Title_EP01,,0,0,0,,{\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 1296 330 b 1362 210 1494 96 1656 69 l 2265 57 b 2448 126 2718 321 2820 537 l 1290 528)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.50,0:01:30.54,Title_EP01,,0,0,0,,{\4a&HC5&\3a&H1C&\2a&H1C&\1a&H1C&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 1296 330 b 1362 210 1494 96 1656 69 l 2265 54 b 2448 126 2718 321 2823 540 l 1287 528 m 1290 528 l 2820 537 b 2718 321 2448 126 2265 57 l 1656 69 b 1494 96 1362 210 1296 330)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.50,0:01:30.54,Title_EP01,,0,0,0,,{\4a&HCC&\3a&H39&\2a&H39&\1a&H39&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 1293 330 b 1359 207 1494 93 1656 66 l 2265 54 b 2448 123 2721 318 2826 540 l 1287 531 m 1287 528 l 2823 540 b 2718 321 2448 126 2265 54 l 1656 69 b 1494 96 1362 210 1296 330)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.50,0:01:30.54,Title_EP01,,0,0,0,,{\4a&HD4&\3a&H55&\2a&H55&\1a&H55&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 1293 330 b 1359 207 1491 93 1656 66 l 2265 51 b 2451 123 2721 318 2826 543 l 1284 531 m 1287 531 l 2826 540 b 2721 318 2448 123 2265 54 l 1656 66 b 1494 93 1359 207 1293 330)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.50,0:01:30.54,Title_EP01,,0,0,0,,{\4a&HDB&\3a&H71&\2a&H71&\1a&H71&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 1290 327 b 1356 207 1491 90 1656 63 l 2265 51 b 2451 120 2724 318 2829 543 l 1284 534 m 1284 531 l 2826 543 b 2721 318 2451 123 2265 51 l 1656 66 b 1491 93 1359 207 1293 330)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.50,0:01:30.54,Title_EP01,,0,0,0,,{\4a&HE2&\3a&H8E&\2a&H8E&\1a&H8E&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 1290 327 b 1356 204 1491 90 1656 63 l 2265 48 b 2451 120 2724 315 2832 546 l 1281 534 m 1284 534 l 2829 543 b 2724 318 2451 120 2265 51 l 1656 63 b 1491 90 1356 207 1290 327)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.50,0:01:30.54,Title_EP01,,0,0,0,,{\4a&HE9&\3a&HAA&\2a&HAA&\1a&HAA&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 1287 327 b 1356 204 1491 87 1656 60 l 2268 48 b 2451 117 2724 315 2835 546 l 1281 537 m 1281 534 l 2832 546 b 2724 315 2451 120 2265 48 l 1656 63 b 1491 90 1356 204 1290 327)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.50,0:01:30.54,Title_EP01,,0,0,0,,{\4a&HF1&\3a&HC6&\2a&HC6&\1a&HC6&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 1287 327 b 1353 204 1488 87 1656 60 l 2268 45 b 2454 117 2727 315 2838 549 l 1278 537 m 1281 537 l 2835 546 b 2724 315 2451 117 2268 48 l 1656 60 b 1491 87 1356 204 1287 327)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.50,0:01:30.54,Title_EP01,,0,0,0,,{\4a&HF8&\3a&HE3&\2a&HE3&\1a&HE3&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 1284 327 b 1353 201 1488 84 1656 57 l 2268 45 b 2454 114 2727 312 2838 549 l 1278 540 m 1278 537 l 2838 549 b 2727 315 2454 117 2268 45 l 1656 60 b 1488 87 1353 204 1287 327)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.54,0:01:30.59,Title_EP01,,0,0,0,,{\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 1263 456 l 1239 321 1278 258 1299 201 1311 120 1317 84 1395 33 2697 33 b 2874 123 3060 396 3102 546 l 1257 531)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.54,0:01:30.59,Title_EP01,,0,0,0,,{\4a&HC5&\3a&H1C&\2a&H1C&\1a&H1C&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 1260 456 l 1236 321 1278 258 1299 201 1311 120 1317 84 1395 33 2697 33 b 2874 123 3060 396 3105 549 l 1254 531 m 1257 531 l 3102 546 b 3060 396 2874 123 2697 33 l 1395 33 1317 84 1311 120 1299 201 1278 258 1239 321 1263 456)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.54,0:01:30.59,Title_EP01,,0,0,0,,{\4a&HCC&\3a&H39&\2a&H39&\1a&H39&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 1260 456 l 1236 321 1275 258 1296 201 1308 120 1314 81 1395 30 2697 30 b 2877 120 3063 396 3105 549 l 1254 534 m 1254 531 l 3105 549 b 3060 396 2874 123 2697 33 l 1395 33 1317 84 1311 120 1299 201 1278 258 1236 321 1260 456)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.54,0:01:30.59,Title_EP01,,0,0,0,,{\4a&HD4&\3a&H55&\2a&H55&\1a&H55&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 1257 456 l 1233 321 1275 255 1296 201 1308 120 1314 81 1395 30 2697 30 b 2877 120 3063 393 3108 552 l 1251 534 m 1254 534 l 3105 549 b 3063 396 2877 120 2697 30 l 1395 30 1314 81 1308 120 1296 201 1275 258 1236 321 1260 456)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.54,0:01:30.59,Title_EP01,,0,0,0,,{\4a&HDB&\3a&H71&\2a&H71&\1a&H71&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 1257 456 l 1233 321 1272 255 1293 201 1305 120 1311 81 1392 27 2697 27 b 2877 117 3066 393 3111 552 l 1251 537 m 1251 534 l 3108 552 b 3063 393 2877 120 2697 30 l 1395 30 1314 81 1308 120 1296 201 1275 255 1233 321 1257 456)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.54,0:01:30.59,Title_EP01,,0,0,0,,{\4a&HE2&\3a&H8E&\2a&H8E&\1a&H8E&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 1254 456 l 1230 318 1272 255 1293 198 1305 120 1311 81 1392 27 2700 27 b 2880 117 3066 393 3111 555 l 1248 537 m 1251 537 l 3111 552 b 3066 393 2877 117 2697 27 l 1392 27 1311 81 1305 120 1293 201 1272 255 1233 321 1257 456)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.54,0:01:30.59,Title_EP01,,0,0,0,,{\4a&HE9&\3a&HAA&\2a&HAA&\1a&HAA&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 1254 456 l 1230 318 1269 255 1290 198 1302 120 1308 78 1392 24 2700 24 b 2880 117 3069 393 3114 555 l 1248 540 m 1248 537 l 3111 555 b 3066 393 2880 117 2700 27 l 1392 27 1311 81 1305 120 1293 198 1272 255 1230 318 1254 456)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.54,0:01:30.59,Title_EP01,,0,0,0,,{\4a&HF1&\3a&HC6&\2a&HC6&\1a&HC6&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 1251 456 l 1227 318 1269 252 1290 198 1302 117 1308 78 1392 24 2700 24 b 2880 114 3069 393 3117 558 l 1245 540 m 1248 540 l 3114 555 b 3069 393 2880 117 2700 24 l 1392 24 1308 78 1302 120 1290 198 1269 255 1230 318 1254 456)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.54,0:01:30.59,Title_EP01,,0,0,0,,{\4a&HF8&\3a&HE3&\2a&HE3&\1a&HE3&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 1251 456 l 1227 318 1266 252 1287 198 1299 117 1305 78 1392 21 2700 21 b 2883 114 3072 390 3117 558 l 1245 543 m 1245 540 l 3117 558 b 3069 393 2880 114 2700 24 l 1392 24 1308 78 1302 117 1290 198 1269 252 1227 318 1251 456)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.54,0:01:30.59,Title_EP01,,0,0,0,,{\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 1263 456 l 1239 321 1278 258 1299 201 1311 120 1317 84 1395 33 2697 33 b 2874 123 3060 396 3102 546 l 1257 531)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.54,0:01:30.59,Title_EP01,,0,0,0,,{\4a&HC5&\3a&H1C&\2a&H1C&\1a&H1C&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 1260 456 l 1236 321 1278 258 1299 201 1311 120 1317 84 1395 33 2697 33 b 2874 123 3060 396 3105 549 l 1254 531 m 1257 531 l 3102 546 b 3060 396 2874 123 2697 33 l 1395 33 1317 84 1311 120 1299 201 1278 258 1239 321 1263 456)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.54,0:01:30.59,Title_EP01,,0,0,0,,{\4a&HCC&\3a&H39&\2a&H39&\1a&H39&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 1260 456 l 1236 321 1275 258 1296 201 1308 120 1314 81 1395 30 2697 30 b 2877 120 3063 396 3105 549 l 1254 534 m 1254 531 l 3105 549 b 3060 396 2874 123 2697 33 l 1395 33 1317 84 1311 120 1299 201 1278 258 1236 321 1260 456)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.54,0:01:30.59,Title_EP01,,0,0,0,,{\4a&HD4&\3a&H55&\2a&H55&\1a&H55&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 1257 456 l 1233 321 1275 255 1296 201 1308 120 1314 81 1395 30 2697 30 b 2877 120 3063 393 3108 552 l 1251 534 m 1254 534 l 3105 549 b 3063 396 2877 120 2697 30 l 1395 30 1314 81 1308 120 1296 201 1275 258 1236 321 1260 456)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.54,0:01:30.59,Title_EP01,,0,0,0,,{\4a&HDB&\3a&H71&\2a&H71&\1a&H71&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 1257 456 l 1233 321 1272 255 1293 201 1305 120 1311 81 1392 27 2697 27 b 2877 117 3066 393 3111 552 l 1251 537 m 1251 534 l 3108 552 b 3063 393 2877 120 2697 30 l 1395 30 1314 81 1308 120 1296 201 1275 255 1233 321 1257 456)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.54,0:01:30.59,Title_EP01,,0,0,0,,{\4a&HE2&\3a&H8E&\2a&H8E&\1a&H8E&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 1254 456 l 1230 318 1272 255 1293 198 1305 120 1311 81 1392 27 2700 27 b 2880 117 3066 393 3111 555 l 1248 537 m 1251 537 l 3111 552 b 3066 393 2877 117 2697 27 l 1392 27 1311 81 1305 120 1293 201 1272 255 1233 321 1257 456)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.54,0:01:30.59,Title_EP01,,0,0,0,,{\4a&HE9&\3a&HAA&\2a&HAA&\1a&HAA&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 1254 456 l 1230 318 1269 255 1290 198 1302 120 1308 78 1392 24 2700 24 b 2880 117 3069 393 3114 555 l 1248 540 m 1248 537 l 3111 555 b 3066 393 2880 117 2700 27 l 1392 27 1311 81 1305 120 1293 198 1272 255 1230 318 1254 456)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.54,0:01:30.59,Title_EP01,,0,0,0,,{\4a&HF1&\3a&HC6&\2a&HC6&\1a&HC6&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 1251 456 l 1227 318 1269 252 1290 198 1302 117 1308 78 1392 24 2700 24 b 2880 114 3069 393 3117 558 l 1245 540 m 1248 540 l 3114 555 b 3069 393 2880 117 2700 24 l 1392 24 1308 78 1302 120 1290 198 1269 255 1230 318 1254 456)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.54,0:01:30.59,Title_EP01,,0,0,0,,{\4a&HF8&\3a&HE3&\2a&HE3&\1a&HE3&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 1251 456 l 1227 318 1266 252 1287 198 1299 117 1305 78 1392 21 2700 21 b 2883 114 3072 390 3117 558 l 1245 543 m 1245 540 l 3117 558 b 3069 393 2880 114 2700 24 l 1392 24 1308 78 1302 117 1290 198 1269 252 1227 318 1251 456)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.59,0:01:30.63,Title_EP01,,0,0,0,,{\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 999 462 l 993 342 993 228 996 165 1038 141 1056 36 3087 54 b 3237 153 3387 390 3441 582 l 1008 591)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.59,0:01:30.63,Title_EP01,,0,0,0,,{\4a&HC5&\3a&H1C&\2a&H1C&\1a&H1C&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 999 462 l 993 342 993 228 996 165 1038 141 1056 33 3087 54 b 3237 153 3387 390 3444 582 l 1008 594 m 1008 591 l 3441 582 b 3387 390 3237 153 3087 54 l 1056 36 1038 141 996 165 993 228 993 342 999 462)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.59,0:01:30.63,Title_EP01,,0,0,0,,{\4a&HCC&\3a&H39&\2a&H39&\1a&H39&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 996 462 l 990 342 990 228 993 162 1035 138 1053 33 3087 51 b 3240 150 3390 390 3444 585 l 1005 594 m 1008 594 l 3444 582 b 3387 390 3237 153 3087 54 l 1056 33 1038 141 996 165 993 228 993 342 999 462)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.59,0:01:30.63,Title_EP01,,0,0,0,,{\4a&HD4&\3a&H55&\2a&H55&\1a&H55&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 996 462 l 990 342 990 228 993 162 1035 138 1053 30 3087 51 b 3240 150 3390 387 3447 585 l 1005 597 m 1005 594 l 3444 585 b 3390 390 3240 150 3087 51 l 1053 33 1035 138 993 162 990 228 990 342 996 462)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.59,0:01:30.63,Title_EP01,,0,0,0,,{\4a&HDB&\3a&H71&\2a&H71&\1a&H71&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 993 462 l 987 342 987 228 990 162 1032 138 1050 30 3090 48 b 3240 150 3393 387 3450 588 l 1002 597 m 1005 597 l 3447 585 b 3390 387 3240 150 3087 51 l 1053 30 1035 138 993 162 990 228 990 342 996 462)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.59,0:01:30.63,Title_EP01,,0,0,0,,{\4a&HE2&\3a&H8E&\2a&H8E&\1a&H8E&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 993 462 l 987 342 987 228 990 162 1032 135 1050 27 3090 48 b 3243 147 3393 387 3450 588 l 1002 600 m 1002 597 l 3450 588 b 3393 387 3240 150 3090 48 l 1050 30 1032 138 990 162 987 228 987 342 993 462)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.59,0:01:30.63,Title_EP01,,0,0,0,,{\4a&HE9&\3a&HAA&\2a&HAA&\1a&HAA&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 990 462 l 984 342 984 228 987 159 1029 135 1047 27 3090 45 b 3243 147 3396 387 3453 591 l 999 600 m 1002 600 l 3450 588 b 3393 387 3243 147 3090 48 l 1050 27 1032 135 990 162 987 228 987 342 993 462)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.59,0:01:30.63,Title_EP01,,0,0,0,,{\4a&HF1&\3a&HC6&\2a&HC6&\1a&HC6&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 990 462 l 984 342 984 228 987 159 1029 135 1047 24 3090 45 b 3246 144 3396 387 3456 591 l 999 603 m 999 600 l 3453 591 b 3396 387 3243 147 3090 45 l 1047 27 1029 135 987 159 984 228 984 342 990 462)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.59,0:01:30.63,Title_EP01,,0,0,0,,{\4a&HF8&\3a&HE3&\2a&HE3&\1a&HE3&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 987 462 l 981 342 981 228 984 159 1026 132 1047 24 3090 42 b 3246 144 3399 384 3456 594 l 996 603 m 999 603 l 3456 591 b 3396 387 3246 144 3090 45 l 1047 24 1029 135 987 159 984 228 984 342 990 462)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.59,0:01:30.63,Title_EP01,,0,0,0,,{\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 999 462 l 993 342 993 228 996 165 1038 141 1056 36 3087 54 b 3237 153 3387 390 3441 582 l 1008 591)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.59,0:01:30.63,Title_EP01,,0,0,0,,{\4a&HC5&\3a&H1C&\2a&H1C&\1a&H1C&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 999 462 l 993 342 993 228 996 165 1038 141 1056 33 3087 54 b 3237 153 3387 390 3444 582 l 1008 594 m 1008 591 l 3441 582 b 3387 390 3237 153 3087 54 l 1056 36 1038 141 996 165 993 228 993 342 999 462)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.59,0:01:30.63,Title_EP01,,0,0,0,,{\4a&HCC&\3a&H39&\2a&H39&\1a&H39&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 996 462 l 990 342 990 228 993 162 1035 138 1053 33 3087 51 b 3240 150 3390 390 3444 585 l 1005 594 m 1008 594 l 3444 582 b 3387 390 3237 153 3087 54 l 1056 33 1038 141 996 165 993 228 993 342 999 462)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.59,0:01:30.63,Title_EP01,,0,0,0,,{\4a&HD4&\3a&H55&\2a&H55&\1a&H55&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 996 462 l 990 342 990 228 993 162 1035 138 1053 30 3087 51 b 3240 150 3390 387 3447 585 l 1005 597 m 1005 594 l 3444 585 b 3390 390 3240 150 3087 51 l 1053 33 1035 138 993 162 990 228 990 342 996 462)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.59,0:01:30.63,Title_EP01,,0,0,0,,{\4a&HDB&\3a&H71&\2a&H71&\1a&H71&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 993 462 l 987 342 987 228 990 162 1032 138 1050 30 3090 48 b 3240 150 3393 387 3450 588 l 1002 597 m 1005 597 l 3447 585 b 3390 387 3240 150 3087 51 l 1053 30 1035 138 993 162 990 228 990 342 996 462)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.59,0:01:30.63,Title_EP01,,0,0,0,,{\4a&HE2&\3a&H8E&\2a&H8E&\1a&H8E&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 993 462 l 987 342 987 228 990 162 1032 135 1050 27 3090 48 b 3243 147 3393 387 3450 588 l 1002 600 m 1002 597 l 3450 588 b 3393 387 3240 150 3090 48 l 1050 30 1032 138 990 162 987 228 987 342 993 462)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.59,0:01:30.63,Title_EP01,,0,0,0,,{\4a&HE9&\3a&HAA&\2a&HAA&\1a&HAA&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 990 462 l 984 342 984 228 987 159 1029 135 1047 27 3090 45 b 3243 147 3396 387 3453 591 l 999 600 m 1002 600 l 3450 588 b 3393 387 3243 147 3090 48 l 1050 27 1032 135 990 162 987 228 987 342 993 462)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.59,0:01:30.63,Title_EP01,,0,0,0,,{\4a&HF1&\3a&HC6&\2a&HC6&\1a&HC6&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 990 462 l 984 342 984 228 987 159 1029 135 1047 24 3090 45 b 3246 144 3396 387 3456 591 l 999 603 m 999 600 l 3453 591 b 3396 387 3243 147 3090 45 l 1047 27 1029 135 987 159 984 228 984 342 990 462)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.59,0:01:30.63,Title_EP01,,0,0,0,,{\4a&HF8&\3a&HE3&\2a&HE3&\1a&HE3&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 987 462 l 981 342 981 228 984 159 1026 132 1047 24 3090 42 b 3246 144 3399 384 3456 594 l 996 603 m 999 603 l 3456 591 b 3396 387 3246 144 3090 45 l 1047 24 1029 135 987 159 984 228 984 342 990 462)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.63,0:01:30.67,Title_EP01,,0,0,0,,{\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 999 462 l 993 342 993 228 996 165 1038 141 1056 36 3087 54 3246 99 3450 546 1014 534)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.63,0:01:30.67,Title_EP01,,0,0,0,,{\4a&HC5&\3a&H1C&\2a&H1C&\1a&H1C&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 999 462 l 993 342 993 228 996 165 1038 141 1056 33 3087 54 3246 99 3453 549 1014 534 m 1014 534 l 3450 546 3246 99 3087 54 1056 36 1038 141 996 165 993 228 993 342 999 462)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.63,0:01:30.67,Title_EP01,,0,0,0,,{\4a&HCC&\3a&H39&\2a&H39&\1a&H39&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 996 462 l 990 342 990 228 993 162 1035 138 1053 33 3087 51 3249 96 3456 549 1011 537 m 1014 534 l 3453 549 3246 99 3087 54 1056 33 1038 141 996 165 993 228 993 342 999 462)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.63,0:01:30.67,Title_EP01,,0,0,0,,{\4a&HD4&\3a&H55&\2a&H55&\1a&H55&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 996 462 l 990 342 990 228 993 162 1035 138 1053 30 3087 51 3249 96 3456 552 1011 537 m 1011 537 l 3456 549 3249 96 3087 51 1053 33 1035 138 993 162 990 228 990 342 996 462)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.63,0:01:30.67,Title_EP01,,0,0,0,,{\4a&HDB&\3a&H71&\2a&H71&\1a&H71&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 993 462 l 987 342 987 228 990 162 1032 138 1050 30 3087 48 3249 93 3459 552 1008 540 m 1011 537 l 3456 552 3249 96 3087 51 1053 30 1035 138 993 162 990 228 990 342 996 462)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.63,0:01:30.67,Title_EP01,,0,0,0,,{\4a&HE2&\3a&H8E&\2a&H8E&\1a&H8E&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 993 462 l 987 342 987 228 990 162 1032 135 1050 27 3087 48 3252 93 3462 555 1008 540 m 1008 540 l 3459 552 3249 93 3087 48 1050 30 1032 138 990 162 987 228 987 342 993 462)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.63,0:01:30.67,Title_EP01,,0,0,0,,{\4a&HE9&\3a&HAA&\2a&HAA&\1a&HAA&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 990 462 l 984 342 984 228 987 159 1029 135 1047 27 3087 45 3252 90 3465 555 1008 543 m 1008 540 l 3462 555 3252 93 3087 48 1050 27 1032 135 990 162 987 228 987 342 993 462)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.63,0:01:30.67,Title_EP01,,0,0,0,,{\4a&HF1&\3a&HC6&\2a&HC6&\1a&HC6&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 990 462 l 984 342 984 228 987 159 1029 135 1047 24 3090 45 3255 90 3465 558 1005 543 m 1008 543 l 3465 555 3252 90 3087 45 1047 27 1029 135 987 159 984 228 984 342 990 462)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.63,0:01:30.67,Title_EP01,,0,0,0,,{\4a&HF8&\3a&HE3&\2a&HE3&\1a&HE3&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 987 465 l 981 342 981 228 984 159 1026 132 1047 24 3090 42 3255 90 3468 558 1005 546 m 1005 543 l 3465 558 3255 90 3090 45 1047 24 1029 135 987 159 984 228 984 342 990 462)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.63,0:01:30.67,Title_EP01,,0,0,0,,{\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 999 462 l 993 342 993 228 996 165 1038 141 1056 36 3087 54 3246 99 3450 546 1014 534)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.63,0:01:30.67,Title_EP01,,0,0,0,,{\4a&HC5&\3a&H1C&\2a&H1C&\1a&H1C&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 999 462 l 993 342 993 228 996 165 1038 141 1056 33 3087 54 3246 99 3453 549 1014 534 m 1014 534 l 3450 546 3246 99 3087 54 1056 36 1038 141 996 165 993 228 993 342 999 462)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.63,0:01:30.67,Title_EP01,,0,0,0,,{\4a&HCC&\3a&H39&\2a&H39&\1a&H39&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 996 462 l 990 342 990 228 993 162 1035 138 1053 33 3087 51 3249 96 3456 549 1011 537 m 1014 534 l 3453 549 3246 99 3087 54 1056 33 1038 141 996 165 993 228 993 342 999 462)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.63,0:01:30.67,Title_EP01,,0,0,0,,{\4a&HD4&\3a&H55&\2a&H55&\1a&H55&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 996 462 l 990 342 990 228 993 162 1035 138 1053 30 3087 51 3249 96 3456 552 1011 537 m 1011 537 l 3456 549 3249 96 3087 51 1053 33 1035 138 993 162 990 228 990 342 996 462)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.63,0:01:30.67,Title_EP01,,0,0,0,,{\4a&HDB&\3a&H71&\2a&H71&\1a&H71&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 993 462 l 987 342 987 228 990 162 1032 138 1050 30 3087 48 3249 93 3459 552 1008 540 m 1011 537 l 3456 552 3249 96 3087 51 1053 30 1035 138 993 162 990 228 990 342 996 462)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.63,0:01:30.67,Title_EP01,,0,0,0,,{\4a&HE2&\3a&H8E&\2a&H8E&\1a&H8E&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 993 462 l 987 342 987 228 990 162 1032 135 1050 27 3087 48 3252 93 3462 555 1008 540 m 1008 540 l 3459 552 3249 93 3087 48 1050 30 1032 138 990 162 987 228 987 342 993 462)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.63,0:01:30.67,Title_EP01,,0,0,0,,{\4a&HE9&\3a&HAA&\2a&HAA&\1a&HAA&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 990 462 l 984 342 984 228 987 159 1029 135 1047 27 3087 45 3252 90 3465 555 1008 543 m 1008 540 l 3462 555 3252 93 3087 48 1050 27 1032 135 990 162 987 228 987 342 993 462)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.63,0:01:30.67,Title_EP01,,0,0,0,,{\4a&HF1&\3a&HC6&\2a&HC6&\1a&HC6&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 990 462 l 984 342 984 228 987 159 1029 135 1047 24 3090 45 3255 90 3465 558 1005 543 m 1008 543 l 3465 555 3252 90 3087 45 1047 27 1029 135 987 159 984 228 984 342 990 462)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.63,0:01:30.67,Title_EP01,,0,0,0,,{\4a&HF8&\3a&HE3&\2a&HE3&\1a&HE3&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 987 465 l 981 342 981 228 984 159 1026 132 1047 24 3090 42 3255 90 3468 558 1005 546 m 1005 543 l 3465 558 3255 90 3090 45 1047 24 1029 135 987 159 984 228 984 342 990 462)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.67,0:01:30.75,Title_EP01,,0,0,0,,{\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 684 459 l 702 300 732 156 777 120 783 51 3240 42 3390 288 3435 540 660 552)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.67,0:01:30.75,Title_EP01,,0,0,0,,{\4a&HC5&\3a&H1C&\2a&H1C&\1a&H1C&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 684 459 l 702 300 732 156 777 120 783 51 3240 39 3390 288 3438 540 657 555 m 660 552 l 3435 540 3390 288 3240 42 783 51 777 120 732 156 702 300 684 459)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.67,0:01:30.75,Title_EP01,,0,0,0,,{\4a&HCC&\3a&H39&\2a&H39&\1a&H39&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 681 459 l 699 300 729 153 774 117 780 48 3243 39 3393 288 3438 543 657 555 m 657 555 l 3438 540 3390 288 3240 39 783 51 777 120 732 156 702 300 684 459)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.67,0:01:30.75,Title_EP01,,0,0,0,,{\4a&HD4&\3a&H55&\2a&H55&\1a&H55&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 681 459 l 699 300 729 153 774 117 780 48 3243 36 3393 285 3441 543 654 558 m 657 555 l 3438 543 3393 288 3243 39 780 48 774 117 729 153 699 300 681 459)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.67,0:01:30.75,Title_EP01,,0,0,0,,{\4a&HDB&\3a&H71&\2a&H71&\1a&H71&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 678 459 l 696 300 726 153 771 117 777 45 3243 36 3396 285 3441 546 651 558 m 654 558 l 3441 543 3393 285 3243 36 780 48 774 117 729 153 699 300 681 459)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.67,0:01:30.75,Title_EP01,,0,0,0,,{\4a&HE2&\3a&H8E&\2a&H8E&\1a&H8E&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 678 459 l 696 300 726 153 771 117 777 45 3243 33 3396 285 3444 546 651 561 m 651 558 l 3441 546 3396 285 3243 36 777 45 771 117 726 153 696 300 678 459)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.67,0:01:30.75,Title_EP01,,0,0,0,,{\4a&HE9&\3a&HAA&\2a&HAA&\1a&HAA&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 675 456 l 693 300 723 150 768 114 774 42 3246 33 3399 285 3447 549 648 561 m 651 561 l 3444 546 3396 285 3243 33 777 45 771 117 726 153 696 300 678 459)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.67,0:01:30.75,Title_EP01,,0,0,0,,{\4a&HF1&\3a&HC6&\2a&HC6&\1a&HC6&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 675 456 l 693 297 723 150 768 114 774 42 3246 30 3399 285 3447 549 645 564 m 648 561 l 3447 549 3399 285 3246 33 774 42 768 114 723 150 693 300 675 456)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.67,0:01:30.75,Title_EP01,,0,0,0,,{\4a&HF8&\3a&HE3&\2a&HE3&\1a&HE3&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(2,m 672 456 l 690 297 720 150 765 114 771 39 3246 30 3402 285 3450 552 645 564 m 645 564 l 3447 549 3399 285 3246 30 774 42 768 114 723 150 693 297 675 456)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.67,0:01:30.75,Title_EP01,,0,0,0,,{\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 684 459 l 702 300 732 156 777 120 783 51 3240 42 3390 288 3435 540 660 552)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.67,0:01:30.75,Title_EP01,,0,0,0,,{\4a&HC5&\3a&H1C&\2a&H1C&\1a&H1C&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 684 459 l 702 300 732 156 777 120 783 51 3240 39 3390 288 3438 540 657 555 m 660 552 l 3435 540 3390 288 3240 42 783 51 777 120 732 156 702 300 684 459)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.67,0:01:30.75,Title_EP01,,0,0,0,,{\4a&HCC&\3a&H39&\2a&H39&\1a&H39&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 681 459 l 699 300 729 153 774 117 780 48 3243 39 3393 288 3438 543 657 555 m 657 555 l 3438 540 3390 288 3240 39 783 51 777 120 732 156 702 300 684 459)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.67,0:01:30.75,Title_EP01,,0,0,0,,{\4a&HD4&\3a&H55&\2a&H55&\1a&H55&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 681 459 l 699 300 729 153 774 117 780 48 3243 36 3393 285 3441 543 654 558 m 657 555 l 3438 543 3393 288 3243 39 780 48 774 117 729 153 699 300 681 459)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.67,0:01:30.75,Title_EP01,,0,0,0,,{\4a&HDB&\3a&H71&\2a&H71&\1a&H71&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 678 459 l 696 300 726 153 771 117 777 45 3243 36 3396 285 3441 546 651 558 m 654 558 l 3441 543 3393 285 3243 36 780 48 774 117 729 153 699 300 681 459)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.67,0:01:30.75,Title_EP01,,0,0,0,,{\4a&HE2&\3a&H8E&\2a&H8E&\1a&H8E&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 678 459 l 696 300 726 153 771 117 777 45 3243 33 3396 285 3444 546 651 561 m 651 558 l 3441 546 3396 285 3243 36 777 45 771 117 726 153 696 300 678 459)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.67,0:01:30.75,Title_EP01,,0,0,0,,{\4a&HE9&\3a&HAA&\2a&HAA&\1a&HAA&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 675 456 l 693 300 723 150 768 114 774 42 3246 33 3399 285 3447 549 648 561 m 651 561 l 3444 546 3396 285 3243 33 777 45 771 117 726 153 696 300 678 459)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.67,0:01:30.75,Title_EP01,,0,0,0,,{\4a&HF1&\3a&HC6&\2a&HC6&\1a&HC6&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 675 456 l 693 297 723 150 768 114 774 42 3246 30 3399 285 3447 549 645 564 m 648 561 l 3447 549 3399 285 3246 33 774 42 768 114 723 150 693 300 675 456)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.67,0:01:30.75,Title_EP01,,0,0,0,,{\4a&HF8&\3a&HE3&\2a&HE3&\1a&HE3&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(2,m 672 456 l 690 297 720 150 765 114 771 39 3246 30 3402 285 3450 552 645 564 m 645 564 l 3447 549 3399 285 3246 30 774 42 768 114 723 150 693 297 675 456)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.75,0:01:30.84,Title_EP01,,0,0,0,,{\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(1,m 271.5 135 l 295.5 49.5 324 39 334.5 15 1747.5 21 1735.5 243 246 252)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.75,0:01:30.84,Title_EP01,,0,0,0,,{\4a&HC9&\3a&H2A&\2a&H2A&\1a&H2A&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(1,m 270 133.5 l 294 48 322.5 37.5 333 13.5 1749 19.5 1737 244.5 244.5 253.5 m 246 252 l 1735.5 243 1747.5 21 334.5 15 324 39 295.5 49.5 271.5 135)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.75,0:01:30.84,Title_EP01,,0,0,0,,{\4a&HD4&\3a&H55&\2a&H55&\1a&H55&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(1,m 268.5 133.5 l 292.5 46.5 321 36 331.5 12 1750.5 18 1738.5 246 243 255 m 244.5 253.5 l 1737 244.5 1749 19.5 333 13.5 322.5 37.5 294 48 270 133.5)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.75,0:01:30.84,Title_EP01,,0,0,0,,{\4a&HDE&\3a&H80&\2a&H80&\1a&H80&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(1,m 268.5 133.5 l 292.5 46.5 321 36 331.5 9 1753.5 18 1738.5 246 240 258 m 243 255 l 1738.5 246 1750.5 18 331.5 12 321 36 292.5 46.5 268.5 133.5)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.75,0:01:30.84,Title_EP01,,0,0,0,,{\4a&HE9&\3a&HAA&\2a&HAA&\1a&HAA&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(1,m 267 133.5 l 291 45 319.5 34.5 330 7.5 1755 16.5 1740 247.5 238.5 259.5 m 240 258 l 1738.5 246 1753.5 18 331.5 9 321 36 292.5 46.5 268.5 133.5)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.75,0:01:30.84,Title_EP01,,0,0,0,,{\4a&HF4&\3a&HD4&\2a&HD4&\1a&HD4&\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&\clip(1,m 265.5 132 l 289.5 43.5 318 33 328.5 6 1756.5 15 1741.5 249 237 261 m 238.5 259.5 l 1740 247.5 1755 16.5 330 7.5 319.5 34.5 291 45 267 133.5)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.75,0:01:30.84,Title_EP01,,0,0,0,,{\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(1,m 271.5 135 l 295.5 49.5 324 39 334.5 15 1747.5 21 1735.5 243 246 252)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.75,0:01:30.84,Title_EP01,,0,0,0,,{\4a&HC9&\3a&H2A&\2a&H2A&\1a&H2A&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(1,m 270 133.5 l 294 48 322.5 37.5 333 13.5 1749 19.5 1737 244.5 244.5 253.5 m 246 252 l 1735.5 243 1747.5 21 334.5 15 324 39 295.5 49.5 271.5 135)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.75,0:01:30.84,Title_EP01,,0,0,0,,{\4a&HD4&\3a&H55&\2a&H55&\1a&H55&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(1,m 268.5 133.5 l 292.5 46.5 321 36 331.5 12 1750.5 18 1738.5 246 243 255 m 244.5 253.5 l 1737 244.5 1749 19.5 333 13.5 322.5 37.5 294 48 270 133.5)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.75,0:01:30.84,Title_EP01,,0,0,0,,{\4a&HDE&\3a&H80&\2a&H80&\1a&H80&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(1,m 268.5 133.5 l 292.5 46.5 321 36 331.5 9 1753.5 18 1738.5 246 240 258 m 243 255 l 1738.5 246 1750.5 18 331.5 12 321 36 292.5 46.5 268.5 133.5)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.75,0:01:30.84,Title_EP01,,0,0,0,,{\4a&HE9&\3a&HAA&\2a&HAA&\1a&HAA&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(1,m 267 133.5 l 291 45 319.5 34.5 330 7.5 1755 16.5 1740 247.5 238.5 259.5 m 240 258 l 1738.5 246 1753.5 18 331.5 9 321 36 292.5 46.5 268.5 133.5)}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.75,0:01:30.84,Title_EP01,,0,0,0,,{\4a&HF4&\3a&HD4&\2a&HD4&\1a&HD4&\fax-0.16\pos(960,133.5)\blur0.9\bord0\clip(1,m 265.5 132 l 289.5 43.5 318 33 328.5 6 1756.5 15 1741.5 249 237 261 m 238.5 259.5 l 1740 247.5 1755 16.5 330 7.5 319.5 34.5 291 45 267 133.5)}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.84,0:01:33.76,Title_EP01,,0,0,0,,{\fax-0.16\blur4.5\pos(960,133.5)\c&H434241&\3c&H434241&}Order! Uncover the Truth!
+Dialogue: 1,0:01:30.84,0:01:33.76,Title_EP01,,0,0,0,,{\fax-0.16\pos(960,133.5)\blur0.9\bord0}Order! Uncover the Truth!
+Dialogue: 0,0:01:30.08,0:01:33.76,EN_OP,,0,0,0,,{\fad(100,0)\blur6}The field of one-ten-thousandth big order
+Dialogue: 0,0:01:57.28,0:02:01.12,ROM_OP,,0,0,0,,{\fad(100,100)\blur6}ikuoku no kotowari yokubou no ori shikitsumeta
+Dialogue: 0,0:01:57.28,0:02:01.12,EN_OP,,0,0,0,,{\fad(100,100)\blur6}A million truths laid the groundwork for lustful action
+Dialogue: 0,0:02:01.12,0:02:04.54,ROM_OP,,0,0,0,,{\fad(100,100)\blur6}gareki to hokori no machi boku ga inai
+Dialogue: 0,0:02:01.12,0:02:04.54,EN_OP,,0,0,0,,{\fad(100,100)\blur6}In this city of wreckage and dust, I'm nowhere to be found!
+Dialogue: 0,0:02:04.54,0:02:08.08,ROM_OP,,0,0,0,,{\fad(100,100)\blur6}sekijitsu no tsumi ka genjitsu no misogi ka
+Dialogue: 0,0:02:04.54,0:02:08.08,EN_OP,,0,0,0,,{\fad(100,100)\blur6}Whether it be a sin of days old, or a modern day ceremony
+Dialogue: 0,0:02:08.08,0:02:13.42,ROM_OP,,0,0,0,,{\fad(100,100)\blur6}eichi to muchi ka semegi kioku no kakera ga uzuku
+Dialogue: 0,0:02:08.08,0:02:09.75,EN_OP,,0,0,0,,{\fad(100,0)\blur6}We bicker over whether it's wisdom or ignorance,
+Dialogue: 0,0:02:08.08,0:02:13.42,EN_OP,,0,0,0,,{\alpha&HFF&\t(1656,1698,\alpha&H00&)\blur6\fad(0,100)}while fragments of memories ache in pain.
+Dialogue: 0,0:02:14.46,0:02:21.85,ROM_OP,,0,0,0,,{\fad(100,100)\blur6}awaki inochi osanaki yume
+Dialogue: 0,0:02:14.46,0:02:21.85,EN_OP,,0,0,0,,{\fad(100,100)\blur6}Faint lives young dreams
+Dialogue: 0,0:02:21.85,0:02:28.40,ROM_OP,,0,0,0,,{\fad(100,100)\blur6}narikaware shihaisha yo
+Dialogue: 0,0:02:21.85,0:02:28.40,EN_OP,,0,0,0,,{\fad(100,100)\blur6}Act on their behalf, dominator!
+Dialogue: 0,0:02:28.40,0:02:32.07,ROM_OP,,0,0,0,,{\fad(100,100)\blur6}zetsubou o tsunzake big order
+Dialogue: 0,0:02:28.40,0:02:32.07,EN_OP,,0,0,0,,{\fad(100,100)\blur6}Split through despair, big order!
+Dialogue: 0,0:02:32.07,0:02:35.11,ROM_OP,,0,0,0,,{\fad(100,100)\blur6}uragiru dake ga mune o eguru
+Dialogue: 0,0:02:32.07,0:02:35.11,EN_OP,,0,0,0,,{\fad(100,100)\blur6}Traitorous acts alone will gouge your heart.
+Dialogue: 0,0:02:35.11,0:02:38.91,ROM_OP,,0,0,0,,{\fad(100,100)\blur6}metsubou o kutsugaese big order
+Dialogue: 0,0:02:35.11,0:02:38.91,EN_OP,,0,0,0,,{\fad(100,100)\blur6}Overturn this destruction, big order
+Dialogue: 0,0:02:38.91,0:02:44.49,ROM_OP,,0,0,0,,{\fad(100,100)\blur6}sekai o tsunagiawasete
+Dialogue: 0,0:02:38.91,0:02:44.49,EN_OP,,0,0,0,,{\fad(100,100)\blur6}Connect all the world as one!
+Dialogue: 1,0:01:30.08,0:01:33.76,EN_OP,,0,0,0,,{\fad(100,0)\blur1.2\bord0\c&H000000&}The field of one-ten-thousandth big order
+Dialogue: 1,0:01:57.28,0:02:01.12,ROM_OP,,0,0,0,,{\fad(100,100)\blur1.2\bord0\c&HDDCAB7&\t(27,1779,\c&H242424&)}ikuoku no kotowari yokubou no ori shikitsumeta
+Dialogue: 1,0:01:57.28,0:02:01.12,EN_OP,,0,0,0,,{\fad(100,100)\blur1.2\bord0\c&H3A4E47&\t(27,596,\c&H242424&)}A million truths laid the groundwork for lustful action
+Dialogue: 1,0:02:01.12,0:02:04.54,ROM_OP,,0,0,0,,{\fad(100,100)\blur1.2\bord0\c&H242424&}gareki to hokori no machi boku ga inai
+Dialogue: 1,0:02:01.12,0:02:04.54,EN_OP,,0,0,0,,{\fad(100,100)\blur1.2\bord0\c&H242424&}In this city of wreckage and dust, I'm nowhere to be found!
+Dialogue: 1,0:02:04.54,0:02:08.08,ROM_OP,,0,0,0,,{\fad(100,100)\blur1.2\bord0\c&HAA4BB9&\t(775,1025,\c&H278ED0&)\t(1773,1815,\c&HA460B8&)\t(2615,2823,\c&H6B3924&)}sekijitsu no tsumi ka genjitsu no misogi ka
+Dialogue: 1,0:02:04.54,0:02:08.08,EN_OP,,0,0,0,,{\fad(100,100)\blur1.2\bord0\c&HAA4BB9&\t(775,1025,\c&H278ED0&)\t(1773,1815,\c&HA460B8&)\t(2615,2823,\c&H6B3924&)}Whether it be a sin of days old, or a modern day ceremony
+Dialogue: 1,0:02:08.08,0:02:13.09,ROM_OP,,0,0,0,,{\fad(100,0)\blur1.2\bord0\c&H000000&\t(3408,3449,\c&HA29179&)\t(3825,3866,\c&H10105A&)\t(4742,4784,\c&H52BCD2&)}eichi to muchi ka semegi kioku no kakera ga uzuku
+Dialogue: 1,0:02:08.08,0:02:09.75,EN_OP,,0,0,0,,{\fad(100,0)\blur1.2\bord0\c&H000000&}We bicker over whether it's wisdom or ignorance,
+Dialogue: 1,0:02:08.08,0:02:13.09,EN_OP,,0,0,0,,{\alpha&HFF&\t(1656,1698,\alpha&H00&)\blur1.2\bord0\c&H000000&\t(3408,3449,\c&HA29179&)\t(3825,3866,\c&H10105A&)\t(4742,4784,\c&H52BCD2&)}while fragments of memories ache in pain.
+Dialogue: 1,0:02:13.09,0:02:13.42,ROM_OP,,0,0,0,,{\fad(0,100)\blur1.2\bord0}{\c&H10105A&}eichi to muchi ka semegi {\c&H570E0D&}kioku no kakera ga uzuku
+Dialogue: 1,0:02:13.09,0:02:13.42,EN_OP,,0,0,0,,{\fad(0,100)\blur1.2\bord0}{\c&H10105A&}while fragments of m{\c&H570E0D&}emories ache in pain.
+Dialogue: 1,0:02:14.46,0:02:21.85,ROM_OP,,0,0,0,,{\fad(100,100)\blur1.2\bord0\c&H000000&}awaki inochi osanaki yume
+Dialogue: 1,0:02:14.46,0:02:21.85,EN_OP,,0,0,0,,{\fad(100,100)\blur1.2\bord0\c&H000000&}Faint lives young dreams
+Dialogue: 1,0:02:21.85,0:02:28.40,ROM_OP,,0,0,0,,{\fad(100,100)\blur1.2\bord0\c&H000000&}narikaware shihaisha yo
+Dialogue: 1,0:02:21.85,0:02:28.40,EN_OP,,0,0,0,,{\fad(100,100)\blur1.2\bord0\c&H000000&}Act on their behalf, dominator!
+Dialogue: 1,0:02:28.40,0:02:32.07,ROM_OP,,0,0,0,,{\fad(100,100)\blur1.2\bord0\c&H3E1C34&\t(63,355,\c&H50187C&)}zetsubou o tsunzake big order
+Dialogue: 1,0:02:28.40,0:02:32.07,EN_OP,,0,0,0,,{\fad(100,100)\blur1.2\bord0\c&H3E1C34&\t(63,355,\c&H50187C&)}Split through despair, big order!
+Dialogue: 1,0:02:32.07,0:02:35.11,ROM_OP,,0,0,0,,{\fad(100,100)\blur1.2\bord0\c&H50187C&\t(1687,1729,\c&H611821&)}uragiru dake ga mune o eguru
+Dialogue: 1,0:02:32.07,0:02:35.11,EN_OP,,0,0,0,,{\fad(100,100)\blur1.2\bord0\c&H50187C&\t(1687,1729,\c&H611821&)}Traitorous acts alone will gouge your heart.
+Dialogue: 1,0:02:35.11,0:02:38.91,ROM_OP,,0,0,0,,{\fad(100,100)\blur1.2\bord0\c&H611821&\t(232,274,\c&H682F31&)}metsubou o kutsugaese big order
+Dialogue: 1,0:02:35.11,0:02:38.91,EN_OP,,0,0,0,,{\fad(100,100)\blur1.2\bord0\c&H611821&\t(232,274,\c&H682F31&)}Overturn this destruction, big order
+Dialogue: 1,0:02:38.91,0:02:44.49,ROM_OP,,0,0,0,,{\fad(100,100)\blur1.2\bord0\c&H6A3DCE&\t(2191,3025,\c&H1F5A14&)\t(3609,4026,\c&H896A16&)}sekai o tsunagiawasete
+Dialogue: 1,0:02:38.91,0:02:44.49,EN_OP,,0,0,0,,{\fad(100,100)\blur1.2\bord0\c&H6A3DCE&\t(2191,3025,\c&H1F5A14&)\t(3609,4026,\c&H896A16&)}Connect all the world as one!
+Dialogue: 0,0:03:00.05,0:03:04.55,Place_EP02,Screen,0,0,0,,{\fad(527,522)\fsp4.05\c&H000101&\q2\blur0.75\3c&H000101&\pos(960,870)\1a&HFF&}UNIGM, Nara District, Energy-Research City 2
+Dialogue: 1,0:03:00.05,0:03:04.55,Place_EP02,Screen,0,0,0,,{\fad(527,522)\fsp4.05\c&HE5E5E6&\q2\blur0.75\bord0\3c&HE5E5E6&\pos(960,870)}UNIGM, Nara District, Energy-Research City 2
+Dialogue: 9,0:03:00.17,0:03:03.55,BO_TOP,Mari,0,0,0,,Reconnaissance revealed that \Nthis energy-research city is
+Dialogue: 9,0:03:03.55,0:03:06.89,BO_TOP,,0,0,0,,Gennai's experimental facility.
+Dialogue: 9,0:03:06.89,0:03:09.85,BO,Mari,0,0,0,,We received word from our \Nspies that, three hours ago,
+Dialogue: 9,0:03:09.85,0:03:11.81,BO,,0,0,0,,Gennai entered the facility.
+Dialogue: 9,0:03:12.48,0:03:14.98,BO,Mari,0,0,0,,Though facility security is average,
+Dialogue: 9,0:03:14.98,0:03:17.53,BO,Mari,0,0,0,,Orders are likely to be defending it.
+Dialogue: 9,0:03:17.53,0:03:18.90,BO,Hiiragi,0,0,0,,How are the ley lines?
+Dialogue: 9,0:03:19.32,0:03:22.32,BO,Komatsu,0,0,0,,According to current observation, \Nthere hasn't been any change.
+Dialogue: 9,0:03:22.78,0:03:24.49,BO,Benkei,0,0,0,,This is Second Hand, Benkei.
+Dialogue: 9,0:03:24.49,0:03:26.74,BO,Benkei,0,0,0,,I've secured the priestess. You can rest easy.
+Dialogue: 9,0:03:27.08,0:03:28.29,BO,Benkei,0,0,0,,But sorry...
+Dialogue: 9,0:03:28.29,0:03:30.87,BO,,0,0,0,,I won't be back in time for the operation.
+Dialogue: 9,0:03:30.87,0:03:31.71,BO,Hiiragi,0,0,0,,Don't worry.
+Dialogue: 9,0:03:31.71,0:03:34.96,BO,Hiiragi,0,0,0,,With Motoise's priestess secure, \Nwe have an advantage.
+Dialogue: 9,0:03:35.38,0:03:38.88,BO,Miko,0,0,0,,Resentment, anger, hatred.
+Dialogue: 9,0:03:39.63,0:03:42.30,BO,Miko,0,0,0,,People's feelings are flowing in.
+Dialogue: 9,0:03:42.68,0:03:45.34,BO,Kagekiyo,0,0,0,,I've secured Mt. Ibuki's priestess, too.
+Dialogue: 9,0:03:45.34,0:03:48.51,BO,Kagekiyo,0,0,0,,Now they won't be able to activate \Nthat reverse pentagram.
+Dialogue: 9,0:03:49.52,0:03:51.56,BO,Miko,0,0,0,,The flow of people's feelings...
+Dialogue: 9,0:03:53.48,0:03:54.40,BO,Mari,0,0,0,,Colonel...
+Dialogue: 9,0:03:54.40,0:03:59.78,BO,Hiiragi,0,0,0,,{\q2}It has been ten years since I led the Hoshimiya Agency's \N former members in forming the Dazaifu Government Office.
+Dialogue: 9,0:03:59.78,0:04:02.53,BO,Hiiragi,0,0,0,,Finally, it's time for our final battle.
+Dialogue: 9,0:04:02.78,0:04:05.45,BO,Hiiragi,0,0,0,,Here and now, that man will...
+Dialogue: 9,0:04:05.74,0:04:08.62,BO,Mari,0,0,0,,However, Colonel, before we attack,
+Dialogue: 9,0:04:08.62,0:04:12.66,BO,Mari,0,0,0,,we should confirm where Hoshimiya Sena \Nis, the key to the Great Destruction.
+Dialogue: 9,0:04:12.66,0:04:13.79,BO,Hiiragi,0,0,0,,That isn't a problem.
+Dialogue: 9,0:04:13.79,0:04:15.50,BO,Hiiragi,0,0,0,,Our main priority is Gennai.
+Dialogue: 9,0:04:15.50,0:04:17.38,BO,Hiiragi,0,0,0,,We will find Gennai, no matter what.
+Dialogue: 9,0:04:18.21,0:04:20.30,BO,Hiiragi,0,0,0,,And then, with my own hands...
+Dialogue: 9,0:04:20.59,0:04:24.22,BO_IT,Mari,0,0,0,,I can't believe the colonel \Nis getting this emotional.
+Dialogue: 9,0:04:24.38,0:04:26.14,BO_IT,Mari,0,0,0,,The colonel's enjoying this.
+Dialogue: 9,0:04:26.14,0:04:29.89,BO_IT,Mari,0,0,0,,Not at the chance to defeat Gennai, \Nbut to see him again.
+Dialogue: 9,0:04:30.26,0:04:32.60,BO,Hiiragi,0,0,0,,Let's go. Begin our attack!
+Dialogue: 9,0:04:34.19,0:04:37.69,BO_IT,Announ,0,0,0,,Further, Hoshimiya Eiji's current location \Nis still unknown, leaving no idea
+Dialogue: 9,0:04:37.69,0:04:39.73,BO_IT,Announ,0,0,0,,as to when he might cause another incident.
+Dialogue: 9,0:04:39.73,0:04:42.11,BO,Man,0,0,0,,Hoshimiya Eiji is messing up the world again?!
+Dialogue: 9,0:04:42.36,0:04:43.44,BO,Woman,0,0,0,,Him again?
+Dialogue: 9,0:04:43.69,0:04:44.53,BO,Man,0,0,0,,Him!
+Dialogue: 9,0:04:44.90,0:04:47.24,BO,People,0,0,0,,That Hoshimiya Eiji...
+Dialogue: 9,0:04:45.32,0:04:47.24,BO_TOP,People,0,0,0,,I can't forgive him for destroying the world.
+Dialogue: 9,0:04:47.24,0:04:49.45,BO,People,0,0,0,,Hoshimiya Eiji, I'll kill you!
+Dialogue: 9,0:04:47.24,0:04:49.45,BO_TOP,People,0,0,0,,Hoshimiya Eiji, just like back then.
+Dialogue: 9,0:04:49.95,0:04:52.70,BO_IT,Daisy,0,0,0,,The people's feelings are beginning to flow.
+Dialogue: 9,0:04:53.29,0:04:56.62,BO_IT,Daisy,0,0,0,,Anger, resentment, hatred.
+Dialogue: 9,0:04:57.71,0:05:02.38,BO_IT,Daisy,0,0,0,,Those selfish feelings are being \Ndrawn into the gate once more.
+Dialogue: 9,0:05:12.01,0:05:15.85,BO_IT,Daisy,0,0,0,,Now, Eiji, what will you do?
+Dialogue: 9,0:05:17.14,0:05:17.94,BO,Iyo,0,0,0,,Eiji-sama...
+Dialogue: 9,0:05:19.19,0:05:21.02,BO,Iyo,0,0,0,,Let's begin making our child.
+Dialogue: 9,0:05:21.02,0:05:23.15,BO,Eiji,0,0,0,,Iyo, wait! I...
+Dialogue: 9,0:05:23.61,0:05:25.99,BO,Iyo,0,0,0,,Go on, you don't need to be so tense.
+Dialogue: 9,0:05:26.95,0:05:30.41,BO,Iyo,0,0,0,,Since this is my first time, \NI may not be very good, but...
+Dialogue: 9,0:05:30.70,0:05:32.33,BO,Eiji,0,0,0,,Iyo, don't...
+Dialogue: 9,0:05:35.79,0:05:36.66,BO,Eiji,0,0,0,,Don't do this!
+Dialogue: 9,0:05:37.37,0:05:39.42,BO,Iyo,0,0,0,,Eiji-sama...
+Dialogue: 9,0:05:40.46,0:05:43.21,BO,Iyo,0,0,0,,Why not? Up till now, \N you've been so...
+Dialogue: 9,0:05:43.88,0:05:45.05,BO,Iyo,0,0,0,,Why not?
+Dialogue: 9,0:05:45.05,0:05:45.97,BO,Eiji,0,0,0,,I can't.
+Dialogue: 9,0:05:47.09,0:05:48.18,BO,Eiji,0,0,0,,I can't!
+Dialogue: 9,0:05:49.89,0:05:50.85,BO,Eiji,0,0,0,,Sena...
+Dialogue: 9,0:05:53.14,0:05:58.27,BO,Eiji,0,0,0,,At first, I only thought of Sena as the child \Nmy father's new wife brought with her.
+Dialogue: 9,0:05:59.15,0:06:03.11,BO,Eiji,0,0,0,,I didn't know what to say to her at all.
+Dialogue: 9,0:06:03.61,0:06:06.53,BO,Eiji,0,0,0,,But there was a TV show, {\i1}Evil Ranger{\i0}.
+Dialogue: 9,0:06:06.53,0:06:09.95,BO,Eiji,0,0,0,,I loved that show, and when \NI showed Sena the manga
+Dialogue: 9,0:06:10.78,0:06:12.87,BO,Eiji,0,0,0,,and discussed it with her, she was happy.
+Dialogue: 9,0:06:13.49,0:06:18.29,BO,Eiji,0,0,0,,Then we spent time together, \Nbecoming a real family.
+Dialogue: 9,0:06:19.12,0:06:21.00,BO,Eiji,0,0,0,,But both Father and Mother are gone.
+Dialogue: 9,0:06:21.79,0:06:25.67,BO,Eiji,0,0,0,,When I caused the Great Destruction, \Nwe lost everything.
+Dialogue: 9,0:06:26.30,0:06:29.51,BO,Eiji,0,0,0,,That's why I'm all Sena has left.
+Dialogue: 9,0:06:30.43,0:06:31.59,BO,Eiji,0,0,0,,So I'm sorry.
+Dialogue: 9,0:06:32.64,0:06:34.10,BO,Eiji,0,0,0,,But please understand, Iyo!
+Dialogue: 9,0:06:35.14,0:06:37.73,BO,,0,0,0,,I can't just abandon Sena!
+Dialogue: 9,0:06:40.23,0:06:41.48,BO,Iyo,0,0,0,,All right.
+Dialogue: 9,0:06:44.52,0:06:46.69,BO,Eiji,0,0,0,,Thank you, Iyo.
+Dialogue: 9,0:06:46.69,0:06:47.61,BO,Iyo,0,0,0,,But...
+Dialogue: 9,0:06:48.11,0:06:52.78,BO,Iyo,0,0,0,,Why do you believe that \NHoshimiya Gennai is dead?
+Dialogue: 9,0:06:53.28,0:06:55.53,BO,Iyo,0,0,0,,Didn't you see him at Osaka Castle?
+Dialogue: 9,0:06:55.99,0:06:58.16,BO,Eiji,0,0,0,,That man isn't my father!
+Dialogue: 9,0:06:58.16,0:07:00.96,BO,Eiji,0,0,0,,My father was more normal—
+Dialogue: 9,0:07:04.21,0:07:06.80,BO,Eiji,0,0,0,,Wh-What's this?
+Dialogue: 9,0:07:06.80,0:07:10.97,BO,Iyo,0,0,0,,A photo Gennai kept on his desk \N during his time at the Research Lab.
+Dialogue: 9,0:07:11.47,0:07:12.39,BO,Eiji,0,0,0,,No way.
+Dialogue: 9,0:07:12.59,0:07:16.68,BO,Iyo,0,0,0,,I was one of the Hoshimiya Agency's \Nexperiments, so I knew him well.
+Dialogue: 9,0:07:17.18,0:07:20.81,BO,Iyo,0,0,0,,Eiji-sama, this man was your \Nfather, Hoshimiya Gennai.
+Dialogue: 9,0:07:21.31,0:07:24.36,BO,Eiji,0,0,0,,Then, the father in my memory...
+Dialogue: 9,0:07:28.19,0:07:30.90,BO,Eiji,0,0,0,,My father died ten years ago!
+Dialogue: 9,0:07:31.07,0:07:32.28,BO,ID,0,0,0,,Don't remember.
+Dialogue: 9,0:07:32.57,0:07:34.45,BO,Eiji,0,0,0,,I caused the Great Destruction...
+Dialogue: 9,0:07:35.32,0:07:36.24,BO,ID,0,0,0,,Don't remember.
+Dialogue: 9,0:07:36.37,0:07:37.79,BO,Eiji,0,0,0,,I killed him!
+Dialogue: 9,0:07:37.79,0:07:39.58,BO,ID,0,0,0,,Don't remember.
+Dialogue: 9,0:07:39.58,0:07:40.12,BO,Eiji,0,0,0,,I...
+Dialogue: 9,0:07:40.54,0:07:41.46,BO,ID,0,0,0,,Don't...
+Dialogue: 9,0:07:41.46,0:07:41.87,BO,Eiji,0,0,0,,...killed him.
+Dialogue: 9,0:07:41.87,0:07:43.21,BO,ID,0,0,0,,...remember!
+Dialogue: 9,0:07:46.54,0:07:47.55,BO,Iyo,0,0,0,,Eiji-sama!
+Dialogue: 9,0:07:49.88,0:07:53.43,BO,Iyo,0,0,0,,Eiji-sama, th-that's an avatar!
+Dialogue: 9,0:07:54.84,0:07:55.89,BO,Eiji,0,0,0,,What is this?!
+Dialogue: 9,0:07:57.22,0:07:58.26,BO,Daisy,0,0,0,,Oh, my...
+Dialogue: 9,0:07:58.81,0:08:01.73,BO,Daisy,0,0,0,,I guess it's impossible \Nto hide it anymore.
+Dialogue: 9,0:08:02.06,0:08:02.98,BO,Eiji,0,0,0,,Daisy!
+Dialogue: 9,0:08:02.98,0:08:06.65,BO,Daisy,0,0,0,,Don't worry, that won't cause you any harm.
+Dialogue: 9,0:08:07.11,0:08:09.57,BO,Eiji,0,0,0,,Daisy, what in the world is this?!
+Dialogue: 9,0:08:10.07,0:08:11.90,BO,Daisy,0,0,0,,Back then, I told you, right?
+Dialogue: 9,0:08:12.28,0:08:14.74,BO,Daisy,0,0,0,,You're misremembering events.
+Dialogue: 9,0:08:15.20,0:08:16.24,BO,Eiji,0,0,0,,Misremembering?
+Dialogue: 9,0:08:16.57,0:08:18.16,BO,Daisy,0,0,0,,More importantly, Eiji,
+Dialogue: 9,0:08:18.49,0:08:22.08,BO,,0,0,0,,your little sister will help \N to cause another Great Destruction.
+Dialogue: 9,0:08:35.30,0:08:37.60,BO,Ayahito,0,0,0,,Damn it, this is rough...
+Dialogue: 9,0:08:37.60,0:08:41.64,BO,Ayahito,0,0,0,,But if this lets us kill that damn bastard, \NGennai, then it's perfect.
+Dialogue: 9,0:08:42.85,0:08:44.35,BO,Ayahito,0,0,0,,Let's go...
+Dialogue: 9,0:08:44.35,0:08:45.77,BO_IT,Ayahito,0,0,0,,Order!
+Dialogue: 9,0:08:46.02,0:08:48.31,BO_IT,Ayahito,0,0,0,,Order! Order!
+Dialogue: 9,0:08:48.31,0:08:51.53,BO,Ayahito,0,0,0,,Now, let's kill that damn bastard.
+Dialogue: 9,0:08:52.65,0:08:55.78,BO,Lorin,0,0,0,,Okay, time for us to go, too. Follow me!
+Dialogue: 9,0:08:58.95,0:09:01.24,BO,Operator,0,0,0,,Intruders at the first-floor generators!
+Dialogue: 9,0:09:01.24,0:09:03.20,BO,Operator,0,0,0,,They've captured our power generators!
+Dialogue: 9,0:09:03.20,0:09:04.66,BO,Op2,0,0,0,,The dam's water level is decreasing.
+Dialogue: 9,0:09:04.66,0:09:07.42,BO,Op2,0,0,0,,At this rate, the third-floor \Nbasement will be exposed.
+Dialogue: 9,0:09:07.42,0:09:10.46,BO,Op3,0,0,0,,What appears to be an aerial squad \Nis infiltrating our airspace!
+Dialogue: 9,0:09:10.88,0:09:12.71,BO,Hatori,0,0,0,,Then deploy the surface squads!
+Dialogue: 9,0:09:12.71,0:09:16.30,BO,Op2,0,0,0,,Surface squads are pinned down, \Nunder fire from enemy tanks.
+Dialogue: 9,0:09:16.55,0:09:18.89,BO,Hatori,0,0,0,,We can't send reinforcements to the surface?
+Dialogue: 9,0:09:18.89,0:09:21.72,BO,Op2,0,0,0,,We can't reach our security squads underground.
+Dialogue: 9,0:09:21.72,0:09:23.06,BO,Hatori,0,0,0,,Damn it!
+Dialogue: 9,0:09:23.06,0:09:24.27,BO,Gennai,0,0,0,,It's useless.
+Dialogue: 9,0:09:24.27,0:09:27.39,BO,,0,0,0,,At this location, we have no way \Nto stop a military invasion.
+Dialogue: 9,0:09:28.69,0:09:31.82,BO_IT,Mari,0,0,0,,Looks like Ayahito and Lorin's \Ndiversions are going well.
+Dialogue: 9,0:09:33.44,0:09:38.16,BO_IT,Mari,0,0,0,,Now, to use this chance to scout \Nthe facility with my Curve Ray.
+Dialogue: 9,0:09:38.70,0:09:42.70,BO_IT,Mari,0,0,0,,With luck, I might be able to defeat Gennai, \Nwithout troubling the colonel.
+Dialogue: 9,0:09:43.37,0:09:45.70,BO_IT,Mari,0,0,0,,The colonel and Gennai \N shouldn't reunite,
+Dialogue: 9,0:09:45.70,0:09:46.87,BO_IT,Mari,0,0,0,,no matter what happens!
+Dialogue: 9,0:09:51.88,0:09:55.13,BO,HonmaQ,0,0,0,,I take it you are Kunou Mari, \Nof the Dazaifu Government Office.
+Dialogue: 9,0:09:55.80,0:09:58.38,BO,Mari,0,0,0,,When I viewed this area with my \NCurve Ray, it was unoccupied.
+Dialogue: 9,0:09:58.76,0:10:01.30,BO,HonmaQ,0,0,0,,You're naïve... Far too naïve.
+Dialogue: 9,0:10:01.30,0:10:05.52,BO,HonmaQ,0,0,0,,Your clairvoyance is powerless \Nagainst my ability!
+Dialogue: 9,0:10:05.52,0:10:09.27,BO_IT,HonmaQ,0,0,0,,Swirling super-reality, devour the lost!
+Dialogue: 9,0:10:09.27,0:10:12.94,BO_IT,HonmaQ,0,0,0,,Order! Bewitching World, Wanderer Sense!
+Dialogue: 9,0:10:13.86,0:10:15.65,BO,Mari,0,0,0,,The floor... What is this?
+Dialogue: 9,0:10:15.99,0:10:18.86,BO,HonmaQ,0,0,0,,All people rely on their senses.
+Dialogue: 9,0:10:18.86,0:10:21.45,BO,HonmaQ,0,0,0,,Do you have a chance of defeating me,
+Dialogue: 9,0:10:21.45,0:10:24.24,BO,,0,0,0,,if you can't even tell if you're moving forward?
+Dialogue: 9,0:10:27.79,0:10:32.63,BO,OpA,0,0,0,,Colonel, Lieutenant Colonel Mari has \Nentered combat with an enemy Order.
+Dialogue: 9,0:10:32.63,0:10:33.92,BO,Hiiragi,0,0,0,,So they've shown themselves.
+Dialogue: 9,0:10:34.30,0:10:35.21,BO,OpA,0,0,0,,C-Colonel!
+Dialogue: 9,0:10:35.21,0:10:37.92,BO,,0,0,0,,Detecting a high-energy response \Nfrom eighty meters underground.
+Dialogue: 9,0:10:38.22,0:10:40.63,BO,Hiiragi,0,0,0,,We've secured the priestesses.
+Dialogue: 9,0:10:40.63,0:10:43.60,BO,Hiiragi,0,0,0,,They should lack what they \Nneed to open the gate.
+Dialogue: 9,0:10:44.10,0:10:45.39,BO,Hiiragi,0,0,0,,What are they planning?
+Dialogue: 9,0:10:48.10,0:10:50.48,BO,Rin,0,0,0,,Jeez, they're always so rough!
+Dialogue: 9,0:10:50.85,0:10:53.40,BO,Rin,0,0,0,,Looks like they also took Franc somewhere.
+Dialogue: 9,0:10:54.94,0:10:56.48,BO,Rin,0,0,0,,It seems something is starting.
+Dialogue: 9,0:10:56.94,0:10:58.44,BO,Rin,0,0,0,,Whether it's Dazaifu or Eiji.
+Dialogue: 9,0:10:59.07,0:10:59.95,BO,Sena,0,0,0,,Onii-chan?
+Dialogue: 9,0:11:00.24,0:11:03.41,BO,Rin,0,0,0,,Ah, jeez! There isn't any way to get these off?
+Dialogue: 9,0:11:03.41,0:11:06.33,BO,Sena,0,0,0,,But I'm sure at Osaka Castle, Onii-chan...
+Dialogue: 9,0:11:06.33,0:11:09.62,BO,Rin,0,0,0,,Oh, just that wouldn't put him down.
+Dialogue: 9,0:11:09.83,0:11:11.71,BO,Rin,0,0,0,,We'll probably see him again,
+Dialogue: 9,0:11:11.71,0:11:15.04,BO,,0,0,0,,all pale, as he comes \Nrunning shouting, "Sena!"
+Dialogue: 9,0:11:15.38,0:11:16.96,BO,Sena,0,0,0,,Rin-san...
+Dialogue: 9,0:11:20.01,0:11:23.43,BO,Rin,0,0,0,,Now, we need to figure out how to escape.
+Dialogue: 9,0:11:25.30,0:11:26.97,BO,Rin,0,0,0,,Ah, jeez...
+Dialogue: 9,0:11:26.97,0:11:28.35,BO,Sena,0,0,0,,Hey, Rin-san?
+Dialogue: 9,0:11:28.35,0:11:29.43,BO,Rin,0,0,0,,Hmm? What?
+Dialogue: 9,0:11:29.64,0:11:32.35,BO,Sena,0,0,0,,Can you really kill Onii-chan?
+Dialogue: 9,0:11:33.90,0:11:37.65,BO,Sena,0,0,0,,The symbol in your right eye is \Nproof of that man's control.
+Dialogue: 9,0:11:38.23,0:11:41.49,BO,Sena,0,0,0,,My mind is under his control, too.
+Dialogue: 9,0:11:42.20,0:11:44.82,BO,Sena,0,0,0,,Right now, your mind is being controlled.
+Dialogue: 9,0:11:45.32,0:11:48.41,BO,Sena,0,0,0,,It's just that his power is \Nnot in effect right now.
+Dialogue: 9,0:11:48.66,0:11:52.04,BO,Sena,0,0,0,,Kurenai Rin, what are your true feelings?
+Dialogue: 9,0:11:52.50,0:11:53.83,BO,Sena,0,0,0,,How do you really feel about Onii-chan?
+Dialogue: 9,0:11:54.46,0:11:56.79,BO,Sena,0,0,0,,Vengeance? Or perhaps...
+Dialogue: 9,0:11:58.42,0:12:01.01,BO,Sena,0,0,0,,Answer me, Kurenai Rin.
+Dialogue: 9,0:12:03.76,0:12:04.59,BO,Rin,0,0,0,,I...
+Dialogue: 9,0:12:06.85,0:12:08.85,BO,Gennai,0,0,0,,Sorry to keep you waiting, Sena.
+Dialogue: 9,0:12:08.85,0:12:11.39,BO,Gennai,0,0,0,,Have you finished bidding \Nyour friend farewell?
+Dialogue: 9,0:12:13.60,0:12:14.81,BO,Sena,0,0,0,,Kurenai Rin...
+Dialogue: 9,0:12:15.48,0:12:17.90,BO,Sena,0,0,0,,You cannot kill Onii-chan.
+Dialogue: 9,0:12:17.90,0:12:19.23,BO,,0,0,0,,And I won't hand him to you.
+Dialogue: 9,0:12:20.19,0:12:22.65,BO,Sena,0,0,0,,Because Onii-chan belongs to me alone.
+Dialogue: 9,0:12:38.88,0:12:40.00,BO,Sena,0,0,0,,What's this?
+Dialogue: 9,0:12:40.00,0:12:42.46,BO,Gennai,0,0,0,,I call it the "gate."
+Dialogue: 9,0:12:42.97,0:12:45.80,BO,Gennai,0,0,0,,Do you remember it, Sena?
+Dialogue: 9,0:12:46.22,0:12:47.09,BO,Sena,0,0,0,,No.
+Dialogue: 9,0:12:47.09,0:12:49.14,BO,Gennai,0,0,0,,Look closely, Sena.
+Dialogue: 9,0:12:50.26,0:12:52.93,BO,Gennai,0,0,0,,Beyond this gate lies humanity's hope,
+Dialogue: 9,0:12:52.93,0:12:55.85,BO,Gennai,0,0,0,,a world were all our wishes can come true.
+Dialogue: 9,0:12:57.86,0:12:59.15,BO_IT,Sena,0,0,0,,This gate...
+Dialogue: 9,0:13:00.69,0:13:02.44,BO_IT,Sena,0,0,0,,Where have I seen it before?
+Dialogue: 9,0:13:04.78,0:13:06.99,BO,Gennai,0,0,0,,I never spoke to you about it,
+Dialogue: 9,0:13:06.99,0:13:10.87,BO,Gennai,0,0,0,,but I was conducting research into \Nconverting our minds to energy.
+Dialogue: 9,0:13:11.54,0:13:12.83,BO,Gennai,0,0,0,,As my research progressed,
+Dialogue: 9,0:13:12.83,0:13:16.83,BO,Gennai,0,0,0,,we managed to succeed in changing \Nminds into minor energy.
+Dialogue: 9,0:13:17.50,0:13:20.13,BO,Gennai,0,0,0,,But we were unable to increase the energy,
+Dialogue: 9,0:13:20.13,0:13:24.51,BO,Gennai,0,0,0,,we failed to put it to use, \Nand our research hit a dead end...
+Dialogue: 9,0:13:24.51,0:13:28.47,BO,Gennai,0,0,0,,Then the nation cut its support, \Nand I had to scrounge for investments.
+Dialogue: 9,0:13:28.47,0:13:32.43,BO,Gennai,0,0,0,,I forgot why I even started to \Nresearch this to begin with.
+Dialogue: 9,0:13:32.43,0:13:35.93,BO,Gennai,0,0,0,,Then, one day, Eiji visited the Research Lab.
+Dialogue: 9,0:13:36.64,0:13:38.56,BO,Gennai,0,0,0,,And he asked me a question.
+Dialogue: 9,0:13:39.02,0:13:40.23,BO_FB,YEiji,0,0,0,,Hey, Father?
+Dialogue: 9,0:13:41.11,0:13:42.86,BO_FB,YEiji,0,0,0,,I had an idea.
+Dialogue: 9,0:13:42.86,0:13:46.03,BO_FB,YEiji,0,0,0,,Would your research be able to save Sena?
+Dialogue: 9,0:13:47.15,0:13:49.24,BO,Gennai,0,0,0,,No, I hadn't forgotten.
+Dialogue: 9,0:13:49.70,0:13:52.79,BO,,0,0,0,,To save you, Sena, I rushed our research.
+Dialogue: 9,0:13:53.20,0:13:54.70,BO_FB,YGennai,0,0,0,,Yes, Eiji...
+Dialogue: 9,0:13:54.70,0:13:57.12,BO_FB,,0,0,0,,We're almost there, \Nso could you wait a little bit?
+Dialogue: 9,0:13:57.12,0:13:58.21,BO_FB,YEiji,0,0,0,,Yeah!
+Dialogue: 9,0:13:58.46,0:14:01.63,BO,Sena,0,0,0,,Onii-chan was asking for me...
+Dialogue: 9,0:14:01.84,0:14:02.88,BO,Gennai,0,0,0,,Yes.
+Dialogue: 9,0:14:03.34,0:14:09.05,BO,Gennai,0,0,0,,So I abandoned my friends, my life, everything. \N And I poured everything into my research.
+Dialogue: 9,0:14:10.93,0:14:13.56,BO,Gennai,0,0,0,,After holing up to continue it,
+Dialogue: 9,0:14:13.56,0:14:17.89,BO,Gennai,0,0,0,,I lost track of how many days passed, \Nuntil one day, a voice reached me.
+Dialogue: 9,0:14:18.27,0:14:19.81,BO,Gennai,0,0,0,,It was a revelation about gate theory.
+Dialogue: 9,0:14:20.56,0:14:22.56,BO,Gennai,0,0,0,,This world, the physical world,
+Dialogue: 9,0:14:22.56,0:14:25.03,BO,,0,0,0,,exists because our hearts and \Nphysical bodies are here.
+Dialogue: 9,0:14:25.03,0:14:27.74,BO,Gennai,0,0,0,,In this world, physical properties \Ntake priority over minds.
+Dialogue: 9,0:14:28.40,0:14:31.16,BO,Gennai,0,0,0,,But minds exist on a different plane,
+Dialogue: 9,0:14:31.70,0:14:35.16,BO,Gennai,0,0,0,,a mental world where physical properties \Nare created as the mind desires.
+Dialogue: 9,0:14:35.16,0:14:37.66,BO,Gennai,0,0,0,,Where minds take priority \Nover physical properties.
+Dialogue: 9,0:14:38.25,0:14:42.46,BO,Gennai,0,0,0,,As I researched converting the mind \Ninto energy, I drew close to her,
+Dialogue: 9,0:14:42.46,0:14:45.50,BO,Gennai,0,0,0,,the woman who lived in the mental world.
+Dialogue: 9,0:14:46.30,0:14:49.01,BO,Gennai,0,0,0,,And using your wish's power, \Nthe first to be granted,
+Dialogue: 9,0:14:49.01,0:14:53.51,BO,Gennai,0,0,0,,this gate was opened, \N and Orders were born into this world.
+Dialogue: 9,0:14:54.10,0:14:55.35,BO,Sena,0,0,0,,I...
+Dialogue: 9,0:15:00.02,0:15:02.40,BO_FB,Sena,0,0,0,,You cannot kill Onii-chan.
+Dialogue: 9,0:15:02.40,0:15:04.19,BO_FB,Sena,0,0,0,,And I won't hand him to you.
+Dialogue: 9,0:15:08.24,0:15:10.61,BO_FB,Sena,0,0,0,,Because Onii-chan belongs to me alone.
+Dialogue: 9,0:15:18.79,0:15:19.87,BO,Sena,0,0,0,,You mean...
+Dialogue: 9,0:15:20.37,0:15:23.38,BO,Sena,0,0,0,,All of this happened because of me?
+Dialogue: 9,0:15:24.21,0:15:26.71,BO,Sena,0,0,0,,I am the reason for the Great Destruction?
+Dialogue: 9,0:15:26.71,0:15:29.97,BO,Gennai,0,0,0,,No, I was the Great Destruction's cause.
+Dialogue: 9,0:15:30.42,0:15:32.18,BO,Gennai,0,0,0,,It wasn't your fault.
+Dialogue: 9,0:15:36.01,0:15:41.06,BO,Gennai,0,0,0,,You were the first to obtain power \Nthrough this system, Sena.
+Dialogue: 9,0:15:42.10,0:15:45.81,BO,Gennai,0,0,0,,But when you did, the gate was broken.
+Dialogue: 9,0:15:47.19,0:15:52.32,BO,Gennai,0,0,0,,This gate opened the mental world, \Nand you made contact with her, Sena.
+Dialogue: 9,0:15:52.99,0:15:57.12,BO,Gennai,0,0,0,,You're also the only one who can \N make contact with her once more.
+Dialogue: 9,0:16:07.17,0:16:09.55,BO,Gennai,0,0,0,,I am an Order?
+Dialogue: 9,0:16:09.55,0:16:11.22,BO,ID,0,0,0,,Don't remember!
+Dialogue: 9,0:16:11.22,0:16:12.34,BO,Gennai,0,0,0,,There you are, root of evil!
+Dialogue: 9,0:16:12.84,0:16:14.59,BO,Gennai,0,0,0,,Illegal Digger!
+Dialogue: 9,0:16:15.05,0:16:17.05,BO,Gennai,0,0,0,,Unless Sena recalls how she contacted her,
+Dialogue: 9,0:16:17.05,0:16:18.93,BO,Gennai,0,0,0,,I can't open the gate again!
+Dialogue: 9,0:16:19.68,0:16:20.81,BO_IT,Gennai,0,0,0,,Order!
+Dialogue: 9,0:16:20.81,0:16:23.60,BO,Gennai,0,0,0,,Remember everything that happened then!
+Dialogue: 9,0:16:25.23,0:16:26.65,BO,ID,0,0,0,,Don't remember.
+Dialogue: 9,0:16:28.48,0:16:29.36,BO,Gennai,0,0,0,,Remember!
+Dialogue: 9,0:16:30.94,0:16:32.78,BO,ID,0,0,0,,Don't remember.
+Dialogue: 9,0:16:32.78,0:16:34.40,BO,Gennai,0,0,0,,Remember!
+Dialogue: 9,0:16:46.58,0:16:47.38,BO,Sena,0,0,0,,I...
+Dialogue: 9,0:16:49.50,0:16:52.76,BO,Sena,0,0,0,,Now, preparations to open \Nthe gate are complete.
+Dialogue: 9,0:16:52.76,0:16:53.72,BO,Rin,0,0,0,,Gennai!
+Dialogue: 9,0:16:53.97,0:16:55.13,BO,Rin,0,0,0,,I won't let you do that!
+Dialogue: 9,0:17:02.14,0:17:03.10,BO_IT,Sena,0,0,0,,I remembered.
+Dialogue: 9,0:17:03.85,0:17:06.44,BO_IT,Sena,0,0,0,,Onii-chan, I...
+Dialogue: 9,0:17:10.23,0:17:11.94,BO,Benkei,0,0,0,,Damn, Jyuubei...
+Dialogue: 9,0:17:15.65,0:17:17.32,BO,Kagekiyo,0,0,0,,How could I...
+Dialogue: 9,0:17:18.74,0:17:21.08,BO,Kagekiyo,0,0,0,,This is seriously bad.
+Dialogue: 9,0:17:21.08,0:17:24.16,BO,Kagekiyo,0,0,0,,Now that reverse pentagram's \Nspiritual spots are free.
+Dialogue: 9,0:17:27.46,0:17:29.08,BO,Hiiragi,0,0,0,,What's the range of Honma Q's power?
+Dialogue: 9,0:17:29.33,0:17:30.63,BO,Ayahito,0,0,0,,It's wide.
+Dialogue: 9,0:17:30.63,0:17:32.92,BO,Ayahito,0,0,0,,Over a 200m radius along line of sight.
+Dialogue: 9,0:17:32.92,0:17:34.84,BO,Lorin,0,0,0,,It's difficult to get close!
+Dialogue: 9,0:17:35.88,0:17:38.09,BO,HonmaQ,0,0,0,,When people lose their senses,
+Dialogue: 9,0:17:38.09,0:17:40.26,BO,,0,0,0,,they have difficulty even standing.
+Dialogue: 9,0:17:41.39,0:17:44.89,BO,HonmaQ,0,0,0,,You're less than a caterpillar, \NLieutenant Colonel Kunou.
+Dialogue: 9,0:17:45.18,0:17:47.31,BO,HonmaQ,0,0,0,,Goodbye, caterpillar.
+Dialogue: 9,0:17:48.56,0:17:49.56,BO_IT,Mari,0,0,0,,What do I do?
+Dialogue: 9,0:17:49.77,0:17:50.98,BO,Hiiragi,0,0,0,,I'll go!
+Dialogue: 9,0:17:50.98,0:17:52.94,BO,OpA,0,0,0,,Colonel, you'll be captured by his power!
+Dialogue: 9,0:17:52.94,0:17:55.49,BO,Hiiragi,0,0,0,,Our goal is right before us!
+Dialogue: 9,0:17:57.53,0:17:58.11,BO,Hiiragi,0,0,0,,That's...
+Dialogue: 9,0:18:00.24,0:18:01.16,BO,Hiiragi,0,0,0,,Eiji?
+Dialogue: 9,0:18:01.58,0:18:06.08,BO_IT,Eiji,0,0,0,,Order! Binding Dominator, Bind Dominator!
+Dialogue: 9,0:18:06.46,0:18:07.83,BO,Hiiragi,0,0,0,,That fool.
+Dialogue: 9,0:18:07.83,0:18:11.50,BO,Hiiragi,0,0,0,,He manipulated gravity, to enable \Nhim to leap from Osaka to Nara?
+Dialogue: 9,0:18:11.79,0:18:14.71,BO,Iyo,0,0,0,,Eiji-sama, a little to the right, \Nthen straight forward!
+Dialogue: 9,0:18:15.13,0:18:17.13,BO,Eiji,0,0,0,,I just need to slam the main building?
+Dialogue: 9,0:18:17.67,0:18:18.51,BO_IT,Eiji,0,0,0,,Order!
+Dialogue: 9,0:18:18.51,0:18:20.51,BO,Eiji,0,0,0,,Break that roof!
+Dialogue: 9,0:18:30.90,0:18:31.94,BO,Eiji,0,0,0,,Are you okay?
+Dialogue: 9,0:18:31.94,0:18:32.52,BO,Mari,0,0,0,,Yes.
+Dialogue: 9,0:18:32.52,0:18:34.07,BO,Eiji,0,0,0,,Iyo, tend to Mari.
+Dialogue: 9,0:18:34.61,0:18:36.69,BO,Eiji,0,0,0,,Hiiragi and the others should be here soon!
+Dialogue: 9,0:18:36.69,0:18:38.24,BO,Iyo,0,0,0,,Wait, Eiji-sama.
+Dialogue: 9,0:18:39.65,0:18:41.57,BO,Iyo,0,0,0,,Make sure to return alive.
+Dialogue: 9,0:18:42.16,0:18:43.99,BO,Eiji,0,0,0,,Yeah, I will.
+Dialogue: 9,0:18:47.25,0:18:48.33,BO,Hiiragi,0,0,0,,This is bad...
+Dialogue: 9,0:18:48.33,0:18:50.71,BO,Hiiragi,0,0,0,,If Eiji reaches Gennai,
+Dialogue: 9,0:18:50.71,0:18:53.29,BO,Hiiragi,0,0,0,,another condition for \N a Great Destruction will be in place.
+Dialogue: 9,0:18:53.29,0:18:57.80,BO,Nehara,0,0,0,,And energy is flowing from the reverse \Npentagram's spiritual locations.
+Dialogue: 9,0:18:57.80,0:19:00.51,BO,Hiiragi,0,0,0,,No way, you mean all the priestesses...
+Dialogue: 9,0:19:04.60,0:19:07.10,BO,Eiji,0,0,0,,Sena, I finally found you.
+Dialogue: 9,0:19:07.10,0:19:10.06,BO,Gennai,0,0,0,,I was just talking to Sena.
+Dialogue: 9,0:19:10.73,0:19:13.98,BO,Gennai,0,0,0,,Sena has agreed to take part in my experiment.
+Dialogue: 9,0:19:14.61,0:19:17.19,BO,Eiji,0,0,0,,There's no way Sena would ever aid you
+Dialogue: 9,0:19:17.19,0:19:18.40,BO,,0,0,0,,in causing a Great Destruction!
+Dialogue: 9,0:19:18.78,0:19:21.82,BO,Gennai,0,0,0,,The Great Destruction? What are you saying?
+Dialogue: 9,0:19:21.82,0:19:25.33,BO,Gennai,0,0,0,,I have but one goal, to open this gate.
+Dialogue: 9,0:19:25.33,0:19:25.83,BO,Eiji,0,0,0,,Gate?
+Dialogue: 9,0:19:26.24,0:19:27.58,BO,Gennai,0,0,0,,In gate theory,
+Dialogue: 9,0:19:27.58,0:19:31.08,BO,Gennai,0,0,0,,it serves as a keystone, connecting our \Nworld to the mental world.
+Dialogue: 9,0:19:31.54,0:19:33.83,BO,Gennai,0,0,0,,I developed the Order system to grant wishes
+Dialogue: 9,0:19:33.83,0:19:35.63,BO,Gennai,0,0,0,,by sending them to the mental world,
+Dialogue: 9,0:19:35.63,0:19:40.67,BO,Gennai,0,0,0,,converting them to physical phenomena, \Nand returning them to this world.
+Dialogue: 9,0:19:42.55,0:19:45.76,BO,Gennai,0,0,0,,DAISY is a relay device to transfer \Nthose powers and wishes.
+Dialogue: 9,0:19:46.64,0:19:50.06,BO,Eiji,0,0,0,,Then you really were \N the one who created Orders?
+Dialogue: 9,0:19:50.56,0:19:55.23,BO,Gennai,0,0,0,,However, once we completely open the gate, \N we won't need DAISY anymore.
+Dialogue: 9,0:19:55.61,0:19:57.52,BO,Gennai,0,0,0,,All humanity will be Orders.
+Dialogue: 9,0:19:57.52,0:20:00.61,BO,Gennai,0,0,0,,No, we'll be even more than Orders.
+Dialogue: 9,0:20:01.86,0:20:05.91,BO,Gennai,0,0,0,,This will become a world where all \Nof humanity's wishes are granted.
+Dialogue: 9,0:20:05.91,0:20:11.46,BO,Gennai,0,0,0,,A world where you can you have anything \Nyou wish for, without death or suffering.
+Dialogue: 9,0:20:11.46,0:20:13.21,BO,Eiji,0,0,0,,Are you an idiot?
+Dialogue: 9,0:20:13.21,0:20:15.17,BO,Eiji,0,0,0,,Something like that's impossible!
+Dialogue: 9,0:20:15.17,0:20:17.50,BO,Gennai,0,0,0,,No, it is possible.
+Dialogue: 9,0:20:18.00,0:20:19.88,BO,Eiji,0,0,0,,That's not true!
+Dialogue: 9,0:20:19.88,0:20:23.84,BO,Eiji,0,0,0,,What happens if two people \Nwish for conflicting things?
+Dialogue: 9,0:20:23.84,0:20:25.09,BO,Daisy,0,0,0,,In that case,
+Dialogue: 9,0:20:25.59,0:20:27.89,BO,Daisy,0,0,0,,two universes are formed.
+Dialogue: 9,0:20:27.89,0:20:29.51,BO,Eiji,0,0,0,,Daisy, what do you mean?
+Dialogue: 9,0:20:30.18,0:20:31.52,BO,Daisy,0,0,0,,I'll show you.
+Dialogue: 9,0:20:34.23,0:20:38.36,BO,Eiji,0,0,0,,This is... What have I been doing?
+Dialogue: 9,0:20:38.36,0:20:40.03,BO,Sena,0,0,0,,Onii-chan!
+Dialogue: 9,0:20:55.92,0:20:57.54,BO,Eiji,0,0,0,,Just now, what was that?
+Dialogue: 9,0:20:57.96,0:21:01.67,BO,Daisy,0,0,0,,Well, it's the world you wished for.
+Dialogue: 9,0:21:02.17,0:21:03.97,BO,Eiji,0,0,0,,You mean a parallel world?
+Dialogue: 9,0:21:04.17,0:21:07.47,BO,Daisy,0,0,0,,Technically it's different, \Nbut you can think of it that way.
+Dialogue: 9,0:21:07.89,0:21:12.39,BO,Eiji,0,0,0,,So a fake me is born in the world \Nanother person wishes for?
+Dialogue: 9,0:21:12.68,0:21:15.31,BO,Daisy,0,0,0,,No, they're all real.
+Dialogue: 9,0:21:15.31,0:21:19.31,BO,Daisy,0,0,0,,Both appearance and mind are identical.
+Dialogue: 9,0:21:19.31,0:21:21.44,BO,,0,0,0,,In that universe, everything is real.
+Dialogue: 9,0:21:21.44,0:21:22.48,BO,Eiji,0,0,0,,But it wouldn't be me!
+Dialogue: 9,0:21:23.07,0:21:25.40,BO,Eiji,0,0,0,,It wouldn't be the real me that's here right now!
+Dialogue: 9,0:21:25.40,0:21:28.78,BO,Daisy,0,0,0,,It wouldn't be you, but it would \Nbe exactly the same as you.
+Dialogue: 9,0:21:28.78,0:21:31.20,BO,Daisy,0,0,0,,There would just be multiple Eijis.
+Dialogue: 9,0:21:31.58,0:21:35.25,BO,Daisy,0,0,0,,Universes would multiply, equal to \Nthe number of those who wish.
+Dialogue: 9,0:21:35.25,0:21:36.62,BO,Eiji,0,0,0,,Universes would multiply?
+Dialogue: 9,0:21:38.29,0:21:40.92,BO,Daisy,0,0,0,,For every human mind, a universe would be born.
+Dialogue: 9,0:21:40.92,0:21:43.63,BO,Daisy,0,0,0,,And in those universes, new minds would be born.
+Dialogue: 9,0:21:43.63,0:21:46.88,BO,Daisy,0,0,0,,Then for each mind in those, \Nnew universes would be born,
+Dialogue: 9,0:21:46.88,0:21:48.89,BO,Daisy,0,0,0,,and they'd multiply like foaming bubbles.
+Dialogue: 9,0:21:48.89,0:21:53.56,BO,Daisy,0,0,0,,That's the mental world, \Nwhere all wishes are granted.
+Dialogue: 9,0:21:53.72,0:22:01.36,BO,Eiji,0,0,0,,Then, what if I wished for our world to \Nreturn to the way it was ten years ago?
+Dialogue: 9,0:22:01.65,0:22:06.28,BO,Daisy,0,0,0,,Right, the world from ten years ago \Nwould be born as another world.
+Dialogue: 0,0:22:08.49,0:22:08.53,BO,chapter,0,0,0,,{Outro}
+Dialogue: 9,0:22:09.78,0:22:13.08,BO,Gennai,0,0,0,,See, Eiji? Wouldn't that be a wonderful world?
+Dialogue: 9,0:22:13.08,0:22:14.49,BO,Gennai,0,0,0,,You could redo everything.
+Dialogue: 9,0:22:14.49,0:22:16.58,BO,Gennai,0,0,0,,You could have everything your way.
+Dialogue: 9,0:22:16.58,0:22:18.79,BO,Gennai,0,0,0,,It's the ultimate utopia, Eiji.
+Dialogue: 9,0:22:19.46,0:22:20.17,BO,Eiji,0,0,0,,No...
+Dialogue: 9,0:22:21.67,0:22:24.00,BO,Eiji,0,0,0,,The me I just saw wasn't the real me.
+Dialogue: 9,0:22:24.38,0:22:25.88,BO,Eiji,0,0,0,,I'm the real me.
+Dialogue: 9,0:22:25.88,0:22:28.01,BO,Gennai,0,0,0,,No, he would be real.
+Dialogue: 9,0:22:28.01,0:22:32.39,BO,Gennai,0,0,0,,A real you, living in a happy universe \Nwhere all your wishes were granted.
+Dialogue: 9,0:22:32.39,0:22:33.56,BO,Eiji,0,0,0,,No!
+Dialogue: 9,0:22:33.56,0:22:37.81,BO,Eiji,0,0,0,,That wouldn't be me, and having my wishes \N granted that way wouldn't lead to happiness!
+Dialogue: 9,0:22:37.81,0:22:40.35,BO,Eiji,0,0,0,,We find happiness when \N our wishes are granted
+Dialogue: 9,0:22:40.35,0:22:42.65,BO,,0,0,0,,because they're \N hard to fulfill!
+Dialogue: 9,0:22:42.65,0:22:46.19,BO,Eiji,0,0,0,,If you could have anything by wishing \Nfor it, happiness wouldn't exist!
+Dialogue: 9,0:22:46.19,0:22:47.36,BO,Gennai,0,0,0,,You think so?
+Dialogue: 9,0:22:47.36,0:22:50.16,BO,,0,0,0,,Even if you could cure \NSena's illness with a wish?
+Dialogue: 9,0:22:50.49,0:22:53.53,BO,Eiji,0,0,0,,But that Sena \Nwouldn't be the real Sena!
+Dialogue: 9,0:22:53.53,0:22:55.70,BO,Gennai,0,0,0,,She would be real, Eiji.
+Dialogue: 9,0:22:55.70,0:22:57.83,BO,Gennai,0,0,0,,It would all be real.
+Dialogue: 9,0:22:57.83,0:23:02.13,BO,Gennai,0,0,33,,{\q2}Atomically, they would be the same, in both body and soul.
+Dialogue: 9,0:23:02.13,0:23:03.96,BO,Eiji,0,0,33,,Don't spew stuff you don't know for sure!
+Dialogue: 9,0:23:03.96,0:23:06.42,BO,Eiji,0,0,33,,You'd risk Sena's life for some make-believe?!
+Dialogue: 9,0:23:06.67,0:23:09.76,BO,Gennai,0,0,0,,Eiji, you're all that remains.
+Dialogue: 9,0:23:09.76,0:23:13.76,BO,Gennai,0,0,0,,Your power of domination is \Na key to opening the gate.
+Dialogue: 9,0:23:13.76,0:23:15.64,BO,Gennai,0,0,0,,Lend us your power.
+Dialogue: 9,0:23:15.85,0:23:18.18,BO,Eiji,0,0,0,,What the hell are you saying, \Nyou crazy bastard?!
+Dialogue: 9,0:23:18.89,0:23:21.60,BO,Eiji,0,0,0,,I'm the villain that killed \Nmillions of people!
+Dialogue: 9,0:23:21.60,0:23:23.48,BO,Eiji,0,0,0,,Trash that has to atone \N with his death!
+Dialogue: 9,0:23:23.98,0:23:26.40,BO,Eiji,0,0,0,,But no matter how \N irreversible my sin,
+Dialogue: 9,0:23:26.65,0:23:27.82,BO,Eiji,0,0,0,,Sena's the one thing...
+Dialogue: 9,0:23:27.82,0:23:29.32,BO,Sena,0,0,0,,Onii-chan?
+Dialogue: 9,0:23:29.57,0:23:31.40,BO,Eiji,0,0,0,,Thank goodness, you're safe.
+Dialogue: 9,0:23:31.40,0:23:32.61,BO,Eiji,0,0,0,,Your eyes are back to normal.
+Dialogue: 9,0:23:32.61,0:23:34.16,BO,Eiji,0,0,0,,Is Gennai's control gone?
+Dialogue: 9,0:23:34.99,0:23:36.53,BO,Eiji,0,0,0,,Let's get out of here, Sena.
+Dialogue: 9,0:23:36.53,0:23:37.54,BO,Sena,0,0,0,,Don't interfere.
+Dialogue: 9,0:23:37.83,0:23:38.75,BO,Eiji,0,0,0,,Huh?
+Dialogue: 9,0:23:41.41,0:23:41.87,BO,Eiji,0,0,0,,Why?
+Dialogue: 9,0:23:42.21,0:23:44.96,BO,Sena,0,0,0,,My memories have returned.
+Dialogue: 9,0:23:45.50,0:23:48.30,BO,Sena,0,0,0,,You aren't the one that caused  \N the Great Destruction, Onii-chan,
+Dialogue: 9,0:23:49.26,0:23:50.22,BO,Sena,0,0,0,,I am.
+Dialogue: 9,0:23:56.22,0:23:57.60,BO_IT,Daisy,0,0,0,,Betrayal,
+Dialogue: 9,0:23:57.60,0:23:58.97,BO_IT,Daisy,0,0,0,,lies, deception,
+Dialogue: 9,0:23:58.97,0:24:00.06,BO_IT,Daisy,0,0,0,,tricks,
+Dialogue: 9,0:24:00.56,0:24:02.27,BO_IT,Daisy,0,0,0,,delusions, deceit,
+Dialogue: 9,0:24:02.27,0:24:03.81,BO_IT,Daisy,0,0,0,,falsehoods, and love.
+Dialogue: 9,0:24:03.81,0:24:05.65,BO,Eiji,0,0,0,,{\i1}Big Order{\i0}, Episode 10.
+Dialogue: 9,0:24:05.65,0:24:09.19,BO,Eiji,0,0,0,,Order! Fight and Believe in Yourself!
+Dialogue: 0,0:24:05.06,0:24:10.07,Title_EP01,EpTitle,0,0,0,,{\fax-0.16\blur0.9\pos(960,133.5)\c&H434241&\3c&H434241&}Order! Fight and Believe in Yourself!
+Dialogue: 1,0:24:05.06,0:24:10.07,Title_EP01,EpTitle,0,0,0,,{\fax-0.16\pos(960,133.5)\blur0.9\bord0}Order! Fight and Believe in Yourself!
+
