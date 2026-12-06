@@ -1,0 +1,372 @@
+[Script Info]
+Title: English (US)
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Roboto Medium,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: main,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: Default - Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: italicstop,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: flashback,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: flashback italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: flashbacktop,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: flashbackitalicstop,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: overlap,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: overlaptop,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: overlap italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: sign_Arial,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,30,30,20,1
+Style: sign_ArialBlack,Trebuchet MS,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,30,30,20,1
+Style: sign_CourierNew,Trebuchet MS,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,30,30,20,1
+Style: sign_ComicSansMS,Comic Sans MS,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,30,30,20,1
+Style: sign_Georgia,Trebuchet MS,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,30,30,20,1
+Style: sign_Impact,Trebuchet MS,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,30,30,20,1
+Style: sign_TimesNewRoman,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,30,30,20,1
+Style: sign_TrebuchetMS,Trebuchet MS,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,30,30,20,1
+Style: sign_Verdana,Verdana,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,30,30,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:04.27,0:00:07.52,main,Glen,0,0,0,,Chant! Dia Chronos!
+Dialogue: 0,0:00:05.81,0:00:08.13,sign_TimesNewRoman,SIGN,0,0,0,,{\bord1\shad0\fs40\pos(320,260)\fsp1.5\blur2\fad(88,1)}Dia Chronos
+Dialogue: 0,0:00:26.58,0:00:27.77,main,Lowe,0,0,0,,Lululee!
+Dialogue: 0,0:00:29.15,0:00:30.19,main,Lululee,0,0,0,,Lowe!
+Dialogue: 0,0:00:32.60,0:00:34.13,main,Lululee,0,0,0,,Lowe!
+Dialogue: 0,0:00:42.13,0:00:45.07,main,Glen,0,0,0,,I have not attained full\Nmastery of this body yet.
+Dialogue: 0,0:00:45.07,0:00:49.59,main,Glen,0,0,0,,Does this mean the dark god's \Ncore has not fully activated?
+Dialogue: 0,0:00:50.71,0:00:54.08,main,Jade,0,0,0,,It's okay. They're only unconscious.
+Dialogue: 0,0:00:54.60,0:00:56.56,main,Jade,0,0,0,,Glen let a dark god consume his own soul
+Dialogue: 0,0:00:56.88,0:01:00.01,main,Jade,0,0,0,,in order to activate the dark god's core.
+Dialogue: 0,0:01:00.50,0:01:06.02,main,Jade,0,0,0,,But he didn't kill Lululee or Lowe,\Neven though he's more than capable of it.
+Dialogue: 0,0:01:07.00,0:01:09.54,main,Jade,0,0,0,,Glen's consciousness might still be in there.
+Dialogue: 0,0:01:10.19,0:01:13.95,main,Jade,0,0,0,,If we can destroy the dark god's core,\Nwe can get the old Glen back.
+Dialogue: 0,0:01:15.02,0:01:16.78,main,Jade,0,0,0,,I'll stake it all on that possibility.
+Dialogue: 0,0:01:17.23,0:01:20.28,main,Alina,0,0,0,,But if he loses the core, he'll also be...
+Dialogue: 0,0:01:20.64,0:01:23.23,main,Jade,0,0,0,,It's the only way.
+Dialogue: 0,0:03:04.96,0:03:06.96,main,Jade,0,0,0,,Knowing Glen, he'll target me next.
+Dialogue: 0,0:03:07.55,0:03:10.39,main,Jade,0,0,0,,He always defeats the weakest \Nfirst and works his way up.
+Dialogue: 0,0:03:11.05,0:03:14.66,main,Jade,0,0,0,,Look for an opportunity to \Nattack while I keep him busy.
+Dialogue: 0,0:03:15.38,0:03:16.36,main,Alina,0,0,0,,Got it.
+Dialogue: 0,0:03:38.16,0:03:39.95,italics,Alina INT,0,0,0,,Since he can stop time,
+Dialogue: 0,0:03:40.30,0:03:42.68,italics,Alina INT,0,0,0,,I can't see the motions \Nthat precede his attacks.
+Dialogue: 0,0:03:42.68,0:03:44.97,italics,Alina INT,0,0,0,,I can't evade them reflexively, either.
+Dialogue: 0,0:03:44.97,0:03:47.97,italics,Alina INT,0,0,0,,He has no openings for a counterattack!
+Dialogue: 0,0:04:06.06,0:04:08.27,main,Jade,0,0,0,,I'm the one you're fighting!
+Dialogue: 0,0:04:14.45,0:04:18.13,main,Glen,0,0,0,,Hmph. Still as uselessly tough as ever, I see.
+Dialogue: 0,0:04:18.33,0:04:22.92,italics,Alina,0,0,0,,"As ever"? So he still has Glen's memories.
+Dialogue: 0,0:04:27.42,0:04:30.25,main,Jade,0,0,0,,Skill activate! Sigurth Beast!
+Dialogue: 0,0:04:30.47,0:04:33.23,main,Glen,0,0,0,,What do you hope to achieve with that?
+Dialogue: 0,0:04:52.00,0:04:56.25,main,Glen,0,0,0,,Do you know why I didn't kill those first two?
+Dialogue: 0,0:04:57.09,0:05:01.96,main,Glen,0,0,0,,To make you think that I'd be \Nunable to kill those remaining,
+Dialogue: 0,0:05:02.27,0:05:05.97,main,Glen,0,0,0,,leading you to let down your guard.
+Dialogue: 0,0:05:06.89,0:05:08.70,italics,Jade INT,0,0,0,,So I was right.
+Dialogue: 0,0:05:09.24,0:05:12.96,italics,Jade INT,0,0,0,,He's a dark god, but he's still Glen Garia.
+Dialogue: 0,0:05:13.45,0:05:16.98,italics,Jade INT,0,0,0,,He's cunning, never shows off,\Nnever underestimates,
+Dialogue: 0,0:05:16.98,0:05:19.36,italics,Jade INT,0,0,0,,and is as cool and collected as a machine.
+Dialogue: 0,0:05:19.36,0:05:21.19,italics,Jade INT,0,0,0,,He's the ultimate top attacker.
+Dialogue: 0,0:05:21.86,0:05:22.69,italics,Jade INT,0,0,0,,But...
+Dialogue: 0,0:05:23.63,0:05:26.70,italics,Jade INT,0,0,0,,I already knew all that.
+Dialogue: 0,0:05:26.90,0:05:30.56,flashback,Glen,0,0,0,,You have a tendency to \Nescape to wishful thinking.
+Dialogue: 0,0:05:31.88,0:05:34.09,italics,Jade INT,0,0,0,,You're the one who taught me that...
+Dialogue: 0,0:05:34.59,0:05:37.59,italics,Jade INT,0,0,0,,to make sure that we'd be able to kill you!
+Dialogue: 0,0:05:38.03,0:05:39.58,main,Jade,0,0,0,,Skill activate!
+Dialogue: 0,0:05:39.58,0:05:41.54,main,Jade,0,0,0,,Sigurth Beast!
+Dialogue: 0,0:05:45.67,0:05:48.22,main,Jade/Lululee,0,0,0,,Composite skill activate!
+Dialogue: 0,0:05:51.03,0:05:52.47,sign_TimesNewRoman,SIGN,0,0,0,,{\bord1\shad0\fs40\pos(325,260)\fsp6\blur2\fad(88,1)}Futore
+Dialogue: 0,0:05:51.38,0:05:52.47,top,Jade/Lululee,0,0,0,,Futore!
+Dialogue: 0,0:05:58.17,0:06:00.46,main,Glen,0,0,0,,A combined skill with another person?!
+Dialogue: 0,0:06:00.46,0:06:01.86,main,Lowe,0,0,0,,Ignis!
+Dialogue: 0,0:06:01.86,0:06:02.82,sign_TimesNewRoman,SIGN,0,0,0,,{\bord1\shad0\fs40\pos(325,260)\fsp6\blur2}Ignis
+Dialogue: 0,0:06:08.60,0:06:10.99,main,Glen,0,0,0,,Nothing you try will do any good!
+Dialogue: 0,0:06:19.53,0:06:20.79,italics,Glen INT,0,0,0,,He dodged it?!
+Dialogue: 0,0:06:25.07,0:06:26.66,main,Glen,0,0,0,,What is going on?!
+Dialogue: 0,0:06:26.66,0:06:30.96,italics,Jade INT,0,0,0,,Right now, the present and the future \Nappear to overlap in my eyes.
+Dialogue: 0,0:06:31.64,0:06:35.14,italics,Jade INT,0,0,0,,The faint hints of information \Ncreated when Glen moves
+Dialogue: 0,0:06:35.80,0:06:38.89,italics,Jade INT,0,0,0,,are picked up by that double Sigurth Beast.
+Dialogue: 0,0:06:39.81,0:06:42.90,italics,Jade INT,0,0,0,,It feels like the massive amount of \Ninformation is burning up my brain,
+Dialogue: 0,0:06:43.44,0:06:46.65,italics,Jade INT,0,0,0,,but Lululee's Sigurth Revive keeps me sane.
+Dialogue: 0,0:06:51.47,0:06:52.27,italics,Jade INT,0,0,0,,Right.
+Dialogue: 0,0:06:53.31,0:06:54.23,main,Glen,0,0,0,,Impossible!
+Dialogue: 0,0:06:54.63,0:06:55.70,main,Lowe,0,0,0,,Imber!
+Dialogue: 0,0:06:55.70,0:06:56.70,sign_TimesNewRoman,SIGN,0,0,0,,{\bord1\shad0\fs40\pos(325,260)\fsp6\blur2}Imber
+Dialogue: 0,0:06:56.99,0:06:58.87,main,Glen,0,0,0,,This is nothing!
+Dialogue: 0,0:07:21.09,0:07:23.54,main,Glen,0,0,0,,Chant! Dia Chronos!
+Dialogue: 0,0:07:30.07,0:07:32.99,main,Glen,0,0,0,,Do you actually think you've \Nsurpassed a dark god?
+Dialogue: 0,0:07:33.24,0:07:34.70,main,Glen,0,0,0,,Inconceivable!
+Dialogue: 0,0:07:35.68,0:07:38.87,main,Glen,0,0,0,,It's over! Die!
+Dialogue: 0,0:07:42.52,0:07:45.47,main,Glen,0,0,0,,How?! How are you moving?!
+Dialogue: 0,0:07:56.26,0:07:58.53,main,Glen,0,0,0,,What is that power?!
+Dialogue: 0,0:07:58.53,0:08:02.60,main,Glen,0,0,0,,Are you telling me you can outdo a Dia skill?!
+Dialogue: 0,0:08:03.09,0:08:04.60,main,Alina,0,0,0,,Go back to the old Glen.
+Dialogue: 0,0:08:05.50,0:08:06.98,main,Alina,0,0,0,,If you can't do that...
+Dialogue: 0,0:08:06.98,0:08:09.72,main,Alina,0,0,0,,I'll crush your body along \Nwith the dark god's core!
+Dialogue: 0,0:08:10.79,0:08:14.99,main,Glen,0,0,0,,Is there no one that you wish \Nyou could see one more time?
+Dialogue: 0,0:08:16.64,0:08:18.77,main,Glen,0,0,0,,I will bring them back for you.
+Dialogue: 0,0:08:18.77,0:08:21.51,main,Glen,0,0,0,,If I eat all the humans here,
+Dialogue: 0,0:08:21.51,0:08:23.97,main,Glen,0,0,0,,I can turn back time as far as it takes.
+Dialogue: 0,0:08:24.92,0:08:27.79,main,Glen,0,0,0,,I can see your past.
+Dialogue: 0,0:08:28.42,0:08:30.25,main,Glen,0,0,0,,It makes you feel lonely
+Dialogue: 0,0:08:30.25,0:08:33.36,main,Glen,0,0,0,,when you lose someone you \Ncare about, does it not?
+Dialogue: 0,0:08:33.36,0:08:35.50,main,Alina,0,0,0,,The dead can't be brought back.
+Dialogue: 0,0:08:35.90,0:08:39.26,main,Alina,0,0,0,,And honestly, I'm not that lonely.
+Dialogue: 0,0:08:41.11,0:08:44.89,main,Glen,0,0,0,,Well, isn't that just terribly selfish of you?
+Dialogue: 0,0:08:45.23,0:08:48.16,main,Glen,0,0,0,,Every time you make a friend, \Nis it, "Okay, next"?
+Dialogue: 0,0:08:48.57,0:08:52.14,main,Glen,0,0,0,,There could be no greater \Ndesecration of the dead!
+Dialogue: 0,0:08:52.54,0:08:55.36,main,Alina,0,0,0,,It doesn't matter if it's \Nselfish or desecration.
+Dialogue: 0,0:08:55.82,0:08:59.91,main,Alina,0,0,0,,I've never once thought of \Nmyself as pure or righteous.
+Dialogue: 0,0:09:00.60,0:09:06.27,main,Alina,0,0,0,,I work my hardest the only way I know how \Nbecause I don't want to feel that pain again.
+Dialogue: 0,0:09:06.27,0:09:08.17,main,Alina,0,0,0,,What about you, "Glen"?!
+Dialogue: 0,0:09:08.37,0:09:09.44,main,Glen,0,0,0,,What?
+Dialogue: 0,0:09:10.18,0:09:13.62,main,Alina,0,0,0,,It seems like all you can think \Nabout is reviving your daughter,
+Dialogue: 0,0:09:13.62,0:09:18.71,main,Alina,0,0,0,,but aren't the memories of the life \Nyou had with her just as precious?
+Dialogue: 0,0:09:18.71,0:09:22.01,main,Glen,0,0,0,,Sophistry! What good are memories?!
+Dialogue: 0,0:09:22.36,0:09:25.02,main,Alina,0,0,0,,They give those left behind \Nthe strength to live!
+Dialogue: 0,0:09:26.85,0:09:31.52,main,Alina,0,0,0,,The strength to get up in the morning \Nwhen you'd rather go back to sleep!
+Dialogue: 0,0:09:31.99,0:09:36.15,main,Alina,0,0,0,,The strength to work a little harder,\Neven if you hate overtime!
+Dialogue: 0,0:09:36.70,0:09:40.28,main,Alina,0,0,0,,The strength to face forward \Njust a little bit the next day!
+Dialogue: 0,0:09:42.20,0:09:45.81,main,Alina,0,0,0,,Didn't your daughter teach you \Nsomething really important?
+Dialogue: 0,0:09:45.81,0:09:47.16,main,Alina,0,0,0,,Isn't it because of her
+Dialogue: 0,0:09:47.55,0:09:49.51,main,Alina,0,0,0,,that you are who you are now?!
+Dialogue: 0,0:09:51.28,0:09:56.45,main,Alina,0,0,0,,Before you think of stupid ideas like \Ngiving your own life to bring her back,
+Dialogue: 0,0:09:56.80,0:10:01.43,main,Alina,0,0,0,,try treasuring your memories of \Nyour time with her a little more!
+Dialogue: 0,0:10:03.18,0:10:06.18,main,Alina,0,0,0,,And more importantly...
+Dialogue: 0,0:10:06.18,0:10:08.98,main,Alina,0,0,0,,The one thing I want to say most of all is...
+Dialogue: 0,0:10:10.62,0:10:19.49,main,Alina,0,0,0,,Don't you dare forget your promise \Nto set me free from working overtime!
+Dialogue: 0,0:10:35.94,0:10:38.69,main,Glen,0,0,0,,I'm sorry... I'm sorry,
+Dialogue: 0,0:10:39.82,0:10:40.89,main,Glen,0,0,0,,Lynn...
+Dialogue: 0,0:10:44.38,0:10:46.43,main,Glen,0,0,0,,Why couldn't I protect you...
+Dialogue: 0,0:10:47.19,0:10:50.35,main,Glen,0,0,0,,and that smile I cherished more than anything?
+Dialogue: 0,0:10:50.96,0:10:54.37,main,Glen,0,0,0,,I should have just told you honestly...
+Dialogue: 0,0:10:55.01,0:10:58.36,main,Glen,0,0,0,,I should have just said, "I love you."
+Dialogue: 0,0:11:00.19,0:11:02.80,flashback,Lynn FB,0,0,0,,I love you, Dad!
+Dialogue: 0,0:11:08.89,0:11:11.58,main,Alina,0,0,0,,I wish you the best out there.
+Dialogue: 0,0:11:15.13,0:11:17.81,main,Alina,0,0,0,,Just when I thought I'd finished the training,
+Dialogue: 0,0:11:17.81,0:11:21.28,main,Alina,0,0,0,,I'm buried in overtime thanks \Nto that massive dungeon!
+Dialogue: 0,0:11:27.76,0:11:30.44,main,Alina,0,0,0,,We'll never get this done if you fall asleep.
+Dialogue: 0,0:11:30.95,0:11:33.25,main,Laila,0,0,0,,I'm not falling asleep!
+Dialogue: 0,0:11:33.25,0:11:35.84,main,Laila,0,0,0,,I'm trying to rest one eye at a time.
+Dialogue: 0,0:11:35.84,0:11:37.13,main,Alina,0,0,0,,Look...
+Dialogue: 0,0:11:37.13,0:11:40.53,main,Alina,0,0,0,,You have to keep working {\i1}while{\i0}\Nyou rest one eye at a time.
+Dialogue: 0,0:11:40.53,0:11:42.66,main,Alina,0,0,0,,Otherwise, the work will never get done.
+Dialogue: 0,0:11:42.66,0:11:47.10,main,Laila,0,0,0,,What?! But you're the only one who can do that!
+Dialogue: 0,0:11:47.10,0:11:47.87,main,Jade,0,0,0,,Hey.
+Dialogue: 0,0:11:47.87,0:11:51.12,main,Alina,0,0,0,,I'm kind of busy here!
+Dialogue: 0,0:11:51.53,0:11:53.72,main,Jade,0,0,0,,I-I know that!
+Dialogue: 0,0:11:53.72,0:11:56.13,main,Jade,0,0,0,,That's why I came after \Nyour window was closed!
+Dialogue: 0,0:11:56.47,0:11:58.00,main,Alina,0,0,0,,What do you want?
+Dialogue: 0,0:11:59.01,0:12:00.63,main,Jade,0,0,0,,Glen woke up.
+Dialogue: 0,0:12:10.50,0:12:13.42,main,Lululee,0,0,0,,Alina! You're looking very well!
+Dialogue: 0,0:12:13.42,0:12:15.86,main,Alina,0,0,0,,I'm not well at all.
+Dialogue: 0,0:12:15.86,0:12:18.86,main,Alina,0,0,0,,I've had to work overtime every \Nday and haven't had any sleep.
+Dialogue: 0,0:12:19.10,0:12:23.11,main,Lululee,0,0,0,,That just means you've recovered \Nenough to work overtime!
+Dialogue: 0,0:12:23.11,0:12:25.26,main,Alina,0,0,0,,Yeah, I guess so.
+Dialogue: 0,0:12:25.26,0:12:29.37,main,Alina,0,0,0,,Well, it's all thanks to your \Nhealing magic. I appreciate it.
+Dialogue: 0,0:12:29.63,0:12:31.16,main,Alina,0,0,0,,Lowe, are you doing okay?
+Dialogue: 0,0:12:31.16,0:12:34.33,main,Lowe,0,0,0,,Hell no. I'm still in pain.
+Dialogue: 0,0:12:34.33,0:12:37.21,main,Lululee,0,0,0,,Lowe was actually pretty severely hurt.
+Dialogue: 0,0:12:37.21,0:12:39.51,main,Lululee,0,0,0,,I used Heal as emergency treatment,
+Dialogue: 0,0:12:39.51,0:12:44.14,main,Lululee,0,0,0,,but his bones were, like... \Nrammed deep into his organs.
+Dialogue: 0,0:12:45.36,0:12:48.08,main,Lululee,0,0,0,,I can't believe he could \Neven move in that state!
+Dialogue: 0,0:12:48.08,0:12:51.31,main,Lululee,0,0,0,,I'd understand if it was someone like \NJade, who's used to pain, but...
+Dialogue: 0,0:12:51.61,0:12:54.88,main,Jade,0,0,0,,Uh, no, it always hurts just as much for me.
+Dialogue: 0,0:12:55.11,0:12:58.50,main,Lululee,0,0,0,,Lowe, did you undergo training to \Nwithstand torture or something?
+Dialogue: 0,0:12:58.50,0:13:02.12,main,Lowe,0,0,0,,C'mon, don't say scary stuff like that.
+Dialogue: 0,0:13:02.12,0:13:04.65,main,Lowe,0,0,0,,Little ol' Lowe is just real good at enduring.
+Dialogue: 0,0:13:04.65,0:13:08.00,main,Alina,0,0,0,,Come to think of it, you did some kind \Nof weird fusion attack again, huh?
+Dialogue: 0,0:13:08.00,0:13:10.54,main,Jade/Lululee,0,0,0,,It's not just some weird fusion attack!
+Dialogue: 0,0:13:10.54,0:13:14.66,main,Lululee,0,0,0,,I practiced pretty hard to pull off that \Ncomposite skill with Jade, you know!
+Dialogue: 0,0:13:15.54,0:13:18.59,main,Jade,0,0,0,,If we can master it, we should \Nbe able to broaden its range.
+Dialogue: 0,0:13:18.59,0:13:20.17,main,Fili,0,0,0,,Members of Silver Sword...
+Dialogue: 0,0:13:20.39,0:13:23.17,main,Fili,0,0,0,,and Miss Alina Clover.
+Dialogue: 0,0:13:23.80,0:13:27.93,main,Fili,0,0,0,,Thank you for saving Mister Glen.
+Dialogue: 0,0:13:31.41,0:13:32.55,main,Glen,0,0,0,,Why?
+Dialogue: 0,0:13:33.27,0:13:35.68,main,Glen,0,0,0,,Why didn't you kill me?
+Dialogue: 0,0:13:37.03,0:13:39.02,main,Jade,0,0,0,,Do you still have regrets?
+Dialogue: 0,0:13:39.35,0:13:41.37,main,Glen,0,0,0,,They will never go away.
+Dialogue: 0,0:13:41.37,0:13:44.53,main,Glen,0,0,0,,But it is also a fact that \NI have nothing left to try.
+Dialogue: 0,0:13:44.93,0:13:47.78,main,Glen,0,0,0,,I couldn't fully activate the dark god's core,
+Dialogue: 0,0:13:48.10,0:13:50.66,main,Glen,0,0,0,,so I remained alive as a human.
+Dialogue: 0,0:13:51.11,0:13:54.03,main,Glen,0,0,0,,The Dia skill within me is gone now.
+Dialogue: 0,0:13:54.03,0:13:55.41,main,Glen,0,0,0,,I can't use it anymore.
+Dialogue: 0,0:13:57.01,0:13:59.67,main,Glen,0,0,0,,But still, why did you let me live?!
+Dialogue: 0,0:14:00.57,0:14:05.41,main,Glen,0,0,0,,I used the position of guildmaster and \Nso many adventurers for my own gain.
+Dialogue: 0,0:14:05.41,0:14:09.91,main,Glen,0,0,0,,If I had died, I could have \Nat least redeemed myself.
+Dialogue: 0,0:14:12.11,0:14:14.85,main,Alina,0,0,0,,Quit acting like such a baby, you trashmaster!
+Dialogue: 0,0:14:16.35,0:14:20.68,main,Alina,0,0,0,,You and I have a promise between us \Nthat's more important than your life.
+Dialogue: 0,0:14:20.68,0:14:24.44,main,Alina,0,0,0,,I won't let you tell me you forgot \Nyour promise to free me from overtime!
+Dialogue: 0,0:14:24.44,0:14:25.19,main,Glen,0,0,0,,Wha?!
+Dialogue: 0,0:14:25.19,0:14:27.09,main,Alina,0,0,0,,Don't you "Wha?!" me!
+Dialogue: 0,0:14:27.09,0:14:30.08,main,Alina,0,0,0,,And what the hell is with that \N"is this the time for that?" look?!
+Dialogue: 0,0:14:30.08,0:14:34.16,main,Alina,0,0,0,,What more reason do I need to \Nkeep your sorry ass alive?!
+Dialogue: 0,0:14:34.16,0:14:37.83,main,Jade,0,0,0,,Uh, Alina, I think that's going a bit too far.
+Dialogue: 0,0:14:39.19,0:14:42.66,main,Alina,0,0,0,,If you thought you could get out \Nof it by dying, you were wrong!
+Dialogue: 0,0:14:42.66,0:14:47.20,main,Alina,0,0,0,,You don't get to die until I don't \Nhave a single minute of overtime left!
+Dialogue: 0,0:14:49.28,0:14:53.36,main,Jade,0,0,0,,Is there ever gonna be a day when you don't \Nhave a single minute of overtime left?
+Dialogue: 0,0:14:53.36,0:14:56.28,main,Alina,0,0,0,,There will! Don't talk like that!
+Dialogue: 0,0:14:56.95,0:15:00.35,main,Glen,0,0,0,,So I can't even be permitted to die anymore.
+Dialogue: 0,0:15:00.77,0:15:05.39,main,Alina,0,0,0,,That's right. You don't actually \Nthink going through a little pain
+Dialogue: 0,0:15:05.39,0:15:08.05,main,Alina,0,0,0,,makes up for abandoning your \Nresponsibility, do you?
+Dialogue: 0,0:15:10.03,0:15:13.79,main,Alina,0,0,0,,So if I abandon my mountain \Nof paperwork and just go home,
+Dialogue: 0,0:15:13.79,0:15:15.71,main,Alina,0,0,0,,will my overtime get easier?
+Dialogue: 0,0:15:15.71,0:15:17.02,main,Glen,0,0,0,,N-No...
+Dialogue: 0,0:15:17.02,0:15:18.09,main,Alina,0,0,0,,It's still gonna be there!
+Dialogue: 0,0:15:18.09,0:15:22.89,main,Alina,0,0,0,,The work won't go away \Nuntil I confront it head-on!
+Dialogue: 0,0:15:22.89,0:15:26.13,main,Alina,0,0,0,,The same goes for a dark god or anything else!
+Dialogue: 0,0:15:26.37,0:15:31.13,main,Jade,0,0,0,,Alina... Overtime and a dark god \Naren't quite on the same scale.
+Dialogue: 0,0:15:33.28,0:15:37.24,main,Alina,0,0,0,,You know what you need to do for the \Nnext personnel shuffle, don't you?
+Dialogue: 0,0:15:37.74,0:15:39.77,main,Glen,0,0,0,,Y-Yes, I know.
+Dialogue: 0,0:15:44.33,0:15:47.67,main,Jade,0,0,0,,I can't forgive you for using \Nus and Alina the way you did.
+Dialogue: 0,0:15:48.27,0:15:52.42,main,Jade,0,0,0,,But it's not as if things would've \Nimproved if you had died.
+Dialogue: 0,0:15:54.78,0:15:59.07,main,Jade,0,0,0,,More importantly, there's something \Nwe of Silver Sword want from you.
+Dialogue: 0,0:15:59.38,0:16:02.13,main,Jade,0,0,0,,Get rid of Alina's overtime.
+Dialogue: 0,0:16:02.13,0:16:02.96,main,Jade,0,0,0,,Right?
+Dialogue: 0,0:16:02.96,0:16:04.37,main,Lululee,0,0,0,,That's right!
+Dialogue: 0,0:16:04.37,0:16:05.92,main,Lowe,0,0,0,,No arguments here.
+Dialogue: 0,0:16:07.38,0:16:10.43,main,Glen,0,0,0,,I'll do whatever I can to \Nthe best of my ability.
+Dialogue: 0,0:16:10.43,0:16:12.34,main,Glen,0,0,0,,Is that how I atone?
+Dialogue: 0,0:16:12.72,0:16:15.98,main,Jade,0,0,0,,Glen, tell me everything you know.
+Dialogue: 0,0:16:16.38,0:16:20.48,main,Jade,0,0,0,,Who told you about the dark gods\N and the dark god's core?
+Dialogue: 0,0:16:20.93,0:16:22.35,main,Jade,0,0,0,,Who were you talking about?
+Dialogue: 0,0:16:22.55,0:16:26.46,main,Glen,0,0,0,,I don't mean to hide anything, \Nbut if you hear the name,
+Dialogue: 0,0:16:26.83,0:16:30.36,main,Glen,0,0,0,,all of you will become embroiled \Nin an even greater calamity.
+Dialogue: 0,0:16:30.75,0:16:32.61,main,Jade,0,0,0,,An even greater calamity?
+Dialogue: 0,0:16:32.82,0:16:35.28,main,Glen,0,0,0,,Yes. The one who—
+Dialogue: 0,0:16:38.62,0:16:39.36,main,Jade,0,0,0,,Glen?!
+Dialogue: 0,0:16:41.98,0:16:43.54,main,Lululee,0,0,0,,Skill activate!
+Dialogue: 0,0:16:43.52,0:16:45.37,sign_TimesNewRoman,SIGN,0,0,0,,{\bord1\shad0\fs40\pos(320,260)\fsp\blur2\fad(88,1)}Sigurth Revive
+Dialogue: 0,0:16:43.54,0:16:45.37,main,Lululee,0,0,0,,Sigurth Revive!
+Dialogue: 0,0:16:51.05,0:16:53.34,main,Jade,0,0,0,,Her Sigurth skill was repelled?!
+Dialogue: 0,0:16:56.65,0:17:01.41,main,Glen,0,0,0,,I can't remember... \Nwhat that person looked like...
+Dialogue: 0,0:17:05.37,0:17:07.31,main,Lowe,0,0,0,,He was silenced, huh?
+Dialogue: 0,0:17:07.98,0:17:08.68,main,Jade,0,0,0,,Yeah.
+Dialogue: 0,0:17:09.39,0:17:13.24,main,Jade,0,0,0,,It may have been the work of the \Nperson Glen was talking about.
+Dialogue: 0,0:17:14.20,0:17:17.26,main,Lowe,0,0,0,,If Lululee's Sigurth skill was repelled...
+Dialogue: 0,0:17:18.40,0:17:20.87,main,Jade,0,0,0,,That means they can use Dia skills.
+Dialogue: 0,0:17:21.62,0:17:26.94,main,Lululee,0,0,0,,Does this mean Glen was being used \Nby someone else all this time?
+Dialogue: 0,0:17:27.31,0:17:28.63,main,Alina,0,0,0,,Excuse me!
+Dialogue: 0,0:17:29.01,0:17:31.43,main,Alina,0,0,0,,How long are you going to sit around chatting?
+Dialogue: 0,0:17:31.43,0:17:33.63,main,Jade,0,0,0,,Uh, I wouldn't call it "chatting."
+Dialogue: 0,0:17:33.63,0:17:34.95,main,Alina,0,0,0,,More importantly...
+Dialogue: 0,0:17:34.95,0:17:37.51,main,Alina,0,0,0,,What we should be dealing with now... is this!
+Dialogue: 0,0:17:38.93,0:17:42.68,main,Laila,0,0,0,,We're never going to finish all this!
+Dialogue: 0,0:17:42.68,0:17:44.70,main,Alina,0,0,0,,You'll help with our overtime, right?
+Dialogue: 0,0:17:46.31,0:17:48.49,main,Jade,0,0,0,,That sure is a lot.
+Dialogue: 0,0:17:48.85,0:17:51.56,main,Jade,0,0,0,,Even if we all helped,\Ncould we finish it by morning?
+Dialogue: 0,0:17:51.56,0:17:53.39,main,Lowe,0,0,0,,Huh? All of us?!
+Dialogue: 0,0:17:53.39,0:17:56.07,main,Lululee,0,0,0,,Um, um, um, um...
+Dialogue: 0,0:17:56.07,0:18:02.78,main,Alina,0,0,0,,You did say earlier that Silver Sword \Nwanted my overtime to go away, right?
+Dialogue: 0,0:18:02.78,0:18:04.99,main,Jade/Lowe/Lululee,0,0,0,,Er...
+Dialogue: 0,0:18:04.99,0:18:07.56,main,Alina,0,0,0,,So of course you'll help, right?
+Dialogue: 0,0:18:07.56,0:18:10.96,main,Alina,0,0,0,,Laila! Bring their share of the work over!
+Dialogue: 0,0:18:12.67,0:18:15.46,main,Laila,0,0,0,,Thank you all so much!
+Dialogue: 0,0:18:17.09,0:18:19.23,main,Laila,0,0,0,,Well, it's all yours!
+Dialogue: 0,0:18:19.23,0:18:21.00,main,Lowe,0,0,0,,F-For real?
+Dialogue: 0,0:18:21.00,0:18:22.43,main,Lowe,0,0,0,,That's ruthless.
+Dialogue: 0,0:18:23.28,0:18:25.05,main,Laila,0,0,0,,All yours!
+Dialogue: 0,0:18:25.05,0:18:27.74,main,Lululee,0,0,0,,P-Please go easy on me!
+Dialogue: 0,0:18:38.42,0:18:42.12,main,Alina,0,0,0,,I wish I could've at least gotten \Ntime off for my birthday...
+Dialogue: 0,0:18:42.12,0:18:44.99,main,Jade,0,0,0,,Your proposal to improve the \Nbusiness wasn't accepted?
+Dialogue: 0,0:18:44.99,0:18:46.02,main,Alina,0,0,0,,Keep working.
+Dialogue: 0,0:18:46.02,0:18:47.19,main,Jade,0,0,0,,R-Right...
+Dialogue: 0,0:18:48.66,0:18:54.50,main,Alina,0,0,0,,The winning plan was one that hit all \Nthe points the counter chief likes most.
+Dialogue: 0,0:18:55.08,0:18:56.58,main,Jade,0,0,0,,What kind of plan was it?
+Dialogue: 0,0:18:56.58,0:19:00.58,main,Alina,0,0,0,,"Those with a large workload \Nshould reach out for help,"
+Dialogue: 0,0:19:00.58,0:19:03.29,main,Alina,0,0,0,,"and those with time to spare should help them."
+Dialogue: 0,0:19:03.29,0:19:05.78,main,Alina,0,0,0,,Just your typical "reach out \Nand help a friend" thing.
+Dialogue: 0,0:19:05.78,0:19:08.68,main,Jade,0,0,0,,Well, that's... I don't know.
+Dialogue: 0,0:19:09.23,0:19:14.48,main,Alina,0,0,0,,Exactly. During busy periods, \Nno one has time to spare.
+Dialogue: 0,0:19:14.48,0:19:16.65,main,Alina,0,0,0,,It's impossible to implement.
+Dialogue: 0,0:19:17.40,0:19:20.51,italics,Alina,0,0,0,,And even if anyone did have time to spare...
+Dialogue: 0,0:19:21.12,0:19:24.39,main,Laila,0,0,0,,I-I'm done!
+Dialogue: 0,0:19:25.12,0:19:27.61,italics,Alina INT,0,0,0,,Way to stick it out to the end.
+Dialogue: 0,0:19:27.61,0:19:29.50,italics,Alina INT,0,0,0,,Great job, Laila.
+Dialogue: 0,0:19:29.76,0:19:32.07,main,Laila,0,0,0,,Mr. Executioner!
+Dialogue: 0,0:19:32.07,0:19:34.46,main,Laila,0,0,0,,Your words make it all worthwhile!
+Dialogue: 0,0:19:34.46,0:19:37.24,main,Laila,0,0,0,,Now I can work hard on my overtime!
+Dialogue: 0,0:19:38.42,0:19:40.18,main,Alina,0,0,0,,What are you even doing?
+Dialogue: 0,0:19:40.18,0:19:43.68,main,Laila,0,0,0,,Mr. Executioner is the only \Nthing that can soothe my soul!
+Dialogue: 0,0:19:44.67,0:19:49.61,main,Laila,0,0,0,,Anyway, Ms. Alina, \NI'm not busy now, so I'll help you.
+Dialogue: 0,0:19:52.40,0:19:54.77,main,Alina,0,0,0,,Laila, you can go home.
+Dialogue: 0,0:19:54.77,0:19:55.67,main,Laila,0,0,0,,Huh?!
+Dialogue: 0,0:19:56.22,0:19:58.76,main,Alina,0,0,0,,Rest at home so you'll be good to go tomorrow.
+Dialogue: 0,0:19:59.52,0:20:01.83,main,Laila,0,0,0,,M-Ms. Alina...
+Dialogue: 0,0:20:02.47,0:20:05.36,main,Laila,0,0,0,,I'll just be going, then!
+Dialogue: 0,0:20:08.34,0:20:10.79,main,Alina,0,0,0,,If I shamelessly asked for help
+Dialogue: 0,0:20:10.79,0:20:13.54,main,Alina,0,0,0,,when someone wasn't busy,\NI'd end up owing them,
+Dialogue: 0,0:20:13.54,0:20:16.41,main,Alina,0,0,0,,and I'd be obligated to help them next time.
+Dialogue: 0,0:20:17.77,0:20:21.55,main,Jade,0,0,0,,Well, yeah, I guess there's \Nalways some give and take.
+Dialogue: 0,0:20:22.06,0:20:24.21,main,Jade,0,0,0,,Oh, by the way, got a minute?
+Dialogue: 0,0:20:25.01,0:20:26.09,main,Alina,0,0,0,,For what?
+Dialogue: 0,0:20:31.68,0:20:33.06,main,Jade,0,0,0,,So, Alina...
+Dialogue: 0,0:20:34.20,0:20:36.52,main,Jade,0,0,0,,Would you take this?
+Dialogue: 0,0:20:37.44,0:20:39.27,main,Alina,0,0,0,,A guiding crystal?
+Dialogue: 0,0:20:39.60,0:20:43.53,main,Alina,0,0,0,,I told you, I have no intention \Nof joining Silver Sword.
+Dialogue: 0,0:20:43.97,0:20:47.05,main,Jade,0,0,0,,This is one that failed to \Nbecome a guiding crystal.
+Dialogue: 0,0:20:47.38,0:20:49.02,main,Jade,0,0,0,,It doesn't glow.
+Dialogue: 0,0:20:49.02,0:20:51.66,main,Alina,0,0,0,,It doesn't glow? Then what's the point?
+Dialogue: 0,0:20:51.66,0:20:53.14,main,Jade,0,0,0,,That's fine.
+Dialogue: 0,0:20:53.50,0:20:58.32,main,Jade,0,0,0,,It's better if a crystal doesn't glow as a \Nnotification that a friend's about to die.
+Dialogue: 0,0:20:59.29,0:21:00.39,main,Alina,0,0,0,,I guess so.
+Dialogue: 0,0:21:00.80,0:21:04.55,main,Jade,0,0,0,,So this is a prayer that nobody dies.
+Dialogue: 0,0:21:05.53,0:21:07.90,main,Alina,0,0,0,,Nobody dies, huh?
+Dialogue: 0,0:21:08.58,0:21:10.36,main,Alina,0,0,0,,But why give me this now?
+Dialogue: 0,0:21:10.36,0:21:12.18,main,Alina,0,0,0,,What brought on this change?
+Dialogue: 0,0:21:12.40,0:21:18.16,main,Jade,0,0,0,,Well, because... I made you feel bad \Nduring the new-employee training.
+Dialogue: 0,0:21:19.28,0:21:22.60,main,Alina,0,0,0,,You mean with that silly \NImage Improvement Campaign?
+Dialogue: 0,0:21:22.60,0:21:26.28,main,Alina,0,0,0,,You thought a gift would make \Nme forgive you? How convenient.
+Dialogue: 0,0:21:26.60,0:21:28.70,main,Jade,0,0,0,,But that's not all this is!
+Dialogue: 0,0:21:29.40,0:21:32.67,main,Jade,0,0,0,,Alina... I won't die, okay?
+Dialogue: 0,0:21:32.95,0:21:34.00,main,Alina,0,0,0,,Huh?
+Dialogue: 0,0:21:34.80,0:21:36.96,main,Jade,0,0,0,,I won't let Lululee or Lowe die, either.
+Dialogue: 0,0:21:37.43,0:21:42.95,main,Jade,0,0,0,,I'll get stronger so you'll never \Nhave to fight any dark gods.
+Dialogue: 0,0:21:44.16,0:21:46.48,main,Jade,0,0,0,,Because I want you to always smile.
+Dialogue: 0,0:21:47.81,0:21:49.97,main,Jade,0,0,0,,It's a prayer for a lot of things.
+Dialogue: 0,0:21:53.37,0:21:54.97,main,Jade,0,0,0,,Would you please take it?
+Dialogue: 0,0:21:59.05,0:22:00.09,italics,Alina INT,0,0,0,,I know all that.
+Dialogue: 0,0:22:01.17,0:22:04.13,italics,Alina INT,0,0,0,,I know Jade won't die so easily...
+Dialogue: 0,0:22:05.56,0:22:09.50,italics,Alina INT,0,0,0,,and I know he'd give his \Nlife to protect his friends.
+Dialogue: 0,0:22:13.75,0:22:15.16,main,Jade,0,0,0,,Alina?
+Dialogue: 0,0:22:15.31,0:22:18.67,main,Alina,0,0,0,,Well, I mean... it's pretty. So I'll keep it.
+Dialogue: 0,0:22:20.45,0:22:21.26,main,Alina,0,0,0,,Thanks.
+Dialogue: 0,0:22:25.27,0:22:29.04,main,Jade,0,0,0,,I'll give you something even \Nbetter on your birthday!
+Dialogue: 0,0:22:29.49,0:22:31.18,main,Jade,0,0,0,,Maybe a huge house!
+Dialogue: 0,0:22:31.18,0:22:33.15,main,Alina,0,0,0,,That's okay. I already have a house.
+Dialogue: 0,0:22:33.15,0:22:37.94,main,Jade,0,0,0,,Actually... what do you want, anyway?\NI don't have a clue.
+Dialogue: 0,0:22:37.94,0:22:39.69,main,Alina,0,0,0,,To clock out on time.
+Dialogue: 0,0:22:39.69,0:22:43.69,main,Jade,0,0,0,,Don't you have... like... anything else?
+Dialogue: 0,0:22:45.19,0:22:46.44,main,Alina,0,0,0,,Nope.
+Dialogue: 0,0:22:50.70,0:22:53.20,main,Alina,0,0,0,,Hang on, hang on, hang on, hang on!
+Dialogue: 0,0:22:53.20,0:22:55.11,main,Alina,0,0,0,,What?! There's still this much left?!
+Dialogue: 0,0:22:55.11,0:22:56.45,main,Alina,0,0,0,,There's {\i1}still{\i0} this much?!
+Dialogue: 0,0:22:58.70,0:23:00.26,main,Alina,0,0,0,,There's no end in sight.
+Dialogue: 0,0:23:00.94,0:23:03.31,main,Alina,0,0,0,,There's absolutely no end in sight!
+Dialogue: 0,0:23:04.09,0:23:07.28,main,Alina,0,0,0,,This is all because of that boss.
+Dialogue: 0,0:23:07.28,0:23:13.01,main,Alina,0,0,0,,As long as that boss is out there, \NI'm stuck in overtime hell forever!
+Dialogue: 0,0:23:13.41,0:23:16.12,main,Alina,0,0,0,,Bullshit! Bullshit! Bullshit! Bullshit!
+Dialogue: 0,0:23:16.12,0:23:18.89,main,Alina,0,0,0,,Overtime is nothing but bullshit!
+Dialogue: 0,0:23:19.33,0:23:21.48,main,Alina,0,0,0,,I swear I will...
+Dialogue: 0,0:23:21.48,0:23:23.89,main,Alina,0,0,0,,clock out on time!
+Dialogue: 0,0:23:24.86,0:23:27.11,main,Alina,0,0,0,,Jade! Lululee! Lowe!
+Dialogue: 0,0:23:27.31,0:23:28.33,main,Alina,0,0,0,,Let's go!
+Dialogue: 0,0:23:28.33,0:23:29.52,main,Jade/Lowe/Lululee,0,0,0,,Right!
+Dialogue: 0,0:23:35.87,0:23:37.54,main,Alina,0,0,0,,Overtime is all...
+Dialogue: 0,0:23:38.06,0:23:40.54,main,Alina,0,0,0,,bullshit!
+Dialogue: 0,0:23:42.76,0:23:46.50,main,Alina,0,0,0,,I May Be a Guild Receptionist, \Nbut to Clock Out on Time...
+Dialogue: 0,0:23:46.63,0:23:52.01,sign_Verdana,text,0,0,0,,{\frz5.87\pos(305,160)\shad0\bord4\c&H7D00D6&\3c&HF8F9FF&\fs21\fad(857,1)}We'll {\c&H2440EB&}Fight Any Boss {\c&H7900C7&}Together
+Dialogue: 0,0:23:47.06,0:23:50.45,main,All,0,0,0,,We'll Fight Any Boss Together!
+Dialogue: 0,0:23:53.90,0:23:57.24,main,All,0,0,0,,Thank you for watching!
+Dialogue: 0,0:23:57.24,0:23:59.24,sign_TrebuchetMS,SIGN,0,0,0,,{\frz12.8\pos(255,205)\fs13\shad0\bord3\c&H2B2137&\3c&HF1DCFF&}T{\c&H3D5AD1&}h{\c&H2B2137&}a{\c&H2A59DA&}n{\c&H2B2137&}k {\c&H780C81&}y{\c&H2B2137&}o{\c&H901E90&}u {\c&HF2F5F9&\3c&H7C0785&}for {\c&H8700E7&\3c&HFFCFFF&}watching!!
+

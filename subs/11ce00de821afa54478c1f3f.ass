@@ -1,0 +1,353 @@
+[Script Info]
+Title: English (US)
+Original Script: happinet  [http://www.crunchyroll.com/user/happinet]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Main - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback_Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Sign_Basic,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Episode_Title,Times New Roman,24,&H00FFFFFF,&H000000FF,&H64FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0080,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:06.68,0:00:07.69,Main,KAI {flashback},0000,0000,0000,,It's this.
+Dialogue: 0,0:00:08.11,0:00:10.02,Main,JEANNE {flashback},0000,0000,0000,,Yes... that's right.
+Dialogue: 0,0:00:12.45,0:00:15.93,Italics,ARSLA SOLAKA {flashback},0000,0000,0000,,Now, come.
+Dialogue: 0,0:00:17.44,0:00:19.49,Italics,ARSLA SOLAKA {flashback},0000,0000,0000,,What are you afraid of?
+Dialogue: 0,0:00:20.88,0:00:27.12,Italics,ARSLA SOLAKA {flashback},0000,0000,0000,,You have finally found the center of the world,
+Dialogue: 0,0:00:28.68,0:00:31.20,Italics,ARSLA SOLAKA {flashback},0000,0000,0000,,those chosen by fate.
+Dialogue: 0,0:00:32.54,0:00:35.89,Italics,ARSLA SOLAKA {flashback},0000,0000,0000,,I shall welcome your visit.
+Dialogue: 0,0:00:39.69,0:00:41.62,Main,REIREN,0000,0000,0000,,Kai, what's wrong?
+Dialogue: 0,0:00:43.26,0:00:46.59,Main,KAI,0000,0000,0000,,Reiren, you didn't hear that voice just now?
+Dialogue: 0,0:00:46.59,0:00:47.57,Main,REIREN,0000,0000,0000,,Voice?
+Dialogue: 0,0:00:48.43,0:00:49.42,Main,REIREN,0000,0000,0000,,Rinne?
+Dialogue: 0,0:00:52.72,0:00:53.60,Main,RINNE,0000,0000,0000,,A voice...
+Dialogue: 0,0:00:54.72,0:00:56.17,Main,RINNE,0000,0000,0000,,It came from inside here.
+Dialogue: 0,0:00:59.50,0:01:02.05,Main,KAI,0000,0000,0000,,Reiren, could you stand guard for a bit?
+Dialogue: 0,0:01:02.47,0:01:05.37,Main,REIREN,0000,0000,0000,,Stand guard? Do you intend on going inside?
+Dialogue: 0,0:01:08.56,0:01:12.27,Main,REIREN,0000,0000,0000,,There's nothing suspicious inside, you know!
+Dialogue: 0,0:01:26.29,0:01:30.84,Sign_Basic,CAPTION,0000,0000,0000,,{\fad(250,0)\pos(320,330)\fnArial\bord0\c&HFFFFFF&\3c&HF3E65F&\shad1.5\fs26\fscy130\4c&H808080&}Why Does Nobody\N\NRemember {\c&HFFFFFF&\3c&HBCBE4C&\bord2\blur2\shad0}Me {\3c&HF3E65F&\blur0\bord0\shad1.5}in This {\3c&H9531C0&\c&HFFFFFF&\bord2\blur2\shad0}World{\3c&HF3E65F&\blur0\bord0\shad1.5}?
+Dialogue: 0,0:02:45.12,0:02:50.04,Episode_Title,CAPTION,0000,0000,0000,,{\fad(425,0)\blur6}Episode 10\N"The Prophet of This World"
+Dialogue: 0,0:02:53.83,0:02:55.40,Main,KAI,0000,0000,0000,,It's similar to the graveyard.
+Dialogue: 0,0:02:56.00,0:03:02.26,Main,RINNE,0000,0000,0000,,I can feel it... A strong power. \NIt's like magic, but not.
+Dialogue: 0,0:03:02.72,0:03:04.51,Main,RINNE,0000,0000,0000,,A power just like mine...
+Dialogue: 0,0:03:07.05,0:03:08.30,Main,JEANNE,0000,0000,0000,,A light?
+Dialogue: 0,0:03:13.40,0:03:14.65,Main,RINNE,0000,0000,0000,,This is...
+Dialogue: 0,0:03:22.15,0:03:25.89,Main,JEANNE,0000,0000,0000,,Is that the stone statue Reiren spoke of?
+Dialogue: 0,0:03:26.84,0:03:29.24,Main,JEANNE,0000,0000,0000,,Is this an ancient temple?
+Dialogue: 0,0:03:29.76,0:03:31.37,Main,KAI,0000,0000,0000,,I don't know.
+Dialogue: 0,0:03:32.16,0:03:36.45,Main,KAI,0000,0000,0000,,But, that statue... \NI've seen it somewhere.
+Dialogue: 0,0:03:37.66,0:03:39.80,Italics,ARSLA SOLAKA,0000,0000,0000,,I'm pleased you've come.
+Dialogue: 0,0:03:41.16,0:03:43.74,Italics,ARSLA SOLAKA,0000,0000,0000,,Children beloved by fate.
+Dialogue: 0,0:03:45.17,0:03:47.74,Main,JEANNE,0000,0000,0000,,Where is that voice... coming from?
+Dialogue: 0,0:03:48.25,0:03:52.86,Italics,ARSLA SOLAKA,0000,0000,0000,,Why, I'm right in front of you.
+Dialogue: 0,0:03:52.86,0:03:54.32,Main,KAI,0000,0000,0000,,In front of us?
+Dialogue: 0,0:03:54.32,0:03:57.51,Main,KAI,0000,0000,0000,,You mean... this stone statue?
+Dialogue: 0,0:03:57.51,0:04:00.83,Italics,ARSLA SOLAKA,0000,0000,0000,,Yes, there's no need to be afraid.
+Dialogue: 0,0:04:01.33,0:04:05.54,Italics,ARSLA SOLAKA,0000,0000,0000,,As you can see, I am currently powerless.
+Dialogue: 0,0:04:06.56,0:04:08.38,Main,JEANNE,0000,0000,0000,,Just who are you?
+Dialogue: 0,0:04:09.35,0:04:14.88,Italics,ARSLA SOLAKA,0000,0000,0000,,An existence from the world where \Nthe Great War of the Five Races ended.
+Dialogue: 0,0:04:15.45,0:04:17.71,Italics,ARSLA SOLAKA,0000,0000,0000,,I have been waiting for this moment...
+Dialogue: 0,0:04:17.71,0:04:23.21,Italics,ARSLA SOLAKA,0000,0000,0000,,For the visit of the one who is eligible \Nto take Sid's place in this new world.
+Dialogue: 0,0:04:23.21,0:04:24.68,Main,KAI,0000,0000,0000,,You know Sid?!
+Dialogue: 0,0:04:25.13,0:04:26.61,Italics,ARSLA SOLAKA,0000,0000,0000,,Of course.
+Dialogue: 0,0:04:26.61,0:04:29.37,Italics,ARSLA SOLAKA,0000,0000,0000,,I know him very well.
+Dialogue: 0,0:04:30.00,0:04:31.39,Italics,ARSLA SOLAKA,0000,0000,0000,,Better than you.
+Dialogue: 0,0:04:32.23,0:04:33.64,Main,KAI,0000,0000,0000,,What do you mean?
+Dialogue: 0,0:04:34.05,0:04:36.02,Italics,ARSLA SOLAKA,0000,0000,0000,,Take a closer look.
+Dialogue: 0,0:04:36.02,0:04:38.10,Italics,ARSLA SOLAKA,0000,0000,0000,,You should be able to figure it out.
+Dialogue: 0,0:04:38.10,0:04:38.82,Main,KAI,0000,0000,0000,,What?
+Dialogue: 0,0:04:48.54,0:04:51.66,Main,KAI,0000,0000,0000,,You mean... the Prophetic God?
+Dialogue: 0,0:04:51.95,0:04:57.68,Italics,ARSLA SOLAKA,0000,0000,0000,,Yes. To you humans, \NI was known as Arsla Solaka,
+Dialogue: 0,0:04:58.17,0:05:01.13,Italics,ARSLA SOLAKA,0000,0000,0000,,a praying god who can see into the future.
+Dialogue: 0,0:05:01.13,0:05:03.27,Main,JEANNE,0000,0000,0000,,Kai, what does it mean?
+Dialogue: 0,0:05:03.27,0:05:05.28,Main,KAI,0000,0000,0000,,I told you before that in the world I came from
+Dialogue: 0,0:05:05.28,0:05:08.78,Main,KAI,0000,0000,0000,,Prophet Sid was the one \Nwho defeated the four heroes,
+Dialogue: 0,0:05:08.78,0:05:11.51,Main,KAI,0000,0000,0000,,and ended the Great War \Nof the Five Races, right?
+Dialogue: 0,0:05:12.19,0:05:16.68,Main,KAI,0000,0000,0000,,Sid was the one who received the prophecy, \Nthat's why he was called a Prophet.
+Dialogue: 0,0:05:17.13,0:05:18.36,Main,JEANNE,0000,0000,0000,,A Prophet?
+Dialogue: 0,0:05:18.79,0:05:19.56,Main,KAI,0000,0000,0000,,That's right,
+Dialogue: 0,0:05:20.09,0:05:24.49,Main,KAI,0000,0000,0000,,and the one who gave Sid \Nthe prophecy and the shining sword
+Dialogue: 0,0:05:24.96,0:05:27.53,Main,KAI,0000,0000,0000,,was the Prophetic God, Arsla Solaka.
+Dialogue: 0,0:05:27.53,0:05:31.34,Main,JEANNE,0000,0000,0000,,The Prophetic God. Like the Supreme Being?
+Dialogue: 0,0:05:31.34,0:05:32.33,Main,JEANNE,0000,0000,0000,,This thing?
+Dialogue: 0,0:05:33.25,0:05:35.06,Main,KAI,0000,0000,0000,,Even I can't believe it.
+Dialogue: 0,0:05:35.77,0:05:38.65,Main,KAI,0000,0000,0000,,A human named Sid supposedly existed,
+Dialogue: 0,0:05:39.36,0:05:42.46,Main,KAI,0000,0000,0000,,but I thought the legend about \Nthe Prophetic God was a fairy tale.
+Dialogue: 0,0:05:43.09,0:05:48.53,Italics,ARSLA SOLAKA,0000,0000,0000,,Since long ago, humans have worshiped me.
+Dialogue: 0,0:05:49.02,0:05:52.08,Italics,ARSLA SOLAKA,0000,0000,0000,,That is why, when the Great War \Nof the Five Races broke out,
+Dialogue: 0,0:05:52.08,0:05:56.89,Italics,ARSLA SOLAKA,0000,0000,0000,,I had the Code Holder created \Nto protect humanity.
+Dialogue: 0,0:06:01.87,0:06:05.44,Flashback_Italics,ARSLA SOLAKA {flashback},0000,0000,0000,,The Code Holder can sever fate.
+Dialogue: 0,0:06:06.79,0:06:11.58,Flashback_Italics,ARSLA SOLAKA {flashback},0000,0000,0000,,Separate the needless fate of death \Nfrom this world.
+Dialogue: 0,0:06:12.72,0:06:15.04,Main,KAI,0000,0000,0000,,That voice was you?!
+Dialogue: 0,0:06:15.91,0:06:18.13,Italics,ARSLA SOLAKA,0000,0000,0000,,It seems you have remembered.
+Dialogue: 0,0:06:18.13,0:06:19.58,Main,KAI,0000,0000,0000,,Yeah, I did.
+Dialogue: 0,0:06:20.31,0:06:22.57,Main,KAI,0000,0000,0000,,I feel like you've helped me out a lot.
+Dialogue: 0,0:06:23.18,0:06:25.72,Italics,ARSLA SOLAKA,0000,0000,0000,,In this world without Sid,
+Dialogue: 0,0:06:25.72,0:06:31.01,Italics,ARSLA SOLAKA,0000,0000,0000,,I am very happy that you were \Nthe one who found the Code Holder.
+Dialogue: 0,0:06:33.00,0:06:36.45,Main,JEANNE,0000,0000,0000,,What do you want with us, then?
+Dialogue: 0,0:06:37.53,0:06:40.14,Italics,ARSLA SOLAKA,0000,0000,0000,,I have a prophecy for you.
+Dialogue: 0,0:06:41.55,0:06:45.87,Italics,ARSLA SOLAKA,0000,0000,0000,,That is all I can do for you, right now.
+Dialogue: 0,0:06:46.78,0:06:52.90,Italics,ARSLA SOLAKA,0000,0000,0000,,I used up all my strength \Nto create the Code Holder.
+Dialogue: 0,0:06:53.96,0:06:59.56,Italics,ARSLA SOLAKA,0000,0000,0000,,That is why I was unable \Nto stop the world reincarnation.
+Dialogue: 0,0:07:00.13,0:07:04.13,Main,KAI,0000,0000,0000,,Please tell us... \NWhat exactly is world reincarnation?
+Dialogue: 0,0:07:05.90,0:07:10.47,Italics,ARSLA SOLAKA,0000,0000,0000,,Unfortunately, that is beyond my knowledge.
+Dialogue: 0,0:07:11.07,0:07:12.54,Main,KAI,0000,0000,0000,,I see...
+Dialogue: 0,0:07:12.54,0:07:19.48,Italics,ARSLA SOLAKA,0000,0000,0000,,What I know for certain is that the world \Nhas been overwritten by this false history.
+Dialogue: 0,0:07:21.12,0:07:25.57,Italics,ARSLA SOLAKA,0000,0000,0000,,Due to the world reincarnation, \NSid's presence has been erased,
+Dialogue: 0,0:07:26.01,0:07:28.88,Italics,ARSLA SOLAKA,0000,0000,0000,,the history where humanity won has been erased,
+Dialogue: 0,0:07:28.88,0:07:31.45,Italics,ARSLA SOLAKA,0000,0000,0000,,and a false world has been created.
+Dialogue: 0,0:07:31.45,0:07:32.45,Main,JEANNE,0000,0000,0000,,Wait!
+Dialogue: 0,0:07:32.99,0:07:34.88,Main,JEANNE,0000,0000,0000,,I can't believe that!
+Dialogue: 0,0:07:35.46,0:07:40.16,Main,JEANNE,0000,0000,0000,,Humans have been fighting \Nin this world for decades!
+Dialogue: 0,0:07:40.59,0:07:43.12,Main,JEANNE,0000,0000,0000,,And you're saying all of that is fake?!
+Dialogue: 0,0:07:43.62,0:07:48.40,Main,JEANNE,0000,0000,0000,,That all our effort \Nand sacrifice is untrue?!
+Dialogue: 0,0:07:49.44,0:07:52.62,Italics,ARSLA SOLAKA,0000,0000,0000,,It is actually the opposite, Jeanne.
+Dialogue: 0,0:07:53.27,0:07:54.28,Main,JEANNE,0000,0000,0000,,The opposite?
+Dialogue: 0,0:07:54.93,0:07:59.35,Italics,ARSLA SOLAKA,0000,0000,0000,,Because of world reincarnation \Nthe world's fate was reversed.
+Dialogue: 0,0:07:59.35,0:08:03.17,Italics,ARSLA SOLAKA,0000,0000,0000,,But that reversal is still incomplete.
+Dialogue: 0,0:08:03.17,0:08:04.44,Main,JEANNE,0000,0000,0000,,What do you mean?
+Dialogue: 0,0:08:04.91,0:08:09.52,Italics,ARSLA SOLAKA,0000,0000,0000,,If the world had been completely reversed,
+Dialogue: 0,0:08:09.52,0:08:12.53,Italics,ARSLA SOLAKA,0000,0000,0000,,what kind of world do you think would result?
+Dialogue: 0,0:08:13.95,0:08:15.00,Main,JEANNE,0000,0000,0000,,A world where...
+Dialogue: 0,0:08:15.00,0:08:17.36,Main,KAI,0000,0000,0000,,A world where humans were extinct.
+Dialogue: 0,0:08:18.57,0:08:19.99,Italics,ARSLA SOLAKA,0000,0000,0000,,Exactly.
+Dialogue: 0,0:08:20.80,0:08:25.02,Italics,ARSLA SOLAKA,0000,0000,0000,,But humans in this world \Nhave not been annihilated.
+Dialogue: 0,0:08:25.58,0:08:30.24,Italics,ARSLA SOLAKA,0000,0000,0000,,Because of your efforts, \Nhumans have not been annihilated.
+Dialogue: 0,0:08:30.24,0:08:32.97,Italics,ARSLA SOLAKA,0000,0000,0000,,As a matter of fact, they're turning the tables.
+Dialogue: 0,0:08:33.38,0:08:39.50,Italics,ARSLA SOLAKA,0000,0000,0000,,Here in this false world, \Nyour efforts are the truth.
+Dialogue: 0,0:08:41.91,0:08:44.41,Main,JEANNE,0000,0000,0000,,That's a relief to hear.
+Dialogue: 0,0:08:45.24,0:08:47.30,Italics,ARSLA SOLAKA,0000,0000,0000,,You have a mission.
+Dialogue: 0,0:08:47.30,0:08:48.05,Main,JEANNE,0000,0000,0000,,Huh?
+Dialogue: 0,0:08:49.50,0:08:52.50,Italics,ARSLA SOLAKA,0000,0000,0000,,You must correct this world...
+Dialogue: 0,0:08:53.09,0:08:54.66,Italics,ARSLA SOLAKA,0000,0000,0000,,Prophet Jeanne.
+Dialogue: 0,0:08:56.25,0:09:00.80,Italics,ARSLA SOLAKA,0000,0000,0000,,Take Sid's place and become \Nthe hero for humanity of this world.
+Dialogue: 0,0:09:01.73,0:09:04.27,Main,JEANNE,0000,0000,0000,,Why me?
+Dialogue: 0,0:09:04.95,0:09:08.36,Italics,ARSLA SOLAKA,0000,0000,0000,,I have watched over this world.
+Dialogue: 0,0:09:09.32,0:09:14.27,Italics,ARSLA SOLAKA,0000,0000,0000,,Humans have been oppressed \Nby the four powerful races.
+Dialogue: 0,0:09:14.83,0:09:22.16,Italics,ARSLA SOLAKA,0000,0000,0000,,Among them, only a few \Nwere qualified to replace Sid,
+Dialogue: 0,0:09:22.73,0:09:27.31,Italics,ARSLA SOLAKA,0000,0000,0000,,to be entrusted with the fate of the world. \NJeanne was one of them.
+Dialogue: 0,0:09:28.91,0:09:29.81,Italics,ARSLA SOLAKA,0000,0000,0000,,Of course,
+Dialogue: 0,0:09:30.13,0:09:33.76,Italics,ARSLA SOLAKA,0000,0000,0000,,you, who defeated the hero \Nof the demons, are one of them as well.
+Dialogue: 0,0:09:34.21,0:09:35.18,Main,KAI,0000,0000,0000,,I am?
+Dialogue: 0,0:09:35.59,0:09:39.87,Italics,ARSLA SOLAKA,0000,0000,0000,,However, your only qualifying \Nfactor is your strength.
+Dialogue: 0,0:09:40.37,0:09:44.85,Italics,ARSLA SOLAKA,0000,0000,0000,,You aren't supposed to be \Nin this world to begin with.
+Dialogue: 0,0:09:45.98,0:09:51.17,Italics,ARSLA SOLAKA,0000,0000,0000,,So I decided that Jeanne was the best fit.
+Dialogue: 0,0:09:51.93,0:09:53.92,Main,JEANNE,0000,0000,0000,,What am I to do?
+Dialogue: 0,0:09:54.47,0:09:59.41,Italics,ARSLA SOLAKA,0000,0000,0000,,Do as you always have. \NLead your subordinates and keep fighting.
+Dialogue: 0,0:09:59.41,0:10:05.52,Italics,ARSLA SOLAKA,0000,0000,0000,,Defeat the heroes \Nof the four races and Last Riser.
+Dialogue: 0,0:10:06.29,0:10:10.64,Italics,ARSLA SOLAKA,0000,0000,0000,,Once that is accomplished, \Nthe world will be restored.
+Dialogue: 0,0:10:10.64,0:10:12.28,Main,JEANNE,0000,0000,0000,,That monster?
+Dialogue: 0,0:10:12.99,0:10:16.03,Main,KAI,0000,0000,0000,,Do you know what Last Riser really is?
+Dialogue: 0,0:10:18.88,0:10:24.96,Italics,ARSLA SOLAKA,0000,0000,0000,,No, it's a strange monster that doesn't \Neven exist in the original history.
+Dialogue: 0,0:10:24.96,0:10:27.34,Main,KAI,0000,0000,0000,,A monster that doesn't exist...
+Dialogue: 0,0:10:27.88,0:10:29.65,Main,JEANNE,0000,0000,0000,,Let me ask one thing.
+Dialogue: 0,0:10:29.65,0:10:31.27,Main,JEANNE,0000,0000,0000,,What will happen to this world
+Dialogue: 0,0:10:31.27,0:10:35.25,Main,JEANNE,0000,0000,0000,,once we defeat the heroes of \Nthe four races and Last Riser?
+Dialogue: 0,0:10:38.52,0:10:41.13,Italics,ARSLA SOLAKA,0000,0000,0000,,It depends on the extent of the erosion \Ncaused by the world reincarnation.
+Dialogue: 0,0:10:42.18,0:10:47.68,Italics,ARSLA SOLAKA,0000,0000,0000,,No one can determine just how much \Nof the world has been overwritten.
+Dialogue: 0,0:10:48.38,0:10:52.43,Italics,ARSLA SOLAKA,0000,0000,0000,,Whether it'll be restored to the \Noriginal world where the humans won,
+Dialogue: 0,0:10:52.43,0:10:56.90,Italics,ARSLA SOLAKA,0000,0000,0000,,or continue in its current state \Nafter the humans claim victory...
+Dialogue: 0,0:10:57.61,0:11:00.48,Italics,ARSLA SOLAKA,0000,0000,0000,,No one will know until the time comes.
+Dialogue: 0,0:11:01.15,0:11:05.99,Italics,ARSLA SOLAKA,0000,0000,0000,,For now, think only of \Nclaiming victory in the war.
+Dialogue: 0,0:11:05.99,0:11:10.97,Italics,ARSLA SOLAKA,0000,0000,0000,,Only unwavering determination \Ncan change it to the right answer...
+Dialogue: 0,0:11:12.41,0:11:17.25,Italics,ARSLA SOLAKA,0000,0000,0000,,And, Kai, I have high expectations of you.
+Dialogue: 0,0:11:17.25,0:11:18.59,Main,KAI,0000,0000,0000,,High expectations...
+Dialogue: 0,0:11:18.59,0:11:21.33,Italics,ARSLA SOLAKA,0000,0000,0000,,Of that girl as well.
+Dialogue: 0,0:11:21.33,0:11:22.22,Main,RINNE,0000,0000,0000,,Huh?!
+Dialogue: 0,0:11:22.71,0:11:25.82,Italics,ARSLA SOLAKA,0000,0000,0000,,Now, be on your way, Jeanne.
+Dialogue: 0,0:11:26.44,0:11:29.82,Italics,ARSLA SOLAKA,0000,0000,0000,,Become the new hero for humanity!
+Dialogue: 0,0:11:36.29,0:11:38.37,Main,KAI,0000,0000,0000,,Rinne, are you okay?
+Dialogue: 0,0:11:38.37,0:11:41.03,Main,RINNE,0000,0000,0000,,Yeah... It's nothing.
+Dialogue: 0,0:11:41.49,0:11:42.86,Main,KAI,0000,0000,0000,,What's the matter?
+Dialogue: 0,0:11:42.86,0:11:45.05,Main,KAI,0000,0000,0000,,You've been quiet this whole time...
+Dialogue: 0,0:11:45.64,0:11:47.23,Main,RINNE,0000,0000,0000,,I didn't know.
+Dialogue: 0,0:11:47.23,0:11:47.90,Main,KAI,0000,0000,0000,,Huh?
+Dialogue: 0,0:11:48.75,0:11:49.79,Main,RINNE,0000,0000,0000,,That voice...
+Dialogue: 0,0:11:50.71,0:11:55.48,Main,RINNE,0000,0000,0000,,I couldn't tell if it was dangerous or not.
+Dialogue: 0,0:11:56.47,0:11:57.70,Main,KAI,0000,0000,0000,,I see...
+Dialogue: 0,0:11:58.29,0:12:01.03,Main,RINNE,0000,0000,0000,,I felt very comforted, in a way,
+Dialogue: 0,0:12:01.03,0:12:02.98,Main,RINNE,0000,0000,0000,,but it gave me a bad feeling as well...
+Dialogue: 0,0:12:03.76,0:12:05.79,Main,KAI,0000,0000,0000,,It's all right, Rinne.
+Dialogue: 0,0:12:07.28,0:12:09.75,Main,KAI,0000,0000,0000,,If she created the Code Holder,
+Dialogue: 0,0:12:09.75,0:12:12.27,Main,KAI,0000,0000,0000,,I think, at the very least, \Nthat she is not humanity's enemy.
+Dialogue: 0,0:12:12.99,0:12:13.88,Main,RINNE,0000,0000,0000,,Okay...
+Dialogue: 0,0:12:14.78,0:12:16.67,Main,KAI,0000,0000,0000,,For now, that's more than enough.
+Dialogue: 0,0:12:19.46,0:12:21.82,Main,REIREN,0000,0000,0000,,Sheesh, what took you so long?
+Dialogue: 0,0:12:22.20,0:12:23.06,Main,KAI,0000,0000,0000,,Sorry.
+Dialogue: 0,0:12:23.48,0:12:25.41,Main,REIREN,0000,0000,0000,,Nothing particular happened, right?
+Dialogue: 0,0:12:25.74,0:12:26.35,Main,KAI,0000,0000,0000,,Well—
+Dialogue: 0,0:12:26.35,0:12:27.59,Main,JEANNE,0000,0000,0000,,Yeah.
+Dialogue: 0,0:12:27.59,0:12:30.10,Main,JEANNE,0000,0000,0000,,All we found was a weird stone statue.
+Dialogue: 0,0:12:31.19,0:12:32.54,Main,JEANNE,0000,0000,0000,,Let us quickly return.
+Dialogue: 0,0:12:32.96,0:12:35.01,Main,JEANNE,0000,0000,0000,,Our comrades are waiting for us.
+Dialogue: 0,0:12:40.13,0:12:41.82,Main,REIREN,0000,0000,0000,,Oh, yeah. Hey, Rinne!
+Dialogue: 0,0:12:41.82,0:12:43.48,Main,RINNE,0000,0000,0000,,Huh? What?
+Dialogue: 0,0:12:43.48,0:12:45.15,Main,REIREN,0000,0000,0000,,Go and pick {\i1}that{\i0} for me.
+Dialogue: 0,0:12:46.18,0:12:47.92,Main,REIREN,0000,0000,0000,,It's a winter sage fruit.
+Dialogue: 0,0:12:47.92,0:12:51.46,Main,REIREN,0000,0000,0000,,It acts as a spiritual medicine \Nthat can heal any wound.
+Dialogue: 0,0:12:51.46,0:12:52.43,Main,RINNE,0000,0000,0000,,Wha?
+Dialogue: 0,0:12:52.77,0:12:54.60,Main,RINNE,0000,0000,0000,,Why do {\i1}I{\i0} have to get it?
+Dialogue: 0,0:12:54.60,0:12:56.62,Main,REIREN,0000,0000,0000,,You can fly.
+Dialogue: 0,0:12:56.62,0:12:58.99,Main,RINNE {background},0000,0000,0000,,What? You're just too lazy \Nto get it, aren't you?
+Dialogue: 0,0:12:58.99,0:13:01.58,Main,KAI,0000,0000,0000,,"Prophet Jeanne," huh?
+Dialogue: 0,0:13:03.10,0:13:04.41,Main,KAI,0000,0000,0000,,Don't worry about it.
+Dialogue: 0,0:13:06.29,0:13:07.40,Main,JEANNE,0000,0000,0000,,Kai...
+Dialogue: 0,0:13:07.97,0:13:10.95,Main,KAI,0000,0000,0000,,I'm with you till the end.
+Dialogue: 0,0:13:12.62,0:13:15.14,Main,KAI,0000,0000,0000,,We're going to end the Great War \Nof the Five Races, right?
+Dialogue: 0,0:13:16.65,0:13:17.54,Main,JEANNE,0000,0000,0000,,Y-Yeah.
+Dialogue: 0,0:13:18.24,0:13:20.57,Main,KAI,0000,0000,0000,,I'll do everything in my power to see it done.
+Dialogue: 0,0:13:21.27,0:13:23.20,Main,JEANNE,0000,0000,0000,,Yes, you're right...
+Dialogue: 0,0:13:24.36,0:13:26.11,Main,JEANNE,0000,0000,0000,,The prophecy doesn't matter.
+Dialogue: 0,0:13:26.94,0:13:29.14,Main,JEANNE,0000,0000,0000,,We just have to do what we have to do.
+Dialogue: 0,0:13:29.87,0:13:32.21,Main,KAI,0000,0000,0000,,That's one thing about \Nyou that's always the same,
+Dialogue: 0,0:13:32.70,0:13:35.73,Main,KAI,0000,0000,0000,,both in this world and the old one.
+Dialogue: 0,0:13:35.73,0:13:40.44,Main,JEANNE,0000,0000,0000,,I still can't fully believe all of that,
+Dialogue: 0,0:13:40.75,0:13:45.20,Main,JEANNE,0000,0000,0000,,but what kind of relationship \Ndid you and I have in your old world?
+Dialogue: 0,0:13:45.20,0:13:46.70,Main,KAI,0000,0000,0000,,Well...
+Dialogue: 0,0:13:46.70,0:13:49.33,Main,KAI,0000,0000,0000,,We were childhood friends, colleagues...
+Dialogue: 0,0:13:49.80,0:13:50.96,Main,JEANNE,0000,0000,0000,,Is that it?
+Dialogue: 0,0:13:52.59,0:13:54.79,Main,KAI,0000,0000,0000,,And friends, I guess.
+Dialogue: 0,0:13:57.23,0:13:58.33,Main,JEANNE,0000,0000,0000,,I see...
+Dialogue: 0,0:13:58.72,0:14:02.52,Main,JEANNE,0000,0000,0000,,Then would you be friends \Nwith me in this world as well?
+Dialogue: 0,0:14:02.97,0:14:04.67,Main,KAI,0000,0000,0000,,Of course,
+Dialogue: 0,0:14:04.67,0:14:07.59,Main,KAI,0000,0000,0000,,but is something going to change \Nfrom how we've been?
+Dialogue: 0,0:14:07.91,0:14:12.24,Main,JEANNE,0000,0000,0000,,You're probably the only one who's unfazed \Nby the idea of becoming my friend, Kai.
+Dialogue: 0,0:14:12.24,0:14:13.79,Main,KAI,0000,0000,0000,,You don't have any other friends?
+Dialogue: 0,0:14:13.79,0:14:15.15,Main,JEANNE,0000,0000,0000,,No, I don't.
+Dialogue: 0,0:14:17.68,0:14:19.60,Main,RINNE,0000,0000,0000,,It smells weird!
+Dialogue: 0,0:14:19.60,0:14:21.77,Main,REIREN,0000,0000,0000,,That's why it's effective on wounds.
+Dialogue: 0,0:14:21.77,0:14:24.12,Main,RINNE,0000,0000,0000,,What? {\i1}This{\i0} thing? Bleh.
+Dialogue: 0,0:14:24.12,0:14:25.98,Main,REIREN,0000,0000,0000,,Stop your yapping and come on.
+Dialogue: 0,0:14:25.98,0:14:28.03,Main,JEANNE {overlap},0000,0000,0000,,Now, let's go.
+Dialogue: 0,0:14:25.98,0:14:28.31,Main - Top,REIREN,0000,0000,0000,,Here. Here. Here. Hold this, too.
+Dialogue: 0,0:14:28.31,0:14:29.56,Main - Top,RINNE,0000,0000,0000,,What, all of this?!
+Dialogue: 0,0:14:31.03,0:14:34.03,Sign_Basic,CAPTION,0000,0000,0000,,{\fad(350,0)\fnArial\bord1\c&HFFFFFF&\3c&HFFFFFF&\shad0\fs13\blur2\pos(150,250)\3a&HB0&}Why Does Nobody\N\NRemember {\c&HFFFFFF&\3c&HBCBE4C&\bord2\3a&H80&}Me {\3c&HFFFFFF&\3a&HB0&\bord1}in This {\3c&H9531C0&\c&HFFFFFF&\bord2\3a&H80&}World{\3c&HFFFFFF&\3a&HB0&\bord1}?
+Dialogue: 0,0:14:34.03,0:14:37.04,Sign_Basic,CAPTION,0000,0000,0000,,{\fad(350,0)\pos(490,250)\fnArial\bord1\c&H000000&\3c&HFFFFFF&\shad0\fs13\blur2}Why Does Nobody\N\NRemember {\c&HFFFFFF&\3c&HBCBE4C&\bord2}Me {\3c&HFFFFFF&\c&H000000&\bord1}in This {\3c&H9531C0&\c&HFFFFFF&\bord2}World{\c&H000000&\3c&HFFFFFF&\bord1}?
+Dialogue: 0,0:14:39.45,0:14:44.31,Main,REIREN,0000,0000,0000,,Like I said, if he drinks this, the wound \Non his right arm will heal right away!
+Dialogue: 0,0:14:44.31,0:14:45.01,Main,RINNE,0000,0000,0000,,That's a lie!
+Dialogue: 0,0:14:45.01,0:14:48.21,Main,RINNE,0000,0000,0000,,It's muddy water made\N from rotten strawberries!
+Dialogue: 0,0:14:48.21,0:14:50.80,Main,REIREN,0000,0000,0000,,No it isn't! It's elven spiritual medicine!
+Dialogue: 0,0:14:50.80,0:14:53.51,Main,RINNE,0000,0000,0000,,Kai will die if he \Ndrinks something that stinky!
+Dialogue: 0,0:14:53.51,0:14:55.51,Main,REIREN,0000,0000,0000,,Ugh, shut up already! Just watch!
+Dialogue: 0,0:14:55.98,0:14:58.69,Main,RINNE {background},0000,0000,0000,,Huh? Bleh...
+Dialogue: 0,0:14:59.88,0:15:01.57,Main,REIREN,0000,0000,0000,,See? Just as I said.
+Dialogue: 0,0:15:01.57,0:15:04.39,Main,REIREN,0000,0000,0000,,It does stink a bit, but it smoothly \Npasses through the throat—
+Dialogue: 0,0:15:07.12,0:15:08.03,Main,KAI,0000,0000,0000,,Reiren?
+Dialogue: 0,0:15:10.78,0:15:12.86,Main,KAI,0000,0000,0000,,Reiren! Hang in there!
+Dialogue: 0,0:15:13.66,0:15:16.87,Main,REIREN,0000,0000,0000,,Phew! The worse it tastes, \Nthe better it works!
+Dialogue: 0,0:15:17.85,0:15:19.83,Main,ASHRAN,0000,0000,0000,,It sure is lively in here...
+Dialogue: 0,0:15:19.83,0:15:20.75,Main,SAKI,0000,0000,0000,,Yeah...
+Dialogue: 0,0:15:21.64,0:15:23.38,Main,REIREN,0000,0000,0000,,I-It'll be okay...
+Dialogue: 0,0:15:23.38,0:15:26.25,Main,REIREN,0000,0000,0000,,Here, you can handle this, can't you?
+Dialogue: 0,0:15:26.25,0:15:28.30,Main,KAI,0000,0000,0000,,Y-Yeah...
+Dialogue: 0,0:15:28.30,0:15:29.26,Main,RINNE,0000,0000,0000,,Don't do it.
+Dialogue: 0,0:15:29.52,0:15:30.86,Main,RINNE,0000,0000,0000,,Don't, okay, Kai?
+Dialogue: 0,0:15:30.86,0:15:32.92,Main,RINNE,0000,0000,0000,,You might really die this time...
+Dialogue: 0,0:15:32.92,0:15:36.72,Main,KAI,0000,0000,0000,,But it's an elven spiritual medicine...
+Dialogue: 0,0:15:38.14,0:15:41.81,Italics,JEANNE,0000,0000,0000,,We'll soon be crossing the border \N into the Yulun Federation.
+Dialogue: 0,0:15:41.81,0:15:44.15,Italics,JEANNE,0000,0000,0000,,Vehicles, remain on alert.
+Dialogue: 0,0:15:44.15,0:15:45.09,Main,SAKI,0000,0000,0000,,Understood.
+Dialogue: 0,0:15:50.93,0:15:53.67,Main,RINNE,0000,0000,0000,,Are you okay? You're not going to \Nvomit blood, are you?!
+Dialogue: 0,0:15:53.67,0:15:56.12,Main,KAI,0000,0000,0000,,No... I think I can manage this.
+Dialogue: 0,0:15:58.83,0:16:00.08,Main,SAKI,0000,0000,0000,,What's that?
+Dialogue: 0,0:16:00.39,0:16:03.05,Main,KAI,0000,0000,0000,,Hey, Kai, do you know what that is?
+Dialogue: 0,0:16:03.05,0:16:03.77,Main,KAI,0000,0000,0000,,Hmm?
+Dialogue: 0,0:16:04.25,0:16:05.42,Main,SAKI,0000,0000,0000,,A building?
+Dialogue: 0,0:16:06.12,0:16:08.84,Main,SAKI,0000,0000,0000,,It's pitch black and a perfect triangle.
+Dialogue: 0,0:16:09.26,0:16:10.61,Main,SAKI,0000,0000,0000,,It looks like a ruin...
+Dialogue: 0,0:16:11.47,0:16:12.68,Main,KAI,0000,0000,0000,,That sounds like...
+Dialogue: 0,0:16:13.30,0:16:14.56,Main,KAI,0000,0000,0000,,a graveyard?!
+Dialogue: 0,0:16:15.85,0:16:18.83,Main,JEANNE,0000,0000,0000,,Wasn't that the kind of building \Nwhere the four races
+Dialogue: 0,0:16:18.83,0:16:22.39,Main,JEANNE,0000,0000,0000,,were sealed away back in your world, Kai?
+Dialogue: 0,0:16:22.71,0:16:26.39,Main,KAI,0000,0000,0000,,Yeah, since it's in the Yulun Federation,
+Dialogue: 0,0:16:26.39,0:16:29.36,Main,KAI,0000,0000,0000,,it would be the graveyard\N where the spirit race was sealed.
+Dialogue: 0,0:16:30.69,0:16:31.90,Main,RINNE,0000,0000,0000,,We're surrounded.
+Dialogue: 0,0:16:35.83,0:16:36.78,Main,JEANNE,0000,0000,0000,,Prepare yourselves!
+Dialogue: 0,0:16:48.50,0:16:50.05,Main,JEANNE,0000,0000,0000,,Fire!
+Dialogue: 0,0:16:59.43,0:17:00.81,Main,JEANNE,0000,0000,0000,,Retreat into the vehicles!
+Dialogue: 0,0:17:06.88,0:17:07.78,Main,FALIN,0000,0000,0000,,Take this!
+Dialogue: 0,0:17:14.07,0:17:17.54,Main,KAI,0000,0000,0000,,The spirit race are protists \Nwith magic organs.
+Dialogue: 0,0:17:19.13,0:17:24.45,Main,KAI,0000,0000,0000,,The only way to destroy their amorphous \Nbodies is by burning them.
+Dialogue: 0,0:17:25.68,0:17:26.66,Main,KAI,0000,0000,0000,,Still...
+Dialogue: 0,0:17:30.38,0:17:31.75,Main,BALMUNG,0000,0000,0000,,Fire all at once!
+Dialogue: 0,0:18:04.28,0:18:06.62,Main,BALMUNG,0000,0000,0000,,Agni Explosion!
+Dialogue: 0,0:18:16.24,0:18:19.88,Main,BALMUNG,0000,0000,0000,,Everyone all right, Urza Rebel Army?!
+Dialogue: 0,0:18:21.97,0:18:23.37,Main,FALIN,0000,0000,0000,,Lord Balmung...
+Dialogue: 0,0:18:25.21,0:18:27.63,Main,BALMUNG,0000,0000,0000,,It's been a while, Falin!
+Dialogue: 0,0:18:27.63,0:18:29.61,Main,BALMUNG,0000,0000,0000,,How long has it been?!
+Dialogue: 0,0:18:29.61,0:18:35.54,Main,BALMUNG,0000,0000,0000,,Anyhow, We're glad to see you, \NKnight of the Sacred Light, Jeanne!
+Dialogue: 0,0:18:35.54,0:18:39.11,Main,JEANNE,0000,0000,0000,,We feel the same way. We appreciate you \Nsaving us from our predicament...
+Dialogue: 0,0:18:39.55,0:18:42.65,Main,JEANNE,0000,0000,0000,,Yulun Rebel Army Commander, Balmung.
+Dialogue: 0,0:18:44.68,0:18:49.90,Main,BALMUNG,0000,0000,0000,,I gotta say, you guys held out \Nwell against the spirits,
+Dialogue: 0,0:18:49.90,0:18:54.20,Main,BALMUNG,0000,0000,0000,,considering it was an ambush, \Nand you were surrounded.
+Dialogue: 0,0:18:54.20,0:18:56.58,Main,BALMUNG,0000,0000,0000,,You know those spirits, they— Hm?
+Dialogue: 0,0:18:54.20,0:18:56.58,Main - Top,FALIN {cuts in},0000,0000,0000,,Let us quickly move along, Jeanne-sama.
+Dialogue: 0,0:18:56.58,0:18:57.44,Main,JEANNE,0000,0000,0000,,Huh?
+Dialogue: 0,0:18:58.55,0:19:01.80,Main,BALMUNG,0000,0000,0000,,Wait, Falin! I'm not done talking!
+Dialogue: 0,0:19:02.41,0:19:05.26,Main - Top,BALMUNG {overlap},0000,0000,0000,,You should always listen to the very—
+Dialogue: 0,0:19:02.97,0:19:05.26,Main,FALIN,0000,0000,0000,,You always talk too long.
+Dialogue: 0,0:19:08.31,0:19:09.84,Main,BALMUNG {overlap},0000,0000,0000,,Very well!
+Dialogue: 0,0:19:09.84,0:19:11.23,Main,BALMUNG {overlap},0000,0000,0000,,All personnel, withdraw!
+Dialogue: 0,0:19:12.78,0:19:15.94,Main,RINNE,0000,0000,0000,,Hey, Kai, they're still here.
+Dialogue: 0,0:19:27.41,0:19:28.58,Main,JEANNE,0000,0000,0000,,Prepare to fire!
+Dialogue: 0,0:19:28.58,0:19:29.37,Main,BALMUNG,0000,0000,0000,,Ready your weapons!
+Dialogue: 0,0:19:29.37,0:19:30.08,Main,JEANNE,0000,0000,0000,,Fire!
+Dialogue: 0,0:19:29.37,0:19:30.08,Main,BALMUNG,0000,0000,0000,,Release!
+Dialogue: 0,0:19:43.82,0:19:45.39,Main,REIREN,0000,0000,0000,,This is troublesome.
+Dialogue: 0,0:19:45.39,0:19:48.96,Main,REIREN,0000,0000,0000,,We don't know what kind of effect \Nour magic has on the spirits.
+Dialogue: 0,0:19:48.96,0:19:50.22,Main,KAI,0000,0000,0000,,Magic...
+Dialogue: 0,0:19:52.21,0:19:53.73,Main,KAI,0000,0000,0000,,Jeanne! I'll clear a path!
+Dialogue: 0,0:19:54.35,0:19:55.93,Main,KAI,0000,0000,0000,,Let's break through in one go.
+Dialogue: 0,0:20:16.39,0:20:17.88,Main,KAI,0000,0000,0000,,All vehicles follow!
+Dialogue: 0,0:20:24.20,0:20:29.24,Main,KAI,0000,0000,0000,,Just what I'd expect from a genuine\N dwarven-made sacred light elven bullet!
+Dialogue: 0,0:20:29.69,0:20:30.32,Main,KAI,0000,0000,0000,,Hmm?
+Dialogue: 0,0:20:33.87,0:20:36.00,Italics,BALMUNG,0000,0000,0000,,That was a close one!
+Dialogue: 0,0:20:36.00,0:20:39.10,Italics,BALMUNG,0000,0000,0000,,You seem to have an \Noutstanding subordinate, Jeanne!
+Dialogue: 0,0:20:40.70,0:20:44.39,Italics,JEANNE,0000,0000,0000,,He is not my subordinate. He is my friend.
+Dialogue: 0,0:20:44.39,0:20:46.90,Italics,BALMUNG,0000,0000,0000,,A friend?! Oh, that's—
+Dialogue: 0,0:20:46.90,0:20:48.66,Italics,JEANNE {overlaps},0000,0000,0000,,Leaving that aside, Balmung!
+Dialogue: 0,0:20:48.66,0:20:50.06,Main,JEANNE {overlaps},0000,0000,0000,,Let us have our strategy meeting.
+Dialogue: 0,0:20:50.06,0:20:51.82,Italics,BALMUNG,0000,0000,0000,,Oh, that's right!
+Dialogue: 0,0:20:52.44,0:20:56.02,Italics,BALMUNG,0000,0000,0000,,But first, there's a place \NI'd like to stop by for a bit!
+Dialogue: 0,0:21:00.84,0:21:05.97,Main,BALMUNG,0000,0000,0000,,We originally came here to \Ninvestigate this lake!
+Dialogue: 0,0:21:05.97,0:21:06.99,Main,JEANNE,0000,0000,0000,,Investigate?
+Dialogue: 0,0:21:07.40,0:21:10.22,Main,BALMUNG,0000,0000,0000,,It's clear on any map you look at—
+Dialogue: 0,0:21:10.22,0:21:12.78,Main,BALMUNG,0000,0000,0000,,This is the Grand Arc Plains.
+Dialogue: 0,0:21:13.55,0:21:17.31,Main,BALMUNG,0000,0000,0000,,Originally... there was no lake here.
+Dialogue: 0,0:21:17.31,0:21:18.13,Main,JEANNE,0000,0000,0000,,What?
+Dialogue: 0,0:21:18.56,0:21:20.15,Main,RINNE,0000,0000,0000,,No, you're wrong...
+Dialogue: 0,0:21:20.43,0:21:22.49,Main,RINNE,0000,0000,0000,,That's not a lake.
+Dialogue: 0,0:21:23.01,0:21:24.87,Main,KAI,0000,0000,0000,,It's not a lake?
+Dialogue: 0,0:21:24.87,0:21:27.40,Main,RINNE,0000,0000,0000,,Yeah, it's a spirit.
+Dialogue: 0,0:21:30.23,0:21:31.45,Main,BALMUNG,0000,0000,0000,,This is...
+Dialogue: 0,0:21:44.27,0:21:45.27,Main,KAI,0000,0000,0000,,That's...
+Dialogue: 0,0:21:47.31,0:21:48.37,Main,KAI,0000,0000,0000,,Could it be...
+Dialogue: 0,0:21:50.41,0:21:51.64,Main,BALMUNG,0000,0000,0000,,That bastard!
+Dialogue: 0,0:21:51.95,0:21:54.60,Main,BALMUNG,0000,0000,0000,,So this is where she was lurking!
+Dialogue: 0,0:21:55.55,0:21:57.81,Main,KAI,0000,0000,0000,,The hero of the spirits...
+Dialogue: 0,0:21:58.51,0:22:01.47,Main,KAI,0000,0000,0000,,Spirit Sovereign Rikugen Kyoko!
+Dialogue: 0,0:22:04.15,0:22:05.36,Main,RIKUGEN KYOKO,0000,0000,0000,,Humans...
+Dialogue: 0,0:22:07.43,0:22:08.59,Main,RIKUGEN KYOKO,0000,0000,0000,,You're in the way.
+Dialogue: 0,0:23:37.20,0:23:40.08,Sign_Basic,CAPTION,0000,0000,0000,,{\fad(750,0)\pos(320,315)\fnArial\bord1\c&HFFFFFF&\3c&H000000&\shad0\fs26\fscy130\4c&H808080&}Why Does Nobody\N\NRemember {\c&HFFFFFF&\3c&HBCBE4C&\bord2\blur2\shad0}Me {\3c&H000000&\blur0\bord1\shad0}in This {\3c&H9531C0&\c&HFFFFFF&\bord2\blur2\shad0}World{\blur0\bord1\3c&H000000&}?

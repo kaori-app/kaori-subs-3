@@ -1,0 +1,393 @@
+[Script Info]
+Title: English (US)
+Original Script: happinet  [http://www.crunchyroll.com/user/happinet]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Main - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback_Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Sign_Basic,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Episode_Title,Times New Roman,24,&H00FFFFFF,&H000000FF,&H64FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0080,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:03.78,0:00:06.13,Main,RINNE,0000,0000,0000,,Save... me...
+Dialogue: 0,0:00:07.15,0:00:10.24,Italics,KAI {M},0000,0000,0000,,She's... not human...
+Dialogue: 0,0:00:11.66,0:00:14.06,Italics,KAI {M},0000,0000,0000,,Just what race is she?
+Dialogue: 0,0:00:16.11,0:00:19.56,Main,RINNE,0000,0000,0000,,Who are you?
+Dialogue: 0,0:00:20.11,0:00:21.45,Main,KAI,0000,0000,0000,,Who am {\i1}I{\i0}?
+Dialogue: 0,0:00:22.80,0:00:23.88,Main,RINNE,0000,0000,0000,,Rinne.
+Dialogue: 0,0:00:24.37,0:00:27.34,Main,KAI,0000,0000,0000,,Rinne. Is that your name?
+Dialogue: 0,0:00:28.48,0:00:31.69,Main,RINNE,0000,0000,0000,,Please. Help me.
+Dialogue: 0,0:00:32.57,0:00:33.68,Main,KAI,0000,0000,0000,,H-Hey!
+Dialogue: 0,0:00:35.59,0:00:37.91,Italics,KAI {M},0000,0000,0000,,{\i1}She's not a demon, is she?{\i0}
+Dialogue: 0,0:00:50.79,0:00:54.30,Main,KAI,0000,0000,0000,,You'd better not attack me \Nafter I save you, all right?
+Dialogue: 0,0:01:04.92,0:01:06.89,Main,KAI,0000,0000,0000,,Even that wasn't able to break it?
+Dialogue: 0,0:01:07.83,0:01:10.01,Main,KAI,0000,0000,0000,,But I don't have any other weapons on me...
+Dialogue: 0,0:01:10.87,0:01:13.61,Main,KAI,0000,0000,0000,,Oh yeah. What if I use {\i1}that{\i0} sword on it?
+Dialogue: 0,0:01:14.31,0:01:18.02,Main,KAI,0000,0000,0000,,I think it was... Code Holder.
+Dialogue: 0,0:01:31.37,0:01:34.75,Main,KAI,0000,0000,0000,,It's Sid's... sword.
+Dialogue: 0,0:01:48.64,0:01:52.69,Sign_Basic,CAPTION,0000,0000,0000,,{\fad(925,0)\pos(320,320)\fnArial\bord4\c&H000000&\3c&HF3E65F&\shad0\fs26\fscy130\blur2}Why Does Nobody\N\NRemember {\c&HFFFFFF&\3c&HBCBE4C&}Me {\3c&HF3E65F&\c&H000000&}in This {\3c&H9531C0&\c&HFFFFFF&}World{\c&H000000&\3c&HF3E65F&}?
+Dialogue: 0,0:03:06.06,0:03:10.98,Episode_Title,CAPTION,0000,0000,0000,,{\fad(425,0)\blur6}Episode 2\N"Rinne"
+Dialogue: 0,0:03:32.00,0:03:33.87,Main,KAI,0000,0000,0000,,Hey, are you all right?
+Dialogue: 0,0:03:35.21,0:03:36.45,Main,KAI,0000,0000,0000,,Are you awake?
+Dialogue: 0,0:03:45.88,0:03:48.94,Main,RINNE,0000,0000,0000,,Vanessa!
+Dialogue: 0,0:03:48.94,0:03:49.60,Main,KAI,0000,0000,0000,,What the?!
+Dialogue: 0,0:03:49.60,0:03:51.17,Main,RINNE,0000,0000,0000,,Come out right now!
+Dialogue: 0,0:03:51.17,0:03:53.10,Main,RINNE,0000,0000,0000,,I haven't lost to you yet!
+Dialogue: 0,0:03:53.49,0:03:56.47,Main,RINNE,0000,0000,0000,,You really think you could stop me \Nby sending this wimpy low-rank demon?!
+Dialogue: 0,0:03:56.47,0:03:57.58,Main,KAI,0000,0000,0000,,Wait! I'm—
+Dialogue: 0,0:03:57.58,0:04:00.50,Main,RINNE,0000,0000,0000,,Hurry up and bring her here at once!
+Dialogue: 0,0:04:12.97,0:04:16.54,Italics,ARSLA SOLAKA'S VOICE,0000,0000,0000,,The Code Holder can sever fate.
+Dialogue: 0,0:04:19.92,0:04:24.74,Italics,ARSLA SOLAKA'S VOICE,0000,0000,0000,,Separate the needless \Nfate of death from this world.
+Dialogue: 0,0:04:36.71,0:04:37.65,Main,RINNE,0000,0000,0000,,No way.
+Dialogue: 0,0:04:37.99,0:04:40.61,Main,KAI,0000,0000,0000,,The magic... disappeared?
+Dialogue: 0,0:04:41.75,0:04:44.19,Main,RINNE,0000,0000,0000,,What was that just now?!\NYou're just a lowly demon!
+Dialogue: 0,0:04:44.19,0:04:46.54,Main,KAI,0000,0000,0000,,I'm not a demon! I'm a human!
+Dialogue: 0,0:04:46.54,0:04:48.37,Main,RINNE,0000,0000,0000,,What? A human?
+Dialogue: 0,0:04:48.37,0:04:52.37,Main,KAI,0000,0000,0000,,Take a good look. \NI don't have wings or a tail, do I?
+Dialogue: 0,0:04:52.76,0:04:54.98,Main,KAI,0000,0000,0000,,You asked for help, so I helped.
+Dialogue: 0,0:04:54.98,0:04:57.40,Main,KAI,0000,0000,0000,,Could you please realize \Nthat I'm not your enemy?
+Dialogue: 0,0:04:58.04,0:05:00.12,Main,RINNE,0000,0000,0000,,I'm... sorry.
+Dialogue: 0,0:05:00.12,0:05:03.38,Main,RINNE,0000,0000,0000,,I have a grudge against demons, \Nso I couldn't help myself.
+Dialogue: 0,0:05:04.09,0:05:06.05,Main,KAI,0000,0000,0000,,A grudge against demons, huh?
+Dialogue: 0,0:05:07.52,0:05:11.06,Main,KAI,0000,0000,0000,,Then that means you're not a demon, right?
+Dialogue: 0,0:05:11.06,0:05:11.85,Main,RINNE,0000,0000,0000,,Yeah.
+Dialogue: 0,0:05:12.71,0:05:15.15,Main,KAI,0000,0000,0000,,Then what race are you?
+Dialogue: 0,0:05:15.66,0:05:18.23,Main,RINNE,0000,0000,0000,,Does it matter what race I am?
+Dialogue: 0,0:05:18.81,0:05:21.34,Main,RINNE,0000,0000,0000,,I thank you for saving me.
+Dialogue: 0,0:05:21.34,0:05:23.25,Main,RINNE,0000,0000,0000,,I'll even apologize for attacking you!
+Dialogue: 0,0:05:23.72,0:05:24.32,Main,RINNE,0000,0000,0000,,But...
+Dialogue: 0,0:05:25.40,0:05:27.80,Main,RINNE,0000,0000,0000,,don't ask me about my race.
+Dialogue: 0,0:05:27.80,0:05:28.76,Main,RINNE,0000,0000,0000,,Please.
+Dialogue: 0,0:05:29.81,0:05:31.03,Main,KAI,0000,0000,0000,,All right.
+Dialogue: 0,0:05:33.11,0:05:35.89,Main,RINNE,0000,0000,0000,,I'm happy you understand, human.
+Dialogue: 0,0:05:35.89,0:05:36.94,Main,KAI,0000,0000,0000,,It's Kai.
+Dialogue: 0,0:05:36.94,0:05:37.93,Main,RINNE,0000,0000,0000,,Huh?
+Dialogue: 0,0:05:37.93,0:05:40.43,Main,KAI,0000,0000,0000,,I'm not used to being called "human."
+Dialogue: 0,0:05:40.43,0:05:42.54,Main,RINNE,0000,0000,0000,,Kai. All right, Kai.
+Dialogue: 0,0:05:43.97,0:05:45.96,Main,RINNE,0000,0000,0000,,I'm Rinne.
+Dialogue: 0,0:05:48.20,0:05:50.68,Main,KAI,0000,0000,0000,,Rinne, I want to ask you something.
+Dialogue: 0,0:05:51.09,0:05:52.71,Main,KAI,0000,0000,0000,,Do you know where we are?
+Dialogue: 0,0:05:52.71,0:05:53.95,Main,RINNE,0000,0000,0000,,I don't.
+Dialogue: 0,0:05:53.95,0:05:58.31,Main,RINNE,0000,0000,0000,,I was fighting against Vanessa \Nand before I knew it I was imprisoned here.
+Dialogue: 0,0:05:58.31,0:06:01.95,Main,KAI,0000,0000,0000,,Vanessa? The Dark Empress Vanessa?!
+Dialogue: 0,0:06:02.53,0:06:04.54,Main,KAI,0000,0000,0000,,The hero of the demons?!
+Dialogue: 0,0:06:04.54,0:06:05.65,Main,RINNE,0000,0000,0000,,Yeah, why?
+Dialogue: 0,0:06:05.65,0:06:08.12,Main,KAI,0000,0000,0000,,You picked a fight with a hero?
+Dialogue: 0,0:06:08.66,0:06:11.66,Main,KAI,0000,0000,0000,,Rinne, are you really that strong?
+Dialogue: 0,0:06:11.66,0:06:13.08,Main,RINNE,0000,0000,0000,,That's right!
+Dialogue: 0,0:06:13.08,0:06:15.37,Main,RINNE,0000,0000,0000,,I could wipe out a whole army of demons!
+Dialogue: 0,0:06:16.36,0:06:19.24,Main,RINNE,0000,0000,0000,,But, you're amazing, too, Kai.
+Dialogue: 0,0:06:19.24,0:06:21.79,Main,RINNE,0000,0000,0000,,How did you cancel my magic?
+Dialogue: 0,0:06:21.79,0:06:24.74,Main,KAI,0000,0000,0000,,That's probably thanks to this sword—
+Dialogue: 0,0:06:30.91,0:06:34.14,Main,LAST RISERS A,0000,0000,0000,,Fate singularity entity ???????????? has awakened.
+Dialogue: 0,0:06:34.63,0:06:38.27,Main,LAST RISERS A,0000,0000,0000,,Threat level to new world \Ndetermined as "worst".
+Dialogue: 0,0:06:39.80,0:06:42.65,Main,LAST RISERS A,0000,0000,0000,,Commence removal of Last Risers seal.
+Dialogue: 0,0:06:59.59,0:07:00.79,Main,KAI,0000,0000,0000,,Are you kidding me?!
+Dialogue: 0,0:07:06.87,0:07:08.16,Main,KAI,0000,0000,0000,,Let's run for it, Rinne!
+Dialogue: 0,0:07:26.40,0:07:27.98,Main,RINNE,0000,0000,0000,,No!
+Dialogue: 0,0:07:27.98,0:07:28.65,Main,KAI,0000,0000,0000,,Rinne!
+Dialogue: 0,0:07:30.06,0:07:33.28,Main,LAST RISERS A,0000,0000,0000,,Fate singularity entity ???????????? captured.
+Dialogue: 0,0:07:33.85,0:07:35.96,Main,LAST RISERS A,0000,0000,0000,,Starting zero code.
+Dialogue: 0,0:07:39.08,0:07:42.37,Main,RINNE,0000,0000,0000,,No... No!
+Dialogue: 0,0:07:42.37,0:07:43.17,Italics,KAI {M},0000,0000,0000,,Am I...
+Dialogue: 0,0:07:49.76,0:07:51.59,Main,KAI {M},0000,0000,0000,,What's wrong with me?!
+Dialogue: 0,0:07:52.32,0:07:54.47,Main,KAI {M},0000,0000,0000,,Don't just stand there!
+Dialogue: 0,0:07:57.60,0:08:01.10,Main,KAI {M},0000,0000,0000,,Sid! I'm going to borrow your sword!
+Dialogue: 0,0:08:14.33,0:08:16.44,Italics,LAST RISERS A,0000,0000,0000,,The forbidden sword.
+Dialogue: 0,0:08:16.44,0:08:17.49,Italics,LAST RISERS A,0000,0000,0000,,Why is it here?
+Dialogue: 0,0:08:17.86,0:08:18.70,Main,KAI,0000,0000,0000,,Let's go!
+Dialogue: 0,0:08:18.70,0:08:19.55,Main,RINNE,0000,0000,0000,,Yeah!
+Dialogue: 0,0:08:35.12,0:08:38.21,Main,KAI,0000,0000,0000,,Did we manage... to escape?
+Dialogue: 0,0:08:41.15,0:08:42.47,Main,KAI,0000,0000,0000,,R-Rinne?
+Dialogue: 0,0:08:43.57,0:08:45.05,Main,RINNE,0000,0000,0000,,I was scared.
+Dialogue: 0,0:08:46.19,0:08:47.35,Main,KAI,0000,0000,0000,,I see.
+Dialogue: 0,0:08:48.22,0:08:51.57,Main,RINNE,0000,0000,0000,,I was so scared, and...
+Dialogue: 0,0:08:56.09,0:08:57.42,Main,RINNE,0000,0000,0000,,You're so warm.
+Dialogue: 0,0:08:58.33,0:09:00.65,Main,KAI,0000,0000,0000,,Isn't there anyone with you?
+Dialogue: 0,0:09:00.65,0:09:02.29,Main,RINNE,0000,0000,0000,,No, no one.
+Dialogue: 0,0:09:03.65,0:09:07.12,Main,RINNE,0000,0000,0000,,This is the first time anyone has \Ndone something like this for me.
+Dialogue: 0,0:09:08.94,0:09:12.58,Main,RINNE,0000,0000,0000,,I was told by the celestials, the spirits, \Nand even the mythical beasts
+Dialogue: 0,0:09:13.09,0:09:15.72,Main,RINNE,0000,0000,0000,,that I'm not "one of them."
+Dialogue: 0,0:09:16.45,0:09:18.77,Main,RINNE,0000,0000,0000,,The demons were the cruelest of them all.
+Dialogue: 0,0:09:19.25,0:09:21.72,Main,RINNE,0000,0000,0000,,They called me an unsightly abomination.
+Dialogue: 0,0:09:22.81,0:09:25.81,Main,RINNE,0000,0000,0000,,That's why I got into a big fight with Vanessa.
+Dialogue: 0,0:09:26.34,0:09:27.71,Main,KAI,0000,0000,0000,,I see...
+Dialogue: 0,0:09:29.40,0:09:30.40,Main,KAI,0000,0000,0000,,It's the same for me.
+Dialogue: 0,0:09:31.51,0:09:37.67,Main,KAI,0000,0000,0000,,Nobody remembers me, \Nand I feel like I'm all alone in the world.
+Dialogue: 0,0:09:39.18,0:09:41.32,Main,KAI,0000,0000,0000,,The history I remember is one
+Dialogue: 0,0:09:41.71,0:09:44.54,Main,KAI,0000,0000,0000,,where humans won \Nthe Great War of the Five Races.
+Dialogue: 0,0:09:45.47,0:09:50.58,Main,KAI,0000,0000,0000,,But in this world, it seems the demons \Nare occupying our cities.
+Dialogue: 0,0:09:51.47,0:09:53.36,Main,RINNE,0000,0000,0000,,Wait, Kai!
+Dialogue: 0,0:09:53.36,0:09:56.22,Main,RINNE,0000,0000,0000,,What do you mean, demons \Nhave occupied human cities?
+Dialogue: 0,0:09:56.22,0:09:58.35,Main,RINNE,0000,0000,0000,,I've never heard of such a thing.
+Dialogue: 0,0:09:58.35,0:09:58.88,Main,KAI,0000,0000,0000,,What?
+Dialogue: 0,0:09:58.88,0:10:02.98,Main,RINNE,0000,0000,0000,,I think that, right before \NI got into a fight with Vanessa,
+Dialogue: 0,0:10:02.98,0:10:05.71,Main,RINNE,0000,0000,0000,,the humans were starting to win.
+Dialogue: 0,0:10:06.10,0:10:09.27,Main,RINNE,0000,0000,0000,,That's right! The demons \Nwere making a fuss about it...
+Dialogue: 0,0:10:09.27,0:10:11.17,Main,RINNE,0000,0000,0000,,They said humanity's hero had arrived.
+Dialogue: 0,0:10:11.17,0:10:13.05,Main,KAI,0000,0000,0000,,You know about Sid?!
+Dialogue: 0,0:10:13.05,0:10:14.34,Main,RINNE,0000,0000,0000,,Sid?
+Dialogue: 0,0:10:14.88,0:10:15.98,Main,RINNE,0000,0000,0000,,Sid...
+Dialogue: 0,0:10:16.32,0:10:17.40,Main,KAI,0000,0000,0000,,Come on!
+Dialogue: 0,0:10:18.48,0:10:19.58,Main,RINNE,0000,0000,0000,,I don't know.
+Dialogue: 0,0:10:20.69,0:10:22.05,Main,KAI,0000,0000,0000,,Sorry.
+Dialogue: 0,0:10:23.12,0:10:24.60,Main,KAI,0000,0000,0000,,But I'm glad.
+Dialogue: 0,0:10:25.84,0:10:30.03,Main,KAI,0000,0000,0000,,We remember the same history.\N I think we're the same.
+Dialogue: 0,0:10:31.20,0:10:32.25,Main,RINNE,0000,0000,0000,,We're the same?
+Dialogue: 0,0:10:32.69,0:10:33.94,Main,KAI,0000,0000,0000,,What?
+Dialogue: 0,0:10:33.94,0:10:37.69,Main,RINNE,0000,0000,0000,,You're the first person \Nto ever say that about me, Kai.
+Dialogue: 0,0:10:37.69,0:10:40.84,Main,KAI,0000,0000,0000,,Well, that goes for me, too. It's the first \Ntime I've ever said something like that.
+Dialogue: 0,0:10:41.79,0:10:43.21,Main,RINNE,0000,0000,0000,,I see.
+Dialogue: 0,0:10:44.43,0:10:46.64,Main,RINNE,0000,0000,0000,,Then we're the same!
+Dialogue: 0,0:10:51.70,0:10:53.28,Main,KAI,0000,0000,0000,,We made it out safely.
+Dialogue: 0,0:10:54.38,0:10:56.40,Main,RINNE,0000,0000,0000,,What do you plan on doing now?
+Dialogue: 0,0:10:56.40,0:10:58.80,Main,KAI,0000,0000,0000,,Well, for now...
+Dialogue: 0,0:11:00.84,0:11:01.61,Main,KAI,0000,0000,0000,,Rinne?!
+Dialogue: 0,0:11:02.12,0:11:03.70,Main,KAI,0000,0000,0000,,Was it because you were attacked earlier?
+Dialogue: 0,0:11:07.79,0:11:09.06,Main,KAI,0000,0000,0000,,Hey, Rinne...
+Dialogue: 0,0:11:09.57,0:11:11.42,Main,KAI,0000,0000,0000,,I plan on going back to the city.
+Dialogue: 0,0:11:12.30,0:11:14.29,Main,KAI,0000,0000,0000,,If you don't have any place to go, \Nwhy not come with me?
+Dialogue: 0,0:11:16.49,0:11:18.40,Main,RINNE,0000,0000,0000,,I don't want to go to a human city.
+Dialogue: 0,0:11:19.10,0:11:20.09,Main,KAI,0000,0000,0000,,Why?
+Dialogue: 0,0:11:20.65,0:11:23.03,Main,RINNE,0000,0000,0000,,I can't trust anyone.
+Dialogue: 0,0:11:23.03,0:11:23.76,Main,KAI,0000,0000,0000,,How about me?
+Dialogue: 0,0:11:24.07,0:11:25.76,Main,RINNE,0000,0000,0000,,You're different, Kai!
+Dialogue: 0,0:11:25.76,0:11:28.27,Main,RINNE,0000,0000,0000,,You saved me, after all.
+Dialogue: 0,0:11:28.58,0:11:31.33,Main,KAI,0000,0000,0000,,Then trust me and come with me.
+Dialogue: 0,0:11:31.96,0:11:35.70,Main,KAI,0000,0000,0000,,You can always leave if you can't trust anyone.
+Dialogue: 0,0:11:37.42,0:11:38.98,Main,RINNE,0000,0000,0000,,All right.
+Dialogue: 0,0:11:39.03,0:11:41.99,Sign_Basic,CAPTION,0000,0000,0000,,{\fad(925,0)\fnArial\bord1\c&HFFFFFF&\3c&HFFFFFF&\shad0\fs13\blur2\pos(150,250)\3a&HB0&}Why Does Nobody\N\NRemember {\c&HFFFFFF&\3c&HBCBE4C&\bord2\3a&H80&}Me {\3c&HFFFFFF&\3a&HB0&\bord1}in This {\3c&H9531C0&\c&HFFFFFF&\bord2\3a&H80&}World{\3c&HFFFFFF&\3a&HB0&\bord1}?
+Dialogue: 0,0:11:42.07,0:11:44.99,Sign_Basic,CAPTION,0000,0000,0000,,{\fad(875,0)\pos(490,250)\fnArial\bord1\c&H000000&\3c&HFFFFFF&\shad0\fs13\blur2}Why Does Nobody\N\NRemember {\c&HFFFFFF&\3c&HBCBE4C&\bord2}Me {\3c&HFFFFFF&\c&H000000&\bord1}in This {\3c&H9531C0&\c&HFFFFFF&\bord2}World{\c&H000000&\3c&HFFFFFF&\bord1}?
+Dialogue: 0,0:11:51.95,0:11:53.33,Main,KAI,0000,0000,0000,,I'm exhausted.
+Dialogue: 0,0:11:55.16,0:11:58.00,Flashback - Top,KAI {background},0000,0000,0000,,H-Hey! I can't see the road!
+Dialogue: 0,0:11:55.16,0:11:58.46,Flashback - Top,RINNE {background},0000,0000,0000,,Let me out!
+Dialogue: 0,0:11:55.68,0:11:58.46,Main,KAI,0000,0000,0000,,She caused a panic in the car...
+Dialogue: 0,0:11:59.20,0:12:01.72,Main,KAI,0000,0000,0000,,It's great that she was able \Nto hide her wings, but...
+Dialogue: 0,0:12:02.43,0:12:04.86,Main,KAI,0000,0000,0000,,Even so, she stands out like a sore thumb.
+Dialogue: 0,0:12:02.63,0:12:05.51,Flashback - Top,RINNE {background},0000,0000,0000,,Oh, I hope they don't bite.
+Dialogue: 0,0:12:05.87,0:12:07.80,Flashback - Top,RINNE {background},0000,0000,0000,,Don't talk to me!
+Dialogue: 0,0:12:08.96,0:12:11.39,Flashback - Top,RINNE {background},0000,0000,0000,,Let me go!
+Dialogue: 0,0:12:08.96,0:12:12.57,Main,KAI,0000,0000,0000,,In the end, she even tried to \Nuse magic in the middle of the city.
+Dialogue: 0,0:12:13.48,0:12:16.35,Main,KAI,0000,0000,0000,,She's surrounded by people \Nshe's not familiar with,
+Dialogue: 0,0:12:16.35,0:12:18.66,Main,KAI,0000,0000,0000,,so I guess it can't be helped \Nthat she's so cautious.
+Dialogue: 0,0:12:22.01,0:12:24.52,Main,KAI,0000,0000,0000,,I didn't know races besides humans sang.
+Dialogue: 0,0:12:26.67,0:12:29.12,Italics,KAI {M},0000,0000,0000,,Before I knew it, it turned back \Ninto its original form.
+Dialogue: 0,0:12:35.58,0:12:36.25,Main,KAI,0000,0000,0000,,Code—
+Dialogue: 0,0:12:37.00,0:12:38.50,Main,RINNE,0000,0000,0000,,There's trouble, Kai!
+Dialogue: 0,0:12:38.50,0:12:39.17,Main,KAI,0000,0000,0000,,Wha?!
+Dialogue: 0,0:12:39.17,0:12:41.96,Main,RINNE,0000,0000,0000,,What should I do?! The water won't stop!
+Dialogue: 0,0:12:42.75,0:12:44.50,Main,RINNE,0000,0000,0000,,What's wrong, Kai?
+Dialogue: 0,0:12:44.50,0:12:47.07,Main,KAI,0000,0000,0000,,I'm fine! Just wrap yourself \Nwith the bath towel, all right?!
+Dialogue: 0,0:12:47.07,0:12:49.14,Main,KAI,0000,0000,0000,,It's bad for my heart.
+Dialogue: 0,0:12:51.05,0:12:53.99,Main,RINNE,0000,0000,0000,,Kai, humans are so unfair.
+Dialogue: 0,0:12:53.99,0:12:56.10,Main,KAI,0000,0000,0000,,Unfair? Why?
+Dialogue: 0,0:12:56.55,0:12:59.82,Main,RINNE,0000,0000,0000,,I can't believe you guys \Nget to bathe with such warm water.
+Dialogue: 0,0:12:59.82,0:13:04.51,Main,RINNE,0000,0000,0000,,I used to have to bathe in cold water \Nfrom lakes and rivers, you know.
+Dialogue: 0,0:13:04.86,0:13:06.11,Main,RINNE,0000,0000,0000,,And, also,
+Dialogue: 0,0:13:07.27,0:13:09.78,Main,RINNE,0000,0000,0000,,it's unfair that your \Nsleeping space is so soft!
+Dialogue: 0,0:13:09.78,0:13:11.83,Main,RINNE,0000,0000,0000,,It's so fluffy!
+Dialogue: 0,0:13:11.83,0:13:13.62,Main,KAI,0000,0000,0000,,I see. I'm glad you like it.
+Dialogue: 0,0:13:14.37,0:13:17.23,Main,RINNE,0000,0000,0000,,But, on the surface, everything was in ruins.
+Dialogue: 0,0:13:17.61,0:13:20.14,Main,RINNE,0000,0000,0000,,The demons really are \Noccupying it, aren't they?
+Dialogue: 0,0:13:20.75,0:13:21.70,Main,KAI,0000,0000,0000,,Yeah.
+Dialogue: 0,0:13:22.23,0:13:26.80,Main,KAI,0000,0000,0000,,I was skeptical at first, \Nbut meeting you has confirmed it.
+Dialogue: 0,0:13:28.11,0:13:29.49,Main,KAI,0000,0000,0000,,We're in a world
+Dialogue: 0,0:13:29.49,0:13:33.16,Main,KAI,0000,0000,0000,,where the results of the Great War of \Nthe Five Races are inverted.
+Dialogue: 0,0:13:33.72,0:13:36.16,Main,RINNE,0000,0000,0000,,The results are... inverted?
+Dialogue: 0,0:13:37.71,0:13:42.27,Main,KAI,0000,0000,0000,,Let's say the correct history \Nis the one where we remember Sid.
+Dialogue: 0,0:13:42.66,0:13:44.50,Main,RINNE,0000,0000,0000,,Then how about this one?
+Dialogue: 0,0:13:44.50,0:13:47.07,Main,KAI,0000,0000,0000,,I suppose it'd be considered \Nan alternate history.
+Dialogue: 0,0:13:47.07,0:13:51.37,Main,RINNE,0000,0000,0000,,Then all we need to do is escape from \Nthis one and return to the correct one!
+Dialogue: 0,0:13:51.76,0:13:54.95,Main,KAI,0000,0000,0000,,Yeah. I just hope there's \Na way {\i1}to{\i0} do that.
+Dialogue: 0,0:14:05.97,0:14:07.03,Main,RINNE,0000,0000,0000,,Kai!
+Dialogue: 0,0:14:07.03,0:14:07.67,Main,KAI,0000,0000,0000,,Huh?
+Dialogue: 0,0:14:11.91,0:14:14.99,Main,RINNE,0000,0000,0000,,I sense strong magic. The demons are here!
+Dialogue: 0,0:14:18.75,0:14:20.52,Italics - Top,EVACUATION BROADCAST,0000,0000,0000,,Enemy race invasion.
+Dialogue: 0,0:14:20.52,0:14:23.22,Italics - Top,EVACUATION BROADCAST,0000,0000,0000,,All residents immediately \Nevacuate to the shelter.
+Dialogue: 0,0:14:23.86,0:14:25.47,Italics - Top,EVACUATION BROADCAST,0000,0000,0000,,I repeat.
+Dialogue: 0,0:14:25.47,0:14:27.03,Italics - Top,EVACUATION BROADCAST,0000,0000,0000,,Enemy race invasion.
+Dialogue: 0,0:14:29.82,0:14:32.10,Main,KAI,0000,0000,0000,,I didn't realize it was this bad.
+Dialogue: 0,0:14:32.79,0:14:33.69,Main,RINNE,0000,0000,0000,,Kai?
+Dialogue: 0,0:14:34.48,0:14:38.05,Main,KAI,0000,0000,0000,,For humanity to be cornered this far.
+Dialogue: 0,0:14:38.15,0:14:40.42,Main - Top,MOB GROUP,0000,0000,0000,,Someone!
+Dialogue: 0,0:14:38.15,0:14:40.42,Main - Top,MOB GROUP,0000,0000,0000,,Please help!
+Dialogue: 0,0:14:39.76,0:14:42.10,Italics,KAI {M},0000,0000,0000,,That there's no one who can save them.
+Dialogue: 0,0:14:44.41,0:14:45.50,Main,KAI,0000,0000,0000,,Sorry, Rinne.
+Dialogue: 0,0:14:45.96,0:14:47.01,Main,KAI,0000,0000,0000,,Please let me go.
+Dialogue: 0,0:14:47.48,0:14:51.07,Main,KAI,0000,0000,0000,,The only person in this world \Nwho can play Sid's role
+Dialogue: 0,0:14:51.07,0:14:52.59,Main,,0000,0000,0000,,is probably me.
+Dialogue: 0,0:15:05.82,0:15:07.59,Main,SAKI,0000,0000,0000,,No, it's not working at all!
+Dialogue: 0,0:15:07.59,0:15:08.99,Main,ASHRAN,0000,0000,0000,,Saki, get the machine gun!
+Dialogue: 0,0:15:08.99,0:15:09.86,Main,SAKI,0000,0000,0000,,Understood!
+Dialogue: 0,0:15:19.72,0:15:20.75,Main,KAI,0000,0000,0000,,Duck, Saki!
+Dialogue: 0,0:15:25.24,0:15:26.05,Main,SAKI,0000,0000,0000,,Kai?!
+Dialogue: 0,0:15:26.05,0:15:27.32,Main,KAI,0000,0000,0000,,Saki, use water!
+Dialogue: 0,0:15:27.32,0:15:28.20,Main,SAKI,0000,0000,0000,,What?
+Dialogue: 0,0:15:28.20,0:15:31.70,Main,KAI,0000,0000,0000,,When those stone bodies absorb water, \Nthey become too heavy to fly.
+Dialogue: 0,0:15:31.70,0:15:33.61,Main,KAI,0000,0000,0000,,Then hit them with grenades.
+Dialogue: 0,0:15:36.88,0:15:38.06,Main,ASHRAN,0000,0000,0000,,Damn it.
+Dialogue: 0,0:16:09.28,0:16:12.19,Main,KAI,0000,0000,0000,,You really are strong enough to \Npick a fight with Vanessa, aren't you?
+Dialogue: 0,0:16:12.19,0:16:13.30,Main,RINNE,0000,0000,0000,,Right? Aren't I?
+Dialogue: 0,0:16:13.30,0:16:15.73,Main,RINNE,0000,0000,0000,,If you're going to fight, Kai, then I am, too!
+Dialogue: 0,0:16:16.67,0:16:18.35,Main,KAI,0000,0000,0000,,Still...
+Dialogue: 0,0:16:20.76,0:16:21.89,Main,ASHRAN,0000,0000,0000,,Hey, Kai!
+Dialogue: 0,0:16:21.89,0:16:23.48,Main,ASHRAN,0000,0000,0000,,What was that bullet from a second ago?!
+Dialogue: 0,0:16:23.48,0:16:24.60,Main,ASHRAN,0000,0000,0000,,It canceled magic?!
+Dialogue: 0,0:16:24.60,0:16:27.18,Main,SAKI,0000,0000,0000,,You were knocking back those demons \Nwith your fist, weren't you?!
+Dialogue: 0,0:16:27.18,0:16:28.69,Main,SAKI,0000,0000,0000,,What kind of martial art is that?!
+Dialogue: 0,0:16:29.31,0:16:34.59,Main,KAI,0000,0000,0000,,I came from a world where humans \Nwon the Great War of the Five Races.
+Dialogue: 0,0:16:35.08,0:16:38.58,Main,KAI,0000,0000,0000,,The fighting style and \Nthe lightning-type bullet from earlier
+Dialogue: 0,0:16:38.58,0:16:40.23,Main,KAI,0000,0000,0000,,are both from that world.
+Dialogue: 0,0:16:40.23,0:16:42.46,Main,SAKI,0000,0000,0000,,A world where humanity won?
+Dialogue: 0,0:16:42.46,0:16:44.09,Main,ASHRAN,0000,0000,0000,,What are you talking—
+Dialogue: 0,0:16:45.87,0:16:47.54,Italics,RADIO VOICE,0000,0000,0000,,This is the ground surveillance team!
+Dialogue: 0,0:16:47.54,0:16:49.70,Italics,RADIO VOICE,0000,0000,0000,,Two scout demons have escaped!
+Dialogue: 0,0:16:50.95,0:16:53.57,Main,ASHRAN,0000,0000,0000,,They found out about the whereabouts \Nof the underground city.
+Dialogue: 0,0:16:53.57,0:16:55.81,Main,ASHRAN,0000,0000,0000,,Next time, there will be even more demons.
+Dialogue: 0,0:16:55.81,0:16:57.15,Main,SAKI,0000,0000,0000,,No way.
+Dialogue: 0,0:16:57.15,0:16:58.51,Main,ASHRAN,0000,0000,0000,,I'll report to headquarters.
+Dialogue: 0,0:17:00.36,0:17:01.80,Main,SAKI,0000,0000,0000,,Hey, Kai.
+Dialogue: 0,0:17:01.80,0:17:04.52,Main,SAKI,0000,0000,0000,,Could you come with us \Nto the rebel army headquarters?
+Dialogue: 0,0:17:04.95,0:17:06.08,Main,KAI,0000,0000,0000,,Is that okay?
+Dialogue: 0,0:17:06.08,0:17:09.52,Main,SAKI,0000,0000,0000,,Considering how strong you are, \NI'm sure Jeanne-sama would welcome you.
+Dialogue: 0,0:17:11.44,0:17:12.57,Main,KAI,0000,0000,0000,,All right.
+Dialogue: 0,0:17:15.50,0:17:19.80,Main,KAI,0000,0000,0000,,The Urza Federation Rebel Army Headquarters \Nis located in the old royal capital, right?
+Dialogue: 0,0:17:19.80,0:17:21.79,Main,KAI,0000,0000,0000,,Wasn't it in ruins?
+Dialogue: 0,0:17:22.17,0:17:23.89,Main,ASHRAN,0000,0000,0000,,That's exactly why it's there.
+Dialogue: 0,0:17:23.89,0:17:26.69,Main,ASHRAN,0000,0000,0000,,The demons wouldn't even think \Nto look for humans there.
+Dialogue: 0,0:17:26.69,0:17:29.33,Main,KAI,0000,0000,0000,,You're right. It'd be a blind spot.
+Dialogue: 0,0:17:29.76,0:17:33.78,Main,SAKI,0000,0000,0000,,It was suggested by the former \Ncommander, Jeanne-sama's father.
+Dialogue: 0,0:17:34.21,0:17:35.94,Main,KAI,0000,0000,0000,,How is he?
+Dialogue: 0,0:17:36.73,0:17:38.93,Main,SAKI,0000,0000,0000,,He retired due to an injury two years ago.
+Dialogue: 0,0:17:39.33,0:17:42.31,Main,ASHRAN,0000,0000,0000,,And Jeanne-sama became his successor.
+Dialogue: 0,0:17:42.31,0:17:43.68,Main,KAI,0000,0000,0000,,I see.
+Dialogue: 0,0:17:52.83,0:17:56.03,Main,KAI,0000,0000,0000,,I'm Kai Sakura Vento. \NThis is my companion, Rinne.
+Dialogue: 0,0:17:56.51,0:17:59.14,Main,JEANNE,0000,0000,0000,,Yes. I've received the report.
+Dialogue: 0,0:17:59.63,0:18:00.99,Main,JEANNE,0000,0000,0000,,Tell me what happened.
+Dialogue: 0,0:18:02.59,0:18:06.25,Main,ADVISOR A,0000,0000,0000,,You're saying you came from a world where \Nhumanity won the Great War of the Five Races?!
+Dialogue: 0,0:18:06.25,0:18:08.00,Main,ADVISOR B,0000,0000,0000,,Enough with the jokes, brat!
+Dialogue: 0,0:18:08.00,0:18:09.55,Main,ADVISOR C,0000,0000,0000,,You and your shameless claims!
+Dialogue: 0,0:18:09.55,0:18:11.64,Main,ADVISOR D,0000,0000,0000,,This is just a waste of time!
+Dialogue: 0,0:18:11.64,0:18:15.42,Main,JEANNE,0000,0000,0000,,The other day, you spoke as if you knew me.
+Dialogue: 0,0:18:16.13,0:18:18.11,Main,JEANNE,0000,0000,0000,,In this alternate history you speak of,
+Dialogue: 0,0:18:18.11,0:18:20.66,Main,JEANNE,0000,0000,0000,,what kind of relationship did you and I have?
+Dialogue: 0,0:18:21.72,0:18:24.96,Main,KAI,0000,0000,0000,,We were colleagues... and childhood friends.
+Dialogue: 0,0:18:25.83,0:18:28.11,Main,KAI,0000,0000,0000,,You always talked my ear off.
+Dialogue: 0,0:18:28.11,0:18:30.19,Main,KAI,0000,0000,0000,,How you wanted to be like Aug and Ger.
+Dialogue: 0,0:18:29.27,0:18:30.19,Main - Top,JEANNE {overlapped},0000,0000,0000,,Those names...
+Dialogue: 0,0:18:34.25,0:18:35.23,Main,FALIN,0000,0000,0000,,Jeanne-sama?
+Dialogue: 0,0:18:35.23,0:18:36.13,Main,JEANNE,0000,0000,0000,,No...
+Dialogue: 0,0:18:36.48,0:18:38.05,Main,JEANNE,0000,0000,0000,,We'll end it here today.
+Dialogue: 0,0:18:41.95,0:18:45.33,Main,RINNE,0000,0000,0000,,So fluffy! I love it!
+Dialogue: 0,0:18:47.82,0:18:49.91,Main,FALIN,0000,0000,0000,,We'd like to have a word with both of you.
+Dialogue: 0,0:18:49.91,0:18:51.75,Main,FALIN,0000,0000,0000,,Jeanne-sama awaits.
+Dialogue: 0,0:18:53.82,0:18:55.92,Main,FALIN,0000,0000,0000,,I heard from senior soldier Saki.
+Dialogue: 0,0:18:56.39,0:19:01.82,Main,FALIN,0000,0000,0000,,The gargoyle's weakness. Was that intel \Nfrom the world you were from?
+Dialogue: 0,0:19:01.82,0:19:05.40,Main,KAI,0000,0000,0000,,Yeah. You believe my story, then?
+Dialogue: 0,0:19:06.04,0:19:10.28,Main,FALIN,0000,0000,0000,,Your knowledge and your battle skills... \Nif we can utilize them, we will.
+Dialogue: 0,0:19:10.28,0:19:11.44,Main,FALIN,0000,0000,0000,,That's all there is to it.
+Dialogue: 0,0:19:15.60,0:19:17.65,Main,JEANNE,0000,0000,0000,,Good evening, Kai.
+Dialogue: 0,0:19:17.65,0:19:18.94,Main,JEANNE,0000,0000,0000,,And you, Rinne.
+Dialogue: 0,0:19:19.28,0:19:21.95,Main,KAI,0000,0000,0000,,Jeanne... Just as I thought, \Nyou were dressed as a man.
+Dialogue: 0,0:19:21.95,0:19:27.16,Main,JEANNE,0000,0000,0000,,The only ones who know I'm a woman \Nare Falin and veteran executives.
+Dialogue: 0,0:19:28.08,0:19:29.95,Main,KAI,0000,0000,0000,,Does this mean you believe me?
+Dialogue: 0,0:19:30.80,0:19:36.33,Main,JEANNE,0000,0000,0000,,Aug and Ger... I was surprised you knew \Nmy father and grandfather's nicknames,
+Dialogue: 0,0:19:36.33,0:19:39.40,Main,JEANNE,0000,0000,0000,,but it doesn't mean \NI believe everything you said.
+Dialogue: 0,0:19:40.10,0:19:43.96,Main,JEANNE,0000,0000,0000,,However, your knowledge \Nand battle skills are worth banking on.
+Dialogue: 0,0:19:44.67,0:19:46.64,Main,JEANNE,0000,0000,0000,,That is why I need your help.
+Dialogue: 0,0:19:46.98,0:19:48.36,Main,KAI,0000,0000,0000,,What do you intend to do?
+Dialogue: 0,0:19:49.19,0:19:51.58,Main,JEANNE,0000,0000,0000,,We'll coordinate \Nwith the other five human cities
+Dialogue: 0,0:19:51.58,0:19:55.86,Main,JEANNE,0000,0000,0000,,to surround and repel the demons \Nthat tried to invade Neo Vashal.
+Dialogue: 0,0:19:56.24,0:20:00.23,Main,JEANNE,0000,0000,0000,,If we succeed, we won't have to \Nabandon Neo Vashal.
+Dialogue: 0,0:20:00.23,0:20:02.57,Main,KAI,0000,0000,0000,,You're going to resist them to the end, huh?
+Dialogue: 0,0:20:03.12,0:20:06.22,Main,JEANNE,0000,0000,0000,,I'll offer fair rewards. \NI'd like your cooperation.
+Dialogue: 0,0:20:06.22,0:20:07.12,Main,RINNE,0000,0000,0000,,Hey.
+Dialogue: 0,0:20:07.56,0:20:09.37,Main,RINNE,0000,0000,0000,,I don't think that will end things.
+Dialogue: 0,0:20:10.14,0:20:12.32,Main,RINNE,0000,0000,0000,,You might be able to strike back at them.
+Dialogue: 0,0:20:12.32,0:20:15.96,Main,RINNE,0000,0000,0000,,But that retaliation is going to draw \Nmore and more demons here.
+Dialogue: 0,0:20:16.52,0:20:17.46,Main,JEANNE,0000,0000,0000,,I know.
+Dialogue: 0,0:20:17.76,0:20:19.80,Main,RINNE,0000,0000,0000,,On top of that, if a high-rank demon appears,
+Dialogue: 0,0:20:19.80,0:20:22.14,Main,RINNE,0000,0000,0000,,one blast of its magic could \Nblow away the entire city!
+Dialogue: 0,0:20:22.14,0:20:22.88,Main,JEANNE,0000,0000,0000,,I know!
+Dialogue: 0,0:20:23.48,0:20:24.99,Main,JEANNE,0000,0000,0000,,Still, we have no choice...
+Dialogue: 0,0:20:26.27,0:20:28.35,Main,KAI,0000,0000,0000,,We should attack the royal capital.
+Dialogue: 0,0:20:28.35,0:20:29.01,Main,JEANNE,0000,0000,0000,,What?
+Dialogue: 0,0:20:29.47,0:20:31.54,Main,KAI,0000,0000,0000,,There's only one demon we should aim for.
+Dialogue: 0,0:20:32.00,0:20:35.66,Main,KAI,0000,0000,0000,,The hero of the demons, \Nthe Dark Empress Vanessa.
+Dialogue: 0,0:20:36.86,0:20:38.61,Main,JEANNE,0000,0000,0000,,Are you seriously suggesting that?
+Dialogue: 0,0:20:39.28,0:20:40.88,Main,JEANNE,0000,0000,0000,,That thing is a monster.
+Dialogue: 0,0:20:40.88,0:20:43.15,Main,JEANNE,0000,0000,0000,,Thirty years ago, all by itself,
+Dialogue: 0,0:20:43.44,0:20:47.76,Main,JEANNE,0000,0000,0000,,it wiped out the capital's defense forces \Nand occupied the government palace.
+Dialogue: 0,0:20:48.82,0:20:51.92,Italics,KAI {M},0000,0000,0000,,{\i1}And the only thing \Nthat's going to work on that monster
+Dialogue: 0,0:20:51.92,0:20:55.84,Italics,KAI {M},0000,0000,0000,,is Sid's sword, the Code Holder.{\i0}
+Dialogue: 0,0:21:01.34,0:21:02.34,Main,KAI,0000,0000,0000,,I know.
+Dialogue: 0,0:21:02.68,0:21:06.46,Main,KAI,0000,0000,0000,,That's why the two of us will be \Nthe only ones to fight it directly.
+Dialogue: 0,0:21:06.46,0:21:07.55,Main,JEANNE,0000,0000,0000,,The two of you?!
+Dialogue: 0,0:21:07.89,0:21:12.85,Main,KAI,0000,0000,0000,,In the history I know, a man named Sid \Ndefeated Vanessa all by himself.
+Dialogue: 0,0:21:14.20,0:21:17.55,Main,JEANNE,0000,0000,0000,,Are you capable of doing the same?
+Dialogue: 0,0:21:18.55,0:21:20.15,Main,KAI,0000,0000,0000,,I'll do my best.
+Dialogue: 0,0:21:20.15,0:21:23.69,Main,FALIN,0000,0000,0000,,What's in it for you?
+Dialogue: 0,0:21:25.32,0:21:27.02,Main,KAI,0000,0000,0000,,I've been thinking about it for a while.
+Dialogue: 0,0:21:28.04,0:21:31.16,Main,KAI,0000,0000,0000,,You're right. I came from another world.
+Dialogue: 0,0:21:32.17,0:21:35.87,Main,KAI,0000,0000,0000,,There's no reason for me \Nto put myself in danger for this world.
+Dialogue: 0,0:21:36.53,0:21:37.46,Main,KAI,0000,0000,0000,,But...
+Dialogue: 0,0:21:38.29,0:21:41.92,Main,KAI,0000,0000,0000,,Ashran and Saki were fighting for their lives.
+Dialogue: 0,0:21:42.81,0:21:46.40,Main,KAI,0000,0000,0000,,Even if I were to abandon this world \Nand return to my own,
+Dialogue: 0,0:21:46.40,0:21:48.74,Main,KAI,0000,0000,0000,,I wouldn't be able to face them.
+Dialogue: 0,0:21:48.74,0:21:49.76,Main,JEANNE,0000,0000,0000,,Kai...
+Dialogue: 0,0:21:52.31,0:21:56.60,Main,KAI,0000,0000,0000,,The demons are more on the lookout for \Nthe other three races than humans.
+Dialogue: 0,0:21:57.32,0:22:01.04,Main,KAI,0000,0000,0000,,That's why the majority of their forces \Nare deployed near the border.
+Dialogue: 0,0:22:01.53,0:22:04.09,Main,KAI,0000,0000,0000,,The demons near the royal capital \Nmake up 10 percent of the force at most.
+Dialogue: 0,0:22:05.03,0:22:10.03,Main,KAI,0000,0000,0000,,While we fight Vanessa, I'd like the rebel \Narmy to keep the other demons occupied.
+Dialogue: 0,0:22:10.59,0:22:14.94,Main,JEANNE,0000,0000,0000,,If we put all our efforts into it, \Nwe could hold them off for a few hours.
+Dialogue: 0,0:22:14.94,0:22:19.60,Main,JEANNE,0000,0000,0000,,But by the time we reach the government \Npalace, most of our troops will be killed.
+Dialogue: 0,0:22:19.60,0:22:21.68,Main,FALIN,0000,0000,0000,,There's a way in from underground.
+Dialogue: 0,0:22:24.37,0:22:25.96,Main,FALIN,0000,0000,0000,,In the back of the palace,
+Dialogue: 0,0:22:25.96,0:22:30.14,Main - Top,FALIN,0000,0000,0000,,there is a private underground train line \Nthat the royal family used to use as refuge.
+Dialogue: 0,0:22:30.14,0:22:32.60,Main,FALIN,0000,0000,0000,,Civilians don't know about it,\N let alone demons.
+Dialogue: 0,0:22:33.11,0:22:36.89,Main - Top,JEANNE,0000,0000,0000,,Falin, why didn't you tell me \Nabout this strategic information?
+Dialogue: 0,0:22:38.09,0:22:39.66,Main,FALIN,0000,0000,0000,,This strategy was devised
+Dialogue: 0,0:22:39.66,0:22:41.90,Main,FALIN,0000,0000,0000,,fifteen years ago, by your predecessor.
+Dialogue: 0,0:22:42.21,0:22:43.36,Main,JEANNE,0000,0000,0000,,My father did?!
+Dialogue: 0,0:22:43.95,0:22:45.23,Main,FALIN,0000,0000,0000,,However, at the time,
+Dialogue: 0,0:22:45.23,0:22:47.43,Main,FALIN,0000,0000,0000,,there was no means to defeat Vanessa,
+Dialogue: 0,0:22:47.43,0:22:48.57,Main,FALIN,0000,0000,0000,,so he abandoned the idea.
+Dialogue: 0,0:22:49.65,0:22:50.74,Main,JEANNE,0000,0000,0000,,Even so,
+Dialogue: 0,0:22:51.08,0:22:54.40,Main,JEANNE,0000,0000,0000,,why wouldn't he tell me, the one who \Nsucceeded him as Commander?
+Dialogue: 0,0:22:54.40,0:22:56.37,Main,KAI,0000,0000,0000,,Because you're his daughter, I suspect.
+Dialogue: 0,0:22:57.10,0:23:00.18,Main - Top,KAI,0000,0000,0000,,He planned to charge into the government \Npalace and challenge Vanessa.
+Dialogue: 0,0:23:00.61,0:23:02.68,Main,KAI,0000,0000,0000,,No parent would want \Ntheir daughter to go along
+Dialogue: 0,0:23:02.68,0:23:04.34,Main,KAI,0000,0000,0000,,with a reckless operation like that.
+Dialogue: 0,0:23:05.95,0:23:07.58,Main,FALIN,0000,0000,0000,,It's just as he says.
+Dialogue: 0,0:23:09.89,0:23:10.91,Main,JEANNE,0000,0000,0000,,You idiot.
+Dialogue: 0,0:23:11.88,0:23:13.32,Main,FALIN,0000,0000,0000,,My apologies.
+Dialogue: 0,0:23:13.80,0:23:17.02,Main,FALIN,0000,0000,0000,,But I found myself wanting \Nto bet on him as well.
+Dialogue: 0,0:23:18.44,0:23:19.93,Main,RINNE,0000,0000,0000,,I'm going to fight, too!
+Dialogue: 0,0:23:22.86,0:23:24.44,Main,JEANNE,0000,0000,0000,,We'll immediately hold a strategy meeting.
+Dialogue: 0,0:23:24.96,0:23:28.43,Main - Top,JEANNE,0000,0000,0000,,If we hesitate, Neo Vashal will be attacked.
+Dialogue: 0,0:23:28.43,0:23:29.16,Main,FALIN,0000,0000,0000,,Right.
+Dialogue: 0,0:23:30.32,0:23:31.53,Main,JEANNE,0000,0000,0000,,Let's do this.
+Dialogue: 0,0:23:31.87,0:23:34.30,Main,JEANNE,0000,0000,0000,,A challenge against the hero of the demons...
+Dialogue: 0,0:23:36.11,0:23:39.33,Main - Top,JEANNE,0000,0000,0000,,We'll reclaim the Urza Federation.
