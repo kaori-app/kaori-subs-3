@@ -1,0 +1,366 @@
+[Script Info]
+Title: English (US)
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Roboto Medium,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Main,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Flashback,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Flashback_Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Narration,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Main - Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Italics - Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Flashback - Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Flashback_Italics - Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Sign_Basic,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:27.16,0:01:30.00,Sign_Basic,text,0,0,0,,{\pos(320,105)\b1\bord1\shad0\fnArial\fs30\c&H000000&\3c&HFFFFFF&\t(31,71,1 \c&HFFFFFF&\bord0)}AQUARION
+Dialogue: 0,0:01:33.00,0:01:34.33,Main,Student 1 (Kuwata?),0,0,0,,Please say yes!
+Dialogue: 0,0:01:36.41,0:01:37.64,Main,Momohime,0,0,0,,I'm sorry.
+Dialogue: 0,0:01:39.59,0:01:40.01,Sign_Basic,text,0,0,0,,{\fad(0,150)\b1\shad0\bord0\c&H000000&\fs30\frz9.891\pos(601.333,115)}Got it!
+Dialogue: 0,0:01:39.77,0:01:41.01,Italics,Eri,0,0,0,,Hey, did you hear?
+Dialogue: 0,0:01:41.01,0:01:43.17,Italics,Eri,0,0,0,,She sank Kuwata-senpai, too!
+Dialogue: 0,0:01:41.26,0:01:43.43,Sign_Basic,text,0,0,0,,{\fad(175,0)\fs12\b1\c&H131413&\3c&HF0F2EE&\shad0\pos(311,25)\fscx90}I fell in love at first sight when we passed in the hall
+Dialogue: 0,0:01:41.26,0:01:43.43,Sign_Basic,text,0,0,0,,{\fad(175,0)\fs12\b1\c&H131413&\3c&HF0F2EE&\shad0\pos(280,80)}Please go out with me
+Dialogue: 0,0:01:43.17,0:01:44.28,Main,Momohime,0,0,0,,I'm sorry.
+Dialogue: 0,0:01:44.53,0:01:45.55,Italics,Chako,0,0,0,,Seriously?
+Dialogue: 0,0:01:45.56,0:01:46.89,Sign_Basic,text,0,0,0,,{\fad(675,0)\pos(122,265)\an7\fs18\fnArial\b1\bord0\shad0\c&H64777E&}"Will you please go out with me?"
+Dialogue: 0,0:01:45.74,0:01:48.35,Italics - Top,Chako,0,0,0,,How many has Momohime-sama \Nturned down anyway?
+Dialogue: 0,0:01:46.98,0:01:48.23,Sign_Basic,text,0,0,0,,{\an2\fs18\fnArial\b1\bord2\shad0\c&H67747E&\3c&HEAE9FB&\frz5.268\pos(165.334,210.667)}Momohime
+Dialogue: 0,0:01:46.98,0:01:48.23,Sign_Basic,text,0,0,0,,{\fad(300,0)\pos(122,265)\an7\fs18\fnArial\b1\bord0\shad0\c&H64777E&}"Sorry!"
+Dialogue: 0,0:01:47.33,0:01:48.35,Main,Momohime,0,0,0,,I'm sorry.
+Dialogue: 0,0:01:48.35,0:01:51.02,Italics,Shinobu,0,0,0,,I mean, what kind of guy \Ndoes she even go for?
+Dialogue: 0,0:01:49.36,0:01:50.56,Main - Top,Momohime,0,0,0,,I'm sorry.
+Dialogue: 0,0:01:49.94,0:01:51.02,Sign_Basic,text,0,0,0,,{\fad(200,150)\pos(320,130)\fs30\fnArial\b1\c&H000000&\bord0\shad0}Please go out with me
+Dialogue: 0,0:01:51.02,0:01:52.14,Main,Momohime,0,0,0,,I'm sorry.
+Dialogue: 0,0:01:52.50,0:01:53.61,Main,Momohime,0,0,0,,I'm sorry!
+Dialogue: 0,0:01:53.61,0:01:54.97,Main,Momohime,0,0,0,,I'm sorry!
+Dialogue: 0,0:01:56.98,0:02:00.40,Main,Eri,0,0,0,,None of the boys around \Nhere are on her level.
+Dialogue: 0,0:01:58.90,0:02:00.41,Sign_Basic,text,0,0,0,,{\fnArial\b1\c&HD0B4F1&\bord.5\4c&HF5F5F4&\fs18\3c&HA79CAA&\pos(332.667,97.667)}Please go out\Nwith me!!
+Dialogue: 0,0:02:00.40,0:02:02.77,Main,Eri,0,0,0,,I mean, this is Momohime-sama \Nwe're talking about.
+Dialogue: 0,0:02:02.77,0:02:04.97,Main,Momohime,0,0,0,,I'm sorry!
+Dialogue: 0,0:02:14.47,0:02:17.93,Main,Munakata,0,0,0,,Oh. So you did know about it.
+Dialogue: 0,0:02:18.15,0:02:22.42,Main,Saruta,0,0,0,,We actually didn't know \Nshe was going to die.
+Dialogue: 0,0:02:22.42,0:02:25.93,Main,Toshi,0,0,0,,Huh? But weren't you both at the funeral?
+Dialogue: 0,0:02:25.93,0:02:30.45,Main,Munakata,0,0,0,,We had no memories of that happening. \NWe do remember now, though.
+Dialogue: 0,0:02:31.59,0:02:36.12,Main,Saruta,0,0,0,,Memories are generated by quantum \Noscillations in the brain, after all.
+Dialogue: 0,0:02:37.01,0:02:41.34,Main,Saruta,0,0,0,,They can appear or disappear due \Nto interference between universes.
+Dialogue: 0,0:02:42.31,0:02:44.69,Main,Rimiya,0,0,0,,Interference between universes?
+Dialogue: 0,0:02:44.69,0:02:45.48,Main,Saruta,0,0,0,,Yes.
+Dialogue: 0,0:02:45.92,0:02:49.82,Main,Saruta,0,0,0,,Sometimes people can have different \Nmemories of the same past event.
+Dialogue: 0,0:02:49.82,0:02:51.96,Main,Saruta,0,0,0,,That is called the Mandela Effect.
+Dialogue: 0,0:02:52.50,0:02:56.21,Main,Saruta,0,0,0,,But surely this is an interference \Nfringe of memories
+Dialogue: 0,0:02:56.21,0:02:58.90,Main,Saruta,0,0,0,,caused by the contact with mythic space.
+Dialogue: 0,0:02:59.63,0:03:08.39,Sign_Basic,text,0,0,0,,{\fnArial\b1\pos(66,12)\fs12\shad0\bord1\3c&HE3D37F&}Satela
+Dialogue: 0,0:02:59.63,0:03:08.39,Sign_Basic,text,0,0,0,,{\fnArial\b1\fs12\shad0\bord1\3c&HE3D37F&\pos(97,272)\be1}Off Izu Peninsula
+Dialogue: 0,0:02:59.63,0:03:08.39,Sign_Basic,text,0,0,0,,{\pos(320,315)\fs18\b1\c&H1A01D4&\3c&HF0F4F3&\shad0}Boat Capsizes {\c&H000000&}While Whitebait Fishing, Captain and Crew Rescued
+Dialogue: 0,0:03:00.27,0:03:05.58,Italics - Top,Caster,0,0,0,,Yesterday, a boat fishing for whitebait \Ncapsized off the Izu Peninsula.
+Dialogue: 0,0:03:05.58,0:03:07.69,Italics - Top,Caster,0,0,0,,The cause is said to have been high waves.
+Dialogue: 0,0:03:08.39,0:03:19.99,Sign_Basic,text,0,0,0,,{\pos(324,226)\3c&H402285&\shad0\fnTimes New Roman\b1\c&HE8EFEF&}E
+Dialogue: 0,0:03:08.74,0:03:14.06,Italics,Captain,0,0,0,,All of a sudden there was like a big flash \Nof light... well, at least it felt like it,
+Dialogue: 0,0:03:14.06,0:03:17.30,Italics,Captain,0,0,0,,and then this huge wave \Ncame crashing down on us.
+Dialogue: 0,0:03:17.30,0:03:19.98,Italics,Captain,0,0,0,,Beyond that, I have no clue what happened.
+Dialogue: 0,0:03:20.39,0:03:25.09,Main,Sakko,0,0,0,,Then if we had told you that \Nwe knew she was going to die,
+Dialogue: 0,0:03:25.09,0:03:27.25,Main,Sakko,0,0,0,,you wouldn't have deployed her?
+Dialogue: 0,0:03:29.11,0:03:31.52,Main,Saruta,0,0,0,,The causal relationship \Nworks the other way here.
+Dialogue: 0,0:03:32.58,0:03:38.05,Main,Saruta,0,0,0,,Munakata-sensei deployed Ichiki Sayo-kun \Nbecause she did not know she would die.
+Dialogue: 0,0:03:38.39,0:03:40.14,Main,Saruta,0,0,0,,That's why she died.
+Dialogue: 0,0:03:41.12,0:03:44.18,Main,Saruta,0,0,0,,The funeral was held in advance.
+Dialogue: 0,0:03:44.75,0:03:48.35,Main,Rimiya,0,0,0,,So that's the universe's \Nability to self-correct...
+Dialogue: 0,0:03:53.80,0:03:55.92,Main,Boy Student A,0,0,0,,Huh? Momohime-sama?
+Dialogue: 0,0:03:55.92,0:03:57.52,Main,Boy Student B,0,0,0,,Why is she on the second-year floor?
+Dialogue: 0,0:04:02.96,0:04:04.22,Main,Momohime,0,0,0,,Let's go out.
+Dialogue: 0,0:04:04.22,0:04:04.61,Main,Sakko,0,0,0,,Hm?
+Dialogue: 0,0:04:04.61,0:04:05.49,Main,Students,0,0,0,,Huh?!
+Dialogue: 0,0:04:09.45,0:04:12.84,Main,Sakko,0,0,0,,What is it?\NWhy are you dragging me out here?
+Dialogue: 0,0:04:12.84,0:04:14.45,Main,Sakko,0,0,0,,That hurts!
+Dialogue: 0,0:04:14.45,0:04:16.79,Main,Momohime,0,0,0,,I remembered about Sayo.
+Dialogue: 0,0:04:17.59,0:04:18.79,Main,Sakko,0,0,0,,Y-You what?
+Dialogue: 0,0:04:19.30,0:04:22.08,Main,Momohime,0,0,0,,She was with you, wasn't she?
+Dialogue: 0,0:04:22.81,0:04:23.25,Main,Sakko,0,0,0,,Where?
+Dialogue: 0,0:04:23.25,0:04:24.72,Main,Momohime,0,0,0,,Where? Come on...
+Dialogue: 0,0:04:25.77,0:04:29.10,Main,Rimiya,0,0,0,,Saruta-sensei's explanation doesn't \Nmake a lot of sense to me either.
+Dialogue: 0,0:04:29.10,0:04:30.76,Main,Toshi,0,0,0,,Huh? Really?
+Dialogue: 0,0:04:31.48,0:04:32.53,Main,Rimiya,0,0,0,,Oh.
+Dialogue: 0,0:04:35.64,0:04:36.36,Main,Sakko,0,0,0,,Hey.
+Dialogue: 0,0:04:37.20,0:04:39.38,Main,Toshi,0,0,0,,M-Momohime-sama!
+Dialogue: 0,0:04:39.38,0:04:42.12,Main,Momohime,0,0,0,,Perfect timing. \NYou guys are both Elements, right?
+Dialogue: 0,0:04:42.12,0:04:43.81,Main,Toshi,0,0,0,,Y-Yes!
+Dialogue: 0,0:04:44.50,0:04:49.00,Main,Momohime,0,0,0,,Wait. Haven't I met you guys before?
+Dialogue: 0,0:04:50.35,0:04:51.35,Main,Rimiya,0,0,0,,No.
+Dialogue: 0,0:04:52.63,0:04:57.55,Main,Toshi,0,0,0,,We have seen you around school, \Nbut we've never talked before.
+Dialogue: 0,0:04:58.32,0:05:02.83,Main,Momohime,0,0,0,,No, not at school. \NSomewhere else, a long time ago.
+Dialogue: 0,0:05:03.29,0:05:04.47,Main,Rimiya,0,0,0,,A long time ago?
+Dialogue: 0,0:05:04.99,0:05:10.64,Main,Momohime,0,0,0,,It doesn't matter. \NAnyway, wasn't Sayo in the Element class?
+Dialogue: 0,0:05:13.21,0:05:15.82,Main,Momohime,0,0,0,,I knew it! She was!
+Dialogue: 0,0:05:15.82,0:05:17.47,Main,Rimiya,0,0,0,,W-Well, she...
+Dialogue: 0,0:05:23.48,0:05:25.54,Main,Momohime,0,0,0,,I think this was it.
+Dialogue: 0,0:05:27.55,0:05:30.65,Main,Toshi,0,0,0,,Oh. Ichiki-san used to read that book a lot.
+Dialogue: 0,0:05:45.02,0:05:47.21,Main,Angel A,0,0,0,,Send the maiden to the fountain of soma?
+Dialogue: 0,0:05:47.21,0:05:48.80,Main,Angel B,0,0,0,,To join the goddesses?
+Dialogue: 0,0:05:49.15,0:05:53.38,Main,Mark,0,0,0,,You wish to make a new maiden a goddess?
+Dialogue: 0,0:06:00.77,0:06:04.40,Main,Atea,0,0,0,,Could this be? Sedona will be a goddess?
+Dialogue: 0,0:06:04.40,0:06:05.56,Main,Mark,0,0,0,,That's absurd!
+Dialogue: 0,0:06:06.15,0:06:10.23,Main,Atea,0,0,0,,Rejoice! My daughter shall \Njoin the goddesses!
+Dialogue: 0,0:06:10.63,0:06:12.03,Main,Haida,0,0,0,,Dear sister...
+Dialogue: 0,0:06:12.69,0:06:16.39,Main,Sedona,0,0,0,,My beloved baby sister Haida, do not be sad.
+Dialogue: 0,0:06:16.75,0:06:20.51,Italics,Sedona,0,0,0,,As a goddess, I will be able to \Nwatch over you for all time.
+Dialogue: 0,0:06:21.41,0:06:26.20,Main,Haida,0,0,0,,But does that not mean\N that you and he shall...
+Dialogue: 0,0:06:32.12,0:06:33.48,Main,Sakko,0,0,0,,What?
+Dialogue: 0,0:06:33.48,0:06:35.35,Main,Momohime,0,0,0,,What just happened?
+Dialogue: 0,0:06:36.37,0:06:38.58,Main,Momohime,0,0,0,,She had wings.
+Dialogue: 0,0:06:40.03,0:06:43.36,Main,Awakening Council Member 1,0,0,0,,Isn't DEAVA going to choose \Nmore members to recruit?
+Dialogue: 0,0:06:43.36,0:06:47.13,Main,Saruta,0,0,0,,I believe she's working \Non that in her own way.
+Dialogue: 0,0:06:47.55,0:06:51.18,Main,Awakening Council Member 2,0,0,0,,Wasn't there another candidate \Nwho was chosen much earlier?
+Dialogue: 0,0:06:51.18,0:06:52.50,Main,Awakening Council Member 2,0,0,0,,What happened to her?
+Dialogue: 0,0:06:52.50,0:06:55.25,Main,Munakata,0,0,0,,She is an excellent student.
+Dialogue: 0,0:06:55.25,0:06:58.83,Main,Munakata,0,0,0,,We all thought she would \Nbe chosen right away.
+Dialogue: 0,0:06:58.83,0:07:02.81,Main,Principal,0,0,0,,Yeah, because she has a strong sense of justice, \Nand her mana balance is perfect.
+Dialogue: 0,0:07:02.81,0:07:04.76,Main,Principal,0,0,0,,We couldn't find anything wrong with her.
+Dialogue: 0,0:07:04.76,0:07:08.19,Main,Munakata,0,0,0,,In fact, that might have \Ncounted against her.
+Dialogue: 0,0:07:09.22,0:07:13.16,Main,Awakening Council Member 3,0,0,0,,Because lacking emotional balance \Nis a requirement for Elements?
+Dialogue: 0,0:07:13.78,0:07:16.55,Main,Awakening Council Member 4,0,0,0,,Regardless, I'd be more worried \Nif she could be influenced
+Dialogue: 0,0:07:16.55,0:07:20.38,Main,Awakening Council Member 4,0,0,0,,by psychological attacks from mythic space.
+Dialogue: 0,0:07:20.85,0:07:24.80,Main,Principal,0,0,0,,You might be right.\NDevils, demons, beasts...
+Dialogue: 0,0:07:24.80,0:07:28.22,Main,Principal,0,0,0,,The images of monsters passed down \Nby different cultures on Earth
+Dialogue: 0,0:07:28.22,0:07:32.10,Main,Principal,0,0,0,,are all visions sent from the \NShadow Angels that inhibit mythic space.
+Dialogue: 0,0:07:32.35,0:07:36.77,Main,Principal,0,0,0,,Exposure to those psychological \Nattacks is what has caused humanity
+Dialogue: 0,0:07:36.77,0:07:38.96,Main,Principal,0,0,0,,to commit atrocities and wage terrible wars.
+Dialogue: 0,0:07:39.36,0:07:42.54,Main,Awakening Council Member 1,0,0,0,,Our goal as the World Awakening Council
+Dialogue: 0,0:07:42.54,0:07:45.53,Main,Awakening Council Member 1,0,0,0,,is to free the pent-up souls of humanity.
+Dialogue: 0,0:07:47.62,0:07:50.54,Main,Saruta,0,0,0,,Well, this certainly is troublesome, \NMunakata-sensei.
+Dialogue: 0,0:07:50.78,0:07:52.31,Main,Munakata,0,0,0,,It's amusing, isn't it?
+Dialogue: 0,0:07:52.31,0:07:55.14,Main,Munakata,0,0,0,,The people who run the world \Nfrom behind the scenes
+Dialogue: 0,0:07:55.14,0:07:58.05,Main,Munakata,0,0,0,,are forced to rely on school children \Nand this oracle machine
+Dialogue: 0,0:07:58.05,0:07:59.75,Main,Munakata,0,0,0,,they themselves created.
+Dialogue: 0,0:08:00.56,0:08:01.81,Main,Munakata,0,0,0,,However...
+Dialogue: 0,0:08:02.88,0:08:03.87,Main,Saruta,0,0,0,,Hm?
+Dialogue: 0,0:08:03.87,0:08:06.95,Main,Munakata,0,0,0,,I have a feeling DEAVA is going \Nto choose the girl after all.
+Dialogue: 0,0:08:08.13,0:08:09.55,Main,Saruta,0,0,0,,That would be something.
+Dialogue: 0,0:08:10.35,0:08:12.11,Main,Munakata,0,0,0,,It's just my intuition, though.
+Dialogue: 0,0:08:13.42,0:08:18.03,Main,Saruta,0,0,0,,So the girl's emotional balance \Nis missing something?
+Dialogue: 0,0:08:18.03,0:08:19.57,Main,Saruta,0,0,0,,Is that what you mean?
+Dialogue: 0,0:08:19.92,0:08:22.89,Main,Munakata,0,0,0,,Perhaps. Who knows?
+Dialogue: 0,0:08:30.62,0:08:33.24,Main,Student B,0,0,0,,The Element class is adding a student.
+Dialogue: 0,0:08:30.63,0:08:37.14,Sign_Basic,text,0,0,0,,{\move(480,56,460,56)\an9\fs8\3c&HF2FCFA&\c&H3D4A4A&\shad0}Announcement\N Amaha Momohime\N has been designated\Nan Element Cadet.
+Dialogue: 0,0:08:33.24,0:08:36.00,Main,Student C,0,0,0,,Huh? Who? You mean another elite is born?
+Dialogue: 0,0:08:36.44,0:08:37.72,Main,Enomoto,0,0,0,,I knew it!
+Dialogue: 0,0:08:37.72,0:08:39.82,Main - Top,Momohime,0,0,0,,Oh, boy.
+Dialogue: 0,0:08:37.72,0:08:40.50,Main,Enomoto,0,0,0,,I was sure Momo would get picked, too.
+Dialogue: 0,0:08:47.37,0:08:51.56,Main,Momohime,0,0,0,,Hm. This goes like this, so...
+Dialogue: 0,0:08:52.09,0:08:54.04,Main,Momohime,0,0,0,,Yeah, I think I'm good.
+Dialogue: 0,0:08:54.04,0:08:54.94,Main,Momohime,0,0,0,,Here we go!
+Dialogue: 0,0:09:00.53,0:09:02.63,Main,Momohime,0,0,0,,Huh? Over already?
+Dialogue: 0,0:09:03.11,0:09:04.25,Italics,Munakata,0,0,0,,Good job.
+Dialogue: 0,0:09:04.68,0:09:05.79,Main,Momohime,0,0,0,,Thank you.
+Dialogue: 0,0:09:07.16,0:09:10.85,Main,Munakata,0,0,0,,The score doesn't lie. Perfect.
+Dialogue: 0,0:09:11.24,0:09:14.35,Main,Sakko,0,0,0,,She always was a teacher's pet.
+Dialogue: 0,0:09:14.57,0:09:19.28,Main,Toshi,0,0,0,,I thought Momohime-senpai would've \Nbeen chosen first to be an Element.
+Dialogue: 0,0:09:19.28,0:09:22.80,Main,Rimiya,0,0,0,,How exactly are Elements chosen anyway?
+Dialogue: 0,0:09:22.80,0:09:24.35,Main,Munakata,0,0,0,,Very good question.
+Dialogue: 0,0:09:24.81,0:09:27.38,Main,Munakata,0,0,0,,We don't even know ourselves.
+Dialogue: 0,0:09:27.76,0:09:30.99,Main,Munakata,0,0,0,,But we do have something of a hypothesis.
+Dialogue: 0,0:09:31.95,0:09:36.46,Main,Munakata,0,0,0,,Students chosen to be Elements all lack \Nsomething in regard to emotional balance.
+Dialogue: 0,0:09:36.88,0:09:41.89,Main,Munakata,0,0,0,,For example, Otori-kun, \Nin your case, you lack a sense of fear.
+Dialogue: 0,0:09:42.69,0:09:46.22,Main,Munakata,0,0,0,,And Tsukishiro-kun, for you, it's empathy.
+Dialogue: 0,0:09:46.22,0:09:47.45,Main,Rimiya,0,0,0,,Empathy.
+Dialogue: 0,0:09:48.02,0:09:51.91,Main,Munakata,0,0,0,,Hatano-kun, you have a very \Nweak sense of curiosity.
+Dialogue: 0,0:09:51.91,0:09:53.34,Main,Toshi,0,0,0,,I thought so.
+Dialogue: 0,0:09:53.70,0:09:57.00,Main,Munakata,0,0,0,,However, when you unite, \Nyou compliment each other
+Dialogue: 0,0:09:57.00,0:09:59.68,Main,Munakata,0,0,0,,and may be able to turn \Nit to your advantage.
+Dialogue: 0,0:09:59.68,0:10:03.84,Main,Munakata,0,0,0,,However, we still don't know \Nhow Amaha-san fits in.
+Dialogue: 0,0:10:04.61,0:10:09.12,Main,Munakata,0,0,0,,We haven't been able to confirm \Nthat she lacks an emotion.
+Dialogue: 0,0:10:09.64,0:10:12.19,Main,Munakata,0,0,0,,The hypothesis itself may be flawed
+Dialogue: 0,0:10:12.19,0:10:16.03,Main,Munakata,0,0,0,,or she may lack something that isn't \Nso easily measured in battle.
+Dialogue: 0,0:10:23.62,0:10:24.56,Main,Momohime,0,0,0,,Huh?
+Dialogue: 0,0:10:28.02,0:10:28.99,Main,Momohime,0,0,0,,What...
+Dialogue: 0,0:10:30.43,0:10:31.95,Main,Momohime,0,0,0,,was that?
+Dialogue: 0,0:10:38.10,0:10:40.76,Main,Sakko,0,0,0,,What are we doing here?
+Dialogue: 0,0:10:40.76,0:10:44.75,Main,Toshi,0,0,0,,Well, Momohime-senpai told \Nus to meet her here.
+Dialogue: 0,0:10:44.75,0:10:48.15,Main,Momohime,0,0,0,,Thanks for waiting! I bought lunch for you.
+Dialogue: 0,0:10:48.15,0:10:50.82,Main,Momohime,0,0,0,,It's from your senpai's \Npersonal favorite, Shonan-do!
+Dialogue: 0,0:10:51.93,0:10:55.17,Main,Momohime,0,0,0,,The tuna roll has got \Nto be the most popular.
+Dialogue: 0,0:10:55.17,0:10:57.69,Main,Momohime,0,0,0,,Shumai and the curry bun \Nare good too, though.
+Dialogue: 0,0:10:58.32,0:11:01.06,Main,Rimiya,0,0,0,,Uh... Oh. Thanks.
+Dialogue: 0,0:11:01.06,0:11:03.45,Main,Momohime,0,0,0,,If you want something sweet,
+Dialogue: 0,0:11:03.45,0:11:05.60,Main,Momohime,0,0,0,,you have your cream bun here \Nand your sweet bean doughnut.
+Dialogue: 0,0:11:05.60,0:11:07.51,Main,Momohime,0,0,0,,Oh, can't forget about \Nthe chocolate chip.
+Dialogue: 0,0:11:07.51,0:11:10.52,Main,Toshi,0,0,0,,Huh? Th-Thank you very much!
+Dialogue: 0,0:11:11.04,0:11:13.58,Main,Momohime,0,0,0,,And the usual for you, Sakko.
+Dialogue: 0,0:11:14.04,0:11:16.46,Main,Momohime,0,0,0,,Here. Meat cutlet and a yakisoba bun.
+Dialogue: 0,0:11:16.46,0:11:17.62,Main,Sakko,0,0,0,,Thank you.
+Dialogue: 0,0:11:18.33,0:11:21.53,Main,Momohime,0,0,0,,Anyway, it's my treat. Eat up, eat up!
+Dialogue: 0,0:11:29.19,0:11:32.45,Main,Momohime,0,0,0,,Now Rimiya-kun, Toshi-kun, Sakko...
+Dialogue: 0,0:11:38.28,0:11:39.87,Main,Momohime,0,0,0,,Let's settle this once and for all.
+Dialogue: 0,0:11:45.82,0:11:48.38,Main,Momohime,0,0,0,,Munakata-sensei told me everything.
+Dialogue: 0,0:11:48.81,0:11:51.67,Main,Momohime,0,0,0,,You guys were defending \Nthe planet, weren't you?
+Dialogue: 0,0:11:53.08,0:11:59.18,Main,Momohime,0,0,0,,But Sayo didn't die in an accident. \NShe died in battle alongside you.
+Dialogue: 0,0:11:59.53,0:12:02.68,Main,Momohime,0,0,0,,I realize that it wasn't your fault.
+Dialogue: 0,0:12:03.30,0:12:06.93,Main,Momohime,0,0,0,,Nor was it Munakata-sensei's \Nfault for deploying her.
+Dialogue: 0,0:12:06.93,0:12:10.09,Main,Momohime,0,0,0,,I get it. I get it, but still...
+Dialogue: 0,0:12:10.49,0:12:12.49,Main,Momohime,0,0,0,,I can't just let it go.
+Dialogue: 0,0:12:14.71,0:12:15.94,Main,Sakko,0,0,0,,Momohime...
+Dialogue: 0,0:12:16.80,0:12:19.17,Main,Momohime,0,0,0,,But I feel a lot better today.
+Dialogue: 0,0:12:19.53,0:12:24.56,Main,Momohime,0,0,0,,If I'd never found out, this feeling \Nwould have haunted me forever.
+Dialogue: 0,0:12:25.57,0:12:33.41,Main,Momohime,0,0,0,,But it was still a little frustrating to \Nrealize my memories had been edited.
+Dialogue: 0,0:12:34.46,0:12:38.19,Main,Momohime,0,0,0,,I always thought of Sayo as a little sister.
+Dialogue: 0,0:12:38.65,0:12:43.66,Main,Momohime,0,0,0,,So I can't believe I couldn't \Neven remember how she died.
+Dialogue: 0,0:12:45.30,0:12:46.69,Main,Toshi,0,0,0,,Senpai...
+Dialogue: 0,0:12:47.12,0:12:51.70,Main,Rimiya,0,0,0,,Um, apparently, I actually lack empathy,
+Dialogue: 0,0:12:51.70,0:12:55.73,Main,Rimiya,0,0,0,,so I can't really relate to your feelings \Nor Ichiki-san's feelings very well.
+Dialogue: 0,0:12:56.52,0:12:57.62,Main,Momohime,0,0,0,,Rimiya-kun...
+Dialogue: 0,0:12:58.90,0:13:02.45,Main,Rimiya,0,0,0,,But I do have a feeling Ichiki-san \Nwas happy at the end.
+Dialogue: 0,0:13:02.45,0:13:05.80,Main,Toshi,0,0,0,,Uh, but she said she didn't want to die.
+Dialogue: 0,0:13:06.68,0:13:10.20,Flashback,Sayo,0,0,0,,I don't... want to die.
+Dialogue: 0,0:13:11.28,0:13:12.44,Main,Rimiya,0,0,0,,Yeah, that's why.
+Dialogue: 0,0:13:13.24,0:13:16.51,Main,Sakko,0,0,0,,The thing she lacked was self-love.
+Dialogue: 0,0:13:18.26,0:13:22.25,Main,Toshi,0,0,0,,Oh, right. She said she didn't want to die
+Dialogue: 0,0:13:22.25,0:13:25.13,Main,Toshi,0,0,0,,because she finally understood \Nwhat it meant to value herself.
+Dialogue: 0,0:13:25.13,0:13:26.16,Main,Rimiya,0,0,0,,Yeah.
+Dialogue: 0,0:13:26.16,0:13:30.91,Main,Rimiya,0,0,0,,They say the Vector Machines are made from \NMythic Star Stones that can transmit mana.
+Dialogue: 0,0:13:30.91,0:13:33.75,Main,Rimiya,0,0,0,,Maybe Ichiki-san was able to \Nregain an emotion she lacked
+Dialogue: 0,0:13:33.75,0:13:36.10,Main,Rimiya,0,0,0,,because our mana was flowing through them.
+Dialogue: 0,0:13:36.10,0:13:40.66,Main,Toshi,0,0,0,,Then if we keep fighting together, \Nmaybe someday...
+Dialogue: 0,0:13:47.38,0:13:49.49,Main,Momohime,0,0,0,,Okay, that settles it!
+Dialogue: 0,0:13:51.10,0:13:52.00,Main,Toshi,0,0,0,,Huh?
+Dialogue: 0,0:13:52.00,0:13:52.49,Main,Sakko,0,0,0,,Hmm?
+Dialogue: 0,0:13:52.49,0:13:55.78,Main,Momohime,0,0,0,,I'm going to help defend \Nthe planet with you!
+Dialogue: 0,0:13:55.78,0:13:57.51,Main,Rimiya,0,0,0,,Momohime-senpai...
+Dialogue: 0,0:13:57.51,0:14:01.05,Main,Momohime,0,0,0,,I'll do everything I can.
+Dialogue: 0,0:14:01.05,0:14:04.57,Main,Momohime,0,0,0,,I won't let any of you die. \NYou'd better not die on me, okay?
+Dialogue: 0,0:14:05.22,0:14:08.81,Main,Momohime,0,0,0,,Not you, Sakko, or you, \NToshi-kun, or you, Rimiya-kun.
+Dialogue: 0,0:14:09.16,0:14:10.25,Main,Momohime,0,0,0,,And that's a promise!
+Dialogue: 0,0:14:10.64,0:14:13.42,Main,Toshi,0,0,0,,O-Okay!
+Dialogue: 0,0:14:15.70,0:14:17.77,Main,Momohime,0,0,0,,Hey, wait!
+Dialogue: 0,0:14:18.08,0:14:20.98,Main,Momohime,0,0,0,,Bring back my Shonan dog!
+Dialogue: 0,0:14:20.98,0:14:25.15,Main,Momohime,0,0,0,,Whoa, wait! Come back right now!
+Dialogue: 0,0:14:22.77,0:14:25.43,Main - Top,Sakko,0,0,0,,See? Isn't that just perfect?
+Dialogue: 0,0:14:25.86,0:14:30.76,Main,Toshi,0,0,0,,It's hard to believe that \Nshe lacks an emotion, too.
+Dialogue: 0,0:14:35.62,0:14:41.08,Main,Eri,0,0,0,,And Chako here was so sleepy, \Nwhen she answered she said, "Yes, Mom."
+Dialogue: 0,0:14:41.08,0:14:42.21,Main,Chako,0,0,0,,Hey, cut it out!
+Dialogue: 0,0:14:45.24,0:14:46.71,Main,Eri,0,0,0,,Rimiya-kun?
+Dialogue: 0,0:14:46.71,0:14:51.09,Main,Rimiya,0,0,0,,Uh, it's nothing. \NI'm gonna head back to class.
+Dialogue: 0,0:14:51.47,0:14:52.74,Main,Chako,0,0,0,,Oh, okay.
+Dialogue: 0,0:15:00.89,0:15:02.30,Main,Momohime,0,0,0,,Whoa!
+Dialogue: 0,0:15:00.89,0:15:02.30,Main,Rimiya,0,0,0,,Oh!
+Dialogue: 0,0:15:02.30,0:15:03.68,Main,Momohime,0,0,0,,Rimiya-kun!
+Dialogue: 0,0:15:03.68,0:15:04.93,Main,Rimiya,0,0,0,,Senpai.
+Dialogue: 0,0:15:05.31,0:15:06.92,Main,Momohime,0,0,0,,Let's work hard tomorrow, okay?
+Dialogue: 0,0:15:06.92,0:15:07.82,Main,Momohime,0,0,0,,G'night!
+Dialogue: 0,0:15:07.82,0:15:10.23,Main,Rimiya,0,0,0,,Yeah, good... night.
+Dialogue: 0,0:15:26.62,0:15:31.39,Flashback,Sayo,0,0,0,,Ru and his younger sister Hina were \Nliving on the isle of Tahiti.
+Dialogue: 0,0:15:31.39,0:15:33.88,Flashback,Sayo,0,0,0,,When they ran out of food on the island,
+Dialogue: 0,0:15:34.16,0:15:39.09,Flashback,Sayo,0,0,0,,Ru built a boat, and they took to \Nthe sea in search of a new island.
+Dialogue: 0,0:15:39.75,0:15:44.40,Flashback,Sayo,0,0,0,,One night, Hina looked up at the \Nbeautiful full moon in the sky,
+Dialogue: 0,0:15:44.40,0:15:48.99,Flashback,Sayo,0,0,0,,and then without thinking, \Nhoisted sail and set sail alone.
+Dialogue: 0,0:15:50.03,0:15:55.97,Flashback,Sayo,0,0,0,,The boat rose higher and higher in the \Nsky until it finally reached the moon.
+Dialogue: 0,0:15:56.62,0:16:01.33,Flashback,Sayo,0,0,0,,Ru lamented the loss of his sister, \Nbut Hina never returned.
+Dialogue: 0,0:16:02.19,0:16:06.09,Flashback,Sayo,0,0,0,,Hina became the goddess of the moon \Nand remains there even today,
+Dialogue: 0,0:16:06.09,0:16:10.75,Flashback,Sayo,0,0,0,,where she continues to craft clothes with \Ntapa cloth made from the bark of trees.
+Dialogue: 0,0:16:12.75,0:16:15.97,Flashback,Sayo,0,0,0,,The boat is probably her wings.
+Dialogue: 0,0:16:16.20,0:16:17.36,Flashback,Toshi,0,0,0,,Wings?
+Dialogue: 0,0:16:17.67,0:16:19.84,Flashback,Sayo,0,0,0,,Like the celestial maiden's \Nrobe of feathers,
+Dialogue: 0,0:16:19.84,0:16:25.19,Flashback,Sayo,0,0,0,,there are all sorts of myths around the \NPacific Ocean about people with wings.
+Dialogue: 0,0:16:27.95,0:16:33.15,Flashback,Sayo,0,0,0,,I bet in our previous lives, we all \Nhad wings, too. I'm sure of it.
+Dialogue: 0,0:16:39.65,0:16:42.75,Main,Momohime,0,0,0,,Hey, Sakko. I told you this was dangerous.
+Dialogue: 0,0:16:45.42,0:16:46.89,Main,Momohime,0,0,0,,Is something wrong?
+Dialogue: 0,0:16:47.27,0:16:48.57,Main,Sakko,0,0,0,,It's nothing.
+Dialogue: 0,0:16:48.95,0:16:49.70,Main,Momohime,0,0,0,,Huh?
+Dialogue: 0,0:16:53.29,0:16:57.83,Main,Momohime,0,0,0,,I keep warning you about parkour, but you \Ndon't have any intention of quitting, do you?
+Dialogue: 0,0:16:58.18,0:16:59.93,Main,Momohime,0,0,0,,Is it because you lack fear?
+Dialogue: 0,0:17:00.55,0:17:02.53,Main,Momohime,0,0,0,,Well, you're not gonna change now.
+Dialogue: 0,0:17:02.53,0:17:05.17,Main,Momohime,0,0,0,,You've been like this since primary school.
+Dialogue: 0,0:17:05.17,0:17:09.51,Main,Momohime,0,0,0,,Sayo and I have told you to stop\N so many times, but you never listen.
+Dialogue: 0,0:17:13.57,0:17:18.67,Main,Momohime,0,0,0,,Hey, Sakko. You'd better \Nnot leave me too, okay?
+Dialogue: 0,0:17:20.25,0:17:23.65,Main,Momohime,0,0,0,,Don't go dying on me when \NI'm not paying attention.
+Dialogue: 0,0:17:28.09,0:17:29.34,Main,Momohime,0,0,0,,Anyway, here you go.
+Dialogue: 0,0:17:29.88,0:17:30.63,Main,Sakko,0,0,0,,Huh?
+Dialogue: 0,0:17:31.29,0:17:33.37,Main,Momohime,0,0,0,,It's a good luck charm \Nfrom the Enoshima Shrine.
+Dialogue: 0,0:17:33.37,0:17:34.54,Main,Momohime,0,0,0,,I got it for you.
+Dialogue: 0,0:17:35.78,0:17:39.71,Main,Momohime,0,0,0,,That other day, you just rushed \Nin head first without thinking
+Dialogue: 0,0:17:39.71,0:17:41.66,Main,Momohime,0,0,0,,and then Toshi-kun got injured, right?
+Dialogue: 0,0:17:42.23,0:17:44.81,Main,Sakko,0,0,0,,I can't help it. I'm just not afraid.
+Dialogue: 0,0:17:45.57,0:17:48.39,Main,Momohime,0,0,0,,Nobody is saying that's your fault.
+Dialogue: 0,0:17:48.39,0:17:51.68,Main,Momohime,0,0,0,,But it's dangerous if you keep this up. \NI just want you to be careful.
+Dialogue: 0,0:17:51.68,0:17:52.72,Main,Sakko,0,0,0,,Ugh.
+Dialogue: 0,0:17:53.49,0:17:56.54,Main,Sakko,0,0,0,,Which one of us hasn't changed \Nat all since primary, again?
+Dialogue: 0,0:17:56.54,0:17:57.07,Main,Momohime,0,0,0,,Huh?
+Dialogue: 0,0:17:57.61,0:18:02.52,Main,Sakko,0,0,0,,Whenever I saw you, you would say, \N"it's dangerous," "cut it out," or, "take it easy."
+Dialogue: 0,0:18:02.52,0:18:04.43,Main,Sakko,0,0,0,,You were always such a downer.
+Dialogue: 0,0:18:05.55,0:18:09.82,Main,Sakko,0,0,0,,And you're still acting like you think \Nyou're my big sister, Momo-nee.
+Dialogue: 0,0:18:09.82,0:18:12.83,Main,Momohime,0,0,0,,Huh? You're sure one to talk.
+Dialogue: 0,0:18:12.83,0:18:14.35,Main,Sakko,0,0,0,,Right back at you.
+Dialogue: 0,0:18:22.52,0:18:25.97,Main,Munakata,0,0,0,,It would be best for Hatano-kun to go, \Nsince he has live combat experience.
+Dialogue: 0,0:18:26.22,0:18:29.35,Main,Takechi,0,0,0,,But his arm is still injured.
+Dialogue: 0,0:18:31.13,0:18:32.56,Main,Momohime,0,0,0,,Then I'll go!
+Dialogue: 0,0:18:32.56,0:18:33.53,Main,All,0,0,0,,Huh?
+Dialogue: 0,0:18:35.25,0:18:39.30,Italics,AI Operator,0,0,0,,Iwaya cave, launch sequence \Ninitiated. Bay doors opened.
+Dialogue: 0,0:18:39.30,0:18:41.60,Italics,AI Operator,0,0,0,,Vector magnetically coupled with shuttle.
+Dialogue: 0,0:18:41.60,0:18:43.82,Main,Rimiya,0,0,0,,Vector Tir, launching!
+Dialogue: 0,0:18:48.42,0:18:51.34,Italics,AI Operator,0,0,0,,Bridge catapult, activate launch sequence.
+Dialogue: 0,0:18:51.64,0:18:53.84,Italics,AI Operator,0,0,0,,Release bridge and raise lifts.
+Dialogue: 0,0:18:54.23,0:18:56.53,Italics,AI Operator,0,0,0,,Vector magnetically coupled with shuttle.
+Dialogue: 0,0:18:57.06,0:18:59.27,Main,Sakko,0,0,0,,Vector Siegel, launching!
+Dialogue: 0,0:19:03.85,0:19:06.52,Italics,AI Operator,0,0,0,,Yacht harbor, launch sequence initiated.
+Dialogue: 0,0:19:06.86,0:19:08.35,Italics,AI Operator,0,0,0,,Prepare for launch.
+Dialogue: 0,0:19:08.35,0:19:10.93,Italics,AI Operator,0,0,0,,Electromagnetic catapult cover opened.
+Dialogue: 0,0:19:11.38,0:19:12.76,Italics,AI Operator,0,0,0,,Rails extended.
+Dialogue: 0,0:19:13.36,0:19:15.51,Main,Momohime,0,0,0,,Vector Feoh, launching!
+Dialogue: 0,0:19:22.94,0:19:25.95,Italics,Momohime,0,0,0,,So that's a real Mythic Beast.
+Dialogue: 0,0:19:26.67,0:19:28.20,Italics,Sakko,0,0,0,,I'll distract it again.
+Dialogue: 0,0:19:28.20,0:19:30.52,Main,Momohime,0,0,0,,Hold on, Sakko! Wait up!
+Dialogue: 0,0:19:30.52,0:19:33.33,Main,Momohime,0,0,0,,I can be the decoy. You should pull back!
+Dialogue: 0,0:19:33.33,0:19:34.88,Main,Sakko,0,0,0,,But I'm already too far in!
+Dialogue: 0,0:19:34.88,0:19:37.90,Italics,Rimiya,0,0,0,,Momohime-senpai, Sakko is correct.
+Dialogue: 0,0:19:37.90,0:19:40.30,Main,Momohime,0,0,0,,All right, then. Thanks, Rimiya-kun.
+Dialogue: 0,0:19:40.99,0:19:42.10,Main,Rimiya,0,0,0,,Uh, sure!
+Dialogue: 0,0:19:43.24,0:19:48.22,Main,Munakata,0,0,0,,Due to his lack of empathy, Tsukishiro-kun \Nis able to make decisions unemotionally.
+Dialogue: 0,0:19:49.10,0:19:52.93,Main,Munakata,0,0,0,,And Amaha-san was able to regain \Nher cool after taking his advice.
+Dialogue: 0,0:19:53.34,0:19:56.01,Italics,Operator AI B,0,0,0,,Target's high-dimensional quantum \Nresponse is increasing.
+Dialogue: 0,0:19:56.21,0:19:59.03,Italics,Operator AI B,0,0,0,,Target's high-dimensional quantum \Nresponse is increasing.
+Dialogue: 0,0:20:04.12,0:20:05.23,Main,Momohime,0,0,0,,Sakko!
+Dialogue: 0,0:20:08.32,0:20:09.51,Italics,Sakko,0,0,0,,Damn it!
+Dialogue: 0,0:20:13.03,0:20:15.70,Main,Momohime,0,0,0,,Let's unite! Sakko, Rimiya-kun!
+Dialogue: 0,0:20:15.70,0:20:16.69,Main,Rimiya,0,0,0,,Yes!
+Dialogue: 0,0:20:15.70,0:20:16.69,Main,Sakko,0,0,0,,Yeah!
+Dialogue: 0,0:20:19.30,0:20:20.91,Main,Momohime,0,0,0,,Let's do it, guys!
+Dialogue: 0,0:20:21.40,0:20:24.72,Main,All,0,0,0,,Mythic Star Union! Go, Aquarion!
+Dialogue: 0,0:20:37.10,0:20:41.70,Main,Momohime,0,0,0,,This must be their... \NI've never felt anything like this!
+Dialogue: 0,0:20:49.42,0:20:50.74,Main,Sakko,0,0,0,,Oh!
+Dialogue: 0,0:20:51.45,0:20:53.65,Main,Rimiya,0,0,0,,Momohime-senpai!
+Dialogue: 0,0:20:57.59,0:20:59.44,Italics,Momohime,0,0,0,,Aquarion Feoh!
+Dialogue: 0,0:21:02.41,0:21:03.74,Italics,Sakko,0,0,0,,It's coming, Momo-nee!
+Dialogue: 0,0:21:03.74,0:21:04.44,Italics,Momohime,0,0,0,,Yeah!
+Dialogue: 0,0:21:05.27,0:21:06.13,Italics,Rimiya,0,0,0,,You got it!
+Dialogue: 0,0:21:07.87,0:21:09.39,Main,Rimiya,0,0,0,,Senpai, be careful!
+Dialogue: 0,0:21:11.75,0:21:13.15,Italics,Momohime,0,0,0,,Thanks, Rimiya-kun!
+Dialogue: 0,0:21:23.63,0:21:25.32,Main,Vice Principal,0,0,0,,Good! They've got it now!
+Dialogue: 0,0:21:26.76,0:21:30.20,Italics,Momohime,0,0,0,,I can feel their thoughts inside me.
+Dialogue: 0,0:21:30.20,0:21:32.33,Italics,Momohime,0,0,0,,But what are these...
+Dialogue: 0,0:21:32.93,0:21:35.22,Italics,Momohime,0,0,0,,feelings I don't understand?
+Dialogue: 0,0:21:35.86,0:21:40.97,Italics,Momohime,0,0,0,,They feel kind of... gross!
+Dialogue: 0,0:21:39.33,0:21:40.45,Italics,Rimiya,0,0,0,,Huh?
+Dialogue: 0,0:21:42.60,0:21:44.81,Main,Munakata,0,0,0,,What's happening to them?
+Dialogue: 0,0:21:49.63,0:21:50.35,Main,Vice Principal,0,0,0,,What?
+Dialogue: 0,0:21:50.89,0:21:53.31,Italics,Operator AI B,0,0,0,,Target's high-dimensional quantum \Nresponse is increasing.
+Dialogue: 0,0:21:54.29,0:21:56.81,Main,Momohime,0,0,0,,Listen, Sakko! Wait for an opening!
+Dialogue: 0,0:21:56.81,0:21:57.23,Main,Sakko,0,0,0,,Yeah.
+Dialogue: 0,0:21:57.23,0:21:57.65,Main,Rimiya,0,0,0,,Uh...
+Dialogue: 0,0:21:57.65,0:21:59.60,Main,Momohime,0,0,0,,Huh? Are you okay, Rimiya-kun?
+Dialogue: 0,0:22:03.27,0:22:04.24,Main,Munakata,0,0,0,,Watch out!
+
