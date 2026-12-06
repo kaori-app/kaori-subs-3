@@ -1,0 +1,499 @@
+[Script Info]
+Title: English (US)
+ScaledBorderAndShadow: yes
+Original Script: tobooks  [http://www.crunchyroll.com/user/tobooks]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Default-Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: DefaultLow,Trebuchet MS,24,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,2,0020,0020,0010,0
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics-Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0031,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback-Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback_Italics-Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Show Title,Georgia,30,&H008B00B0,&H008B3081,&H88FFFFFF,&H57FFFFFF,-1,0,0,0,100,100,0,0,1,2,3,8,0010,0010,0030,0
+Style: Ep Title,Verdana,28,&H00FFFFFF,&H008B3081,&H00AF1D30,&H20000000,-1,0,0,0,100,100,0,0,1,3,0,8,0020,0020,0120,0
+Style: Eyecatch,Arial,17,&H00321A3A,&H008B3081,&H88000000,&HA8000000,-1,0,0,0,100,100,0,0,1,0,0,8,0010,0010,0020,0
+Style: Next Ep Title,Verdana,30,&H00FFFFFF,&H008B3081,&H0039A92F,&HA8000000,-1,0,0,0,100,100,0,0,1,3,0,8,0030,0030,0040,0
+Style: Black-Standard,Arial,17,&H00000000,&H0000FFFF,&H1FFFFFFF,&H9A000000,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,0
+Style: White Standard,Arial,18,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,8,0015,0015,0015,0
+Style: Black-TNR-tight,Times New Roman,20,&H08000000,&H0000FFFF,&H30FFFFFF,&H79000000,0,0,0,0,100,100,0,0,1,1,1,8,0020,0020,0100,0
+Style: White-TNR,Times New Roman,25,&H08FFFFFF,&H0000FFFF,&H30000000,&H79000000,0,0,0,0,100,100,1,0,1,1,1,8,0020,0020,0100,0
+Style: White-TNR-block,Arial,35,&HFF50E6F9,&H0000FFFF,&H0950E6F9,&H79000000,-1,0,0,0,100,100,0,0,3,4,0,8,0020,0020,0095,0
+Style: Black-TNR,Times New Roman,25,&H08000000,&H0000FFFF,&H30FFFFFF,&H79000000,0,0,0,0,100,100,1,0,1,1,1,8,0020,0020,0100,0
+Style: Black-TNR-block,Arial,35,&HFFFFFFFF,&H0000FFFF,&H09FFFFFF,&H79000000,-1,0,0,0,100,100,0,0,3,4,3,8,0020,0020,0095,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:01.77,0:00:03.75,Default,MYSTERIOUS GIRL,0000,0000,0000,,You truly are interesting.
+Dialogue: 0,0:00:03.75,0:00:05.50,Default,MYSTERIOUS GIRL,0000,0000,0000,,You're just the right amount of crazy.
+Dialogue: 0,0:00:05.97,0:00:08.53,Default,MYSTERIOUS GIRL,0000,0000,0000,,Not only that, but your \Ninsanity isn't aimless.
+Dialogue: 0,0:00:08.53,0:00:11.38,Default,MYSTERIOUS GIRL,0000,0000,0000,,It's relentlessly focused.
+Dialogue: 0,0:00:11.85,0:00:14.32,Default,LIAM,0000,0000,0000,,I feel like you're insulting me.
+Dialogue: 0,0:00:14.32,0:00:16.64,Default,MYSTERIOUS GIRL,0000,0000,0000,,What are you talking about? \NThat's a compliment.
+Dialogue: 0,0:00:17.26,0:00:18.41,Default,MYSTERIOUS GIRL,0000,0000,0000,,Let me ask you this.
+Dialogue: 0,0:00:18.41,0:00:20.51,Default,MYSTERIOUS GIRL,0000,0000,0000,,Do you desire power?
+Dialogue: 0,0:00:21.81,0:00:23.68,Default,LIAM,0000,0000,0000,,I wouldn't say "no" to that.
+Dialogue: 0,0:00:24.44,0:00:26.02,Default,MYSTERIOUS GIRL,0000,0000,0000,,Let me rephrase.
+Dialogue: 0,0:00:26.02,0:00:28.27,Default,MYSTERIOUS GIRL,0000,0000,0000,,Do you want more magic?
+Dialogue: 0,0:00:29.10,0:00:30.25,Default,LIAM,0000,0000,0000,,Yes!
+Dialogue: 0,0:00:43.63,0:00:48.51,Show Title,SIGN,0000,0000,0000,,{\fad(500,750)}I'm {\c&H761D9B&}a {\c&H620086&}No{\c&H4E1564&}b{\c&H3E0E51&}l{\c&H321A46&}e {\fs22\c&H054768&}on the {\c&H1600B8&\fs30}Brink of Ruin{\c&H14456A&},\N{\fs22}So I Might as Well Try Mastering {\fs32\c&HD3A426&}M{\c&HB68111&}a{\c&H8A581C&}g{\c&H6B4113&}i{\c&H472E1B&}c
+Dialogue: 0,0:02:01.55,0:02:04.49,Default,MAID A,0000,0000,0000,,Sir, is something the matter?
+Dialogue: 0,0:02:07.29,0:02:08.00,Default,LIAM,0000,0000,0000,,Huh?
+Dialogue: 0,0:02:19.96,0:02:22.14,Italics,LIAM/ID,0000,0000,0000,,Where am I?
+Dialogue: 0,0:02:22.87,0:02:26.19,Italics,LIAM/ID,0000,0000,0000,,Wasn't I just having an \Nevening drink after work?
+Dialogue: 0,0:02:29.92,0:02:31.02,Default,MAID A,0000,0000,0000,,Sir?
+Dialogue: 0,0:02:32.33,0:02:33.02,Default,LIAM,0000,0000,0000,,Huh?
+Dialogue: 0,0:02:33.02,0:02:35.02,Default,LIAM,0000,0000,0000,,What?!
+Dialogue: 0,0:02:35.36,0:02:39.03,Italics,LIAM/ID,0000,0000,0000,,Is this my face? I'm a child?
+Dialogue: 0,0:02:39.34,0:02:40.65,Default,CHARLES,0000,0000,0000,,What are you doing?
+Dialogue: 0,0:02:42.75,0:02:47.38,Default,CHARLES,0000,0000,0000,,Liam, you may be the fifth son, but you're \Nstill a member of the Hamilton family.
+Dialogue: 0,0:02:47.38,0:02:50.16,Default,CHARLES,0000,0000,0000,,Instead of looking about, conduct \Nyourself with some composure.
+Dialogue: 0,0:02:50.85,0:02:53.36,Italics,LIAM/ID,0000,0000,0000,,Liam? Is that my name?
+Dialogue: 0,0:02:53.36,0:02:56.17,Default,MAID A,0000,0000,0000,,The master is in a good mood today.
+Dialogue: 0,0:02:56.17,0:02:58.05,Italics,LIAM/ID,0000,0000,0000,,You call that a good mood?
+Dialogue: 0,0:02:58.05,0:03:03.80,Default,MAID A,0000,0000,0000,,After all, the Count of Hamilton has \Nfinally had a daughter after only sons.
+Dialogue: 0,0:03:03.80,0:03:05.38,Italics,LIAM/ID,0000,0000,0000,,The count?
+Dialogue: 0,0:03:05.38,0:03:10.81,Default,MAID A,0000,0000,0000,,I hope you enjoy your sister's \Nbirthday party, Mr. Liam.
+Dialogue: 0,0:03:13.50,0:03:16.07,Italics,LIAM/ID,0000,0000,0000,,This is a dream, right?
+Dialogue: 0,0:03:16.07,0:03:18.07,Ep Title,EPTITLE,0000,0000,0000,,Liam Tries Using Magic For the First Time
+Dialogue: 0,0:03:23.37,0:03:26.41,Default,LIAM,0000,0000,0000,,It's not a dream.
+Dialogue: 0,0:03:28.62,0:03:30.58,Default,MAID A,0000,0000,0000,,I've brought your clothes.
+Dialogue: 0,0:03:32.19,0:03:36.95,Italics,LIAM/ID,0000,0000,0000,,It seems the owner of this \Nbody is named Liam Hamilton.
+Dialogue: 0,0:03:36.95,0:03:38.84,Italics,LIAM/ID,0000,0000,0000,,He's the count's fifth son.
+Dialogue: 0,0:03:39.37,0:03:43.72,Italics,LIAM/ID,0000,0000,0000,,Last night, a party was held to \Ncelebrate his younger sister's birth.
+Dialogue: 0,0:03:44.00,0:03:48.19,Italics,LIAM/ID,0000,0000,0000,,But I have no idea why this is happening.
+Dialogue: 0,0:03:48.19,0:03:49.72,Default,MAID A,0000,0000,0000,,It looks wonderful on you.
+Dialogue: 0,0:03:52.41,0:03:54.44,Default,LIAM,0000,0000,0000,,What a huge yard.
+Dialogue: 0,0:03:54.44,0:03:57.74,Default,MAID A,0000,0000,0000,,All the land you can see belongs \Nto the Hamilton family.
+Dialogue: 0,0:03:57.74,0:03:58.23,Default,LIAM,0000,0000,0000,,What?
+Dialogue: 0,0:03:58.58,0:04:00.32,Default,LIAM,0000,0000,0000,,What?!
+Dialogue: 0,0:04:01.40,0:04:05.49,Default,BRUNO,0000,0000,0000,,If our sister grows up to be beautiful \Nand marries into the royal family,
+Dialogue: 0,0:04:05.49,0:04:07.74,Default,BRUNO,0000,0000,0000,,the Hamilton family will be secure.
+Dialogue: 0,0:04:08.16,0:04:09.55,Italics,LIAM/ID,0000,0000,0000,,That's Bruno.
+Dialogue: 0,0:04:09.55,0:04:13.12,Italics,LIAM/ID,0000,0000,0000,,He's the fourth son of the Hamilton family,\N which makes him my older brother.
+Dialogue: 0,0:04:13.12,0:04:16.38,Default,BRUNO,0000,0000,0000,,But we're still on the brink of being ousted.
+Dialogue: 0,0:04:16.38,0:04:21.76,Default,BRUNO,0000,0000,0000,,Father and our eldest brother, \NAlbrevit, are anxious to succeed.
+Dialogue: 0,0:04:21.76,0:04:23.63,Default,LIAM,0000,0000,0000,,The brink of being ousted?
+Dialogue: 0,0:04:23.63,0:04:26.75,Default,BRUNO,0000,0000,0000,,What? It's what the nation decided.
+Dialogue: 2,0:04:26.75,0:04:32.89,Default,BRUNO,0000,0000,0000,,All noble families must accomplish something \Nevery three generations or lose their status.
+Dialogue: 1,0:04:27.64,0:04:28.02,Black-Standard,SIGN,0000,0000,0000,,{\fs15\c&H000000&\1a&H96&\move(320,32,320,17,22,356)}First Generation
+Dialogue: 1,0:04:27.64,0:04:30.27,Black-Standard,SIGN,0000,0000,0000,,{\fs14\bord0\move(402,110,402,-10,22,2608)}Succession
+Dialogue: 1,0:04:27.64,0:04:31.19,Black-Standard,SIGN,0000,0000,0000,,{\fs15\move(320,146,320,-14,22,3525)}Second Generation
+Dialogue: 1,0:04:27.64,0:04:32.77,Black-Standard,SIGN,0000,0000,0000,,{\fs14\bord0\move(402,222,402,-10,22,5110)}Succession
+Dialogue: 1,0:04:27.64,0:04:32.90,Black-Standard,SIGN,0000,0000,0000,,{\fs15\move(320,255,320,19,22,5235)}Third Generation
+Dialogue: 1,0:04:28.02,0:04:28.60,Black-Standard,SIGN,0000,0000,0000,,{\fs15\1a&H96&\t(\1a&H00&)\c&H000000&\move(320,15,320,-10,22,559)}First Generation
+Dialogue: 1,0:04:29.39,0:04:32.89,Black-Standard,SIGN,0000,0000,0000,,{\fs14\fad(300,1)\move(320,279,320,121,24,3485)}Did You Serve the Nation?
+Dialogue: 1,0:04:31.10,0:04:32.89,Black-Standard,SIGN GRAY,0000,0000,0000,,{\fs14\fad(300,1)\move(112,328,112,249,24,1775)}Demoted to Commoner
+Dialogue: 1,0:04:31.77,0:04:32.89,Black-Standard,SIGN RED,0000,0000,0000,,{\fs14\fad(300,1)\move(320,281,318,232,21,1105)}Fourth Generation Nobility
+Dialogue: 0,0:04:33.30,0:04:36.94,Default,BRUNO,0000,0000,0000,,The moment our father, the third head of the \Nhouse, allows our brother to succeed him,
+Dialogue: 0,0:04:36.94,0:04:40.02,Default,BRUNO,0000,0000,0000,,the Hamiltons will become commoners.
+Dialogue: 0,0:04:40.02,0:04:42.15,Default,BRUNO,0000,0000,0000,,Did you not understand that?
+Dialogue: 0,0:04:42.35,0:04:44.95,Default,LIAM,0000,0000,0000,,O-Of course I do.
+Dialogue: 0,0:04:45.84,0:04:49.28,Default,BRUNO,0000,0000,0000,,Our father and brother are desperate \Nto hold onto our noble status,
+Dialogue: 0,0:04:49.28,0:04:52.06,Default,BRUNO,0000,0000,0000,,but I'm content to let the \Nchips fall where they may.
+Dialogue: 0,0:04:52.06,0:04:54.69,Default,BRUNO,0000,0000,0000,,I'll do as I please.
+Dialogue: 0,0:04:54.69,0:04:56.17,Italics,LIAM/ID,0000,0000,0000,,What a philosopher.
+Dialogue: 0,0:04:56.17,0:04:59.41,Default,LIAM,0000,0000,0000,,Bruno, you're 13 years old, aren't you?
+Dialogue: 0,0:04:59.41,0:05:01.19,Default,BRUNO,0000,0000,0000,,You're already 12.
+Dialogue: 0,0:05:01.19,0:05:04.29,Default,BRUNO,0000,0000,0000,,You should start thinking about the future.
+Dialogue: 0,0:05:08.07,0:05:11.31,Default,OLD LECTURER,0000,0000,0000,,Let us begin today's lesson.
+Dialogue: 0,0:05:11.72,0:05:14.58,Default,OLD LECTURER,0000,0000,0000,,Today, we shall study magic.
+Dialogue: 0,0:05:14.58,0:05:15.56,Default,LIAM,0000,0000,0000,,Magic!
+Dialogue: 0,0:05:15.56,0:05:17.06,Default,BRUNO,0000,0000,0000,,Wh-What is it?
+Dialogue: 0,0:05:17.06,0:05:18.69,Default,LIAM,0000,0000,0000,,We get to study magic?
+Dialogue: 0,0:05:19.02,0:05:22.60,Default,BRUNO,0000,0000,0000,,Yeah. There are grimoires \Nin our family's storehouse.
+Dialogue: 0,0:05:22.60,0:05:24.71,Default,LIAM,0000,0000,0000,,Oh, right. Because we're nobles.
+Dialogue: 0,0:05:26.72,0:05:28.48,Default,BRUNO,0000,0000,0000,,Don't get your hopes up, though.
+Dialogue: 0,0:05:28.48,0:05:31.95,Default,BRUNO,0000,0000,0000,,Only one in a hundred people \Nhave a propensity for magic.
+Dialogue: 0,0:05:31.95,0:05:36.46,Default,OLD LECTURER,0000,0000,0000,,Regardless, it is necessary \Nto study what magic is.
+Dialogue: 0,0:05:42.27,0:05:44.37,Default,MAID A,0000,0000,0000,,Oh, Mr. Liam.
+Dialogue: 0,0:05:44.93,0:05:45.92,Default,LIAM,0000,0000,0000,,The stacks...
+Dialogue: 0,0:05:45.92,0:05:46.80,Default,MAID A,0000,0000,0000,,What?
+Dialogue: 0,0:05:47.64,0:05:49.59,Default,LIAM,0000,0000,0000,,Show me to the stacks.
+Dialogue: 0,0:05:54.28,0:05:55.88,Default,MAID A,0000,0000,0000,,This is it.
+Dialogue: 0,0:05:57.78,0:05:59.35,Default,LIAM,0000,0000,0000,,It smells like books.
+Dialogue: 0,0:06:06.82,0:06:08.88,Default,LIAM,0000,0000,0000,,Novice fire magic.
+Dialogue: 0,0:06:18.27,0:06:22.43,Default,LIAM,0000,0000,0000,,Focus. Breathe. Visualize.
+Dialogue: 0,0:06:23.26,0:06:23.88,Italics,LIAM/ID,0000,0000,0000,,Fire!
+Dialogue: 0,0:06:25.09,0:06:25.86,Default,LIAM,0000,0000,0000,,I did it!
+Dialogue: 0,0:06:25.86,0:06:29.38,Default,MAID A,0000,0000,0000,,Incredible! You can cast magic, Mr. Liam.
+Dialogue: 0,0:06:29.83,0:06:31.76,Default,MAID A,0000,0000,0000,,Congratulations!
+Dialogue: 0,0:06:33.71,0:06:35.70,Default,CHARLES,0000,0000,0000,,You want to take grimoires \Nout of the stack room?
+Dialogue: 0,0:06:35.70,0:06:36.51,Default,LIAM,0000,0000,0000,,Yes.
+Dialogue: 0,0:06:36.51,0:06:39.27,Default,CHARLES,0000,0000,0000,,Do what you want. Anything else?
+Dialogue: 0,0:06:39.72,0:06:40.64,Default,LIAM,0000,0000,0000,,No.
+Dialogue: 0,0:06:41.13,0:06:43.90,Default,CHARLES,0000,0000,0000,,Then leave. I'm busy.
+Dialogue: 0,0:06:48.64,0:06:51.74,Italics,LIAM/ID,0000,0000,0000,,He didn't seem interested in me.
+Dialogue: 0,0:06:51.74,0:06:53.66,Italics,LIAM/ID,0000,0000,0000,,But I got his permission.
+Dialogue: 0,0:06:56.01,0:06:58.04,Italics,LIAM/ID,0000,0000,0000,,Magic is the aggregation of knowledge.
+Dialogue: 0,0:06:58.45,0:07:03.03,Italics,LIAM/ID,0000,0000,0000,,Knowledge is a weapon monopolized \Nby royals and nobles,
+Dialogue: 0,0:07:03.03,0:07:07.17,Italics,LIAM/ID,0000,0000,0000,,but I'm currently in a position \Nto study that freely.
+Dialogue: 0,0:07:13.46,0:07:14.68,Default,LIAM,0000,0000,0000,,Flame Cutter!
+Dialogue: 0,0:07:16.01,0:07:17.81,Default,LIAM,0000,0000,0000,,All right! It's just the book said.
+Dialogue: 0,0:07:18.18,0:07:21.03,Default,LIAM,0000,0000,0000,,I'm getting quicker.
+Dialogue: 0,0:07:21.03,0:07:24.31,Default,LIAM,0000,0000,0000,,Once you get used to it, you can \Napparently do it without a book.
+Dialogue: 1,0:07:24.31,0:07:26.32,White-TNR,SIGN,0000,0000,0000,,{\fad(500,1)}One Month Later
+Dialogue: 0,0:07:24.31,0:07:26.32,White-Standard-block,SIGN,0000,0000,0000,,{\fad(500,1)}One Month Later
+Dialogue: 0,0:07:26.32,0:07:27.69,Default,BRUNO,0000,0000,0000,,Try it.
+Dialogue: 0,0:07:28.73,0:07:30.46,Default,LIAM,0000,0000,0000,,Flame Cutter!
+Dialogue: 0,0:07:30.46,0:07:32.26,Default,BRUNO,0000,0000,0000,,W-Without a grimoire?
+Dialogue: 0,0:07:32.26,0:07:33.14,Default,LIAM,0000,0000,0000,,Whew.
+Dialogue: 0,0:07:33.14,0:07:36.09,Default,BRUNO,0000,0000,0000,,Did you study this on your own?
+Dialogue: 0,0:07:36.09,0:07:37.70,Default,BRUNO,0000,0000,0000,,In just one month, no less?
+Dialogue: 0,0:07:37.70,0:07:38.17,Default,LIAM,0000,0000,0000,,Yeah.
+Dialogue: 0,0:07:38.17,0:07:40.70,Default,BRUNO,0000,0000,0000,,Let me see that.
+Dialogue: 0,0:07:41.51,0:07:43.52,Italics,BRUNO/ID,0000,0000,0000,,Is there a secret hidden in this book?
+Dialogue: 0,0:07:43.52,0:07:46.21,Italics,BRUNO/ID,0000,0000,0000,,No, it looks like an ordinary grimoire.
+Dialogue: 0,0:07:53.88,0:07:55.47,Default,BRUNO,0000,0000,0000,,You're amazing.
+Dialogue: 0,0:07:55.86,0:08:00.97,Default,BRUNO,0000,0000,0000,,I've heard even those who can cast \Nmagic take a year to learn how.
+Dialogue: 0,0:08:01.28,0:08:06.23,Italics,LIAM/ID,0000,0000,0000,,Which means this body... Liam always \Nhad a propensity for magic.
+Dialogue: 0,0:08:06.59,0:08:11.46,Default,BRUNO,0000,0000,0000,,If you can use magic, you'll be able \Nto achieve some status in the kingdom.
+Dialogue: 0,0:08:11.46,0:08:13.24,Default,BRUNO,0000,0000,0000,,You could advance in the world.
+Dialogue: 0,0:08:13.24,0:08:14.74,Default,LIAM,0000,0000,0000,,Really?
+Dialogue: 0,0:08:14.74,0:08:19.62,Default,BRUNO,0000,0000,0000,,Are you studying this hard so you \Ncan become the head of the family?
+Dialogue: 0,0:08:19.62,0:08:21.53,Default,LIAM,0000,0000,0000,,What? You mean, become Father's heir?
+Dialogue: 0,0:08:21.53,0:08:23.50,Default,LIAM,0000,0000,0000,,Not at all.
+Dialogue: 0,0:08:23.78,0:08:28.00,Default,BRUNO,0000,0000,0000,,Just don't become a target for Albrevit.
+Dialogue: 0,0:08:28.00,0:08:29.50,Black-TNR-block,SIGN RIGHT,0000,0000,0000,,{\pos(427,305)\bord1\3c&HE8E9E4&\c&HE8E9E4&}NoviceIceMa
+Dialogue: 0,0:08:28.00,0:08:29.50,Black-TNR-block,SIGN LEFT,0000,0000,0000,,{\pos(64,9)\bord1\3c&HE8E9E4&\c&HE8E9E4&}iimoire
+Dialogue: 1,0:08:28.00,0:08:29.50,Black-TNR,SIGN RIGHT,0000,0000,0000,,{\pos(427,309)\bord0}Novice Ice Magic
+Dialogue: 1,0:08:28.00,0:08:29.50,Black-TNR,SIGN LEFT,0000,0000,0000,,{\pos(64,12)\bord0}Grimoire
+Dialogue: 0,0:08:31.28,0:08:34.26,Default,LIAM,0000,0000,0000,,I've learned all the novice fire spells.
+Dialogue: 0,0:08:34.26,0:08:35.88,Default,LIAM,0000,0000,0000,,Next is ice magic.
+Dialogue: 0,0:08:36.33,0:08:38.06,Default,LIAM,0000,0000,0000,,This is so fun!
+Dialogue: 0,0:08:38.06,0:08:39.01,Default,CHARLES,0000,0000,0000,,Liam.
+Dialogue: 0,0:08:43.92,0:08:45.72,Default,CHARLES,0000,0000,0000,,I heard you can use magic.
+Dialogue: 0,0:08:45.72,0:08:47.01,Default,LIAM,0000,0000,0000,,Yes.
+Dialogue: 0,0:08:47.01,0:08:48.02,Default,CHARLES,0000,0000,0000,,Show me.
+Dialogue: 0,0:08:53.05,0:08:55.53,Default,CHARLES,0000,0000,0000,,I see. Is that all, though?
+Dialogue: 0,0:08:55.84,0:08:58.41,Default,LIAM,0000,0000,0000,,I'm just starting to learn ice magic.
+Dialogue: 0,0:08:58.75,0:09:00.57,Default,LIAM,0000,0000,0000,,I'm pretty good at fire magic.
+Dialogue: 0,0:09:00.57,0:09:02.76,Default,CHARLES,0000,0000,0000,,What? Without a grimoire?
+Dialogue: 0,0:09:02.76,0:09:06.04,Default,LIAM,0000,0000,0000,,I've mastered all novice fire spells.
+Dialogue: 0,0:09:06.64,0:09:08.67,Default,CHARLES,0000,0000,0000,,In just one month?
+Dialogue: 0,0:09:11.02,0:09:13.05,Default,CHARLES,0000,0000,0000,,The heavens have blessed us!
+Dialogue: 0,0:09:13.05,0:09:15.02,Default,BUTLER A,0000,0000,0000,,Congratulations.
+Dialogue: 0,0:09:15.02,0:09:18.30,Default,CHARLES,0000,0000,0000,,Liam, don't hesitate to tell me if \Nthere are any grimoires you want.
+Dialogue: 0,0:09:18.72,0:09:20.63,Default,LIAM,0000,0000,0000,,Really?
+Dialogue: 0,0:09:20.63,0:09:24.20,Italics,LIAM/ID,0000,0000,0000,,I've never seen him so happy before.
+Dialogue: 0,0:09:25.02,0:09:25.84,Default,CHARLES,0000,0000,0000,,Enter.
+Dialogue: 0,0:09:28.65,0:09:29.85,Default,BUTLER B,0000,0000,0000,,He's here.
+Dialogue: 0,0:09:29.85,0:09:31.82,Default,CHARLES,0000,0000,0000,,What? On my lands?
+Dialogue: 0,0:09:31.82,0:09:33.76,Default,CHARLES,0000,0000,0000,,Gather the soldiers immediately.
+Dialogue: 0,0:09:38.70,0:09:40.82,Default,LIAM,0000,0000,0000,,I wonder what happened.
+Dialogue: 0,0:09:40.82,0:09:45.31,Default,LIAM,0000,0000,0000,,Well, apparently he'll get whatever \Ngrimoires I want, so I'll keep this up.
+Dialogue: 0,0:09:46.64,0:09:47.63,Default,LIAM,0000,0000,0000,,Who are you?
+Dialogue: 0,0:09:47.63,0:09:49.94,Default,RAYMOND,0000,0000,0000,,Are you one of Hamilton's sons?
+Dialogue: 0,0:09:50.73,0:09:53.46,Default,LIAM,0000,0000,0000,,Yes. My name is Liam Hamilton.
+Dialogue: 0,0:09:53.46,0:09:55.63,Default,RAYMOND,0000,0000,0000,,Well, I screwed up.
+Dialogue: 0,0:09:55.63,0:09:57.45,Default,RAYMOND,0000,0000,0000,,But I suppose this is my fate.
+Dialogue: 0,0:09:57.45,0:09:58.97,Default,RAYMOND,0000,0000,0000,,Do as you please.
+Dialogue: 0,0:09:59.25,0:10:01.75,Default,LIAM,0000,0000,0000,,Uh, do what exactly?
+Dialogue: 0,0:10:01.75,0:10:04.42,Default,RAYMOND,0000,0000,0000,,Didn't you come here to capture me?
+Dialogue: 0,0:10:04.42,0:10:05.45,Default,LIAM,0000,0000,0000,,Why would I do that?
+Dialogue: 0,0:10:07.80,0:10:10.45,Default,RAYMOND,0000,0000,0000,,Perhaps I'm too on edge.
+Dialogue: 0,0:10:10.45,0:10:12.82,Default,RAYMOND,0000,0000,0000,,You're right. You're just a child.
+Dialogue: 0,0:10:13.85,0:10:15.50,Default,RAYMOND,0000,0000,0000,,Are you studying magic?
+Dialogue: 0,0:10:15.50,0:10:17.36,Default,LIAM,0000,0000,0000,,Huh? Yeah.
+Dialogue: 0,0:10:17.91,0:10:19.80,Default,RAYMOND,0000,0000,0000,,Novice magic, huh?
+Dialogue: 0,0:10:19.80,0:10:22.86,Default,RAYMOND,0000,0000,0000,,The best way to learn is through \Nsteady and repeated practice.
+Dialogue: 0,0:10:22.86,0:10:26.07,Default,LIAM,0000,0000,0000,,I know. That's why I was \Ngoing to practice now.
+Dialogue: 0,0:10:26.07,0:10:27.89,Default,RAYMOND,0000,0000,0000,,I see. Good luck.
+Dialogue: 0,0:10:31.83,0:10:34.88,Default,RAYMOND,0000,0000,0000,,Do you want to know a better, \Nmore efficient way?
+Dialogue: 0,0:10:35.18,0:10:35.93,Default,LIAM,0000,0000,0000,,What?
+Dialogue: 0,0:10:37.15,0:10:39.07,Default,LIAM,0000,0000,0000,,A more efficient way?
+Dialogue: 0,0:10:39.07,0:10:40.38,Default,RAYMOND,0000,0000,0000,,This.
+Dialogue: 0,0:10:43.62,0:10:44.39,Default,LIAM,0000,0000,0000,,What?!
+Dialogue: 0,0:10:44.39,0:10:46.89,Default,LIAM,0000,0000,0000,,Five different magics at once?
+Dialogue: 0,0:10:46.89,0:10:51.40,Default,RAYMOND,0000,0000,0000,,See? Cast all five at once, \Nand you'll save time.
+Dialogue: 0,0:10:51.40,0:10:55.04,Default,LIAM,0000,0000,0000,,That's amazing! How do you do that?
+Dialogue: 0,0:10:55.04,0:10:56.40,Default,RAYMOND,0000,0000,0000,,Want me to teach you?
+Dialogue: 0,0:10:56.40,0:10:58.15,Default,LIAM,0000,0000,0000,,Yes, please!
+Dialogue: 0,0:10:59.60,0:11:01.04,Default,RAYMOND,0000,0000,0000,,I like you.
+Dialogue: 0,0:11:01.04,0:11:04.41,Default,RAYMOND,0000,0000,0000,,You're untainted by the \Npointless pride most nobles have.
+Dialogue: 0,0:11:06.26,0:11:08.41,Italics,LIAM/ID,0000,0000,0000,,Because I'm not a noble on the inside.
+Dialogue: 0,0:11:08.92,0:11:11.20,Default,RAYMOND,0000,0000,0000,,Draw a diagram on the ground.
+Dialogue: 0,0:11:11.20,0:11:13.82,Default,RAYMOND,0000,0000,0000,,Draw a circle with your right hand, \Nand a square with your left.
+Dialogue: 0,0:11:13.82,0:11:14.82,Default,RAYMOND,0000,0000,0000,,Both at the same time.
+Dialogue: 0,0:11:14.82,0:11:15.42,Default,LIAM,0000,0000,0000,,Okay...
+Dialogue: 0,0:11:22.04,0:11:23.43,Default,RAYMOND,0000,0000,0000,,You're good at this.
+Dialogue: 0,0:11:23.43,0:11:26.62,Default,RAYMOND,0000,0000,0000,,If you can do that,\N it's essentially the same.
+Dialogue: 0,0:11:26.62,0:11:29.68,Default,RAYMOND,0000,0000,0000,,Try using different spells with \Nyour left and right hands.
+Dialogue: 0,0:11:32.22,0:11:34.41,Italics,LIAM/ID,0000,0000,0000,,Flame Cutter with my right hand.
+Dialogue: 0,0:11:34.41,0:11:36.46,Italics,LIAM/ID,0000,0000,0000,,Fireball with my left.
+Dialogue: 0,0:11:36.46,0:11:39.04,Italics,LIAM/ID,0000,0000,0000,,Focus. Breathe.
+Dialogue: 0,0:11:39.04,0:11:42.20,Italics,LIAM/ID,0000,0000,0000,,Visualize and release simultaneously.
+Dialogue: 0,0:11:46.23,0:11:47.59,Default,LIAM,0000,0000,0000,,I see.
+Dialogue: 0,0:11:50.62,0:11:53.46,Default,RAYMOND,0000,0000,0000,,Interesting. How truly interesting.
+Dialogue: 0,0:11:54.24,0:12:01.26,Italics,LIAM/ID,0000,0000,0000,,It was a technique called "mystique,"\N which only one in a million people can use.
+Dialogue: 0,0:12:02.01,0:12:06.01,Eyecatch,LIAM/ID,0000,0000,0000,,{\pos(104,181)}I'm a {\c&H761D9B&}Noble {\c&H321A3A&}on the\N{\c&H1B00AB&}Brink of Ruin,\N{\fs13\c&H054768&}So I Might as Well Try\N Mastering {\fs17\c&HD3A426&}M{\c&HB68111&}a{\c&H8A581C&}g{\c&H6B4113&}i{\c&H472E1B&}c
+Dialogue: 0,0:12:06.34,0:12:08.64,Default,RAYMOND,0000,0000,0000,,Now try three at once.
+Dialogue: 0,0:12:09.06,0:12:10.43,Default,LIAM,0000,0000,0000,,Very well.
+Dialogue: 0,0:12:10.43,0:12:11.76,Default,LIAM,0000,0000,0000,,Flame Cutter.
+Dialogue: 0,0:12:12.45,0:12:13.59,Default,LIAM,0000,0000,0000,,Fireball.
+Dialogue: 0,0:12:14.14,0:12:15.64,Default,LIAM,0000,0000,0000,,Hot Floor.
+Dialogue: 0,0:12:16.40,0:12:17.41,Default,LIAM,0000,0000,0000,,I did it!
+Dialogue: 0,0:12:17.41,0:12:19.58,Default,LIAM,0000,0000,0000,,Oh, it didn't work.
+Dialogue: 0,0:12:19.58,0:12:21.65,Default,RAYMOND,0000,0000,0000,,No, you succeeded.
+Dialogue: 0,0:12:22.21,0:12:24.72,Default,RAYMOND,0000,0000,0000,,You just lacked magic power.
+Dialogue: 0,0:12:24.72,0:12:27.66,Default,RAYMOND,0000,0000,0000,,This technique consumes several \Ntimes the normal amount.
+Dialogue: 0,0:12:27.66,0:12:29.31,Default,LIAM,0000,0000,0000,,I see.
+Dialogue: 0,0:12:29.31,0:12:33.22,Default,RAYMOND,0000,0000,0000,,Learning to cast three spells at once in \Nsuch a short amount of time is incredible.
+Dialogue: 0,0:12:33.22,0:12:36.11,Default,RAYMOND,0000,0000,0000,,Now you just need to learn \Nto control your magic power.
+Dialogue: 0,0:12:36.11,0:12:37.40,Default,RAYMOND,0000,0000,0000,,Sit there.
+Dialogue: 0,0:12:37.40,0:12:38.09,Default,LIAM,0000,0000,0000,,Okay.
+Dialogue: 0,0:12:45.66,0:12:47.55,Default,RAYMOND,0000,0000,0000,,Do you know what these numbers are?
+Dialogue: 0,0:12:47.55,0:12:48.89,Default,LIAM,0000,0000,0000,,Let's see...
+Dialogue: 0,0:12:48.89,0:12:51.84,Default,LIAM,0000,0000,0000,,Two. Three. Five...
+Dialogue: 0,0:12:53.63,0:12:54.65,Default,LIAM,0000,0000,0000,,Prime numbers?
+Dialogue: 0,0:12:54.65,0:12:58.06,Default,RAYMOND,0000,0000,0000,,Correct. You've studied your \Nnumbers like a proper noble.
+Dialogue: 0,0:12:58.06,0:13:00.07,Italics,LIAM/ID,0000,0000,0000,,I just learned that.
+Dialogue: 0,0:13:00.07,0:13:04.57,Default,RAYMOND,0000,0000,0000,,To start with the conclusion, this technique\N only works with prime numbers.
+Dialogue: 0,0:13:04.57,0:13:06.04,Default,LIAM,0000,0000,0000,,Why?
+Dialogue: 0,0:13:06.04,0:13:08.18,Default,RAYMOND,0000,0000,0000,,Who knows?
+Dialogue: 0,0:13:08.18,0:13:10.76,Default,RAYMOND,0000,0000,0000,,If you're curious, you figure it out someday.
+Dialogue: 0,0:13:10.76,0:13:11.58,Default,LIAM,0000,0000,0000,,Right.
+Dialogue: 0,0:13:11.98,0:13:15.66,Default,RAYMOND,0000,0000,0000,,As you learn them in order, \Nyou'll first run into trouble with four,
+Dialogue: 0,0:13:15.66,0:13:17.58,Default,RAYMOND,0000,0000,0000,,because it won't work no matter what you do.
+Dialogue: 0,0:13:17.58,0:13:21.34,Default,LIAM,0000,0000,0000,,so, people get stuck on four and six,\N which are impossible anyway.
+Dialogue: 0,0:13:21.63,0:13:24.58,Default,RAYMOND,0000,0000,0000,,That's right. You're a smart kid, too.
+Dialogue: 0,0:13:24.58,0:13:25.97,Default,RAYMOND,0000,0000,0000,,But it's a little different.
+Dialogue: 0,0:13:26.34,0:13:30.43,Default,RAYMOND,0000,0000,0000,,Once you get past four, because of your \Nprior experience, you don't get as stuck on six.
+Dialogue: 0,0:13:30.43,0:13:31.53,Default,LIAM,0000,0000,0000,,Oh, right.
+Dialogue: 0,0:13:31.53,0:13:34.98,Default,RAYMOND,0000,0000,0000,,But you do get stuck on nine, because it \Nswitches from even numbers to an odd one.
+Dialogue: 0,0:13:34.98,0:13:35.98,Default,LIAM,0000,0000,0000,,I see.
+Dialogue: 0,0:13:36.35,0:13:37.85,Default,RAYMOND,0000,0000,0000,,By the way...
+Dialogue: 0,0:13:39.19,0:13:40.23,Default,RAYMOND,0000,0000,0000,,This is my limit.
+Dialogue: 0,0:13:40.96,0:13:42.98,Default,LIAM,0000,0000,0000,,That's 13.
+Dialogue: 0,0:13:42.98,0:13:47.02,Default,RAYMOND,0000,0000,0000,,With my magic power,\NI think I could reach 16.
+Dialogue: 0,0:13:44.23,0:13:53.24,Black-Standard,SIGN BOTTOM RED,0000,0000,0000,,{\pos(320,194)\c&H0F00CB&\3a&HAA&}Magic Power Gauge
+Dialogue: 0,0:13:46.24,0:13:53.24,White-TNR-block,SIGN YELLOW BURST,0000,0000,0000,,{\fs10\c&H1F1F1F&\shad2\1a&H00&\pos(289,98)\3c&H18EFFA&}Activates
+Dialogue: 0,0:13:47.02,0:13:49.42,Default,RAYMOND,0000,0000,0000,,But the next prime number after 13 is 17.
+Dialogue: 0,0:13:48.24,0:13:53.24,White-TNR-block,SIGN YELLOW BAR,0000,0000,0000,,{\fs10\c&H1F1F1F&\\1a&H00&\3c&H18EFFA&\pos(365,112)}Doesn't Activate
+Dialogue: 0,0:13:48.99,0:13:53.24,White-TNR-block,SIGN YELLOW BURST,0000,0000,0000,,{\fs10\c&H1F1F1F&\shad2\1a&H00&\3c&H18EFFA&\pos(557,125)}Activates
+Dialogue: 0,0:13:49.42,0:13:51.02,Default,RAYMOND,0000,0000,0000,,It's a huge jump.
+Dialogue: 0,0:13:51.02,0:13:53.24,Default,LIAM,0000,0000,0000,,It seems to be a wall.
+Dialogue: 0,0:13:54.35,0:13:55.62,Default,RAYMOND,0000,0000,0000,,How old are you?
+Dialogue: 0,0:13:55.94,0:13:57.03,Default,LIAM,0000,0000,0000,,I'm 12.
+Dialogue: 0,0:13:57.03,0:14:00.07,Default,RAYMOND,0000,0000,0000,,You've got a promising future.\N Youth is a weapon.
+Dialogue: 0,0:14:00.07,0:14:05.40,Default,RAYMOND,0000,0000,0000,,And the ability to listen to the advice \Nof others is an even greater weapon.
+Dialogue: 0,0:14:05.40,0:14:07.63,Default,LIAM,0000,0000,0000,,Isn't that normal?
+Dialogue: 0,0:14:08.86,0:14:10.64,Default,RAYMOND,0000,0000,0000,,Are you really a noble?
+Dialogue: 0,0:14:10.64,0:14:13.39,Italics,LIAM/ID,0000,0000,0000,,Sorry. I'm not, actually.
+Dialogue: 0,0:14:13.39,0:14:15.42,Default,RAYMOND,0000,0000,0000,,Do you want to learn more magic?
+Dialogue: 0,0:14:15.42,0:14:16.14,Default,LIAM,0000,0000,0000,,Yes.
+Dialogue: 0,0:14:16.65,0:14:18.16,Default,RAYMOND,0000,0000,0000,,Then you can have this.
+Dialogue: 0,0:14:22.11,0:14:23.06,Default,LIAM,0000,0000,0000,,A ring?
+Dialogue: 0,0:14:23.06,0:14:24.40,Default,RAYMOND,0000,0000,0000,,It's a magicpedia.
+Dialogue: 0,0:14:24.40,0:14:26.93,Default,RAYMOND,0000,0000,0000,,Put simply, it's a huge grimoire.
+Dialogue: 0,0:14:26.93,0:14:27.53,Default,LIAM,0000,0000,0000,,What?
+Dialogue: 0,0:14:27.83,0:14:30.53,Default,RAYMOND,0000,0000,0000,,There are a hundred grimoires' \Nworth of magic in this.
+Dialogue: 0,0:14:30.53,0:14:32.56,Default,LIAM,0000,0000,0000,,A hundred?
+Dialogue: 0,0:14:32.56,0:14:33.28,Default,RAYMOND,0000,0000,0000,,Put it on.
+Dialogue: 0,0:14:40.17,0:14:44.92,Italics,LIAM/ID,0000,0000,0000,,Wow! More than three hundred \Nspells are pouring into my head.
+Dialogue: 0,0:14:46.13,0:14:47.67,Default,LIAM,0000,0000,0000,,Can I try casting something?
+Dialogue: 0,0:14:47.93,0:14:48.59,Default,RAYMOND,0000,0000,0000,,Yeah.
+Dialogue: 0,0:14:48.59,0:14:50.43,Default,LIAM,0000,0000,0000,,Let's see. First...
+Dialogue: 0,0:14:51.80,0:14:54.30,Italics,RAYMOND/ID,0000,0000,0000,,Perhaps that single-mindedness \Nis his greatest weapon of all.
+Dialogue: 0,0:14:55.35,0:14:57.06,Black-TNR-tight,SIGN,0000,0000,0000,,{\fad(600,1)\pos(589,32)\b1}Wind\NMagic
+Dialogue: 0,0:14:55.39,0:14:57.06,White Standard,SIGN,0000,0000,0000,,{\fad(600,1)\shad0\bord0\blur0.7\pos(296,70)}Wind Shoot
+Dialogue: 0,0:14:57.39,0:14:59.56,Default,LIAM,0000,0000,0000,,Wind Shoot!
+Dialogue: 0,0:15:01.18,0:15:03.27,Default,LIAM,0000,0000,0000,,Wow! I did it!
+Dialogue: 0,0:15:03.84,0:15:04.69,Default,LIAM,0000,0000,0000,,Huh?
+Dialogue: 0,0:15:04.69,0:15:06.19,Default,MAID A,0000,0000,0000,,Mr. Liam!
+Dialogue: 0,0:15:06.67,0:15:09.07,Default,MAID A,0000,0000,0000,,It's dangerous for you to \Nbe out here by yourself.
+Dialogue: 0,0:15:09.07,0:15:10.70,Default,LIAM,0000,0000,0000,,What? By myself?
+Dialogue: 0,0:15:10.70,0:15:14.35,Default,MAID A,0000,0000,0000,,Yes. Apparently a suspicious man \Nsnuck onto the family's land.
+Dialogue: 0,0:15:14.95,0:15:16.35,Default,LIAM,0000,0000,0000,,Is that a grimoire?
+Dialogue: 0,0:15:16.35,0:15:19.96,Default,MAID A,0000,0000,0000,,Oh, yes. The master told \Nme to give it to you.
+Dialogue: 0,0:15:19.96,0:15:21.83,Italics,LIAM/ID,0000,0000,0000,,Novice summoning magic.
+Dialogue: 0,0:15:21.83,0:15:24.35,Default,MAID A,0000,0000,0000,,You should return to the manor quickly.
+Dialogue: 0,0:15:24.35,0:15:26.34,Default,LIAM,0000,0000,0000,,Okay. Thanks.
+Dialogue: 0,0:15:26.84,0:15:28.09,Default,RAYMOND,0000,0000,0000,,A grimoire, huh?
+Dialogue: 0,0:15:28.09,0:15:29.34,Default,RAYMOND,0000,0000,0000,,Good timing.
+Dialogue: 0,0:15:29.60,0:15:32.22,Default,LIAM,0000,0000,0000,,What? Wh-Where have you been?
+Dialogue: 0,0:15:32.50,0:15:34.01,Default,RAYMOND,0000,0000,0000,,I didn't go anywhere.
+Dialogue: 0,0:15:34.01,0:15:36.98,Default,RAYMOND,0000,0000,0000,,I just made myself invisible using magic.
+Dialogue: 0,0:15:36.98,0:15:38.41,Default,RAYMOND,0000,0000,0000,,The spell is in that ring.
+Dialogue: 0,0:15:38.41,0:15:40.73,Default,RAYMOND,0000,0000,0000,,It's difficult to learn, but useful.
+Dialogue: 0,0:15:41.01,0:15:41.73,Default,LIAM,0000,0000,0000,,Right.
+Dialogue: 0,0:15:42.15,0:15:46.17,Default,RAYMOND,0000,0000,0000,,Anyway, looks like I won't \Nbe able to stay long.
+Dialogue: 0,0:15:46.17,0:15:48.11,Default,RAYMOND,0000,0000,0000,,I'll teach you one last thing.
+Dialogue: 0,0:15:48.11,0:15:49.61,Default,RAYMOND,0000,0000,0000,,Open that grimoire.
+Dialogue: 0,0:15:52.01,0:15:55.62,Italics,LIAM/ID,0000,0000,0000,,It's a spell for summoning a salamander, \Na low-level fire spirit.
+Dialogue: 0,0:15:55.62,0:15:59.62,Default,RAYMOND,0000,0000,0000,,Try casting that spell \Nwhile wearing that ring.
+Dialogue: 0,0:16:00.02,0:16:01.12,Default,LIAM,0000,0000,0000,,Okay.
+Dialogue: 0,0:16:11.97,0:16:13.46,Default,LIAM,0000,0000,0000,,Huh? It went inside.
+Dialogue: 0,0:16:13.46,0:16:16.80,Default,RAYMOND,0000,0000,0000,,The magicpedia absorbed the \Ncontents of the grimoire.
+Dialogue: 0,0:16:17.10,0:16:19.81,Default,RAYMOND,0000,0000,0000,,Think of it as a notebook with blank pages.
+Dialogue: 0,0:16:20.23,0:16:22.18,Default,LIAM,0000,0000,0000,,But I can't accept something so incredible.
+Dialogue: 0,0:16:22.59,0:16:24.82,Default,RAYMOND,0000,0000,0000,,The ring itself isn't that special.
+Dialogue: 0,0:16:24.82,0:16:27.06,Default,RAYMOND,0000,0000,0000,,But it'll save you from carrying \Nbooks around. Convenient, right?
+Dialogue: 0,0:16:27.34,0:16:29.32,Default,LIAM,0000,0000,0000,,Yes, it's a huge help.
+Dialogue: 0,0:16:29.73,0:16:31.32,Default,RAYMOND,0000,0000,0000,,Try absorbing some others, too.
+Dialogue: 0,0:16:41.00,0:16:42.58,Default,LIAM,0000,0000,0000,,I did it!
+Dialogue: 0,0:16:42.58,0:16:43.25,Default,LIAM,0000,0000,0000,,Huh?
+Dialogue: 0,0:16:44.67,0:16:46.25,Default,LIAM,0000,0000,0000,,Did you use Invisible again?
+Dialogue: 0,0:16:46.74,0:16:49.69,Italics,RAYMOND,0000,0000,0000,,Keep studying magic. \NWe'll meet again somewhere.
+Dialogue: 0,0:16:49.69,0:16:52.63,Italics,RAYMOND,0000,0000,0000,,P.S. Don't tell anyone about me.
+Dialogue: 0,0:16:53.16,0:16:55.95,Italics,LIAM/ID,0000,0000,0000,,We spent only a little time together, \Nand I don't know his name,
+Dialogue: 0,0:16:55.95,0:16:58.14,Italics,LIAM/ID,0000,0000,0000,,but that man is my master.
+Dialogue: 0,0:16:58.92,0:17:02.14,Italics,LIAM/ID,0000,0000,0000,,Roughly one month after my master left...
+Dialogue: 0,0:17:02.14,0:17:03.64,Default,LIAM,0000,0000,0000,,Flame Cutter!
+Dialogue: 0,0:17:07.33,0:17:08.74,Default,LIAM,0000,0000,0000,,Summon Gnome.
+Dialogue: 0,0:17:10.55,0:17:12.68,Default,LIAM,0000,0000,0000,,Triple Fireball.
+Dialogue: 0,0:17:12.68,0:17:13.98,Default,LIAM,0000,0000,0000,,Summon Sylph.
+Dialogue: 0,0:17:14.55,0:17:16.40,Default,LIAM,0000,0000,0000,,Cut off the air so it doesn't burn.
+Dialogue: 0,0:17:18.80,0:17:20.83,Default,LIAM,0000,0000,0000,,Gnome, plug the hole.
+Dialogue: 0,0:17:22.01,0:17:24.79,Default,LIAM,0000,0000,0000,,Tear away the earth once the flames are out.
+Dialogue: 0,0:17:30.85,0:17:31.76,Default,LIAM,0000,0000,0000,,What a nice sound.
+Dialogue: 0,0:17:31.76,0:17:33.53,Default,BRUNO,0000,0000,0000,,Is that white charcoal?
+Dialogue: 0,0:17:33.53,0:17:34.92,Default,LIAM,0000,0000,0000,,Bruno.
+Dialogue: 0,0:17:36.89,0:17:39.45,Default,BRUNO,0000,0000,0000,,White charcoal burns at a higher \Ntemperature than regular charcoal.
+Dialogue: 0,0:17:39.45,0:17:41.43,Default,BRUNO,0000,0000,0000,,It doesn't produce smoke, \Nand it lasts a long time.
+Dialogue: 0,0:17:41.43,0:17:44.81,Default,BRUNO,0000,0000,0000,,But you can't make white charcoal \Nthis good without a decent furnace.
+Dialogue: 0,0:17:45.15,0:17:48.02,Default,BRUNO,0000,0000,0000,,And you made this with magic. I'm surprised.
+Dialogue: 0,0:17:49.56,0:17:51.31,Default,BRUNO,0000,0000,0000,,What's this?
+Dialogue: 0,0:17:51.72,0:17:53.61,Default,BRUNO,0000,0000,0000,,They're lechro crystals.
+Dialogue: 0,0:17:53.61,0:17:56.18,Default,BRUNO,0000,0000,0000,,They can recover expended magic power.
+Dialogue: 0,0:17:56.18,0:17:57.82,Default,BRUNO,0000,0000,0000,,Did you make these with magic, too?
+Dialogue: 0,0:17:58.07,0:18:03.58,Default,LIAM,0000,0000,0000,,Yeah. It was hard at first since it requires \Nusing five types of magic at once.
+Dialogue: 0,0:18:04.31,0:18:05.95,Default,BRUNO,0000,0000,0000,,I'm impressed.
+Dialogue: 0,0:18:05.95,0:18:09.08,Default,BRUNO,0000,0000,0000,,You'll probably be fine on \Nyour own in the future.
+Dialogue: 0,0:18:09.08,0:18:10.08,Default,LIAM,0000,0000,0000,,What do you mean?
+Dialogue: 0,0:18:10.08,0:18:12.09,Default,BRUNO,0000,0000,0000,,I'm getting married.
+Dialogue: 0,0:18:12.09,0:18:13.09,Default,LIAM,0000,0000,0000,,What?!
+Dialogue: 0,0:18:14.61,0:18:16.92,Default,BRUNO,0000,0000,0000,,I'm marrying into a \Nlow-ranking noble family.
+Dialogue: 0,0:18:16.92,0:18:21.22,Default,BRUNO,0000,0000,0000,,They're poorer than the Hamiltons, \Nbut I'll have more freedom.
+Dialogue: 0,0:18:21.22,0:18:23.97,Default,LIAM,0000,0000,0000,,Congratulations, I think?
+Dialogue: 0,0:18:24.46,0:18:26.47,Default,BRUNO,0000,0000,0000,,Do you know about our \Nfather's great blunder?
+Dialogue: 0,0:18:26.73,0:18:27.82,Default,LIAM,0000,0000,0000,,Our father?
+Dialogue: 0,0:18:27.82,0:18:30.48,Default,BRUNO,0000,0000,0000,,That's right. It happened \Nright after you were born.
+Dialogue: 0,0:18:31.23,0:18:34.53,Default,BRUNO,0000,0000,0000,,Our father wanted a girl.
+Dialogue: 0,0:18:34.53,0:18:39.61,Default,BRUNO,0000,0000,0000,,He could marry off a daughter to the \Nroyal family to secure his noble status.
+Dialogue: 0,0:18:39.61,0:18:41.99,Default,BRUNO,0000,0000,0000,,But you were born a boy instead.
+Dialogue: 0,0:18:42.85,0:18:45.11,Default,BRUNO,0000,0000,0000,,Anxious to achieve something,
+Dialogue: 0,0:18:45.11,0:18:49.75,Default,BRUNO,0000,0000,0000,,our father dispatched a thousand soldiers to \Ndefeat a powerful monster sealed away on our lands.
+Dialogue: 0,0:18:50.38,0:18:53.04,Default,BRUNO,0000,0000,0000,,But they suffered a crushing defeat.
+Dialogue: 0,0:18:53.04,0:18:57.73,Default,BRUNO,0000,0000,0000,,They barely managed to reseal the monster, \Nbut he lost 90% of the soldiers.
+Dialogue: 0,0:18:57.73,0:18:59.01,Default,LIAM,0000,0000,0000,,I had no idea.
+Dialogue: 0,0:18:59.65,0:19:03.02,Default,BRUNO,0000,0000,0000,,Our father and brother are desperate \Nto retain their noble status,
+Dialogue: 0,0:19:03.02,0:19:06.26,Default,BRUNO,0000,0000,0000,,but honestly, I think the \NHamilton family is finished.
+Dialogue: 0,0:19:06.68,0:19:10.27,Default,BRUNO,0000,0000,0000,,You should start thinking about how you \Ncan achieve your own independence, too.
+Dialogue: 0,0:19:10.85,0:19:14.24,Default,LIAM,0000,0000,0000,,I see. Thank you, Bruno.
+Dialogue: 0,0:19:15.78,0:19:17.78,Default,LIAM,0000,0000,0000,,First, I should secure funds.
+Dialogue: 0,0:19:18.09,0:19:19.78,Default,MERCHANT,0000,0000,0000,,Come again.
+Dialogue: 0,0:19:23.16,0:19:25.12,Default,LIAM,0000,0000,0000,,I got a good price.
+Dialogue: 0,0:19:25.12,0:19:26.96,Default,LIAM,0000,0000,0000,,This'll fund my independence.
+Dialogue: 0,0:19:26.96,0:19:30.66,Default,LIAM,0000,0000,0000,,But I'd like something that \Nwill generate more profit.
+Dialogue: 0,0:19:34.69,0:19:35.69,Default,LIAM,0000,0000,0000,,One salt-flavored ramen, please.
+Dialogue: 0,0:19:35.69,0:19:36.42,Default,SHOPKEEPER,0000,0000,0000,,Sure thing.
+Dialogue: 0,0:19:40.60,0:19:41.80,Default,SHOPKEEPER,0000,0000,0000,,Thanks for waiting.
+Dialogue: 0,0:19:46.31,0:19:47.31,Default,LIAM,0000,0000,0000,,So good!
+Dialogue: 0,0:19:47.82,0:19:50.81,Italics,LIAM/ID,0000,0000,0000,,Noodles sure are popular in this town.
+Dialogue: 0,0:19:51.22,0:19:52.19,Default,LIAM,0000,0000,0000,,I know!
+Dialogue: 0,0:19:54.98,0:19:55.68,Default,LIAM,0000,0000,0000,,Hey.
+Dialogue: 0,0:19:56.85,0:19:59.64,Default,MAID A,0000,0000,0000,,What is it, Mr. Liam?
+Dialogue: 0,0:19:59.64,0:20:02.07,Default,LIAM,0000,0000,0000,,I'd like you to try something.
+Dialogue: 0,0:20:02.47,0:20:03.33,Default,MAID A,0000,0000,0000,,Okay.
+Dialogue: 0,0:20:05.26,0:20:07.20,Default,MAID A,0000,0000,0000,,I pour hot water over this?
+Dialogue: 0,0:20:07.20,0:20:07.83,Default,LIAM,0000,0000,0000,,Yeah.
+Dialogue: 0,0:20:08.95,0:20:11.20,Default,LIAM,0000,0000,0000,,Then we wait a while.
+Dialogue: 0,0:20:12.99,0:20:13.96,Default,LIAM,0000,0000,0000,,Now eat it.
+Dialogue: 0,0:20:16.12,0:20:17.28,Default,CHEF,0000,0000,0000,,Th-This is...
+Dialogue: 0,0:20:17.28,0:20:18.34,Default,MAID A,0000,0000,0000,,Delicious!
+Dialogue: 0,0:20:18.34,0:20:19.59,Default,LIAM,0000,0000,0000,,Success!
+Dialogue: 0,0:20:19.59,0:20:22.59,Default,MAID A,0000,0000,0000,,How strange. All I did was \Npour hot water on it.
+Dialogue: 0,0:20:22.59,0:20:24.59,Ep Title,SIGN,0000,0000,0000,,{\pos(315,82)\bord0\c&H7D3244&}Dried Noodles
+Dialogue: 0,0:20:22.91,0:20:24.59,Default,LIAM,0000,0000,0000,,It's easy to make.
+Dialogue: 0,0:20:24.59,0:20:25.72,Black-Standard,SIGN,0000,0000,0000,,{\bord0\c&H7D3244&\\pos(177,220)}Raw Noodles
+Dialogue: 0,0:20:24.59,0:20:31.10,Default,LIAM,0000,0000,0000,,I just add a thick broth to the raw noodles \NI bought and have a Windine remove the moisture.
+Dialogue: 0,0:20:25.72,0:20:27.72,Black-Standard,SIGN,0000,0000,0000,,{\bord0\c&H7D3244&\pos(516,60)}Broth
+Dialogue: 0,0:20:27.72,0:20:30.10,Black-Standard,SIGN,0000,0000,0000,,{\bord0\c&H7D3244&\fs14\pos(278,66)}Windine
+Dialogue: 0,0:20:30.10,0:20:31.10,Black-Standard,SIGN,0000,0000,0000,,{\bord0\c&H7D3244&\pos(315,66)}Dried Noodles Complete
+Dialogue: 0,0:20:31.38,0:20:33.92,Default,CHEF,0000,0000,0000,,It's so good for a non-perishable food.
+Dialogue: 0,0:20:33.92,0:20:36.10,Default,CHEF,0000,0000,0000,,What is this food called?
+Dialogue: 0,0:20:36.45,0:20:40.61,Default,LIAM,0000,0000,0000,,Since it can be eaten right \Naway, "instant ramen," I guess?
+Dialogue: 0,0:20:40.61,0:20:42.89,Default,MAID A,0000,0000,0000,,Sir, did you come up with this?
+Dialogue: 0,0:20:42.89,0:20:44.11,Default,CHEF,0000,0000,0000,,I don't believe it.
+Dialogue: 0,0:20:44.39,0:20:47.12,Italics,LIAM/ID,0000,0000,0000,,I bet this'll be a popular product.
+Dialogue: 0,0:20:47.49,0:20:49.62,Default,MERCHANT,0000,0000,0000,,It's a marvelous product,
+Dialogue: 0,0:20:49.62,0:20:53.62,Default,MERCHANT,0000,0000,0000,,but unfortunately, we cannot trade this item.
+Dialogue: 0,0:20:53.62,0:20:54.75,Default,LIAM,0000,0000,0000,,Why not?!
+Dialogue: 0,0:20:54.75,0:20:58.21,Default,MERCHANT,0000,0000,0000,,Because you're the fifth \Nson of the Hamilton family.
+Dialogue: 0,0:20:58.21,0:21:01.62,Default,MERCHANT,0000,0000,0000,,Only the eldest son, Mr. Albrevit,\Ncan conduct business
+Dialogue: 0,0:21:01.62,0:21:04.30,Default,MERCHANT,0000,0000,0000,,on Hamilton family lands \Nwithout prior authorization.
+Dialogue: 0,0:21:04.30,0:21:06.04,Default,LIAM,0000,0000,0000,,But...
+Dialogue: 0,0:21:08.81,0:21:10.51,Default,MERCHANT,0000,0000,0000,,Are you sure this is what you wanted?
+Dialogue: 0,0:21:10.80,0:21:14.52,Default,ALBREVIT,0000,0000,0000,,Yes. I won't allow him to do \Nas he pleases on our lands.
+Dialogue: 0,0:21:15.84,0:21:20.52,Default,ALBREVIT,0000,0000,0000,,Liam, when did you learn the magic \Nneeded to create something like this?
+Dialogue: 0,0:21:20.52,0:21:23.68,Default,LIAM,0000,0000,0000,,I had no idea there was a rule like that.
+Dialogue: 0,0:21:23.68,0:21:28.53,Default,LIAM,0000,0000,0000,,I doubt my father would grant me \Npermission to fund my independence.
+Dialogue: 0,0:21:28.53,0:21:33.04,Black-Standard,SIGN,0000,0000,0000,,{\bord0\c&H160871&\fs14\pos(231,49)}Adult
+Dialogue: 0,0:21:28.53,0:21:33.04,Black-Standard,SIGN,0000,0000,0000,,{\bord0\c&H997EDB&\fs14\pos(355,62)}12 Years
+Dialogue: 0,0:21:28.89,0:21:33.04,Default,LIAM,0000,0000,0000,,I could wait until I'm an adult, \Nbut how many years will that take?
+Dialogue: 0,0:21:33.04,0:21:37.04,Black-Standard,SIGN BLUE,0000,0000,0000,,{\b0\fs13\bord0\pos(146,184)}Faraway\NPlace
+Dialogue: 0,0:21:33.04,0:21:37.04,White-TNR-block,SIGN YELLOW,0000,0000,0000,,{\pos(246,268)\fs15\shad2\c&H000000&\1a&H00&\3c&H2FAEC4&\4c&H000000&\4a&H00&}Outside Lands
+Dialogue: 0,0:21:33.04,0:21:37.04,Black-Standard,SIGN ORANGE,0000,0000,0000,,{\b0\fs13\bord0\pos(398,144)}Hamilton\NLands
+Dialogue: 0,0:21:33.04,0:21:37.04,Default,LIAM,0000,0000,0000,,Or I could go to some distant \Nland not owned by the Hamiltons.
+Dialogue: 0,0:21:37.92,0:21:41.92,Default,LIAM,0000,0000,0000,,Let's do this. I'll sell my goods.
+Dialogue: 0,0:21:43.99,0:21:45.30,Default,LIAM,0000,0000,0000,,Item Box.
+Dialogue: 0,0:21:45.30,0:21:47.93,Italics,LIAM/ID,0000,0000,0000,,That's a storage spell\NI learned from the magicpedia.
+Dialogue: 0,0:21:48.36,0:21:53.43,Italics,LIAM/ID,0000,0000,0000,,It's a convenient spell that allows me to \Nstore lots of items in a tiny little space.
+Dialogue: 0,0:21:53.80,0:21:54.59,Default,LIAM,0000,0000,0000,,Dispel.
+Dialogue: 0,0:21:55.60,0:21:56.91,Default,LIAM,0000,0000,0000,,Reactivate.
+Dialogue: 0,0:21:57.42,0:22:01.62,Italics,LIAM/ID,0000,0000,0000,,At first, when I dispelled the spell, \Nthe items inside also disappeared,
+Dialogue: 0,0:22:01.62,0:22:06.85,Italics,LIAM/ID,0000,0000,0000,,but after a month of practice, \Nthey stopped disappearing.
+Dialogue: 0,0:22:06.85,0:22:10.07,Italics,LIAM/ID,0000,0000,0000,,There's another spell I want to test.
+Dialogue: 0,0:22:10.40,0:22:12.45,Default,LIAM,0000,0000,0000,,Contract Summoning: Contract.
+Dialogue: 0,0:22:12.97,0:22:16.10,Italics-Top,LIAM/ID,0000,0000,0000,,Broadly speaking, there are \Ntwo types of summoning magic.
+Dialogue: 0,0:22:16.10,0:22:18.42,Italics-Top,LIAM/ID,0000,0000,0000,,Spirit summoning that summons spirits,
+Dialogue: 0,0:22:18.42,0:22:21.95,Italics-Top,LIAM/ID,0000,0000,0000,,and contract summoning that \Nsummons actual living creatures
+Dialogue: 0,0:22:21.95,0:22:24.61,Italics-Top,LIAM/ID,0000,0000,0000,,that I've become the master \Nof by forming a contract.
+Dialogue: 0,0:22:24.61,0:22:29.34,Italics,LIAM/ID,0000,0000,0000,,I'm about to use contract summoning \Nin an unconventional way.
+Dialogue: 0,0:22:29.85,0:22:31.34,Default,LIAM,0000,0000,0000,,I hope this works.
+Dialogue: 0,0:22:32.10,0:22:35.08,Default-Top,LIAM,0000,0000,0000,,The subject of the contract is... myself!
+Dialogue: 0,0:22:35.08,0:22:37.43,Default-Top,LIAM,0000,0000,0000,,Contract Summoning: Liam!
+Dialogue: 0,0:22:44.36,0:22:46.71,Default-Top,LIAM,0000,0000,0000,,Did it work?
+Dialogue: 0,0:22:47.21,0:22:48.54,Default-Top,LIAM,0000,0000,0000,,I'm the real me.
+Dialogue: 0,0:22:48.54,0:22:49.71,Default-Top,FAKE LIAM,0000,0000,0000,,And I'm an illusion.
+Dialogue: 0,0:22:49.71,0:22:51.36,Default-Top,LIAM,0000,0000,0000,,All right! It worked!
+Dialogue: 0,0:22:51.36,0:22:54.37,Black-TNR-block,SIGN,0000,0000,0000,,{\fad(500,1)\shad15\pos(366,16)\fs50\4c&H000000&\4a&HB1&\3c&H97EDE8&\c&H97EDE8&}BorderHai
+Dialogue: 1,0:22:51.36,0:22:54.37,Black-TNR-tight,SIGN,0000,0000,0000,,{\fs22\fad(500,1)\shad0\b1\pos(366,17)}Border of\NHamilton Family Lands
+Dialogue: 0,0:22:54.37,0:22:55.95,Default-Top,LIAM,0000,0000,0000,,I'm counting on you.
+Dialogue: 0,0:22:55.95,0:22:57.00,Default-Top,FAKE LIAM,0000,0000,0000,,I've got this.
+Dialogue: 0,0:22:58.19,0:23:01.50,Italics-Top,LIAM/ID,0000,0000,0000,,And then I sent my illusion off.
+Dialogue: 0,0:23:02.00,0:23:04.00,Ep Title,SIGN,0000,0000,0000,,{\pos(320,52)\bord3\3c&H4C6760&}Several Days Later
+Dialogue: 0,0:23:04.00,0:23:06.00,White Standard,SIGN,0000,0000,0000,,{\pos(320,55)\shad0\fs24\bord1.5\3c&H4C6760&\c&HFFFFFF&\1a&H3E&}"Pure White Charcoal" 318 Kilograms
+Dialogue: 0,0:23:04.00,0:23:06.00,White Standard,SIGN,0000,0000,0000,,{\pos(320,182)\shad0\fs24\bord1.5\3c&H4C6760&\c&HFFFFFF&\1a&H3E&}"Instant Ramen" 1045 Units
+Dialogue: 0,0:23:04.66,0:23:06.00,Default,LIAM,0000,0000,0000,,It's here!
+Dialogue: 0,0:23:06.00,0:23:07.51,White Standard,SIGN,0000,0000,0000,,{\shad0\fs24\bord1.5\3c&H4C6760&\c&HFFFFFF&\1a&H3E&\pos(395,137)} - Retrieving -
+Dialogue: 0,0:23:08.01,0:23:08.88,White Standard,SIGN,0000,0000,0000,,{\pos(320,135)\shad0\fs24\bord1.5\3c&H4C6760&\c&HFFFFFF&\1a&H3E&}"Jamile Silver Coins" 36 Coins (NEW)
+Dialogue: 0,0:23:08.88,0:23:10.70,Default,LIAM,0000,0000,0000,,I got silver coins!
+Dialogue: 0,0:23:11.24,0:23:16.14,Italics,LIAM/ID,0000,0000,0000,,This Item Box spell can be used \Nsimultaneously by two Liams separated by distance.
+Dialogue: 0,0:23:16.58,0:23:19.89,Italics,LIAM/ID,0000,0000,0000,,In other words, it can be used \Nto easily transport items.
+Dialogue: 0,0:23:19.89,0:23:22.27,Italics,LIAM/ID,0000,0000,0000,,{\pos(245,340)}The real Liam makes goods,
+Dialogue: 0,0:23:22.27,0:23:25.02,Italics,LIAM/ID,0000,0000,0000,,{\pos(355,65)}while the illusory Liam sells \Nthem outside my family's lands.
+Dialogue: 0,0:23:25.02,0:23:28.65,Default-Top,LIAM,0000,0000,0000,,{\pos(352,18)}Normally, it would require a \Nsix-day round trip to sell them.
+Dialogue: 0,0:23:28.65,0:23:29.53,Default,LIAM,0000,0000,0000,,All right!
+Dialogue: 0,0:23:29.82,0:23:33.40,Default-Top,LIAM,0000,0000,0000,,I'm gonna make loads of money \Nto fund my independence!
+Dialogue: 0,0:23:45.00,0:23:48.75,Default,RADON,0000,0000,0000,,Next time, "Liam Tries \NBecoming an Adventurer".
+Dialogue: 0,0:23:45.00,0:23:50.01,Next Ep Title,SIGN,0000,0000,0000,,Liam Tries Becoming an Adventurer
+
