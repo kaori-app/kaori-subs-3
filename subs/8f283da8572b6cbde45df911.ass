@@ -1,0 +1,468 @@
+[Script Info]
+Title: English (US)
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: italicstop,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: flashback,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: flashback italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: flashbacktop,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: flashbackitalicstop,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: overlap,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: overlaptop,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: overlap italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: Title,Times New Roman,26,&H00E9C9A2,&H0000FFFF,&H00FFFFFF,&H006896D5,-1,0,0,0,100,100,0,0,1,2,0,2,383,41,153,0
+Style: Ep Title,Arial,22,&H005B70E1,&H0000FFFF,&H00D8E6F6,&H0085A5D1,-1,0,0,0,100,100,0,0,1,2,1,1,57,18,62,0
+Style: sign_17007_220_Stare___,Trebuchet MS,28,&H00495965,&H000000FF,&H00F7F6F4,&H00000000,-1,0,0,0,100,100,0,2,1,1,0,2,214,328,306,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.97,0:00:04.22,flashback italics,Hiromu,0,0,0,,Want to go home for a bit?
+Dialogue: 0,0:00:04.72,0:00:06.42,flashback italics,Masaki,0,0,0,,Will you come with me?
+Dialogue: 0,0:00:07.00,0:00:08.30,flashback italics,Hiromu,0,0,0,,Of course.
+Dialogue: 0,0:00:08.30,0:00:10.26,flashback italics,Hiromu,0,0,0,,Let's go back, all together.
+Dialogue: 0,0:00:10.30,0:00:15.26,Title,sign,0,0,0,,{\blur1\fad(480,1)\fsp1}Tadaima, {\c&H57DCDA&}Okaeri
+Dialogue: 0,0:00:23.97,0:00:27.27,Default,Masaki,0,0,0,,Tell Papa to have a good day, you two.
+Dialogue: 0,0:00:27.27,0:00:30.70,Default,Hikari,0,0,0,,Papa, 'me home soon...
+Dialogue: 0,0:00:32.34,0:00:33.73,Default,Hiromu,0,0,0,,See you later.
+Dialogue: 0,0:00:33.73,0:00:36.00,Default,Masaki,0,0,0,,Sure. Have a good day.
+Dialogue: 0,0:00:36.00,0:00:37.91,Default,Hikari,0,0,0,,Habbagooday...
+Dialogue: 0,0:00:39.13,0:00:42.11,Default,Masaki,0,0,0,,Hikari, it's nothing to cry about.
+Dialogue: 0,0:00:42.11,0:00:45.90,Default,Masaki,0,0,0,,Did you forget? We've got lots to do today.
+Dialogue: 0,0:00:53.59,0:00:58.56,Ep Title,sign,0,0,0,,{\fad(440,440)\fsp3}Home Visit
+Dialogue: 0,0:00:55.27,0:00:57.62,top,Matsuo,0,0,0,,A long-distance trip?
+Dialogue: 0,0:00:57.62,0:01:00.85,top,Matsuo,0,0,0,,I've got no plans for next month, \Nso it should be fine.
+Dialogue: 0,0:01:00.85,0:01:02.43,Default,Hiromu,0,0,0,,Come with us, then.
+Dialogue: 0,0:01:02.43,0:01:04.59,Default,Hiromu,0,0,0,,Yuki-kun said he'd come, too.
+Dialogue: 0,0:01:04.59,0:01:06.07,Default,Matsuo,0,0,0,,The whole family, then.
+Dialogue: 0,0:01:06.47,0:01:09.74,Default,Matsuo,0,0,0,,Why some town in the boonies, though?
+Dialogue: 0,0:01:09.74,0:01:11.76,Default,Matsuo,0,0,0,,Is it known for something special?
+Dialogue: 0,0:01:11.76,0:01:13.07,Default,Hiromu,0,0,0,,It's complicated.
+Dialogue: 0,0:01:13.07,0:01:15.15,Default,Matsuo,0,0,0,,Complicated, huh?
+Dialogue: 0,0:01:15.15,0:01:19.65,Default,Matsuo,0,0,0,,Why drag us somewhere you're clearly \Nnot happy about going yourself?
+Dialogue: 0,0:01:20.91,0:01:22.34,Default,Hiromu,0,0,0,,You could tell?
+Dialogue: 0,0:01:22.34,0:01:24.08,Default,Matsuo,0,0,0,,Really called that one, huh?
+Dialogue: 0,0:01:24.56,0:01:26.51,Default,Hiromu,0,0,0,,It's Masaki's hometown.
+Dialogue: 0,0:01:27.36,0:01:30.45,Default,Hiromu,0,0,0,,He's going to meet one of his relatives.
+Dialogue: 0,0:01:30.45,0:01:34.47,Default,Hiromu,0,0,0,,Though the main thing \Nis visiting his parents' grave.
+Dialogue: 0,0:01:34.47,0:01:36.65,Default,Matsuo,0,0,0,,His hometown, huh?
+Dialogue: 0,0:01:36.65,0:01:39.30,Default,Matsuo,0,0,0,,He's kind of been avoiding it, hasn't he?
+Dialogue: 0,0:01:39.30,0:01:41.48,Default,Matsuo,0,0,0,,I don't think you've ever been there, either.
+Dialogue: 0,0:01:42.55,0:01:43.94,Default,Hiromu,0,0,0,,It's true.
+Dialogue: 0,0:01:43.94,0:01:45.92,Default,Hiromu,0,0,0,,The entire time I've known him...
+Dialogue: 0,0:01:46.61,0:01:48.11,Default,Hiromu,0,0,0,,Even that day...
+Dialogue: 0,0:01:49.39,0:01:50.72,flashback italics,Hiromu,0,0,0,,Your parents?
+Dialogue: 0,0:01:51.34,0:01:55.25,flashback,Hiromu,0,0,0,,I'm so sorry. That must be hard.
+Dialogue: 0,0:01:55.25,0:01:58.24,flashback,Masaki,0,0,0,,To be honest, it doesn't feel real to me yet.
+Dialogue: 0,0:01:58.94,0:02:05.67,flashback,Masaki,0,0,0,,Anyway, I think I'll be going back and \Nforth for a while to get everything sorted,
+Dialogue: 0,0:02:05.67,0:02:07.25,flashback,Masaki,0,0,0,,so we might not see each other.
+Dialogue: 0,0:02:07.54,0:02:08.98,flashback,Hiromu,0,0,0,,That's understandable...
+Dialogue: 0,0:02:09.67,0:02:12.63,flashback,Hiromu,0,0,0,,But you were keeping that place \Nat arm's length, weren't you?
+Dialogue: 0,0:02:13.04,0:02:15.04,flashback,Hiromu,0,0,0,,If it'll be hard on you, I'll come along.
+Dialogue: 0,0:02:15.04,0:02:16.64,flashback,Masaki,0,0,0,,No, I'm okay.
+Dialogue: 0,0:02:17.37,0:02:22.64,flashback,Masaki,0,0,0,,I left home because I was tired of \Nbeing tied down due to my omega status.
+Dialogue: 0,0:02:22.64,0:02:24.76,flashback,Masaki,0,0,0,,That's just how they were.
+Dialogue: 0,0:02:25.10,0:02:26.50,flashback,Masaki,0,0,0,,Though I know they meant well...
+Dialogue: 0,0:02:27.58,0:02:31.40,flashback,Masaki,0,0,0,,But if you came along, you'd probably \Nget some grief from them, too.
+Dialogue: 0,0:02:32.13,0:02:36.41,flashback,Masaki,0,0,0,,I couldn't bear to see them reject you.
+Dialogue: 0,0:02:37.93,0:02:39.04,flashback,Masaki,0,0,0,,Thanks, though.
+Dialogue: 0,0:02:39.91,0:02:44.66,Default,Matsuo,0,0,0,,So it's not just the upper crust-types \Nwho are stuck in the past, huh?
+Dialogue: 0,0:02:45.04,0:02:47.81,Default,Matsuo,0,0,0,,Must be hard, living in a small town.
+Dialogue: 0,0:02:47.81,0:02:51.53,Default,Matsuo,0,0,0,,Your relationship never stops \Ncausing trouble, does it?
+Dialogue: 0,0:02:51.53,0:02:52.92,Default,Hiromu,0,0,0,,Is that a compliment?
+Dialogue: 0,0:02:53.79,0:02:57.37,Default,Hiromu,0,0,0,,Masaki thinks not going home \Nwould be running away.
+Dialogue: 0,0:02:58.12,0:03:01.43,Default,Hiromu,0,0,0,,As would going home \Nwithout me and the family.
+Dialogue: 0,0:03:02.38,0:03:05.10,Default,Hiromu,0,0,0,,I think he's trying to face it head-on.
+Dialogue: 0,0:03:05.85,0:03:07.54,Default,Hiromu,0,0,0,,That's the kind of guy he is.
+Dialogue: 0,0:03:08.05,0:03:12.44,Default,Hiromu,0,0,0,,Rather than blame others, he'd rather \Nfocus on making himself stronger.
+Dialogue: 0,0:03:13.25,0:03:15.42,Default,Hiromu,0,0,0,,Though he could just abandon them,
+Dialogue: 0,0:03:15.42,0:03:19.56,Default,Hiromu,0,0,0,,the fact that he doesn't makes him \Nthe strongest person I know.
+Dialogue: 0,0:03:19.56,0:03:21.95,Default,Sakuma,0,0,0,,The boss and Matsu-san!
+Dialogue: 0,0:03:21.95,0:03:23.74,Default,Shiroki,0,0,0,,Not now.
+Dialogue: 0,0:03:23.74,0:03:24.56,Default,Sakuma,0,0,0,,Aw...
+Dialogue: 0,0:03:24.56,0:03:30.68,Default,Hiromu,0,0,0,,Since we've been doing more with my family \Nlately, he's probably thinking more about it.
+Dialogue: 0,0:03:31.90,0:03:34.46,Default,Matsuo,0,0,0,,Are you opposed to the visit?
+Dialogue: 0,0:03:35.85,0:03:36.97,Default,Hiromu,0,0,0,,Not sure.
+Dialogue: 0,0:03:39.40,0:03:43.47,Default,Matsuo,0,0,0,,Well, I can't give you any \Nparticularly good advice,
+Dialogue: 0,0:03:43.84,0:03:47.81,Default,Matsuo,0,0,0,,but it's pretty fun watching you \Nworry about someone else!
+Dialogue: 0,0:03:47.81,0:03:49.44,Default,Matsuo,0,0,0,,It's a side of you I never see!
+Dialogue: 0,0:03:49.44,0:03:50.70,Default,Hiromu,0,0,0,,I'll bet.
+Dialogue: 0,0:03:51.23,0:03:52.94,Default,Matsuo,0,0,0,,That's a compliment.
+Dialogue: 0,0:03:52.94,0:03:54.73,Default,Hiromu,0,0,0,,Is it, really?
+Dialogue: 0,0:03:54.73,0:03:56.74,Default,Matsuo,0,0,0,,I mean it.
+Dialogue: 0,0:03:56.95,0:04:00.74,Default,Matsuo,0,0,0,,You and Masaki have both \Nmellowed out so much.
+Dialogue: 0,0:04:00.74,0:04:02.70,Default,Matsuo,0,0,0,,Might be the kiddos' influence.
+Dialogue: 0,0:04:04.07,0:04:07.46,Default,Matsuo,0,0,0,,Well, if Masaki insists on going this time,
+Dialogue: 0,0:04:07.46,0:04:10.75,Default,Matsuo,0,0,0,,you'll just have to watch over him \Nfrom his preferred location.
+Dialogue: 0,0:04:12.07,0:04:13.81,Default,Hiromu,0,0,0,,His preferred location, huh?
+Dialogue: 0,0:04:13.81,0:04:15.75,Default,Hiromu,0,0,0,,Back then, it was...
+Dialogue: 0,0:04:16.60,0:04:19.51,flashback,Hiromu,0,0,0,,Got it. I won't force you.
+Dialogue: 0,0:04:20.33,0:04:23.01,flashback,Hiromu,0,0,0,,Is there anything I can do to help?
+Dialogue: 0,0:04:24.37,0:04:25.51,flashback,Masaki,0,0,0,,Well...
+Dialogue: 0,0:04:26.49,0:04:30.28,italics,Hiromu,0,0,0,,What was it Masaki said then?
+Dialogue: 0,0:04:32.41,0:04:34.52,Default,Sakuma,0,0,0,,Boss!
+Dialogue: 0,0:04:35.08,0:04:38.03,Default,Sakuma,0,0,0,,How about grabbing a beer tonight? Just one!
+Dialogue: 0,0:04:38.64,0:04:40.44,Default,Hiromu,0,0,0,,You never learn, do you?
+Dialogue: 0,0:04:40.44,0:04:43.03,Default,Sakuma,0,0,0,,I love when you tear me a new one!
+Dialogue: 0,0:04:44.78,0:04:47.00,Default,Hiromu,0,0,0,,Just one, then.
+Dialogue: 0,0:04:47.00,0:04:47.79,Default,Matsuo/Shiroki,0,0,0,,Huh?!
+Dialogue: 0,0:04:47.79,0:04:49.33,Default,Matsuo/Shiroki,0,0,0,,No, not tonight!
+Dialogue: 0,0:04:49.33,0:04:50.29,Default,Sakuma,0,0,0,,Why not?!
+Dialogue: 0,0:04:54.09,0:04:55.65,Default,Masaki,0,0,0,,Welcome home!
+Dialogue: 0,0:04:56.48,0:04:59.67,Default,Masaki,0,0,0,,Papa, happy birthday!
+Dialogue: 0,0:05:01.01,0:05:02.18,italics,Hiromu,0,0,0,,Slipped my mind...
+Dialogue: 0,0:05:02.18,0:05:04.50,Default,Hiromu,0,0,0,,Thanks. I love you!
+Dialogue: 0,0:05:04.50,0:05:05.35,Default,Masaki,0,0,0,,Love you, too!
+Dialogue: 0,0:05:05.35,0:05:06.69,Default,Hikari,0,0,0,,Hi-kun, too!
+Dialogue: 0,0:05:07.43,0:05:09.97,Default,Masaki,0,0,0,,Did you see his face just now?
+Dialogue: 0,0:05:09.97,0:05:12.44,Default,Masaki,0,0,0,,Papa totally forgot his birthday.
+Dialogue: 0,0:05:13.19,0:05:15.35,Default,Masaki,0,0,0,,Whatever will we do with you?
+Dialogue: 0,0:05:16.19,0:05:17.95,Default,Hikari,0,0,0,,Hey, Papa!
+Dialogue: 0,0:05:18.43,0:05:20.69,Default,Hikari,0,0,0,,Hi-kun made a pessent.
+Dialogue: 0,0:05:21.75,0:05:24.20,Default,Hiromu,0,0,0,,You made this, huh?
+Dialogue: 0,0:05:24.75,0:05:27.47,Default,Hiromu,0,0,0,,Your first ever birthday present.
+Dialogue: 0,0:05:28.65,0:05:32.71,Default,Hikari,0,0,0,,It's Papa and Ma-cha \Nand Hi-kun and Hina-chan!
+Dialogue: 0,0:05:32.71,0:05:34.62,Default,Hikari,0,0,0,,Here's the star!
+Dialogue: 0,0:05:34.62,0:05:36.21,Default,Hikari,0,0,0,,I cut it with skissors!
+Dialogue: 0,0:05:36.57,0:05:39.77,Default,Hiromu,0,0,0,,Hikari, you can use scissors now?
+Dialogue: 0,0:05:39.77,0:05:41.47,Default,Hiromu,0,0,0,,That's amazing!
+Dialogue: 0,0:05:45.84,0:05:46.97,Default,Hikari,0,0,0,,Papa!
+Dialogue: 0,0:05:46.97,0:05:49.57,Default,Hikari,0,0,0,,Thanks for birthday!
+Dialogue: 0,0:05:49.99,0:05:51.38,Default,Hiromu,0,0,0,,You're thanking me?
+Dialogue: 0,0:05:51.38,0:05:53.48,Default,Hikari,0,0,0,,'Cuz, um, today...
+Dialogue: 0,0:05:53.94,0:05:56.51,Default,Hikari,0,0,0,,Ma-cha was smiley all day,
+Dialogue: 0,0:05:56.51,0:05:59.68,Default,Hikari,0,0,0,,and Hi-kun and Hina-chan were smiley, too,
+Dialogue: 0,0:05:59.68,0:06:04.07,Default,Hikari,0,0,0,,and we talked about how Papa's \Nbirthday made us so happy!
+Dialogue: 0,0:06:05.45,0:06:08.49,Default,Hikari,0,0,0,,When someone makes you happy, \Nyou say thank you!
+Dialogue: 0,0:06:09.93,0:06:10.99,Default,Hikari,0,0,0,,Hugs!
+Dialogue: 0,0:06:11.56,0:06:13.51,Default,Hiromu,0,0,0,,That's right.
+Dialogue: 0,0:06:15.61,0:06:19.33,Default,Hiromu,0,0,0,,You really do grow bigger every day.
+Dialogue: 0,0:06:20.00,0:06:23.75,Default,Hiromu,0,0,0,,You're the one who's always \Ngiving Ma courage, too.
+Dialogue: 0,0:06:24.43,0:06:25.93,Default,Hiromu,0,0,0,,Aren't you, Hikari?
+Dialogue: 0,0:06:28.35,0:06:30.02,Default,Masaki,0,0,0,,How about we eat now?
+Dialogue: 0,0:06:30.02,0:06:31.76,Default,Masaki,0,0,0,,Go on and get changed, Hiro-san.
+Dialogue: 0,0:06:31.76,0:06:32.89,Default,Masaki,0,0,0,,We'll wait.
+Dialogue: 0,0:06:35.74,0:06:37.52,italics,Hiromu,0,0,0,,I just remembered.
+Dialogue: 0,0:06:38.23,0:06:40.15,italics,Hiromu,0,0,0,,What Masaki said was...
+Dialogue: 0,0:06:41.61,0:06:44.53,Default,Masaki,0,0,0,,Have you been put off by it?
+Dialogue: 0,0:06:44.90,0:06:47.88,Default,Masaki,0,0,0,,My wanting to go home, I mean.
+Dialogue: 0,0:06:47.88,0:06:49.03,Default,Hiromu,0,0,0,,You could tell, huh?
+Dialogue: 0,0:06:49.72,0:06:53.39,Default,Masaki,0,0,0,,I thought you might not be happy about it.
+Dialogue: 0,0:06:53.89,0:06:58.04,Default,Masaki,0,0,0,,I was a little surprised you just \Nagreed without asking more.
+Dialogue: 0,0:06:58.04,0:06:59.48,Default,Hiromu,0,0,0,,Really?
+Dialogue: 0,0:07:03.31,0:07:05.05,Default,Masaki,0,0,0,,Listen, Hiro-san...
+Dialogue: 0,0:07:05.67,0:07:08.46,Default,Masaki,0,0,0,,I don't really have a lot \Nof confidence, either.
+Dialogue: 0,0:07:08.46,0:07:11.05,Default,Masaki,0,0,0,,I feel like my old, weak self \Ncould come out at any time.
+Dialogue: 0,0:07:11.72,0:07:15.39,Default,Masaki,0,0,0,,But I also want to make my peace with it.
+Dialogue: 0,0:07:15.39,0:07:18.56,Default,Masaki,0,0,0,,I don't want to stay stuck \Nin the same place forever.
+Dialogue: 0,0:07:18.93,0:07:20.06,Default,Masaki,0,0,0,,So...
+Dialogue: 0,0:07:22.84,0:07:24.42,Default,Hiromu,0,0,0,,I thought so.
+Dialogue: 0,0:07:24.42,0:07:25.38,Default,Hiromu,0,0,0,,No problem.
+Dialogue: 0,0:07:25.97,0:07:27.57,Default,Hiromu,0,0,0,,I'll be waiting.
+Dialogue: 0,0:07:28.81,0:07:30.42,Default,Hiromu,0,0,0,,Like I did before.
+Dialogue: 0,0:07:31.40,0:07:34.01,flashback,Hiromu,0,0,0,,Is there anything I can do to help?
+Dialogue: 0,0:07:34.88,0:07:35.93,flashback,Masaki,0,0,0,,Well...
+Dialogue: 0,0:07:36.58,0:07:39.17,flashback,Masaki,0,0,0,,Could you just wait here for me?
+Dialogue: 0,0:07:39.17,0:07:40.21,flashback,Hiromu,0,0,0,,Wait?
+Dialogue: 0,0:07:40.58,0:07:41.59,flashback,Masaki,0,0,0,,Yeah.
+Dialogue: 0,0:07:42.06,0:07:45.71,flashback,Masaki,0,0,0,,I think that's all I really need.
+Dialogue: 0,0:07:48.86,0:07:51.66,Default,Hiromu,0,0,0,,If I see you about to turn self-effacing,
+Dialogue: 0,0:07:51.66,0:07:53.60,Default,Hiromu,0,0,0,,I'll laugh at how silly \Nyou're being, like always.
+Dialogue: 0,0:07:54.29,0:07:58.06,Default,Hiromu,0,0,0,,Since you've decided to fight your way \Nthrough this, I'll just watch over you.
+Dialogue: 0,0:07:58.37,0:08:05.15,Default,Hiromu,0,0,0,,Though deep down, I'll be longing to \Nmake anyone who hurts you pay the price.
+Dialogue: 0,0:08:05.59,0:08:06.61,Default,Hiromu,0,0,0,,Keep that in mind.
+Dialogue: 0,0:08:07.06,0:08:09.61,Default,Hiromu,0,0,0,,And if you do find it unbearable, \NI'll take you home.
+Dialogue: 0,0:08:09.61,0:08:11.72,Default,Masaki,0,0,0,,Hey, stop that!
+Dialogue: 0,0:08:11.72,0:08:13.08,Default,Hiromu,0,0,0,,You're adorable!
+Dialogue: 0,0:08:15.83,0:08:19.14,Default,Hiromu,0,0,0,,That reminds me. What's this relative like?
+Dialogue: 0,0:08:20.03,0:08:21.54,Default,Masaki,0,0,0,,He's a quiet man.
+Dialogue: 0,0:08:22.55,0:08:26.57,Default,Masaki,0,0,0,,But he's got a son my age... my cousin.
+Dialogue: 0,0:08:26.57,0:08:28.33,Default,Hiromu,0,0,0,,A cousin your age?
+Dialogue: 0,0:08:30.15,0:08:32.02,italics,Masaki,0,0,0,,I hope he's okay.
+Dialogue: 0,0:08:34.56,0:08:36.63,Default,Kazuhiko,0,0,0,,Space at our inn?
+Dialogue: 0,0:08:36.63,0:08:39.51,Default,Kazuhiko,0,0,0,,We should have a free week next month.
+Dialogue: 0,0:08:40.53,0:08:43.20,Default,Kazuhiko,0,0,0,,What? Are you coming to stay with us, Dad?
+Dialogue: 0,0:08:43.20,0:08:44.85,italics,Kazuhiko's Dad,0,0,0,,Not me.
+Dialogue: 0,0:08:44.85,0:08:48.57,italics,Kazuhiko's Dad,0,0,0,,I'm going to be meeting with Masaki-kun.
+Dialogue: 0,0:08:49.20,0:08:53.39,Default,Kazuhiko,0,0,0,,Masaki? He finally wants to come home, huh?
+Dialogue: 0,0:08:53.39,0:08:55.89,Default,Kazuhiko,0,0,0,,Why not let him stay at the house?
+Dialogue: 0,0:08:55.89,0:08:57.89,Default,Kazuhiko,0,0,0,,I might be able to stop by, too.
+Dialogue: 0,0:08:57.89,0:09:00.73,italics,Kazuhiko's Dad,0,0,0,,He says he's bringing his family with him.
+Dialogue: 0,0:09:01.19,0:09:02.58,Default,Kazuhiko,0,0,0,,His family?
+Dialogue: 0,0:09:03.37,0:09:05.58,italics,Kazuhiko's Dad,0,0,0,,He's got two children now.
+Dialogue: 0,0:09:06.24,0:09:10.09,Default,Kazuhiko,0,0,0,,Wow. What, he got married?
+Dialogue: 0,0:09:14.60,0:09:16.97,flashback italics,Masaki's Mother,0,0,0,,You're a fragile boy.
+Dialogue: 0,0:09:18.00,0:09:20.60,flashback italics,Kazuhiko's Mother,0,0,0,,He's a tragic boy.
+Dialogue: 0,0:09:21.58,0:09:24.87,flashback italics,Mothers,0,0,0,,Try and support each other \Nthrough life, would you?
+Dialogue: 0,0:09:32.88,0:09:34.48,Default,Yuki,0,0,0,,Feels great!
+Dialogue: 0,0:09:37.47,0:09:39.73,Default,Yuki,0,0,0,,Hikarin's having a grand old time.
+Dialogue: 0,0:09:39.73,0:09:42.22,Default,Masaki,0,0,0,,Hikari, don't startle Hina.
+Dialogue: 0,0:09:42.22,0:09:43.81,Default,Hikari,0,0,0,,Hina-chan!
+Dialogue: 0,0:09:43.81,0:09:45.92,Default,Matsuo,0,0,0,,Nice hot bath, huh?
+Dialogue: 0,0:09:45.92,0:09:47.92,Default,Hiromu,0,0,0,,It's bigger than I expected.
+Dialogue: 0,0:09:48.50,0:09:51.26,Default,Yuki,0,0,0,,I've never been in a private bath.
+Dialogue: 0,0:09:51.26,0:09:52.92,Default,Masaki,0,0,0,,Isn't it relaxing?
+Dialogue: 0,0:09:53.51,0:09:55.86,Default,Yuki,0,0,0,,I know this trip home is important to you.
+Dialogue: 0,0:09:56.40,0:09:58.43,Default,Yuki,0,0,0,,Thank you so much for inviting me along.
+Dialogue: 0,0:09:58.43,0:10:01.41,Default,Masaki,0,0,0,,I was more than happy to have you.
+Dialogue: 0,0:10:01.41,0:10:03.02,Default,Masaki,0,0,0,,The kids are happy about it, too.
+Dialogue: 0,0:10:03.02,0:10:04.73,Default,Hikari,0,0,0,,Just like you!
+Dialogue: 0,0:10:05.85,0:10:10.29,Default,Yuki,0,0,0,,Tomorrow's the visit with your uncle, \Nthen your parents' grave, right?
+Dialogue: 0,0:10:10.29,0:10:14.91,Default,Masaki,0,0,0,,Yeah. The grave is at a very scenic site.
+Dialogue: 0,0:10:15.40,0:10:21.06,Default,Matsuo,0,0,0,,Still feels weird to tag along when \Nit's your husband's first time, though.
+Dialogue: 0,0:10:21.06,0:10:23.07,Default,Yuki,0,0,0,,Hiromu-san, it's your first time here?
+Dialogue: 0,0:10:23.07,0:10:24.16,Default,Hiromu,0,0,0,,Yep.
+Dialogue: 0,0:10:24.64,0:10:26.17,Default,Yuki,0,0,0,,Really?
+Dialogue: 0,0:10:26.82,0:10:31.67,Default,Hiromu,0,0,0,,I suspect there's a reason Masaki \Ninvited you along, though.
+Dialogue: 0,0:10:36.18,0:10:39.76,Default,Matsuo,0,0,0,,I'm glad you knew a good inn, though.
+Dialogue: 0,0:10:39.76,0:10:42.24,Default,Masaki,0,0,0,,It's my first time here, too, actually.
+Dialogue: 0,0:10:42.24,0:10:46.12,Default,Masaki,0,0,0,,It was my uncle's idea. My cousin works here.
+Dialogue: 0,0:10:47.63,0:10:50.38,Default,Yuki,0,0,0,,We should say hello to your cousin, then.
+Dialogue: 0,0:10:50.38,0:10:55.38,Default,Masaki,0,0,0,,Well... I told him I'd like to meet up,
+Dialogue: 0,0:10:55.38,0:10:58.25,Default,Masaki,0,0,0,,but he said there was no need \Nto go out of our way.
+Dialogue: 0,0:10:59.46,0:11:00.87,Default,Yuki,0,0,0,,Why would he say that?
+Dialogue: 0,0:11:00.87,0:11:02.20,Default,Masaki,0,0,0,,It's understandable.
+Dialogue: 0,0:11:02.58,0:11:06.04,Default,Masaki,0,0,0,,We've never quite gotten along.
+Dialogue: 0,0:11:06.04,0:11:10.25,Default,Matsuo,0,0,0,,Well, guess it's nothing \Nto worry about, then.
+Dialogue: 0,0:11:16.79,0:11:17.94,Default,Masaki,0,0,0,,Kazu-kun?
+Dialogue: 0,0:11:18.76,0:11:20.73,Default,Kazuhiko,0,0,0,,It's been a while, Masaki.
+Dialogue: 0,0:11:21.95,0:11:23.04,Default,Hiromu,0,0,0,,Masaki.
+Dialogue: 0,0:11:23.83,0:11:26.81,Default,Masaki,0,0,0,,Yeah. This is Kazuhiko-kun, \Nthe cousin I mentioned.
+Dialogue: 0,0:11:27.31,0:11:29.06,Default,Masaki,0,0,0,,Kazu-kun, my husband...
+Dialogue: 0,0:11:29.06,0:11:30.56,Default,Hiromu,0,0,0,,Fujiyoshi.
+Dialogue: 0,0:11:30.56,0:11:32.57,Default,Hiromu,0,0,0,,Thank you for having us today.
+Dialogue: 0,0:11:33.15,0:11:34.82,Default,Kazuhiko,0,0,0,,You're the husband?
+Dialogue: 0,0:11:36.56,0:11:40.42,Default,Kazuhiko,0,0,0,,I'm Masaki's cousin, Kazuhiko Ogiwara.
+Dialogue: 0,0:11:41.21,0:11:43.49,Default,Kazuhiko,0,0,0,,Thank you for coming such a long way.
+Dialogue: 0,0:11:44.07,0:11:45.83,Default,Kazuhiko,0,0,0,,I hope you enjoy your stay.
+Dialogue: 0,0:11:46.19,0:11:49.33,Default,Yuki,0,0,0,,This guy's kind of a drag.
+Dialogue: 0,0:11:49.33,0:11:51.33,sign_17007_220_Stare___,sign,0,0,0,,{\fad(525,1)\move(265,52,297,51,0,650)}Stare...
+Dialogue: 0,0:11:51.33,0:11:53.50,Default,Matsuo,0,0,0,,We're his friends.
+Dialogue: 0,0:11:53.50,0:11:55.34,Default,Matsuo,0,0,0,,Thanks for having us.
+Dialogue: 0,0:11:55.69,0:11:57.17,Default,Masaki,0,0,0,,I'm surprised you're here.
+Dialogue: 0,0:11:57.17,0:11:59.79,Default,Masaki,0,0,0,,I thought you didn't want to see me.
+Dialogue: 0,0:11:59.79,0:12:02.97,Default,Kazuhiko,0,0,0,,It didn't seem worth \Ngoing out of our way for,
+Dialogue: 0,0:12:02.97,0:12:04.50,Default,Kazuhiko,0,0,0,,but I happened to have a free moment.
+Dialogue: 0,0:12:04.50,0:12:05.85,Default,Kazuhiko,0,0,0,,I wanted to talk to you, too.
+Dialogue: 0,0:12:06.36,0:12:08.07,Default,Masaki,0,0,0,,I'm glad to have seen you, though.
+Dialogue: 0,0:12:08.39,0:12:10.35,Default,Masaki,0,0,0,,I always wanted to express my gratitude.
+Dialogue: 0,0:12:10.76,0:12:12.36,Default,Masaki,0,0,0,,Thank you for everything.
+Dialogue: 0,0:12:12.36,0:12:15.98,Default,Kazuhiko,0,0,0,,Wow. That wavy hair.
+Dialogue: 0,0:12:15.98,0:12:18.36,Default,Kazuhiko,0,0,0,,He looks just like you when you were little.
+Dialogue: 0,0:12:18.73,0:12:20.86,Default,Kazuhiko,0,0,0,,Guess he really is your kid.
+Dialogue: 0,0:12:22.19,0:12:24.37,Default,Kazuhiko,0,0,0,,You could've called, you know.
+Dialogue: 0,0:12:24.89,0:12:28.02,Default,Kazuhiko,0,0,0,,We used to be engaged, after all.
+Dialogue: 0,0:12:29.56,0:12:30.87,Default,Yuki,0,0,0,,E-Engaged?
+Dialogue: 0,0:12:32.16,0:12:34.38,Default,Kazuhiko,0,0,0,,What, he didn't mention it?
+Dialogue: 0,0:12:34.92,0:12:36.88,Default,Kazuhiko,0,0,0,,Guess I shouldn't have said anything.
+Dialogue: 0,0:12:37.49,0:12:38.72,Default,Masaki,0,0,0,,It's fine.
+Dialogue: 0,0:12:39.17,0:12:41.38,Default,Masaki,0,0,0,,It was a silly old verbal agreement.
+Dialogue: 0,0:12:41.38,0:12:44.90,Default,Masaki,0,0,0,,As you can see, I have a family now.
+Dialogue: 0,0:12:44.90,0:12:46.40,Default,Masaki,0,0,0,,You don't have to worry.
+Dialogue: 0,0:12:46.40,0:12:48.39,Default,Masaki,0,0,0,,I won't cause you any more trouble.
+Dialogue: 0,0:12:51.19,0:12:53.73,Default,Masaki,0,0,0,,What was it you wanted to \Ntalk about, though?
+Dialogue: 0,0:12:54.77,0:12:58.78,Default,Kazuhiko,0,0,0,,I've got the thing Dad \Nwanted to give you tomorrow.
+Dialogue: 0,0:12:58.78,0:13:01.03,Default,Masaki,0,0,0,,What? He didn't mention that to me...
+Dialogue: 0,0:13:01.77,0:13:03.99,Default,Kazuhiko,0,0,0,,I told him I'd pass it on.
+Dialogue: 0,0:13:04.45,0:13:09.00,Default,Kazuhiko,0,0,0,,Here. It's a letter from my aunt... \Nfrom your mother.
+Dialogue: 0,0:13:09.40,0:13:10.66,Default,Masaki,0,0,0,,A letter?
+Dialogue: 0,0:13:10.66,0:13:13.41,Default,Kazuhiko,0,0,0,,It's addressed to Dad, not to you,
+Dialogue: 0,0:13:14.07,0:13:16.62,Default,Kazuhiko,0,0,0,,but Dad said he wanted you to have it.
+Dialogue: 0,0:13:16.62,0:13:19.17,Default,Masaki,0,0,0,,I see. Thank you.
+Dialogue: 0,0:13:19.17,0:13:20.67,Default,Kazuhiko,0,0,0,,However...
+Dialogue: 0,0:13:21.45,0:13:26.45,Default,Kazuhiko,0,0,0,,I know what it says, and \Nyou won't be needing it anymore.
+Dialogue: 0,0:13:27.20,0:13:30.93,Default,Kazuhiko,0,0,0,,I have no intention of giving it to you.
+Dialogue: 0,0:13:32.05,0:13:34.22,flashback italics,Relative A,0,0,0,,Still, an omega?
+Dialogue: 0,0:13:34.22,0:13:35.57,flashback italics,Relative A,0,0,0,,Poor child.
+Dialogue: 0,0:13:35.57,0:13:36.96,flashback italics,Relative A,0,0,0,,He'll have a hard life.
+Dialogue: 0,0:13:36.96,0:13:40.07,flashback italics,Relative B,0,0,0,,Normally we'd have him marry \Nwithin his own type, but...
+Dialogue: 0,0:13:40.07,0:13:43.53,flashback italics,Relative B,0,0,0,,Then we'd never get the omega \Nout of the bloodline.
+Dialogue: 0,0:13:43.53,0:13:46.65,flashback italics,Relative A,0,0,0,,It's not easy to live a life alone.
+Dialogue: 0,0:13:47.03,0:13:48.44,flashback italics,Relative B,0,0,0,,That's right.
+Dialogue: 0,0:13:48.44,0:13:52.41,flashback italics,Relative B,0,0,0,,Let's make sure he's always got \Nfamily watching over him, then.
+Dialogue: 0,0:13:53.82,0:13:56.79,Default,Matsuo,0,0,0,,That's how you got engaged? Wow.
+Dialogue: 0,0:13:56.79,0:13:59.47,Default,Matsuo,0,0,0,,I had no idea people still did that.
+Dialogue: 0,0:13:59.47,0:14:01.05,Default,Masaki,0,0,0,,We weren't really engaged.
+Dialogue: 0,0:14:01.05,0:14:03.88,Default,Masaki,0,0,0,,It was just a verbal agreement \Namong adults over drinks.
+Dialogue: 0,0:14:04.38,0:14:06.52,Default,Masaki,0,0,0,,It wasn't anything formal.
+Dialogue: 0,0:14:06.52,0:14:08.85,Default,Hiromu,0,0,0,,And with the stupidest \Nmotivations, as usual.
+Dialogue: 0,0:14:08.85,0:14:14.52,Default,Masaki,0,0,0,,My parents were all for it, so as a child \NI sometimes took it seriously.
+Dialogue: 0,0:14:14.52,0:14:19.50,Default,Masaki,0,0,0,,But when I got a little older, \NI realized it was meaningless,
+Dialogue: 0,0:14:19.96,0:14:22.52,Default,Masaki,0,0,0,,and I'd genuinely forgot \Nabout it until recently.
+Dialogue: 0,0:14:23.31,0:14:25.91,Default,Masaki,0,0,0,,Sorry you had to find out about it this way.
+Dialogue: 0,0:14:25.91,0:14:27.25,Default,Hiromu,0,0,0,,It's okay.
+Dialogue: 0,0:14:27.25,0:14:29.88,Default,Hiromu,0,0,0,,Though that little brat \Nreally rubs me the wrong way.
+Dialogue: 0,0:14:30.87,0:14:35.12,Default,Yuki,0,0,0,,You think your cousin took \Nthe whole thing seriously,
+Dialogue: 0,0:14:35.12,0:14:37.38,Default,Yuki,0,0,0,,and he's been waiting for you all this time?
+Dialogue: 0,0:14:37.81,0:14:39.99,Default,Yuki,0,0,0,,Why else would he say \Nthat in front of Hiromu-san?
+Dialogue: 0,0:14:39.99,0:14:41.89,Default,Masaki,0,0,0,,It's the opposite, I think.
+Dialogue: 0,0:14:41.89,0:14:44.78,Default,Masaki,0,0,0,,He'd have been the one most bothered by it.
+Dialogue: 0,0:14:45.34,0:14:48.02,Default,Masaki,0,0,0,,I really did make a lot of trouble for him.
+Dialogue: 0,0:14:48.90,0:14:51.27,Default,Masaki,0,0,0,,I'm used to him saying mean things about me.
+Dialogue: 0,0:14:51.27,0:14:55.31,Default,Masaki,0,0,0,,I think his comments today \Nwere just more retaliation.
+Dialogue: 0,0:14:55.93,0:14:57.31,Default,Yuki,0,0,0,,That's so annoying.
+Dialogue: 0,0:14:57.31,0:14:59.27,Default,Hiromu,0,0,0,,I have my doubts.
+Dialogue: 0,0:14:59.79,0:15:05.39,Default,Yuki,0,0,0,,Then shouldn't you have taken \Nthe letter from him by force?
+Dialogue: 0,0:15:05.39,0:15:08.32,Default,Hiromu,0,0,0,,I wanted to avoid fighting \Nin front of the children.
+Dialogue: 0,0:15:08.85,0:15:11.45,Default,Hiromu,0,0,0,,We've arranged to discuss it after dinner.
+Dialogue: 0,0:15:11.83,0:15:12.83,Default,Hiromu,0,0,0,,That's good enough.
+Dialogue: 0,0:15:12.83,0:15:15.36,Default,Hikari,0,0,0,,Ma-cha, snack for you!
+Dialogue: 0,0:15:15.36,0:15:17.07,Default,Masaki,0,0,0,,Thank you, Hikari.
+Dialogue: 0,0:15:17.07,0:15:19.33,Default,Masaki,0,0,0,,But it's almost dinnertime.
+Dialogue: 0,0:15:19.59,0:15:21.82,Default,Hikari,0,0,0,,Hi-kun's full!
+Dialogue: 0,0:15:21.82,0:15:25.16,Default,Masaki,0,0,0,,Then I guess I'll eat all your dinner!
+Dialogue: 0,0:15:25.84,0:15:29.84,Default,Matsuo,0,0,0,,By the way, Masaki. \NHow do you feel about the letter?
+Dialogue: 0,0:15:31.27,0:15:33.68,Default,Matsuo,0,0,0,,He said it wasn't addressed to you, anyway.
+Dialogue: 0,0:15:33.68,0:15:36.77,Default,Matsuo,0,0,0,,If you don't really want it, \Nwhy not just let it go?
+Dialogue: 0,0:15:38.24,0:15:39.23,Default,Masaki,0,0,0,,I...
+Dialogue: 0,0:15:39.91,0:15:42.37,Default,Masaki,0,0,0,,I'd like to read it, if I could.
+Dialogue: 0,0:15:42.88,0:15:48.74,Default,Masaki,0,0,0,,If he read it and thinks I don't \Nneed it, he might be right,
+Dialogue: 0,0:15:49.43,0:15:52.14,Default,Masaki,0,0,0,,but I'm still a bit curious.
+Dialogue: 0,0:15:54.01,0:15:56.16,Default,Hiromu,0,0,0,,Let's get it and go home.
+Dialogue: 0,0:15:56.16,0:15:58.23,Default,Hikari,0,0,0,,Ma-cha! There, there!
+Dialogue: 0,0:15:58.23,0:16:00.67,Default,Hiromu,0,0,0,,Aren't you nice, Hikari?
+Dialogue: 0,0:16:00.67,0:16:02.12,Default,Masaki,0,0,0,,Thanks.
+Dialogue: 0,0:16:06.22,0:16:09.43,Default,Yuki,0,0,0,,Huh? Is Hikarin asleep already?
+Dialogue: 0,0:16:09.43,0:16:11.68,Default,Yuki,0,0,0,,He kept acting like he wanted to play longer.
+Dialogue: 0,0:16:12.11,0:16:13.77,Default,Masaki,0,0,0,,It was a long trip.
+Dialogue: 0,0:16:13.77,0:16:15.34,Default,Masaki,0,0,0,,He's probably tired out.
+Dialogue: 0,0:16:15.34,0:16:16.14,Default,Yuki,0,0,0,,Got it.
+Dialogue: 0,0:16:17.05,0:16:21.35,Default,Yuki,0,0,0,,The others have been going on about \Nthe room's architecture for a while.
+Dialogue: 0,0:16:21.35,0:16:23.15,Default,Masaki,0,0,0,,Just can't leave work at the office.
+Dialogue: 0,0:16:24.04,0:16:26.65,Default,Yuki,0,0,0,,He'll be coming by soon, right?
+Dialogue: 0,0:16:27.45,0:16:28.30,Default,Masaki,0,0,0,,Yeah.
+Dialogue: 0,0:16:28.30,0:16:30.89,Default,Yuki,0,0,0,,I hope you get the letter.
+Dialogue: 0,0:16:30.89,0:16:31.70,Default,Masaki,0,0,0,,Yeah.
+Dialogue: 0,0:16:33.18,0:16:39.66,Default,Yuki,0,0,0,,Hiromu-san said there was \Na reason you invited me.
+Dialogue: 0,0:16:41.06,0:16:42.67,Default,Yuki,0,0,0,,Can I ask what that is?
+Dialogue: 0,0:16:46.48,0:16:50.72,Default,Masaki,0,0,0,,My parents weren't omegas.
+Dialogue: 0,0:16:50.72,0:16:52.18,Default,Yuki,0,0,0,,Oh, I think I...
+Dialogue: 0,0:16:52.79,0:16:53.95,Default,Masaki,0,0,0,,You heard already?
+Dialogue: 0,0:16:53.95,0:16:57.18,Default,Masaki,0,0,0,,Thinking back, I think that \Nmade them more protective.
+Dialogue: 0,0:16:57.58,0:17:01.86,Default,Masaki,0,0,0,,They worked so hard, trying to keep me safe.
+Dialogue: 0,0:17:01.86,0:17:04.69,Default,Masaki,0,0,0,,But I just found it suffocating.
+Dialogue: 0,0:17:05.76,0:17:08.21,Default,Masaki,0,0,0,,I left home against their fervent objections.
+Dialogue: 0,0:17:08.64,0:17:12.95,Default,Masaki,0,0,0,,I wanted to be free, \Nand I wanted to free them, too.
+Dialogue: 0,0:17:14.08,0:17:18.38,Default,Masaki,0,0,0,,Back then, I thought that \Nwas best for both sides,
+Dialogue: 0,0:17:18.38,0:17:21.83,Default,Masaki,0,0,0,,but having children has been \Nchanging my thought process.
+Dialogue: 0,0:17:22.45,0:17:25.79,Default,Masaki,0,0,0,,Now I want them to see me for who I am.
+Dialogue: 0,0:17:26.40,0:17:31.31,Default,Yuki,0,0,0,,So when you visit their grave tomorrow, \Nyou're basically catching your parents up?
+Dialogue: 0,0:17:31.31,0:17:36.30,Default,Yuki,0,0,0,,Showing them what a happy life you have now?
+Dialogue: 0,0:17:36.30,0:17:37.46,Default,Masaki,0,0,0,,Yeah.
+Dialogue: 0,0:17:38.52,0:17:41.13,Default,Masaki,0,0,0,,That's why I wanted you here, too.
+Dialogue: 0,0:17:41.13,0:17:44.02,Default,Masaki,0,0,0,,I wanted to introduce them \Nto my precious friend.
+Dialogue: 0,0:17:48.42,0:17:50.53,Default,Masaki,0,0,0,,Sorry to call you in after work.
+Dialogue: 0,0:17:50.53,0:17:52.19,Default,Kazuhiko,0,0,0,,That's fine.
+Dialogue: 0,0:17:52.51,0:17:54.34,Default,Kazuhiko,0,0,0,,Your spouse is with you?
+Dialogue: 0,0:17:54.77,0:17:56.90,Default,Hiromu,0,0,0,,Would you prefer that I leave?
+Dialogue: 0,0:17:56.90,0:17:58.54,Default,Kazuhiko,0,0,0,,I'm indifferent.
+Dialogue: 0,0:17:59.24,0:18:01.54,Default,Kazuhiko,0,0,0,,I won't be handing it over, either way.
+Dialogue: 0,0:18:03.70,0:18:06.66,Default,Yuki,0,0,0,,We've gotta be ready \Nto step in at any minute!
+Dialogue: 0,0:18:06.66,0:18:08.70,Default,Matsuo,0,0,0,,You can probably chill out for now.
+Dialogue: 0,0:18:08.70,0:18:11.08,Default,Matsuo,0,0,0,,Let's try these local delicacies \NI bought earlier.
+Dialogue: 0,0:18:11.64,0:18:12.55,Default,Yuki,0,0,0,,I'm down.
+Dialogue: 0,0:18:12.55,0:18:16.05,Default,Kazuhiko,0,0,0,,Are you two... "mates"?
+Dialogue: 0,0:18:18.08,0:18:19.85,Default,Kazuhiko,0,0,0,,Was that too blunt?
+Dialogue: 0,0:18:20.28,0:18:23.02,Default,Kazuhiko,0,0,0,,I saw that thing on your neck earlier.
+Dialogue: 0,0:18:23.45,0:18:24.98,Default,Kazuhiko,0,0,0,,It's incredible.
+Dialogue: 0,0:18:24.98,0:18:29.87,Default,Kazuhiko,0,0,0,,So dramatic. A real Cinderella story, right?
+Dialogue: 0,0:18:30.63,0:18:32.99,Default,Kazuhiko,0,0,0,,You must be madly in love.
+Dialogue: 0,0:18:33.77,0:18:37.74,Default,Kazuhiko,0,0,0,,I never expected that for Masaki, \Nso it surprised me.
+Dialogue: 0,0:18:39.17,0:18:43.98,Default,Kazuhiko,0,0,0,,He always isolated himself \Nand preferred to be alone.
+Dialogue: 0,0:18:44.46,0:18:48.75,Default,Kazuhiko,0,0,0,,I told him again and again that \Nit wasn't good to be that way,
+Dialogue: 0,0:18:48.75,0:18:51.35,Default,Kazuhiko,0,0,0,,but he remained stubborn to the end.
+Dialogue: 0,0:18:52.01,0:18:55.43,Default,Kazuhiko,0,0,0,,The nature of your type's pretty amazing, huh?
+Dialogue: 0,0:18:55.43,0:18:57.72,Default,Kazuhiko,0,0,0,,Not that I'd understand, being a beta.
+Dialogue: 0,0:18:57.72,0:18:59.33,Default,Masaki,0,0,0,,What are you talking about?!
+Dialogue: 0,0:18:59.33,0:19:00.72,Default,Hiromu,0,0,0,,Now, now.
+Dialogue: 0,0:19:01.26,0:19:05.38,Default,Hiromu,0,0,0,,Let's leave the old, boring stories behind us.
+Dialogue: 0,0:19:05.38,0:19:10.72,Default,Hiromu,0,0,0,,Ogiwara-san. You still refuse \Nto hand the letter over?
+Dialogue: 0,0:19:12.04,0:19:17.61,Default,Hiromu,0,0,0,,Your family are the ones who invited us here, \Nso you can understand why he's upset.
+Dialogue: 0,0:19:17.61,0:19:22.52,Default,Hiromu,0,0,0,,Perhaps he would understand if you'd \Ngive us some reason, so if you please—
+Dialogue: 0,0:19:22.52,0:19:24.45,Default,Kazuhiko,0,0,0,,What the hell do you think the reason is?!
+Dialogue: 0,0:19:25.04,0:19:27.08,Default,Kazuhiko,0,0,0,,It's because {\i1}you're{\i0} here, obviously!
+Dialogue: 0,0:19:28.25,0:19:29.83,Default,Hiromu,0,0,0,,I see now.
+Dialogue: 0,0:19:33.28,0:19:34.30,Default,Masaki,0,0,0,,Kazu-kun?
+Dialogue: 0,0:19:35.08,0:19:36.25,Default,Masaki,0,0,0,,Wait!
+Dialogue: 0,0:19:37.60,0:19:41.39,Default,Kazuhiko,0,0,0,,Tell me. What drove you \Nto come home all of a sudden?
+Dialogue: 0,0:19:43.11,0:19:46.77,Default,Kazuhiko,0,0,0,,You haven't come home once \Nsince the stuff with your parents.
+Dialogue: 0,0:19:47.42,0:19:52.76,Default,Kazuhiko,0,0,0,,When Dad would invite you for a visit, \Nyou'd come up with pretexts to turn him down.
+Dialogue: 0,0:19:52.76,0:19:54.85,Default,Kazuhiko,0,0,0,,It's like you'd cut us off completely.
+Dialogue: 0,0:19:54.85,0:19:56.24,Default,Masaki,0,0,0,,I just...
+Dialogue: 0,0:19:57.04,0:20:01.74,italics,Masaki,0,0,0,,At the time, I genuinely wanted to \Ncut them all off and be alone.
+Dialogue: 0,0:20:02.23,0:20:06.79,Default,Kazuhiko,0,0,0,,Earlier... everything I said \Nwas correct, right?
+Dialogue: 0,0:20:06.79,0:20:11.00,Default,Kazuhiko,0,0,0,,We're the ones who actually understood you.
+Dialogue: 0,0:20:11.46,0:20:16.46,Default,Kazuhiko,0,0,0,,But you just ran away, came back \Nwith that wound on your neck...
+Dialogue: 0,0:20:17.28,0:20:18.69,Default,Kazuhiko,0,0,0,,Why?!
+Dialogue: 0,0:20:18.69,0:20:22.47,Default,Kazuhiko,0,0,0,,Finding yourself a "mate," choosing \Na hostile environment to live in...
+Dialogue: 0,0:20:23.31,0:20:25.97,Default,Kazuhiko,0,0,0,,What would your parents think if they knew?
+Dialogue: 0,0:20:26.41,0:20:29.98,Default,Kazuhiko,0,0,0,,They're the ones who wished \Nfor your happiness most of all!
+Dialogue: 0,0:20:29.98,0:20:31.48,Default,Masaki,0,0,0,,You're wrong!
+Dialogue: 0,0:20:31.48,0:20:32.86,Default,Masaki,0,0,0,,I...
+Dialogue: 0,0:20:34.57,0:20:35.86,Default,Yuki,0,0,0,,Masaki-san!
+Dialogue: 0,0:20:38.73,0:20:42.10,Default,Yuki,0,0,0,,Hey, you! Why'd you have to \Nsay those awful things?!
+Dialogue: 0,0:20:42.10,0:20:43.87,Default,Yuki,0,0,0,,Why'd you just assume you're right?!
+Dialogue: 0,0:20:44.26,0:20:47.08,Default,Yuki,0,0,0,,Is that how you've always talked to him?!
+Dialogue: 0,0:20:47.68,0:20:49.31,Default,Yuki,0,0,0,,He's always smiling around us, so...
+Dialogue: 0,0:20:49.31,0:20:52.46,Default,Yuki,0,0,0,,Why? Why do you have to \Nact like he's miserable?!
+Dialogue: 0,0:20:53.42,0:20:57.13,Default,Kazuhiko,0,0,0,,You sure talk like you know \Na lot about him, don't you?
+Dialogue: 0,0:20:57.87,0:20:59.57,Default,Matsuo,0,0,0,,Calm down, now.
+Dialogue: 0,0:21:00.09,0:21:05.21,Default,Kazuhiko,0,0,0,,But I guess you wouldn't talk like that if \Nthings hadn't been pretty good between you.
+Dialogue: 0,0:21:05.69,0:21:06.75,Default,Kazuhiko,0,0,0,,Right?
+Dialogue: 0,0:21:07.45,0:21:11.10,Default,Kazuhiko,0,0,0,,Well, mister husband?\N You've been quiet for a while.
+Dialogue: 0,0:21:11.10,0:21:12.96,Default,Kazuhiko,0,0,0,,Go ahead. Tell me.
+Dialogue: 0,0:21:14.07,0:21:16.00,Default,Kazuhiko,0,0,0,,What do you think?
+Dialogue: 0,0:21:17.00,0:21:19.55,Default,Yuki,0,0,0,,Say something, Hiromu-san!
+Dialogue: 0,0:21:21.17,0:21:24.32,Default,Hiromu,0,0,0,,Well, he's had his share of hard times.
+Dialogue: 0,0:21:24.32,0:21:28.75,Default,Hiromu,0,0,0,,Marrying me has opened him up \Nto more chances at misery.
+Dialogue: 0,0:21:29.88,0:21:32.18,Default,Hiromu,0,0,0,,When we got together, \Nit was like we were on the run.
+Dialogue: 0,0:21:32.18,0:21:34.03,Default,Hiromu,0,0,0,,No one celebrated our union.
+Dialogue: 0,0:21:34.03,0:21:36.22,Default,Hiromu,0,0,0,,We didn't even have a ceremony.
+Dialogue: 0,0:21:36.85,0:21:41.42,Default,Hiromu,0,0,0,,It took a long time before \Nmy parents accepted him.
+Dialogue: 0,0:21:42.53,0:21:43.78,Default,Kazuhiko,0,0,0,,I thought so.
+Dialogue: 0,0:21:44.14,0:21:45.19,Default,Hiromu,0,0,0,,So what?
+Dialogue: 0,0:21:46.70,0:21:48.68,Default,Hiromu,0,0,0,,What does that matter?
+Dialogue: 0,0:21:50.59,0:21:54.19,Default,Hiromu,0,0,0,,You say the same things the people I hate do.
+Dialogue: 0,0:21:54.90,0:22:00.90,Default,Hiromu,0,0,0,,Did you think Masaki was so weak and pitiful, \Nyou'd always have to protect him?
+Dialogue: 0,0:22:01.27,0:22:02.33,Default,Hiromu,0,0,0,,Let's hear it.
+Dialogue: 0,0:22:02.79,0:22:06.37,Default,Hiromu,0,0,0,,What makes you think {\i1}you{\i0} \Nunderstand him so well?
+Dialogue: 0,0:22:08.03,0:22:10.41,Default,Hiromu,0,0,0,,Do you know what to do to make him happy?
+Dialogue: 0,0:22:10.41,0:22:12.91,top,Hiromu,0,0,0,,What makes him sad, what makes him suffer?
+Dialogue: 0,0:22:13.38,0:22:16.58,top,Hiromu,0,0,0,,And there's so much I still don't know, \Neven after so much time with him.
+Dialogue: 0,0:22:17.30,0:22:22.53,top,Hiromu,0,0,0,,But you people open your mouths, \Nand all you talk about is "type" and "nature."
+Dialogue: 0,0:22:23.64,0:22:26.04,top,Hiromu,0,0,0,,Use your mouth to talk to him instead.
+Dialogue: 0,0:22:26.46,0:22:28.22,top,Hiromu,0,0,0,,Use your eyes to look at him, and think!
+Dialogue: 0,0:22:29.27,0:22:31.68,top,Hiromu,0,0,0,,Both of you are human beings.
+Dialogue: 0,0:22:33.83,0:22:34.92,top,Kazuhiko,0,0,0,,I...
+Dialogue: 0,0:22:36.18,0:22:37.65,top,Yuki,0,0,0,,Hiromu-san...
+Dialogue: 0,0:22:37.65,0:22:39.98,italicstop,Matsuo,0,0,0,,Well, he's mostly just \Nventing old grudges, but...
+Dialogue: 0,0:22:40.52,0:22:43.76,top,Matsuo,0,0,0,,They're the words of a man \Nfighting his own instincts.
+Dialogue: 0,0:22:43.76,0:22:44.99,Default,Matsuo,0,0,0,,Powerful stuff.
+Dialogue: 0,0:22:45.34,0:22:47.99,top,Hiromu,0,0,0,,He came back here for his own reasons.
+Dialogue: 0,0:22:47.99,0:22:49.84,top,Hiromu,0,0,0,,I won't let you stop him.
+Dialogue: 0,0:22:49.84,0:22:52.50,top,Hiromu,0,0,0,,We will be taking that letter back with us.
+Dialogue: 0,0:22:56.02,0:22:57.20,Default,Kazuhiko,0,0,0,,Damn it.
+Dialogue: 0,0:23:00.91,0:23:03.24,flashbackitalicstop,Kazuhiko,0,0,0,,What would your parents think if they knew?
+Dialogue: 0,0:23:07.68,0:23:09.52,top,Masaki,0,0,0,,Hina? You woke up?
+Dialogue: 0,0:23:10.40,0:23:14.13,top,Masaki,0,0,0,,Play nice, now. You'll wake your brother up.
+Dialogue: 0,0:23:19.18,0:23:21.24,italicstop,Masaki,0,0,0,,Why couldn't I say it?
+Dialogue: 0,0:23:22.07,0:23:24.69,italicstop,Masaki,0,0,0,,That I'm happy despite all that...
+Dialogue: 0,0:23:26.18,0:23:29.52,top,Masaki,0,0,0,,I'm sorry I couldn't argue back.
+Dialogue: 0,0:23:31.77,0:23:34.35,flashbackitalicstop,Yuki,0,0,0,,You're basically catching your parents up?
+Dialogue: 0,0:23:36.21,0:23:37.45,top,Masaki,0,0,0,,I'm sorry.
+

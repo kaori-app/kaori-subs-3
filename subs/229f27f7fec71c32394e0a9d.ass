@@ -1,0 +1,473 @@
+[Script Info]
+Title: English (US)
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: main,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: OP_ED,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,20,0
+Style: italicstop,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: flashback,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: flashback italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: flashbacktop,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: flashbackitalicstop,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: EpTitle,Verdana,10,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,1,0,2,30,30,20,1
+Style: Signs,Trebuchet MS,24,&H00020108,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,30,30,106,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:11.59,0:00:13.95,main,Alice,0,0,0,,Good morning, Your Grace.
+Dialogue: 0,0:00:13.95,0:00:14.76,main,Duke,0,0,0,,So close.
+Dialogue: 0,0:00:15.47,0:00:17.02,main,Duke,0,0,0,,You're still here, too!
+Dialogue: 0,0:00:17.02,0:00:19.03,main,Alice,0,0,0,,I won't ever disappear again.
+Dialogue: 0,0:00:22.02,0:00:26.29,EpTitle,sign,0,0,0,,{\fad(1,328)\blur2\pos(130.04,294.247)}Episode 36\N{\fs18\fscx80}The Duke of Death and His Maid
+Dialogue: 0,0:00:26.29,0:00:29.34,main,Duke,0,0,0,,Now then, good morning, Alice.
+Dialogue: 0,0:00:29.71,0:00:32.12,main,Alice,0,0,0,,Good morning, Your Grace.
+Dialogue: 0,0:00:32.12,0:00:33.99,main,Duke,0,0,0,,Would you stop that?
+Dialogue: 0,0:00:33.99,0:00:36.70,main,Duke,0,0,0,,I'm going to lose my title soon.
+Dialogue: 0,0:00:37.17,0:00:40.64,main,Duke,0,0,0,,And, um... I'd like it if \Nyou called me by my name.
+Dialogue: 0,0:00:41.72,0:00:42.66,main,Alice,0,0,0,,Master Victor?
+Dialogue: 0,0:00:46.08,0:00:47.63,main,Duke,0,0,0,,You don't need to call me "master".
+Dialogue: 0,0:00:48.04,0:00:52.44,main,Alice,0,0,0,,No, it would make me blush, so I'll \Nkeep it like this for a while.
+Dialogue: 0,0:00:52.44,0:00:53.85,main,Alice,0,0,0,,Master Victor.
+Dialogue: 0,0:00:53.85,0:00:55.07,main,Alice,0,0,0,,Master Victor.
+Dialogue: 0,0:00:56.42,0:00:58.13,main,Alice,0,0,0,,It feels strange.
+Dialogue: 0,0:00:58.13,0:00:59.10,main,Duke,0,0,0,,Say it more.
+Dialogue: 0,0:00:59.55,0:01:00.81,main,Alice,0,0,0,,Master Victor.
+Dialogue: 0,0:01:01.36,0:01:02.71,main,Alice,0,0,0,,Master Victor.
+Dialogue: 0,0:01:02.71,0:01:03.85,main,Duke,0,0,0,,Once more.
+Dialogue: 0,0:01:04.28,0:01:06.65,main,Alice,0,0,0,,Today you're heading to the family home.
+Dialogue: 0,0:01:06.65,0:01:09.19,main,Alice,0,0,0,,You need to get ready.
+Dialogue: 0,0:01:09.41,0:01:13.44,main,Duke,0,0,0,,I'm sure Mother will be mad.
+Dialogue: 0,0:01:13.69,0:01:15.61,main,Alice,0,0,0,,Shall I go with you?
+Dialogue: 0,0:01:16.34,0:01:17.95,main,Duke,0,0,0,,No, it's fine.
+Dialogue: 0,0:01:18.47,0:01:20.54,main,Duke,0,0,0,,I'll go let her scold me on my own.
+Dialogue: 0,0:01:21.11,0:01:24.16,main,Duke,0,0,0,,I owe her that much, I think.
+Dialogue: 0,0:01:32.18,0:01:34.59,main,Duke,0,0,0,,So, you see, well...
+Dialogue: 0,0:01:34.93,0:01:36.71,main,Duke,0,0,0,,I'm marrying Alice!
+Dialogue: 0,0:01:37.07,0:01:38.55,main,Duke,0,0,0,,I renounce my inheritance!
+Dialogue: 0,0:01:39.25,0:01:40.43,main,Duke,0,0,0,,I'm sorry.
+Dialogue: 0,0:01:40.43,0:01:42.21,main,Gerbera,0,0,0,,I assumed you'd say that.
+Dialogue: 0,0:01:44.03,0:01:48.63,main,Gerbera,0,0,0,,After our talk the night of the dance party,\N I knew how strong your feelings were.
+Dialogue: 0,0:01:49.44,0:01:51.05,main,Gerbera,0,0,0,,I spoke about it with Sharon, too.
+Dialogue: 0,0:01:51.58,0:01:55.66,main,Gerbera,0,0,0,,I told her we have to change the old rules.
+Dialogue: 0,0:01:55.66,0:02:00.03,main,Sharon,0,0,0,,That's right. It's sad that you can't \Nbe married when you're in love!
+Dialogue: 0,0:02:00.64,0:02:02.69,main,Gerbera,0,0,0,,I'll be giving the family \Ninheritance to Walter.
+Dialogue: 0,0:02:03.15,0:02:06.08,main,Gerbera,0,0,0,,You've been away from \Nnoble society for so long,
+Dialogue: 0,0:02:06.08,0:02:08.53,main,Gerbera,0,0,0,,that in a way, he's more \Nsuited to it than you.
+Dialogue: 0,0:02:09.98,0:02:11.62,main,Duke,0,0,0,,You're really okay with this?
+Dialogue: 0,0:02:11.98,0:02:14.46,main,Duke,0,0,0,,I came here expecting you'd \Nnever want to see me again.
+Dialogue: 0,0:02:15.17,0:02:17.92,main,Gerbera,0,0,0,,The happiness of you children...
+Dialogue: 0,0:02:19.36,0:02:21.16,main,Gerbera,0,0,0,,is my happiness.
+Dialogue: 0,0:02:31.19,0:02:35.54,main,Gerbera,0,0,0,,Since you'll be leaving the family, \Nyou'll have to leave the villa.
+Dialogue: 0,0:02:35.95,0:02:36.73,main,Gerbera,0,0,0,,That's okay, right?
+Dialogue: 0,0:02:37.13,0:02:38.05,main,Duke,0,0,0,,Yes.
+Dialogue: 0,0:02:38.05,0:02:42.46,main,Duke,0,0,0,,But I'd like to use it for the \Nwedding. Can it be after that?
+Dialogue: 0,0:02:42.46,0:02:43.69,main,Gerbera,0,0,0,,Of course.
+Dialogue: 0,0:02:43.69,0:02:48.56,main,Gerbera,0,0,0,,And tell Rob that if he'd like \Nto come back, we'll be waiting.
+Dialogue: 0,0:02:48.56,0:02:50.62,main,Gerbera,0,0,0,,He's free to make \Nwhatever decision he likes.
+Dialogue: 0,0:02:51.01,0:02:52.08,main,Duke,0,0,0,,I'll tell him.
+Dialogue: 0,0:02:57.26,0:02:58.59,main,Walter,0,0,0,,You're leaving already?
+Dialogue: 0,0:02:58.59,0:03:00.91,main,Duke,0,0,0,,Yeah. I said everything\NI came here to say.
+Dialogue: 0,0:03:01.30,0:03:02.98,main,Duke,0,0,0,,Thank you so much, Walter.
+Dialogue: 0,0:03:04.18,0:03:06.75,main,Walter,0,0,0,,I did it all for myself.
+Dialogue: 0,0:03:07.61,0:03:09.70,main,Walter,0,0,0,,I'm not a spare anymore.
+Dialogue: 0,0:03:09.70,0:03:11.27,main,Walter,0,0,0,,So I can say what I truly feel...
+Dialogue: 0,0:03:12.17,0:03:15.98,main,Walter,0,0,0,,"I'm glad your curse is broken. And \Ncongratulations on your marriage, Brother."
+Dialogue: 0,0:03:16.57,0:03:17.97,main,Duke,0,0,0,,Walter...?
+Dialogue: 0,0:03:17.97,0:03:18.94,main,Duke,0,0,0,,Thank you.
+Dialogue: 0,0:03:18.94,0:03:22.84,main,Walter,0,0,0,,And so starting today, I am the heir!
+Dialogue: 0,0:03:22.84,0:03:26.01,main,Walter,0,0,0,,Kneel before me!
+Dialogue: 0,0:03:26.99,0:03:29.42,main,Keto,0,0,0,,Just one step left, huh?
+Dialogue: 0,0:03:29.42,0:03:34.97,main,Teto,0,0,0,,The last step is to kiss a human, and then \Nyou can become a human, right, Daleth?
+Dialogue: 0,0:03:34.97,0:03:36.21,main,Daleth,0,0,0,,Yes, but...
+Dialogue: 0,0:03:36.93,0:03:41.08,flashback,Walter,0,0,0,,If you're willing to marry me, \Nthen ask me for a kiss again.
+Dialogue: 0,0:03:41.97,0:03:46.18,main,Daleth,0,0,0,,That's what he said, but I \Ndon't know if he remembers.
+Dialogue: 0,0:03:46.18,0:03:48.71,main,Daleth,0,0,0,,Maybe he didn't really mean it...
+Dialogue: 0,0:03:48.71,0:03:51.18,main,Keto,0,0,0,,Why not go see for yourself?
+Dialogue: 0,0:03:51.82,0:03:55.07,main,Daleth,0,0,0,,Um, could I kiss you?
+Dialogue: 0,0:03:55.07,0:03:57.90,main,Daleth,0,0,0,,Oh, and are you still cool \Nwith the marriage thing?
+Dialogue: 0,0:03:57.90,0:04:00.86,main,Daleth,0,0,0,,Eww! No way can I do that!
+Dialogue: 0,0:04:00.86,0:04:02.61,main,Teto,0,0,0,,Cheer up, Daleth.
+Dialogue: 0,0:04:02.61,0:04:03.30,Signs,sign,0,0,0,,{\an1\c&HB9B2FF&\3c&H9359B9&}She's so cute!
+Dialogue: 0,0:04:02.61,0:04:04.13,Signs,sign,0,0,0,,{\an1\c&HB9B2FF&\3c&H9359B9&}Swimsuit!
+Dialogue: 0,0:04:02.61,0:04:04.56,Signs,sign,0,0,0,,{\an1\c&HB9B2FF&\3c&H9359B9&}Daleth!
+Dialogue: 0,0:04:02.61,0:04:04.56,Signs,sign,0,0,0,,{\an1\c&HB9B2FF&\3c&H9359B9&}GoGo Daleth!
+Dialogue: 0,0:04:03.13,0:04:08.06,main,Teto,0,0,0,,The guys on my Witches' World \Nlivestream are cheering you on, see?
+Dialogue: 0,0:04:03.72,0:04:06.22,Signs,sign,0,0,0,,{\an1\c&HB9B2FF&\3c&H9359B9&}You can do it, Daleth!
+Dialogue: 0,0:04:04.05,0:04:05.72,Signs,sign,0,0,0,,{\an1\c&HB9B2FF&\3c&H9359B9&}I'm so jealous!
+Dialogue: 0,0:04:04.42,0:04:07.05,Signs,sign,0,0,0,,{\an1\c&HB9B2FF&\3c&H9359B9&}It'll be fine! {a: there's more kanji on this line}
+Dialogue: 0,0:04:05.05,0:04:07.55,Signs,sign,0,0,0,,{\an1\c&HB9B2FF&\3c&H9359B9&}Daleth! Daleth! Daleth!
+Dialogue: 0,0:04:05.59,0:04:07.55,Signs,sign,0,0,0,,{\an1\c&HB9B2FF&\3c&H9359B9&}Kiss! Kiss!
+Dialogue: 0,0:04:05.59,0:04:10.33,Signs,sign,0,0,0,,{\an1\c&HB9B2FF&\3c&H9359B9&}It'll be fine!
+Dialogue: 0,0:04:06.01,0:04:07.80,Signs,sign,0,0,0,,{\an1\c&HB9B2FF&\3c&H9359B9&}Let's celebrate when you kiss!
+Dialogue: 0,0:04:06.01,0:04:08.30,Signs,sign,0,0,0,,{\an1\c&HB9B2FF&\3c&H9359B9&}I'm sure they're waiting!
+Dialogue: 0,0:04:06.22,0:04:09.72,Signs,sign,0,0,0,,{\an1\c&HB9B2FF&\3c&H9359B9&}Keto-chin's hair is so cute.
+Dialogue: 0,0:04:06.34,0:04:08.76,Signs,sign,0,0,0,,{\an1\c&HB9B2FF&\3c&H9359B9&}You can do it, Daleth!
+Dialogue: 0,0:04:08.06,0:04:09.49,main,Daleth,0,0,0,,Livestream?
+Dialogue: 0,0:04:08.18,0:04:10.01,Signs,sign,0,0,0,,{\an1\c&HB9B2FF&\3c&H9359B9&}Cheer up!
+Dialogue: 0,0:04:08.64,0:04:10.33,Signs,sign,0,0,0,,{\an1\c&HB9B2FF&\3c&H9359B9&}I want to be the sand.
+Dialogue: 0,0:04:09.49,0:04:10.33,main,Daleth,0,0,0,,Why are you streaming?
+Dialogue: 0,0:04:10.91,0:04:12.87,main,Keto,0,0,0,,Gyaru are open about everything!
+Dialogue: 0,0:04:12.87,0:04:16.08,main,Sade,0,0,0,,Daleth's finally going to be human, huh?
+Dialogue: 0,0:04:16.08,0:04:17.19,Signs,sign,0,0,0,,{\an1\c&HB9B2FF&\3c&H9359B9&}Awesome!
+Dialogue: 0,0:04:16.08,0:04:17.45,main,Daleth,0,0,0,,Sade!
+Dialogue: 0,0:04:16.08,0:04:18.81,Signs,sign,0,0,0,,{\an1\c&HB9B2FF&\3c&H9359B9&}Best ep ever!
+Dialogue: 0,0:04:16.08,0:04:20.69,Signs,sign,0,0,0,,{\an1\c&HB9B2FF&\3c&H9359B9&}Sade! Daleth!
+Dialogue: 0,0:04:16.56,0:04:18.19,Signs,sign,0,0,0,,{\an1\c&HB9B2FF&\3c&H9359B9&}Best sisters!
+Dialogue: 0,0:04:17.02,0:04:19.65,Signs,sign,0,0,0,,{\an1\c&HB9B2FF&\3c&H9359B9&}Saaaadddeee!
+Dialogue: 0,0:04:17.45,0:04:23.05,main,Sade,0,0,0,,You're serious about this, so I won't try \Nto stop you, but it's tough being human.
+Dialogue: 0,0:04:17.52,0:04:19.77,Signs,sign,0,0,0,,{\an1\c&HB9B2FF&\3c&H9359B9&}She's beautiful
+Dialogue: 0,0:04:17.77,0:04:23.05,Signs,sign,0,0,0,,{\an1\c&HB9B2FF&\3c&H9359B9&}Sade!
+Dialogue: 0,0:04:18.15,0:04:20.48,Signs,sign,0,0,0,,{\an1\c&HB9B2FF&\3c&H9359B9&}There's a rabbit, too
+Dialogue: 0,0:04:18.40,0:04:21.19,Signs,sign,0,0,0,,{\an1\c&HB9B2FF&\3c&H9359B9&}I love you!
+Dialogue: 0,0:04:18.52,0:04:20.15,Signs,sign,0,0,0,,{\an1\c&HB9B2FF&\3c&H9359B9&}Great
+Dialogue: 0,0:04:18.65,0:04:21.78,Signs,sign,0,0,0,,{\an1\c&HB9B2FF&\3c&H9359B9&}The boss!
+Dialogue: 0,0:04:18.94,0:04:21.61,Signs,sign,0,0,0,,{\an1\c&HB9B2FF&\3c&H9359B9&}I love you!
+Dialogue: 0,0:04:20.73,0:04:22.61,Signs,sign,0,0,0,,{\an1\c&HB9B2FF&\3c&H9359B9&}So peaceful
+Dialogue: 0,0:04:20.94,0:04:23.05,Signs,sign,0,0,0,,{\an1\c&HB9B2FF&\3c&H9359B9&}Today's gonna be a good day
+Dialogue: 0,0:04:22.07,0:04:23.05,Signs,sign,0,0,0,,{\an1\c&HB9B2FF&\3c&H9359B9&}Today's great
+Dialogue: 0,0:04:24.07,0:04:25.76,main,Sade,0,0,0,,You can't use magic.
+Dialogue: 0,0:04:26.01,0:04:28.47,main,Sade,0,0,0,,And your lifespan is much shorter.
+Dialogue: 0,0:04:29.60,0:04:35.44,main,Sade,0,0,0,,It makes me sad now just thinking of \Nhow little time we'll have together.
+Dialogue: 0,0:04:38.69,0:04:40.50,main,Daleth,0,0,0,,I love you, Sade.
+Dialogue: 0,0:04:40.88,0:04:42.86,main,Sade,0,0,0,,Me too, Daleth.
+Dialogue: 0,0:04:42.86,0:04:47.07,main,Sade,0,0,0,,But time only means something \Nbecause it's not limitless, right?
+Dialogue: 0,0:04:47.97,0:04:51.99,main,Sade,0,0,0,,I'll keep on loving you as best I can.
+Dialogue: 0,0:04:51.99,0:04:54.14,main,Sade,0,0,0,,Be happy, Daleth.
+Dialogue: 0,0:04:54.60,0:04:55.84,main,Sade,0,0,0,,Sister...
+Dialogue: 0,0:04:56.59,0:04:58.57,main,Sade,0,0,0,,But will I be okay?
+Dialogue: 0,0:04:58.57,0:05:03.71,main,Sade,0,0,0,,He's a noble. Even if I become human,\N I don't know if they'll let me marry him.
+Dialogue: 0,0:05:04.19,0:05:06.43,main,Sade,0,0,0,,I'll make them let you!
+Dialogue: 0,0:05:06.43,0:05:10.47,main,Sade,0,0,0,,I'm a million times more \Nimportant than any human noble!
+Dialogue: 0,0:05:10.84,0:05:12.09,main,Daleth,0,0,0,,Thank you.
+Dialogue: 0,0:05:12.09,0:05:12.68,main,Daleth,0,0,0,,But...
+Dialogue: 0,0:05:13.36,0:05:16.91,top,Daleth,0,0,0,,The idea of the kiss just \Nfreaks me out so much!
+Dialogue: 0,0:05:13.41,0:05:16.75,Signs,sign,0,0,0,,{\fs17\pos(317.714,281.429)}The idea of the kiss just freaks me out so much!
+Dialogue: 0,0:05:18.14,0:05:19.79,main,Teto,0,0,0,,Why are you burying your head in the sand?
+Dialogue: 0,0:05:19.79,0:05:24.50,main,Keto,0,0,0,,Daleth, the rest of the witches \Nare giving you ideas for the kiss.
+Dialogue: 0,0:05:27.10,0:05:28.06,main,Daleth,0,0,0,,Everyone!
+Dialogue: 0,0:05:28.38,0:05:31.14,main,Sade,0,0,0,,They're cheering on Daleth's love, right?
+Dialogue: 0,0:05:31.14,0:05:32.41,main,Sade,0,0,0,,That makes me happy.
+Dialogue: 0,0:05:37.08,0:05:38.17,main,Daleth,0,0,0,,Thank you.
+Dialogue: 0,0:05:38.59,0:05:40.88,main,Daleth,0,0,0,,I'll put your opinions to good use.
+Dialogue: 0,0:05:49.03,0:05:50.59,main,Ringmaster,0,0,0,,It's been a long time.
+Dialogue: 0,0:05:50.83,0:05:53.02,main,Ringmaster,0,0,0,,I'm happy to see you again.
+Dialogue: 0,0:05:53.02,0:05:54.81,main,Zain,0,0,0,,You work things out with your family?
+Dialogue: 0,0:05:55.27,0:05:56.32,main,Duke,0,0,0,,Mostly, yeah.
+Dialogue: 0,0:05:56.75,0:05:59.37,main,Duke,0,0,0,,The paperwork to leave the \Nfamily is almost done.
+Dialogue: 0,0:05:59.72,0:06:02.31,main,Duke,0,0,0,,I know I can trust Walter \Nto take over for me.
+Dialogue: 0,0:06:03.15,0:06:05.86,main,Zain,0,0,0,,You seem different somehow.
+Dialogue: 0,0:06:05.86,0:06:07.31,main,Zain,0,0,0,,'Cause you're not a virgin anymore?
+Dialogue: 0,0:06:07.31,0:06:08.40,main,Duke,0,0,0,,No!
+Dialogue: 0,0:06:08.40,0:06:11.38,main,Duke,0,0,0,,We promised to not even \Nkiss until the wedding.
+Dialogue: 0,0:06:11.38,0:06:12.70,main,Zain,0,0,0,,Seriously? Really?
+Dialogue: 0,0:06:12.70,0:06:14.12,main,Zain,0,0,0,,Are you a saint or something?
+Dialogue: 0,0:06:14.85,0:06:16.12,main,Duke,0,0,0,,In exchange...
+Dialogue: 0,0:06:16.90,0:06:20.31,main,Duke,0,0,0,,She lets me rest my head \Non her lap every day.
+Dialogue: 0,0:06:20.31,0:06:21.77,main,Duke,0,0,0,,It's so relaxing.
+Dialogue: 0,0:06:21.77,0:06:22.38,main,Zain,0,0,0,,No fair!
+Dialogue: 0,0:06:22.66,0:06:24.34,main,Zain,0,0,0,,That's no fair!
+Dialogue: 0,0:06:24.69,0:06:28.13,main,Ringmaster,0,0,0,,So? I heard you wanted to talk to me?
+Dialogue: 0,0:06:28.13,0:06:29.12,main,Ringmaster,0,0,0,,About what?
+Dialogue: 0,0:06:29.87,0:06:33.32,main,Duke,0,0,0,,Actually, I want to move into town.
+Dialogue: 0,0:06:33.90,0:06:38.23,main,Duke,0,0,0,,I want to work in music, \Nwhich has always been my dream.
+Dialogue: 0,0:06:38.92,0:06:42.98,main,Duke,0,0,0,,Everyone in this town is nice, \Nand they understand music.
+Dialogue: 0,0:06:44.20,0:06:46.69,main,Duke,0,0,0,,I won't have my family\Nsupporting me anymore.
+Dialogue: 0,0:06:46.69,0:06:48.44,main,Duke,0,0,0,,I'll work my hardest.
+Dialogue: 0,0:06:48.92,0:06:54.23,main,Duke,0,0,0,,And I wanted to ask you about finding a \Nhouse, since you probably know the town well.
+Dialogue: 0,0:06:54.23,0:06:57.35,main,Ringmaster,0,0,0,,Sure. I'll find one that allows for pianos.
+Dialogue: 0,0:06:57.74,0:07:00.54,main,Ringmaster,0,0,0,,I'll ask an orchestra I know \Nif they need a pianist, too.
+Dialogue: 0,0:07:00.54,0:07:01.76,main,Duke,0,0,0,,Thank you!
+Dialogue: 0,0:07:02.43,0:07:04.58,main,Zain,0,0,0,,What happens to the mansion you live in now?
+Dialogue: 0,0:07:04.58,0:07:06.91,main,Duke,0,0,0,,They're going to renovate it \Nand use it as a vacation home.
+Dialogue: 0,0:07:06.91,0:07:09.51,main,Duke,0,0,0,,Mother wanted to stay \Nthere once in a while.
+Dialogue: 0,0:07:09.51,0:07:12.01,main,Duke,0,0,0,,It's easy for us to visit, too.
+Dialogue: 0,0:07:12.01,0:07:15.33,main,Zain,0,0,0,,Which means they aren't \Ncutting you off totally.
+Dialogue: 0,0:07:15.33,0:07:16.99,main,Zain,0,0,0,,All that hard work paid off.
+Dialogue: 0,0:07:17.33,0:07:19.83,main,Duke,0,0,0,,It's thanks to you and Cuff.
+Dialogue: 0,0:07:19.83,0:07:21.44,main,Duke,0,0,0,,I'm really grateful.
+Dialogue: 0,0:07:23.97,0:07:25.60,main,Zain,0,0,0,,The lap thing pisses me off.
+Dialogue: 0,0:07:25.60,0:07:27.41,main,Duke,0,0,0,,Is now the time to say that?
+Dialogue: 0,0:07:27.41,0:07:29.53,main,Zain,0,0,0,,What are the others up to?
+Dialogue: 0,0:07:29.53,0:07:33.12,main,Zain,0,0,0,,Sade hasn't apologized for \Nkicking the crap out of me yet.
+Dialogue: 0,0:07:33.12,0:07:35.03,main,Duke,0,0,0,,I haven't seen her either.
+Dialogue: 0,0:07:35.03,0:07:39.64,main,Duke,0,0,0,,I'm planning on asking how she's doing \Nwhen I send the wedding invitation.
+Dialogue: 0,0:07:40.11,0:07:41.58,main,Ringmaster,0,0,0,,Is Amelia coming?
+Dialogue: 0,0:07:42.07,0:07:43.12,main,Duke,0,0,0,,I don't know.
+Dialogue: 0,0:07:43.12,0:07:44.50,main,Duke,0,0,0,,I'll invite her.
+Dialogue: 0,0:07:44.50,0:07:46.54,main,Ringmaster,0,0,0,,I hope she's doing well.
+Dialogue: 0,0:07:55.03,0:07:56.50,main,Cuff,0,0,0,,Well, Alice?
+Dialogue: 0,0:07:56.50,0:07:57.18,main,Alice,0,0,0,,Oh, my.
+Dialogue: 0,0:07:57.87,0:07:59.78,main,Cuff,0,0,0,,It's changed a lot, right?
+Dialogue: 0,0:07:59.78,0:08:04.14,main,Cuff,0,0,0,,We did renovations so that even \Nmore people could enjoy it!
+Dialogue: 0,0:08:04.38,0:08:05.96,main,Alice,0,0,0,,How wonderful.
+Dialogue: 0,0:08:05.96,0:08:09.07,main,Alice,0,0,0,,I remember when you let us help you.
+Dialogue: 0,0:08:10.21,0:08:11.57,main,Hugo,0,0,0,,Alice?
+Dialogue: 0,0:08:12.59,0:08:13.96,main,Hugo,0,0,0,,It's been a long time.
+Dialogue: 0,0:08:13.96,0:08:15.74,main,Alice,0,0,0,,Oh, Hugo!
+Dialogue: 0,0:08:16.27,0:08:18.12,main,Alice,0,0,0,,Have you gotten a little taller?
+Dialogue: 0,0:08:18.12,0:08:19.15,main,Hugo,0,0,0,,You can tell?
+Dialogue: 0,0:08:19.15,0:08:20.58,main,Hugo,0,0,0,,It's just a little for now,
+Dialogue: 0,0:08:20.58,0:08:22.45,main,Hugo,0,0,0,,but someday I'll be taller than Zain!
+Dialogue: 0,0:08:22.45,0:08:24.17,main,Hugo,0,0,0,,Zain!
+Dialogue: 0,0:08:25.16,0:08:27.48,main,Hugo,0,0,0,,You're getting married, right?
+Dialogue: 0,0:08:27.48,0:08:28.87,main,Hugo,0,0,0,,Congratulations, really.
+Dialogue: 0,0:08:28.87,0:08:29.67,main,Hugo,0,0,0,,Be happy.
+Dialogue: 0,0:08:30.36,0:08:31.92,main,Alice,0,0,0,,Thank you.
+Dialogue: 0,0:08:36.95,0:08:41.91,main,Alice,0,0,0,,Looking at the members of \NGemini makes you happy, huh?
+Dialogue: 0,0:08:41.91,0:08:44.14,main,Cuff,0,0,0,,Yeah, they're my family, \Nand I'm proud of them!
+Dialogue: 0,0:08:46.88,0:08:48.26,main,Duke,0,0,0,,Alice!
+Dialogue: 0,0:08:48.26,0:08:49.27,main,Alice,0,0,0,,Master Victor!
+Dialogue: 0,0:08:49.74,0:08:51.17,main,Duke,0,0,0,,I missed you!
+Dialogue: 0,0:08:51.17,0:08:53.47,main,Alice,0,0,0,,I missed you, too.
+Dialogue: 0,0:08:53.79,0:08:56.02,main,Zain,0,0,0,,It's like you haven't seen \Neach other for three years.
+Dialogue: 0,0:08:56.46,0:08:57.62,main,Cuff,0,0,0,,Who's "Victor"?
+Dialogue: 0,0:08:57.62,0:08:58.85,main,Ringmaster,0,0,0,,I don't know.
+Dialogue: 0,0:08:58.85,0:09:00.80,main,Duke,0,0,0,,We'll be going, then.
+Dialogue: 0,0:09:00.80,0:09:02.04,main,Ringmaster,0,0,0,,Oh, one last thing.
+Dialogue: 0,0:09:07.71,0:09:09.33,main,Ringmaster,0,0,0,,We promised, right?
+Dialogue: 0,0:09:13.77,0:09:16.59,main,Duke,0,0,0,,I didn't think you remembered.
+Dialogue: 0,0:09:17.55,0:09:19.60,main,Ringmaster,0,0,0,,I don't forget the important things.
+Dialogue: 0,0:09:20.95,0:09:23.54,main,Ringmaster,0,0,0,,I'm looking forward to your marriage.
+Dialogue: 0,0:09:24.83,0:09:25.82,main,Duke,0,0,0,,Thank you.
+Dialogue: 0,0:09:30.63,0:09:34.48,main,Gerbera,0,0,0,,The young lady of the Baley household \Nis quite cute, isn't she?
+Dialogue: 0,0:09:35.13,0:09:37.71,main,Gerbera,0,0,0,,And the young Miss Hargot is intelligent.
+Dialogue: 0,0:09:37.71,0:09:40.43,main,Gerbera,0,0,0,,Young Miss Russel is known for her kindness.
+Dialogue: 0,0:09:40.43,0:09:42.20,main,Walter,0,0,0,,Yes, of course...
+Dialogue: 0,0:09:42.45,0:09:44.41,main,Gerbera,0,0,0,,Are you taking this seriously?
+Dialogue: 0,0:09:44.78,0:09:45.97,main,Walter,0,0,0,,Of course.
+Dialogue: 0,0:09:45.97,0:09:49.35,main,Walter,0,0,0,,But there's no hurry to get married.
+Dialogue: 0,0:09:49.35,0:09:51.62,main,Gerbera,0,0,0,,I can't have you thinking like that.
+Dialogue: 0,0:09:51.62,0:09:54.88,main,Gerbera,0,0,0,,You're the official heir now.
+Dialogue: 0,0:09:55.69,0:09:59.34,main,Gerbera,0,0,0,,Marrying and carrying on the family \Nname is an important part of your job.
+Dialogue: 0,0:10:00.84,0:10:04.26,main,Gerbera,0,0,0,,Do you like the girl who came \Nto the dance party with you?
+Dialogue: 0,0:10:04.83,0:10:07.52,main,Walter,0,0,0,,Yes. Her name is Daleth.
+Dialogue: 0,0:10:07.87,0:10:08.71,main,Gerbera,0,0,0,,I see.
+Dialogue: 0,0:10:09.06,0:10:12.53,main,Gerbera,0,0,0,,You'll have to introduce\Nus and tell me about her family.
+Dialogue: 0,0:10:13.01,0:10:14.37,main,Gerbera,0,0,0,,That's enough for today.
+Dialogue: 0,0:10:14.37,0:10:15.98,main,Walter,0,0,0,,Yes, I will soon.
+Dialogue: 0,0:10:17.63,0:10:21.12,italics,Walter,0,0,0,,Introduce her? I haven't seen her lately...
+Dialogue: 0,0:10:21.83,0:10:23.27,italics,Walter,0,0,0,,Maybe she's busy?
+Dialogue: 0,0:10:23.87,0:10:26.39,italics,Walter,0,0,0,,Maybe she's forgotten about \Nthe kiss and the marriage?
+Dialogue: 0,0:10:26.87,0:10:28.54,italics,Walter,0,0,0,,Maybe she rejected me.
+Dialogue: 0,0:10:30.83,0:10:34.85,main,Gerbera,0,0,0,,So you're Daleth's older sister?
+Dialogue: 0,0:10:34.85,0:10:39.02,main,Sade,0,0,0,,Yes, my sister and Walter seem \Nto be getting along splendidly,
+Dialogue: 0,0:10:39.02,0:10:40.88,main,Sade,0,0,0,,so we came to introduce ourselves.
+Dialogue: 0,0:10:41.53,0:10:45.12,main,Sade,0,0,0,,Oh, and if you're worried about our family \Nlineage, we clear that hurdle fine.
+Dialogue: 0,0:10:45.12,0:10:50.89,main,Sade,0,0,0,,We're the bosses of an entire \Ncountry... Royals, in a way!
+Dialogue: 0,0:10:52.11,0:10:53.27,main,Gerbera,0,0,0,,I see.
+Dialogue: 0,0:10:54.02,0:10:58.60,main,Sade,0,0,0,,I have some personality issues, \Nbut Daleth is a kind, honest girl.
+Dialogue: 0,0:10:59.01,0:11:01.25,main,Sade,0,0,0,,I hope you'll consider her.
+Dialogue: 0,0:11:02.19,0:11:04.74,main,Gerbera,0,0,0,,I raised Walter strictly.
+Dialogue: 0,0:11:05.52,0:11:08.20,main,Gerbera,0,0,0,,I trust his ability to judge someone.
+Dialogue: 0,0:11:08.77,0:11:12.20,main,Gerbera,0,0,0,,I'm sure he'll choose someone appropriate,
+Dialogue: 0,0:11:12.20,0:11:14.43,main,Gerbera,0,0,0,,both in terms of social \Nstanding and personality.
+Dialogue: 0,0:11:15.64,0:11:19.42,main,Gerbera,0,0,0,,He just told me he likes Daleth.
+Dialogue: 0,0:11:19.97,0:11:27.15,main,Gerbera,0,0,0,,If Walter... if my child chooses Daleth, \Nthen I will respect his choice.
+Dialogue: 0,0:11:27.88,0:11:29.60,main,Gerbera,0,0,0,,I'm sure that's the best choice.
+Dialogue: 0,0:11:30.29,0:11:32.24,italics,Sade,0,0,0,,There's no deception in her words.
+Dialogue: 0,0:11:32.58,0:11:35.26,italics,Sade,0,0,0,,I remember when she married \Ninto this family.
+Dialogue: 0,0:11:35.26,0:11:38.07,italics,Sade,0,0,0,,She was awkward, but always serious.
+Dialogue: 0,0:11:40.28,0:11:43.49,main,Sade,0,0,0,,All right. I'll be going, then.
+Dialogue: 0,0:11:53.50,0:11:56.70,top,Sharon,0,0,0,,Gerbera, for tonight's dinner...
+Dialogue: 0,0:11:55.27,0:12:00.30,italics,Sade,0,0,0,,Oh, no. I missed my chance \Nto apologize to Sharon!
+Dialogue: 0,0:12:00.99,0:12:04.91,main,Daleth,0,0,0,,Um, do you remember what I said about \Nneeding a kiss to become human?
+Dialogue: 0,0:12:04.91,0:12:06.76,main,Walter,0,0,0,,Of course I do.
+Dialogue: 0,0:12:09.69,0:12:11.51,main,Daleth,0,0,0,,Um, how did it go again?
+Dialogue: 0,0:12:11.51,0:12:12.50,main,Walter,0,0,0,,What's that?
+Dialogue: 0,0:12:12.50,0:12:15.69,main,Daleth,0,0,0,,Um, this is... To tell you the truth,
+Dialogue: 0,0:12:15.69,0:12:19.48,main,Daleth,0,0,0,,the other witches all thought \Nof a way for me to kiss you.
+Dialogue: 0,0:12:21.00,0:12:22.51,main,Daleth,0,0,0,,Sorry for deciding on my own.
+Dialogue: 0,0:12:22.87,0:12:25.11,main,Walter,0,0,0,,Everyone loves you, right?
+Dialogue: 0,0:12:26.52,0:12:31.11,main,Daleth,0,0,0,,And so, everyone thought up \Na romantic first kiss.
+Dialogue: 0,0:12:32.83,0:12:35.42,main,Daleth,0,0,0,,I'd like to do them all, to be fair, but...
+Dialogue: 0,0:12:33.06,0:12:33.56,Signs,sign,0,0,0,,{\fs18\pos(316.571,36.857)}...meet up at the bottom of the swamp. Drink the swamp water, and then each of you can recite 100,000 things you like as you go for a walk.
+Dialogue: 0,0:12:33.56,0:12:34.06,Signs,sign,0,0,0,,{\fs18\pos(316.571,36.857)}...and it's also fun to fall down the canyon. For a date, you need yummy food and a view of the night. After the meal you can 2466755832738651...
+Dialogue: 0,0:12:34.06,0:12:34.56,Signs,sign,0,0,0,,{\fs18\pos(316.571,36.857)}...I like food with needles in it, and weird organs. It would make me happy if you could eat them together. I have a spot I recommend for a night view...
+Dialogue: 0,0:12:34.56,0:12:35.06,Signs,sign,0,0,0,,{\fs18\pos(316.571,36.857)}...in the shape of a mountain, and you can stab yourselves on the pointy rock and gaze out at the incredible view.
+Dialogue: 0,0:12:35.06,0:12:35.56,Signs,sign,0,0,0,,{\fs18\pos(316.571,36.857)}...blind you, so you can wash your eyes in the black sea to cure them. If the sea's in a good mood, you'll get better. By that time it'll be good...
+Dialogue: 0,0:12:35.56,0:12:36.06,Signs,sign,0,0,0,,{\fs18\pos(316.571,36.857)}...Go to a graveyard. Graveyard dates are big deal for witches. They're romantic with all those ghosts flying around. I slept...
+Dialogue: 0,0:12:36.06,0:12:36.56,Signs,sign,0,0,0,,{\fs18\pos(316.571,36.857)}...great great great great grandpa came back as a ghost. Make sure Walter isn't pulled under one of the graves...
+Dialogue: 0,0:12:36.11,0:12:37.21,main,Walter,0,0,0,,All of these?
+Dialogue: 0,0:12:36.56,0:12:37.06,Signs,sign,0,0,0,,{\fs18\pos(315.428,74.571)}...eat together. The second meal you can... it'll make a fun date if you do it together. \NCapture pumpkins and cook them in a cauldron.... Be careful they like eyeballs. My great great great...
+Dialogue: 0,0:12:37.06,0:12:37.56,Signs,sign,0,0,0,,{\fs18\pos(316.571,36.857)}Now go someplace you can play. There's a fun... If you get carried off, you won't come back alive, though...
+Dialogue: 0,0:12:37.56,0:12:38.06,Signs,sign,0,0,0,,{\fs18\pos(316.571,36.857)}You can find out their fate at... is also a fun thing to play.\NThere's also sweets...
+Dialogue: 0,0:12:37.76,0:12:40.74,main,Daleth,0,0,0,,I did the math, and it would \Ntake about 25 years.
+Dialogue: 0,0:12:38.06,0:12:38.56,Signs,sign,0,0,0,,{\fs18\pos(316.571,36.857)}Oh, Walter doesn't eat many sweets, does he? They serve the coffee at ... C so it melts your tongue. Wait for it to cool...
+Dialogue: 0,0:12:38.56,0:12:39.06,Signs,sign,0,0,0,,{\fs18\pos(316.571,36.857)}...something horrible will happen. If you drink at precisely 444C, it's actually amazing. It's not fortune-telling, it's magic, so it really works...
+Dialogue: 0,0:12:39.06,0:12:39.56,Signs,sign,0,0,0,,{\fs18\pos(316.571,36.857)}...Everybody's a zombie, but there are all these cute fish, and you can hold hands... The zombie fish will attack
+Dialogue: 0,0:12:39.56,0:12:40.06,Signs,sign,0,0,0,,{\fs18\pos(318.857,76.857)}...so you should try to dodge. You could attack them back but they're zombies so... Oh, and the vampire's castle is a tourist spot... \N...think humans are food, so not a good idea. The two of you can walk together forever until you can't see it anymore...
+Dialogue: 0,0:12:40.06,0:12:40.57,Signs,sign,0,0,0,,{\fs18\pos(316.571,36.857)}It would be great if he learned more about the Witches' World. It will take ... years to do it all, but it's worth the trouble...
+Dialogue: 0,0:12:40.57,0:12:41.13,Signs,sign,0,0,0,,{\fad(1,559)\fs18\pos(316.571,36.857)}...can explain that after the explanation of your date plan... snaps all the leg bones and it's still black...
+Dialogue: 0,0:12:42.14,0:12:43.09,main,Walter,0,0,0,,Let's do it now.
+Dialogue: 0,0:12:48.10,0:12:48.78,main,Daleth,0,0,0,,Okay.
+Dialogue: 0,0:12:50.26,0:12:52.97,main,Walter,0,0,0,,I've always loved you.
+Dialogue: 0,0:12:56.43,0:12:58.65,main,Viola,0,0,0,,They're kissing! Kissing!
+Dialogue: 0,0:13:05.16,0:13:06.61,main,Walter,0,0,0,,Her magic? Oh, no!
+Dialogue: 0,0:13:13.25,0:13:14.62,main,Walter,0,0,0,,Sade...
+Dialogue: 0,0:13:15.55,0:13:19.58,main,Sade,0,0,0,,We don't want it infecting \Nsomeone, so I destroyed it!
+Dialogue: 0,0:13:25.35,0:13:26.84,main,Daleth,0,0,0,,I can't use my magic!
+Dialogue: 0,0:13:27.84,0:13:29.72,main,Daleth,0,0,0,,I can't use it, Sister!
+Dialogue: 0,0:13:30.21,0:13:32.56,main,Keto,0,0,0,,I don't feel any magic from Daleth!
+Dialogue: 0,0:13:32.56,0:13:33.94,main,Teto,0,0,0,,It worked.
+Dialogue: 0,0:13:33.94,0:13:36.23,main,Sade,0,0,0,,Come on. It's not us you \Nshould be talking to.
+Dialogue: 0,0:13:39.39,0:13:40.44,main,Daleth,0,0,0,,Walter!
+Dialogue: 0,0:13:40.87,0:13:45.53,main,Daleth,0,0,0,,I love you more than anyone in the world!
+Dialogue: 0,0:13:45.53,0:13:48.89,main,Daleth,0,0,0,,I love you!
+Dialogue: 0,0:13:48.89,0:13:53.67,italics,Daleth,0,0,0,,Walter! I love you!
+Dialogue: 0,0:13:50.46,0:13:51.45,top,Keto,0,0,0,,Looking good!
+Dialogue: 0,0:13:50.46,0:13:54.20,main,Viola,0,0,0,,Ah, young love...
+Dialogue: 0,0:13:57.95,0:14:00.71,main,Rob,0,0,0,,I'm so happy!
+Dialogue: 0,0:14:05.10,0:14:07.55,main,Duke,0,0,0,,I always wanted to do this for you.
+Dialogue: 0,0:14:07.93,0:14:10.51,main,Duke,0,0,0,,Thank you for all you did to raise me.
+Dialogue: 0,0:14:10.51,0:14:11.52,main,Rob,0,0,0,,Not at all.
+Dialogue: 0,0:14:11.52,0:14:13.39,main,Rob,0,0,0,,I'm a happy man.
+Dialogue: 0,0:14:15.24,0:14:17.60,main,Duke,0,0,0,,Did you decide what you'll do now?
+Dialogue: 0,0:14:19.06,0:14:21.06,main,Rob,0,0,0,,Not yet, no.
+Dialogue: 0,0:14:22.02,0:14:26.43,main,Duke,0,0,0,,It may be selfish, but I'd like the \Nthree of us to still live together.
+Dialogue: 0,0:14:27.07,0:14:29.60,main,Duke,0,0,0,,I can't imagine life without you.
+Dialogue: 0,0:14:30.45,0:14:33.71,main,Duke,0,0,0,,Well, Viola probably wants \Nyou to go live with her.
+Dialogue: 0,0:14:34.34,0:14:38.11,main,Duke,0,0,0,,If you want to continue being \Na butler, that might be best.
+Dialogue: 0,0:14:38.11,0:14:41.08,main,Rob,0,0,0,,What job I have doesn't matter to me.
+Dialogue: 0,0:14:41.29,0:14:43.78,main,Rob,0,0,0,,It also sounds fun to borrow \Nthose strange glasses,
+Dialogue: 0,0:14:43.78,0:14:49.00,main,Rob,0,0,0,,and journey with the master and Liz.
+Dialogue: 0,0:14:49.00,0:14:50.05,main,Duke,0,0,0,,Is that enough?
+Dialogue: 0,0:14:50.05,0:14:53.38,main,Rob,0,0,0,,Yes, I feel much better.
+Dialogue: 0,0:14:53.78,0:14:57.77,main,Rob,0,0,0,,I'm a blessed man\Nto have so many choices.
+Dialogue: 0,0:14:58.49,0:15:01.52,main,Rob,0,0,0,,Life is fun at any age.
+Dialogue: 0,0:15:05.64,0:15:09.47,main,Duke,0,0,0,,I hope the way I said it \Ndidn't put pressure on him.
+Dialogue: 0,0:15:10.27,0:15:12.64,main,Duke,0,0,0,,I want Rob to live the way he wants to.
+Dialogue: 0,0:15:13.47,0:15:16.97,main,Alice,0,0,0,,Rob is someone who can \Nput his own needs first.
+Dialogue: 0,0:15:16.97,0:15:18.50,main,Alice,0,0,0,,I'm sure it'll be fine.
+Dialogue: 0,0:15:19.01,0:15:20.37,main,Duke,0,0,0,,This is from Nico and the others.
+Dialogue: 0,0:15:22.30,0:15:24.58,main,Duke,0,0,0,,"Thank you for the\Ninvitation to your wedding."
+Dialogue: 0,0:15:25.07,0:15:29.76,main,Nico,0,0,0,,I'm afraid that in my current physical \Ncondition, coming to town would be difficult.
+Dialogue: 0,0:15:31.36,0:15:34.12,main,Nico,0,0,0,,I'll send some flowers instead.
+Dialogue: 0,0:15:34.85,0:15:36.61,main,Nico,0,0,0,,Congratulations on \Nyour upcoming marriage.
+Dialogue: 0,0:15:36.61,0:15:38.90,main,Ichi,0,0,0,,Use nicer handwriting!
+Dialogue: 0,0:15:38.90,0:15:42.08,main,Flea,0,0,0,,I want a letter from \Nyou too, Brother Nico.
+Dialogue: 0,0:15:43.00,0:15:46.90,main,Nico,0,0,0,,I'm looking forward to \Nseeing them all someday.
+Dialogue: 0,0:15:46.90,0:15:48.78,main,Ichi,0,0,0,,As are the two of us.
+Dialogue: 0,0:15:48.78,0:15:51.61,main,Flea,0,0,0,,I want your autograph, too.
+Dialogue: 0,0:15:51.61,0:15:55.12,main,Duke,0,0,0,,"Take good care of yourself. Nico."
+Dialogue: 0,0:15:56.11,0:15:58.15,main,Alice,0,0,0,,And this is from Evelyn.
+Dialogue: 0,0:15:58.90,0:16:01.12,main,Alice,0,0,0,,She expresses her regrets \Nat not being able to attend,
+Dialogue: 0,0:16:01.12,0:16:06.33,main,Alice,0,0,0,,and says that she's starting to study \Nso that she can really be a novelist.
+Dialogue: 0,0:16:06.33,0:16:08.80,main,Duke,0,0,0,,That's amazing! I'll do my best, too.
+Dialogue: 0,0:16:09.10,0:16:12.76,main,Alice,0,0,0,,And this is from Philip.
+Dialogue: 0,0:16:13.18,0:16:15.71,main,Duke,0,0,0,,He answered us...
+Dialogue: 0,0:16:16.76,0:16:19.93,italics,Philip,0,0,0,,Victor, first, my congratulations \Non your marriage.
+Dialogue: 0,0:16:20.77,0:16:25.73,italics,Philip,0,0,0,,I've always wanted to apologize for the \Nhorrible things I said to you back then.
+Dialogue: 0,0:16:26.16,0:16:30.06,italics,Philip,0,0,0,,I was so afraid of the curse that I \Ndidn't think about your feelings.
+Dialogue: 0,0:16:30.51,0:16:31.44,italics,Philip,0,0,0,,I'm sorry.
+Dialogue: 0,0:16:32.13,0:16:35.74,italics,Philip,0,0,0,,My sister and I will both \Nbe attending the ceremony.
+Dialogue: 0,0:16:35.74,0:16:40.27,italics,Philip,0,0,0,,Let me give you my blessings, and \Napologies, like I used to as your friend.
+Dialogue: 0,0:16:40.70,0:16:43.11,main,Duke,0,0,0,,He doesn't need to apologize, though.
+Dialogue: 0,0:16:43.92,0:16:46.48,main,Duke,0,0,0,,Especially if he'll be my friend again.
+Dialogue: 0,0:16:47.33,0:16:48.88,main,Alice,0,0,0,,You seem happy.
+Dialogue: 0,0:16:49.10,0:16:49.85,main,Duke,0,0,0,,Yeah.
+Dialogue: 0,0:16:50.22,0:16:51.59,main,Duke,0,0,0,,I really am happy.
+Dialogue: 0,0:16:55.95,0:16:58.97,main,Duke,0,0,0,,Father looked like he was doing well.
+Dialogue: 0,0:16:58.97,0:17:01.18,main,Gerbera,0,0,0,,He was happy to see you.
+Dialogue: 0,0:17:01.55,0:17:03.20,main,Gerbera,0,0,0,,It always bothered him.
+Dialogue: 0,0:17:03.20,0:17:06.00,main,Gerbera,0,0,0,,"When is Victor's curse going \Nto be broken?" he'd ask.
+Dialogue: 0,0:17:06.00,0:17:09.39,main,Duke,0,0,0,,I'm glad I can finally give him good news.
+Dialogue: 0,0:17:09.39,0:17:11.72,main,Duke,0,0,0,,And he accepted my selfishness, too.
+Dialogue: 0,0:17:12.43,0:17:17.11,main,Gerbera,0,0,0,,If Walter takes over the family, \NI'll finally be able to relax.
+Dialogue: 0,0:17:18.25,0:17:21.08,main,Gerbera,0,0,0,,I'll be able to come here more often, too.
+Dialogue: 0,0:17:24.51,0:17:27.95,italics,Duke,0,0,0,,I didn't know Mother could\Nmake an expression like that.
+Dialogue: 0,0:17:29.67,0:17:30.68,main,Duke,0,0,0,,What's that flower?
+Dialogue: 0,0:17:30.99,0:17:32.02,main,Gerbera,0,0,0,,A viola.
+Dialogue: 0,0:17:32.02,0:17:33.55,main,Gerbera,0,0,0,,Your sister's named after these.
+Dialogue: 0,0:17:34.40,0:17:36.74,main,Gerbera,0,0,0,,A viola is small, but lives \Nlife to the fullest...
+Dialogue: 0,0:17:36.74,0:17:38.58,main,Gerbera,0,0,0,,It looks down like it's embarrassed...
+Dialogue: 0,0:17:38.95,0:17:40.30,main,Gerbera,0,0,0,,Such a cute flower.
+Dialogue: 0,0:17:45.15,0:17:47.48,main,Gerbera,0,0,0,,Take care of your appearance.
+Dialogue: 0,0:17:48.19,0:17:50.87,main,Gerbera,0,0,0,,Or don't blame me if Alice \Ndecides to dump you.
+Dialogue: 0,0:17:52.89,0:17:53.91,main,Gerbera,0,0,0,,Victor?
+Dialogue: 0,0:17:54.24,0:17:59.07,main,Duke,0,0,0,,I'm sorry... I always thought \Nyou didn't care about me.
+Dialogue: 0,0:18:00.15,0:18:01.39,main,Duke,0,0,0,,But I was wrong.
+Dialogue: 0,0:18:01.39,0:18:04.07,main,Duke,0,0,0,,I was just scared of you, that's all.
+Dialogue: 0,0:18:04.87,0:18:08.83,main,Duke,0,0,0,,I used the curse as an excuse. \NI didn't try to believe in you.
+Dialogue: 0,0:18:11.61,0:18:15.74,main,Duke,0,0,0,,You were waiting for me \Nfor so long, and I... I...
+Dialogue: 0,0:18:15.74,0:18:18.03,main,Gerbera,0,0,0,,Your hair's always been a mess.
+Dialogue: 0,0:18:18.57,0:18:22.67,main,Gerbera,0,0,0,,You've always been such a crybaby...
+Dialogue: 0,0:18:28.51,0:18:29.98,main,Gerbera,0,0,0,,and ever so, so kind.
+Dialogue: 0,0:18:34.41,0:18:37.95,main,Cuff,0,0,0,,How can you oversleep on such \Nan important day, lazy butt?
+Dialogue: 0,0:18:37.95,0:18:40.48,main,Zain,0,0,0,,I was up too late practicing my speech.
+Dialogue: 0,0:18:40.48,0:18:45.17,main,Cuff,0,0,0,,And don't you have anything \Nto say about my outfit?
+Dialogue: 0,0:18:45.17,0:18:47.57,main,Zain,0,0,0,,Y-You look super cute.
+Dialogue: 0,0:18:51.33,0:18:53.65,main,Viola,0,0,0,,This is for me?
+Dialogue: 0,0:18:53.65,0:18:57.30,main,Rob,0,0,0,,Yes. I'm sorry it took until today,
+Dialogue: 0,0:18:57.30,0:19:00.19,main,Rob,0,0,0,,but this is my thanks for the \Nhandkerchief you gave me before.
+Dialogue: 0,0:19:00.59,0:19:02.08,main,Viola,0,0,0,,It's so cute!
+Dialogue: 0,0:19:02.08,0:19:02.72,main,Viola,0,0,0,,Thank you!
+Dialogue: 0,0:19:03.07,0:19:08.21,main,Rob,0,0,0,,Think of me when you see it, and put \Nit up somewhere in your room, perhaps.
+Dialogue: 0,0:19:10.44,0:19:14.11,main,Viola,0,0,0,,So you're not coming back, then.
+Dialogue: 0,0:19:14.55,0:19:17.92,main,Rob,0,0,0,,No. I appreciate the invitation, of course,
+Dialogue: 0,0:19:17.92,0:19:22.32,main,Rob,0,0,0,,but I can't leave His Grace and Alice.
+Dialogue: 0,0:19:22.84,0:19:26.65,main,Rob,0,0,0,,I want to keep watching over them.
+Dialogue: 0,0:19:26.65,0:19:30.60,main,Viola,0,0,0,,Okay, but I'll come to see you every day!
+Dialogue: 0,0:19:30.91,0:19:32.33,main,Rob,0,0,0,,I'll be waiting.
+Dialogue: 0,0:19:32.83,0:19:37.80,main,Rob,0,0,0,,Mistress Viola, have you thought \Nabout your future at all?
+Dialogue: 0,0:19:38.02,0:19:43.62,main,Viola,0,0,0,,It makes me happy when the things \NI do give someone else confidence.
+Dialogue: 0,0:19:44.40,0:19:48.79,main,Viola,0,0,0,,Making clothes, putting on their \Nmakeup, doing their hair...
+Dialogue: 0,0:19:48.79,0:19:51.77,main,Viola,0,0,0,,That's all it takes to \Nmake everyone so happy.
+Dialogue: 0,0:19:51.77,0:19:55.04,main,Viola,0,0,0,,I don't know if it's my future, \Nsince it's just a hobby.
+Dialogue: 0,0:19:55.04,0:19:58.98,main,Viola,0,0,0,,But someday I want to have a job \Nthat encourages other people.
+Dialogue: 0,0:19:59.29,0:20:01.59,main,Rob,0,0,0,,That's a wonderful dream.
+Dialogue: 0,0:20:01.59,0:20:02.70,main,Viola,0,0,0,,Really?
+Dialogue: 0,0:20:04.33,0:20:05.86,main,Ringmaster,0,0,0,,I'm surprised.
+Dialogue: 0,0:20:05.86,0:20:08.37,main,Amelia,0,0,0,,Sade used her magic.
+Dialogue: 0,0:20:09.01,0:20:10.08,main,Amelia,0,0,0,,Do I look weird?
+Dialogue: 0,0:20:10.29,0:20:12.29,main,Ringmaster,0,0,0,,No, you look wonderful, Amelia.
+Dialogue: 0,0:20:12.64,0:20:14.04,main,Amelia,0,0,0,,I-I do?
+Dialogue: 0,0:20:15.92,0:20:17.59,main,Ringmaster,0,0,0,,I touched you!
+Dialogue: 0,0:20:19.61,0:20:22.40,main,Sade,0,0,0,,I always felt I owed you an apology.
+Dialogue: 0,0:20:22.98,0:20:24.80,main,Sade,0,0,0,,But I kept missing my chance.
+Dialogue: 0,0:20:25.30,0:20:27.76,main,Sade,0,0,0,,So today, I want to be done with that.
+Dialogue: 0,0:20:28.56,0:20:30.91,main,Sade,0,0,0,,I was jealous of you.
+Dialogue: 0,0:20:31.25,0:20:35.14,main,Sade,0,0,0,,It felt like you came out of \Nnowhere and stole Victor from me.
+Dialogue: 0,0:20:35.14,0:20:37.23,main,Sade,0,0,0,,So I tested you, in essence.
+Dialogue: 0,0:20:37.75,0:20:42.01,flashback,Sade,0,0,0,,Take a bite from this apple, \Nand you'll sleep forever.
+Dialogue: 0,0:20:42.01,0:20:46.28,flashback,Sade,0,0,0,,But in exchange, I'll heal your \Ndaughter's illness for good.
+Dialogue: 0,0:20:46.28,0:20:48.45,flashback,Sade,0,0,0,,Which will you choose?
+Dialogue: 0,0:20:54.04,0:20:58.22,main,Sade,0,0,0,,I apologize for cursing you and \Nputting you into a long slumber.
+Dialogue: 0,0:20:58.83,0:20:59.93,main,Sade,0,0,0,,I'm sorry.
+Dialogue: 0,0:21:00.55,0:21:02.67,main,Sharon,0,0,0,,I'm grateful to you.
+Dialogue: 0,0:21:02.67,0:21:06.63,main,Sharon,0,0,0,,Because you kept your \Npromise and cured Alice.
+Dialogue: 0,0:21:07.26,0:21:12.68,main,Sharon,0,0,0,,If you really hated me, you \Ncould've refused to help her.
+Dialogue: 0,0:21:12.68,0:21:15.85,main,Sharon,0,0,0,,But you kept your promise.
+Dialogue: 0,0:21:16.58,0:21:19.86,main,Sharon,0,0,0,,Thanks to you, \NAlice reunited with His Grace.
+Dialogue: 0,0:21:20.27,0:21:22.30,main,Sharon,0,0,0,,The two of them fell in love.
+Dialogue: 0,0:21:22.69,0:21:24.34,main,Sharon,0,0,0,,Thank you, Sade!
+Dialogue: 0,0:21:24.34,0:21:28.32,main,Sade,0,0,0,,W-Well, let's be friends again.
+Dialogue: 0,0:21:28.59,0:21:29.78,main,Sharon,0,0,0,,Sure thing!
+Dialogue: 0,0:21:29.78,0:21:32.05,main,Sharon,0,0,0,,Now, the ceremony is beginning!
+Dialogue: 0,0:21:32.05,0:21:33.49,main,Sharon,0,0,0,,Let's hurry!
+Dialogue: 0,0:21:34.03,0:21:37.73,italics,Sade,0,0,0,,She always gets close to you so fast.
+Dialogue: 0,0:23:02.42,0:23:05.18,italics,Narr,0,0,0,,Can you imagine having once led a life
+Dialogue: 0,0:23:05.55,0:23:12.03,italics,Narr,0,0,0,,where you couldn't even \Ntouch the person you loved?
+Dialogue: 0,0:23:12.42,0:23:18.67,italics,Narr,0,0,0,,The curse the witch laid upon him caused \Nhim to take the lives of any he touched.
+Dialogue: 0,0:23:18.67,0:23:23.59,italics,Narr,0,0,0,,His own mother distanced herself from him,\N his friends called him a monster...
+Dialogue: 0,0:23:23.59,0:23:25.24,italics,Narr,0,0,0,,Even people he'd never met
+Dialogue: 0,0:23:25.24,0:23:28.81,italics,Narr,0,0,0,,spoke of him as "death incarnate\Nthat dwells in the forest."
+Dialogue: 0,0:23:29.40,0:23:30.07,italics,Narr,0,0,0,,But...
+Dialogue: 0,0:23:30.99,0:23:35.17,italics,Narr,0,0,0,,She was always by his side.
+Dialogue: 0,0:23:37.52,0:23:38.63,main,Duke,0,0,0,,Alice.
+Dialogue: 0,0:23:38.63,0:23:40.00,main,Alice,0,0,0,,Your Grace.
+
