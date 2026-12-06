@@ -1,0 +1,387 @@
+[Script Info]
+Title: English (US)
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: italicstop,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: flashback,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: flashback italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: flashbacktop,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: flashbackitalicstop,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: overlap,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: overlaptop,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: overlap italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: main,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: sign_generic,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:06.76,0:00:09.51,Default,Mino,0,0,0,,We've made it to Atami!
+Dialogue: 0,0:00:10.67,0:00:13.64,Default,Shouzou,0,0,0,,Grandma, our dream came true!
+Dialogue: 0,0:00:13.64,0:00:16.72,Default,Ine,0,0,0,,I'm so thankful to our \Nkids and their families!
+Dialogue: 0,0:00:16.72,0:00:21.56,Default,Shouzou,0,0,0,,We're in Atami! It's like the movie \N{\i1}Izu Monogatari{\i0}! {\i1}Izu Monogatari{\i0}!
+Dialogue: 0,0:00:21.56,0:00:24.06,sign_generic,text,0,0,0,,{\an8\b1\fnGeorgia\fs30\c&H797268&\3c&HFAFFFC&}Izumo Inn
+Dialogue: 0,0:00:22.62,0:00:24.06,Default,hostess,0,0,0,,Saitou-sama,
+Dialogue: 0,0:00:24.39,0:00:29.05,Default,hostess,0,0,0,,thank you so much for making \Nthe long journey to come here.
+Dialogue: 0,0:00:29.36,0:00:32.70,Default,hostess,0,0,0,,Please, relax and enjoy yourselves.
+Dialogue: 0,0:00:45.37,0:00:50.54,sign_generic,text,0,0,0,,{\fnGeorgia\b1\c&HB409D3&\3c&HF7E2F6&\an8\fade(1,400)}Daughter of a wealthy family
+Dialogue: 0,0:00:45.81,0:00:47.26,Default,Mino,0,0,0,,What is all this?
+Dialogue: 0,0:00:47.26,0:00:49.29,Default,Shouta,0,0,0,,This place must cost a ton!
+Dialogue: 0,0:00:49.34,0:00:52.55,sign_generic,text; SFX,0,0,0,,{\b1\fs15\pos(172,156)\bord1\c&H7BBA82&\3c&HC9F3E2&\fade(1,600)}Glance
+Dialogue: 0,0:00:49.75,0:00:53.24,Default,Shouzou,0,0,0,,Grandma, this room has an open-air bath.
+Dialogue: 0,0:00:53.24,0:00:57.22,Default,Ine,0,0,0,,Shouta-kun, are you all right with \Nsharing this room with Grandpa?
+Dialogue: 0,0:00:57.93,0:00:59.01,Default,Shouta,0,0,0,,Understood.
+Dialogue: 0,0:00:59.01,0:01:04.05,Default,Shouzou,0,0,0,,It would be a shame not to use \Nsuch an impressive open-air bath.
+Dialogue: 0,0:00:59.26,0:01:01.14,sign_generic,text; SFX,0,0,0,,{\fade(1,800)\fs10\b1\bord1\c&H96B297&\3c&HC9E3DC&\frz342.6\move(172,147,178,137)}Glance
+Dialogue: 0,0:01:04.05,0:01:07.67,Default,Ine,0,0,0,,Well, Mino, do you want to go \Nto the large bath together?
+Dialogue: 0,0:01:07.67,0:01:09.02,Default,Mino,0,0,0,,Let's go! Let's go!
+Dialogue: 0,0:01:09.43,0:01:11.64,Default,Mino,0,0,0,,We're going to the bath, then.
+Dialogue: 0,0:01:11.64,0:01:15.97,Default,Shouzou,0,0,0,,They said it's really good because the \Nwater flows in right from the source.
+Dialogue: 0,0:01:11.77,0:01:13.44,sign_generic,text; SFX,0,0,0,,{\fade(1,800)\fs10\b1\frz339.5\bord1\c&H96B297&\3c&HC9E3DC&\move(514,203,522,190)}Glance
+Dialogue: 0,0:01:15.97,0:01:19.29,Default,Ine,0,0,0,,Yes! I'll be right there!
+Dialogue: 0,0:01:23.01,0:01:24.20,Default,Ine,0,0,0,,Grandpa!
+Dialogue: 0,0:01:25.30,0:01:27.99,Default,Ine,0,0,0,,After the grandkids are asleep.
+Dialogue: 0,0:01:30.30,0:01:34.99,Default,Shouta,0,0,0,,If you stay in the cold bath \Nfor that long, you'll get sick.
+Dialogue: 0,0:01:34.99,0:01:39.02,Default,Shouzou,0,0,0,,No, I'll be all right. Right \Nnow, this is good for me.
+Dialogue: 0,0:01:39.01,0:01:44.01,sign_generic,text,0,0,0,,{\b1\fnComic Sans MS\\fs25\pos(229,143)\bord1\3c&H38CD94&\c&H51FFB9&}The snack \Nwith the tea\N was {\c&HFFF06A&\3c&HC2BA59&}mizu {\c&H243C4C&\3c&H121C36&}yokan.
+Dialogue: 0,0:01:50.10,0:01:53.44,sign_generic,text,0,0,0,,{\bord1\fade(1000,1)\c&H3F1FC3&\3c&HD4E2F7&\b1\an7\fs35\pos(58,31)}Grandpa and Grandma \NTurn Young Again
+Dialogue: 0,0:03:14.41,0:03:18.98,italics,Shouzou; Ine,0,0,0,,"Grandpa and Grandma on Their \NHoneymoon: Atami Arc."
+Dialogue: 0,0:03:14.52,0:03:18.98,sign_generic,text; top line,0,0,0,,{\fnGeorgia\b1\fs25\c&H3B08C0&\3c&HFDFFFD&\pos(321,56)}Episode 7
+Dialogue: 0,0:03:14.52,0:03:18.98,sign_generic,text; middle line,0,0,0,,{\fnGeorgia\b1\fs23\c&H3B08C0&\3c&HFDFFFD&\pos(320,127)}Grandpa and Grandma on Their Honeymoon
+Dialogue: 0,0:03:14.52,0:03:18.98,sign_generic,text; bottom line,0,0,0,,{\fnGeorgia\b1\fs23\c&H3B08C0&\3c&HFDFFFD&\pos(320,185)}Atami Arc
+Dialogue: 0,0:03:27.34,0:03:30.27,Default,Mino,0,0,0,,Grandpa is frozen with a \Nweird look on his face!
+Dialogue: 0,0:03:30.27,0:03:32.87,Default,Shouta,0,0,0,,No, this would surprise anyone, wouldn't it?
+Dialogue: 0,0:03:35.96,0:03:37.99,Default,Ine,0,0,0,,It's so good!
+Dialogue: 0,0:03:37.99,0:03:41.62,Default,Shouzou,0,0,0,,It's all so amazing, I don't \Nknow what's going on anymore!
+Dialogue: 0,0:03:43.90,0:03:46.52,Default,Ine,0,0,0,,Grandpa, since this is a rare opportunity...
+Dialogue: 0,0:03:52.73,0:03:56.45,italics,Shouzou; internal,0,0,0,,Liver, please forgive me, just for today.
+Dialogue: 0,0:03:57.45,0:03:59.10,Default,Mino,0,0,0,,Shouta-kun, what's wrong?
+Dialogue: 0,0:03:59.10,0:04:03.94,Default,Shouta,0,0,0,,It's just... I was wondering if it's really \Nall right for me to eat such a feast.
+Dialogue: 0,0:04:04.49,0:04:08.37,italics,Shouta; internal,0,0,0,,It's their honeymoon, but the men \Nand women are in separate rooms.
+Dialogue: 0,0:04:08.37,0:04:10.72,italics,Shouta; internal,0,0,0,,That has to be because of me, right?
+Dialogue: 0,0:04:11.26,0:04:14.81,Default,Mino,0,0,0,,I'm really happy you're here.
+Dialogue: 0,0:04:15.98,0:04:19.67,italics,Mino; internal,0,0,0,,To be honest, Shinjuku would \Nhave been scary if I was alone.
+Dialogue: 0,0:04:20.20,0:04:22.52,italics,Mino; internal,0,0,0,,People tried to talk to me a few times,
+Dialogue: 0,0:04:22.52,0:04:25.16,italics,Mino; internal,0,0,0,,but thanks to you, I was able \Nto relax and enjoy myself.
+Dialogue: 0,0:04:25.85,0:04:31.45,Default,Ine,0,0,0,,If you hadn't been with us, we \Nprobably wouldn't have made it here.
+Dialogue: 0,0:04:36.66,0:04:41.73,Default,Shouzou,0,0,0,,Everyone, you can use juice if you'd like, \Nbut would you mind drinking the same way I do?
+Dialogue: 0,0:04:41.73,0:04:43.98,Default,Mino,0,0,0,,Huh? What are we doing?
+Dialogue: 0,0:04:44.98,0:04:46.76,Default,Shouzou,0,0,0,,First, one sip.
+Dialogue: 0,0:04:48.34,0:04:50.09,Default,Shouzou,0,0,0,,Then, a second sip.
+Dialogue: 0,0:04:50.82,0:04:52.12,Default,Shouzou,0,0,0,,And the third...
+Dialogue: 0,0:04:59.86,0:05:01.86,Default,Mino,0,0,0,,What is this? What a weird way to drink!
+Dialogue: 0,0:05:01.86,0:05:06.13,Default,Ine,0,0,0,,Now, Grandpa. Finishing \Nyour drink in three sips?
+Dialogue: 0,0:05:07.18,0:05:08.59,italics,Ine,0,0,0,,Three sips?
+Dialogue: 0,0:05:09.76,0:05:14.57,Default,Shouzou,0,0,0,,It's just for practice. Mino and \NShouta-kun wouldn't understand yet.
+Dialogue: 0,0:05:17.38,0:05:20.02,Default,Mino,0,0,0,,What is it, Grandpa?
+Dialogue: 0,0:05:20.02,0:05:23.23,Default,Shouta,0,0,0,,I have no idea what he's talking about.
+Dialogue: 0,0:05:23.23,0:05:25.18,Default,Shouzou,0,0,0,,You'll understand one day.
+Dialogue: 0,0:05:26.09,0:05:28.68,Default,Mino,0,0,0,,Well, good night, Shouta-kun!
+Dialogue: 0,0:05:29.34,0:05:31.28,Default,Shouta,0,0,0,,G-Good night.
+Dialogue: 0,0:05:32.33,0:05:36.58,italics,Shouta; internal,0,0,0,,I never imagined that I'd end up sleeping \Nin the same room as Saitou-san!
+Dialogue: 0,0:05:37.28,0:05:41.52,flashback,Mino,0,0,0,,It's just weird for them to not \Nsleep together on their honeymoon!
+Dialogue: 0,0:05:41.52,0:05:44.08,flashback,Ine,0,0,0,,Well, I'm sure you'll be fine with Shouta-kun.
+Dialogue: 0,0:05:45.46,0:05:47.24,Default,Mino,0,0,0,,Shouta-kun, this is a secret, okay?
+Dialogue: 0,0:05:47.24,0:05:49.72,Default,Mino,0,0,0,,If my dad found out, he might kill us.
+Dialogue: 0,0:05:50.15,0:05:52.10,Default,Yoshiaki,0,0,0,,Shouta-kun?
+Dialogue: 0,0:05:50.89,0:05:56.18,sign_generic,text; right,0,0,0,,{\c&H221E29&\bord0\fnGeorgia\b1\pos(425,158)\fade(600,1)}Shouta-kun?
+Dialogue: 0,0:05:51.60,0:05:56.18,sign_generic,text; left,0,0,0,,{\c&H221E29&\bord0\fnGeorgia\b1\fade(600,1)\pos(233,257)}*Yoshiaki
+Dialogue: 0,0:05:53.09,0:05:56.19,Default,Mino,0,0,0,,I'm sure those two must be cuddling by now.
+Dialogue: 0,0:05:56.18,0:06:02.06,sign_generic,text,0,0,0,,{\fnGeorgia\b1\3c&HD7E2E2&\c&H181E1A&\pos(91,156)}Grandpa is \Nfast asleep
+Dialogue: 0,0:05:59.06,0:06:02.06,sign_generic,text; SFX,0,0,0,,{\an9\b1\shad2\bord0\4c&H4867DB&\c&H47CEDB&\fs25}RUMMMMMBLE
+Dialogue: 0,0:05:59.36,0:06:02.07,Default,Ine,0,0,0,,Grr...
+Dialogue: 0,0:06:02.78,0:06:07.18,Default,Shouta,0,0,0,,This afternoon, your grandpa \Nkept trying to hold her hand,
+Dialogue: 0,0:06:07.18,0:06:09.14,Default,Shouta,0,0,0,,but he never did manage it.
+Dialogue: 0,0:06:09.14,0:06:11.58,Default,Mino,0,0,0,,They're just like newlyweds, aren't they?
+Dialogue: 0,0:06:12.48,0:06:15.21,Default,Mino,0,0,0,,What will we do if Grandpa and \NGrandma have another baby?
+Dialogue: 0,0:06:15.56,0:06:20.47,Default,Mino,0,0,0,,Shouta-kun, will you try calling \Nme "Grandma" just for a minute?
+Dialogue: 0,0:06:20.47,0:06:22.97,Default,Shouta,0,0,0,,Huh? What's this, all of a sudden?
+Dialogue: 0,0:06:22.97,0:06:27.19,Default,Mino,0,0,0,,I want to try feeling what Grandma \Nfeels. To see what it's like.
+Dialogue: 0,0:06:27.19,0:06:29.71,Default,Shouta,0,0,0,,O-Okay. I'll give it a try.
+Dialogue: 0,0:06:31.44,0:06:35.12,Default,Shouta,0,0,0,,Grandma, is dinner ready yet?
+Dialogue: 0,0:06:36.61,0:06:38.03,Default,Mino,0,0,0,,That does sound a little like him!
+Dialogue: 0,0:06:38.68,0:06:40.08,Default,Mino,0,0,0,,I'll do it, too.
+Dialogue: 0,0:06:43.32,0:06:46.74,Default,Mino,0,0,0,,Grandpa, please marry me.
+Dialogue: 0,0:06:46.74,0:06:50.40,Default,Shouta,0,0,0,,Grandma, we're already married.
+Dialogue: 0,0:06:51.86,0:06:56.20,Default,Mino,0,0,0,,Sometimes Grandpa and Grandma \Ncall each other by their names.
+Dialogue: 0,0:06:56.20,0:06:58.28,Default,Mino,0,0,0,,I like when they do that.
+Dialogue: 0,0:06:59.43,0:07:00.43,Default,Shouta,0,0,0,,All right.
+Dialogue: 0,0:07:03.90,0:07:04.96,Default,Shouta,0,0,0,,Mino.
+Dialogue: 0,0:07:08.66,0:07:11.99,Default,Mino,0,0,0,,Sh-Shouta-kun, we need to go to sleep.
+Dialogue: 0,0:07:11.99,0:07:14.26,Default,Shouta,0,0,0,,Y-Yeah. Good night.
+Dialogue: 0,0:07:16.48,0:07:20.74,Default,Shouzou,0,0,0,,Grandma, let's get in the bath.
+Dialogue: 0,0:07:21.14,0:07:25.58,Default,Ine,0,0,0,,Dear, dear. Even in his dreams \Nhe's thinking pervy thoughts.
+Dialogue: 0,0:07:27.56,0:07:32.20,italics,Ine; internal,0,0,0,,He did drink some sake. Looks like \Na bath won't be possible today.
+Dialogue: 0,0:07:33.10,0:07:36.71,italics,Ine; internal,0,0,0,,And after talking so much about \Ntaking one together, too!
+Dialogue: 0,0:07:36.71,0:07:39.75,italics,Ine; internal,0,0,0,,I feel stupid for mentally \Npreparing myself for it.
+Dialogue: 0,0:07:41.22,0:07:43.76,italics,Ine; internal,0,0,0,,Sleep well tonight.
+Dialogue: 0,0:07:51.79,0:07:54.93,Default,Ine,0,0,0,,Grandpa, your gaze is indecent.
+Dialogue: 0,0:07:56.35,0:07:58.69,Default,Ine,0,0,0,,Do you want to see that badly?
+Dialogue: 0,0:07:58.69,0:08:01.28,Default,Ine,0,0,0,,Come here, Grandpa.
+Dialogue: 0,0:08:01.91,0:08:03.97,Default,Shouzou,0,0,0,,G-Grandma...
+Dialogue: 0,0:08:17.05,0:08:18.87,Default,Ine,0,0,0,,Good morning, Grandpa.
+Dialogue: 0,0:08:19.80,0:08:23.38,Default,Ine,0,0,0,,Today, we're scheduled to \Ngo to the seawater bath.
+Dialogue: 0,0:08:23.78,0:08:25.89,Default,Ine,0,0,0,,Are you going looking like that?
+Dialogue: 0,0:08:30.57,0:08:32.94,Default,Shouzou,0,0,0,,Oh, no!
+Dialogue: 0,0:08:32.97,0:08:35.72,sign_generic,text,0,0,0,,{\b1\fnGeorgia\fade(750,1)\3c&HBFCDD3&\c&H071107&\pos(494,207)}Ocean date with a geezer
+Dialogue: 0,0:08:35.71,0:08:38.61,Default,Shouzou,0,0,0,,Your boobs were the hourglass, and...
+Dialogue: 0,0:08:35.72,0:08:42.73,sign_generic,text; right,0,0,0,,{\pos(566,134)\b1\bord1\fnComic Sans MS\fs23\c&H29172F&\3c&HC239C1&}Grandma's\N{\c&HED46EB&\3c&H93048B&} boobs{\c&H29172F&\3c&HC239C1&} were the \N{\c&H63A8FF&\3c&H4A7899&}hourglass {\c&H29172F&\3c&HC239C1&}and...
+Dialogue: 0,0:08:35.72,0:08:42.73,sign_generic,text; left,0,0,0,,{\b1\fnComic Sans MS\b1\bord1\c&H29172F&\3c&HC239C1&\fs23\pos(150,74)}That makes\N no {\c&H614FED&\3c&H463CA8&}sense.
+Dialogue: 0,0:08:38.61,0:08:40.18,Default,Ine,0,0,0,,That makes no sense.
+Dialogue: 0,0:08:40.18,0:08:42.40,Default,Shouzou,0,0,0,,Your boobs were the hourglass, and...
+Dialogue: 0,0:08:47.63,0:08:50.74,italics,Mino; narration,0,0,0,,Her beauty was like a snow white canvas.
+Dialogue: 0,0:08:50.74,0:08:54.90,italics,Mino; narration,0,0,0,,All eyes on that beach were \Nfocused on that single point.
+Dialogue: 0,0:08:55.65,0:09:01.98,italics,Mino; narration,0,0,0,,But people's gazes were stolen \Nby the person behind her.
+Dialogue: 0,0:09:04.08,0:09:05.58,sign_generic,text. SFX,0,0,0,,{\fs30\b1\c&H6150E0&\3c&H4D40AC&\an8\fade(400,400)\pos(252,142)}BRAWNY...
+Dialogue: 0,0:09:06.05,0:09:07.83,Default,man A,0,0,0,,Behind that transcendent beauty...
+Dialogue: 0,0:09:06.50,0:09:08.75,sign_generic,text; SFX,0,0,0,,{\fs30\b1\c&H6150E0&\bord0\an9\fade(300,300)}BRAWNY...
+Dialogue: 0,0:09:07.83,0:09:09.37,Default,man A,0,0,0,,there's a muscled monster!
+Dialogue: 0,0:09:10.21,0:09:13.09,sign_generic,text; SFX,0,0,0,,{\fs30\b1\c&H6150E0&\3c&H4D40AC&\an8\fade(400,1)}BRAWNY...
+Dialogue: 0,0:09:10.91,0:09:13.08,Default,man B,0,0,0,,There's no way I can talk to her like this.
+Dialogue: 0,0:09:13.08,0:09:16.82,Default,Shouzou,0,0,0,,Shouta-kun, want to race to there?
+Dialogue: 0,0:09:16.82,0:09:18.79,Default,Shouta,0,0,0,,I don't think you should \Npush yourself too hard.
+Dialogue: 0,0:09:18.79,0:09:22.36,Default,Shouzou,0,0,0,,If you're going to lose to a \Nrundown old geezer like me,
+Dialogue: 0,0:09:22.36,0:09:25.18,Default,Shouzou,0,0,0,,then I can't let you have \Nmy darling granddaughter.
+Dialogue: 0,0:09:28.39,0:09:30.55,Default,Mino,0,0,0,,Grandma, you're not going to swim?
+Dialogue: 0,0:09:30.55,0:09:33.24,Default,Ine,0,0,0,,The truth is, I sink like a rock.
+Dialogue: 0,0:09:33.24,0:09:35.69,Default,Ine,0,0,0,,Collecting shells is more \Nthan enough for me.
+Dialogue: 0,0:09:36.13,0:09:37.46,Default,Ine,0,0,0,,Still...
+Dialogue: 0,0:09:38.64,0:09:41.64,Default,Ine,0,0,0,,Mino, you've grown so much in so many ways.
+Dialogue: 0,0:09:39.91,0:09:42.58,sign_generic,text,0,0,0,,{\b1\bord1\c&HFFBA6E&\3c&HECDCD0&\frz14.42\move(292,57,287,35)\fade(400,400)}Teardrop
+Dialogue: 0,0:09:42.28,0:09:44.35,Default,man,0,0,0,,Hey! Look at that!
+Dialogue: 0,0:09:45.12,0:09:46.87,sign_generic,text; SFX,0,0,0,,{\c&HA4F4FA&\bord0\b1\shad2\4c&H9281FF&\move(293,103,365,102)\fs25}ZOOOOOM
+Dialogue: 0,0:09:48.35,0:09:49.41,Default,man,0,0,0,,It's an old geezer!
+Dialogue: 0,0:09:51.66,0:09:54.14,Default,man,0,0,0,,That geezer's like a flying fish!
+Dialogue: 0,0:09:55.22,0:09:58.64,Default,man,0,0,0,,It's like that geezer is \Nflying through the sky!
+Dialogue: 0,0:09:58.63,0:10:01.26,sign_generic,text; SFX,0,0,0,,{\c&HA4F4FA&\bord0\b1\shad2\4c&H9281FF&\fs25\pos(318,88)}ZOOOOOM
+Dialogue: 0,0:10:03.43,0:10:06.26,Default,Shouzou,0,0,0,,You've still got a long \Nway to go, Shouta-kun.
+Dialogue: 0,0:10:06.26,0:10:08.06,Default,Mino,0,0,0,,Take that! And that!
+Dialogue: 0,0:10:06.27,0:10:10.27,sign_generic,text,0,0,0,,{\b1\fnGeorgia\fs16\c&H090C09&\3c&HCFDFE6&\pos(103,166)}Winner: \NGrandpa
+Dialogue: 0,0:10:08.06,0:10:10.28,italics,Ine; narration,0,0,0,,Winner: Grandpa.
+Dialogue: 0,0:10:10.27,0:10:17.28,sign_generic,text; right,0,0,0,,{\pos(536,151)\fnComic Sans MS\b1\c&HE56963&\3c&HA4393A&\bord1}Grandpa gave me\N{\c&H9550F3&\3c&H682FA9&}this dress.
+Dialogue: 0,0:10:10.27,0:10:17.28,sign_generic,text; left,0,0,0,,{\pos(75,224)\c&HECA875&\3c&HA68769&\bord1\fnComic Sans MS\b1}It was a\N little short, \Nso I added\N a frill.
+Dialogue: 0,0:10:10.27,0:10:17.28,sign_generic,text; SFX,0,0,0,,{\c&H6DA4F7&\3c&H6287D2&\bord1\fnComic Sans MS\pos(127,299)}Stitch
+Dialogue: 0,0:10:10.27,0:10:17.28,sign_generic,text; SFX,0,0,0,,{\c&H6DA4F7&\3c&H6287D2&\bord1\fnComic Sans MS\pos(288,243)}Stitch
+Dialogue: 0,0:10:10.63,0:10:13.06,Default,Ine,0,0,0,,Grandpa gave me this dress.
+Dialogue: 0,0:10:11.69,0:10:17.27,top,Ine; background,0,0,0,,Stitch, stitch, stitch...
+Dialogue: 0,0:10:13.06,0:10:16.20,Default,Ine,0,0,0,,It was a little short, \Nso I added a frill.
+Dialogue: 0,0:10:21.77,0:10:26.17,Default,Shouzou,0,0,0,,Grandma, you went to the trouble of buying \Na swimsuit, and it's going to waste.
+Dialogue: 0,0:10:26.49,0:10:29.89,Default,Ine,0,0,0,,I like relaxing in the shade.
+Dialogue: 0,0:10:29.89,0:10:33.77,Default,Ine,0,0,0,,Besides, on the inside, I'm an \Nold lady who's over eighty.
+Dialogue: 0,0:10:33.77,0:10:35.24,Default,Ine,0,0,0,,Just try imagining it.
+Dialogue: 0,0:10:35.75,0:10:38.42,Default,Ine,0,0,0,,Think of me in a bikini before \NI turned young again.
+Dialogue: 0,0:10:38.87,0:10:44.58,Default,Shouzou,0,0,0,,Oh, but even in your old lady form, \NI think a bikini would suit—
+Dialogue: 0,0:10:39.88,0:10:47.64,sign_generic,text; SFX,0,0,0,,{\b1\bord0\c&H93534D&\pos(403,20)}Worry
+Dialogue: 0,0:10:39.88,0:10:47.64,sign_generic,text; SFX,0,0,0,,{\b1\bord0\c&H93534D&\pos(500,279)}Worry
+Dialogue: 0,0:10:49.03,0:10:51.40,Default,Ine,0,0,0,,At least endure it to the very end!
+Dialogue: 0,0:10:51.40,0:10:53.90,sign_generic,text; SFX,0,0,0,,{\b1\c&HE1C3FF&\3c&HC69196&\bord1\pos(560,98)\frz339.6}Flirt
+Dialogue: 0,0:10:51.40,0:10:53.90,sign_generic,text; SFX,0,0,0,,{\b1\c&HE1C3FF&\3c&HC69196&\bord1\frz339.6\pos(592,254)}Flirt
+Dialogue: 0,0:10:51.40,0:10:53.90,sign_generic,text; SFX,0,0,0,,{\b1\c&HE1C3FF&\3c&HC69196&\bord1\pos(81,29)\frz351.5}Flirt
+Dialogue: 0,0:10:51.40,0:10:53.90,sign_generic,text; SFX,0,0,0,,{\b1\c&HE1C3FF&\3c&HC69196&\bord1\frz351.5\pos(62,260)}Flirt
+Dialogue: 0,0:10:52.82,0:10:53.90,Default,Mino,0,0,0,,Want to try it once?
+Dialogue: 0,0:10:53.90,0:10:55.07,Default,Shouta,0,0,0,,Yeah.
+Dialogue: 0,0:10:53.90,0:10:56.40,sign_generic,text; SFX,0,0,0,,{\b1\c&HE1C3FF&\3c&HA196C9&\bord1\frz343.1\pos(366,74)}Flirt
+Dialogue: 0,0:10:53.90,0:10:56.40,sign_generic,text; SFX,0,0,0,,{\b1\c&HE1C3FF&\3c&HA196C9&\bord1\frz343.1\pos(529,261)}Flirt
+Dialogue: 0,0:10:53.90,0:10:56.40,sign_generic,text; SFX,0,0,0,,{\b1\c&HE1C3FF&\3c&HA196C9&\bord1\frz343.1\pos(69,123)}Flirt
+Dialogue: 0,0:10:56.41,0:10:59.23,Default,Shouzou,0,0,0,,I want to show off my bride, too!
+Dialogue: 0,0:10:59.23,0:11:01.46,Default,Shouzou,0,0,0,,I'm not just some muscled monster!
+Dialogue: 0,0:11:01.46,0:11:04.40,Default,Ine,0,0,0,,Well, when it comes to that, \Nyou reap what you sow.
+Dialogue: 0,0:11:05.26,0:11:10.98,Default,Ine,0,0,0,,I was always in my sickbed, so coming to \Nthe seaside with you and the grandkids,
+Dialogue: 0,0:11:10.98,0:11:13.49,Default,Ine,0,0,0,,relaxing on the beach, was a foolish idea.
+Dialogue: 0,0:11:15.63,0:11:20.45,Default,Ine,0,0,0,,Just being like this right now, \Nthe two of us here together,
+Dialogue: 0,0:11:20.45,0:11:23.05,Default,Ine,0,0,0,,makes me happier than I've ever been.
+Dialogue: 0,0:11:23.05,0:11:24.22,Default,Shouzou,0,0,0,,Grandma.
+Dialogue: 0,0:11:25.53,0:11:28.94,Default,Ine,0,0,0,,I'm going to go wash \Nthe sand off of my legs.
+Dialogue: 0,0:11:28.94,0:11:30.56,Default,Shouzou,0,0,0,,All right.
+Dialogue: 0,0:11:50.26,0:11:52.93,Default,Ine,0,0,0,,I couldn't possibly show \Noff something like this.
+Dialogue: 0,0:11:53.53,0:11:56.41,Default,Shouzou,0,0,0,,You won't show me your \Nswimsuit, no matter what?
+Dialogue: 0,0:11:56.75,0:11:59.80,Default,Ine,0,0,0,,S-Some things are just impossible.
+Dialogue: 0,0:12:00.22,0:12:03.43,Default,Ine,0,0,0,,You've seen me naked \Ncountless times already.
+Dialogue: 0,0:12:03.43,0:12:06.12,Default,Shouzou,0,0,0,,That's completely different!
+Dialogue: 0,0:12:06.12,0:12:09.69,Default,Shouzou,0,0,0,,So, I can see you naked, \Nbut not in a swimsuit?
+Dialogue: 0,0:12:10.02,0:12:14.85,Default,Ine,0,0,0,,I don't want men other than you to see.
+Dialogue: 0,0:12:14.85,0:12:16.35,italics,Shouta; internal,0,0,0,,What a sickeningly sweet couple.
+Dialogue: 0,0:12:17.31,0:12:20.06,Default,Shouta,0,0,0,,Saitou-san! I brought some drinks.
+Dialogue: 0,0:12:26.79,0:12:29.08,Default,Shouta,0,0,0,,Why are you spaced out like that?
+Dialogue: 0,0:12:29.08,0:12:31.71,Default,Mino,0,0,0,,Um, I was just thinking about some stuff.
+Dialogue: 0,0:12:31.71,0:12:33.07,Default,Shouta,0,0,0,,Thinking about stuff?
+Dialogue: 0,0:12:35.36,0:12:36.48,Default,Shouta,0,0,0,,Did something happen?
+Dialogue: 0,0:12:36.48,0:12:39.09,Default,Mino,0,0,0,,Huh? No, nothing in particular!
+Dialogue: 0,0:12:39.09,0:12:40.43,Default,Ine,0,0,0,,Hey!
+Dialogue: 0,0:12:41.36,0:12:43.75,Default,Ine,0,0,0,,Come help me tidy up!
+Dialogue: 0,0:12:44.28,0:12:45.35,Default,Shouta,0,0,0,,Coming!
+Dialogue: 0,0:12:45.34,0:12:48.10,sign_generic,text,0,0,0,,{\c&H1322CF&\b1\3c&HE4FFFF&\pos(377,41)}No Diving
+Dialogue: 0,0:12:45.93,0:12:47.27,Default,Shouta,0,0,0,,We should go.
+Dialogue: 0,0:12:47.27,0:12:48.09,Default,Mino,0,0,0,,Sure.
+Dialogue: 0,0:12:48.10,0:12:51.77,sign_generic,text; top line,0,0,0,,{\alpha&H33&\an7\bord0\blur0.2\p1\3c&HF8FCF9&\fscx225\fscy200\c&HF7FAF9&\fade(1,200)}m 0 0 l 100 0 100 50 0 50
+Dialogue: 0,0:12:48.10,0:12:51.77,sign_generic,text; top line,0,0,0,,{\an7\fnTimes New Roman\c&H141716&\bord0\fs13\pos(15,11)\fade(1,200)}What is the San-San-Kudo? The Meaning,\NOrigin, and Method Explained\N\NThe san-san-kudo is a practice performed \Nduring traditional Shinto wedding ceremonies\N wherein the couple takes three sips each from \Nthe same three cups.
+Dialogue: 0,0:12:49.00,0:12:50.98,Default,Mino,0,0,0,,The san-san-kudo, huh?
+Dialogue: 0,0:12:52.03,0:12:56.48,Default,Mino,0,0,0,,Why does that make me \Nhyper-aware of him?
+Dialogue: 0,0:13:06.19,0:13:08.94,Default,Mino,0,0,0,,I guess 20 is our limit for a rally.
+Dialogue: 0,0:13:08.94,0:13:12.03,Default,Shouta,0,0,0,,It's hard to stay in sync with each other.
+Dialogue: 0,0:13:14.05,0:13:17.62,Default,Mino,0,0,0,,Grandpa, Grandma, want to try ping pong?
+Dialogue: 0,0:13:17.62,0:13:18.90,Default,Shouzou; Ine,0,0,0,,Ping pong?
+Dialogue: 0,0:13:23.13,0:13:23.88,Default,Ine,0,0,0,,Here!
+Dialogue: 0,0:13:24.70,0:13:25.77,Default,Shouzou,0,0,0,,Okay!
+Dialogue: 0,0:13:26.18,0:13:26.90,Default,Ine,0,0,0,,Okay!
+Dialogue: 0,0:13:26.90,0:13:27.66,Default,Shouzou,0,0,0,,Okay!
+Dialogue: 0,0:13:27.66,0:13:28.43,Default,Ine,0,0,0,,Okay!
+Dialogue: 0,0:13:28.43,0:13:29.25,Default,Shouzou,0,0,0,,Okay!
+Dialogue: 0,0:13:29.26,0:13:32.14,sign_generic,text,0,0,0,,{\b1\fnGeorgia\b1\fs18\c&H050E0D&\3c&HB7C7CA&\pos(521,108)}Ten minutes later
+Dialogue: 0,0:13:35.74,0:13:39.97,Default,Shouzou,0,0,0,,I'm grateful to you for hitting it back \Nin a way that means I don't have to move,
+Dialogue: 0,0:13:39.97,0:13:43.34,Default,Shouzou,0,0,0,,but you really don't have \Nto be so considerate.
+Dialogue: 0,0:13:43.34,0:13:47.35,Default,Ine,0,0,0,,What about you, Grandpa? You keep \Nsending it to where I can hit it.
+Dialogue: 0,0:13:47.35,0:13:49.07,Default,Ine,0,0,0,,You're no better than me.
+Dialogue: 0,0:13:49.77,0:13:54.51,Default,guest A,0,0,0,,Darling, that couple hasn't moved an \Ninch during their super-speed rally!
+Dialogue: 0,0:13:54.51,0:13:57.99,Default,guest B,0,0,0,,The old man has been as \Nmotionless as a jizo statue.
+Dialogue: 0,0:14:08.84,0:14:13.85,sign_generic,text,0,0,0,,{\c&H0E1718&\3c&HD9E2E1&\fnGeorgia\fs15\pos(324,280)}How long will they keep going?!
+Dialogue: 0,0:14:17.12,0:14:20.85,Default,Ine,0,0,0,,I got so enthusiastic about playing \Nping pong that I got all sweaty.
+Dialogue: 0,0:14:21.69,0:14:23.76,Default,Shouzou,0,0,0,,Y-Yeah.
+Dialogue: 0,0:14:24.37,0:14:28.84,Default,Shouzou,0,0,0,,Are you sure about this? Taking a \Nbath with the geezer version of me?
+Dialogue: 0,0:14:28.84,0:14:30.26,Default,Ine,0,0,0,,I don't have a problem with it.
+Dialogue: 0,0:14:30.26,0:14:35.93,Default,Ine,0,0,0,,After all, you saw me naked \Nquite a lot when we were young.
+Dialogue: 0,0:14:36.45,0:14:39.88,Default,Ine,0,0,0,,Why should I feel embarrassed \Nabout such a thing now?
+Dialogue: 0,0:14:40.23,0:14:42.96,Default,Shouzou,0,0,0,,W-Well, because...
+Dialogue: 0,0:14:43.39,0:14:47.91,Default,Ine,0,0,0,,Do you remember that first day \Nafter we turned young again?
+Dialogue: 0,0:14:47.91,0:14:50.38,Default,Shouzou,0,0,0,,Yes, of course I do.
+Dialogue: 0,0:14:50.38,0:14:53.32,flashback,Shouzou,0,0,0,,Let's go on our honeymoon, Grandma!
+Dialogue: 0,0:14:55.82,0:14:58.47,Default,Ine,0,0,0,,It's worth living a long life.
+Dialogue: 0,0:14:58.47,0:15:00.02,Default,Shouzou,0,0,0,,It sure is.
+Dialogue: 0,0:15:03.06,0:15:05.25,Default,Shouzou,0,0,0,,What is it, Grandma?
+Dialogue: 0,0:15:05.25,0:15:11.19,Default,Ine,0,0,0,,When I imagined this situation with \Nme in my real form, it felt so silly.
+Dialogue: 0,0:15:11.19,0:15:12.91,Default,Shouzou,0,0,0,,Your real form?
+Dialogue: 0,0:15:12.91,0:15:15.43,Default,Shouzou,0,0,0,,G-Grandma...
+Dialogue: 0,0:15:13.28,0:15:26.25,sign_generic,text,0,0,0,,{\fnComic Sans MS\b1\bord1\c&HC59CEE&\3c&H9F76CD&\fade(400,1)\pos(446,31)}G-Grandma...
+Dialogue: 0,0:15:15.43,0:15:17.83,Default,Ine,0,0,0,,Yes, Grandpa?
+Dialogue: 0,0:15:15.83,0:15:26.25,sign_generic,text,0,0,0,,{\fnComic Sans MS\b1\bord1\c&HC59CEE&\3c&H9F76CD&\fade(400,1)\frz14.36\pos(206,62)}Yes, Grandpa?
+Dialogue: 0,0:15:17.83,0:15:21.86,Default,Ine,0,0,0,,An elderly couple trembling as they \Nflirt with each other in the bath.
+Dialogue: 0,0:15:21.86,0:15:26.25,Default,Shouzou,0,0,0,,From an outside perspective, it's a \Nhorrifying, hellish image of two yokai.
+Dialogue: 0,0:15:26.82,0:15:30.40,Default,Shouzou,0,0,0,,It sort of looks like getting \Nbroth from dried ingredients.
+Dialogue: 0,0:15:30.40,0:15:34.32,Default,Ine,0,0,0,,I can just imagine you fondling \Nmy sagging breasts, Grandpa.
+Dialogue: 0,0:15:42.07,0:15:47.75,italics,Shouzou; internal,0,0,0,,Gods, please forgive me my \Nselfishness for a little longer.
+Dialogue: 0,0:15:49.80,0:15:54.24,italics,Mino; narration,0,0,0,,The next day, we went to \Na jinja near the inn.
+Dialogue: 0,0:15:55.10,0:15:57.46,Default,Ine,0,0,0,,Grandpa, what are you doing?
+Dialogue: 0,0:15:57.87,0:16:00.45,Default,Shouzou,0,0,0,,N-Nothing! Just these ema tablets, um...
+Dialogue: 0,0:16:00.45,0:16:02.60,Default,Shouzou,0,0,0,,I didn't do anything.
+Dialogue: 0,0:16:02.60,0:16:05.53,Default,Shouzou,0,0,0,,Sorry. I'm gonna go to the toilet!
+Dialogue: 0,0:16:05.53,0:16:06.63,Default,Mino,0,0,0,,Oh, ema tablets!
+Dialogue: 0,0:16:06.63,0:16:08.38,Default,Mino,0,0,0,,We should write wishes on them, too!
+Dialogue: 0,0:16:10.01,0:16:11.66,Default,Mino,0,0,0,,There. Done!
+Dialogue: 0,0:16:11.66,0:16:13.28,Default,Mino,0,0,0,,Shouta-kun, what did you write?
+Dialogue: 0,0:16:13.28,0:16:15.95,Default,Shouta,0,0,0,,A wish to play in the \Nnational soccer tournament.
+Dialogue: 0,0:16:15.95,0:16:17.60,Default,Shouta,0,0,0,,Saitou-san, what did you write?
+Dialogue: 0,0:16:17.60,0:16:20.80,Default,Mino,0,0,0,,I-I don't have anything \Nimportant to wish for!
+Dialogue: 0,0:16:20.81,0:16:28.94,sign_generic,text,0,0,0,,{\b1\fs23\an9\3c&HADDAEA&\c&H4D4B48&\fnComic Sans MS}I hope I get good \Ngrades on my tests!\N Aomori, Saitou Mino
+Dialogue: 0,0:16:21.07,0:16:23.88,Default,Shouta,0,0,0,,"I hope I get good grades on my tests."
+Dialogue: 0,0:16:23.88,0:16:26.14,Default,Shouta,0,0,0,,"Aomori, Saitou Mino."
+Dialogue: 0,0:16:26.14,0:16:28.94,Default,Mino,0,0,0,,I'm not good at studying, \Nso mine's about schoolwork.
+Dialogue: 0,0:16:28.94,0:16:35.45,sign_generic,text,0,0,0,,{\b1\fs23\an8\3c&HADDAEA&\c&H4D4B48&\fnComic Sans MS}I hope I can come back to \NAtami with the person I like.\N Mino
+Dialogue: 0,0:16:29.31,0:16:33.41,Default,Shouta,0,0,0,,Saitou-san, you place pretty high \Nin the test results, don't you?
+Dialogue: 0,0:16:33.41,0:16:35.44,Default,Mino,0,0,0,,No, no! Not at all!
+Dialogue: 0,0:16:42.20,0:16:49.34,sign_generic,text,0,0,0,,{\an9\fnTimes New Roman\b1\c&H60513A&\3c&H9FCDE2&}Kinomiya Jinja\N {\b0}The safety of my family. \NHealth is everything.\N Aomori, Saitou Shouzou
+Dialogue: 0,0:16:43.08,0:16:46.21,italics,Ine; internal,0,0,0,,"The safety of my family. \NHealth is everything."
+Dialogue: 0,0:16:46.21,0:16:48.69,italics,Ine; internal,0,0,0,,"Aomori, Saitou Shouzou."
+Dialogue: 0,0:16:49.34,0:16:53.23,italics,Ine; internal,0,0,0,,That's not the sort of wish \Na person needs to hide.
+Dialogue: 0,0:16:53.23,0:16:56.89,italics,Ine; internal,0,0,0,,Grandpa usually has more \Nof a twist in his thinking.
+Dialogue: 0,0:16:56.89,0:16:59.84,italics,Ine; internal,0,0,0,,My intuition is telling me that \Nthere's something more to this.
+Dialogue: 0,0:17:01.12,0:17:02.51,Default,Mino,0,0,0,,Grandma?
+Dialogue: 0,0:17:03.84,0:17:05.68,Default,Mino,0,0,0,,What's wrong? You froze for a second.
+Dialogue: 0,0:17:05.68,0:17:08.84,Default,Ine,0,0,0,,O-Oh, yes. It's nothing.
+Dialogue: 0,0:17:11.37,0:17:13.18,italics,Shouzou; internal,0,0,0,,Don't flip it over.
+Dialogue: 0,0:17:13.71,0:17:15.19,italics,Shouzou; internal,0,0,0,,I'm begging you.
+Dialogue: 0,0:17:15.19,0:17:16.86,italics,Shouzou; internal,0,0,0,,Please don't turn it over!
+Dialogue: 0,0:17:17.74,0:17:23.24,sign_generic,text,0,0,0,,{\fnTimes New Roman\an8\c&H363A35&\3c&HB2DBEA&}I hope that in my next life, \NI can be Grandma's husband again.\N Shouzou
+Dialogue: 0,0:17:18.49,0:17:23.24,italics,Ine; internal,0,0,0,,"I hope that in my next life, I \Ncan be Grandma's husband again."
+Dialogue: 0,0:17:23.24,0:17:26.41,italics,Ine; internal,0,0,0,,He was thinking the same thing as me.
+Dialogue: 0,0:17:23.24,0:17:27.25,sign_generic,text,0,0,0,,{\fnTimes New Roman\an9\c&H363A35&\3c&HB2DBEA&}I hope that in my next life, \NI can be Grandma's husband again.\N Shouzou
+Dialogue: 0,0:17:27.51,0:17:32.54,Default,Ine,0,0,0,,My! There's a magnificent kusunoki \Ntree at the heart of the jinja?
+Dialogue: 0,0:17:32.54,0:17:34.86,Default,Shouzou,0,0,0,,They say it's over 2,000 years old.
+Dialogue: 0,0:17:36.47,0:17:39.42,Default,Mino,0,0,0,,This is a famous power spot!
+Dialogue: 0,0:17:40.01,0:17:42.02,Default,Shouzou; Ine,0,0,0,,Power spot?
+Dialogue: 0,0:17:42.02,0:17:47.13,Default,Mino,0,0,0,,They say that for every time you circle the \Nholy tree, your life grows longer by one year.
+Dialogue: 0,0:17:47.13,0:17:48.27,Default,Shouzou; Ine,0,0,0,,What did you say?!
+Dialogue: 0,0:17:48.56,0:17:50.75,Default,Ine,0,0,0,,Grandpa, we're doing a hundred laps!
+Dialogue: 0,0:17:50.75,0:17:54.03,Default,Shouzou,0,0,0,,If we lived over 180 years,\N we'd basically be monsters!
+Dialogue: 0,0:17:54.03,0:17:55.15,Default,Shouzou; Ine,0,0,0,,Hmph.
+Dialogue: 0,0:17:54.23,0:17:55.78,sign_generic,text; SFX,0,0,0,,{\fnComic Sans MS\b1\c&H87F3FF&\3c&H731EF0&\frz319.2\fs35\fade(1,500)\move(401,64,411,55)}HMPH
+Dialogue: 0,0:17:54.23,0:17:55.78,sign_generic,text; SFX,0,0,0,,{\fnComic Sans MS\b1\c&H87F3FF&\3c&H731EF0&\fs35\fade(1,500)\frz18.51\move(203,94,195,83)}HMPH
+Dialogue: 0,0:17:57.93,0:17:59.94,Default,Mino,0,0,0,,Shouta-kun, aren't you going to go?
+Dialogue: 0,0:18:01.27,0:18:04.87,Default,Shouta,0,0,0,,To be honest, I'm not anxious \Nabout my health right now, so...
+Dialogue: 0,0:18:05.31,0:18:09.32,Default,Mino,0,0,0,,That's all right. They say that \Nnormal wishes are fine, too.
+Dialogue: 0,0:18:09.32,0:18:10.63,Default,Shouta,0,0,0,,Really?
+Dialogue: 0,0:18:11.67,0:18:14.59,italics,Shouta; internal,0,0,0,,Saitou-san is staring at me hard!
+Dialogue: 0,0:18:14.59,0:18:16.72,Default,Mino,0,0,0,,Since we're here, let's go around together!
+Dialogue: 0,0:18:16.72,0:18:18.05,Default,Shouta,0,0,0,,Sure.
+Dialogue: 0,0:18:18.47,0:18:20.65,italics,Shouta; internal,0,0,0,,A wish, huh?
+Dialogue: 0,0:18:20.96,0:18:24.92,italics,Shouta; internal,0,0,0,,If it were possible, then next time, \Ninstead of as her friend...
+Dialogue: 0,0:18:25.57,0:18:29.40,italics,Shouta; internal,0,0,0,,I'd like to walk by her side as \Nsomeone special to her instead...
+Dialogue: 0,0:18:29.80,0:18:30.85,Default,Shouta; internal,0,0,0,,So, please...
+Dialogue: 0,0:18:37.98,0:18:41.34,italics,Ine; internal,0,0,0,,Great-grandchild! Great-grandchild! \NGreat-grandchild! Great-grandchild!
+Dialogue: 0,0:18:41.34,0:18:42.61,italics,Shouzou; internal,0,0,0,,Go for it!
+Dialogue: 0,0:18:46.04,0:18:48.25,sign_generic,text,0,0,0,,{\b1\c&H050B0B&\3c&HD1DBDE&\fnGeorgia\pos(332,247)\fade(400,1)}Still unfulfilled
+Dialogue: 0,0:18:52.76,0:18:55.34,Default,Shouta,0,0,0,,Even if my dream of playing \Nsoccer comes true,
+Dialogue: 0,0:18:55.34,0:18:57.88,Default,Shouta,0,0,0,,I'm still planning on coming back home.
+Dialogue: 0,0:18:57.88,0:19:01.55,Default,Shouta,0,0,0,,I want to repay my debt of gratitude \Nto the land that raised me.
+Dialogue: 0,0:19:01.55,0:19:05.35,Default,Shouta,0,0,0,,Saitou-san, do you have any dreams \Nabout after you graduate high school?
+Dialogue: 0,0:19:12.80,0:19:15.47,italics,Mino; internal,0,0,0,,Shouta-kun is really impressive.
+Dialogue: 0,0:19:16.00,0:19:20.11,italics,Mino; internal,0,0,0,,I never imagined he was thinking \Nso seriously about his future.
+Dialogue: 0,0:19:20.63,0:19:23.58,italics,Mino; internal,0,0,0,,I haven't thought about it at all.
+Dialogue: 0,0:19:26.07,0:19:28.38,italics,Mino; internal,0,0,0,,A dream, huh?
+Dialogue: 0,0:19:33.32,0:19:37.38,italics,Mino; internal,0,0,0,,Farming probably isn't \Nthat easy all the time,
+Dialogue: 0,0:19:37.82,0:19:43.71,italics,Mino; internal,0,0,0,,but watching Grandpa and Grandma \Nmakes me feel pretty jealous.
+Dialogue: 0,0:19:52.20,0:19:54.37,Default,Mino,0,0,0,,I'm sorry, Shouta-kun.
+Dialogue: 0,0:19:55.43,0:19:57.51,Default,Mino,0,0,0,,For now, I'll just leave \None on your forehead.
+Dialogue: 0,0:20:04.41,0:20:05.98,Default,Shouta,0,0,0,,Now that I think about it, Grandpa...
+Dialogue: 0,0:20:05.98,0:20:08.30,Default,Shouta,0,0,0,,you've chosen that appearance for today?
+Dialogue: 0,0:20:08.30,0:20:12.87,Default,Shouzou,0,0,0,,Well, this form was the better \Nchoice yesterday, too.
+Dialogue: 0,0:20:15.05,0:20:17.78,Default,Shouta,0,0,0,,Saitou-san, do I have something on my face?
+Dialogue: 0,0:20:17.78,0:20:19.52,Default,Mino,0,0,0,,What? No.
+Dialogue: 0,0:20:19.89,0:20:22.87,Default,Mino,0,0,0,,I was imagining what you'd \Nlook like as a grandpa.
+Dialogue: 0,0:20:23.97,0:20:28.97,sign_generic,text,0,0,0,,{\fnComic Sans MS\b1\pos(537,82)\frz300.7\bord1\c&HAE6CF0&\3c&H8350B3&}OHHHHHHHHH!!
+Dialogue: 0,0:21:58.95,0:22:01.94,flashback,Shouzou,0,0,0,,My stupid old man!
+Dialogue: 0,0:22:01.94,0:22:04.15,flashback,Shouzou,0,0,0,,I can't believe this!
+Dialogue: 0,0:22:04.42,0:22:07.27,flashback,Shouzou,0,0,0,,I never imagined he'd \Nracked up this much debt!
+Dialogue: 0,0:22:07.68,0:22:11.67,flashback,Shouzou,0,0,0,,Now that my old man is dead, \NI'll have to pay it back.
+Dialogue: 0,0:22:12.09,0:22:15.25,flashback,Shouzou,0,0,0,,We'll have to sell off half\N the mortgaged orchard.
+Dialogue: 0,0:22:15.25,0:22:17.01,flashback,Shouzou,0,0,0,,I'm sorry, Ine.
+Dialogue: 0,0:22:17.01,0:22:19.93,flashback,Shouzou,0,0,0,,Is it all right if we put off \Nour honeymoon for a while?
+Dialogue: 0,0:22:19.93,0:22:22.89,flashback,Ine,0,0,0,,This isn't something you \Nhad any control over.
+Dialogue: 0,0:22:22.89,0:22:25.43,flashback,Ine,0,0,0,,I'm sure we'll find a way somehow.
+Dialogue: 0,0:22:25.43,0:22:26.54,flashback,Shouzou,0,0,0,,I'm sorry.
+Dialogue: 0,0:22:26.54,0:22:28.01,flashback,Shouzou,0,0,0,,I only ever cause you trouble.
+Dialogue: 0,0:22:28.60,0:22:30.44,flashback,Shouzou,0,0,0,,But I promise you!
+Dialogue: 0,0:22:30.86,0:22:33.13,flashback,Shouzou,0,0,0,,I promise that one day, I'll take you!
+Dialogue: 0,0:22:34.38,0:22:39.10,flashback,Shouzou,0,0,0,,We'll heal your illness.\N I'll work and make a ton of money.
+Dialogue: 0,0:22:39.10,0:22:41.28,flashback,Shouzou,0,0,0,,And then I swear I'll take you!
+Dialogue: 0,0:22:41.62,0:22:47.54,italics,Ine; narration,0,0,0,,In the end, we couldn't save up the \Nmoney until the children were grown.
+Dialogue: 0,0:22:48.07,0:22:51.09,italics,Ine; narration,0,0,0,,And my illness never did get cured.
+Dialogue: 0,0:22:51.97,0:22:54.32,italics,Ine; internal,0,0,0,,It took a long time,
+Dialogue: 0,0:22:54.32,0:22:58.32,italics,Ine; internal,0,0,0,,but this man really did \Nkeep his promise to me.
+Dialogue: 0,0:23:01.07,0:23:05.91,italics,Ine; internal,0,0,0,,The grandkids are asleep, \Nbut this is a public place,
+Dialogue: 0,0:23:05.91,0:23:08.06,italics,Ine; internal,0,0,0,,so I'll use this and casually...
+Dialogue: 0,0:23:14.42,0:23:17.74,italics,Ine; internal,0,0,0,,Thank you, Grandpa.
+Dialogue: 0,0:23:19.98,0:23:22.16,italics,Mino; Shouta; internal,0,0,0,,I wish I could do that.
+Dialogue: 0,0:23:22.94,0:23:29.95,sign_generic,text; top,0,0,0,,{\fnComic Sans MS\b1\bord1\c&H52A8F3&\3c&H4A81BF&\move(212,80,257,89)\frz1.072}We were welcomed back as if we'd been gone for decades
+Dialogue: 0,0:23:22.94,0:23:29.95,sign_generic,text; bottom left,0,0,0,,{\fnComic Sans MS\b1\c&H68FFFD&\3c&H3867A8&\bord1\move(92,260,129,251)}Welcome home! \N\h\h\h\hWelcome home!
+Dialogue: 0,0:23:23.32,0:23:26.39,italics,Mino; internal,0,0,0,,We were welcomed back as if \Nwe'd been gone for decades.
+Dialogue: 0,0:23:24.49,0:23:28.69,top,Yoshiaki,0,0,0,,Welcome home! Welcome home!
+Dialogue: 0,0:23:29.95,0:23:39.95,sign_generic,text,0,0,0,,{\fnGeorgia\b1\c&H4015CA&\3c&H270F7F&\bord1\fs25\pos(320,285)}Next time:\N "A New Grandpa and Grandma Appear."
+Dialogue: 0,0:23:30.49,0:23:34.25,top,Shouzou,0,0,0,,There are other people who\N have turned young again!
+Dialogue: 0,0:23:34.25,0:23:36.96,top,Ine,0,0,0,,We'll have a competition to \Nsee who the best husband is!
+Dialogue: 0,0:23:37.85,0:23:40.06,top,Shouzou,0,0,0,,Why does it have to be this way?
+

@@ -1,0 +1,407 @@
+[Script Info]
+Title: English (US)
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: italicstop,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: flashback,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: flashback italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: flashbacktop,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: flashbackitalicstop,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: overlap,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: overlaptop,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: overlap italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: main,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: sign_generic,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:06.13,0:00:09.42,sign_generic,text,0,0,0,,{\bord1\fade(1000,1)\c&H3F1FC3&\3c&HD4E2F7&\b1\an7\fs35\pos(58,31)}Grandpa and Grandma Turn Young Again
+Dialogue: 0,0:01:30.54,0:01:35.01,sign_generic,text; top line,0,0,0,,{\fnGeorgia\b1\fs25\c&H3B08C0&\3c&HFDFFFD&\pos(321,61)}Episode 4
+Dialogue: 0,0:01:30.54,0:01:35.01,sign_generic,text; bottom line,0,0,0,,{\fnGeorgia\b1\fs23\c&H3B08C0&\3c&HFDFFFD&\pos(320,193)}Grandpa and Grandma and the Culture Festival
+Dialogue: 0,0:01:31.25,0:01:34.25,italics,Shouzou; Ine,0,0,0,,"Grandpa and Grandma and \Nthe Culture Festival."
+Dialogue: 0,0:01:36.11,0:01:40.94,Default,middle schooler A,0,0,0,,I love this! I bet there's lots \Nof imported cars in Tokyo.
+Dialogue: 0,0:01:38.01,0:01:41.60,sign_generic,text; top line,0,0,0,,{\c&HDFF1FF&\3c&H2806BB&\b1\fs15\an7}Now, the legends are restored! Men's spirits are
+Dialogue: 0,0:01:38.01,0:01:41.60,sign_generic,text; under "Sports",0,0,0,,{\b1\fs15\an7\c&H03EFEB&\3c&H2707B5&}A complete record of 90's supercars!
+Dialogue: 0,0:01:41.60,0:01:45.31,Default,middle schooler A,0,0,0,,Out here in the countryside, it's \Nall kei cars and kei trucks.
+Dialogue: 0,0:01:45.80,0:01:48.46,Default,middle schooler B,0,0,0,,Well, we're in snow country, and \Nwith all these gravel roads,
+Dialogue: 0,0:01:48.46,0:01:50.76,Default,middle schooler B,0,0,0,,cars with low ground clearance \Nwould never make it.
+Dialogue: 0,0:01:50.76,0:01:54.46,Default,middle schooler B,0,0,0,,And even if you did buy one, there isn't \Nanywhere nearby that could do maintenance.
+Dialogue: 0,0:01:54.46,0:01:56.77,Default,middle schooler B,0,0,0,,Huh? That's...
+Dialogue: 0,0:01:57.85,0:02:02.15,Default,Ine,0,0,0,,Hello. Do you boys have a minute?
+Dialogue: 0,0:02:02.15,0:02:04.19,Default,middle schooler A,0,0,0,,Y-Yes! How can we help you?
+Dialogue: 0,0:02:04.68,0:02:09.37,Default,Ine,0,0,0,,Tomorrow, this area is scheduled \Nto be sprayed with chemicals.
+Dialogue: 0,0:02:09.37,0:02:12.16,Default,Ine,0,0,0,,If they bother you, you should \Nprobably take a detour.
+Dialogue: 0,0:02:12.80,0:02:15.62,Default,Ine,0,0,0,,They won't cause you any harm if \Nyou do breathe them in, though.
+Dialogue: 0,0:02:16.25,0:02:18.05,Default,middle schooler A,0,0,0,,W-We understand.
+Dialogue: 0,0:02:18.05,0:02:20.23,Default,middle schooler A,0,0,0,,Thank you for taking the trouble to tell us.
+Dialogue: 0,0:02:21.63,0:02:24.09,Default,Shouzou,0,0,0,,Oh, it's the boys who always come around.
+Dialogue: 0,0:02:29.47,0:02:31.58,Default,Shouzou,0,0,0,,Take care getting home, now!
+Dialogue: 0,0:02:33.26,0:02:35.54,Default,middle schooler B,0,0,0,,There are Ferraris in the \Ncountryside after all.
+Dialogue: 0,0:02:35.54,0:02:37.48,Default,middle schooler A,0,0,0,,G-Guess so.
+Dialogue: 0,0:02:37.86,0:02:44.87,sign_generic,text,0,0,0,,{\fnComic Sans MS\b1\fs18\pos(539,124)\bord1\c&H1A089F&\3c&H0B082A&}Sprayer\N A machine used to spray \Nagricultural chemicals.\N As they're very expensive, \Nthey're shared between \Nmultiple farming families.
+Dialogue: 0,0:02:38.18,0:02:40.96,italics,Shouzou,0,0,0,,Sprayer: A machine used to spray \Nagricultural chemicals.
+Dialogue: 0,0:02:40.96,0:02:44.86,italics,Shouzou,0,0,0,,As they're very expensive, they're shared \Nbetween multiple farming families.
+Dialogue: 0,0:02:45.19,0:02:51.38,Default,Heisuke,0,0,0,,Shouta, I know that I asked you to find \Nsomeone to help clear out the storehouse,
+Dialogue: 0,0:02:51.38,0:02:54.39,Default,Heisuke,0,0,0,,but why did you bring this \Nman, of all people?!
+Dialogue: 0,0:02:56.52,0:02:58.97,Default,Heisuke,0,0,0,,It doesn't matter. Just come in.
+Dialogue: 0,0:02:59.51,0:03:04.52,Default,Heisuke,0,0,0,,The second floor is packed with things \Nthat my dad and grandpa collected.
+Dialogue: 0,0:03:04.93,0:03:08.47,sign_generic,text; left box panel,0,0,0,,{\fnGeorgia\bord0\c&H00100B&\frz353.9\frx346\fry342\pos(335,269)\fade(200,200)}Service\N for six
+Dialogue: 0,0:03:04.93,0:03:08.47,sign_generic,text; right box panel,0,0,0,,{\fnGeorgia\bord0\c&H00100B&\frz353.9\frx346\fry342\pos(493,283)\fade(200,200)}Tray\N tables \Nwith \Ncarved \Nlegs
+Dialogue: 0,0:03:05.24,0:03:08.06,Default,Heisuke,0,0,0,,Tray tables with carved \Nlegs in wooden boxes,
+Dialogue: 0,0:03:08.06,0:03:09.76,Default,Heisuke,0,0,0,,war fans with the Takeda family crest,
+Dialogue: 0,0:03:09.76,0:03:12.23,Default,Heisuke,0,0,0,,scrolls of the legend of Yoshitsune,
+Dialogue: 0,0:03:12.23,0:03:13.34,Default,Heisuke,0,0,0,,a winnower...
+Dialogue: 0,0:03:13.34,0:03:17.32,Default,Shouzou,0,0,0,,Shouta-kun, this storehouse probably \Nholds a mountain of treasure!
+Dialogue: 0,0:03:17.32,0:03:19.66,Default,Shouzou,0,0,0,,I guess he's not a major \Nlandowner for nothing.
+Dialogue: 0,0:03:19.66,0:03:21.62,Default,Shouta,0,0,0,,Y-You think so?
+Dialogue: 0,0:03:25.39,0:03:28.23,Default,Shouzou,0,0,0,,You're really throwing all \Nof this away, Igarashi-san?
+Dialogue: 0,0:03:28.23,0:03:29.59,Default,Heisuke,0,0,0,,Yes, that's right.
+Dialogue: 0,0:03:29.59,0:03:32.32,Default,Heisuke,0,0,0,,It'll just become baggage for my \Ngrandsons' generation otherwise.
+Dialogue: 0,0:03:32.67,0:03:35.35,Default,Shouta,0,0,0,,Grandpa, do we throw away \Nthis black box, too?
+Dialogue: 0,0:03:35.74,0:03:39.09,Default,Heisuke,0,0,0,,That's right. We're \Nthrowing everything away.
+Dialogue: 0,0:03:43.42,0:03:44.70,Default,Shouta,0,0,0,,Grandpa?
+Dialogue: 0,0:03:45.98,0:03:47.32,Default,Shouta,0,0,0,,Sorry for asking...
+Dialogue: 0,0:03:47.32,0:03:50.23,Default,Shouta,0,0,0,,but what is that long, black box?
+Dialogue: 0,0:03:50.23,0:03:55.31,Default,Shouzou,0,0,0,,Shouta-kun, that's a nagamochi. \NIt was probably Misako-san's...
+Dialogue: 0,0:03:55.31,0:03:58.65,Default,Shouzou,0,0,0,,A part of your grandmother's bridal trousseau.
+Dialogue: 0,0:04:03.37,0:04:05.03,flashback,Misako,0,0,0,,Darling...
+Dialogue: 0,0:04:06.94,0:04:12.83,Default,Heisukue,0,0,0,,I'm sorry. Can you leave me for a bit, until \NI decide whether to get rid of it or not?
+Dialogue: 0,0:04:13.28,0:04:14.67,Default,Shouzou,0,0,0,,Shouta-kun.
+Dialogue: 0,0:04:15.28,0:04:17.37,Default,Shouzou,0,0,0,,Why don't we head down to the first floor?
+Dialogue: 0,0:04:18.01,0:04:19.03,Default,Shouta,0,0,0,,Yes.
+Dialogue: 0,0:04:21.51,0:04:23.85,Default,Shouta,0,0,0,,Is this the Kitamachi Board of Education?
+Dialogue: 0,0:04:24.46,0:04:27.12,Default,Shouta,0,0,0,,I wanted to consult someone about \Nthe protection of cultural assets.
+Dialogue: 0,0:04:27.55,0:04:29.61,italics,Shouzou; internal,0,0,0,,He's so competent.
+Dialogue: 0,0:04:29.61,0:04:34.07,Default,Shouta,0,0,0,,Then, if someone could come and look \Nat the antiques another day...
+Dialogue: 0,0:04:34.75,0:04:37.02,Default,Shouta,0,0,0,,Yes, thank you very much.
+Dialogue: 0,0:04:38.79,0:04:42.94,Default,Shouzou,0,0,0,,I think we've moved everything that seems\N like it can be thrown away out here.
+Dialogue: 0,0:04:42.94,0:04:43.56,Default,Heisuke,0,0,0,,Yes.
+Dialogue: 0,0:04:43.56,0:04:46.50,Default,Heisuke,0,0,0,,I'll move the things I'm \Nkeeping into the house later.
+Dialogue: 0,0:04:47.92,0:04:50.84,Default,Shouzou,0,0,0,,Igarashi-san, what are you going \Nto do with this storehouse?
+Dialogue: 0,0:04:50.84,0:04:53.22,Default,Heisuke,0,0,0,,I'm planning to have it demolished soon.
+Dialogue: 0,0:04:53.63,0:04:57.94,Default,Heisuke,0,0,0,,My sons aren't taking over the farm. \NThey've built houses in town.
+Dialogue: 0,0:04:58.37,0:05:01.80,Default,Heisuke,0,0,0,,There aren't any artisans left in this \Narea who can repair a storehouse.
+Dialogue: 0,0:05:02.22,0:05:05.93,Default,Heisuke,0,0,0,,So, I'll feel better if I at least\N tidy things up myself.
+Dialogue: 0,0:05:06.48,0:05:10.59,Default,Heisuke,0,0,0,,I'm going to call my friend \Nwho works in demolition.
+Dialogue: 0,0:05:10.59,0:05:11.90,Default,Heisuke,0,0,0,,Go and rest.
+Dialogue: 0,0:05:11.90,0:05:13.42,Default,Shouzou,0,0,0,,Will do.
+Dialogue: 0,0:05:15.97,0:05:17.13,Default,Shouzou,0,0,0,,Shouta-kun,
+Dialogue: 0,0:05:17.80,0:05:21.51,Default,Shouzou,0,0,0,,have you ever considered staying \Nin the area in the future?
+Dialogue: 0,0:05:21.51,0:05:23.02,Default,Shouta,0,0,0,,The future?
+Dialogue: 0,0:05:23.02,0:05:25.48,Default,Shouta,0,0,0,,I can't say for certain at this point,
+Dialogue: 0,0:05:26.09,0:05:30.13,Default,Shouta,0,0,0,,but I kind of want to move to Tokyo to\N try to become a pro soccer player.
+Dialogue: 0,0:05:30.13,0:05:33.11,Default,Shouzou,0,0,0,,A soccer player? That's amazing!
+Dialogue: 0,0:05:33.11,0:05:37.56,Default,Shouta,0,0,0,,But, taking on what Grandpa and the \Nothers have built and protected...
+Dialogue: 0,0:05:37.56,0:05:39.48,Default,Shouta,0,0,0,,That wouldn't be bad either.
+Dialogue: 0,0:05:40.82,0:05:43.56,Default,Shouta,0,0,0,,A soccer player, a businessman, a farmer...
+Dialogue: 0,0:05:44.01,0:05:48.55,Default,Shouta,0,0,0,,Whatever work I may do, \Nthat future me only exists
+Dialogue: 0,0:05:48.55,0:05:52.35,Default,Shouta,0,0,0,,because of this land that \Nhelped to raise me, right?
+Dialogue: 0,0:05:53.77,0:05:57.76,Default,Shouta,0,0,0,,Turning my back on the \Nhome that raised me...
+Dialogue: 0,0:05:57.76,0:06:00.58,Default,Shouta,0,0,0,,I feel like the gods would punish \Nme for something like that.
+Dialogue: 0,0:06:00.95,0:06:01.85,Default,Shouta,0,0,0,,So...
+Dialogue: 0,0:06:02.17,0:06:06.27,Default,Shouta,0,0,0,,whether my dream of becoming a soccer player \Ncomes true or I fail to achieve it,
+Dialogue: 0,0:06:06.27,0:06:11.09,Default,Shouta,0,0,0,,one day, I want to bring \NGrandpa's farm back to life.
+Dialogue: 0,0:06:13.32,0:06:14.93,italics,Heisuke's friend,0,0,0,,Heisuke, what's wrong?
+Dialogue: 0,0:06:14.93,0:06:16.25,Default,Heisuke,0,0,0,,I'm sorry.
+Dialogue: 0,0:06:16.25,0:06:19.09,Default,Heisuke,0,0,0,,I know it's wrong when we've \Nalready come this far,
+Dialogue: 0,0:06:19.09,0:06:21.14,Default,Heisuke,0,0,0,,but the demolition is canceled!
+Dialogue: 0,0:06:21.14,0:06:22.88,italics,Heisuke's friend,0,0,0,,What? Hey!
+Dialogue: 0,0:06:25.39,0:06:27.98,Default,Shouzou,0,0,0,,You have such a good grandson, Igarashi-san!
+Dialogue: 0,0:06:27.98,0:06:29.73,Default,Shouzou,0,0,0,,He's such a good grandson!
+Dialogue: 0,0:06:29.73,0:06:33.77,Default,Heisuke,0,0,0,,Blast it! To think I'd \Never cry in front of you!
+Dialogue: 0,0:06:33.77,0:06:35.05,Default,Heisuke,0,0,0,,You've gotta be kidding me!
+Dialogue: 0,0:06:36.31,0:06:43.31,sign_generic,text,0,0,0,,{\bord0\fnComic Sans MS\c&H2B273F&\b1\pos(108.221,86.222)}The scrolls with the \Nlegend of Yoshitsune \Nwere fakes made \Nby my great-grandfather.
+Dialogue: 0,0:06:37.24,0:06:41.41,Default,Shouta,0,0,0,,The scrolls with the legend of Yoshitsune \Nwere fakes made by my great-grandfather.
+Dialogue: 0,0:06:43.89,0:06:48.78,italics,Shiori; internal,0,0,0,,On my day off, I'd go to the university \Nlibrary wing that's open to the public
+Dialogue: 0,0:06:48.78,0:06:51.73,italics,Shiori; internal,0,0,0,,and study for my tests like\N I'm already a university student.
+Dialogue: 0,0:06:51.73,0:06:53.53,italics,Shiori; internal,0,0,0,,Or, that was the plan...
+Dialogue: 0,0:06:53.53,0:06:55.34,italics,Shiori; internal,0,0,0,,But I can't work up the motivation at all!
+Dialogue: 0,0:06:55.70,0:07:00.34,italics,Shiori; internal,0,0,0,,Yesterday, when we were talking about \Nstudying, I said something mean to Grandpa.
+Dialogue: 0,0:07:00.78,0:07:03.37,flashback,Shiori,0,0,0,,You as my tutor, Grandpa?
+Dialogue: 0,0:07:03.86,0:07:06.18,flashback,Shiori,0,0,0,,Impossible. You never went to high school.
+Dialogue: 0,0:07:08.47,0:07:11.03,Default,girl A,0,0,0,,Hey, that guy is really \Ngood-looking, isn't he?
+Dialogue: 0,0:07:11.03,0:07:12.49,Default,girl B,0,0,0,,Do you think he's a university student?
+Dialogue: 0,0:07:18.84,0:07:22.02,italics,Shiori; internal,0,0,0,,Wh-Why is Grandpa here?!
+Dialogue: 0,0:07:22.02,0:07:23.93,italics,Shiori; internal,0,0,0,,Calm down, me.
+Dialogue: 0,0:07:23.93,0:07:27.93,italics,Shiori; internal,0,0,0,,For now, pretend you don't know him \Nso that things don't get complicated.
+Dialogue: 0,0:07:28.87,0:07:31.86,italics,Shiori; internal,0,0,0,,It's bothering me so much \Nthat I can't concentrate!
+Dialogue: 0,0:07:31.86,0:07:35.07,italics,Shiori; internal,0,0,0,,What could he be looking up that \Nwould bring him all the way here?
+Dialogue: 0,0:07:36.12,0:07:39.12,italics,Shiori; internal,0,0,0,,Those are... high school textbooks?
+Dialogue: 0,0:07:39.47,0:07:41.50,italics,Shiori; internal,0,0,0,,Why would he be studying?
+Dialogue: 0,0:07:42.89,0:07:46.58,flashback,Ine,0,0,0,,It's not that your grandpa \N{\i1}didn't{\i0} go to high school.
+Dialogue: 0,0:07:46.58,0:07:48.88,flashback,Ine,0,0,0,,He wanted to go, but he couldn't.
+Dialogue: 0,0:07:48.88,0:07:54.00,italics,Shiori; internal,0,0,0,,Could it be that Grandpa would have \Nexcelled if the times had allowed him to?
+Dialogue: 0,0:07:54.53,0:07:56.73,italics,Shiori; internal,0,0,0,,The words that I've heard ad nauseam,
+Dialogue: 0,0:07:56.73,0:08:00.02,italics,Shiori; internal,0,0,0,,the ones that adults always say—\N"You should study more."
+Dialogue: 0,0:08:00.02,0:08:03.59,italics,Shiori; internal,0,0,0,,Up to this point, so many adults \Nhave forced me to study.
+Dialogue: 0,0:08:04.39,0:08:09.43,italics,Shiori; internal,0,0,0,,The fact that it's Grandpa who's finally \Nmotivating me makes me angry somehow.
+Dialogue: 0,0:08:12.64,0:08:17.02,Default,Shiori,0,0,0,,Grandpa, thanks to you, I placed in \Nthe top nine on my midterms.
+Dialogue: 0,0:08:17.67,0:08:18.71,Default,Shiori,0,0,0,,Thank you.
+Dialogue: 0,0:08:18.71,0:08:19.51,Default,Shouzou,0,0,0,,Huh?
+Dialogue: 0,0:08:19.51,0:08:21.67,Default,Shouzou,0,0,0,,Did I do something?
+Dialogue: 0,0:08:23.66,0:08:24.67,Default,classmate A,0,0,0,,Hey, have you heard?
+Dialogue: 0,0:08:24.97,0:08:28.05,Default,classmate A,0,0,0,,In Minamimachi, there's this silver-haired \Ncouple, an ikemen and a beauty.
+Dialogue: 0,0:08:28.05,0:08:29.45,Default,classmate B,0,0,0,,Yeah, I've heard about that!
+Dialogue: 0,0:08:29.45,0:08:31.63,Default,classmate B,0,0,0,,They've been seen at the \NKitamachi home improvement center!
+Dialogue: 0,0:08:31.63,0:08:34.23,Default,classmate A,0,0,0,,Hey, Mino? Do you know anything about it?
+Dialogue: 0,0:08:34.23,0:08:35.08,Default,Mino,0,0,0,,Huh?
+Dialogue: 0,0:08:35.51,0:08:38.47,Default,Mino,0,0,0,,No, I don't have any idea.
+Dialogue: 0,0:08:38.47,0:08:41.72,Default,Mino,0,0,0,,I have something to do today, \Nso I'm going to head home.
+Dialogue: 0,0:08:41.72,0:08:43.02,Default,Mino,0,0,0,,Bye-bye!
+Dialogue: 0,0:08:44.90,0:08:47.99,Default,classmate A,0,0,0,,Lately, Mino's been heading home right away.
+Dialogue: 0,0:08:47.99,0:08:49.73,Default,classmate B,0,0,0,,Suspicious.
+Dialogue: 0,0:08:50.98,0:08:53.23,Default,Mino,0,0,0,,Even if I said something, \Nno one would believe me.
+Dialogue: 0,0:08:53.57,0:08:57.24,Default,Shouta,0,0,0,,I don't think you need to feel \Nbad about it, Saitou-san.
+Dialogue: 0,0:08:57.60,0:08:59.74,Default,Mino,0,0,0,,Thank you, Igarashi-kun.
+Dialogue: 0,0:08:59.74,0:09:02.61,Default,Mino,0,0,0,,Not only do you help me study, \Nyou listen to my troubles, too.
+Dialogue: 0,0:09:02.61,0:09:05.24,Default,Shouta,0,0,0,,Don't mention it. It's nothing, really.
+Dialogue: 0,0:09:05.54,0:09:09.89,Default,Mino,0,0,0,,Now that I think about it, you and Grandpa \Ncleaned up a storehouse together, right?
+Dialogue: 0,0:09:09.89,0:09:13.26,Default,Shouta,0,0,0,,Yeah. He really helped me out there.
+Dialogue: 0,0:09:13.60,0:09:16.82,Default,Mino,0,0,0,,Grandpa couldn't stop complimenting you.
+Dialogue: 0,0:09:16.82,0:09:19.19,Default,Mino,0,0,0,,Igarashi-kun, did you do \Nsomething to my grandpa?
+Dialogue: 0,0:09:19.66,0:09:22.26,Default,Shouta,0,0,0,,I-I didn't do anything.
+Dialogue: 0,0:09:22.60,0:09:27.27,Default,Mino,0,0,0,,Igarashi-kun, do you admire a marriage \Nlike Grandpa and Grandma's?
+Dialogue: 0,0:09:27.27,0:09:29.40,Default,Shouta,0,0,0,,A-Admire?
+Dialogue: 0,0:09:29.82,0:09:32.53,Default,Shouta,0,0,0,,Well, they are sort of ideal.
+Dialogue: 0,0:09:32.53,0:09:34.53,Default,Shouta,0,0,0,,I do think it would be nice.
+Dialogue: 0,0:09:34.53,0:09:39.10,Default,Mino,0,0,0,,Right? Lately, I've started to \Nthink it might be nice, too.
+Dialogue: 0,0:09:39.10,0:09:40.43,Default,Shouta,0,0,0,,R-Right.
+Dialogue: 0,0:09:41.67,0:09:46.42,Default,Mino,0,0,0,,Um, if you don't mind, Shouta-kun, will \Nyou listen to my troubles again sometime?
+Dialogue: 0,0:09:47.37,0:09:49.59,Default,Shouta,0,0,0,,If you're all right with telling \Nthem to me, sure.
+Dialogue: 0,0:09:50.39,0:09:52.57,Default,Mino,0,0,0,,Huh? Where are you going?
+Dialogue: 0,0:09:52.57,0:09:55.70,Default,Shouta,0,0,0,,Sorry. I'm just going to \Nthe restroom for a second.
+Dialogue: 0,0:09:58.14,0:10:01.20,flashback,Shouzou,0,0,0,,Mino! Shouta-kun is an amazing boy!
+Dialogue: 0,0:10:01.20,0:10:02.93,flashback,Shouzou,0,0,0,,There aren't many like him!
+Dialogue: 0,0:10:02.93,0:10:05.42,flashback,Shouzou,0,0,0,,I wish I could make him my own grandson, even!
+Dialogue: 0,0:10:10.57,0:10:12.92,Default,Mino,0,0,0,,He has Grandpa's seal of approval.
+Dialogue: 0,0:10:15.69,0:10:18.62,Default,Shouta,0,0,0,,This is nothing more than studying \Nand listening to her troubles.
+Dialogue: 0,0:10:15.98,0:10:25.45,sign_generic,text; SFX,0,0,0,,{\b1\an8\bord1\c&H82412D&\3c&H3D2514&}MUTTER MUTTER MUTTER
+Dialogue: 0,0:10:18.62,0:10:22.02,Default,Shouta,0,0,0,,It's absolutely not a date. \NIt's definitely nothing like a...
+Dialogue: 0,0:10:23.20,0:10:25.45,sign_generic,text,0,0,0,,{\pos(57,120)\fs25\b0\fnGeorgia\3c&HD3DBD5&\c&H0F1310&\fade(250,1)}*Date
+Dialogue: 0,0:10:27.27,0:10:28.46,Default,Ine,0,0,0,,The Culture Festival?
+Dialogue: 0,0:10:28.76,0:10:31.46,Default,Mino,0,0,0,,My class is going to do a cafe this year.
+Dialogue: 0,0:10:31.46,0:10:35.10,italics,Ine; internal,0,0,0,,So, Grandpa and I will be able to go \Nto the school, just the two of us?
+Dialogue: 0,0:10:35.96,0:10:39.47,sign_generic,text; right,0,0,0,,{\fnComic Sans ms\b1\bord0\c&H483A4A&\pos(555,224)}Spraying
+Dialogue: 0,0:10:35.96,0:10:39.47,sign_generic,text; left,0,0,0,,{\fnComic Sans ms\b1\bord0\c&H374A44&\frz11.94\pos(111,301)\bord1\3c&HF2F4EF&}Physical \Nexam
+Dialogue: 0,0:10:36.18,0:10:39.93,Default,Shouzou,0,0,0,,Let's see. Saturday is the \Nday we spray the orchard,
+Dialogue: 0,0:10:39.93,0:10:43.98,Default,Shouzou,0,0,0,,and Sunday we go to Takahiro's\N for our check-ups.
+Dialogue: 0,0:10:44.33,0:10:48.10,Default,Shouzou,0,0,0,,Oh, dear. That's the only day \Nwe can borrow the sprayer,
+Dialogue: 0,0:10:48.10,0:10:50.81,Default,Shouzou,0,0,0,,and we can't move Sunday's \Nappointment either.
+Dialogue: 0,0:10:50.81,0:10:54.35,Default,Mino,0,0,0,,What? Grandma, can't {\i1}you{\i0} come at least?
+Dialogue: 0,0:10:54.64,0:10:58.27,Default,Ine,0,0,0,,I can't leave Grandpa and \Ngo off to play by myself.
+Dialogue: 0,0:11:01.86,0:11:05.25,Default,Shouzou,0,0,0,,Oh. Those appointments \Nare the week after next.
+Dialogue: 0,0:11:10.13,0:11:13.96,Default,Shouzou,0,0,0,,So, um, I'm going to go.
+Dialogue: 0,0:11:13.96,0:11:16.64,Default,Shouzou,0,0,0,,Grandma, will you come with me?
+Dialogue: 0,0:11:17.04,0:11:20.14,Default,Ine,0,0,0,,I-I suppose I have no choice.
+Dialogue: 0,0:11:20.50,0:11:26.07,Default,Ine,0,0,0,,I'm very busy with housework, but I can't \Nrefuse my granddaughter's request.
+Dialogue: 0,0:11:25.76,0:11:28.52,sign_generic,text; SFX,0,0,0,,{\fs10\fnComic Sans MS\b1\bord1\c&HC6544C&\3c&H7B2A58&\pos(292,73)}WHISPER WHISPER
+Dialogue: 0,0:11:26.07,0:11:28.96,Default,Mino,0,0,0,,Grandpa, is Grandma acting \Na little odd today?
+Dialogue: 0,0:11:28.96,0:11:31.09,Default,Shouzou,0,0,0,,Y-You're imagining things.
+Dialogue: 0,0:11:31.98,0:11:36.98,sign_generic,text,0,0,0,,{\fs28\fnComic Sans MS\b1\bord1\c&H7269D2&\3c&H2B345A&\pos(103,176)}I'm so \Nexcited that I \Ncan't sleep
+Dialogue: 0,0:11:32.47,0:11:35.67,Default,Ine,0,0,0,,I'm so excited that I can't sleep!
+Dialogue: 0,0:11:36.98,0:11:39.23,sign_generic,text; box,0,0,0,,{\fnGeorgia\b1\3c&HCBDADB&\c&H0E1011&\pos(481,117)\fade(0,200)}Day of the Culture Festival
+Dialogue: 0,0:11:36.98,0:11:43.99,sign_generic,text; arch,0,0,0,,{\b1\c&HAD5BF2&\3c&HD5FBFF&\an8}Kita High Festival
+Dialogue: 0,0:11:37.81,0:11:40.43,Default,Shouzou,0,0,0,,How long has it been since \NI've visited a school?
+Dialogue: 0,0:11:40.43,0:11:43.98,Default,Shouzou,0,0,0,,Maybe not since we evacuated to the school \Nduring that typhoon some time back.
+Dialogue: 0,0:11:43.98,0:11:47.99,Default,Ine,0,0,0,,And we couldn't just stroll \Naround the school then, could we?
+Dialogue: 0,0:11:48.31,0:11:50.84,italics,Shouzou; internal,0,0,0,,She's as happy as a child.
+Dialogue: 0,0:11:49.50,0:11:51.97,top,Ine; background,0,0,0,,Grandpa, look at that!
+Dialogue: 0,0:11:50.84,0:11:54.49,italics,Shouzou; internal,0,0,0,,She must have really been looking \Nforward to this Culture Festival.
+Dialogue: 0,0:11:54.58,0:11:56.38,sign_generic,text,0,0,0,,{\b1\c&H121625&\3c&HD5E7E0&\fs15\frz11.83\pos(508,355)\fade(200,1)}Takoyaki
+Dialogue: 0,0:11:54.88,0:11:56.39,Default,student,0,0,0,,Welcome!
+Dialogue: 0,0:11:56.46,0:12:00.13,sign_generic,,0,0,0,,{\fade(1200,300)\c&H4CD7E4&\3c&H4B887D&\fnComic Sans MS\b1\fs25\pos(113.573,41.045)\bord1}SUDDEN
+Dialogue: 0,0:11:56.50,0:12:00.26,sign_generic,text,0,0,0,,{\b1\c&H121625&\3c&HD5E7E0&\fs12\frz336\pos(432,185)\fade(200,1)}Takoyaki
+Dialogue: 0,0:11:56.82,0:11:58.40,Default,student A,0,0,0,,Would you like an apple juice?
+Dialogue: 0,0:11:58.40,0:12:00.26,Default,student B,0,0,0,,We have hot dogs on sticks, too.
+Dialogue: 0,0:12:03.63,0:12:05.69,Default,student A,0,0,0,,I'm sorry! I'm so sorry!
+Dialogue: 0,0:12:05.69,0:12:07.62,Default,student A,0,0,0,,Oh, what do I do?
+Dialogue: 0,0:12:07.62,0:12:11.02,Default,Shouzou,0,0,0,,Oh, dear. That was a pretty big splash.
+Dialogue: 0,0:12:11.02,0:12:19.90,sign_generic,text,0,0,0,,{\b1\c&HAD5BF2&\3c&HD5FBFF&\an8}Kita High Festival
+Dialogue: 0,0:12:11.60,0:12:14.23,Default,student A,0,0,0,,Um, I know someone in the \Nfashion design club.
+Dialogue: 0,0:12:14.23,0:12:16.49,Default,student A,0,0,0,,I can find you a change \Nof clothes if you like.
+Dialogue: 0,0:12:16.49,0:12:19.89,Default,Ine,0,0,0,,I think I'll take you up on that.
+Dialogue: 0,0:12:19.90,0:12:21.90,sign_generic,text; top,0,0,0,,{\b1\c&H44463B&\3c&HFEFFFF&\fs15\frz9.215\frx12\fry334\move(287,24,297,24)}Sewing Room
+Dialogue: 0,0:12:19.90,0:12:21.90,sign_generic,text; poster,0,0,0,,{\b1\c&H56404F&\bord1\3c&HF9E8D5&\fnComic Sans MS\move(399,126,404,126)}Fashion Design Club \NProjects on Display Here
+Dialogue: 0,0:12:20.82,0:12:24.84,Default,Fashion club A,0,0,0,,I-I thought it would look \Ngood on her, but...
+Dialogue: 0,0:12:24.84,0:12:26.79,Default,fashion club B,0,0,0,,She's just like a doll.
+Dialogue: 0,0:12:26.79,0:12:29.76,Default,fashion club A,0,0,0,,Um, could you try this on for us, too?
+Dialogue: 0,0:12:29.76,0:12:32.79,Default,Ine,0,0,0,,Wait! Wait! I'd prefer some normal clothes!
+Dialogue: 0,0:12:33.55,0:12:38.21,Default,Shouzou,0,0,0,,Wow. You got that many offers \Nfor arranged marriages?
+Dialogue: 0,0:12:38.21,0:12:41.87,Default,Ine,0,0,0,,From the son of a member of the House of \NPeers, to the president of a coal mine...
+Dialogue: 0,0:12:41.87,0:12:45.32,Default,Ine,0,0,0,,Apparently, many people \Napproached my father about it.
+Dialogue: 0,0:12:46.17,0:12:49.59,Default,Shouzou,0,0,0,,What did you do while you were \Nat that girls' school, Grandma?
+Dialogue: 0,0:12:49.59,0:12:54.67,Default,Ine,0,0,0,,I liked music, so I played koto, shamisen, \Npiano... all sorts of instruments.
+Dialogue: 0,0:12:54.67,0:12:57.19,Default,Shouzou,0,0,0,,I wish I could have seen that...
+Dialogue: 0,0:12:57.19,0:12:59.70,Default,Shouzou,0,0,0,,You must've been like a flower, far out of reach.
+Dialogue: 0,0:13:00.44,0:13:02.34,Default,fashion club A,0,0,0,,Excuse me, mister?
+Dialogue: 0,0:13:02.34,0:13:05.20,Default,fashion club A,0,0,0,,She's finished changing, \Nso you can come in now.
+Dialogue: 0,0:13:05.20,0:13:07.45,Default,Shouzou,0,0,0,,Oh. Thank you.
+Dialogue: 0,0:13:29.49,0:13:33.08,Default,Ine,0,0,0,,It has been a while, hasn't it, Shouzou-san?
+Dialogue: 0,0:13:33.97,0:13:36.48,sign_generic,text,0,0,0,,{\b1\c&H9E976B&\bord2\3c&HEAD3C5&\frz351.2\frx12\fry12\move(350,99,350,120)}Free Space
+Dialogue: 0,0:13:33.97,0:13:36.48,sign_generic,text; bubble,0,0,0,,{\fnComic Sans MS\b1\3c&HB4EBEC&\c&H7850D6&\fs15\frx0\fry8\move(341,228,341,252)}Please limit eating and \Ndrinking to this area.
+Dialogue: 0,0:13:38.98,0:13:40.93,Default,Ine,0,0,0,,I'm so sorry.
+Dialogue: 0,0:13:40.93,0:13:45.54,Default,Ine,0,0,0,,The moment I put on this uniform, my old \Nsense of things came flooding back to me,
+Dialogue: 0,0:13:46.02,0:13:48.58,Default,Ine,0,0,0,,so my speech pattern and \Naccent reverted naturally.
+Dialogue: 0,0:13:48.58,0:13:52.49,Default,Shouzou,0,0,0,,I was shocked because I thought \Nyou'd lost your memories!
+Dialogue: 0,0:13:52.88,0:13:54.41,italics,Shouzou; internal,0,0,0,,Was she acting?
+Dialogue: 0,0:13:54.41,0:13:57.87,italics,Shouzou; internal,0,0,0,,But those eyes were definitely \Nthe same as when we met,
+Dialogue: 0,0:13:57.87,0:13:59.91,italics,Shouzou; internal,0,0,0,,when she was a flower I couldn't reach.
+Dialogue: 0,0:14:00.30,0:14:05.81,Default,Ine,0,0,0,,I never imagined that I'd be able to come\Nto school with you like this at our age.
+Dialogue: 0,0:14:05.81,0:14:07.68,Default,Shouzou,0,0,0,,Y-Yes, you're right.
+Dialogue: 0,0:14:08.28,0:14:13.02,italics,Shouzou; internal,0,0,0,,I see. If Grandma and I had \Ngone to the same school,
+Dialogue: 0,0:14:13.02,0:14:15.69,italics,Shouzou; internal,0,0,0,,then maybe it would have \Nbeen a bit like this.
+Dialogue: 0,0:14:16.28,0:14:18.57,italics,Shouzou; internal,0,0,0,,What a strange feeling.
+Dialogue: 0,0:14:20.90,0:14:23.54,italics,Shouzou; internal,0,0,0,,Shall I try teasing her a little?
+Dialogue: 0,0:14:23.54,0:14:26.61,Default,Shouzou,0,0,0,,Sasaki-san, is there anyone \Nyou like right now?
+Dialogue: 0,0:14:28.46,0:14:29.98,Default,Ine,0,0,0,,No, there isn't.
+Dialogue: 0,0:14:29.99,0:14:34.99,sign_generic,text,0,0,0,,{\c&HE8E9E5&\3c&H323842&\alphaff(100)\b1\fs25\pos(514,252)}Camera 1
+Dialogue: 0,0:14:30.64,0:14:32.96,Default,Ine,0,0,0,,I have no interest in gentlemen.
+Dialogue: 0,0:14:33.84,0:14:35.59,Default,Shouzou,0,0,0,,I see.
+Dialogue: 0,0:14:34.99,0:14:37.50,sign_generic,text,0,0,0,,{\c&HE8E9E5&\3c&H323842&\alphaff(100)\b1\fs25\pos(124,247)}Camera 2
+Dialogue: 0,0:14:37.50,0:14:40.00,sign_generic,text,0,0,0,,{\c&HE8E9E5&\3c&H323842&\alphaff(100)\b1\fs25\pos(531,258)}Camera 3
+Dialogue: 0,0:14:40.01,0:14:42.07,italics,Shouzou; internal,0,0,0,,Th-This is awkward.
+Dialogue: 0,0:14:42.07,0:14:46.01,italics,Shouzou; internal,0,0,0,,Is Grandma going to be like this all day?
+Dialogue: 0,0:14:49.35,0:14:53.75,Default,Ine,0,0,0,,It's no good. Doing this makes \Nme feel itchy all over.
+Dialogue: 0,0:14:54.40,0:14:58.45,Default,Ine,0,0,0,,But asking, "Is there anyone \Nyou're interested in,"
+Dialogue: 0,0:14:58.45,0:15:01.77,Default,Ine,0,0,0,,because you think, "Maybe I have a chance"...
+Dialogue: 0,0:15:01.77,0:15:06.68,Default,Ine,0,0,0,,That's the same way the gentlemen who \Napproached me 70 years ago thought,
+Dialogue: 0,0:15:06.68,0:15:08.82,Default,Ine,0,0,0,,so I couldn't help laughing.
+Dialogue: 0,0:15:09.34,0:15:11.54,Default,Shouzou,0,0,0,,Don't be so mean to me, Grandma!
+Dialogue: 0,0:15:11.84,0:15:14.77,Default,boy A,0,0,0,,What do we do? Walking in now\Nwould feel so awkward...
+Dialogue: 0,0:15:14.77,0:15:16.22,Default,boy B,0,0,0,,You go first!
+Dialogue: 0,0:15:16.22,0:15:18.24,Default,boy C,0,0,0,,No way! You go first!
+Dialogue: 0,0:15:18.08,0:15:18.58,sign_generic,text; SFX,0,0,0,,{\c&H17139D&\bord1\3c&H15113D&\b1\pos(548,40)}RATTLE
+Dialogue: 0,0:15:18.58,0:15:19.87,sign_generic,text; SFX,0,0,0,,{\b1\c&H8D3617&\bord1\3c&H36180B&\frz352.6\pos(171,343)}STARTLE
+Dialogue: 0,0:15:19.87,0:15:21.87,sign_generic,text,0,0,0,,{\b1\fnComic Sans MS\fs25\c&HA86CE6&\3c&HFBF2EC&\move(350,189,350,215)}Maid Cafe
+Dialogue: 0,0:15:22.67,0:15:24.75,Default,Mino,0,0,0,,Thank you for waiting!
+Dialogue: 0,0:15:24.75,0:15:28.01,Default,Ine,0,0,0,,A maid cafe, is it? This is very nice!
+Dialogue: 0,0:15:28.01,0:15:30.38,Default,Shouzou,0,0,0,,It has such a happy atmosphere!
+Dialogue: 0,0:15:31.17,0:15:32.25,Default,Mino,0,0,0,,Thank you!
+Dialogue: 0,0:15:32.25,0:15:34.74,Default,friend A,0,0,0,,So, you're relatives?
+Dialogue: 0,0:15:34.74,0:15:36.74,Default,friend A,0,0,0,,I'd assumed that you were Mino's boyfriend.
+Dialogue: 0,0:15:36.74,0:15:39.22,Default,Ine,0,0,0,,Thank you for always looking out for Mino!
+Dialogue: 0,0:15:39.22,0:15:39.77,Default,Shouzou,0,0,0,,Still...
+Dialogue: 0,0:15:40.16,0:15:43.26,Default,Shouzou,0,0,0,,I know I probably shouldn't say anything, \Nbut there aren't many customers.
+Dialogue: 0,0:15:43.26,0:15:44.92,Default,Shouta,0,0,0,,Yes, exactly.
+Dialogue: 0,0:15:44.92,0:15:46.51,Default,Shouta,0,0,0,,You can see for yourself.
+Dialogue: 0,0:15:47.07,0:15:49.92,Default,Shouta,0,0,0,,Class 3 next door, with the \Nhelp of their guardians,
+Dialogue: 0,0:15:49.92,0:15:52.77,Default,Shouta,0,0,0,,has put together a super \Nauthentic ramen shop.
+Dialogue: 0,0:15:52.77,0:15:55.38,Default,Shouta,0,0,0,,So all of the customers \Nhave been going to them.
+Dialogue: 0,0:15:55.38,0:15:57.26,Default,Shouzou,0,0,0,,Using the power of adults, huh?
+Dialogue: 0,0:15:57.26,0:16:00.63,Default,Shouzou,0,0,0,,The students should be taking center \Nstage here. That isn't exactly fair.
+Dialogue: 0,0:16:01.16,0:16:05.20,Default,Shouta,0,0,0,,Since Saitou-san is here, we do \Nregularly get male customers.
+Dialogue: 0,0:16:05.20,0:16:08.47,Default,Shouta,0,0,0,,Now, if we could only find a way \Nto attract female customers, too.
+Dialogue: 0,0:16:08.47,0:16:09.68,Default,Shouzou,0,0,0,,I see.
+Dialogue: 0,0:16:09.68,0:16:14.24,Default,Shouta,0,0,0,,See... I was thinking it might be all right\N to set aside our student independence...
+Dialogue: 0,0:16:14.24,0:16:15.13,Default,Shouzou,0,0,0,,Huh?
+Dialogue: 0,0:16:15.13,0:16:17.87,Default,Mino,0,0,0,,Isn't there any one around who \Nmight appeal to the ladies?
+Dialogue: 0,0:16:17.87,0:16:18.38,Default,Shouzou,0,0,0,,What?
+Dialogue: 0,0:16:18.38,0:16:22.64,Default,Ine,0,0,0,,I would love to have someone like \NGrandpa waiting on me.
+Dialogue: 0,0:16:22.64,0:16:23.91,Default,Shouzou,0,0,0,,Huh? Wait!
+Dialogue: 0,0:16:23.91,0:16:27.32,Default,Shouzou,0,0,0,,What's going on? You've all got \Na scary look in your eyes!
+Dialogue: 0,0:16:27.77,0:16:29.78,sign_generic,text,0,0,0,,{\b1\fnComic Sans MS\fs25\c&HA86CE6&\3c&HFBF2EC&\pos(345,228)}Maid Cafe
+Dialogue: 0,0:16:29.08,0:16:32.27,Default,Class C student A,0,0,0,,What? Class 2 is taking our customers?
+Dialogue: 0,0:16:32.27,0:16:34.58,Default,Class C student A,0,0,0,,We've got actual, professional-quality \Nramen over here!
+Dialogue: 0,0:16:34.58,0:16:37.42,Default,Class C student B,0,0,0,,For some reason, the elderly \Nladies just keep going there!
+Dialogue: 0,0:16:38.70,0:16:41.58,Default,Mino,0,0,0,,Order in! Two coffees!
+Dialogue: 0,0:16:41.58,0:16:43.49,Default,Shouta,0,0,0,,One pancake over here!
+Dialogue: 0,0:16:43.49,0:16:47.64,Default,lady A,0,0,0,,He called me "my lady." At my age, \Nthat really does the trick for me.
+Dialogue: 0,0:16:43.50,0:16:50.50,sign_generic,text,0,0,0,,{\b1\fnComic Sans MS\fs25\c&HA86CE6&\3c&HE2DCC7&\fs15\pos(390,58)\frz5.162}Maid Cafe
+Dialogue: 0,0:16:47.64,0:16:50.50,Default,lady B,0,0,0,,I can understand why my grandchildren \Nwere making such a fuss.
+Dialogue: 0,0:16:56.34,0:16:58.68,Default,ladies,0,0,0,,Oh my!
+Dialogue: 0,0:16:59.57,0:17:02.42,Default,Shouzou,0,0,0,,My apologies for the wait, my lady.
+Dialogue: 0,0:17:03.14,0:17:07.59,Default,lady E,0,0,0,,Excuse me. May I have another refill?
+Dialogue: 0,0:17:07.59,0:17:10.07,Default,Shouzou,0,0,0,,As you wish, my lady.
+Dialogue: 0,0:17:11.03,0:17:13.77,Default,Class 3 student B,0,0,0,,Hey, Class 2! That's no fair!
+Dialogue: 0,0:17:13.77,0:17:18.05,Default,Ine,0,0,0,,Don't ever underestimate the \Ninformation network of the elderly.
+Dialogue: 0,0:17:18.05,0:17:21.66,Default,Shouzou,0,0,0,,We're completely ignoring the students' \Nindependence here, Grandma.
+Dialogue: 0,0:17:21.66,0:17:24.41,sign_generic,text,0,0,0,,{\b1\fnTimes New Roman\bord0\c&H362F37&\bord1\3c&HEED7FE&\fs16\frx12\fry356\frz354.2\move(285,265,284,291)}Kitamachi\N High School's \NHistory
+Dialogue: 0,0:17:25.09,0:17:27.86,Default,Ine,0,0,0,,Oh! Isn't this Heisuke-san?
+Dialogue: 0,0:17:27.86,0:17:31.04,Default,Ine,0,0,0,,And there are other people I've \Nseen before sprinkled in here.
+Dialogue: 0,0:17:31.32,0:17:35.69,Default,Ine,0,0,0,,Grandpa, if you'd advanced, you \Nwould have been in this photo.
+Dialogue: 0,0:17:36.60,0:17:39.72,Default,Ine,0,0,0,,I-I'm sorry! Grandpa, you were, um...
+Dialogue: 0,0:17:40.27,0:17:42.69,Default,Shouzou,0,0,0,,Oh, you don't have to \Nworry yourself about it.
+Dialogue: 0,0:17:43.52,0:17:46.32,flashback,Shouzou's dad,0,0,0,,What? You want to advance in your schooling?
+Dialogue: 0,0:17:46.67,0:17:48.96,flashback,Shouzou's dad,0,0,0,,We don't have that kind of extra money!
+Dialogue: 0,0:17:48.96,0:17:52.67,flashback,Shouzou's dad,0,0,0,,And, Shouzou, you are the oldest \Nson of the Saitou family!
+Dialogue: 0,0:17:52.67,0:17:55.58,flashback,Shouzou's dad,0,0,0,,You are going to grow apples \Non your ancestors' land.
+Dialogue: 0,0:17:55.58,0:17:59.50,flashback,Shouzou's dad,0,0,0,,Give up the idea. You have \Nno choice in this matter.
+Dialogue: 0,0:18:00.69,0:18:04.83,Default,Shouzou,0,0,0,,There was a time that I wished \Nthings had gone that way,
+Dialogue: 0,0:18:04.83,0:18:08.63,Default,Shouzou,0,0,0,,but I've come to think that \NI'm glad I couldn't go.
+Dialogue: 0,0:18:08.63,0:18:10.33,Default,Ine,0,0,0,,You're happy you couldn't go?
+Dialogue: 0,0:18:10.33,0:18:14.33,Default,Shouzou,0,0,0,,There are things I gained \Nbecause I wasn't able to go.
+Dialogue: 0,0:18:14.73,0:18:18.79,Default,Shouzou,0,0,0,,If I'd gone to school, I wouldn't \Nhave met you, Grandma.
+Dialogue: 0,0:18:19.30,0:18:21.80,Default,Shouzou,0,0,0,,Back when this photo was taken,
+Dialogue: 0,0:18:21.80,0:18:26.00,Default,Shouzou,0,0,0,,we were probably down \Nat that deserted jinja.
+Dialogue: 0,0:18:26.36,0:18:31.84,Default,Shouzou,0,0,0,,The fact that I'm not in this photo is \Nproof that I was by your side, Grandma.
+Dialogue: 0,0:18:32.37,0:18:36.86,Default,Shouzou,0,0,0,,Even if I had been able to go to school, \NI would have chosen you, Grandma.
+Dialogue: 0,0:18:37.23,0:18:38.77,Default,Ine,0,0,0,,Grandpa!
+Dialogue: 0,0:18:39.35,0:18:42.87,Default,Ine,0,0,0,,We're being recorded right now, so, um...
+Dialogue: 0,0:18:44.85,0:18:50.60,Default,Shouzou,0,0,0,,When at school, courting should be done in an \Nempty classroom or behind the gym.
+Dialogue: 0,0:18:50.60,0:18:52.36,Default,Ine,0,0,0,,If you're referring to confessions of love,
+Dialogue: 0,0:18:53.63,0:18:56.87,Default,Ine,0,0,0,,we took care of that over \Nhalf a century ago.
+Dialogue: 0,0:19:00.01,0:19:04.76,sign_generic,text; left poster,0,0,0,,{\b1\fnComic Sans Ms\c&H462FC8&\3c&HC08FD3&\pos(104,114)}Maid Cafe
+Dialogue: 0,0:19:00.01,0:19:04.76,sign_generic,text; right poster,0,0,0,,{\fnComic Sans Ms\b1\pos(552,212)\3c&HADB9D2&\c&H9D6296&}Closed
+Dialogue: 0,0:19:02.34,0:19:05.61,italics,Shouta; internal,0,0,0,,I want to invite Saitou-san to \Ngo the bonfire with me, but...
+Dialogue: 0,0:19:06.32,0:19:08.39,Default,Ine,0,0,0,,Mino, will you try a bite of these?
+Dialogue: 0,0:19:08.96,0:19:11.89,italics,Shouta; internal,0,0,0,,Her grandma is there, so it's \Nsuper hard to talk to her!
+Dialogue: 0,0:19:11.89,0:19:14.78,Default,Ine,0,0,0,,Mino, are you going to the bonfire?
+Dialogue: 0,0:19:14.78,0:19:18.87,Default,Mino,0,0,0,,I'd like to, but I don't \Nhave anyone to dance with.
+Dialogue: 0,0:19:21.63,0:19:23.36,Default,Shouzou,0,0,0,,What's wrong, Shouta-kun?
+Dialogue: 0,0:19:23.36,0:19:25.66,Default,Shouta,0,0,0,,Nothing! I, um...
+Dialogue: 0,0:19:37.20,0:19:41.03,Default,Shouzou,0,0,0,,Sorry, Mino. We're going to head home.
+Dialogue: 0,0:19:41.03,0:19:42.81,Default,Ine,0,0,0,,What? Grandpa?
+Dialogue: 0,0:19:42.81,0:19:45.87,Default,Shouzou,0,0,0,,Come on. Hurry up and change \Nyour clothes, Grandma.
+Dialogue: 0,0:19:45.87,0:19:47.88,Default,Shouzou,0,0,0,,How long are you planning to \Nstay at the school, anyway?
+Dialogue: 0,0:19:47.88,0:19:54.10,Default,Ine,0,0,0,,G-Grandpa! The bonfire! Let me \Nsee that one last thing, please!
+Dialogue: 0,0:19:59.97,0:20:02.60,Default,Shouta,0,0,0,,U-Um, Saitou-san!
+Dialogue: 0,0:20:02.94,0:20:05.95,Default,Shouta,0,0,0,,I-If you wouldn't mind...
+Dialogue: 0,0:20:16.93,0:20:18.38,Default,Ine,0,0,0,,The bonfire...
+Dialogue: 0,0:20:18.38,0:20:21.28,Default,Ine,0,0,0,,I wanted to see Mino dancing.
+Dialogue: 0,0:20:21.28,0:20:26.13,Default,Shouzou,0,0,0,,Now, now, Grandma. We shouldn't intrude \Non the children's territory too much.
+Dialogue: 0,0:20:26.72,0:20:31.08,Default,Shouzou,0,0,0,,Sometimes it's our duty as \Nadults to {\i1}not{\i0} watch over them.
+Dialogue: 0,0:20:33.97,0:20:37.96,italics,Ine; internal,0,0,0,,That feeling I got when I put on the school \Nuniform at the Culture Festival...
+Dialogue: 0,0:20:38.49,0:20:43.41,italics,Ine; internal,0,0,0,,There's no mistake. For a moment, \NI returned to who I was back then,
+Dialogue: 0,0:20:43.98,0:20:45.63,italics,Ine; internal,0,0,0,,the me of long ago.
+Dialogue: 0,0:20:48.24,0:20:51.40,italics,Ine; internal,0,0,0,,Now, for the paperwork at the \Ngovernment office tomorrow,
+Dialogue: 0,0:20:51.40,0:20:54.15,italics,Ine; internal,0,0,0,,we have to return to our \Noriginal appearances.
+Dialogue: 0,0:20:54.15,0:20:57.05,italics,Ine; internal,0,0,0,,I just need to flip this hourglass, right?
+Dialogue: 0,0:21:05.38,0:21:07.01,italics,TV weatherperson,0,0,0,,Today will be sunny.
+Dialogue: 0,0:21:07.01,0:21:10.90,italicstop,TV weatherperson,0,0,0,,It will be warm during the day, \Nso it should be very pleasant.
+Dialogue: 0,0:21:09.67,0:21:12.79,Default,Shouzou,0,0,0,,Good morning, Grandma.
+Dialogue: 0,0:21:13.31,0:21:17.66,Default,Shouzou,0,0,0,,Huh? Your hair is black.
+Dialogue: 0,0:21:18.20,0:21:21.29,Default,Ine,0,0,0,,A strange slab with people \Nmoving inside of it...
+Dialogue: 0,0:21:19.82,0:21:22.82,sign_generic,text; top,0,0,0,,{\3c&HE1828A&\frx14\fry358\pos(484,115)\frz7.032}Nationwide Weather
+Dialogue: 0,0:21:22.82,0:21:24.97,Default,Ine,0,0,0,,A stove that lights itself...
+Dialogue: 0,0:21:25.37,0:21:28.11,Default,Ine,0,0,0,,A refrigerator that stays \Ncold even without any ice...
+Dialogue: 0,0:21:28.11,0:21:31.39,Default,Ine,0,0,0,,And a scent that seems somehow familiar.
+Dialogue: 0,0:21:32.45,0:21:36.96,Default,Ine,0,0,0,,The calendar names this an imperial \Nera I've never heard of...
+Dialogue: 0,0:21:32.75,0:21:34.35,top,Shouzou; background,0,0,0,,Grandma?
+Dialogue: 0,0:21:34.83,0:21:40.84,sign_generic,text,0,0,0,,{\b1\bord0\c&H3B1814&\fs30\frz16.62\move(274,101,239,101)}Reiwa
+Dialogue: 0,0:21:36.96,0:21:39.63,Default,Ine,0,0,0,,and indicates that this is several \Ndecades later than I've lived.
+Dialogue: 0,0:21:40.84,0:21:42.28,Default,Ine,0,0,0,,"Grandma"?
+Dialogue: 0,0:21:42.28,0:21:44.71,Default,Ine,0,0,0,,I don't know who you may \Nbe or where you are from,
+Dialogue: 0,0:21:44.71,0:21:46.33,Default,Ine,0,0,0,,but could it be...
+Dialogue: 0,0:21:47.07,0:21:48.98,Default,Ine,0,0,0,,that you're referring to me?
+Dialogue: 0,0:21:49.47,0:21:51.02,Default,Ine,0,0,0,,Sasaki Ine.
+Dialogue: 0,0:21:52.50,0:21:54.72,Default,Ine,0,0,0,,That is my name.
+Dialogue: 0,0:23:29.95,0:23:39.95,sign_generic,text,0,0,0,,{\fnGeorgia\b1\pos(320,295)\c&H4015CA&\3c&H270F7F&\bord1\fs25}Next time:\NGrandma's Memory Turns Young Again
+Dialogue: 0,0:23:30.58,0:23:34.81,top,Shouzou,0,0,0,,Grandma, don't you remember me at all?
+Dialogue: 0,0:23:34.81,0:23:38.69,top,Ine,0,0,0,,Won't you please try to make me \Nfall in love with you again?
+

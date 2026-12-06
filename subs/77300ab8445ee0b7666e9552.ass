@@ -1,0 +1,430 @@
+[Script Info]
+Title: English (US)
+Original Script: Kitsune-HentaiBot [http://www.crunchyroll.com/user/HentaiBot]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+Timer: 0.0000
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0.5,2,0010,0010,0018,1
+Style: main,Trebuchet MS,24.0,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100.0,100.0,0.0,0.0,1,1,0.5,2,0010,0010,0018,0
+Style: main - top,Trebuchet MS,24.0,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100.0,100.0,0.0,0.0,1,1,0.5,8,0010,0010,0018,0
+Style: main - italics,Trebuchet MS,24.0,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,1,0,0,100.0,100.0,0.0,0.0,1,1,0.5,2,0010,0010,0018,0
+Style: main - italics top,Trebuchet MS,24.0,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,1,0,0,100.0,100.0,0.0,0.0,1,1,0.5,8,0010,0010,0018,0
+Style: main - flashback,Trebuchet MS,24.0,&H00FFFFFF,&H000000FF,&H00600003,&H00000000,0,0,0,0,100.0,100.0,0.0,0.0,1,1,0.5,2,0010,0010,0018,0
+Style: main - flashback - top,Trebuchet MS,24.0,&H00FFFFFF,&H000000FF,&H00600003,&H00000000,0,1,0,0,100.0,100.0,0.0,0.0,1,1,0.5,8,0010,0010,0018,0
+Style: Episode Title,Tahoma,22.0,&H00100F07,&H000000FF,&H009D9F9A,&H00000000,1,0,0,0,100.0,100.0,0.0,0.0,1,1,0.0,2,0160,0215,0058,0
+Style: sign_0_1_Hibino_Kafka_sam,Times New Roman,18.0,&H003C3C3C,&H000000FF,&H00000000,&H00000000,0,0,0,0,100.0,100.0,0.0,0.0,1,0.0,0.0,8,0230,0250,0214,0
+Style: sign_2283_25_Setagaya_Ward__W,Tahoma,18.0,&H00100F07,&H000000FF,&H009D9F9A,&H00000000,1,0,0,0,100.0,100.0,0.0,0.0,1,1,0.0,2,0178,0184,0052,0
+Style: sign_10164_93_Ariake_Maritame_,Tahoma,18.0,&H00100F07,&H000000FF,&H009D9F9A,&H00000000,1,0,0,0,100.0,100.0,0.0,0.0,1,1,0.0,2,0142,0148,0052,0
+Style: sign_10398_97_Numbers_Weapon_4,Tahoma,18.0,&H00100F07,&H000000FF,&H009D9F9A,&H00000000,1,0,0,0,100.0,100.0,0.0,0.0,1,1,0.0,2,0066,0072,0052,0
+Style: sign_10671_100_Number_4,Trebuchet MS,16.0,&H00B6C379,&H000000FF,&H00000000,&H00000000,0,0,0,0,100.0,100.0,0.0,0.0,1,0.0,0.0,2,0150,0414,0236,0
+Style: sign_33999_242_To_Be_Continued,Tahoma,22.0,&H00FFFFFF,&H000000FF,&H009D9F9A,&H00000000,1,0,0,0,100.0,100.0,0.0,0.0,1,0.0,0.0,2,0230,0222,0115,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.02,0:00:03.94,sign_0_1_Hibino_Kafka_sam,SIGN,0000,0000,0000,,{\b1\c&H4F4B4A&\frz353.3\pos(307,189)}Mr. Kafka Hibino
+Dialogue: 0,0:00:00.79,0:00:03.96,main,Mitsuike,0000,0000,0000,,Huh? Toku-san, didn't he \Nsay he couldn't come?
+Dialogue: 0,0:00:03.96,0:00:09.14,main,Toku,0000,0000,0000,,But knowing Kafka, he might just \Nshow up out of the blue, right?
+Dialogue: 0,0:00:09.14,0:00:11.72,main,Mori,0000,0000,0000,,It looks bad to have an empty seat, though.
+Dialogue: 0,0:00:12.32,0:00:14.23,main,Toku,0000,0000,0000,,We'll put this here, then.
+Dialogue: 0,0:00:14.23,0:00:15.96,main,Mitsuike,0000,0000,0000,,Wait! That's way worse!
+Dialogue: 0,0:00:15.96,0:00:17.52,main,Toku,0000,0000,0000,,You think?
+Dialogue: 0,0:00:17.52,0:00:19.60,main,Staff,0000,0000,0000,,Father of the bride, over here, please!
+Dialogue: 0,0:00:19.60,0:00:20.76,main,Toku,0000,0000,0000,,Oh, right!
+Dialogue: 0,0:00:25.55,0:00:26.91,main,Mitsuike,0000,0000,0000,,He's so nervous.
+Dialogue: 0,0:00:26.91,0:00:31.85,main,Mori,0000,0000,0000,,Well, he was a single dad and now \Nhe's marrying off his daughter.
+Dialogue: 0,0:00:38.39,0:00:39.61,main,Toku,0000,0000,0000,,Chieko!
+Dialogue: 0,0:00:42.61,0:00:45.09,main,Chieko,0000,0000,0000,,Why are you more nervous than me?!
+Dialogue: 0,0:00:45.09,0:00:46.09,main,Chieko,0000,0000,0000,,Get it together!
+Dialogue: 0,0:00:46.38,0:00:48.71,main,MC,0000,0000,0000,,Now, let the bride enter.
+Dialogue: 0,0:00:49.02,0:00:50.47,main,Chieko,0000,0000,0000,,Come on, let's go.
+Dialogue: 0,0:00:52.03,0:00:53.12,main,Chieko,0000,0000,0000,,Dad.
+Dialogue: 0,0:00:54.78,0:00:56.27,main,Chieko,0000,0000,0000,,Thanks for everything.
+Dialogue: 0,0:01:19.26,0:01:21.05,main,Staff,0000,0000,0000,,This is the emergency contact center.
+Dialogue: 0,0:01:21.05,0:01:21.94,main,Staff,0000,0000,0000,,Is this about a Kaiju?
+Dialogue: 0,0:01:22.40,0:01:23.82,main,Staff,0000,0000,0000,,Sumida Ward, right?
+Dialogue: 0,0:01:23.82,0:01:26.02,main,Staff,0000,0000,0000,,We will request a Defense Force\N team immediately...
+Dialogue: 0,0:01:29.02,0:01:31.17,main,Staff,0000,0000,0000,,Calls from all over Tokyo?
+Dialogue: 0,0:01:31.17,0:01:32.89,main,Staff,0000,0000,0000,,What is this?
+Dialogue: 0,0:01:35.21,0:01:40.34,sign_2283_25_Setagaya_Ward__W,SIGN,0000,0000,0000,,{\blur1}Setagaya Ward, Wakabayashi
+Dialogue: 0,0:01:43.43,0:01:48.02,sign_2283_25_Setagaya_Ward__W,SIGN,0000,0000,0000,,{\blur1}Taito Ward, Asakusa
+Dialogue: 0,0:01:50.85,0:01:54.27,sign_2283_25_Setagaya_Ward__W,SIGN,0000,0000,0000,,{\blur1\pos(323,309)}Hachioji City, Mt. Takao
+Dialogue: 0,0:01:56.86,0:02:00.49,sign_2283_25_Setagaya_Ward__W,SIGN,0000,0000,0000,,{\blur1}Minato Ward, Shibakoen 4th Avenue
+Dialogue: 0,0:02:00.72,0:02:02.71,main,Staff,0000,0000,0000,,What do we do about this?
+Dialogue: 0,0:02:02.71,0:02:05.96,main,Staff,0000,0000,0000,,There's too many for us to handle...
+Dialogue: 0,0:02:07.50,0:02:10.75,main,Toku,0000,0000,0000,,I'll get you patched up at the shelter!
+Dialogue: 0,0:02:11.16,0:02:14.46,main,Toku,0000,0000,0000,,So wake up! Don't leave Chieko alone!
+Dialogue: 0,0:02:24.89,0:02:25.91,main,Toku,0000,0000,0000,,Are you okay?
+Dialogue: 0,0:02:26.89,0:02:28.03,main,Toku,0000,0000,0000,,No...
+Dialogue: 0,0:02:32.27,0:02:32.98,main,Toku,0000,0000,0000,,No...
+Dialogue: 0,0:02:32.98,0:02:35.69,main,Toku,0000,0000,0000,,Stop it!
+Dialogue: 0,0:02:38.46,0:02:40.21,main,Toku,0000,0000,0000,,Over here!
+Dialogue: 0,0:02:40.21,0:02:42.09,main,Toku,0000,0000,0000,,You can smell the blood, right?
+Dialogue: 0,0:02:42.09,0:02:44.04,main,Toku,0000,0000,0000,,Eat me, not her!
+Dialogue: 0,0:02:44.04,0:02:46.54,main,Toku,0000,0000,0000,,Over here! Eat me!
+Dialogue: 0,0:02:46.75,0:02:49.95,main,Toku,0000,0000,0000,,No!
+Dialogue: 0,0:02:59.65,0:03:00.47,main,Narumi,0000,0000,0000,,Reporting.
+Dialogue: 0,0:03:01.76,0:03:04.51,main,Narumi,0000,0000,0000,,We've arrived at the scene in Sumida Ward.
+Dialogue: 0,0:03:05.72,0:03:08.01,main,Toku,0000,0000,0000,,Captain Narumi...
+Dialogue: 0,0:03:08.23,0:03:09.81,main,Narumi,0000,0000,0000,,Get medical attention for the wounded.
+Dialogue: 0,0:03:09.81,0:03:10.79,main,All,0000,0000,0000,,Roger!
+Dialogue: 0,0:03:11.14,0:03:13.10,main,Narumi,0000,0000,0000,,We'll move to start taking them down.
+Dialogue: 0,0:03:13.10,0:03:16.39,main,Narumi,0000,0000,0000,,Ashiro, you've got yours \Nnailed down too, of course?
+Dialogue: 0,0:03:16.67,0:03:17.76,main,Mina,0000,0000,0000,,Stupid question.
+Dialogue: 0,0:03:17.76,0:03:19.98,main,Mina,0000,0000,0000,,Don't worry about anyone but yourself.
+Dialogue: 0,0:03:19.98,0:03:23.23,main,Narumi,0000,0000,0000,,Okay. Well done, for you.
+Dialogue: 0,0:03:23.23,0:03:24.45,main,Narumi,0000,0000,0000,,Let's go.
+Dialogue: 0,0:03:24.45,0:03:26.12,main,Narumi,0000,0000,0000,,Japan Defense Force...
+Dialogue: 0,0:03:26.99,0:03:28.37,main,Narumi,0000,0000,0000,,It's time to get to work.
+Dialogue: 0,0:04:59.73,0:05:03.64,main - top,Kurusu,0000,0000,0000,,No officers are showing abnormalities \Nwith their new suit nerve connections.
+Dialogue: 0,0:04:59.79,0:05:05.84,Episode Title,EPTITLE,0000,0000,0000,,{\fad(530,599)\pos(462,306)}{\blur1}Episode 22           Cataclysms
+Dialogue: 0,0:05:04.01,0:05:06.14,main - top,Itami,0000,0000,0000,,Unleash combat power.
+Dialogue: 0,0:05:36.25,0:05:38.08,main,Narumi,0000,0000,0000,,Hasegawa, sitrep.
+Dialogue: 0,0:05:38.08,0:05:40.70,main,Hasegawa,0000,0000,0000,,I have good news and bad news.
+Dialogue: 0,0:05:40.70,0:05:42.47,main,Hasegawa,0000,0000,0000,,We'll start with the good news.
+Dialogue: 0,0:05:42.47,0:05:46.02,main,Hasegawa,0000,0000,0000,,The First and Third Divisions \Nare deployed all over Tokyo.
+Dialogue: 0,0:05:46.02,0:05:50.87,main,Hasegawa,0000,0000,0000,,Evacuation points for the civilians are\N being secured at an unprecedented rate.
+Dialogue: 0,0:05:50.87,0:05:53.08,main - italics,Narumi,0000,0000,0000,,How about reinforcements \Nfrom the other divisions?
+Dialogue: 0,0:05:53.08,0:05:54.77,main,Hasegawa,0000,0000,0000,,That's the bad news.
+Dialogue: 0,0:05:54.89,0:05:58.52,sign_2283_25_Setagaya_Ward__W,Hasegawa,0000,0000,0000,,{\blur1\pos(321,308)}Hyogo Prefecture, Himeji
+Dialogue: 0,0:05:55.66,0:05:58.16,main - top,Soichiro,0000,0000,0000,,Soshiro was right.
+Dialogue: 0,0:05:58.51,0:06:01.13,main - top,Soichiro,0000,0000,0000,,They're hittin' the whole country.
+Dialogue: 0,0:05:59.27,0:06:05.36,sign_2283_25_Setagaya_Ward__W,Soichiro,0000,0000,0000,,{\an9\fad(526,601)\blur1\3c&HD6D6D6&\pos(605,255)}Sixth Division Captain\NHoshina Soichiro
+Dialogue: 1,0:06:01.13,0:06:04.55,main,Soichiro,0000,0000,0000,,We can't send reinforcements \Nto the east like this.
+Dialogue: 1,0:06:04.55,0:06:08.76,main,Agent,0000,0000,0000,,And if we can't defend Himeji Castle \Nafter they just repaired it,
+Dialogue: 0,0:06:08.76,0:06:10.44,main,Agent,0000,0000,0000,,they'll be really mad at us.
+Dialogue: 0,0:06:10.44,0:06:13.04,main,Soichiro,0000,0000,0000,,Just imagining it makes my head hurt.
+Dialogue: 0,0:06:13.32,0:06:14.33,main,Soichiro,0000,0000,0000,,Let's go!
+Dialogue: 0,0:06:14.33,0:06:15.93,main,Hasegawa,0000,0000,0000,,And it's not just Hyogo.
+Dialogue: 0,0:06:16.31,0:06:18.42,main - italics,Hasegawa,0000,0000,0000,,We're getting reports from\NOsaka, Kanazawa,
+Dialogue: 0,0:06:18.71,0:06:21.25,main - italics,Hasegawa,0000,0000,0000,,Matsumoto, Sendai,
+Dialogue: 0,0:06:21.53,0:06:23.68,main - italics,Hasegawa,0000,0000,0000,,and from Hakodate, too.
+Dialogue: 0,0:06:24.34,0:06:26.45,main - italics,Hasegawa,0000,0000,0000,,And there's probably more coming.
+Dialogue: 0,0:06:27.75,0:06:30.67,main,Narumi,0000,0000,0000,,So this is happening all over the country?
+Dialogue: 0,0:06:30.67,0:06:32.66,main,Hasegawa,0000,0000,0000,,Major cities. Power plants.
+Dialogue: 0,0:06:32.66,0:06:35.49,main,Hasegawa,0000,0000,0000,,Communications towers, government \Nbuildings, and major interchanges.
+Dialogue: 0,0:06:35.91,0:06:39.68,main,Hasegawa,0000,0000,0000,,It looks like they're clearly targeting \Nfacilities important to humanity.
+Dialogue: 0,0:06:39.98,0:06:43.19,main,Hasegawa,0000,0000,0000,,This isn't something we've \Nseen with Kaiju before, ever.
+Dialogue: 0,0:06:43.19,0:06:45.87,main,Narumi,0000,0000,0000,,Yup. Which means {\i1}it's{\i0} out there.
+Dialogue: 0,0:06:46.68,0:06:48.38,main,Narumi,0000,0000,0000,,Plotting this whole thing.
+Dialogue: 0,0:06:49.89,0:06:52.44,main,Hasegawa,0000,0000,0000,,We've never seen this many Kaiju before,
+Dialogue: 0,0:06:52.44,0:06:54.82,main,Hasegawa,0000,0000,0000,,and we can't count on reinforcements.
+Dialogue: 0,0:06:55.21,0:06:56.27,main,Hasegawa,0000,0000,0000,,What do we do?
+Dialogue: 0,0:06:56.27,0:06:58.54,main - italics,Narumi,0000,0000,0000,,We slaughter them all ourselves, of course.
+Dialogue: 0,0:06:58.54,0:07:00.29,main,Narumi,0000,0000,0000,,That's what we've been preparing for.
+Dialogue: 0,0:07:01.05,0:07:03.79,main,Narumi,0000,0000,0000,,Hasegawa, have it brought out.
+Dialogue: 0,0:07:03.92,0:07:08.30,sign_10164_93_Ariake_Maritame_,Narumi,0000,0000,0000,,{\blur1}Ariake Maritame Base, Northern Area
+Dialogue: 0,0:07:04.64,0:07:07.78,main - top,Kase,0000,0000,0000,,It's been decades since \Nwe've used this thing.
+Dialogue: 0,0:07:08.29,0:07:09.30,main,Itami,0000,0000,0000,,Yes.
+Dialogue: 0,0:07:09.30,0:07:13.56,main,Itami,0000,0000,0000,,Not since Hikari-kun was vice-captain \Nof the First Division.
+Dialogue: 0,0:07:13.68,0:07:16.55,sign_10398_97_Numbers_Weapon_4,Itami,0000,0000,0000,,{\pos(320,290)}{\blur1}Numbers Weapon 4 Electromagnetic Launcher Device
+Dialogue: 0,0:07:16.79,0:07:18.55,main,Itami,0000,0000,0000,,Are you watching, Isao?
+Dialogue: 0,0:07:19.07,0:07:23.89,main,Itami,0000,0000,0000,,It's really like Hikari-kun \Nhas come back to us.
+Dialogue: 0,0:07:25.06,0:07:28.07,sign_10671_100_Number_4,Itami,0000,0000,0000,,{\c&HDAE3B4&\b1\frz337.4\move(122,202,123,340,29,2990)}{\blur0.5\fs12}Number 4
+Dialogue: 1,0:07:25.33,0:07:28.07,main,Kurusu,0000,0000,0000,,Vitals stable. Course calculations complete.
+Dialogue: 0,0:07:28.62,0:07:30.31,main,Kurusu,0000,0000,0000,,Launch preparations complete.
+Dialogue: 0,0:07:31.07,0:07:32.49,main - italics,Kikoru,0000,0000,0000,,Numbers Weapon 4.
+Dialogue: 0,0:07:33.03,0:07:36.48,main - italics,Kikoru,0000,0000,0000,,I may not be able to \Ntake my mom's place yet,
+Dialogue: 0,0:07:37.67,0:07:42.37,main - italics,Kikoru,0000,0000,0000,,but I promise I'll be \Na worthy master for you.
+Dialogue: 0,0:07:43.19,0:07:44.53,main - italics,Kikoru,0000,0000,0000,,So help me.
+Dialogue: 0,0:07:45.91,0:07:48.23,main,Kikoru,0000,0000,0000,,Shinomiya Kikoru, heading out.
+Dialogue: 0,0:07:48.67,0:07:50.92,main,Operator,0000,0000,0000,,Electric and magnetic fields stable.
+Dialogue: 0,0:07:51.49,0:07:53.12,main,Operator,0000,0000,0000,,Initiating countdown!
+Dialogue: 0,0:07:53.12,0:07:58.14,main,Operator,0000,0000,0000,,Five, four, three, two, one!
+Dialogue: 0,0:07:58.14,0:07:59.05,main,Operator,0000,0000,0000,,Fire!
+Dialogue: 0,0:08:01.54,0:08:02.76,main,Operator,0000,0000,0000,,Launch successful.
+Dialogue: 0,0:08:03.05,0:08:04.76,main,Operator,0000,0000,0000,,Internal pressure within permitted values.
+Dialogue: 0,0:08:05.18,0:08:07.80,main,Operator,0000,0000,0000,,Arriving above target point in seconds.
+Dialogue: 0,0:08:07.80,0:08:09.28,main,Operator,0000,0000,0000,,Purging pod!
+Dialogue: 0,0:08:10.88,0:08:13.05,main,Operator,0000,0000,0000,,Deploying shield and preparing to unleash!
+Dialogue: 0,0:08:13.05,0:08:15.58,main,Operator,0000,0000,0000,,No. 4 uniorgan all green.
+Dialogue: 0,0:08:15.58,0:08:17.33,main,Operator,0000,0000,0000,,Numbers Weapon 4, activating!
+Dialogue: 0,0:08:20.24,0:08:24.49,main,Operator,0000,0000,0000,,Amazing... She reached the \Nneutralization area instantly with it.
+Dialogue: 0,0:08:24.49,0:08:28.49,main,Itami,0000,0000,0000,,The fastest Numbers Weapon... \Nand the only one that can fly.
+Dialogue: 0,0:08:28.49,0:08:34.51,main,Itami,0000,0000,0000,,That's why Hikari-kun had a higher kill count \Nthan any captain in history.
+Dialogue: 0,0:08:37.27,0:08:39.36,main,Officer,0000,0000,0000,,Cease fire! Here it comes!
+Dialogue: 0,0:08:51.61,0:08:55.13,main,Officer,0000,0000,0000,,That's Director Shinomiya's daughter...
+Dialogue: 0,0:08:55.13,0:08:56.84,main,Officer,0000,0000,0000,,Kikoru Shinomiya?
+Dialogue: 0,0:08:57.52,0:08:59.03,main,Narumi,0000,0000,0000,,You've got ten minutes.
+Dialogue: 0,0:08:59.03,0:09:01.02,main,Narumi,0000,0000,0000,,Clean the place up, my idiot student.
+Dialogue: 0,0:09:02.23,0:09:05.24,main,Kikoru,0000,0000,0000,,Five minutes is plenty, my idiot teacher.
+Dialogue: 0,0:09:05.24,0:09:07.53,main,Officer,0000,0000,0000,,All platoons, move to Phase 2!
+Dialogue: 0,0:09:07.53,0:09:09.92,main,Officer,0000,0000,0000,,Back up Officer Shinomiya!
+Dialogue: 0,0:09:12.67,0:09:16.43,main - italics,Officer,0000,0000,0000,,She's fast! If we try to support her with\N burst rounds, we'll just get in her way!
+Dialogue: 0,0:09:16.87,0:09:18.93,main,Officer,0000,0000,0000,,Switch to freeze rounds, everyone!
+Dialogue: 0,0:09:19.23,0:09:21.84,main,Officer,0000,0000,0000,,Focus on pinning down the target!
+Dialogue: 0,0:09:35.40,0:09:36.82,main,Officer,0000,0000,0000,,We can't keep up at all!
+Dialogue: 0,0:09:37.22,0:09:39.87,main,Officer,0000,0000,0000,,She's basically captain class!
+Dialogue: 0,0:09:39.87,0:09:43.56,main - italics,Itami,0000,0000,0000,,She always had her father's attack power.
+Dialogue: 0,0:09:43.56,0:09:46.97,main - italics,Itami,0000,0000,0000,,Now she has her mother's mobility.
+Dialogue: 0,0:09:46.97,0:09:50.34,main - italics,Itami,0000,0000,0000,,I know I just said she was \Njust like Hikari-kun,
+Dialogue: 0,0:09:50.34,0:09:52.00,main - italics,Itami,0000,0000,0000,,but I take it back, Isao.
+Dialogue: 0,0:09:52.60,0:09:54.51,main - italics,Itami,0000,0000,0000,,She's just like...
+Dialogue: 0,0:09:55.12,0:09:57.50,main - italics,Itami,0000,0000,0000,,the both of you.
+Dialogue: 0,0:09:57.50,0:10:00.50,main,Kurusu,0000,0000,0000,,Shinomiya has taken down three targets!
+Dialogue: 0,0:10:00.50,0:10:02.76,main,Kurusu,0000,0000,0000,,Area combat situation moving to Stage A!
+Dialogue: 0,0:10:03.29,0:10:05.46,main,Narumi,0000,0000,0000,,That'll do, I guess.
+Dialogue: 0,0:10:05.46,0:10:06.86,main,Narumi,0000,0000,0000,,What about the Chofu area?
+Dialogue: 0,0:10:06.86,0:10:07.52,main - italics,Mina,0000,0000,0000,,I've arranged someone to take care of that.
+Dialogue: 0,0:10:07.52,0:10:09.10,main,Mina,0000,0000,0000,,I've arranged someone to take care of that.
+Dialogue: 0,0:10:09.45,0:10:11.11,main,Okonogi,0000,0000,0000,,Form assimilation complete.
+Dialogue: 0,0:10:11.36,0:10:14.85,main,Okonogi,0000,0000,0000,,Kaiju muscle fibers and \Nuniorgan operating normally.
+Dialogue: 0,0:10:15.27,0:10:16.55,main,Okonogi,0000,0000,0000,,Vitals stable.
+Dialogue: 0,0:10:16.55,0:10:17.94,main,Okonogi,0000,0000,0000,,Prepared for synchronization.
+Dialogue: 0,0:10:18.88,0:10:21.69,main - italics,Okonogi,0000,0000,0000,,Numbers Weapon 10 is activating.
+Dialogue: 0,0:10:24.72,0:10:27.36,main - italics,No10,0000,0000,0000,,The day is finally here.
+Dialogue: 0,0:10:27.61,0:10:31.86,main - italics,No10,0000,0000,0000,,Now let me go wild, Hoshina.
+Dialogue: 0,0:10:33.83,0:10:36.25,main,Hoshina,0000,0000,0000,,I told you, I'm in charge.
+Dialogue: 0,0:10:36.25,0:10:38.50,main,Hoshina,0000,0000,0000,,Shut up and let me use you.
+Dialogue: 0,0:10:38.50,0:10:39.82,main,Hoshina,0000,0000,0000,,And Okonogi-chan,
+Dialogue: 0,0:10:39.82,0:10:41.63,main,Hoshina,0000,0000,0000,,what's the point of having the suit talk?
+Dialogue: 0,0:10:41.63,0:10:43.30,main - italics,Hoshina,0000,0000,0000,,It makes this really hard to deal with!
+Dialogue: 0,0:10:43.30,0:10:44.58,main - italics,Hoshina,0000,0000,0000,,He's aggravating.
+Dialogue: 0,0:10:45.21,0:10:48.15,main,Okonogi,0000,0000,0000,,It's history's first sentient Kaiju weapon...
+Dialogue: 0,0:10:48.15,0:10:50.10,main,Okonogi,0000,0000,0000,,Since nerve synchronization is difficult,
+Dialogue: 0,0:10:50.10,0:10:52.40,main,Okonogi,0000,0000,0000,,communication by voice \Nis the only alternative.
+Dialogue: 0,0:10:52.40,0:10:55.53,main - italics,Okonogi,0000,0000,0000,,And it's still a prototype. To be honest...
+Dialogue: 0,0:10:55.53,0:10:57.82,main,Okonogi,0000,0000,0000,,It's too soon to be using it in actual combat.
+Dialogue: 0,0:10:58.41,0:10:59.79,main,Hoshina,0000,0000,0000,,I know.
+Dialogue: 0,0:10:59.79,0:11:06.15,main,Hoshina,0000,0000,0000,,But if we're going to surprise No. 9, \Nwe need a gamble like this.
+Dialogue: 0,0:11:07.57,0:11:10.27,main,No10,0000,0000,0000,,I do like you.
+Dialogue: 0,0:11:10.27,0:11:11.65,main,Hoshina,0000,0000,0000,,Well, I don't like you.
+Dialogue: 0,0:11:11.65,0:11:13.38,main,Hoshina,0000,0000,0000,,Stop talking from my chest!
+Dialogue: 0,0:11:14.26,0:11:17.32,main,Hoshina,0000,0000,0000,,We never succeeded in a full \Nunleash during training.
+Dialogue: 0,0:11:17.32,0:11:22.09,main,Hoshina,0000,0000,0000,,Because you move on your own, \Nwe split up and can't synchronize our minds.
+Dialogue: 0,0:11:22.09,0:11:23.73,main,Hoshina,0000,0000,0000,,Just do what I tell you to.
+Dialogue: 0,0:11:24.28,0:11:28.63,main,Hoshina,0000,0000,0000,,If you screw up today, I'll die and \Nyou'll be thrown in the garbage.
+Dialogue: 0,0:11:28.63,0:11:30.02,main,No10,0000,0000,0000,,I know.
+Dialogue: 0,0:11:30.82,0:11:32.26,main,No10,0000,0000,0000,,Now let's go.
+Dialogue: 0,0:11:34.44,0:11:36.49,main,Okonogi,0000,0000,0000,,The bottom of the helicopter!
+Dialogue: 0,0:11:36.49,0:11:38.27,main - italics,Hoshina,0000,0000,0000,,He doesn't get it at all!
+Dialogue: 0,0:11:38.27,0:11:41.22,main - top,Okonogi,0000,0000,0000,,Hey! I haven't told you the plan!
+Dialogue: 0,0:11:40.48,0:11:43.56,main,No10,0000,0000,0000,,It's more fun to have no plan at all!
+Dialogue: 0,0:11:45.20,0:11:48.41,main,Tonari,0000,0000,0000,,This is bad! He's all alone in \Na dense pack of enemies!
+Dialogue: 0,0:11:48.41,0:11:51.67,main,Okonogi,0000,0000,0000,,I knew it was too soon for real combat!
+Dialogue: 0,0:11:51.67,0:11:54.10,main,Hoshina,0000,0000,0000,,Fine. We can have the lecture later.
+Dialogue: 0,0:11:54.10,0:11:56.17,main,Hoshina,0000,0000,0000,,I'll make you understand \Nwho's in charge here.
+Dialogue: 0,0:11:57.70,0:11:58.70,main,Hoshina,0000,0000,0000,,Let's go.
+Dialogue: 0,0:12:00.79,0:12:03.51,main - italics,Hoshina,0000,0000,0000,,The left side has fewer of them, \Nso I'll start by picking them off.
+Dialogue: 0,0:12:03.51,0:12:05.64,main,Hoshina,0000,0000,0000,,First... Left!
+Dialogue: 0,0:12:04.11,0:12:05.64,main - top,No10,0000,0000,0000,,First... right!
+Dialogue: 0,0:12:10.51,0:12:11.82,main,Hoshina,0000,0000,0000,,What the hell?
+Dialogue: 0,0:12:11.82,0:12:13.73,main,Hoshina,0000,0000,0000,,Of course we target the weaker flank!
+Dialogue: 0,0:12:13.73,0:12:15.48,main,No10,0000,0000,0000,,That would be boring!
+Dialogue: 0,0:12:15.48,0:12:18.44,main,No10,0000,0000,0000,,Together, we could destroy \Nthe larger numbers on the right.
+Dialogue: 0,0:12:20.14,0:12:21.10,main - italics,Hoshina,0000,0000,0000,,They're fast!
+Dialogue: 0,0:12:21.10,0:12:23.14,main - italics,Hoshina,0000,0000,0000,,I'll go beneath them, \Nget behind and strike...
+Dialogue: 0,0:12:23.14,0:12:25.20,main,No10,0000,0000,0000,,I want to see how much power they have.
+Dialogue: 0,0:12:25.20,0:12:26.36,main,No10,0000,0000,0000,,We'll take the hit.
+Dialogue: 0,0:12:27.96,0:12:29.10,main,Tonari,0000,0000,0000,,Direct hit!
+Dialogue: 0,0:12:29.10,0:12:30.16,main,Okonogi,0000,0000,0000,,Vice-Captain!
+Dialogue: 0,0:12:34.92,0:12:35.96,main,Hoshina,0000,0000,0000,,Now what?!
+Dialogue: 0,0:12:35.96,0:12:37.64,main,Hoshina,0000,0000,0000,,We're surrounded!
+Dialogue: 0,0:12:39.06,0:12:40.97,main,No10,0000,0000,0000,,Now it's getting fun!
+Dialogue: 0,0:12:40.97,0:12:41.98,main,Okonogi,0000,0000,0000,,This is bad.
+Dialogue: 0,0:12:41.98,0:12:43.73,main,Okonogi,0000,0000,0000,,They're not working together at all!
+Dialogue: 0,0:12:43.73,0:12:45.21,main,Tonari,0000,0000,0000,,Mental synchronization isn't working.
+Dialogue: 0,0:12:45.21,0:12:48.99,main,Tonari,0000,0000,0000,,Unleashed combat power has \Ndropped from 51% to 41%!
+Dialogue: 0,0:12:48.99,0:12:51.26,main,Tonari,0000,0000,0000,,This is worse than anything \Nwe saw during training!
+Dialogue: 0,0:12:51.26,0:12:52.47,main,Okonogi,0000,0000,0000,,Vice-Captain!
+Dialogue: 0,0:12:52.47,0:12:55.52,main,Okonogi,0000,0000,0000,,Fall back and equip a normal suit!
+Dialogue: 0,0:12:55.80,0:12:59.75,main,Hoshina,0000,0000,0000,,These guys are fast. I can't get away \Nfrom them with a percentage like that.
+Dialogue: 0,0:12:59.75,0:13:01.35,main,Hoshina,0000,0000,0000,,We'll synchronize and take them down.
+Dialogue: 0,0:13:01.35,0:13:04.65,main,Tonari,0000,0000,0000,,Unleashed combat power has \Ndropped even further to 34%!
+Dialogue: 0,0:13:04.65,0:13:07.53,main,Tonari,0000,0000,0000,,Any lower and he won't be able \Nto fully block their attacks!
+Dialogue: 0,0:13:07.81,0:13:11.19,main,Hoshina,0000,0000,0000,,No. 10, this is the last chance, \Nfor both of us. Do as you're told!
+Dialogue: 0,0:13:11.19,0:13:14.34,main,Hoshina,0000,0000,0000,,Use the planes in here as cover \Nwhile we take them out one by one!
+Dialogue: 0,0:13:14.34,0:13:15.16,main,No10,0000,0000,0000,,Stand strong!
+Dialogue: 0,0:13:15.16,0:13:17.65,main,No10,0000,0000,0000,,We'll hit them all head-on!
+Dialogue: 0,0:13:22.51,0:13:24.10,main,Okonogi,0000,0000,0000,,Vice-Captain!
+Dialogue: 0,0:13:24.63,0:13:27.26,main,Tonari,0000,0000,0000,,Vital signs coming in from Numbers Weapon 10!
+Dialogue: 0,0:13:27.26,0:13:28.26,main,Tonari,0000,0000,0000,,He's okay!
+Dialogue: 0,0:13:31.74,0:13:37.14,main,Hoshina,0000,0000,0000,,That Kaiju knew what I was going \Nto do and hit me with a plane.
+Dialogue: 0,0:13:37.72,0:13:41.30,main,No10,0000,0000,0000,,Freezing in place meant \Nyou avoided a direct hit.
+Dialogue: 0,0:13:41.30,0:13:43.67,main,No10,0000,0000,0000,,My decision saved you.
+Dialogue: 0,0:13:43.67,0:13:44.49,main,Hoshina,0000,0000,0000,,Idiot!
+Dialogue: 0,0:13:44.49,0:13:48.44,main,Hoshina,0000,0000,0000,,If you'd done what I told you to,\N we wouldn't be in this mess to begin with!
+Dialogue: 0,0:13:50.32,0:13:51.82,main,Hoshina,0000,0000,0000,,No...
+Dialogue: 0,0:13:51.82,0:13:55.64,main,Hoshina,0000,0000,0000,,I was wrong to expect you \Nto ever obey orders.
+Dialogue: 0,0:13:57.45,0:14:00.89,main,Hoshina,0000,0000,0000,,Why do I always end up \Ndealing with stubborn idiots
+Dialogue: 0,0:14:00.89,0:14:04.03,main,Hoshina,0000,0000,0000,,who'd rather die than change their ways?
+Dialogue: 0,0:14:05.04,0:14:09.73,main,Hoshina,0000,0000,0000,,No. 10, your inability to obey orders \Nis a fatal flaw as a weapon.
+Dialogue: 0,0:14:09.73,0:14:11.92,main,Hoshina,0000,0000,0000,,You're going to be thrown in \Nthe garbage at this rate.
+Dialogue: 0,0:14:12.51,0:14:15.28,main,Hoshina,0000,0000,0000,,But I can't die here.
+Dialogue: 0,0:14:16.04,0:14:19.05,main,Hoshina,0000,0000,0000,,Today, I'll go along with you.
+Dialogue: 0,0:14:19.43,0:14:21.28,main,Okonogi,0000,0000,0000,,Mental synchronization beginning!
+Dialogue: 0,0:14:21.28,0:14:23.31,main,Okonogi,0000,0000,0000,,Unleashed combat power rising!
+Dialogue: 0,0:14:23.57,0:14:26.06,main,No10,0000,0000,0000,,That's just what I wanted to hear.
+Dialogue: 0,0:14:28.33,0:14:29.79,main,Hoshina,0000,0000,0000,,We break through the front.
+Dialogue: 0,0:14:30.19,0:14:32.34,main,Hoshina/No10,0000,0000,0000,,Try and keep up, even if it kills you!
+Dialogue: 0,0:14:32.34,0:14:34.21,main,Okonigi,0000,0000,0000,,Unleashed combat power still rising!
+Dialogue: 0,0:14:35.66,0:14:38.24,main,Hoshina,0000,0000,0000,,First, the one in the front!
+Dialogue: 0,0:14:40.91,0:14:42.64,main,No10,0000,0000,0000,,Two of them, next?
+Dialogue: 0,0:14:42.64,0:14:45.96,main,No10,0000,0000,0000,,The weak ones we'll fight all at once, \Nand enjoy being at a disadvantage.
+Dialogue: 0,0:14:46.38,0:14:48.73,main,No10,0000,0000,0000,,Well? Remember what I said, Hoshina.
+Dialogue: 0,0:14:48.73,0:14:52.31,main,No10,0000,0000,0000,,We can win even at a disadvantage!
+Dialogue: 0,0:14:52.31,0:14:54.74,main,No10,0000,0000,0000,,Go head-on and overwhelm!
+Dialogue: 0,0:14:54.74,0:14:57.44,main,No10,0000,0000,0000,,Overwhelm! Overwhelm! Overwhelm!
+Dialogue: 0,0:14:57.96,0:15:00.43,main,No10,0000,0000,0000,,This is what a battle should be!
+Dialogue: 0,0:15:00.81,0:15:03.18,main,No10,0000,0000,0000,,Now, let me go wild!
+Dialogue: 0,0:15:03.18,0:15:05.10,main,No10,0000,0000,0000,,We'll tear apart the last one!
+Dialogue: 0,0:15:06.97,0:15:08.47,main,Hoshina,0000,0000,0000,,Too late, No. 10.
+Dialogue: 0,0:15:09.72,0:15:11.37,main,Hoshina,0000,0000,0000,,Way ahead of you.
+Dialogue: 0,0:15:11.54,0:15:12.81,main,Hoshina,0000,0000,0000,,Remember what I said?
+Dialogue: 0,0:15:12.81,0:15:14.39,main,Hoshina,0000,0000,0000,,Keep up, even if it kills you.
+Dialogue: 0,0:15:14.39,0:15:15.58,main,No10,0000,0000,0000,,What?
+Dialogue: 0,0:15:15.58,0:15:17.65,main,No10,0000,0000,0000,,That's what I said.
+Dialogue: 0,0:15:18.15,0:15:20.11,main,Hoshina,0000,0000,0000,,Next, we'll clean up the runways.
+Dialogue: 0,0:15:20.94,0:15:23.52,main,Tonari,0000,0000,0000,,His unleashed combat power is still rising!
+Dialogue: 0,0:15:23.52,0:15:24.84,main,Tonari,0000,0000,0000,,Sixty-seven percent!
+Dialogue: 0,0:15:24.84,0:15:27.25,main,Tonari,0000,0000,0000,,That's the highest we've ever seen\N from Numbers Weapon 10!
+Dialogue: 0,0:15:29.53,0:15:33.05,main,Hoshina,0000,0000,0000,,Hoshina-style Sword-Slay Technique \NNumber Two - Cross Slasher!
+Dialogue: 0,0:15:33.84,0:15:34.98,main - italics,No10,0000,0000,0000,,He's fast.
+Dialogue: 0,0:15:35.94,0:15:37.35,main,Hoshina,0000,0000,0000,,We can't dodge this.
+Dialogue: 0,0:15:37.35,0:15:39.71,main,Hoshina,0000,0000,0000,,Block it on your own.
+Dialogue: 0,0:15:40.90,0:15:42.60,main,No10,0000,0000,0000,,Very well.
+Dialogue: 0,0:15:45.49,0:15:46.67,main,No10,0000,0000,0000,,Well?
+Dialogue: 0,0:15:46.67,0:15:47.86,main,Hoshina,0000,0000,0000,,You fail.
+Dialogue: 0,0:15:47.86,0:15:49.82,main,Hoshina,0000,0000,0000,,I got hit with some fragments.
+Dialogue: 0,0:15:49.82,0:15:52.07,main,Okonogi,0000,0000,0000,,Don't make him mad!
+Dialogue: 0,0:15:52.07,0:15:54.16,main,Okonogi,0000,0000,0000,,The synchronization will collapse again!
+Dialogue: 0,0:15:53.37,0:15:55.17,main - top,Tonari,0000,0000,0000,,Unleashed combat power rising?
+Dialogue: 0,0:15:55.17,0:15:56.67,main,Tonari,0000,0000,0000,,It's broken 70%!
+Dialogue: 0,0:15:56.67,0:15:57.77,main,Okonogi,0000,0000,0000,,Why?!
+Dialogue: 0,0:15:57.77,0:15:59.66,main,No10,0000,0000,0000,,Shut up!
+Dialogue: 0,0:15:59.66,0:16:03.97,main,No10,0000,0000,0000,,There were only fragments because \Nyou haven't drawn out my full power!
+Dialogue: 0,0:16:03.97,0:16:09.17,main,Hoshina,0000,0000,0000,,Huh? We're over 70% and you can't even \Nshut down an attack from these wimps?
+Dialogue: 0,0:16:09.17,0:16:10.79,main,Hoshina,0000,0000,0000,,I expected better.
+Dialogue: 0,0:16:11.13,0:16:12.60,main,No10,0000,0000,0000,,What?
+Dialogue: 0,0:16:12.60,0:16:14.15,main,No10,0000,0000,0000,,On to the next!
+Dialogue: 0,0:16:14.15,0:16:16.25,main,No10,0000,0000,0000,,Next time, I'll show you!
+Dialogue: 0,0:16:16.25,0:16:19.75,main,Okonogi,0000,0000,0000,,They're arguing with each other, \Nbut the numbers keep going up!
+Dialogue: 0,0:16:19.75,0:16:21.56,main,Okonogi,0000,0000,0000,,I don't know what's going on!
+Dialogue: 0,0:16:24.15,0:16:25.21,main,Hoshina,0000,0000,0000,,I can see it.
+Dialogue: 0,0:16:25.62,0:16:28.05,main,Hoshina,0000,0000,0000,,The dark one in the back is their boss.
+Dialogue: 0,0:16:28.05,0:16:29.36,main,Hoshina,0000,0000,0000,,We'll rush in headlong.
+Dialogue: 0,0:16:29.36,0:16:31.57,main,Hoshina,0000,0000,0000,,Show me you can block all their attacks.
+Dialogue: 0,0:16:31.57,0:16:33.01,main,No10,0000,0000,0000,,Very well.
+Dialogue: 0,0:16:33.01,0:16:34.63,main,Hoshina,0000,0000,0000,,I really don't like this.
+Dialogue: 0,0:16:34.63,0:16:36.83,main,Hoshina,0000,0000,0000,,Fighting like a musclehead...
+Dialogue: 0,0:16:36.83,0:16:38.18,main,Hoshina,0000,0000,0000,,It's not my thing.
+Dialogue: 0,0:16:38.18,0:16:39.53,main,No10,0000,0000,0000,,Absurd.
+Dialogue: 0,0:16:40.42,0:16:42.90,main,Hoshina,0000,0000,0000,,Hoshina-style Sword-Slay \NTechnique Number One...
+Dialogue: 0,0:16:43.70,0:16:44.76,main,Hoshina,0000,0000,0000,,Air Slicer!
+Dialogue: 0,0:16:45.56,0:16:47.08,main,Hoshina,0000,0000,0000,,They're coming in from behind.
+Dialogue: 0,0:16:47.59,0:16:49.52,main,No10,0000,0000,0000,,No need to tell me. I see.
+Dialogue: 0,0:16:51.17,0:16:53.59,main,Hoshina,0000,0000,0000,,Technique Number Three - Return Slasher!
+Dialogue: 0,0:16:53.59,0:16:55.34,main,No10,0000,0000,0000,,This time, it was perfect.
+Dialogue: 0,0:16:55.34,0:16:56.79,main,Hoshina,0000,0000,0000,,That was just the first one.
+Dialogue: 0,0:16:56.79,0:16:59.33,main,Hoshina,0000,0000,0000,,I told you, don't let a single hit through.
+Dialogue: 0,0:17:03.05,0:17:04.88,main - italics,Hoshina,0000,0000,0000,,It feels strange...
+Dialogue: 0,0:17:04.88,0:17:08.64,main - italics,Hoshina,0000,0000,0000,,This is the first time someone's \Nopened the path for me.
+Dialogue: 0,0:17:09.38,0:17:11.02,main,Hoshina,0000,0000,0000,,Let's end this.
+Dialogue: 0,0:17:11.41,0:17:12.52,main,Hoshina,0000,0000,0000,,Technique Number Six.
+Dialogue: 0,0:17:14.55,0:17:16.20,main,No10,0000,0000,0000,,That, huh?
+Dialogue: 0,0:17:17.98,0:17:19.46,main,No10,0000,0000,0000,,What is this?
+Dialogue: 0,0:17:19.79,0:17:22.20,main,No10,0000,0000,0000,,My muscles feel like \Nthey're about to burst...
+Dialogue: 0,0:17:23.23,0:17:25.94,main,No10,0000,0000,0000,,There's so much power in my body!
+Dialogue: 0,0:17:29.31,0:17:34.04,main,No10,0000,0000,0000,,I knew it... I love fighting with you.
+Dialogue: 0,0:17:37.30,0:17:38.67,main,Hoshina,0000,0000,0000,,Eightfold Slasher.
+Dialogue: 0,0:17:42.21,0:17:44.80,main,Okonogi,0000,0000,0000,,Runways are clear!
+Dialogue: 0,0:17:44.80,0:17:46.60,main,Okonogi,0000,0000,0000,,The terminal's all that's left!
+Dialogue: 0,0:17:51.56,0:17:53.30,main,Officer,0000,0000,0000,,The vice-captain, huh?
+Dialogue: 0,0:17:53.30,0:17:57.04,main,Officer,0000,0000,0000,,He's much more of a monster than the Kaiju.
+Dialogue: 0,0:17:57.89,0:18:00.69,main,Hoshina,0000,0000,0000,,Okay, let's go clear out the Kaiju outside.
+Dialogue: 0,0:18:01.89,0:18:03.89,main,No10,0000,0000,0000,,Next, the soldiers!
+Dialogue: 0,0:18:03.89,0:18:05.82,main,No10,0000,0000,0000,,We'll go wipe out the \NDefense Force, Hoshina!
+Dialogue: 0,0:18:06.07,0:18:09.02,main,Hoshina,0000,0000,0000,,Idiot! Why would we attack our own guys?
+Dialogue: 0,0:18:09.02,0:18:10.79,main,No10,0000,0000,0000,,I'm bored of fighting those Kaiju.
+Dialogue: 0,0:18:10.79,0:18:12.25,main,No10,0000,0000,0000,,I want to fight something else.
+Dialogue: 0,0:18:12.25,0:18:13.45,main,Hoshina,0000,0000,0000,,Are you a little kid?
+Dialogue: 0,0:18:13.45,0:18:15.54,main,Hoshina,0000,0000,0000,,We have to fight the ones outside! Let's go!
+Dialogue: 0,0:18:15.54,0:18:17.30,main,No10,0000,0000,0000,,I want to fight something else.
+Dialogue: 0,0:18:15.83,0:18:19.47,main - top,Hoshina,0000,0000,0000,,Don't stab your tail into the ground.
+Dialogue: 0,0:18:17.79,0:18:20.76,main,No10,0000,0000,0000,,Look, they're all bunched up.
+Dialogue: 0,0:18:20.76,0:18:22.77,main,Okonogi,0000,0000,0000,,Way to ruin the aftertaste...
+Dialogue: 0,0:18:22.77,0:18:27.22,main,Tonari,0000,0000,0000,,Some of the operators call them \Nthe comedy duo suit.
+Dialogue: 0,0:18:27.67,0:18:31.39,main - italics,Okonogi,0000,0000,0000,,But... with 77% unleashed combat power,
+Dialogue: 0,0:18:31.39,0:18:35.23,main - italics,Okonogi,0000,0000,0000,,they already rival the vice-captain \Nin his normal suit.
+Dialogue: 0,0:18:35.98,0:18:39.61,main - italics,Okonogi,0000,0000,0000,,If they can get their unleashed \Ncombat power above 90%...
+Dialogue: 0,0:18:41.81,0:18:45.40,main - italics,Okonogi,0000,0000,0000,,How powerful will they become?
+Dialogue: 0,0:18:48.28,0:18:50.08,main - italics,Kurusu,0000,0000,0000,,Report from the Third Division!
+Dialogue: 0,0:18:50.08,0:18:54.92,main - italics,Kurusu,0000,0000,0000,,Chofu Airport has been cleared \Nby Vice-Captain Hoshina!
+Dialogue: 0,0:18:55.54,0:18:58.05,main,Narumi,0000,0000,0000,,I can see the smirk on bowl cut's face.
+Dialogue: 0,0:18:58.05,0:19:00.25,main,Hasegawa,0000,0000,0000,,The Ooizumi area's all that's left.
+Dialogue: 0,0:19:00.25,0:19:01.55,main - italics,Narumi,0000,0000,0000,,Who's in charge there?
+Dialogue: 0,0:19:01.86,0:19:05.84,main - italics,Kurusu,0000,0000,0000,,Two companies, led by the Shinonome \Nand Tachibana platoons.
+Dialogue: 0,0:19:05.84,0:19:10.04,main - italics,Kurusu,0000,0000,0000,,The traffic jams mean their room \Nto fight is limited, but...
+Dialogue: 0,0:19:10.35,0:19:12.77,main - italics,Kurusu,0000,0000,0000,,Six supermassive Kaiju...
+Dialogue: 0,0:19:12.77,0:19:15.11,main - italics,Kurusu,0000,0000,0000,,They're making this situation worse.
+Dialogue: 0,0:19:15.11,0:19:17.77,main,Shinonome,0000,0000,0000,,There are too many.
+Dialogue: 0,0:19:17.77,0:19:20.87,main,Shinonome,0000,0000,0000,,Even dealing with a single one is difficult.
+Dialogue: 0,0:19:20.87,0:19:24.48,main,Agents,0000,0000,0000,,It's the first time in history \Nwe've had six of that size in one area.
+Dialogue: 0,0:19:25.16,0:19:28.86,main - italics,Kafka,0000,0000,0000,,Platoon Leader Shinonome, \Nlet me go to the front lines!
+Dialogue: 0,0:19:28.86,0:19:31.87,main,Kafka,0000,0000,0000,,I've never fought any that size,
+Dialogue: 0,0:19:32.20,0:19:33.61,main,Kafka,0000,0000,0000,,but I'll handle it!
+Dialogue: 0,0:19:33.61,0:19:36.58,main - italics,Shinonome,0000,0000,0000,,I can't allow that. Continue \Nyour rear support mission.
+Dialogue: 0,0:19:37.37,0:19:41.14,main,Shinonome,0000,0000,0000,,You're our ace against No. 9.
+Dialogue: 0,0:19:41.39,0:19:45.85,main,Shinonome,0000,0000,0000,,In Shinagawa, it detected your partial \Ntransformation and appeared.
+Dialogue: 0,0:19:46.27,0:19:50.17,main - italics,Shinonome,0000,0000,0000,,If you transform, there's a risk \Nit'll find your location.
+Dialogue: 0,0:19:50.51,0:19:56.20,main,Shinonome,0000,0000,0000,,Your role's limited to the most critical phase,\N the battle against No. 9 itself.
+Dialogue: 0,0:19:56.20,0:19:58.44,main,Kafka,0000,0000,0000,,But then how...
+Dialogue: 0,0:20:02.19,0:20:04.31,main,Agent,0000,0000,0000,,The massive Kaiju are changing form!
+Dialogue: 0,0:20:04.31,0:20:05.69,main,Agent,0000,0000,0000,,Their internal temperature is rising!
+Dialogue: 0,0:20:11.99,0:20:14.18,main - italics,Kafka,0000,0000,0000,,How are you going to deal with this?
+Dialogue: 0,0:20:14.18,0:20:15.74,main - italics,Mina,0000,0000,0000,,Bearing west-southwest.
+Dialogue: 0,0:20:16.25,0:20:17.62,main - italics,Mina,0000,0000,0000,,Prepare for impact.
+Dialogue: 0,0:20:17.62,0:20:19.17,main,Kafka,0000,0000,0000,,This voice...
+Dialogue: 0,0:20:26.68,0:20:28.01,main,Mina,0000,0000,0000,,I'll handle this.
+Dialogue: 0,0:22:00.28,0:22:02.85,main,Hoshina,0000,0000,0000,,Soshiro Hoshina's "Hoshi Night Japan"!
+Dialogue: 0,0:22:04.32,0:22:07.44,main,Narumi,0000,0000,0000,,Bowl-cut! What's wrong with this show?
+Dialogue: 0,0:22:07.44,0:22:09.98,main,Hoshina,0000,0000,0000,,Oh? You're back, Captain Narumi?
+Dialogue: 0,0:22:09.98,0:22:11.71,main,Hoshina,0000,0000,0000,,But listeners aren't allowed in the studio.
+Dialogue: 0,0:22:11.71,0:22:13.27,main,Narumi,0000,0000,0000,,I am not a listener!
+Dialogue: 0,0:22:13.27,0:22:16.71,main,Hoshina,0000,0000,0000,,Radio name "Treasure of Japan IN Ariake."
+Dialogue: 0,0:22:16.71,0:22:18.39,main,Hoshina,0000,0000,0000,,"The Miracle of Ariake."
+Dialogue: 0,0:22:18.39,0:22:20.72,main,Hoshina,0000,0000,0000,,"Look Up Genius in the \NDictionary and Find Me."
+Dialogue: 0,0:22:20.72,0:22:22.92,main,Hoshina,0000,0000,0000,,"Captain Narumi Is the Coolest".
+Dialogue: 0,0:22:24.34,0:22:27.42,main,Narumi,0000,0000,0000,,You've got guts bringing that up, Hoshina!
+Dialogue: 0,0:22:27.42,0:22:29.93,main,Narumi,0000,0000,0000,,Why aren't you reading my messages?
+Dialogue: 0,0:22:29.93,0:22:34.71,main,Hoshina,0000,0000,0000,,I tried, but I ended up respecting my \Nguest's wishes that they not be read.
+Dialogue: 0,0:22:34.71,0:22:35.97,main,Narumi,0000,0000,0000,,Hasegawa!
+Dialogue: 0,0:22:35.97,0:22:39.65,main,Narumi,0000,0000,0000,,I didn't raise you to be a vice-captain\N who doesn't read his captain's messages!
+Dialogue: 0,0:22:39.65,0:22:40.72,main,Hasegawa,0000,0000,0000,,Knock it off!
+Dialogue: 0,0:22:41.75,0:22:44.32,main,Hasegawa,0000,0000,0000,,You didn't raise me at all.
+Dialogue: 0,0:22:44.32,0:22:49.39,main,Hoshina,0000,0000,0000,,Since you've come all this way, if you \Nwant me to read one, that's fine.
+Dialogue: 0,0:22:49.39,0:22:52.94,main,Narumi,0000,0000,0000,,Etiquette, dress, hard work, dignity...
+Dialogue: 0,0:22:52.94,0:22:55.02,main,Narumi,0000,0000,0000,,I seek none of these things from the radio.
+Dialogue: 0,0:22:55.30,0:22:57.38,main,Narumi,0000,0000,0000,,I just want one thing.
+Dialogue: 0,0:22:57.38,0:22:58.67,main,Narumi,0000,0000,0000,,Read my messages!
+Dialogue: 0,0:22:58.67,0:23:01.34,main,Hasegawa,0000,0000,0000,,You need to show overwhelming \Npower for that.
+Dialogue: 0,0:23:01.34,0:23:04.27,main,Narumi,0000,0000,0000,,It doesn't matter how \Ngood it actually is.
+Dialogue: 0,0:23:04.27,0:23:08.50,main,Narumi,0000,0000,0000,,And I'm sure our tongue-twister \Nwas popular online.
+Dialogue: 0,0:23:08.50,0:23:10.80,main,Hasegawa,0000,0000,0000,,Stop looking yourself up online!
+Dialogue: 0,0:23:11.89,0:23:15.87,main,Hoshina,0000,0000,0000,,Captain Narumi, this radio program \Ndoesn't need anybody polite.
+Dialogue: 0,0:23:15.87,0:23:18.77,main,Hoshina,0000,0000,0000,,Good messages will always get read, right?
+Dialogue: 0,0:23:18.77,0:23:22.40,main,Narumi,0000,0000,0000,,Then do a gag corner to \Nshow off my strength.
+Dialogue: 0,0:23:22.40,0:23:23.15,main,Narumi,0000,0000,0000,,For instance...
+Dialogue: 0,0:23:23.15,0:23:26.55,main,Hoshina,0000,0000,0000,,I'd love to, but it looks \Nlike we're out of time.
+Dialogue: 0,0:23:26.55,0:23:27.60,main,Narumi,0000,0000,0000,,What?
+Dialogue: 0,0:23:27.60,0:23:30.28,main,Hoshina,0000,0000,0000,,And this is the last episode \Nof Hoshi Night Japan.
+Dialogue: 0,0:23:30.28,0:23:33.36,main,Hasegawa,0000,0000,0000,,I'm sorry the last episode \Nended up like this, Soshiro.
+Dialogue: 0,0:23:33.36,0:23:34.90,main,Narumi,0000,0000,0000,,What do you mean "like this"?
+Dialogue: 0,0:23:34.90,0:23:36.26,main,Hoshina,0000,0000,0000,,Thank you!
+Dialogue: 0,0:23:36.26,0:23:38.20,main,Hoshina,0000,0000,0000,,See you again someday on Hoshi Night Japan!
+Dialogue: 0,0:23:38.28,0:23:40.19,sign_33999_242_To_Be_Continued,Hoshina,0000,0000,0000,,{\blur0.6}The End
+

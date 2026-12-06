@@ -1,0 +1,317 @@
+[Script Info]
+Title: English (US)
+Original Script: Kitsune-HentaiBot [http://www.crunchyroll.com/user/HentaiBot]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+Timer: 0.0000
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0.5,2,0010,0010,0018,1
+Style: main,Trebuchet MS,24.0,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100.0,100.0,0.0,0.0,1,1,0.5,2,0010,0010,0018,0
+Style: main - top,Trebuchet MS,24.0,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100.0,100.0,0.0,0.0,1,1,0.5,8,0010,0010,0018,0
+Style: main - italics,Trebuchet MS,24.0,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,1,0,0,100.0,100.0,0.0,0.0,1,1,0.5,2,0010,0010,0018,0
+Style: main - italics top,Trebuchet MS,24.0,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,1,0,0,100.0,100.0,0.0,0.0,1,1,0.5,8,0010,0010,0018,0
+Style: main - flashback,Trebuchet MS,24.0,&H00FFFFFF,&H000000FF,&H00600003,&H00000000,0,0,0,0,100.0,100.0,0.0,0.0,1,1,0.5,2,0010,0010,0018,0
+Style: main - flashback - top,Trebuchet MS,24.0,&H00FFFFFF,&H000000FF,&H00600003,&H00000000,0,1,0,0,100.0,100.0,0.0,0.0,1,1,0.5,8,0010,0010,0018,0
+Style: Episode Title,Tahoma,22.0,&H00100F07,&H000000FF,&H009D9F9A,&H00000000,1,0,0,0,100.0,100.0,0.0,0.0,1,1,0.0,2,0160,0215,0058,0
+Style: sign_33999_242_To_Be_Continued,Tahoma,22.0,&H00FFFFFF,&H000000FF,&H009D9F9A,&H00000000,1,0,0,0,100.0,100.0,0.0,0.0,1,0.0,0.0,2,0230,0222,0115,0
+Style: sign_2278_2_Episode_4_Fortit,Tahoma,22.0,&H00100F07,&H000000FF,&H009D9F9A,&H00000000,1,0,0,0,100.0,100.0,0.0,0.0,1,1,0.0,2,0160,0215,0058,0
+Style: sign_7234_46_Ichikawa_Reno,Tahoma,22.0,&H00FFFFFF,&H000000FF,&H009D9F9A,&H00000000,1,0,0,0,100.0,100.0,0.0,0.0,1,0.0,0.0,2,0238,0230,0115,0
+Style: sign_11745_91_Haruichi_Izumi__,Tahoma,22.0,&H00999181,&H000000FF,&H009D9F9A,&H00000000,1,0,0,0,100.0,100.0,0.0,0.0,1,0.0,0.0,3,0038,0000,0058,0
+Style: sign_13471_104_Kaiju_Witness_Re,Times New Roman,16.0,&H00F4F5EF,&H000000FF,&H008B8F70,&H00000000,1,0,0,0,100.0,100.0,0.0,0.0,1,1,0.0,3,0078,0000,0018,0
+Style: sign_13803_106_Kaiju_Witness_Re,Times New Roman,16.0,&H00F4F5EF,&H000000FF,&H008B8F70,&H00000000,1,0,0,0,100.0,100.0,0.0,0.0,1,1,0.0,3,0000,0029,0047,0
+Style: sign_14087_108_Kaiju_Witness_Re,Times New Roman,16.0,&H00F4F5EF,&H000000FF,&H008B8F70,&H00000000,1,0,0,0,100.0,100.0,0.0,0.0,1,1,0.0,3,0000,0018,0239,0
+Style: sign_15307_117_Tokyo__Shibuya_W,Times New Roman,16.0,&H00F4F5EF,&H000000FF,&H008B8F70,&H00000000,1,0,0,0,100.0,100.0,0.0,0.0,3,1,0.0,1,0000,0018,0239,0
+Style: sign_19132_153_Ariake_Maritime_,Tahoma,22.0,&H00100F07,&H000000FF,&H009D9F9A,&H00000000,1,0,0,0,100.0,100.0,0.0,0.0,1,1,0.0,2,0066,0121,0058,0
+Style: sign_20200_162_Strange_Decrease,Tahoma,22.0,&H00F5F5F5,&H000000FF,&H0000006E,&H00000000,1,0,0,0,100.0,100.0,0.0,0.0,1,1,0.0,2,0088,0143,0058,0
+Style: sign_21268_179_First_Division_T,Tahoma,22.0,&H00100F07,&H000000FF,&H009D9F9A,&H00000000,1,0,0,0,100.0,100.0,0.0,0.0,1,1,0.0,2,0031,0027,0052,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.42,0:00:12.60,main,Agents,0000,0000,0000,,One, two! One, two! One, two! One, two!
+Dialogue: 0,0:00:31.80,0:00:33.73,main - italics,Isao,0000,0000,0000,,I'm running out of time...
+Dialogue: 0,0:02:19.68,0:02:23.41,main - flashback,Hoshina,0000,0000,0000,,{\an8}The key to the Squadron-Style \NCombat Techniques is the legs.
+Dialogue: 0,0:02:20.93,0:02:26.68,sign_2278_2_Episode_4_Fortit,EPTITLE,0000,0000,0000,,{\pos(481,304)}{\fad(522,723)}{\blur2}Episode 21               Omen
+Dialogue: 0,0:02:23.41,0:02:27.31,main - flashback,Hoshina,0000,0000,0000,,{\an8}You generate the force with the legs \Nand send it running through your fist.
+Dialogue: 0,0:02:27.62,0:02:31.91,main - flashback,Hoshina,0000,0000,0000,,The first thing we're going to do is make \Nyour body memorize the five basic movements.
+Dialogue: 0,0:02:32.31,0:02:35.05,main - flashback,Hoshina,0000,0000,0000,,I'm here twice a week, \Nand I'll be checking on you.
+Dialogue: 0,0:02:35.05,0:02:37.41,main - flashback,Hoshina,0000,0000,0000,,I'll know instantly if you've been slacking.
+Dialogue: 0,0:02:42.70,0:02:45.44,main,Kafka,0000,0000,0000,,It hurts! I sprained my leg!
+Dialogue: 0,0:02:48.59,0:02:51.96,main,Kikoru,0000,0000,0000,,Squadron-Style Combat Techniques, huh?
+Dialogue: 0,0:02:51.96,0:02:53.27,main,Kafka,0000,0000,0000,,Kikoru...
+Dialogue: 0,0:02:53.27,0:02:55.95,main,Kikoru,0000,0000,0000,,Might be perfect for you, \Nsince you can't use a weapon.
+Dialogue: 0,0:02:56.17,0:02:57.72,main,Kafka,0000,0000,0000,,Argh!
+Dialogue: 0,0:02:57.72,0:03:00.19,main,Kafka,0000,0000,0000,,Hey, this is really hard!
+Dialogue: 0,0:03:00.19,0:03:01.15,main,Kafka,0000,0000,0000,,You try it!
+Dialogue: 0,0:03:01.15,0:03:01.96,main,Kikoru,0000,0000,0000,,I know that.
+Dialogue: 0,0:03:02.53,0:03:05.48,main,Kikoru,0000,0000,0000,,Daddy did it every day.
+Dialogue: 0,0:03:08.01,0:03:10.50,main,Kafka,0000,0000,0000,,I see. The director did, huh?
+Dialogue: 0,0:03:10.50,0:03:12.84,main,Kafka,0000,0000,0000,,Then I've gotta work even harder!
+Dialogue: 0,0:03:14.20,0:03:16.34,main - italics,Kikoru,0000,0000,0000,,Looks like he's over what was bothering him.
+Dialogue: 0,0:03:16.85,0:03:18.30,main,Kikoru,0000,0000,0000,,Good timing, then.
+Dialogue: 0,0:03:18.30,0:03:20.29,main,Kikoru,0000,0000,0000,,I have a little reward for you.
+Dialogue: 0,0:03:21.66,0:03:24.07,main,Kafka,0000,0000,0000,,My terminal that they took from me!
+Dialogue: 0,0:03:24.07,0:03:26.69,main,Kikoru,0000,0000,0000,,Vice-Captain Hasegawa \Nsaid to give it to you.
+Dialogue: 0,0:03:26.69,0:03:28.87,main,Kafka,0000,0000,0000,,I got permission to carry it?
+Dialogue: 0,0:03:28.87,0:03:30.79,main,Kikoru,0000,0000,0000,,Why not contact them?
+Dialogue: 0,0:03:33.11,0:03:36.74,main,Kikoru,0000,0000,0000,,You haven't talked to everyone \Nin a long time, right?
+Dialogue: 0,0:03:46.02,0:03:51.27,main - italics,Kafka,0000,0000,0000,,I want to talk to them, \Nbut I don't know what to say...
+Dialogue: 0,0:03:56.01,0:03:58.35,main - italics,Kafka,0000,0000,0000,,That was the last time I saw them!
+Dialogue: 0,0:03:58.35,0:04:00.27,main - italics,Kafka,0000,0000,0000,,It's been almost two months!
+Dialogue: 0,0:04:00.62,0:04:04.36,main - italics,Kafka,0000,0000,0000,,They all know I'm No. 8, too...
+Dialogue: 0,0:04:04.68,0:04:07.48,main - italics,Kafka,0000,0000,0000,,What do they think about me now?
+Dialogue: 0,0:04:12.63,0:04:15.61,main,Kafka,0000,0000,0000,,I guess I can start by powering it on...
+Dialogue: 0,0:04:21.08,0:04:22.31,main,Kafka,0000,0000,0000,,A notification?
+Dialogue: 0,0:04:27.46,0:04:31.11,main - italics,Kafka,0000,0000,0000,,What's going on? The notifications \Njust keep coming!
+Dialogue: 0,0:04:31.11,0:04:34.26,main - italics,Kafka,0000,0000,0000,,I have 503 unread messages? What's going on?
+Dialogue: 0,0:04:34.98,0:04:36.77,main - italics,Kafka,0000,0000,0000,,I guess I'll open them...
+Dialogue: 0,0:04:37.54,0:04:41.44,main - italics,Kafka,0000,0000,0000,,I was keeping a terrible secret \Nfrom everyone.
+Dialogue: 0,0:04:42.28,0:04:44.12,main,Aoi,0000,0000,0000,,You're a liar.
+Dialogue: 0,0:04:44.12,0:04:45.44,main,Minase,0000,0000,0000,,You suck.
+Dialogue: 0,0:04:46.02,0:04:47.28,main,Haruichi,0000,0000,0000,,You scare me.
+Dialogue: 0,0:04:47.69,0:04:49.46,main,Reno,0000,0000,0000,,You disappoint me.
+Dialogue: 0,0:04:50.44,0:04:53.07,main,Iharu,0000,0000,0000,,Stay away from me, Kaiju.
+Dialogue: 0,0:04:55.33,0:04:58.06,main - italics,Kafka,0000,0000,0000,,I-I'm scared...
+Dialogue: 0,0:05:01.71,0:05:03.21,sign_7234_46_Ichikawa_Reno,Kafka,0000,0000,0000,,{\fs11\c&HDEDAB2&\b0\frz329.2\pos(382,113)}{\blur0.5\c&HEDEAC9&}Reno Ichikawa
+Dialogue: 0,0:05:03.57,0:05:05.13,main - italics,Kafka,0000,0000,0000,,Ichikawa?!
+Dialogue: 0,0:05:10.73,0:05:12.95,main,Kafka,0000,0000,0000,,I accidentally hung up on him!
+Dialogue: 0,0:05:12.95,0:05:15.94,main,Kafka,0000,0000,0000,,That makes it even more awkward!
+Dialogue: 0,0:05:20.83,0:05:23.94,main - italics,Kafka,0000,0000,0000,,It's no good. I'll put it away for today.
+Dialogue: 0,0:05:25.78,0:05:28.28,sign_7234_46_Ichikawa_Reno,Kafka,0000,0000,0000,,{\fs11\c&HDEDAB2&\b0\frz11.07\pos(300,137)}{\blur0.5\c&HEAE5A7&}Iharu Furuhashi
+Dialogue: 0,0:05:26.10,0:05:27.88,main,Kafka,0000,0000,0000,,Iharu this time?!
+Dialogue: 0,0:05:34.71,0:05:37.20,main,Kafka,0000,0000,0000,,H-Hello?
+Dialogue: 0,0:05:38.02,0:05:39.35,main,Kafka,0000,0000,0000,,Iharu...?
+Dialogue: 0,0:05:40.47,0:05:43.01,main - italics,Reno,0000,0000,0000,,Why do you pick up when it's Iharu-kun?!
+Dialogue: 0,0:05:43.01,0:05:46.97,main,Kafka,0000,0000,0000,,Ichikawa? I, uh... didn't mean to!
+Dialogue: 0,0:05:46.39,0:05:51.25,main - italics top,Reno,0000,0000,0000,,Forget that. Why the hell haven't you \Nsaid a word the last two months?!
+Dialogue: 0,0:05:51.25,0:05:54.93,main - italics,Reno,0000,0000,0000,,Even if they took your terminal, you could've\Ngotten in touch some other way, right?!
+Dialogue: 0,0:05:54.93,0:05:56.76,main,Kafka,0000,0000,0000,,I didn't have permission...
+Dialogue: 0,0:05:56.76,0:05:59.71,main,Reno,0000,0000,0000,,Did you try hard to get it?
+Dialogue: 0,0:05:59.71,0:06:03.29,main,Reno,0000,0000,0000,,I bet it was Shinomiya who got you \Nyour terminal back, too, right?
+Dialogue: 0,0:06:03.29,0:06:04.60,main,Reno,0000,0000,0000,,Do you know how much...
+Dialogue: 0,0:06:05.90,0:06:08.63,main,Reno,0000,0000,0000,,How much I worried about you?
+Dialogue: 0,0:06:10.64,0:06:12.10,main,Kafka,0000,0000,0000,,Sorry.
+Dialogue: 0,0:06:12.10,0:06:14.53,main,Kafka,0000,0000,0000,,There's just been so much going on...
+Dialogue: 0,0:06:15.78,0:06:18.66,main - italics,Kafka,0000,0000,0000,,No, that's another excuse.
+Dialogue: 0,0:06:21.89,0:06:23.25,main,Kafka,0000,0000,0000,,I was scared.
+Dialogue: 0,0:06:24.51,0:06:28.70,main - italics,Kafka,0000,0000,0000,,I was afraid you wouldn't let me be \Na part of the Third Division anymore.
+Dialogue: 0,0:06:30.36,0:06:35.82,main,Kafka,0000,0000,0000,,That everybody would be scared of me \Nnow that they know I'm Kaiju No. 8.
+Dialogue: 0,0:06:38.08,0:06:40.10,main,Iharu,0000,0000,0000,,Of course we are.
+Dialogue: 0,0:06:40.76,0:06:42.49,main,Iharu,0000,0000,0000,,Of course we're scared.
+Dialogue: 0,0:06:44.29,0:06:48.05,main - italics,Iharu,0000,0000,0000,,Your power is the power \Nof a Kaiju, not a human.
+Dialogue: 0,0:06:48.71,0:06:50.97,main - italics,Iharu,0000,0000,0000,,I'll be honest. It terrifies me.
+Dialogue: 0,0:06:50.97,0:06:52.23,main - italics,Kafka,0000,0000,0000,,I knew it...
+Dialogue: 0,0:06:53.39,0:06:56.99,main - italics,Iharu,0000,0000,0000,,But that doesn't mean I don't like you.
+Dialogue: 0,0:06:57.90,0:07:04.02,main - italics,Iharu,0000,0000,0000,,I saw you put yourself at risk \Nto save the base.
+Dialogue: 0,0:07:07.53,0:07:11.59,main,Iharu,0000,0000,0000,,After seeing that, how could \Nwe think you're not one of us?
+Dialogue: 0,0:07:13.09,0:07:18.35,main - flashback,Mina,0000,0000,0000,,Nobody in the Third Division \Nthinks of you as an enemy.
+Dialogue: 0,0:07:21.48,0:07:24.45,main - italics,Iharu,0000,0000,0000,,Actually, I'm mad now.
+Dialogue: 0,0:07:24.45,0:07:27.37,main,Iharu,0000,0000,0000,,Did you think we're that heartless, old man?
+Dialogue: 0,0:07:27.37,0:07:30.24,main,Reno,0000,0000,0000,,Hey, believe in us, please.
+Dialogue: 0,0:07:31.05,0:07:34.48,main,Reno,0000,0000,0000,,Not just me and Iharu-kun. \NBut all of us.
+Dialogue: 0,0:07:35.18,0:07:38.85,main,Reno,0000,0000,0000,,I told you I believed you'd come back, right?
+Dialogue: 0,0:07:40.11,0:07:42.71,main,Reno,0000,0000,0000,,I wasn't the only one who thought that.
+Dialogue: 0,0:07:50.15,0:07:52.00,main,Kikoru,0000,0000,0000,,Kafka Hibino!
+Dialogue: 0,0:07:52.00,0:07:54.26,main,Kikoru,0000,0000,0000,,Time for afternoon group training.
+Dialogue: 0,0:07:54.26,0:07:55.76,main,Kikoru,0000,0000,0000,,Did you get to talk to everybody?
+Dialogue: 0,0:07:57.51,0:07:59.58,main,Kikoru,0000,0000,0000,,Hey, how long are you going to sit there?
+Dialogue: 0,0:07:58.56,0:07:59.57,main - top,Kafka,0000,0000,0000,,Kikoru...
+Dialogue: 0,0:08:00.87,0:08:04.04,main,Kafka,0000,0000,0000,,Ichikawa and Iharu told me I was stupid.
+Dialogue: 0,0:08:04.04,0:08:05.55,main,Kafka,0000,0000,0000,,But they're right.
+Dialogue: 1,0:08:09.86,0:08:16.24,sign_11745_91_Haruichi_Izumi__,Kafka,0000,0000,0000,,{\fs16\pos(603,182)\b1}Haruichi Izumo{\b0} \NEverybody's worried.\N Come back safe. \N\N{\b1}Akari Minase {\b0}\NAre you okay, Hibino-san? \NI'm praying for your safety. \N\N{\b1}Aoi Kaguragi{\b0}\NCome back alive.
+Dialogue: 0,0:08:09.86,0:08:16.24,main,Kafka,0000,0000,0000,,{\an7\bord0\p1\c&HE9DFD5&\4c&HE9DFD5&\3c&H8B7340&\1a&H1C&\pos(435,29)}{\blur2}m 0 0 l 180 0 180 160 0 160
+Dialogue: 0,0:08:17.60,0:08:20.36,main,Kafka,0000,0000,0000,,I'm so stupid...
+Dialogue: 0,0:08:26.14,0:08:28.75,main,Kikoru,0000,0000,0000,,We all knew that from the start.
+Dialogue: 0,0:08:30.25,0:08:31.67,main,Kikoru,0000,0000,0000,,Come on, time for training.
+Dialogue: 0,0:08:31.67,0:08:32.94,main,Kikoru,0000,0000,0000,,Get ready.
+Dialogue: 0,0:08:33.65,0:08:34.69,main,Kafka,0000,0000,0000,,Wait a sec.
+Dialogue: 0,0:08:34.69,0:08:37.39,main,Kafka,0000,0000,0000,,Did you think I was stupid too?
+Dialogue: 0,0:08:37.39,0:08:39.01,main,Kikoru,0000,0000,0000,,Just get a move on!
+Dialogue: 0,0:08:50.97,0:08:52.90,main - italics,Isao,0000,0000,0000,,I'm at my limit.
+Dialogue: 0,0:08:53.71,0:08:59.78,main - italics,Isao,0000,0000,0000,,I've been resisting it from within... \Nbut it seems this is it.
+Dialogue: 0,0:09:09.42,0:09:12.49,main - italics,Isao,0000,0000,0000,,They're growing.
+Dialogue: 0,0:09:12.49,0:09:16.46,main - italics,Isao,0000,0000,0000,,In a way far beyond what I'd imagined...
+Dialogue: 0,0:09:21.85,0:09:28.35,sign_13471_104_Kaiju_Witness_Re,SIGN,0000,0000,0000,,{\blur2\b1\move(627,62,622,408,22,6487)\fax-0.2}Kaiju Witness Report 1\NLocation: Gunma Prefecture, Mountains of Numata\N \NAfter receiving reports of bears appearing around Fudo Waterfall,\N a local tourist spot, a member of a hunter's group\N was searching the area when he saw a cloud of dust in the direction of Mt. Sukai.\N He heard the sound of trees toppling and birds fleeing,\N and looked up at the sky and saw a Kaiju. Its chest and head\N were glowing... tentacle-like protrusions...\N unclear because it blended with the color of the sky... believed to have...
+Dialogue: 0,0:09:35.69,0:09:42.62,sign_13803_106_Kaiju_Witness_Re,SIGN,0000,0000,0000,,{\blur2\fax-0.2\move(615,48,599,409,30,6912)\b0}Kaiju Witness Report 2\N Location: Saitama Prefecture, Ageo \N\NA train was traveling on the Shonan-Shinjuku line between Miyahara station \Nand Ageo Station when an emergency stop was triggered. The confused driver looked\N at the tracks ahead and saw a strange monolith. It was dark blue, approximately 5-10\N meters tall and rectangular, with faces along it. The monolith was floating in the air,\N and the faces gave an eerie smile before soundlessly flying off. Trains were delayed.
+Dialogue: 0,0:09:47.54,0:09:53.30,sign_14087_108_Kaiju_Witness_Re,SIGN,0000,0000,0000,,{\fax-0.2\move(619,52,556,427,25,5739)}{\blur2}Kaiju Witness Report 3\NLocation: Tokyo, Shibuya\N\N A humanoid Kaiju suddenly appeared\N at the scramble crossing outside Shibuya Station. \NThe people around it quickly noticed, and the crowd fled in a panic.\N It appeared to have an abnormally expanded brain\N and a hole where its face should be,\N and was approximately 2m tall and rail-thin,\N with an intestine-like skirt at its waist.\N It observed the surroundings casually for three minutes...
+Dialogue: 0,0:09:59.34,0:10:08.14,sign_14087_108_Kaiju_Witness_Re,SIGN,0000,0000,0000,,{\blur2\move(622,30,598,429,28,8787)\fax-0.2}Kaiju Witness Report 4 \NLocation: Kanagawa Prefecture, Chigasaki\N\N A local couple was walking along the beach on a surfing trip when they saw objects flying at\N them. These objects were living fish, and this lasted for several dozen seconds. After this\N strange phenomenon, they saw a Kaiju in the ocean swallowing the fish whole. \N...head, a rotund body and exposed spine. After devouring all\N the floating fish, it disappeared into the sea.
+Dialogue: 0,0:10:08.14,0:10:14.40,sign_14087_108_Kaiju_Witness_Re,SIGN,0000,0000,0000,,{\fax-0.2\move(621,36,613,368,29,6243)}{\blur2\b0\c&HF3F3F3&}Kaiju Witness Report 5 \NLocation: Tochigi Prefecture, Utsunomiya \N\NA car was traveling near the Kamikawachi Service Area when the driver witnessed a\N moving Kaiju. It was humanoid with long legs... \N\N...around its head, and its top speed \Nexceeded 100km/hr. After running for 12km, it disappeared. \NMultiple sightings of the same Kaiju reported.
+Dialogue: 0,0:10:24.27,0:10:25.86,main,Nogisaka,0000,0000,0000,,What's going on here?
+Dialogue: 0,0:10:26.16,0:10:29.54,main,Nogisaka,0000,0000,0000,,We've had 14 unresolved Kaiju incidents \Njust in the last month.
+Dialogue: 0,0:10:29.80,0:10:31.54,main,Nogisaka,0000,0000,0000,,There's no precedent for this.
+Dialogue: 0,0:10:31.54,0:10:34.08,main,Hoshina,0000,0000,0000,,What they all have in common is...
+Dialogue: 0,0:10:34.08,0:10:37.16,main,Hoshina,0000,0000,0000,,the Kaiju disappear before\N the Defense Force arrives.
+Dialogue: 0,0:10:38.42,0:10:42.93,sign_15307_117_Tokyo__Shibuya_W,SIGN,0000,0000,0000,,{\fad(947,1)\c&HD6FDFF&\3c&H434443&\pos(15,65)}{\fs12\b1\3c&H383838&}Tokyo, Shibuya Ward\N\NHumanoid Kaiju suddenly appears in the middle of Shibuya.\N\N Observes the surroundings for 3 minutes and then vanishes.
+Dialogue: 0,0:10:43.31,0:10:47.10,main,Hoshina,0000,0000,0000,,They clearly have greater intelligence \Nthan traditional Kaiju.
+Dialogue: 0,0:10:47.75,0:10:51.06,main,Hoshina,0000,0000,0000,,It's probably an omen of \Nthe coming No. 9 disaster.
+Dialogue: 0,0:10:52.09,0:10:54.28,main,Crowd,0000,0000,0000,,It's that close?
+Dialogue: 0,0:10:54.55,0:11:00.28,main,Kurume,0000,0000,0000,,Then the speed at which Kaiju are being made \Nis far greater than No. 10 said.
+Dialogue: 0,0:11:00.28,0:11:02.92,main,Itami,0000,0000,0000,,We need to be ready to deal with this soon.
+Dialogue: 0,0:11:02.92,0:11:06.66,main,Itami,0000,0000,0000,,Hasegawa-kun, give us \Nan update on our status.
+Dialogue: 0,0:11:06.66,0:11:12.17,main - top,Hasegawa,0000,0000,0000,,All right. We've split up core government \Nfunctions and prepared backup generators.
+Dialogue: 0,0:11:10.54,0:11:12.00,sign_14087_108_Kaiju_Witness_Re,SIGN,0000,0000,0000,,{\fad(233,184)\pos(584,156)\c&H46FEF4&\3c&H267C5A&}{\blur2}Preparations for \NBackup Generators
+Dialogue: 0,0:11:12.08,0:11:13.79,sign_14087_108_Kaiju_Witness_Re,SIGN,0000,0000,0000,,{\fad(233,184)\c&H46FEF4&\3c&H267C5A&\pos(625,249)}{\blur2\c&H25E607&}Strengthening City Defenses
+Dialogue: 1,0:11:12.17,0:11:17.33,main - top,Hasegawa,0000,0000,0000,,Strengthened city defenses. Encouraged early \Nevacuations. Expanded underground shelters.
+Dialogue: 0,0:11:15.59,0:11:17.05,sign_14087_108_Kaiju_Witness_Re,SIGN,0000,0000,0000,,{\fad(233,184)\c&H46FEF4&\3c&H267C5A&\pos(612,289)}{\blur2\c&HDFE739&\3c&H7C6026&}Expanded Underground Shelters
+Dialogue: 0,0:11:17.33,0:11:18.76,main - top,Hasegawa,0000,0000,0000,,All is going according to plan.
+Dialogue: 0,0:11:19.64,0:11:23.50,main,Kohinata,0000,0000,0000,,We've considered asking \Nother countries for help,
+Dialogue: 0,0:11:23.50,0:11:27.41,main,Kohinata,0000,0000,0000,,but there are multiple problems \Ninvolving the neutralization treaties,
+Dialogue: 0,0:11:27.41,0:11:32.06,main,Kohinata,0000,0000,0000,,and the government is concerned that \NKaiju materials may be smuggled out.
+Dialogue: 0,0:11:32.06,0:11:34.31,main,Kohinata,0000,0000,0000,,It won't happen soon.
+Dialogue: 0,0:11:35.01,0:11:39.65,main,Kurume,0000,0000,0000,,For countermeasures, we've disabled \Nthe seal on the No. 1 suit
+Dialogue: 0,0:11:39.65,0:11:42.90,main,Kurume,0000,0000,0000,,and are optimizing it for Captain Narumi.
+Dialogue: 0,0:11:43.16,0:11:49.21,main,Kurume,0000,0000,0000,,For No. 3, No. 5, and No. 7, \Nthere are multiple potential candidates,
+Dialogue: 0,0:11:49.21,0:11:54.17,main,Kurume,0000,0000,0000,,and we're deciding whether to focus them in \NKanto or spread them around the country.
+Dialogue: 0,0:11:54.43,0:11:59.16,main,Itami,0000,0000,0000,,I guess we're bringing every anti-Kaiju force \Nwe have into this battle, then.
+Dialogue: 0,0:12:00.00,0:12:05.98,main - italics,Itami,0000,0000,0000,,But if we see multiple Kaiju like the one \Nthat defeated Isao so easily,
+Dialogue: 0,0:12:05.98,0:12:06.97,main - italics,Itami,0000,0000,0000,,it won't be enough.
+Dialogue: 0,0:12:07.23,0:12:11.02,main - italics,Itami,0000,0000,0000,,Our nation's in more peril than it's \Never been, and all I can do is watch...
+Dialogue: 0,0:12:11.84,0:12:13.96,main - italics,Itami,0000,0000,0000,,It's frustrating, being old,
+Dialogue: 0,0:12:14.63,0:12:15.87,main - italics,Itami,0000,0000,0000,,isn't it, Isao...
+Dialogue: 0,0:12:22.71,0:12:25.45,main - italics,Isao,0000,0000,0000,,My mind is fading.
+Dialogue: 0,0:12:26.30,0:12:27.79,main - italics,Isao,0000,0000,0000,,I'm sorry.
+Dialogue: 0,0:12:28.53,0:12:34.03,main - italics,Isao,0000,0000,0000,,All I can do now is entrust it to you...
+Dialogue: 0,0:12:38.11,0:12:39.36,main - italics,Isao,0000,0000,0000,,Narumi...
+Dialogue: 0,0:12:41.00,0:12:42.54,main - italics,Isao,0000,0000,0000,,Ashiro-kun...
+Dialogue: 0,0:12:46.18,0:12:48.38,main - italics,Isao,0000,0000,0000,,Young warriors...
+Dialogue: 0,0:12:48.95,0:12:50.33,main - italics,Isao,0000,0000,0000,,And...
+Dialogue: 0,0:12:52.64,0:12:54.73,main - italics,Isao,0000,0000,0000,,Kafka Hibino...
+Dialogue: 0,0:13:06.08,0:13:12.40,main - italics,Isao,0000,0000,0000,,Save this country's future...
+Dialogue: 0,0:13:17.96,0:13:21.46,sign_19132_153_Ariake_Maritime_,SIGN,0000,0000,0000,,{\pos(322,308)}{\blur2\3c&H9A9C9F&}Ariake Maritime Base Subbasement 13
+Dialogue: 0,0:13:22.16,0:13:25.87,main,Narumi,0000,0000,0000,,As promised, I'll fight you for real.
+Dialogue: 0,0:13:26.70,0:13:28.60,main,Narumi,0000,0000,0000,,First, I want you to master this.
+Dialogue: 0,0:13:29.15,0:13:33.23,main,Narumi,0000,0000,0000,,It's already been matched to your build\N and personal attributes.
+Dialogue: 0,0:13:33.79,0:13:35.83,main,Narumi,0000,0000,0000,,Numbers Weapon 4.
+Dialogue: 0,0:13:35.83,0:13:40.97,main,Narumi,0000,0000,0000,,This weapon has seen many battles and \Nkilled many Kaiju alongside Hikari Shinomiya.
+Dialogue: 0,0:13:51.04,0:13:53.41,main - italics,Kikoru,0000,0000,0000,,I'm going to avenge Daddy.
+Dialogue: 0,0:13:55.81,0:13:58.18,main,Kikoru,0000,0000,0000,,Help me, Mommy.
+Dialogue: 0,0:14:00.60,0:14:02.50,main - italics top,Announcer,0000,0000,0000,,And now, our next story...
+Dialogue: 0,0:14:02.50,0:14:06.17,sign_20200_162_Strange_Decrease,SIGN,0000,0000,0000,,{\pos(256,302)}{\blur2\3c&H575759&\c&HFBF1E8&}Strange Decrease in Kaiju Disasters
+Dialogue: 0,0:14:02.50,0:14:06.17,main - italics top,Announcer,0000,0000,0000,,Three months after the strange, \Nunresolved Kaiju incidents,
+Dialogue: 0,0:14:06.17,0:14:11.00,main - italics top,Announcer,0000,0000,0000,,we've suddenly seen a bizarre \Nabsence of any Kaiju at all.
+Dialogue: 0,0:14:10.69,0:14:13.15,main,Mom,0000,0000,0000,,It's kind of creepy, huh?
+Dialogue: 0,0:14:11.32,0:14:15.43,main - italics top,Announcer,0000,0000,0000,,As of today, it's been 46 days \Nsince the last appearance.
+Dialogue: 0,0:14:13.15,0:14:14.78,main,Girl,0000,0000,0000,,Don't worry, Mommy!
+Dialogue: 0,0:14:15.42,0:14:17.30,main,Girl,0000,0000,0000,,Even if No. 9 appears...
+Dialogue: 0,0:14:21.63,0:14:25.57,main,Girl,0000,0000,0000,,Mister Kaiju will come and beat him up again!
+Dialogue: 0,0:14:26.03,0:14:30.03,sign_19132_153_Ariake_Maritime_,SIGN,0000,0000,0000,,{\pos(322,308)}{\blur2\3c&H9A9C9F&}Ariake Maritime Base Subbasement 17
+Dialogue: 0,0:14:27.44,0:14:28.53,main - top,Operator,0000,0000,0000,,An earthquake?
+Dialogue: 0,0:14:28.53,0:14:30.77,main - top,Kurusu,0000,0000,0000,,It's Captain Narumi and Shinomiya.
+Dialogue: 0,0:14:30.77,0:14:34.55,main,Kurusu,0000,0000,0000,,They're training every day in \Nthe enhanced fortified training room.
+Dialogue: 0,0:14:35.79,0:14:39.41,main,Operator,0000,0000,0000,,So this is a battle between \NNumbers Weapons wielders?
+Dialogue: 0,0:14:39.41,0:14:41.75,main,Kurusu,0000,0000,0000,,Our nation's fate is on the line.
+Dialogue: 0,0:14:42.18,0:14:46.54,main,Kurusu,0000,0000,0000,,Right now, the largest joint exercise ever\N should be happening at Daiba #2.
+Dialogue: 0,0:14:47.05,0:14:48.30,sign_21268_179_First_Division_T,SIGN,0000,0000,0000,,{\blur1\3c&H9A9C9F&}First Division & Third Division Joint Training Exercise
+Dialogue: 0,0:14:47.21,0:14:48.31,main - top,Hasegawa,0000,0000,0000,,Fire!
+Dialogue: 0,0:14:50.04,0:14:53.54,main,Hasegawa,0000,0000,0000,,In a fight against a more powerful opponent, \Nyour accuracy is everything!
+Dialogue: 0,0:14:53.54,0:14:56.69,main,Hasegawa,0000,0000,0000,,Your entire platoon should aim at the same \Npoint to increase penetrating power!
+Dialogue: 0,0:15:09.01,0:15:12.29,main,Kafka,0000,0000,0000,,Ow... That was pretty good, huh?
+Dialogue: 0,0:15:12.56,0:15:13.98,main,Kafka,0000,0000,0000,,That was some real power!
+Dialogue: 0,0:15:13.98,0:15:15.99,main,Kafka,0000,0000,0000,,I could feel the force...
+Dialogue: 0,0:15:18.13,0:15:19.24,main,Hoshina,0000,0000,0000,,Switch.
+Dialogue: 0,0:15:30.09,0:15:31.63,main,Hoshina,0000,0000,0000,,You've got more to learn.
+Dialogue: 0,0:15:31.93,0:15:33.75,main,Hoshina,0000,0000,0000,,Okay, lunchtime.
+Dialogue: 0,0:15:35.12,0:15:37.05,main,Kafka,0000,0000,0000,,Oww...
+Dialogue: 0,0:15:37.05,0:15:39.59,main,Kafka,0000,0000,0000,,Was that necessary?
+Dialogue: 0,0:15:40.23,0:15:43.09,main - italics,Kafka,0000,0000,0000,,This afternoon, I'll make him \Nrecognize my strength!
+Dialogue: 0,0:15:49.89,0:15:53.03,main,Kafka,0000,0000,0000,,This place really does have the best view.
+Dialogue: 0,0:15:53.46,0:15:58.09,main,Kafka,0000,0000,0000,,Now, where shall I enjoy \Nmy solitary meal today?
+Dialogue: 0,0:16:03.45,0:16:07.09,main - italics,Kafka,0000,0000,0000,,No, no. I can't eat next to the captain.
+Dialogue: 0,0:16:07.68,0:16:08.97,main,Mina,0000,0000,0000,,Where are you going?
+Dialogue: 0,0:16:08.97,0:16:10.01,main,Mina,0000,0000,0000,,Get over here.
+Dialogue: 0,0:16:12.44,0:16:16.84,main - italics,Kafka,0000,0000,0000,,I-I guess she really is the strongest \Nfemale captain in the Defense Force...
+Dialogue: 0,0:16:29.43,0:16:31.10,main - top,Kafka,0000,0000,0000,,It's been a while—
+Dialogue: 0,0:16:30.72,0:16:32.14,main,Mina,0000,0000,0000,,It's quiet.
+Dialogue: 0,0:16:37.87,0:16:41.45,main,Mina,0000,0000,0000,,People are working. Learning.
+Dialogue: 0,0:16:41.87,0:16:43.21,main,Mina,0000,0000,0000,,Playing.
+Dialogue: 0,0:16:43.54,0:16:44.74,main,Mina,0000,0000,0000,,Living.
+Dialogue: 0,0:16:47.69,0:16:50.79,main,Mina,0000,0000,0000,,I know it's just the calm before the storm.
+Dialogue: 0,0:16:51.69,0:16:55.40,main,Mina,0000,0000,0000,,But when you sit up here...
+Dialogue: 0,0:16:56.81,0:16:59.92,main,Mina,0000,0000,0000,,it's like the Kaiju really are gone, huh?
+Dialogue: 0,0:17:04.53,0:17:07.22,main - flashback,Kafka,0000,0000,0000,,Let's wipe out all the Kaiju together!
+Dialogue: 0,0:17:09.80,0:17:11.10,main,Kafka,0000,0000,0000,,Yeah.
+Dialogue: 0,0:17:12.70,0:17:15.66,main,Kafka,0000,0000,0000,,I-I mean, yes, indeed, ma'am.
+Dialogue: 0,0:17:16.12,0:17:17.47,main,Mina,0000,0000,0000,,It's fine for now.
+Dialogue: 0,0:17:20.26,0:17:23.42,main,Mina,0000,0000,0000,,It's just you and me up here.
+Dialogue: 0,0:17:25.95,0:17:28.52,main,Kafka,0000,0000,0000,,If only days like this could continue,
+Dialogue: 0,0:17:29.01,0:17:34.20,main,Kafka,0000,0000,0000,,where nobody's games get broken \Nand nobody's cats get killed.
+Dialogue: 0,0:17:39.27,0:17:44.31,main,Mina,0000,0000,0000,,Back then, when the alarms sounded, \Nyou were the first to come running over.
+Dialogue: 0,0:17:44.56,0:17:45.98,main,Mina,0000,0000,0000,,From another school building.
+Dialogue: 0,0:17:46.92,0:17:47.82,main - flashback,Kafka,0000,0000,0000,,Mina!
+Dialogue: 0,0:17:47.82,0:17:49.22,main - flashback,Kafka,0000,0000,0000,,Let's get to a shelter!
+Dialogue: 0,0:17:49.22,0:17:50.56,main - flashback,Girl,0000,0000,0000,,A sixth-grader?
+Dialogue: 0,0:17:52.81,0:17:54.80,main,Mina,0000,0000,0000,,To be honest, it was kind of embarrassing.
+Dialogue: 0,0:17:57.66,0:18:00.12,main,Kafka,0000,0000,0000,,Th-Thinking back, yeah...
+Dialogue: 0,0:18:00.59,0:18:03.56,main,Kafka,0000,0000,0000,,But you were the vice-captain \Nof Kafka Division!
+Dialogue: 0,0:18:03.56,0:18:06.39,main,Kafka,0000,0000,0000,,It's natural for me, your captain, \Nto worry about you, right?
+Dialogue: 0,0:18:07.14,0:18:11.83,main,Mina,0000,0000,0000,,You were always in the lead. \NYou were everybody's captain.
+Dialogue: 0,0:18:16.68,0:18:19.00,main,Mina,0000,0000,0000,,Even though you were scared too...
+Dialogue: 0,0:18:19.28,0:18:21.79,main,Mina,0000,0000,0000,,You'd smile to make me feel better.
+Dialogue: 0,0:18:22.97,0:18:26.77,main,Mina,0000,0000,0000,,It felt like even if a Kaiju \Nshowed up, you'd handle it.
+Dialogue: 0,0:18:26.77,0:18:28.54,main,Mina,0000,0000,0000,,For some reason, I wasn't scared.
+Dialogue: 0,0:18:29.86,0:18:33.30,main,Kafka,0000,0000,0000,,Really? Kid me was amazing.
+Dialogue: 0,0:18:33.30,0:18:34.89,main,Mina,0000,0000,0000,,That hasn't changed.
+Dialogue: 0,0:18:36.40,0:18:39.81,main,Mina,0000,0000,0000,,You were the one to save Tachikawa Base.
+Dialogue: 0,0:18:44.26,0:18:48.17,main,Mina,0000,0000,0000,,Kafka-kun, Hoshina told me \Nabout your decision.
+Dialogue: 0,0:18:49.74,0:18:52.51,main,Mina,0000,0000,0000,,I've gotten stronger.
+Dialogue: 0,0:18:56.66,0:18:59.98,main,Mina,0000,0000,0000,,I don't need to hide behind \Nyour back anymore,
+Dialogue: 0,0:19:00.72,0:19:03.01,main,Mina,0000,0000,0000,,so don't try to bear your burden alone.
+Dialogue: 0,0:19:03.70,0:19:05.40,main,Mina,0000,0000,0000,,We promised, right?
+Dialogue: 0,0:19:06.21,0:19:08.92,main,Mina,0000,0000,0000,,That we'd wipe out all the Kaiju together.
+Dialogue: 0,0:19:22.46,0:19:23.49,main,Kafka,0000,0000,0000,,Yeah...
+Dialogue: 0,0:19:30.24,0:19:32.18,main,Kafka,0000,0000,0000,,Yeah, you're right.
+Dialogue: 0,0:19:37.17,0:19:38.61,main,Mina,0000,0000,0000,,I'm heading back.
+Dialogue: 0,0:19:47.68,0:19:49.21,main,Mina,0000,0000,0000,,You haven't changed at all...
+Dialogue: 0,0:19:50.31,0:19:52.94,main,Mina,0000,0000,0000,,Even your smile when you're\N pretending to be brave...
+Dialogue: 0,0:20:04.83,0:20:08.20,main - italics,Kafka,0000,0000,0000,,What happens now?
+Dialogue: 0,0:20:09.87,0:20:12.96,main - italics,Kafka,0000,0000,0000,,Can I beat that monster?
+Dialogue: 0,0:20:17.89,0:20:21.04,main - italics,Kafka,0000,0000,0000,,No, I have to.
+Dialogue: 0,0:20:23.61,0:20:27.09,main - italics,Kafka,0000,0000,0000,,For the sake of the future to come...
+Dialogue: 0,0:20:29.06,0:20:31.77,sign_20200_162_Strange_Decrease,SIGN,0000,0000,0000,,{\fs16\c&H6646A3&\3c&HCDDEDD&\frz23.38\pos(283,145)}Kabuki-cho Ichibangai
+Dialogue: 0,0:20:29.18,0:20:31.77,sign_19132_153_Ariake_Maritime_,SIGN,0000,0000,0000,,{\pos(322,310)}{\blur1}Shinjuku, Kabuchi-cho
+Dialogue: 0,0:20:34.22,0:20:36.88,main,Man,0000,0000,0000,,Hey, you there. You waiting for someone?
+Dialogue: 0,0:20:36.88,0:20:39.85,main,Man,0000,0000,0000,,Want to get something to eat? \NYou can bring your friend.
+Dialogue: 0,0:20:40.18,0:20:41.39,main,Girl,0000,0000,0000,,Sure.
+Dialogue: 0,0:20:41.85,0:20:44.60,main,Girl,0000,0000,0000,,I was just about to call my friends.
+Dialogue: 0,0:22:30.26,0:22:32.74,main,Hoshina,0000,0000,0000,,Soshiro Hoshina's "Hoshi Night Japan"!
+Dialogue: 0,0:22:34.31,0:22:36.18,main,Hoshina,0000,0000,0000,,Here's our guest for today.
+Dialogue: 0,0:22:36.18,0:22:39.18,main,Hasegawa,0000,0000,0000,,I'm Eiji Hasegawa, vice-captain \Nof the First Division.
+Dialogue: 0,0:22:39.18,0:22:40.98,main,Hoshina,0000,0000,0000,,It's good to see you again, Hasegawa-san.
+Dialogue: 0,0:22:40.98,0:22:44.52,main,Hoshina,0000,0000,0000,,Captain Narumi came by earlier \Njust so I could embarrass him.
+Dialogue: 0,0:22:44.52,0:22:46.73,main,Hasegawa,0000,0000,0000,,I apologize for the trouble he caused.
+Dialogue: 0,0:22:46.73,0:22:51.19,main,Hoshina,0000,0000,0000,,We have a lot of messages for you, \Nso let's get started.
+Dialogue: 0,0:22:51.19,0:22:52.84,main,Hasegawa,0000,0000,0000,,That's very kind of everyone.
+Dialogue: 0,0:22:52.84,0:22:55.19,main,Hoshina,0000,0000,0000,,From radio name "The Miracle of Ariake."
+Dialogue: 0,0:22:55.19,0:23:00.01,main,Hoshina,0000,0000,0000,,Are you happy to work under a \Nsuper-genius like Captain Narumi?
+Dialogue: 0,0:23:00.01,0:23:02.71,main,Hasegawa,0000,0000,0000,,Soshiro. Narumi wrote this, didn't he?
+Dialogue: 0,0:23:02.71,0:23:04.63,main,Hoshina,0000,0000,0000,,You're right. Will you answer?
+Dialogue: 0,0:23:04.63,0:23:06.97,main,Hasegawa,0000,0000,0000,,No. On to the next one.
+Dialogue: 0,0:23:06.97,0:23:09.83,main,Hoshina,0000,0000,0000,,From radio name "Treasure of Japan IN Ariake."
+Dialogue: 0,0:23:08.94,0:23:11.97,main - top,Hasegawa,0000,0000,0000,,Soshiro, that's also Narumi.
+Dialogue: 0,0:23:11.97,0:23:14.63,main,Hoshina,0000,0000,0000,,Are you sure? Let's see. It says,
+Dialogue: 0,0:23:14.63,0:23:17.45,main,Hoshina,0000,0000,0000,,"If you were to compare Mr. Narrow-Eyes \NBowl-Cut to Captain Narumi..."
+Dialogue: 0,0:23:17.45,0:23:18.55,main,Hoshina,0000,0000,0000,,It is Captain Narumi.
+Dialogue: 0,0:23:18.55,0:23:20.35,main,Hasegawa,0000,0000,0000,,On to the next, please.
+Dialogue: 0,0:23:20.35,0:23:22.84,main,Hoshina,0000,0000,0000,,Radio name "Look Up Genius in \Nthe Dictionary and Find Me"...
+Dialogue: 0,0:23:22.84,0:23:23.68,main,Hasegawa,0000,0000,0000,,Narumi!
+Dialogue: 0,0:23:24.03,0:23:26.11,main,Hoshina,0000,0000,0000,,Radio name "Captain Narumi is the Coolest."
+Dialogue: 0,0:23:26.11,0:23:27.44,main,Hasegawa,0000,0000,0000,,Narumi!
+Dialogue: 0,0:23:27.95,0:23:31.06,main,Hoshina,0000,0000,0000,,The others are all from him, too.
+Dialogue: 0,0:23:31.06,0:23:32.81,main,Hasegawa,0000,0000,0000,,I'm off to get a fan to whack him with.
+Dialogue: 0,0:23:33.91,0:23:35.66,main,Hoshina,0000,0000,0000,,Hasegawa-san has left,
+Dialogue: 0,0:23:35.66,0:23:38.11,main,Hoshina,0000,0000,0000,,so that's all for "Hoshi Night Japan"!\N See you next week!
+Dialogue: 0,0:23:38.12,0:23:40.03,sign_33999_242_To_Be_Continued,Hoshina,0000,0000,0000,,{\blur0.7}To be continued
+

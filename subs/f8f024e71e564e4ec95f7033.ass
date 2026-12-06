@@ -1,0 +1,278 @@
+[Script Info]
+Title: English (US)
+Original Script: Kitsune-HentaiBot [http://www.crunchyroll.com/user/HentaiBot]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+Timer: 0.0000
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0.5,2,0010,0010,0018,1
+Style: main,Trebuchet MS,24.0,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100.0,100.0,0.0,0.0,1,1,0.5,2,0010,0010,0018,0
+Style: main - top,Trebuchet MS,24.0,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100.0,100.0,0.0,0.0,1,1,0.5,8,0010,0010,0018,0
+Style: main - italics,Trebuchet MS,24.0,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,1,0,0,100.0,100.0,0.0,0.0,1,1,0.5,2,0010,0010,0018,0
+Style: main - italics top,Trebuchet MS,24.0,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,1,0,0,100.0,100.0,0.0,0.0,1,1,0.5,8,0010,0010,0018,0
+Style: main - flashback,Trebuchet MS,24.0,&H00FFFFFF,&H000000FF,&H00600003,&H00000000,0,0,0,0,100.0,100.0,0.0,0.0,1,1,0.5,2,0010,0010,0018,0
+Style: main - flashback - top,Trebuchet MS,24.0,&H00FFFFFF,&H000000FF,&H00600003,&H00000000,0,1,0,0,100.0,100.0,0.0,0.0,1,1,0.5,8,0010,0010,0018,0
+Style: Episode Title,Tahoma,22.0,&H00100F07,&H000000FF,&H009D9F9A,&H00000000,1,0,0,0,100.0,100.0,0.0,0.0,1,1,0.0,2,0160,0215,0058,0
+Style: sign_4769_6_Episode_14_The_N,Tahoma,22.0,&H00100F07,&H000000FF,&H009D9F9A,&H00000000,1,0,0,0,100.0,100.0,0.0,0.0,1,1,0.0,2,0064,0119,0058,0
+Style: sign_5459_8_Kaiju_Attacks_on,Times New Roman,18.0,&H0050505F,&H000000FF,&H00000000,&H00000000,1,0,0,0,100.0,100.0,0.0,0.0,1,0.0,0.0,2,0129,0287,0135,0
+Style: sign_6840_15_Sincerity,Times New Roman,18.0,&H002F2F2F,&H000000FF,&H00000000,&H00000000,1,0,0,0,100.0,100.0,0.0,0.0,1,0.0,0.0,2,0221,0341,0062,0
+Style: sign_11353_65_Defense_Force_Co,Tahoma,22.0,&H00100F07,&H000000FF,&H009D9F9A,&H00000000,1,0,0,0,100.0,100.0,0.0,0.0,1,1,0.0,2,0128,0120,0054,0
+Style: sign_33999_242_To_Be_Continued,Tahoma,22.0,&H00FFFFFF,&H000000FF,&H009D9F9A,&H00000000,1,0,0,0,100.0,100.0,0.0,0.0,1,0.0,0.0,2,0230,0222,0115,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:07.79,0:00:09.37,main,Crowd,0000,0000,0000,,Another earthquake?
+Dialogue: 0,0:00:09.72,0:00:11.50,main,Crowd,0000,0000,0000,,There's been an awful lot of them lately...
+Dialogue: 0,0:00:14.78,0:00:16.80,main,Crowd,0000,0000,0000,,It'll end quick like the others, I'm sure.
+Dialogue: 0,0:00:51.20,0:00:53.54,main,Man,0000,0000,0000,,What the hell's going on here?
+Dialogue: 0,0:01:09.01,0:01:10.99,main,Woman,0000,0000,0000,,Oh, shit!
+Dialogue: 0,0:03:18.90,0:03:24.62,sign_4769_6_Episode_14_The_N,SIGN,0000,0000,0000,,{\fad(527,1)\pos(436,307)}{\blur1}Episode 14   The Next Generation's Trial
+Dialogue: 0,0:03:19.35,0:03:22.23,main - top,Hasegawa,0000,0000,0000,,That concludes morning training.
+Dialogue: 0,0:03:47.68,0:03:52.06,sign_5459_8_Kaiju_Attacks_on,SIGN,0000,0000,0000,,{\frz18.81\c&H4C4C69&\move(208,146,145,81)}{\blur0.6}Kaiju Attacks on the Rise
+Dialogue: 0,0:04:08.72,0:04:13.25,main - flashback,Isao,0000,0000,0000,,Prove your worth if you want to survive.
+Dialogue: 0,0:04:22.10,0:04:23.88,main - italics,Kikoru,0000,0000,0000,,I have no time to waste...
+Dialogue: 0,0:04:27.92,0:04:31.67,main,Kikoru,0000,0000,0000,,Captain Narumi, please don't worm out of \Ngiving me a personal lesson today!
+Dialogue: 0,0:04:33.01,0:04:33.87,main,Kikoru,0000,0000,0000,,Huh?
+Dialogue: 0,0:04:35.46,0:04:36.82,main,Narumi,0000,0000,0000,,Shinomiya...
+Dialogue: 0,0:04:40.09,0:04:41.69,main,Narumi,0000,0000,0000,,Lend me some money!
+Dialogue: 1,0:04:45.50,0:04:46.79,main,Narumi,0000,0000,0000,,I don't know why,
+Dialogue: 1,0:04:46.79,0:04:49.79,main,Narumi,0000,0000,0000,,but all the money from my paycheck last \Nweek is gone from my bank account!
+Dialogue: 0,0:04:49.79,0:04:52.49,main,Kikoru,0000,0000,0000,,I can see a giant stack of \NYamazon boxes behind you!
+Dialogue: 0,0:04:52.49,0:04:56.74,main,Kikoru,0000,0000,0000,,And are you crazy, asking your \Nsubordinate for something like that?
+Dialogue: 0,0:04:56.74,0:04:58.23,main,Narumi,0000,0000,0000,,I ask one thing of my men: money!
+Dialogue: 0,0:04:58.23,0:04:59.00,main,Narumi,0000,0000,0000,,So please!
+Dialogue: 0,0:04:59.00,0:05:02.26,main,Kikoru,0000,0000,0000,,Shut up! Come on, let's go train...
+Dialogue: 0,0:05:04.24,0:05:05.82,main,Hasegawa,0000,0000,0000,,Narumi. Shinomiya.
+Dialogue: 0,0:05:06.77,0:05:07.83,main,Hasegawa,0000,0000,0000,,It's time to roll out.
+Dialogue: 0,0:05:20.35,0:05:24.86,main,Narumi,0000,0000,0000,,Sheesh... the bastards interrupted \Nsome critical negotiations.
+Dialogue: 0,0:05:26.45,0:05:28.62,main,Narumi,0000,0000,0000,,First Division, we're heading out.
+Dialogue: 0,0:05:29.20,0:05:30.45,main,Narumi,0000,0000,0000,,Let's kick some ass.
+Dialogue: 0,0:05:41.06,0:05:43.73,main - italics top,Announcer,0000,0000,0000,,A Kaiju has appeared in Shinagawa.
+Dialogue: 0,0:05:44.18,0:05:48.53,main - italics top,Announcer,0000,0000,0000,,Locals are asked to take immediate \Naction to protect themselves.
+Dialogue: 0,0:05:48.53,0:05:51.39,main - italics top,Announcer,0000,0000,0000,,Please head to your designated shelter.
+Dialogue: 0,0:05:51.87,0:05:54.99,main - italics top,Announcer,0000,0000,0000,,A Kaiju has appeared in Shinagawa.
+Dialogue: 0,0:05:52.88,0:05:55.52,main,Crowd,0000,0000,0000,,R56... Shelter R56...
+Dialogue: 0,0:05:56.60,0:06:00.35,main,Crowd,0000,0000,0000,,It's already full! Let's head to R57!
+Dialogue: 0,0:06:07.99,0:06:10.56,main,Kids,0000,0000,0000,,Brother, I'm scared!
+Dialogue: 0,0:06:10.56,0:06:13.87,main,Kids,0000,0000,0000,,It'll be fine! The First Division \Nis on their way! I'm sure of it!
+Dialogue: 0,0:06:13.87,0:06:17.98,main,Kids,0000,0000,0000,,Narumi can knock out those Kaiju \Nwith one hit! So it'll be fine—
+Dialogue: 0,0:06:35.41,0:06:38.56,main - italics,Kids,0000,0000,0000,,Narumi's coming. Narumi's coming.
+Dialogue: 0,0:06:38.56,0:06:40.63,main - italics,Kids,0000,0000,0000,,Narumi's coming.
+Dialogue: 0,0:06:40.63,0:06:41.39,main - italics,Kids,0000,0000,0000,,Narumi's...
+Dialogue: 0,0:06:54.73,0:06:56.05,main,Kids,0000,0000,0000,,Narumi!
+Dialogue: 0,0:06:57.49,0:06:58.99,main,Narumi,0000,0000,0000,,Hey, kid!
+Dialogue: 0,0:06:59.38,0:07:02.23,main,Narumi,0000,0000,0000,,You need to be punished for not \Ncalling me "Captain" Narumi!
+Dialogue: 0,0:07:02.23,0:07:04.60,main,Narumi,0000,0000,0000,,When you get home, you need \Nto grab your mom's phone
+Dialogue: 0,0:07:04.60,0:07:07.25,main,Narumi,0000,0000,0000,,and post "Captain Narumi \Nis so cool" ten times!
+Dialogue: 0,0:07:08.01,0:07:08.86,main,Brother,0000,0000,0000,,Okay!
+Dialogue: 0,0:07:11.67,0:07:12.76,main,Narumi,0000,0000,0000,,Now get a move on.
+Dialogue: 0,0:07:13.05,0:07:15.80,main,Narumi,0000,0000,0000,,Kinashi Platoon, Miyake Platoon, sitrep.
+Dialogue: 0,0:07:16.08,0:07:19.59,main,Kinashi,0000,0000,0000,,This is Kinashi. We've got \Nfour Kaiju in our area.
+Dialogue: 0,0:07:19.99,0:07:21.56,main,Kinashi,0000,0000,0000,,Won't be long until we're done.
+Dialogue: 0,0:07:21.56,0:07:25.07,main,Miyake,0000,0000,0000,,This is Miyake. Mine are all taken care of.
+Dialogue: 0,0:07:25.34,0:07:28.41,main,Narumi,0000,0000,0000,,Good. Our top priorities are\N getting a full read of the situation
+Dialogue: 0,0:07:28.66,0:07:31.21,main,Narumi,0000,0000,0000,,and securing the citizens' safety.
+Dialogue: 0,0:07:31.21,0:07:33.67,main,Narumi,0000,0000,0000,,It's your call whether you deal \Nwith targets on the spot
+Dialogue: 0,0:07:33.67,0:07:35.64,main,Narumi,0000,0000,0000,,or lure them into the neutralization zone.
+Dialogue: 0,0:07:35.64,0:07:36.51,main - italics,All,0000,0000,0000,,Roger!
+Dialogue: 0,0:07:37.15,0:07:38.65,main - italics,Narumi,0000,0000,0000,,Kikoru Shinomiya.
+Dialogue: 0,0:07:39.11,0:07:39.90,main - italics,Narumi,0000,0000,0000,,And...
+Dialogue: 0,0:07:39.90,0:07:41.79,main - italics,Narumi,0000,0000,0000,,Kaiju No. 8.
+Dialogue: 0,0:07:41.79,0:07:45.58,main,Narumi,0000,0000,0000,,Eliminate every Kaiju that enters \Nthe neutralization zone.
+Dialogue: 0,0:07:45.58,0:07:48.93,main,Narumi,0000,0000,0000,,As soon as the civilians in the area \Nare done evacuating, go ahead...
+Dialogue: 0,0:07:49.50,0:07:50.92,main,Narumi,0000,0000,0000,,and show me exactly what you can do.
+Dialogue: 0,0:07:52.00,0:07:52.93,main - top,Kikoru,0000,0000,0000,,Roger.
+Dialogue: 0,0:07:52.00,0:07:52.93,main,Kafka,0000,0000,0000,,Roger.
+Dialogue: 0,0:07:53.51,0:07:56.10,sign_11353_65_Defense_Force_Co,SIGN,0000,0000,0000,,{\fad(441,1)\pos(325,309)}Defense Force Command Post 318
+Dialogue: 0,0:07:56.69,0:07:59.90,main,Kurusu,0000,0000,0000,,All sections, shift to \NKaiju No. 8 readiness.
+Dialogue: 0,0:07:59.90,0:08:02.10,main,Operators,0000,0000,0000,,Closing gates A and B.
+Dialogue: 0,0:08:02.36,0:08:04.84,main,Operators,0000,0000,0000,,The SDF has finished \Nevacuating the civilians.
+Dialogue: 0,0:08:04.84,0:08:06.56,main,Operators,0000,0000,0000,,Interception system coming on line.
+Dialogue: 0,0:08:06.56,0:08:08.80,main,Operators,0000,0000,0000,,No. 8's vitals are stable.
+Dialogue: 0,0:08:08.80,0:08:10.93,main,Operators,0000,0000,0000,,No rapid energy level increase.
+Dialogue: 0,0:08:12.63,0:08:15.15,main,Operators,0000,0000,0000,,Where are the reports from all the shelters?
+Dialogue: 0,0:08:15.15,0:08:16.69,main,Operators,0000,0000,0000,,I'll check immediately!
+Dialogue: 0,0:08:19.91,0:08:23.19,main,Isao,0000,0000,0000,,At all times, we have but one job:
+Dialogue: 0,0:08:27.79,0:08:30.09,main,Isao,0000,0000,0000,,neutralize the Kaiju.
+Dialogue: 0,0:08:32.91,0:08:34.34,main,Isao,0000,0000,0000,,Now, let us begin.
+Dialogue: 0,0:08:38.30,0:08:39.37,main,All,0000,0000,0000,,Roger!
+Dialogue: 0,0:08:40.45,0:08:43.23,main,Background Chatter,0000,0000,0000,,Okay, keep them pinned down!
+Dialogue: 0,0:08:43.23,0:08:44.35,main,Background Chatter,0000,0000,0000,,...arriving now!
+Dialogue: 0,0:08:57.42,0:09:00.41,main,Pilot,0000,0000,0000,,Kaiju have been led into the eastern \Npart of the neutralization zone.
+Dialogue: 0,0:09:00.41,0:09:03.10,main - italics,Kurusu,0000,0000,0000,,Neutralization team, please begin.
+Dialogue: 0,0:09:20.23,0:09:22.44,main,Kikoru,0000,0000,0000,,Kikoru Shinomiya, heading out.
+Dialogue: 0,0:09:23.09,0:09:26.83,main - italics,Narumi,0000,0000,0000,,Shinonome Platoon, \Nback Shinomiya up as planned.
+Dialogue: 0,0:09:26.83,0:09:28.82,main - italics,Narumi,0000,0000,0000,,Be ready to step in if something goes wrong.
+Dialogue: 0,0:09:28.82,0:09:30.28,main,Shinonome,0000,0000,0000,,Roger—
+Dialogue: 0,0:09:44.45,0:09:47.21,main,Kurusu,0000,0000,0000,,Shinomiya has taken down the target!
+Dialogue: 0,0:09:49.46,0:09:50.91,main - italics,Kikoru,0000,0000,0000,,It's not enough.
+Dialogue: 0,0:09:53.28,0:09:55.54,main - italics,Kikoru,0000,0000,0000,,Vice-Captain Hoshina was so...
+Dialogue: 0,0:09:57.35,0:09:59.10,main - italics,Kikoru,0000,0000,0000,,so much faster!
+Dialogue: 0,0:10:02.09,0:10:04.56,main - italics,Kikoru,0000,0000,0000,,And Captain Ashiro's strikes...
+Dialogue: 0,0:10:06.47,0:10:08.30,main - italics,Kikoru,0000,0000,0000,,were much more powerful!
+Dialogue: 0,0:10:13.40,0:10:16.60,main,Kurusu,0000,0000,0000,,Shinomiya has taken down another one!
+Dialogue: 0,0:10:16.89,0:10:19.24,main,Kafka,0000,0000,0000,,Wow, nice work, Kikoru!
+Dialogue: 0,0:10:19.24,0:10:21.57,main,Shinonome,0000,0000,0000,,Hmph. Not bad.
+Dialogue: 0,0:10:25.27,0:10:28.46,main,Kikoru,0000,0000,0000,,Platoon Leader Shinonome, \Nplease stay focused.
+Dialogue: 0,0:10:33.08,0:10:37.59,main,Shinonome,0000,0000,0000,,Kikoru Shinomiya, \Nyou're kind of a little brat, huh?
+Dialogue: 0,0:10:40.71,0:10:42.88,main,Shinonome,0000,0000,0000,,I think we're going to get along just fine.
+Dialogue: 0,0:10:44.70,0:10:47.40,main,Kurusu,0000,0000,0000,,Shinomiya and Shinonome have \Ntaken down multiple targets.
+Dialogue: 0,0:10:47.65,0:10:50.76,main,Miyake,0000,0000,0000,,Wait, is she seriously still a new recruit?
+Dialogue: 0,0:10:59.37,0:11:01.82,main,Tachibana,0000,0000,0000,,I'm way stronger than some new girl!
+Dialogue: 0,0:11:01.82,0:11:04.32,main - italics,Kurusu,0000,0000,0000,,Shinomiya has taken down another target!
+Dialogue: 0,0:11:05.33,0:11:08.99,main,Hasegawa,0000,0000,0000,,She might be stronger than you were\N during your first year, Narumi.
+Dialogue: 0,0:11:08.99,0:11:10.20,main - italics,Narumi,0000,0000,0000,,Huh? Huh?
+Dialogue: 0,0:11:10.20,0:11:11.91,main - italics,Narumi,0000,0000,0000,,I was way stronger than her!
+Dialogue: 0,0:11:14.31,0:11:16.66,main,Narumi,0000,0000,0000,,Anyway... something's not right.
+Dialogue: 0,0:11:17.52,0:11:19.35,main - italics,Hasegawa,0000,0000,0000,,You mean the Kaiju?
+Dialogue: 0,0:11:19.58,0:11:20.52,main,Narumi,0000,0000,0000,,Yeah.
+Dialogue: 0,0:11:20.91,0:11:25.12,main,Narumi,0000,0000,0000,,Ant types almost never \Nshow up on the surface.
+Dialogue: 0,0:11:27.92,0:11:31.81,main,Narumi,0000,0000,0000,,Rarely, you'll find one underground, \Nlike when you're digging a tunnel, but...
+Dialogue: 0,0:11:32.21,0:11:36.66,main,Narumi,0000,0000,0000,,This is probably the first time in history \Nwe've seen this many on the surface.
+Dialogue: 0,0:11:37.68,0:11:39.04,main,Narumi,0000,0000,0000,,So what's going on?
+Dialogue: 0,0:11:43.77,0:11:47.50,main - italics,Hasegawa,0000,0000,0000,,The Kaiju are acting in unusual ways...
+Dialogue: 0,0:11:47.50,0:11:49.81,main - italics,Hasegawa,0000,0000,0000,,It reminds me of what \Nhappened at Tachikawa Base.
+Dialogue: 0,0:11:49.81,0:11:50.80,main,Narumi,0000,0000,0000,,Yeah.
+Dialogue: 0,0:11:50.80,0:11:55.09,main,Narumi,0000,0000,0000,,There might be somebody out there, \Ngiving them orders to further some scheme.
+Dialogue: 0,0:11:56.32,0:11:59.71,main,Kurusu,0000,0000,0000,,Multiple Kaiju have arrived at the \Nwestern end of the neutralization zone!
+Dialogue: 0,0:12:00.01,0:12:02.12,main - italics,Kurusu,0000,0000,0000,,Neutralization team, go to work!
+Dialogue: 0,0:12:03.60,0:12:04.52,main,Officer,0000,0000,0000,,Here they come!
+Dialogue: 0,0:12:10.91,0:12:18.53,main,Nogizaka,0000,0000,0000,,Now, let's see what you can do \Nagainst another Kaiju, Kaiju No. 8.
+Dialogue: 0,0:12:20.16,0:12:21.28,main,Officer,0000,0000,0000,,Fire!
+Dialogue: 0,0:12:22.36,0:12:24.79,main - italics,Kafka,0000,0000,0000,,The director gave me this chance...
+Dialogue: 0,0:12:25.59,0:12:27.70,main,Kafka,0000,0000,0000,,Kafka Hibino, heading out!
+Dialogue: 0,0:12:27.70,0:12:29.54,main,Kafka,0000,0000,0000,,Partial transformation!
+Dialogue: 0,0:12:33.32,0:12:35.70,main - italics,Kurusu,0000,0000,0000,,Kaiju No. 8 has engaged the targets!
+Dialogue: 0,0:12:35.70,0:12:37.27,main - italics,Kafka,0000,0000,0000,,...and I won't let him regret it!
+Dialogue: 0,0:12:44.00,0:12:46.90,main,Itami,0000,0000,0000,,Why isn't he transforming?
+Dialogue: 0,0:12:56.28,0:12:59.10,main - italics,Kafka,0000,0000,0000,,I knew I couldn't defeat them with \Njust a partial transformation.
+Dialogue: 0,0:12:59.10,0:13:00.06,main - italics,Kafka,0000,0000,0000,,But...
+Dialogue: 0,0:13:10.23,0:13:12.36,main - italics,Kafka,0000,0000,0000,,I don't have time to hesitate!
+Dialogue: 0,0:13:12.36,0:13:13.88,main - italics,Kafka,0000,0000,0000,,For now I need to survive...
+Dialogue: 0,0:13:15.90,0:13:18.09,main - italics,Kafka,0000,0000,0000,,and keep the path to her side open!
+Dialogue: 0,0:13:21.43,0:13:24.64,main - italics,Kurusu,0000,0000,0000,,Powerful energy signal \Ncentered on Kaiju No. 8!
+Dialogue: 0,0:13:30.47,0:13:31.47,main,Kurusu,0000,0000,0000,,Transformation incoming!
+Dialogue: 0,0:13:55.39,0:13:57.72,main - italics,Kurusu,0000,0000,0000,,K-Kaiju No. 8...
+Dialogue: 0,0:13:58.47,0:13:59.88,main - italics,Kurusu,0000,0000,0000,,has failed to transform!
+Dialogue: 0,0:14:06.42,0:14:07.72,main - italics,Kafka,0000,0000,0000,,Why...?
+Dialogue: 0,0:14:10.02,0:14:11.65,main - italics,Hasegawa,0000,0000,0000,,Now what?
+Dialogue: 0,0:14:11.65,0:14:15.38,main,Operator,0000,0000,0000,,A new powerful Kaiju has been detected \Nin the neutralization area!
+Dialogue: 0,0:14:15.71,0:14:17.89,main,Operator,0000,0000,0000,,It may be a Honju!
+Dialogue: 0,0:14:18.20,0:14:19.15,main,Narumi,0000,0000,0000,,There it is.
+Dialogue: 0,0:14:19.50,0:14:20.65,main,Hasegawa,0000,0000,0000,,What's the emergence point?!
+Dialogue: 0,0:14:22.54,0:14:23.77,main - italics,Kurusu,0000,0000,0000,,It's...
+Dialogue: 0,0:14:24.34,0:14:26.04,main - italics,Kurusu,0000,0000,0000,,Right under...
+Dialogue: 0,0:14:26.40,0:14:27.70,main - italics,Kurusu,0000,0000,0000,,Kaiju No. 8?!
+Dialogue: 0,0:14:28.85,0:14:29.90,main,Narumi,0000,0000,0000,,That's what they're after?!
+Dialogue: 0,0:14:46.34,0:14:48.10,main,Kafka,0000,0000,0000,,Y-You're...
+Dialogue: 0,0:14:51.56,0:14:54.44,main,Kafka,0000,0000,0000,,Kaiju No. 9!
+Dialogue: 0,0:15:01.17,0:15:02.49,main,Nogizaka,0000,0000,0000,,That's...
+Dialogue: 0,0:15:02.80,0:15:04.21,main,Nogizaka,0000,0000,0000,,No. 9...
+Dialogue: 0,0:15:05.94,0:15:08.76,main,No9,0000,0000,0000,,Huh? How strange.
+Dialogue: 0,0:15:08.76,0:15:14.07,main,No9,0000,0000,0000,,I came out because I sensed Kaiju No. 8,\N but he's not here.
+Dialogue: 0,0:15:14.07,0:15:16.14,main,No9,0000,0000,0000,,Perhaps...
+Dialogue: 0,0:15:16.77,0:15:20.23,main,No9,0000,0000,0000,,you are Kaiju No. 8?
+Dialogue: 0,0:15:20.79,0:15:23.77,main - italics,Kafka,0000,0000,0000,,He can sense Kaiju too?
+Dialogue: 0,0:15:30.70,0:15:33.72,main,No9,0000,0000,0000,,Well, I guess I can see for myself.
+Dialogue: 0,0:15:35.89,0:15:37.63,main - italics,Kafka,0000,0000,0000,,No! I need to...
+Dialogue: 0,0:15:41.44,0:15:42.48,main,Narumi,0000,0000,0000,,Operation Room!
+Dialogue: 0,0:15:42.48,0:15:44.27,main - italics,Narumi,0000,0000,0000,,Is Kaiju No. 8 transforming?!
+Dialogue: 0,0:15:48.53,0:15:50.80,main - italics,Kurusu,0000,0000,0000,,No! He failed again!
+Dialogue: 0,0:15:51.50,0:15:53.30,main - italics,Kafka,0000,0000,0000,,I can't do it!
+Dialogue: 0,0:15:53.86,0:15:57.99,main - italics,Hasegawa,0000,0000,0000,,What do we do? We're about to lose No. 8!
+Dialogue: 0,0:15:57.99,0:16:00.24,main,Narumi,0000,0000,0000,,He's up against another one with a number.
+Dialogue: 0,0:16:00.24,0:16:01.37,main,Narumi,0000,0000,0000,,I'll go.
+Dialogue: 0,0:16:08.54,0:16:10.44,main - italics,Kurusu,0000,0000,0000,,A new Kaiju signal...
+Dialogue: 0,0:16:11.54,0:16:12.52,main,Kurusu,0000,0000,0000,,Wait.
+Dialogue: 0,0:16:12.52,0:16:14.45,main,Kurusu,0000,0000,0000,,Another No. 9?!
+Dialogue: 0,0:16:21.98,0:16:24.46,main - italics,Narumi,0000,0000,0000,,He split? Or multiplied?
+Dialogue: 0,0:16:24.46,0:16:26.88,main - italics,Narumi,0000,0000,0000,,Or were there two from the start?!
+Dialogue: 0,0:16:33.92,0:16:36.03,main,Hasegawa,0000,0000,0000,,The Kaiju that were defeated...
+Dialogue: 0,0:16:36.36,0:16:39.91,main,Tachibana,0000,0000,0000,,The thing from the Third Division's report...?
+Dialogue: 0,0:16:39.91,0:16:44.41,main,Shinonome,0000,0000,0000,,If this is the same as that report, \Nafter they revive, the Kaiju...
+Dialogue: 0,0:16:44.67,0:16:48.17,main - italics,Tabuchi,0000,0000,0000,,This is Tabuchi Platoon! \NThe Kaijus' fortitude is increasing!
+Dialogue: 0,0:16:48.17,0:16:50.20,main - italics,Miyake,0000,0000,0000,,Miyake Platoon! Same here!
+Dialogue: 0,0:16:50.20,0:16:51.35,main - italics,Miyake,0000,0000,0000,,We're being pushed back!
+Dialogue: 0,0:16:51.35,0:16:53.67,main - italics,Ichinokura,0000,0000,0000,,Ichinokura here! \NSame thing's happening to us!
+Dialogue: 0,0:16:53.91,0:16:57.02,main,Kurusu,0000,0000,0000,,No... the area of effect is huge!
+Dialogue: 0,0:16:57.02,0:17:00.27,main,Kurusu,0000,0000,0000,,It's much larger than what was \Nin the Third Division's report!
+Dialogue: 0,0:17:02.12,0:17:05.74,main,Narumi,0000,0000,0000,,Just by showing up, it's changed \Nthe course of the battle...
+Dialogue: 0,0:17:07.47,0:17:11.78,main,Narumi,0000,0000,0000,,So this is... Kaiju No. 9?
+Dialogue: 0,0:17:22.78,0:17:23.96,main,Officer,0000,0000,0000,,Back him up!
+Dialogue: 0,0:17:32.20,0:17:34.99,main,No9,0000,0000,0000,,I assume the seeds have \Nall been sown by now.
+Dialogue: 0,0:17:35.99,0:17:38.80,main,No9,0000,0000,0000,,Okay, Kaiju No. 8.
+Dialogue: 0,0:17:40.52,0:17:45.45,main,No9,0000,0000,0000,,Time to kill you and take that Kaiju power.
+Dialogue: 0,0:17:55.78,0:17:59.22,main - italics,Kafka,0000,0000,0000,,This attack's that hard to deal with \Nif you can't see it?
+Dialogue: 0,0:18:00.18,0:18:02.70,main - italics,Kafka,0000,0000,0000,,He really is dangerous.
+Dialogue: 0,0:18:03.07,0:18:05.46,main - italics,Kafka,0000,0000,0000,,I need to beat him here!
+Dialogue: 0,0:18:09.96,0:18:14.08,main - italics,Kafka,0000,0000,0000,,I need to beat him here, so... why?
+Dialogue: 0,0:18:17.25,0:18:19.35,main,Itami,0000,0000,0000,,Stay put, Isao.
+Dialogue: 0,0:18:19.75,0:18:25.37,main,Itami,0000,0000,0000,,If No. 8 loses control, I know \Nyou plan on going out there yourself.
+Dialogue: 0,0:18:25.37,0:18:30.51,main,Itami,0000,0000,0000,,I can appreciate your resolve, but using the \NNumbers Weapons shortens your lifespan.
+Dialogue: 0,0:18:32.41,0:18:35.49,main,Itami,0000,0000,0000,,Too much use in a short time can kill you.
+Dialogue: 0,0:18:38.34,0:18:40.00,main,Isao,0000,0000,0000,,I know that.
+Dialogue: 0,0:18:41.23,0:18:43.32,main,Isao,0000,0000,0000,,And this is...
+Dialogue: 0,0:18:45.79,0:18:46.41,main - italics,Kafka,0000,0000,0000,,Crap...
+Dialogue: 0,0:18:46.68,0:18:51.16,main,No9,0000,0000,0000,,Farewell, Kaiju No. 8—
+Dialogue: 0,0:18:58.36,0:19:00.05,main,Kafka,0000,0000,0000,,K-Kikoru!
+Dialogue: 0,0:19:01.71,0:19:05.13,main,No9,0000,0000,0000,,You're... Who are you, again?
+Dialogue: 0,0:19:05.40,0:19:07.85,main,Kikoru,0000,0000,0000,,No need to remember,
+Dialogue: 0,0:19:09.42,0:19:12.29,main,Kikoru,0000,0000,0000,,since I'm killing you today.
+Dialogue: 0,0:19:22.65,0:19:30.40,main,No9,0000,0000,0000,,Now, time to finish this \Nand help kill No. 8.
+Dialogue: 0,0:19:30.40,0:19:33.30,main,Narumi,0000,0000,0000,,Hmm... Sorry, that's not happening.
+Dialogue: 0,0:19:33.30,0:19:36.25,main,Narumi,0000,0000,0000,,Listen up. No. 8 is just a regular officer.
+Dialogue: 0,0:19:36.25,0:19:37.89,main,Narumi,0000,0000,0000,,I'm a captain...
+Dialogue: 0,0:19:43.93,0:19:45.72,main,Narumi,0000,0000,0000,,Hey, hey, hey.
+Dialogue: 0,0:19:47.39,0:19:49.93,main,Narumi,0000,0000,0000,,I wasn't done talking.
+Dialogue: 0,0:19:50.34,0:19:54.19,main,No9,0000,0000,0000,,Are you stronger than No. 8, then?
+Dialogue: 0,0:19:54.19,0:19:55.81,main,Narumi,0000,0000,0000,,Grr!
+Dialogue: 0,0:20:09.78,0:20:12.87,main,Kurusu,0000,0000,0000,,Captain Narumi has engaged Kaiju No. 9!
+Dialogue: 0,0:20:21.16,0:20:25.20,main - italics,Isao,0000,0000,0000,,This is a trial the next generation is \Ngoing to have to overcome on their own.
+Dialogue: 0,0:22:00.14,0:22:03.27,main,Hoshina,0000,0000,0000,,Soshiro Hoshina's "Hoshi Night Japan"!
+Dialogue: 0,0:22:04.45,0:22:10.57,main,Hoshina,0000,0000,0000,,Starting today, I, Soshiro Hoshina, will be \Ntalking to guests here in my radio booth.
+Dialogue: 0,0:22:10.57,0:22:13.12,main,Hoshina,0000,0000,0000,,Here's our very first guest!
+Dialogue: 0,0:22:13.12,0:22:15.37,main,Kafka,0000,0000,0000,,I'm K-Kafka Hibi... oww!
+Dialogue: 0,0:22:15.37,0:22:18.58,main,Hoshina,0000,0000,0000,,Pfft! We're off to a heck of a start!
+Dialogue: 0,0:22:18.58,0:22:21.91,main,Kafka,0000,0000,0000,,Sorry. I'm Kafka Hibino!
+Dialogue: 0,0:22:21.91,0:22:24.75,main,Kafka,0000,0000,0000,,I'm happy to be here for the first episode.
+Dialogue: 0,0:22:24.75,0:22:28.92,main,Hoshina,0000,0000,0000,,Now, I have a message from one \Nof our listeners to you, Kafka.
+Dialogue: 0,0:22:28.92,0:22:31.89,main,Hoshina,0000,0000,0000,,Their radio name is "I Luv the Third."
+Dialogue: 0,0:22:31.89,0:22:35.44,main,Hoshina,0000,0000,0000,,"Is there anything about Vice-Captain \NHoshina you'd like him to change?"
+Dialogue: 0,0:22:35.44,0:22:38.35,main,Hoshina,0000,0000,0000,,Normally, he's your absolute superior,\N but both of you,
+Dialogue: 0,0:22:38.35,0:22:40.81,main,Hoshina,0000,0000,0000,,please respond as if Kafka was the boss."
+Dialogue: 0,0:22:40.81,0:22:41.92,main,Hoshina,0000,0000,0000,,...is what it says.
+Dialogue: 0,0:22:41.92,0:22:43.47,main,Hoshina,0000,0000,0000,,Let's try it.
+Dialogue: 0,0:22:43.47,0:22:44.90,main,Kafka,0000,0000,0000,,R-Roger!
+Dialogue: 0,0:22:45.58,0:22:48.99,main,Hoshina,0000,0000,0000,,Is there anything you'd like me \Nto improve on, Mr. Kafka?
+Dialogue: 0,0:22:48.99,0:22:54.09,main,Kafka,0000,0000,0000,,Something I want you, the Vice-Captain—\NI mean, you, Hoshina, to change...
+Dialogue: 0,0:22:54.09,0:22:56.95,main,Kafka,0000,0000,0000,,You're really not going to get mad, right?
+Dialogue: 0,0:22:56.95,0:22:58.66,main,Hoshina,0000,0000,0000,,I won't.
+Dialogue: 0,0:22:59.78,0:23:03.80,main,Kafka,0000,0000,0000,,You spend so much time in the training room, \Nwe've started to think you live there.
+Dialogue: 0,0:23:03.80,0:23:05.59,main,Kafka,0000,0000,0000,,Makes it hard for the rest to use it...
+Dialogue: 0,0:23:06.38,0:23:10.08,main,Hoshina,0000,0000,0000,,You guys just don't train enough, maybe?
+Dialogue: 0,0:23:10.08,0:23:12.34,main,Hoshina,0000,0000,0000,,Well, I'll keep that in mind.
+Dialogue: 0,0:23:12.34,0:23:16.46,main,Kafka,0000,0000,0000,,Also, when you smile, it's scary because \Nit's like you're not really smiling at all!
+Dialogue: 0,0:23:16.46,0:23:18.37,main,Hoshina,0000,0000,0000,,I'm totally smiling!
+Dialogue: 0,0:23:18.37,0:23:21.20,main,Kafka,0000,0000,0000,,That's it! That's the freaky smile!
+Dialogue: 0,0:23:21.20,0:23:23.28,main,Hoshina,0000,0000,0000,,It's just an ordinary smile.
+Dialogue: 0,0:23:23.28,0:23:25.61,main,Hoshina,0000,0000,0000,,Now, it's time to say goodnight.
+Dialogue: 0,0:23:25.61,0:23:28.81,main,Hoshina,0000,0000,0000,,Oh, Kafka, we need to talk about \Nsome things, so you stay.
+Dialogue: 0,0:23:28.81,0:23:32.11,main,Kafka,0000,0000,0000,,Huh? Vice-Captain? Are you mad?
+Dialogue: 0,0:23:32.11,0:23:35.84,main,Hoshina,0000,0000,0000,,See you next week on Soshiro Hoshina's \N"Hoshi Night Japan"!
+Dialogue: 0,0:23:36.13,0:23:37.68,main,Kafka,0000,0000,0000,,You're mad, aren't you?
+Dialogue: 0,0:23:38.04,0:23:39.95,sign_33999_242_To_Be_Continued,SIGN,0000,0000,0000,,{\blur0.7}To Be Continued
+

@@ -1,0 +1,304 @@
+[Script Info]
+Title: English (US)
+Original Script: Kitsune-HentaiBot [http://www.crunchyroll.com/user/HentaiBot]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+Timer: 0.0000
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0.5,2,0010,0010,0018,1
+Style: sign_90_1_Neutralization_S,Arial,24.0,&H004B5253,&H000000FF,&H00E1E8E7,&H00000000,1,0,0,0,100.0,100.0,0.0,0.0,1,0.0,0.0,3,0006,0119,0010,1
+Style: main,Trebuchet MS,24.0,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100.0,100.0,0.0,0.0,1,1,0.5,2,0010,0010,0018,0
+Style: main - top,Trebuchet MS,24.0,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100.0,100.0,0.0,0.0,1,1,0.5,8,0010,0010,0018,0
+Style: main - italics,Trebuchet MS,24.0,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,1,0,0,100.0,100.0,0.0,0.0,1,1,0.5,2,0010,0010,0018,0
+Style: main - italics top,Trebuchet MS,24.0,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,1,0,0,100.0,100.0,0.0,0.0,1,1,0.5,8,0010,0010,0018,0
+Style: main - flashback,Trebuchet MS,24.0,&H00FFFFFF,&H000000FF,&H00600003,&H00000000,0,0,0,0,100.0,100.0,0.0,0.0,1,1,0.5,2,0010,0010,0018,0
+Style: main - flashback - top,Trebuchet MS,24.0,&H00FFFFFF,&H000000FF,&H00600003,&H00000000,0,1,0,0,100.0,100.0,0.0,0.0,1,1,0.5,8,0010,0010,0018,0
+Style: Episode Title,Tahoma,22.0,&H00100F07,&H000000FF,&H009D9F9A,&H00000000,1,0,0,0,100.0,100.0,0.0,0.0,1,1,0.0,2,0160,0215,0058,0
+Style: sign_33999_242_To_Be_Continued,Tahoma,22.0,&H00FFFFFF,&H000000FF,&H009D9F9A,&H00000000,1,0,0,0,100.0,100.0,0.0,0.0,1,0.0,0.0,2,0230,0222,0115,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.75,0:00:06.75,sign_90_1_Neutralization_S,SIGN,0000,0000,0000,,{\pos(624,194)\3c&HE4EEEC&}{\blur1\fs18}Neutralization Special Advanced Course\N{\i1}Semester 2 Midterm Results {\fs22}\N\N{\i0}1 Iharu Furuhashi \N2 Ken Saito \N3 Sota Kono\N 4 Takeru Matsuo \N5 Aya Nozomu
+Dialogue: 0,0:00:04.82,0:00:07.01,main - flashback,Students,0000,0000,0000,,Furuhashi again?
+Dialogue: 0,0:00:06.75,0:00:08.38,sign_90_1_Neutralization_S,SIGN,0000,0000,0000,,{\org(387,79)\move(403,89,486,119,26,1611)}Iharu Furuhashi
+Dialogue: 0,0:00:07.01,0:00:08.38,main - flashback,Students,0000,0000,0000,,Damn it!
+Dialogue: 0,0:00:08.61,0:00:10.40,main - flashback,Students,0000,0000,0000,,No point trying to compete with him.
+Dialogue: 0,0:00:10.40,0:00:14.52,main - flashback,Students,0000,0000,0000,,He could get top scores at a\N neutralization university if he wanted to.
+Dialogue: 0,0:00:15.32,0:00:18.52,main - italics,Furuhashi,0000,0000,0000,,Back in technical school, \Nnobody could touch me.
+Dialogue: 0,0:00:19.24,0:00:22.59,main - italics,Furuhashi,0000,0000,0000,,My brain absorbed everything I was taught.
+Dialogue: 0,0:00:23.11,0:00:25.96,main - italics,Furuhashi,0000,0000,0000,,And my body became stronger and \Nstronger each day I trained.
+Dialogue: 0,0:00:26.90,0:00:29.25,main - italics,Furuhashi,0000,0000,0000,,I couldn't even guess how strong \NI could be someday.
+Dialogue: 0,0:00:29.25,0:00:32.82,main - italics,Furuhashi,0000,0000,0000,,I even got excited, \Nthinking about how tough I could be.
+Dialogue: 0,0:00:33.99,0:00:35.30,main - italics,Furuhashi,0000,0000,0000,,Mina Ashiro.
+Dialogue: 0,0:00:35.30,0:00:36.41,main - italics,Furuhashi,0000,0000,0000,,Gen Narumi.
+Dialogue: 0,0:00:36.41,0:00:37.99,main - italics,Furuhashi,0000,0000,0000,,Isao Shinomiya.
+Dialogue: 0,0:00:38.49,0:00:41.17,main - italics,Furuhashi,0000,0000,0000,,I believed I could be on par with them...
+Dialogue: 0,0:00:41.66,0:00:44.89,main - italics,Furuhashi,0000,0000,0000,,I never doubted that.
+Dialogue: 0,0:00:48.32,0:00:50.66,main,Operator,0000,0000,0000,,Activating Numbers Weapon 6.
+Dialogue: 0,0:00:55.65,0:00:58.58,main,Operator,0000,0000,0000,,Form assimilation, \Nnerve synchronization, both normal.
+Dialogue: 0,0:01:08.18,0:01:10.69,main,Agent,0000,0000,0000,,Hey, is he okay?
+Dialogue: 0,0:01:10.69,0:01:12.93,main,Agent,0000,0000,0000,,He never had a chance.
+Dialogue: 0,0:03:05.76,0:03:11.39,Episode Title,EPTITLE,0000,0000,0000,,{\fad(487,638)\pos(515,304)}{\blur2}Episode 19        Wall
+Dialogue: 0,0:03:07.69,0:03:10.58,main - italics top,Operator,0000,0000,0000,,Sectors M through R have been sealed off.
+Dialogue: 0,0:03:10.58,0:03:12.97,main - italics top,Operator,0000,0000,0000,,Evacuation complete within 5 kilometers.
+Dialogue: 0,0:03:22.51,0:03:25.62,main - italics top,Operator,0000,0000,0000,,Sectors A through N have \Nalso been locked down.
+Dialogue: 0,0:03:25.62,0:03:30.07,main - italics top,Operator,0000,0000,0000,,All Kaiju within the neutralization zone\N have been surrounded.
+Dialogue: 0,0:03:30.71,0:03:32.03,main,Ogata,0000,0000,0000,,Roger.
+Dialogue: 0,0:03:32.03,0:03:33.53,main,Ogata,0000,0000,0000,,Good work.
+Dialogue: 0,0:03:33.53,0:03:35.22,main,Ogata,0000,0000,0000,,How's Ichikawa-kun doing?
+Dialogue: 0,0:03:35.52,0:03:37.22,main,Ogata,0000,0000,0000,,He all set?
+Dialogue: 0,0:03:37.55,0:03:39.71,main - italics,Operator,0000,0000,0000,,Brainwaves all clear.
+Dialogue: 0,0:03:42.53,0:03:44.53,main - italics,Operator,0000,0000,0000,,No. 6 cells within normal parameters.
+Dialogue: 0,0:03:46.16,0:03:47.82,main,Reno,0000,0000,0000,,Ready to go whenever.
+Dialogue: 0,0:03:49.81,0:03:53.06,main - italics,Furuhashi,0000,0000,0000,,So this is the No. 6 suit...
+Dialogue: 0,0:03:53.96,0:03:56.48,main - italics,Furuhashi,0000,0000,0000,,It still hasn't been unleashed...
+Dialogue: 0,0:03:57.23,0:04:01.13,main - italics,Furuhashi,0000,0000,0000,,And just being next to it,\N it feels cold enough to freeze me!
+Dialogue: 0,0:04:02.22,0:04:05.56,main,Ogata,0000,0000,0000,,I didn't think he'd be \Nable to get his numbers
+Dialogue: 0,0:04:05.56,0:04:08.86,main,Ogata,0000,0000,0000,,up to actual combat levels \Nin a single month.
+Dialogue: 0,0:04:09.31,0:04:13.49,main,Ogata,0000,0000,0000,,I was trying to do the usual old-guy thing \Nof "Ask the young guy
+Dialogue: 0,0:04:13.49,0:04:16.30,main,Ogata,0000,0000,0000,,to do the impossible to teach him \Nthat reality's harsh."
+Dialogue: 0,0:04:16.30,0:04:19.25,main,Toko,0000,0000,0000,,In a normal company, you'd be \Nbegging HR to keep your job.
+Dialogue: 0,0:04:19.46,0:04:21.81,main,Toko,0000,0000,0000,,The data from the Third Division shows
+Dialogue: 0,0:04:21.81,0:04:24.02,main,Toko,0000,0000,0000,,he's been growing incredibly fast \Nsince joining up.
+Dialogue: 0,0:04:24.33,0:04:29.39,main,Toko,0000,0000,0000,,Right now, his unleashed combat power \Nis well below Kikoru Shinomiya,
+Dialogue: 0,0:04:29.39,0:04:32.66,main,Toko,0000,0000,0000,,but his is climbing much faster than hers.
+Dialogue: 0,0:04:32.66,0:04:35.33,main,Ogata,0000,0000,0000,,Is that what you call a genius, maybe?
+Dialogue: 0,0:04:36.19,0:04:40.42,main,Ogata,0000,0000,0000,,But actual combat doesn't work like training.
+Dialogue: 0,0:04:40.94,0:04:42.07,main,Ogata,0000,0000,0000,,Ichikawa-kun.
+Dialogue: 0,0:04:42.40,0:04:47.62,main - italics,Ogata,0000,0000,0000,,You're going to work with\N a platoon to take out the Honju.
+Dialogue: 0,0:04:48.05,0:04:50.59,main - italics,Ogata,0000,0000,0000,,It's a mole type 67.
+Dialogue: 0,0:04:50.59,0:04:56.54,main - italics,Ogata,0000,0000,0000,,It first appeared in '67, and appears in \Nthis area in roughly five-year intervals.
+Dialogue: 0,0:04:57.23,0:04:59.71,main,Ogata,0000,0000,0000,,Its fortitude is 6.4.
+Dialogue: 0,0:04:59.71,0:05:03.33,main,Ogata,0000,0000,0000,,If I don't think you can handle it, \NI'll neutralize it myself.
+Dialogue: 0,0:05:05.35,0:05:12.72,main,Ogata,0000,0000,0000,,Okay. Let's see if you're \Nreally worthy to use No. 6.
+Dialogue: 0,0:05:13.21,0:05:14.05,main,Reno,0000,0000,0000,,Roger!
+Dialogue: 0,0:05:14.74,0:05:18.16,main - italics,Ogata,0000,0000,0000,,Begin the Bunkui Pass \NNeutralization Operation.
+Dialogue: 0,0:05:25.34,0:05:26.62,main - italics,Furuhashi,0000,0000,0000,,He's fast!
+Dialogue: 0,0:05:26.62,0:05:29.11,main - italics,Furuhashi,0000,0000,0000,,Damn it! I can't be saving my strength!
+Dialogue: 0,0:05:29.11,0:05:32.59,main,Furuhashi,0000,0000,0000,,Full power! I'm keeping up!
+Dialogue: 0,0:05:35.59,0:05:39.58,main - flashback,Ogata,0000,0000,0000,,As I've said in the past, \NNumbers Weapons put enough
+Dialogue: 0,0:05:39.58,0:05:42.51,main - flashback,Ogata,0000,0000,0000,,stress on your body to shorten your lifespan.
+Dialogue: 0,0:05:43.16,0:05:44.47,main - flashback,Ogata,0000,0000,0000,,Ten minutes.
+Dialogue: 0,0:05:44.47,0:05:48.76,main - flashback,Ogata,0000,0000,0000,,While you're still proving yourself, \NI'm setting a time limit for you.
+Dialogue: 0,0:05:50.77,0:05:52.72,main - italics,Reno,0000,0000,0000,,I don't have a lot of time.
+Dialogue: 0,0:05:53.06,0:05:55.08,main - italics,Reno,0000,0000,0000,,I need to get results with the time I've got!
+Dialogue: 0,0:06:00.56,0:06:01.72,main - italics,Reno,0000,0000,0000,,A Yoju!
+Dialogue: 0,0:06:01.72,0:06:04.31,main - italics,Reno,0000,0000,0000,,I'll dodge its charge \Nand shoot from the side!
+Dialogue: 0,0:06:07.41,0:06:09.44,main,Operator,0000,0000,0000,,He can't control the ice!
+Dialogue: 0,0:06:19.62,0:06:20.84,main,Reno,0000,0000,0000,,Iharu-kun!
+Dialogue: 0,0:06:23.53,0:06:25.81,main - italics,Furuhashi,0000,0000,0000,,Okay. It's fine.
+Dialogue: 0,0:06:25.81,0:06:26.99,main - italics,Furuhashi,0000,0000,0000,,I can fight.
+Dialogue: 0,0:06:27.58,0:06:31.46,main - flashback,Furuhashi,0000,0000,0000,,I'm saving you, dumbass.
+Dialogue: 0,0:06:33.16,0:06:36.14,main - italics,Furuhashi,0000,0000,0000,,I can fight them, too!
+Dialogue: 0,0:06:45.74,0:06:49.17,main - italics,Reno,0000,0000,0000,,Stay calm... Just like in training..
+Dialogue: 0,0:06:51.72,0:06:53.33,main - italics,Furuhashi,0000,0000,0000,,He froze himself in place?
+Dialogue: 0,0:07:02.56,0:07:05.27,main - italics,Furuhashi,0000,0000,0000,,How is he so impossible?!
+Dialogue: 0,0:07:05.27,0:07:08.04,main,Agent,0000,0000,0000,,Furuhashi! Pay attention! Above you!
+Dialogue: 0,0:07:10.05,0:07:12.60,main,Furuhashi,0000,0000,0000,,Damn it! Damn it! Damn it!
+Dialogue: 0,0:07:12.60,0:07:18.16,main,Furuhashi,0000,0000,0000,,Why... Why can't I defeat a \NYoju like this with one hit?
+Dialogue: 0,0:07:23.27,0:07:26.76,main - italics,Furuhashi,0000,0000,0000,,It all started to fall apart \Nonce I actually joined up.
+Dialogue: 0,0:07:27.89,0:07:31.66,main - italics,Furuhashi,0000,0000,0000,,My grades stopped going up at all.
+Dialogue: 0,0:07:50.39,0:07:53.47,main - italics,Furuhashi,0000,0000,0000,,I saw real talent for the first time...
+Dialogue: 0,0:08:08.61,0:08:13.87,main - italics,Furuhashi,0000,0000,0000,,And every day, I realized I didn't have it.
+Dialogue: 0,0:08:22.24,0:08:26.48,main - italics,Furuhashi,0000,0000,0000,,I struggled and struggled and struggled...
+Dialogue: 0,0:08:27.00,0:08:28.97,main - italics,Furuhashi,0000,0000,0000,,But I didn't get closer to them.
+Dialogue: 0,0:08:28.97,0:08:30.62,main - italics,Furuhashi,0000,0000,0000,,I got further away.
+Dialogue: 0,0:08:36.64,0:08:40.03,main - italics,Furuhashi,0000,0000,0000,,And then the real monster
+Dialogue: 0,0:08:41.95,0:08:44.17,main - italics,Furuhashi,0000,0000,0000,,appeared out of nowhere...
+Dialogue: 0,0:08:52.28,0:08:53.19,main,Agent,0000,0000,0000,,Furuhashi!
+Dialogue: 0,0:08:58.54,0:09:01.63,main - italics,Ogata,0000,0000,0000,,Furuhashi-kun, don't push yourself too hard.
+Dialogue: 0,0:09:01.63,0:09:04.07,main - italics,Ogata,0000,0000,0000,,Sometimes it's important to retreat, too.
+Dialogue: 0,0:09:05.80,0:09:08.88,main - italics,Furuhashi,0000,0000,0000,,Damn it... I'm pathetic...
+Dialogue: 0,0:09:20.92,0:09:23.01,main,Reno,0000,0000,0000,,Thank you, Iharu-kun.
+Dialogue: 0,0:09:23.56,0:09:25.88,main,Reno,0000,0000,0000,,You helped me collect myself.
+Dialogue: 0,0:09:35.75,0:09:37.03,main - italics,Furuhashi,0000,0000,0000,,Wait...
+Dialogue: 0,0:09:47.13,0:09:49.02,main,Reno,0000,0000,0000,,I'll take care of the rest.
+Dialogue: 0,0:09:53.98,0:09:56.05,main - italics,Furuhashi,0000,0000,0000,,Don't leave me behind...
+Dialogue: 0,0:10:13.87,0:10:16.44,main - italics,Operator,0000,0000,0000,,Ichikawa has engaged the Honju.
+Dialogue: 0,0:10:16.70,0:10:18.33,main - italics,Operator,0000,0000,0000,,Readying full combat potential unleash!
+Dialogue: 0,0:10:27.79,0:10:29.09,main - italics,Suit Voice,0000,0000,0000,,Full unleash...
+Dialogue: 0,0:10:29.09,0:10:31.71,main - italics,Suit Voice,0000,0000,0000,,Unleashed combat power, 43%.
+Dialogue: 0,0:11:03.90,0:11:05.89,main,Operator,0000,0000,0000,,I-Incredible.
+Dialogue: 0,0:11:07.75,0:11:08.99,main - italics,Reno,0000,0000,0000,,No good...
+Dialogue: 0,0:11:09.34,0:11:13.93,main - italics,Reno,0000,0000,0000,,Its skin is much harder and regenerates \Nmuch faster than the Yoju...
+Dialogue: 0,0:11:14.34,0:11:16.50,main - italics,Reno,0000,0000,0000,,I can't reach the core like this.
+Dialogue: 0,0:11:17.06,0:11:19.94,main - italics,Reno,0000,0000,0000,,More... I need more power!
+Dialogue: 0,0:11:20.59,0:11:23.97,main,Operator,0000,0000,0000,,Unleashed combat power has risen to 46%!
+Dialogue: 0,0:11:25.26,0:11:27.88,main,Operator,0000,0000,0000,,He's growing as he fights!
+Dialogue: 0,0:11:28.75,0:11:31.06,main - italics,Ogata,0000,0000,0000,,No, he's...
+Dialogue: 0,0:11:42.24,0:11:45.39,main - italics,Reno,0000,0000,0000,,More... I need more power...
+Dialogue: 0,0:11:46.01,0:11:49.27,main - italics,Operator,0000,0000,0000,,Unleashed combat power at 51%.
+Dialogue: 0,0:11:49.27,0:11:51.42,main - italics,Operator,0000,0000,0000,,Are you okay, Ichikawa?
+Dialogue: 0,0:11:51.72,0:11:53.17,main,Reno,0000,0000,0000,,I'm fine.
+Dialogue: 0,0:11:53.17,0:11:56.91,main,Reno,0000,0000,0000,,If anything, my head \Nfeels clearer than ever.
+Dialogue: 0,0:11:58.50,0:11:59.67,main - italics,Furuhashi,0000,0000,0000,,Reno...
+Dialogue: 0,0:12:00.16,0:12:01.55,main,Ogata,0000,0000,0000,,That's not good.
+Dialogue: 0,0:12:02.64,0:12:03.81,main - italics,Reno,0000,0000,0000,,More.
+Dialogue: 0,0:12:04.97,0:12:06.97,main - italics,Reno,0000,0000,0000,,I need more power...
+Dialogue: 0,0:12:14.80,0:12:16.65,main - italics,Operator,0000,0000,0000,,The Honju has changed form.
+Dialogue: 0,0:12:17.12,0:12:18.99,main,Ogata,0000,0000,0000,,The enemy's serious, too.
+Dialogue: 0,0:12:19.71,0:12:22.05,main - italics,Reno,0000,0000,0000,,If I was stronger...
+Dialogue: 0,0:12:23.30,0:12:26.86,main - italics,Reno,0000,0000,0000,,Senpai... and Iharu-kun...
+Dialogue: 0,0:12:27.51,0:12:29.87,main - italics,Reno,0000,0000,0000,,wouldn't have suffered!
+Dialogue: 0,0:12:33.08,0:12:34.68,main - italics,Reno,0000,0000,0000,,I have to do it.
+Dialogue: 0,0:12:46.83,0:12:47.83,main,Toko,0000,0000,0000,,He's fast.
+Dialogue: 0,0:13:06.24,0:13:09.07,main - italics,Operator,0000,0000,0000,,Ichikawa has destroyed \Nthe enemy's uniorgan.
+Dialogue: 0,0:13:09.30,0:13:11.88,main - italics,Toko,0000,0000,0000,,He's strong. But...
+Dialogue: 0,0:13:11.88,0:13:16.07,main - italics,Operator,0000,0000,0000,,His blood pressure is rising... \NI'm seeing muscle tears in six places!
+Dialogue: 0,0:13:16.51,0:13:20.00,main - italics,Toko,0000,0000,0000,,Those movements clearly exceed \Nwhat his body is capable of...
+Dialogue: 0,0:13:20.93,0:13:23.09,main,Operator,0000,0000,0000,,His body can't take this!
+Dialogue: 0,0:13:23.37,0:13:26.21,main,Operator,0000,0000,0000,,No. 6 has made him lose control?!
+Dialogue: 0,0:13:26.48,0:13:30.51,main,Ogata,0000,0000,0000,,No. That's who Ichikawa-kun really is.
+Dialogue: 0,0:13:31.94,0:13:33.69,main,Ogata,0000,0000,0000,,When a Numbers Weapon user
+Dialogue: 0,0:13:34.16,0:13:38.73,main,Ogata,0000,0000,0000,,synchronizes with the massive energy \Nand cells of a Daikaiju,
+Dialogue: 0,0:13:39.19,0:13:45.70,main,Ogata,0000,0000,0000,,it massively boosts the amount and speed\N of neurotransmitters in the brain.
+Dialogue: 0,0:13:46.57,0:13:52.51,main,Ogata,0000,0000,0000,,As a result, the wielder's true nature, \Nand their true desires, are magnified.
+Dialogue: 0,0:13:53.44,0:13:58.49,main,Ogata,0000,0000,0000,,Depending on their personality, \Nit may cause their destruction.
+Dialogue: 0,0:13:59.43,0:14:03.31,main,Agent,0000,0000,0000,,But... that never happened during training!
+Dialogue: 0,0:14:03.31,0:14:05.54,main,Ogata,0000,0000,0000,,That's the scary thing about real combat.
+Dialogue: 0,0:14:05.91,0:14:10.32,main,Ogata,0000,0000,0000,,Extreme stress on both the mind and body \Ncauses the unexpected to happen.
+Dialogue: 0,0:14:10.83,0:14:17.39,main,Ogata,0000,0000,0000,,Especially with the No. 6 weapon,\Nbuilt from the strongest Kaiju in history.
+Dialogue: 0,0:14:17.72,0:14:20.41,main - italics,Ogata,0000,0000,0000,,The stress on both mind and body \Nis on a whole other level.
+Dialogue: 0,0:14:21.54,0:14:24.24,main - italics,Ogata,0000,0000,0000,,If you can't control yourself,
+Dialogue: 0,0:14:24.77,0:14:28.02,main - italics,Ogata,0000,0000,0000,,I won't be able to let you use it,\N Ichikawa-kun.
+Dialogue: 0,0:14:33.87,0:14:36.54,main - italics,Furuhashi,0000,0000,0000,,When Reno failed to use the No. 6 weapon...
+Dialogue: 0,0:14:40.12,0:14:44.26,main - italics,Furuhashi,0000,0000,0000,,A part of me felt relieved.
+Dialogue: 0,0:14:47.32,0:14:48.47,main - italics,Furuhashi,0000,0000,0000,,I...
+Dialogue: 0,0:14:50.23,0:14:51.59,main - italics,Furuhashi,0000,0000,0000,,I...
+Dialogue: 0,0:14:59.55,0:15:01.31,main - italics,Furuhashi,0000,0000,0000,,I'm an awful person.
+Dialogue: 0,0:15:04.16,0:15:05.50,main - italics,Reno,0000,0000,0000,,What is this?
+Dialogue: 0,0:15:06.34,0:15:07.38,main - italics,Reno,0000,0000,0000,,It hurts...
+Dialogue: 0,0:15:07.29,0:15:13.58,main - italics top,Background,0000,0000,0000,,I have to be the one to do it. I have to be \Nthe one to do it. I have to be the one to do it.
+Dialogue: 0,0:15:08.28,0:15:10.34,main - italics,Reno,0000,0000,0000,,My whole body hurts...
+Dialogue: 0,0:15:11.34,0:15:12.47,main - italics,Reno,0000,0000,0000,,But it won't stop...
+Dialogue: 0,0:15:14.15,0:15:16.38,main - italics top,Background,0000,0000,0000,,It's not enough. It's not good enough.
+Dialogue: 0,0:15:15.62,0:15:19.70,main - italics,Reno,0000,0000,0000,,I can't control my own thoughts...
+Dialogue: 0,0:15:17.43,0:15:23.23,main - italics top,Background,0000,0000,0000,,More... More... More... More...
+Dialogue: 0,0:15:27.39,0:15:29.42,main - italics top,Background,0000,0000,0000,,I need more power!
+Dialogue: 0,0:15:39.85,0:15:43.63,main,Operator,0000,0000,0000,,A 50-meter radius around \NIchikawa has been frozen!
+Dialogue: 0,0:15:43.90,0:15:47.40,main,Operator,0000,0000,0000,,He's attacking anything in range, \Nno matter what it is!
+Dialogue: 0,0:15:47.72,0:15:48.76,main,Officers,0000,0000,0000,,Oh no!
+Dialogue: 0,0:15:48.76,0:15:51.07,main,Officers,0000,0000,0000,,We can't help him!
+Dialogue: 0,0:15:51.39,0:15:54.85,main - italics,Ogata,0000,0000,0000,,He's refusing to let others help?
+Dialogue: 0,0:15:54.85,0:15:57.22,main - italics,Ogata,0000,0000,0000,,His sense of responsibility is incredible.
+Dialogue: 0,0:15:57.22,0:15:58.16,main - italics,Ogata,0000,0000,0000,,But...
+Dialogue: 0,0:16:00.00,0:16:03.38,main,Operator,0000,0000,0000,,Thirty-five percent of\N the Honju's body is frozen.
+Dialogue: 0,0:16:03.38,0:16:05.96,main,Operator,0000,0000,0000,,He's attacking faster than \Nit can regenerate...
+Dialogue: 0,0:16:06.33,0:16:08.97,main,Operator,0000,0000,0000,,But Ichikawa...
+Dialogue: 0,0:16:08.97,0:16:11.55,main,Operator,0000,0000,0000,,now has 16 muscle tears.
+Dialogue: 0,0:16:11.55,0:16:14.68,main,Operator,0000,0000,0000,,And four bone fractures!
+Dialogue: 0,0:16:22.19,0:16:23.63,main,Operator,0000,0000,0000,,He can't keep this up...
+Dialogue: 0,0:16:34.90,0:16:36.83,main - italics,Operator,0000,0000,0000,,Left tibia fractured!
+Dialogue: 0,0:16:37.16,0:16:38.66,main,Operator,0000,0000,0000,,He's finished!
+Dialogue: 0,0:16:40.07,0:16:41.40,main,Ogata,0000,0000,0000,,Ichikawa-kun.
+Dialogue: 0,0:16:42.35,0:16:43.65,main - italics,Ogata,0000,0000,0000,,That's it.
+Dialogue: 0,0:16:46.39,0:16:47.82,main,Ogata,0000,0000,0000,,I'll join the battle.
+Dialogue: 0,0:16:48.53,0:16:51.72,main,Ogata,0000,0000,0000,,Toko-chan, go back up Ichikawa-kun.
+Dialogue: 0,0:16:51.72,0:16:52.72,main,Toko,0000,0000,0000,,Roger.
+Dialogue: 0,0:16:53.52,0:16:55.72,main - italics,Reno,0000,0000,0000,,N-No...
+Dialogue: 0,0:16:55.72,0:17:01.00,main - italics top,Reno,0000,0000,0000,,Weak. Weak. Weak.
+Dialogue: 0,0:16:56.56,0:17:00.21,main - italics,Reno,0000,0000,0000,,I'm going to lose again...
+Dialogue: 0,0:17:01.58,0:17:03.16,main - italics,Reno,0000,0000,0000,,I'm so weak...
+Dialogue: 0,0:17:02.68,0:17:09.91,main - italics top,Reno,0000,0000,0000,,Weak. Weak. Weak. Weak.
+Dialogue: 0,0:17:05.93,0:17:09.83,main - italics,Reno,0000,0000,0000,,I... I can't...
+Dialogue: 0,0:17:09.83,0:17:12.07,main - italics,Reno,0000,0000,0000,,save anyone...
+Dialogue: 0,0:17:11.01,0:17:14.02,main - italics top,Reno,0000,0000,0000,,Weak. Weak.
+Dialogue: 0,0:17:20.51,0:17:23.33,main,Furuhashi,0000,0000,0000,,Reno!
+Dialogue: 0,0:17:26.24,0:17:27.59,main,Ogata,0000,0000,0000,,Furuhashi-kun?
+Dialogue: 0,0:17:27.86,0:17:30.08,main,Furuhashi,0000,0000,0000,,Wait, Captain Ogata!
+Dialogue: 0,0:17:30.32,0:17:31.36,main,Furuhashi,0000,0000,0000,,Give Reno...
+Dialogue: 0,0:17:31.36,0:17:35.09,main,Furuhashi,0000,0000,0000,,Give Reno and me just a little more time!
+Dialogue: 0,0:17:35.33,0:17:38.68,main,Ogata,0000,0000,0000,,Furuhashi-kun, that area \Nis dangerous right now.
+Dialogue: 0,0:17:38.93,0:17:40.50,main - italics,Ogata,0000,0000,0000,,Get out of there.
+Dialogue: 0,0:17:50.13,0:17:54.40,main,Ogata,0000,0000,0000,,Toko-chan, what's his unleashed \Ncombat power again?
+Dialogue: 0,0:17:54.95,0:17:57.94,main,Toko,0000,0000,0000,,The records say it's 24%.
+Dialogue: 0,0:17:58.55,0:18:01.45,main,Ogata,0000,0000,0000,,That's 24%?
+Dialogue: 0,0:18:01.70,0:18:05.07,main,Furuhashi,0000,0000,0000,,He's an incredible guy!
+Dialogue: 0,0:18:05.07,0:18:09.72,main,Furuhashi,0000,0000,0000,,He's always honest, and hard-working, \Nand he cares about his comrades...
+Dialogue: 0,0:18:09.72,0:18:12.46,main,Furuhashi,0000,0000,0000,,It's enough to make you jealous!
+Dialogue: 0,0:18:21.21,0:18:24.98,main,Furuhashi,0000,0000,0000,,I know he'll pull it off.
+Dialogue: 0,0:18:25.24,0:18:27.12,main,Furuhashi,0000,0000,0000,,Right?!
+Dialogue: 0,0:18:43.63,0:18:45.27,main,Furuhashi,0000,0000,0000,,Right?
+Dialogue: 0,0:18:48.42,0:18:49.39,main,Furuhashi,0000,0000,0000,,Right...
+Dialogue: 0,0:18:53.63,0:18:54.94,main,Furuhashi,0000,0000,0000,,Right, Reno?
+Dialogue: 0,0:19:03.53,0:19:05.77,main,Reno,0000,0000,0000,,I-Iharu-kun?!
+Dialogue: 0,0:19:05.77,0:19:07.00,main,Reno,0000,0000,0000,,Why...
+Dialogue: 0,0:19:07.00,0:19:08.36,main,Furuhashi,0000,0000,0000,,You're finally awake?
+Dialogue: 0,0:19:08.36,0:19:09.79,main,Furuhashi,0000,0000,0000,,Just listen, then!
+Dialogue: 0,0:19:10.35,0:19:12.42,main,Furuhashi,0000,0000,0000,,I got the captain to give us time!
+Dialogue: 0,0:19:12.42,0:19:16.07,main,Furuhashi,0000,0000,0000,,Right now, our senpai are \Ndistracting the Honju!
+Dialogue: 0,0:19:17.12,0:19:19.98,main,Furuhashi,0000,0000,0000,,You're going to defeat it, right?
+Dialogue: 0,0:19:20.32,0:19:23.54,main,Furuhashi,0000,0000,0000,,So you can officially use the No. 6 suit!
+Dialogue: 0,0:19:25.03,0:19:28.22,main,Furuhashi,0000,0000,0000,,I'll get the core to a point \Nwhere you can attack it!
+Dialogue: 0,0:19:28.22,0:19:30.50,main,Furuhashi,0000,0000,0000,,Strike it from range!
+Dialogue: 0,0:19:31.43,0:19:32.97,main,Reno,0000,0000,0000,,But then...
+Dialogue: 0,0:19:32.97,0:19:34.37,main,Reno,0000,0000,0000,,You'll be in danger!
+Dialogue: 0,0:19:36.25,0:19:37.54,main,Furuhashi,0000,0000,0000,,Don't underestimate me!
+Dialogue: 0,0:19:37.54,0:19:40.55,main,Furuhashi,0000,0000,0000,,You try to do everything yourself!
+Dialogue: 0,0:19:41.49,0:19:45.48,main,Furuhashi,0000,0000,0000,,You're younger than I am, \Nso just shut up and rely on me!
+Dialogue: 0,0:19:52.42,0:19:53.86,main,Reno,0000,0000,0000,,Iharu-kun...
+Dialogue: 0,0:19:55.59,0:19:57.63,main,Reno,0000,0000,0000,,you really are amazing.
+Dialogue: 0,0:20:00.77,0:20:02.78,main,Reno,0000,0000,0000,,Whenever I'm afraid...
+Dialogue: 0,0:20:03.31,0:20:05.65,main,Reno,0000,0000,0000,,You always get me looking forward again.
+Dialogue: 0,0:20:08.87,0:20:10.17,main,Reno,0000,0000,0000,,All right.
+Dialogue: 0,0:20:10.71,0:20:11.95,main,Reno,0000,0000,0000,,I'm counting on you.
+Dialogue: 0,0:20:14.08,0:20:15.11,main,Furuhashi,0000,0000,0000,,Good.
+Dialogue: 0,0:20:15.81,0:20:18.14,main,Furuhashi,0000,0000,0000,,Don't miss my signal.
+Dialogue: 0,0:20:18.58,0:20:19.38,main,Reno,0000,0000,0000,,Right.
+Dialogue: 0,0:20:20.13,0:20:22.68,main,Furuhashi,0000,0000,0000,,This neutralization mission's \Ngoing into overtime.
+Dialogue: 0,0:20:24.69,0:20:26.01,main,Furuhashi,0000,0000,0000,,Let's get started!
+Dialogue: 0,0:22:00.21,0:22:02.64,main,Hoshina,0000,0000,0000,,Soshiro Hoshina's "Hoshi Night Japan"!
+Dialogue: 0,0:22:04.23,0:22:06.19,main,Hoshina,0000,0000,0000,,Today's guest is these guys!
+Dialogue: 0,0:22:06.19,0:22:08.96,main,Reno,0000,0000,0000,,Hello, everyone. I'm Reno Ichikawa.
+Dialogue: 0,0:22:08.96,0:22:10.62,main,Furuhashi,0000,0000,0000,,Iharu Furuhashi!
+Dialogue: 0,0:22:10.62,0:22:13.06,main,Hoshina,0000,0000,0000,,I've got a question all lined up. Here we go.
+Dialogue: 0,0:22:13.06,0:22:15.28,main,Hoshina,0000,0000,0000,,Radio name "I Watch Movies on My Day Off."
+Dialogue: 0,0:22:15.28,0:22:19.57,main,Hoshina,0000,0000,0000,,"I'm in love with a coworker. They're \Nmy age, and we never really got along,
+Dialogue: 0,0:22:19.57,0:22:21.80,main,Hoshina,0000,0000,0000,,but I fell in love over\N a sudden show of kindness.
+Dialogue: 0,0:22:21.80,0:22:23.41,main,Hoshina,0000,0000,0000,,But I can't talk to anybody about it
+Dialogue: 0,0:22:23.41,0:22:26.21,main,Hoshina,0000,0000,0000,,because of the relationship we have\N and our position in our company."
+Dialogue: 0,0:22:26.21,0:22:28.34,main,Hoshina,0000,0000,0000,,They're asking what they should do.
+Dialogue: 0,0:22:28.68,0:22:32.97,main,Reno,0000,0000,0000,,Was this really a letter sent \Nto "Hoshi Night Japan"?
+Dialogue: 0,0:22:32.97,0:22:36.48,main,Reno,0000,0000,0000,,Somebody asked Vice-Captain Hoshina \Nfor advice on romance?
+Dialogue: 0,0:22:36.48,0:22:38.10,main,Hoshina,0000,0000,0000,,I didn't quite catch that, Ichikawa.
+Dialogue: 0,0:22:38.10,0:22:39.20,main,Reno,0000,0000,0000,,It's nothing!
+Dialogue: 0,0:22:39.20,0:22:40.41,main,Furuhashi,0000,0000,0000,,Hey, Reno!
+Dialogue: 0,0:22:40.41,0:22:42.04,main,Furuhashi,0000,0000,0000,,Doesn't that make you curious?
+Dialogue: 0,0:22:42.04,0:22:45.77,main,Furuhashi,0000,0000,0000,,What's someone who's whole life is work \Ngoing to say to a question like that?
+Dialogue: 0,0:22:45.77,0:22:47.50,main,Reno,0000,0000,0000,,G-Good point.
+Dialogue: 0,0:22:47.50,0:22:51.35,main,Furuhashi,0000,0000,0000,,First, we'll give a quick answer and \Nthen pass it off to the vice-captain!
+Dialogue: 0,0:22:51.35,0:22:52.21,main,Reno,0000,0000,0000,,Roger!
+Dialogue: 0,0:22:52.44,0:22:54.84,main,Hoshina,0000,0000,0000,,You two seem to be whispering to each other.
+Dialogue: 0,0:22:54.84,0:22:56.99,main,Hoshina,0000,0000,0000,,You know we're live, right?
+Dialogue: 0,0:22:56.99,0:22:58.62,main,Reno,0000,0000,0000,,S-Sorry...
+Dialogue: 0,0:22:58.62,0:23:02.15,main,Reno,0000,0000,0000,,It's someone who fell in love \Nwith a coworker, right?
+Dialogue: 0,0:23:02.15,0:23:07.16,main,Furuhashi,0000,0000,0000,,The only thing to do here is proclaim \Nyour love and see what happens, right?
+Dialogue: 0,0:23:07.16,0:23:08.98,main,Hoshina,0000,0000,0000,,Seems a little rash...
+Dialogue: 0,0:23:08.98,0:23:10.64,main,Reno,0000,0000,0000,,That's just like you, Iharu-kun.
+Dialogue: 0,0:23:10.64,0:23:12.42,main,Furuhashi,0000,0000,0000,,What do you think then, Reno?
+Dialogue: 0,0:23:12.42,0:23:15.84,main,Reno,0000,0000,0000,,I think they should give it time.
+Dialogue: 0,0:23:15.84,0:23:19.89,main,Reno,0000,0000,0000,,Go to dinner a few times and see how things \Nplay out before you make your move.
+Dialogue: 0,0:23:19.89,0:23:22.42,main,Furuhashi,0000,0000,0000,,They'll never get anywhere like that!
+Dialogue: 0,0:23:22.42,0:23:23.61,main,Furuhashi,0000,0000,0000,,Right, Vice-Captain?
+Dialogue: 0,0:23:23.61,0:23:25.40,main,Reno,0000,0000,0000,,Nice pass, Iharu-kun!
+Dialogue: 0,0:23:25.40,0:23:28.30,main,Hoshina,0000,0000,0000,,But everyone's love is different.
+Dialogue: 0,0:23:28.30,0:23:31.58,main,Hoshina,0000,0000,0000,,I once heard there are 200 \Ndifferent kinds of love.
+Dialogue: 0,0:23:31.58,0:23:33.09,main,Hoshina,0000,0000,0000,,Oh, we're all out of time!
+Dialogue: 0,0:23:33.09,0:23:35.32,main,Hoshina,0000,0000,0000,,See you next week on "Hoshi Night Japan"!
+Dialogue: 0,0:23:35.32,0:23:38.09,main,Both,0000,0000,0000,,In the end, we still \Ndidn't learn anything...
+Dialogue: 0,0:23:38.08,0:23:39.99,sign_33999_242_To_Be_Continued,Both,0000,0000,0000,,{\blur0.6}To Be Continued
+
