@@ -1,0 +1,96 @@
+[Script Info]
+Title: HorribleSubs
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 848
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: Default - Italics,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,1,0,0,100,100,0,0,1,1.7,0,2,0,0,28,0
+Style: Default - Flashback,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,0
+Style: Default - Song,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,1,0,0,100,100,0,0,1,1.7,0,8,0,0,28,0
+Style: Ep_Title,Open Sans Semibold,33,&H006500BC,&H000000FF,&H00F2DAEC,&H00000000,0,0,0,0,100,100,0,0,1,2,0,1,44,13,80,0
+Style: Next_Ep_Title,Open Sans Semibold,45,&H00FAFEFF,&H000000FF,&H00434D53,&H00434D53,1,0,0,0,100,100,0,0,1,1,2,8,13,13,293,0
+Style: Next_Time,Open Sans Semibold,30,&H00000000,&H000000FF,&H00E9EEEE,&H00000000,0,0,0,0,100,100,0,0,1,2,0,7,107,13,53,1
+Style: Default - To Be Continued,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,8,0,0,28,0
+Style: Default - Margin,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,0
+Style: Default - Announcer,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,8,0,0,28,0
+Style: Default,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: WUG-Zoo_EpTitle,Open Sans Semibold,45,&H00023B04,&H000000FF,&H00434D53,&H00434D53,1,0,0,0,100,100,0,0,1,0,0,8,13,13,13,0
+Style: I-1 Park(Ep07),Open Sans Semibold,30,&H0025046F,&H000000FF,&H00A48DA3,&H00000000,1,0,0,0,100,100,0,0,1,2,0,8,13,13,67,1
+Style: WUG_ZOO_Ranger_Show(Ep09),Open Sans Semibold,33,&H00F9F8F7,&H000000FF,&H00CF8C3F,&H00664B24,1,0,0,0,100,100,0,0,1,0,2,8,13,13,120,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.52,0:00:06.06,Default,NARRATION,0000,0000,0000,,This is a small zoo on the edge of Sendai.
+Dialogue: 0,0:00:06.06,0:00:09.21,Default,NARRATION,0000,0000,0000,,The zoo is currently in danger of disappearing.
+Dialogue: 0,0:00:07.46,0:00:09.21,I-1 Park(Ep07),,0000,0000,0000,,{\fad(1212,1)}I-1 Park
+Dialogue: 0,0:00:10.12,0:00:14.27,Default,NARRATION,0000,0000,0000,,Suddenly, a band of righteous heroes \Nknown as the WUG Zoo Rangers appears!
+Dialogue: 0,0:00:14.27,0:00:16.37,Default,NARRATION,0000,0000,0000,,They rise to defeat the evil organization
+Dialogue: 0,0:00:16.37,0:00:18.26,Default,NARRATION,0000,0000,0000,,I-1 Park which plans \Nto conquer the whole world!
+Dialogue: 0,0:00:18.66,0:00:22.41,Default,NARRATION,0000,0000,0000,,Don't miss the first and only performance \Nof this grand, all-star lineup!
+Dialogue: 0,0:00:22.41,0:00:24.67,Default,NARRATION,0000,0000,0000,,What does the future have in store for \Nthe WUG ZOO members this week?
+Dialogue: 0,0:00:26.40,0:00:29.11,WUG_ZOO_Ranger_Show(Ep09),TEXT,0000,0000,0000,,{\fad(772,1)}WUG ZOO Ranger Show
+Dialogue: 0,0:00:28.29,0:00:30.44,Default,MAYU,0000,0000,0000,,I am Lion Red!
+Dialogue: 0,0:00:30.65,0:00:31.69,Default,MINAMI,0000,0000,0000,,Tiger Yellow!
+Dialogue: 0,0:00:31.92,0:00:33.07,Default,AIRI,0000,0000,0000,,Shark Navy!
+Dialogue: 0,0:00:33.07,0:00:34.40,Default,MIYU,0000,0000,0000,,Eagle Orange!
+Dialogue: 0,0:00:34.73,0:00:36.53,Default,KAYA,0000,0000,0000,,C-Crocodile Green!
+Dialogue: 0,0:00:36.53,0:00:38.03,Default,NANAMI,0000,0000,0000,,Wolf Purple!
+Dialogue: 0,0:00:38.03,0:00:40.56,Default,YOSHINO,0000,0000,0000,,And I am Bear Blue!
+Dialogue: 0,0:00:40.56,0:00:42.36,Default,YOSHINO,0000,0000,0000,,Together, the seven of us are...
+Dialogue: 0,0:00:43.06,0:00:44.82,Default,ALL,0000,0000,0000,,...the WUG ZOO Rangers!
+Dialogue: 0,0:00:45.54,0:00:47.63,WUG_ZOO_Ranger_Show(Ep09),TEXT,0000,0000,0000,,WUG ZOO Ranger Show
+Dialogue: 0,0:00:48.05,0:00:50.92,Default,YOSHINO,0000,0000,0000,,G-Good girls and boys, is everyone doing well?
+Dialogue: 0,0:00:59.13,0:01:04.18,Default,YOSHINO,0000,0000,0000,,You're the evil organization \Nthat opposes us, I-1... something!
+Dialogue: 0,0:01:04.18,0:01:06.52,Default,KAYA,0000,0000,0000,,It's not fair for a bunch \Nof you to suddenly appear!
+Dialogue: 0,0:01:07.11,0:01:11.46,Default,YOSHINO,0000,0000,0000,,We won't let you hurt the animators.
+Dialogue: 0,0:01:11.46,0:01:13.23,Default,YOSHINO,0000,0000,0000,,Let's go, girls!
+Dialogue: 0,0:01:13.23,0:01:15.61,Default,KAYA,0000,0000,0000,,Adult Circumstances Kick!
+Dialogue: 0,0:01:15.88,0:01:17.70,Default,YOSHINO,0000,0000,0000,,Super Energy Chop!
+Dialogue: 0,0:01:21.21,0:01:23.19,Default,YOSHINO,0000,0000,0000,,They keep coming. \NThere's no end to them.
+Dialogue: 0,0:01:23.19,0:01:24.45,Default,KAYA,0000,0000,0000,,What should we do?
+Dialogue: 0,0:01:27.91,0:01:30.29,Default,YOSHINO,0000,0000,0000,,Y-You're the Twinkle Duo!
+Dialogue: 0,0:01:34.05,0:01:37.45,Default,YOSHINO,0000,0000,0000,,I'm sorry, but we can't \Nafford any more characters.
+Dialogue: 0,0:01:37.45,0:01:40.22,Default,KAYA,0000,0000,0000,,Thanks for sacrificing yourselves \Nfor the final episode.
+Dialogue: 0,0:01:43.08,0:01:45.57,Default,YOSHINO,0000,0000,0000,,You're... who?
+Dialogue: 0,0:01:45.57,0:01:47.85,Default,KAYA,0000,0000,0000,,Whoever they are, we just have to defeat \Nall unnecessary characters!
+Dialogue: 0,0:01:50.85,0:01:52.35,Default,YOSHINO,0000,0000,0000,,We managed to stop them.
+Dialogue: 0,0:01:53.53,0:01:54.60,Default,KAYA,0000,0000,0000,,Leader, look!
+Dialogue: 0,0:01:56.59,0:02:00.90,Default,YOSHINO,0000,0000,0000,,You're kidding, right? You think \Nwe can afford a giant robot now?
+Dialogue: 0,0:02:00.90,0:02:03.53,Default,YOSHINO,0000,0000,0000,,Keep it together, Kaya. \NIt's not too late.
+Dialogue: 0,0:02:03.53,0:02:05.87,Default,YOSHINO,0000,0000,0000,,Girls, let's give it everything we have!
+Dialogue: 0,0:02:06.69,0:02:09.37,Default,YOSHINO,0000,0000,0000,,Low Budget Beam!
+Dialogue: 0,0:02:14.93,0:02:15.90,Default,KAYA,0000,0000,0000,,We did it!
+Dialogue: 0,0:02:16.42,0:02:18.59,Default,MATSUDA,0000,0000,0000,,Hey, girls! Good job—
+Dialogue: 0,0:02:20.83,0:02:23.59,Default,MATSUDA,0000,0000,0000,,But I was already part of the cast...
+Dialogue: 0,0:02:26.54,0:02:27.85,Default,KAYA,0000,0000,0000,,Justice...
+Dialogue: 0,0:02:28.14,0:02:28.97,Default,ALL,0000,0000,0000,,...prevails!
+Dialogue: 0,0:02:32.07,0:02:33.19,Default - Song,T,0000,0000,0000,,Tons of, tons of
+Dialogue: 0,0:02:33.19,0:02:34.40,Default - Song,T,0000,0000,0000,,Tons of, tons of
+Dialogue: 0,0:02:34.40,0:02:36.16,Default - Song,T,0000,0000,0000,,This is tons of trouble
+Dialogue: 0,0:02:38.69,0:02:43.17,Default - Song,T,0000,0000,0000,,It's a mysterious zoo at the edge of town
+Dialogue: 0,0:02:43.17,0:02:45.17,Default - Song,T,0000,0000,0000,,1 2 maniac
+Dialogue: 0,0:02:45.17,0:02:47.66,Default - Song,T,0000,0000,0000,,It's super niche
+Dialogue: 0,0:02:47.66,0:02:49.77,Default - Song,T,0000,0000,0000,,The sun 3 3
+Dialogue: 0,0:02:49.77,0:02:52.00,Default - Song,T,0000,0000,0000,,Might be taking a nap
+Dialogue: 0,0:02:52.00,0:02:54.03,Default - Song,T,0000,0000,0000,,In that regard by all means
+Dialogue: 0,0:02:54.03,0:02:56.17,Default - Song,T,0000,0000,0000,,Make yourselves at home
+Dialogue: 0,0:02:56.17,0:03:00.73,Default - Song,T,0000,0000,0000,,Even if your gloomy feelings
+Dialogue: 0,0:03:00.73,0:03:04.28,Default - Song,T,0000,0000,0000,,Are piled high like a monkey's mountain
+Dialogue: 0,0:03:04.28,0:03:07.15,Default - Song,T,0000,0000,0000,,Try to smile!
+Dialogue: 0,0:03:07.15,0:03:08.58,Default - Song,T,0000,0000,0000,,Everybody, everywhere
+Dialogue: 0,0:03:08.58,0:03:11.64,Default - Song,T,0000,0000,0000,,Is a super cute and loose character
+Dialogue: 0,0:03:11.64,0:03:13.39,Default - Song,T,0000,0000,0000,,Listen! Take a look
+Dialogue: 0,0:03:13.39,0:03:16.27,Default - Song,T,0000,0000,0000,,Even the swans
+Dialogue: 0,0:03:16.27,0:03:20.69,Default - Song,T,0000,0000,0000,,Paddle hard under the surface of the lake
+Dialogue: 0,0:03:20.69,0:03:22.00,Default - Song,T,0000,0000,0000,,Tons of, tons of
+Dialogue: 0,0:03:22.00,0:03:23.04,Default - Song,T,0000,0000,0000,,Tons of, tons of
+Dialogue: 0,0:03:23.04,0:03:24.89,Default - Song,T,0000,0000,0000,,This is tons of trouble
+Dialogue: 0,0:03:24.89,0:03:26.33,Default - Song,T,0000,0000,0000,,Tons of, tons of
+Dialogue: 0,0:03:26.33,0:03:27.51,Default - Song,T,0000,0000,0000,,Tons of, tons of
+Dialogue: 0,0:03:27.51,0:03:29.38,Default - Song,T,0000,0000,0000,,WUG ZOO ZOO
+

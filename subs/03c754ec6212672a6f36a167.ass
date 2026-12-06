@@ -1,0 +1,117 @@
+[Script Info]
+Title: HorribleSubs
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 848
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: Default - Italics,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,1,0,0,100,100,0,0,1,1.7,0,2,0,0,28,0
+Style: Default - Flashback,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,0
+Style: Default - Song,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,1,0,0,100,100,0,0,1,1.7,0,8,0,0,28,0
+Style: Ep_Title,Open Sans Semibold,33,&H006500BC,&H000000FF,&H00F2DAEC,&H00000000,0,0,0,0,100,100,0,0,1,2,0,1,44,13,80,0
+Style: Next_Ep_Title,Open Sans Semibold,45,&H00FAFEFF,&H000000FF,&H00434D53,&H00434D53,1,0,0,0,100,100,0,0,1,1,2,8,13,13,293,0
+Style: Next_Time,Open Sans Semibold,30,&H00000000,&H000000FF,&H00E9EEEE,&H00000000,0,0,0,0,100,100,0,0,1,2,0,7,107,13,53,1
+Style: Default - To Be Continued,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,8,0,0,28,0
+Style: Default - Margin,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,0
+Style: Default - Announcer,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,8,0,0,28,0
+Style: Default,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: WUG-Zoo_EpTitle,Open Sans Semibold,45,&H00023B04,&H000000FF,&H00434D53,&H00434D53,1,0,0,0,100,100,0,0,1,0,0,8,13,13,13,0
+Style: I-1 Park(Ep07),Open Sans Semibold,30,&H0025046F,&H000000FF,&H00A48DA3,&H00000000,1,0,0,0,100,100,0,0,1,2,0,8,13,13,67,1
+Style: Sleep_Deprived11:25(Ep64),Open Sans Semibold,24,&H00616362,&H000000FF,&H00EAEAED,&H00CA9A62,1,0,0,0,100,100,0,0,1,2,4,7,113,13,67,1
+Style: Slept_Well11:25(Ep64),Open Sans Semibold,24,&H00616362,&H000000FF,&H00EAEAED,&H0085E3EB,1,0,0,0,100,100,0,0,1,2,4,8,13,100,167,1
+Style: Too_Much_Sleep11:25(Ep64),Open Sans Semibold,24,&H00616362,&H000000FF,&H00EAEAED,&H005F54CB,1,0,0,0,100,100,0,0,1,2,4,9,13,280,67,1
+Style: AbsoluteVSTrue(Ep08),Open Sans Semibold,33,&H00F9F8F7,&H000000FF,&H001F2223,&H005F54CB,1,0,0,0,100,100,0,0,1,2,0,8,13,13,100,1
+Style: highlight,Open Sans Semibold,30,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,1,0,0,0,100,100,0,0,1,2,0,9,13,27,160,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.04,0:00:01.91,WUG-Zoo_EpTitle,,0000,0000,0000,,Wake Up, Girl \NZOO!
+Dialogue: 0,0:00:02.51,0:00:06.25,Default,NARRATION,0000,0000,0000,,This is a small zoo on the edge of Sendai.
+Dialogue: 0,0:00:06.25,0:00:09.66,Default,NARRATION,0000,0000,0000,,The zoo is currently in danger of disappearing.
+Dialogue: 0,0:00:07.58,0:00:09.66,I-1 Park(Ep07),,0000,0000,0000,,{\fad(1606,1)}I-1 Park
+Dialogue: 0,0:00:10.17,0:00:14.46,Default,NARRATION,0000,0000,0000,,In order to save the zoo, \Nthe members of WUG ZOO formed WUG,
+Dialogue: 0,0:00:14.46,0:00:16.81,Default,NARRATION,0000,0000,0000,,a new pro wrestling organization.
+Dialogue: 0,0:00:16.16,0:00:19.85,AbsoluteVSTrue(Ep08),TEXT,0000,0000,0000,,Absolute Champion {\c&H0CFFF5&}VS {\c&HF9F8F7&}The True Leader
+Dialogue: 0,0:00:16.81,0:00:20.33,Default,NARRATION,0000,0000,0000,,Will the girls be able \Nto put on an exciting match?
+Dialogue: 0,0:00:21.41,0:00:28.87,Default - Announcer,ANNOUNCE,0000,0000,0000,,In the red corner is WUG wrestler, \NLionel Shimada!
+Dialogue: 0,0:00:29.23,0:00:32.20,Default,MAYU,0000,0000,0000,,Yo, brah! You're not going \Nto beat me today, brah!
+Dialogue: 0,0:00:32.81,0:00:39.33,Default - Announcer,ANNOUNCE,0000,0000,0000,,In the blue corner is WUG wrestler, \NBear Nanase!
+Dialogue: 0,0:00:39.93,0:00:42.91,Default,YOSHINO,0000,0000,0000,,Don't think you can beat me, brah!
+Dialogue: 0,0:00:43.67,0:00:45.44,Default - Announcer,ANNOUNCE,0000,0000,0000,,Your referee is Shark Hayashi.
+Dialogue: 0,0:00:47.99,0:00:51.83,Default,MATSUDA,0000,0000,0000,,As usual, your commentators are \NMatsuda and Tiger Katayama.
+Dialogue: 0,0:00:52.16,0:00:54.85,Default,MAYU,0000,0000,0000,,What's wrong? Your voice is trembling.
+Dialogue: 0,0:00:54.85,0:00:56.86,Default,YOSHINO,0000,0000,0000,,M-My voice isn't trembling, brah.
+Dialogue: 0,0:00:56.86,0:00:59.23,Default,MAYU,0000,0000,0000,,What a weak comeback.
+Dialogue: 0,0:00:59.23,0:01:01.26,Default,MAYU,0000,0000,0000,,And you call yourself an idol?
+Dialogue: 0,0:01:01.83,0:01:03.04,Default,YOSHINO,0000,0000,0000,,Now you've said it.
+Dialogue: 0,0:01:03.26,0:01:06.41,Default,YOSHINO,0000,0000,0000,,I never liked you from the moment we met!
+Dialogue: 0,0:01:06.62,0:01:08.65,Default,MAYU,0000,0000,0000,,What don't you like about me?
+Dialogue: 0,0:01:08.65,0:01:11.29,Default,YOSHINO,0000,0000,0000,,We're too similar.
+Dialogue: 0,0:01:11.29,0:01:12.70,Default,YOSHINO,0000,0000,0000,,We have nearly the same hair color.
+Dialogue: 0,0:01:12.70,0:01:15.45,Default,YOSHINO,0000,0000,0000,,Because of you, our fans never \Nremember what I look like!
+Dialogue: 0,0:01:15.77,0:01:17.99,Default,MAYU,0000,0000,0000,,That's just because you lack personality.
+Dialogue: 0,0:01:17.99,0:01:21.48,Default,MAYU,0000,0000,0000,,The rest of our members are so lax \Nbecause we have you for a leader.
+Dialogue: 0,0:01:21.48,0:01:22.74,Default,MAYU,0000,0000,0000,,Especially Airi.
+Dialogue: 0,0:01:22.98,0:01:25.40,Default,YOSHINO,0000,0000,0000,,Wait. Airi's always been terrible.
+Dialogue: 0,0:01:25.40,0:01:26.49,Default,MAYU,0000,0000,0000,,That's not true.
+Dialogue: 0,0:01:26.49,0:01:29.35,Default,MAYU,0000,0000,0000,,With the right leadership, \NAiri wouldn't be so...
+Dialogue: 0,0:01:29.35,0:01:30.86,Default,MAYU,0000,0000,0000,,No, she would be terrible.
+Dialogue: 0,0:01:30.86,0:01:31.66,Default,YOSHINO,0000,0000,0000,,Right?
+Dialogue: 0,0:01:31.66,0:01:33.86,Default,MATSUDA,0000,0000,0000,,This is an unexpected development.
+Dialogue: 0,0:01:33.86,0:01:36.07,Default,MATSUDA,0000,0000,0000,,Katayama-san, how do you \Nthink this match will go?
+Dialogue: 0,0:01:36.07,0:01:37.05,Default,MINAMI,0000,0000,0000,,It's really tasty, meow.
+Dialogue: 0,0:01:37.05,0:01:38.87,Default,MATSUDA,0000,0000,0000,,"Tasty, meow." I see.
+Dialogue: 0,0:01:39.27,0:01:42.39,Default,YOSHINO,0000,0000,0000,,It takes seconds for her to forget \Nthe choreography and lyrics she's learned.
+Dialogue: 0,0:01:42.39,0:01:44.22,Default,YOSHINO,0000,0000,0000,,She's practically a human goldfish.
+Dialogue: 0,0:01:44.22,0:01:48.49,Default,MAYU,0000,0000,0000,,Wait. Her memory may be bad, but Airi's \Ngreatest strength is her incompetence.
+Dialogue: 0,0:01:48.49,0:01:49.64,Default,MAYU,0000,0000,0000,,You have to agree.
+Dialogue: 0,0:01:49.64,0:01:50.63,Default,YOSHINO,0000,0000,0000,,You're right.
+Dialogue: 0,0:01:50.63,0:01:54.29,Default,YOSHINO,0000,0000,0000,,The way she turns every dance into \Nawkward flailing may be some kind of skill.
+Dialogue: 0,0:01:54.29,0:01:57.93,Default,MAYU,0000,0000,0000,,Also, she always holds her left \Nhand like she's holding a bowl.
+Dialogue: 0,0:01:57.93,0:01:59.10,Default,YOSHINO,0000,0000,0000,,That's incredible, too.
+Dialogue: 0,0:01:59.10,0:02:01.20,Default,YOSHINO,0000,0000,0000,,Airi's dancing sense is god-like.
+Dialogue: 0,0:02:01.45,0:02:03.50,Default,MATSUDA,0000,0000,0000,,They're on fire.
+Dialogue: 0,0:02:03.50,0:02:05.40,Default,MATSUDA,0000,0000,0000,,What do you think of this \Ndevelopment, Katayama-san?
+Dialogue: 0,0:02:05.40,0:02:06.30,Default,MINAMI,0000,0000,0000,,It's really tasty, meow.
+Dialogue: 0,0:02:06.30,0:02:07.91,Default,MATSUDA,0000,0000,0000,,"Tasty, meow." There it is again.
+Dialogue: 0,0:02:08.38,0:02:12.94,Default,MAYU,0000,0000,0000,,But even Airi has improved \Nunder your leadership.
+Dialogue: 0,0:02:12.94,0:02:13.73,Default,YOSHINO,0000,0000,0000,,What?
+Dialogue: 0,0:02:13.73,0:02:19.37,Default,MAYU,0000,0000,0000,,Not many people could lift Airi \Nfrom water flea level to paramecium level.
+Dialogue: 0,0:02:19.37,0:02:20.37,Default,YOSHINO,0000,0000,0000,,Mayushi...
+Dialogue: 0,0:02:23.04,0:02:24.34,Default,MAYU,0000,0000,0000,,Let's begin!
+Dialogue: 0,0:02:24.34,0:02:25.66,Default,YOSHINO,0000,0000,0000,,Let's do it!
+Dialogue: 0,0:02:32.04,0:02:33.32,Default - Song,T,0000,0000,0000,,Tons of, tons of
+Dialogue: 0,0:02:32.41,0:02:34.69,Default - Announcer,ANNOUNCE,0000,0000,0000,,{\a2}The winner is Shark Hayashi!
+Dialogue: 0,0:02:33.32,0:02:34.40,Default - Song,T,0000,0000,0000,,Tons of, tons of
+Dialogue: 0,0:02:34.40,0:02:35.91,Default - Song,T,0000,0000,0000,,This is tons of trouble
+Dialogue: 0,0:02:38.91,0:02:43.17,Default - Song,T,0000,0000,0000,,It's a mysterious zoo at the edge of town
+Dialogue: 0,0:02:38.91,0:03:20.74,highlight,,0000,0000,0000,,Today's Highlights
+Dialogue: 0,0:02:43.17,0:02:45.49,Default - Song,T,0000,0000,0000,,1 2 maniac
+Dialogue: 0,0:02:45.17,0:02:47.56,Default - Song,T,0000,0000,0000,,It's super niche
+Dialogue: 0,0:02:47.56,0:02:49.77,Default - Song,T,0000,0000,0000,,The sun 3 3
+Dialogue: 0,0:02:49.77,0:02:51.79,Default - Song,T,0000,0000,0000,,Might be taking a nap
+Dialogue: 0,0:02:51.79,0:02:53.66,Default - Song,T,0000,0000,0000,,In that regard by all means
+Dialogue: 0,0:02:54.03,0:02:56.10,Default - Song,T,0000,0000,0000,,Make yourselves at home
+Dialogue: 0,0:02:56.10,0:03:00.73,Default - Song,T,0000,0000,0000,,Even if your gloomy feelings
+Dialogue: 0,0:03:00.73,0:03:04.37,Default - Song,T,0000,0000,0000,,Are piled high like a monkey's mountain
+Dialogue: 0,0:03:04.37,0:03:07.33,Default - Song,T,0000,0000,0000,,Try to smile!
+Dialogue: 0,0:03:07.33,0:03:08.58,Default - Song,T,0000,0000,0000,,Everybody, everywhere
+Dialogue: 0,0:03:08.58,0:03:11.59,Default - Song,T,0000,0000,0000,,Is a super cute and loose character
+Dialogue: 0,0:03:11.59,0:03:13.33,Default - Song,T,0000,0000,0000,,Listen! Take a look
+Dialogue: 0,0:03:13.33,0:03:16.49,Default - Song,T,0000,0000,0000,,Even the swans
+Dialogue: 0,0:03:16.49,0:03:20.75,Default - Song,T,0000,0000,0000,,Paddle hard under the surface of the lake
+Dialogue: 0,0:03:20.75,0:03:22.00,Default - Song,T,0000,0000,0000,,Tons of, tons of
+Dialogue: 0,0:03:21.48,0:03:24.12,Default,AIRI,0000,0000,0000,,Brah! Brah!
+Dialogue: 0,0:03:22.00,0:03:23.04,Default - Song,T,0000,0000,0000,,Tons of, tons of
+Dialogue: 0,0:03:23.04,0:03:24.42,Default - Song,T,0000,0000,0000,,This is tons of trouble
+Dialogue: 0,0:03:24.42,0:03:26.14,Default,AIRI,0000,0000,0000,,You want some of this, brah?
+Dialogue: 0,0:03:25.19,0:03:26.42,Default - Song,T,0000,0000,0000,,Tons of, tons of
+Dialogue: 0,0:03:26.14,0:03:27.76,Default,AIRI,0000,0000,0000,,Bring it on, brah!
+Dialogue: 0,0:03:26.42,0:03:27.54,Default - Song,T,0000,0000,0000,,Tons of, tons of
+Dialogue: 0,0:03:27.54,0:03:29.29,Default - Song,T,0000,0000,0000,,WUG ZOO ZOO
+Dialogue: 0,0:03:27.76,0:03:29.29,Default - Announcer,ANNOUNCE,0000,0000,0000,,{\a2}Thank you for watching!
+
