@@ -1,0 +1,455 @@
+[Script Info]
+Title: [SubsPlus+]
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1280
+PlayResY: 720
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,48,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,2,2,20,20,20,1
+Style: Caption,Swis721 BT,33,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,2,2,20,20,20,1
+Style: Subtitle,SPOverrideF,50,&H00FFFFFF,&H00FFFFFF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,2.4,1,2,20,20,40,1
+Style: Song,Sub Alegreya,46,&H00FFFFFF,&H00FFFFFF,&H005F0C72,&HA0000000,-1,0,0,0,100,100,0.1,0,1,2.2,0,8,30,30,25,1
+Style: Song-2,Sub Alegreya,46,&H00FFFFFF,&H00FFFFFF,&H005F0C72,&HA0000000,-1,0,0,0,100,100,0.1,0,1,2.2,0,8,30,30,25,1
+Style: Subtitle-2,SPOverrideF,50,&H00FFFFFF,&H00FFFFFF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,2.4,1,2,20,20,40,1
+Style: Subtitle-3,SPOverrideF,50,&H00FFFFFF,&H00FFFFFF,&H00000000,&HA0000000,-1,-1,0,0,100,100,0,0,1,2.4,1,2,20,20,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 10,0:00:25.57,0:00:27.99,Subtitle,,0,0,0,,You smoke, Teach?
+Dialogue: 10,0:00:28.41,0:00:31.36,Subtitle,,0,0,0,,Five days ago, a battle broke out in the Modello
+Dialogue: 10,0:00:31.36,0:00:36.36,Subtitle,,0,0,0,,between a number of Lylat and Galgad spies.
+Dialogue: 10,0:00:36.36,0:00:39.17,Subtitle,,0,0,0,,Our people were able to find the Lylat spies' corpses,
+Dialogue: 10,0:00:39.17,0:00:42.95,Subtitle,,0,0,0,,but we don't have any details on the\NGalgad team's specifics or whereabouts.
+Dialogue: 10,0:00:42.95,0:00:44.57,Subtitle,,0,0,0,,They've evaded our efforts to find them.
+Dialogue: 10,0:00:44.57,0:00:47.93,Subtitle,,0,0,0,,So wait, the place where Thea and the others are\Nis a total powder keg right now?!
+Dialogue: 10,0:00:47.93,0:00:49.41,Subtitle,,0,0,0,,It is.
+Dialogue: 10,0:00:49.41,0:00:50.93,Subtitle,,0,0,0,,I shouldn't have been so careless.
+Dialogue: 10,0:00:50.93,0:00:52.45,Subtitle,,0,0,0,,Under rare circumstances,
+Dialogue: 10,0:00:52.45,0:00:56.43,Subtitle,,0,0,0,,cornered spies will turn to desperate acts of violence.
+Dialogue: 10,0:00:57.86,0:01:02.19,Subtitle,,0,0,0,,All we can do is pray that the others\Ndon't get dragged into the situation.
+Dialogue: 10,0:01:15.58,0:01:20.83,Song-2,,0,0,0,,{\fad(150,150)}Me wo aketa kikkake wa
+Dialogue: 10,0:01:15.58,0:01:20.83,Song,,0,0,0,,{\fad(150,150)}My eyes were opened up wide
+Dialogue: 10,0:01:20.83,0:01:25.88,Song-2,,0,0,0,,{\fad(150,150)}Kokoro saku joukei
+Dialogue: 10,0:01:20.83,0:01:25.88,Song,,0,0,0,,{\fad(150,150)}By a scene that rent my heart
+Dialogue: 10,0:01:26.13,0:01:28.80,Song-2,,0,0,0,,{\fad(150,150)}Hirari hirari yubi no sukima kara
+Dialogue: 10,0:01:26.13,0:01:28.80,Song,,0,0,0,,{\fad(150,150)}See it flitting, flitting through the gaps in your fingers
+Dialogue: 10,0:01:28.80,0:01:31.43,Song-2,,0,0,0,,{\fad(150,150)}Mietekuru shinjitsu wo nirame
+Dialogue: 10,0:01:28.80,0:01:31.43,Song,,0,0,0,,{\fad(150,150)}Stare at the truth as it comes into view
+Dialogue: 10,0:01:31.43,0:01:36.27,Song-2,,0,0,0,,{\fad(150,150)}Kizukareta no wa, rakuen?
+Dialogue: 10,0:01:31.43,0:01:36.27,Song,,0,0,0,,{\fad(150,150)}Is what's been built here paradise?
+Dialogue: 10,0:01:36.27,0:01:40.23,Song-2,,0,0,0,,{\fad(150,150)}Massakasama ochite
+Dialogue: 10,0:01:36.27,0:01:40.23,Song,,0,0,0,,{\fad(150,150)}Tumbling down head over heels
+Dialogue: 10,0:01:40.23,0:01:44.11,Song-2,,0,0,0,,{\fad(150,150)}Aa tatoe kouya demo
+Dialogue: 10,0:01:40.23,0:01:44.11,Song,,0,0,0,,{\fad(150,150)}Oh, I know this might be a wasteland
+Dialogue: 10,0:01:44.11,0:01:51.78,Song-2,,0,0,0,,{\fad(150,150)}Hitori de ikiru to oritachimashou
+Dialogue: 10,0:01:44.11,0:01:51.78,Song,,0,0,0,,{\fad(150,150)}But I have to land so I can survive on my own
+Dialogue: 10,0:01:51.78,0:01:52.45,Song-2,,0,0,0,,{\fad(150,150)}Ikanakucha
+Dialogue: 10,0:01:51.78,0:01:52.45,Song,,0,0,0,,{\fad(150,150)}I have to go now
+Dialogue: 10,0:01:52.45,0:01:56.20,Song-2,,0,0,0,,{\fad(150,150)}Koko ni aru hana wa ima eien nare to
+Dialogue: 10,0:01:52.45,0:01:56.20,Song,,0,0,0,,{\fad(150,150)}I vomited up magificent blood
+Dialogue: 10,0:01:56.20,0:02:02.63,Song-2,,0,0,0,,{\fad(150,150)}Gokujou no chihedo wo haite watashi ga ueta mono
+Dialogue: 10,0:01:56.20,0:02:02.63,Song,,0,0,0,,{\fad(150,150)}That these flowers I planted here might bloom eternal
+Dialogue: 10,0:02:02.63,0:02:08.09,Song-2,,0,0,0,,{\fad(150,150)}Kono koe de ashi de te de watashi no mama mogaku hodo ni
+Dialogue: 10,0:02:02.63,0:02:08.09,Song,,0,0,0,,{\fad(150,150)}I love this hopeless world enough to give
+Dialogue: 10,0:02:08.09,0:02:14.53,Song-2,,0,0,0,,{\fad(150,150)}Doushiyou mo nai sekai ga itoshii
+Dialogue: 10,0:02:08.09,0:02:14.53,Song,,0,0,0,,{\fad(150,150)}All that my lungs and my legs and my hands have to give for it
+Dialogue: 10,0:02:14.53,0:02:21.20,Song-2,,0,0,0,,{\fad(150,150)}Tadoritsuku wa kanarazu
+Dialogue: 10,0:02:14.53,0:02:21.20,Song,,0,0,0,,{\fad(150,150)}And I swear I'll find a dream
+Dialogue: 10,0:02:21.20,0:02:27.32,Song-2,,0,0,0,,{\fad(150,150)}Musekaeru hodo no yume
+Dialogue: 10,0:02:21.20,0:02:27.32,Song,,0,0,0,,{\fad(150,150)}That was worth all this sorrow
+Dialogue: 10,0:02:41.36,0:02:43.42,Subtitle,,0,0,0,,Who are you?
+Dialogue: 10,0:02:44.57,0:02:47.06,Subtitle,,0,0,0,,I'm this girl's mother.
+Dialogue: 10,0:02:47.84,0:02:49.86,Subtitle,,0,0,0,,Matilda Barbet...
+Dialogue: 10,0:02:49.86,0:02:54.03,Subtitle,,0,0,0,,So, you're a technician for Mirakoff Heavy Industries,\Na machining company from the Lylat Kingdom.
+Dialogue: 10,0:02:54.03,0:02:55.60,Subtitle,,0,0,0,,I've heard of them.
+Dialogue: 10,0:02:55.60,0:02:59.70,Subtitle,,0,0,0,,When their machines break down,\Nthey send techs out from Lylat to repair them.
+Dialogue: 10,0:02:59.70,0:03:00.70,Subtitle,,0,0,0,,That's right.
+Dialogue: 10,0:03:00.70,0:03:03.60,Subtitle,,0,0,0,,I'm here to service the hotel's fountain.
+Dialogue: 10,0:03:03.60,0:03:06.15,Subtitle,,0,0,0,,So, what's this about you being Annette's mom?
+Dialogue: 10,0:03:06.57,0:03:11.66,Subtitle,,0,0,0,,Four years ago, we were visiting the Republic\Nwhen we ended up in a train crash.
+Dialogue: 10,0:03:11.66,0:03:14.52,Subtitle,,0,0,0,,They took me to the hospital…
+Dialogue: 10,0:03:15.78,0:03:17.98,Subtitle,,0,0,0,,but I had no idea she actually survived.
+Dialogue: 10,0:03:22.16,0:03:24.24,Subtitle,,0,0,0,,So wait, who are you?
+Dialogue: 10,0:03:24.24,0:03:25.29,Subtitle,,0,0,0,,What do you mean?
+Dialogue: 10,0:03:25.29,0:03:27.50,Subtitle,,0,0,0,,I don't get it, yo.
+Dialogue: 10,0:03:28.75,0:03:31.55,Subtitle,,0,0,0,,Annette, go play with Erna.
+Dialogue: 10,0:03:31.55,0:03:33.28,Subtitle,,0,0,0,,Now that, I get!
+Dialogue: 10,0:03:33.28,0:03:35.70,Subtitle,,0,0,0,,C'mon, Erna, let's go have a squirt gun fight!
+Dialogue: 10,0:03:35.70,0:03:38.57,Subtitle,,0,0,0,,I don't want to.\NSomeone, save me.
+Dialogue: 10,0:03:38.57,0:03:40.66,Subtitle,,0,0,0,,Long story short,
+Dialogue: 10,0:03:40.66,0:03:43.68,Subtitle,,0,0,0,,she's lost all her memories of\Neverything but the past four years.
+Dialogue: 10,0:03:45.36,0:03:48.94,Subtitle,,0,0,0,,She got taken in by the state,\Ngiven the name Annette,
+Dialogue: 10,0:03:48.94,0:03:52.19,Subtitle,,0,0,0,,and left in the care of a seminary boarding school.
+Dialogue: 10,0:03:52.53,0:03:55.53,Subtitle,,0,0,0,,We're her friends,\Nand we're all out on holiday together.
+Dialogue: 10,0:03:55.53,0:04:00.24,Subtitle,,0,0,0,,I'm sorry to have to tell you,\Nbut Annette doesn't remember anything about you.
+Dialogue: 10,0:04:00.24,0:04:01.28,Subtitle,,0,0,0,,It can't be…
+Dialogue: 10,0:04:01.28,0:04:05.41,Subtitle,,0,0,0,,I'm afraid that we can't just nod along\Nand hand her over to you.
+Dialogue: 10,0:04:05.41,0:04:09.66,Subtitle,,0,0,0,,Not to be rude, but there's no hard proof\Nthat you're actually her mother,
+Dialogue: 10,0:04:09.66,0:04:11.92,Subtitle,,0,0,0,,and we would have to consult with the school\Nbefore we did anything anyways.
+Dialogue: 10,0:04:12.36,0:04:16.11,Subtitle,,0,0,0,,So, you're telling me that\Nmy daughter's lost her memories
+Dialogue: 10,0:04:16.11,0:04:20.05,Subtitle,,0,0,0,,and has been living a completely different life\Nhere in the Republic?
+Dialogue: 10,0:04:20.49,0:04:25.56,Subtitle,,0,0,0,,No, I should be thanking God for the fact\Nthat she's alive and that I got to see her again.
+Dialogue: 10,0:04:25.91,0:04:27.66,Subtitle,,0,0,0,,I'm just glad she seems happy.
+Dialogue: 10,0:04:27.66,0:04:31.45,Subtitle,,0,0,0,,Has Annette always been such a wild child?
+Dialogue: 10,0:04:31.45,0:04:32.45,Subtitle,,0,0,0,,Oh, yes.
+Dialogue: 10,0:04:32.45,0:04:36.91,Subtitle,,0,0,0,,She would always sneak on to my job sites\Nand fiddle with the machines.
+Dialogue: 10,0:04:36.91,0:04:39.95,Subtitle,,0,0,0,,I never taught her how,\Nbut she soaked up information like a sponge.
+Dialogue: 10,0:04:39.95,0:04:43.36,Subtitle,,0,0,0,,Ah, that makes sense.\NSo, that's where she got her engineering skills.
+Dialogue: 10,0:04:43.36,0:04:47.71,Subtitle,,0,0,0,,We should leave.\NThe pool's closing soon.
+Dialogue: 10,0:04:48.83,0:04:50.38,Subtitle,,0,0,0,,Please…
+Dialogue: 10,0:04:50.38,0:04:52.78,Subtitle,,0,0,0,,I know it's selfish of me to ask,
+Dialogue: 10,0:04:52.78,0:04:56.34,Subtitle,,0,0,0,,but would you let me have dinner with her tomorrow?
+Dialogue: 10,0:04:56.86,0:04:58.27,Subtitle,,0,0,0,,Tomorrow?
+Dialogue: 10,0:05:06.61,0:05:08.02,Subtitle,,0,0,0,,Reading romance novels, are we?
+Dialogue: 10,0:05:08.02,0:05:10.57,Subtitle,,0,0,0,,It's intellectual curiosity, that's all.
+Dialogue: 10,0:05:10.57,0:05:13.53,Subtitle,,0,0,0,,Also, put on some clothes\Nbefore you come out on the balcony.
+Dialogue: 10,0:05:13.53,0:05:15.78,Subtitle,,0,0,0,,It's fine. It's not like there's anyone around to see.
+Dialogue: 10,0:05:15.78,0:05:17.40,Subtitle,,0,0,0,,I'm literally right here.
+Dialogue: 10,0:05:18.49,0:05:20.53,Subtitle,,0,0,0,,I could bare it all, if you'd like.
+Dialogue: 10,0:05:21.91,0:05:23.83,Subtitle,,0,0,0,,I hate you so much.
+Dialogue: 10,0:05:24.95,0:05:29.28,Subtitle,,0,0,0,,I'm planning on letting Matilda and Annette\Nsee each other tomorrow.
+Dialogue: 10,0:05:29.28,0:05:30.49,Subtitle,,0,0,0,,Any objections?
+Dialogue: 10,0:05:30.49,0:05:31.70,Subtitle,,0,0,0,,Why bother?
+Dialogue: 10,0:05:31.70,0:05:33.32,Subtitle,,0,0,0,,They're just going to get split up again.
+Dialogue: 10,0:05:33.32,0:05:35.09,Subtitle,,0,0,0,,What good will letting them get attached do?
+Dialogue: 10,0:05:35.61,0:05:37.44,Subtitle,,0,0,0,,She was so empty.
+Dialogue: 10,0:05:38.13,0:05:41.99,Subtitle,,0,0,0,,That's how it felt when I looked into Annette's heart.
+Dialogue: 10,0:05:41.99,0:05:46.14,Subtitle,,0,0,0,,She had no reason for wanting to be a spy\Nand no reason to want to stay on Lamplight.
+Dialogue: 10,0:05:46.14,0:05:48.74,Subtitle,,0,0,0,,I don't see how my teammates'\Npersonal lives are my problem.
+Dialogue: 10,0:05:48.74,0:05:50.82,Subtitle,,0,0,0,,The team needs her.
+Dialogue: 10,0:05:50.82,0:05:53.31,Subtitle,,0,0,0,,Even I have to admit she's talented.
+Dialogue: 10,0:05:53.74,0:05:55.19,Subtitle,,0,0,0,,It's a perfect replica.
+Dialogue: 10,0:05:55.19,0:05:58.28,Subtitle,,0,0,0,,She made this for me\Nafter taking a single glance at my purse.
+Dialogue: 10,0:05:58.28,0:06:00.74,Subtitle,,0,0,0,,It looks the exact same as the off-the-shelf model,
+Dialogue: 10,0:06:00.74,0:06:03.78,Subtitle,,0,0,0,,but if you give it a light flick…
+Dialogue: 10,0:06:04.32,0:06:06.86,Subtitle,,0,0,0,,it tosses out these bouncy balls.
+Dialogue: 10,0:06:06.86,0:06:10.24,Subtitle,,0,0,0,,They're made of metal coated in rubber,\Nso they can be used as throwing weapons.
+Dialogue: 10,0:06:10.24,0:06:14.96,Subtitle,,0,0,0,,Now, I can carry three of them around with me\Nhidden in a unassuming purse.
+Dialogue: 10,0:06:15.28,0:06:16.32,Subtitle,,0,0,0,,That Annette…
+Dialogue: 10,0:06:16.32,0:06:18.71,Subtitle,,0,0,0,,Her ability to memorize things is incredible.
+Dialogue: 10,0:06:18.71,0:06:23.34,Subtitle,,0,0,0,,Pretty ironic, an amnesiac having a great memory.
+Dialogue: 10,0:06:23.34,0:06:26.53,Subtitle,,0,0,0,,Look, I'm not expecting you to help.
+Dialogue: 10,0:06:26.53,0:06:28.35,Subtitle,,0,0,0,,All I ask is that you watch quietly from the side.
+Dialogue: 10,0:06:29.20,0:06:31.27,Subtitle,,0,0,0,,You want me to sit back and do nothing, huh?
+Dialogue: 10,0:06:31.27,0:06:34.49,Subtitle,,0,0,0,,If that makes you feel like a hypocrite,\Nthen try this on for size.
+Dialogue: 10,0:06:34.49,0:06:37.53,Subtitle,,0,0,0,,If Annette finds a strong reason\Nfor wanting to be a spy,
+Dialogue: 10,0:06:37.53,0:06:41.57,Subtitle,,0,0,0,,that could have huge benefits for Lamplight.
+Dialogue: 10,0:06:41.57,0:06:43.24,Subtitle,,0,0,0,,Fine, knock yourself out.
+Dialogue: 10,0:06:43.24,0:06:45.99,Subtitle,,0,0,0,,But I have two conditions.
+Dialogue: 10,0:06:45.99,0:06:47.41,Subtitle,,0,0,0,,Go on.
+Dialogue: 10,0:06:47.41,0:06:49.86,Subtitle,,0,0,0,,I'm coming to the dinner tomorrow.
+Dialogue: 10,0:06:49.86,0:06:54.29,Subtitle,,0,0,0,,I need to make sure you don't get any funny ideas\Nabout handing Annette over to her.
+Dialogue: 10,0:06:54.29,0:06:56.79,Subtitle,,0,0,0,,That's fine by me.\NWhat's your other condition?
+Dialogue: 10,0:06:56.79,0:07:01.01,Subtitle,,0,0,0,,You need to stay with those two\Nand make sure they don't embarrass me.
+Dialogue: 10,0:07:01.01,0:07:05.28,Subtitle,,0,0,0,,I'm a mature adult lady,\Nso I want a dress that's cool and elegant, yo!
+Dialogue: 10,0:07:05.28,0:07:06.05,Subtitle,,0,0,0,,Shut up!
+Dialogue: 10,0:07:06.05,0:07:08.31,Subtitle,,0,0,0,,I don't give a rat's ass what you want!
+Dialogue: 10,0:07:08.31,0:07:10.98,Subtitle,,0,0,0,,The jam went flying all over my dress!
+Dialogue: 10,0:07:10.98,0:07:13.27,Subtitle,,0,0,0,,Don't you move one more inch!
+Dialogue: 10,0:07:48.20,0:07:49.47,Subtitle,,0,0,0,,This should be interesting.
+Dialogue: 10,0:07:49.47,0:07:52.98,Subtitle,,0,0,0,,One of them has amnesia, sure,\Nbut they're still related.
+Dialogue: 10,0:07:53.28,0:07:56.98,Subtitle,,0,0,0,,I'm looking forward to seeing how\Nshe gets through to Annette.
+Dialogue: 10,0:07:56.98,0:07:57.99,Subtitle,,0,0,0,,Me too.
+Dialogue: 10,0:07:57.99,0:08:00.73,Subtitle,,0,0,0,,I just hope they're able to get\Non the same wavelength.
+Dialogue: 10,0:08:02.07,0:08:03.45,Subtitle,,0,0,0,,So…
+Dialogue: 10,0:08:03.45,0:08:06.16,Subtitle,,0,0,0,,Annette? Is that what your name is now?
+Dialogue: 10,0:08:06.16,0:08:07.44,Subtitle,,0,0,0,,Yep.
+Dialogue: 10,0:08:07.95,0:08:09.16,Subtitle,,0,0,0,,Have you been staying healthy?
+Dialogue: 10,0:08:09.16,0:08:10.41,Subtitle,,0,0,0,,You haven't been getting hurt or sick, have you?
+Dialogue: 10,0:08:10.41,0:08:12.20,Subtitle,,0,0,0,,I'm aces, yo.
+Dialogue: 10,0:08:12.20,0:08:13.66,Subtitle,,0,0,0,,Oh, that's so good to hear.
+Dialogue: 10,0:08:13.66,0:08:16.91,Subtitle,,0,0,0,,I was worried sick about you all last night.
+Dialogue: 10,0:08:16.91,0:08:19.70,Subtitle,,0,0,0,,Oh hey, samesies.
+Dialogue: 10,0:08:19.70,0:08:21.71,Subtitle,,0,0,0,,You were concerned about me?
+Dialogue: 10,0:08:21.71,0:08:25.17,Subtitle,,0,0,0,,I was worried about my health too, yo.
+Dialogue: 10,0:08:27.70,0:08:31.06,Subtitle,,0,0,0,,It's kind of scary how out of sync they are.
+Dialogue: 10,0:08:38.53,0:08:40.19,Subtitle,,0,0,0,,This just feels cruel.
+Dialogue: 10,0:08:40.74,0:08:43.91,Subtitle,,0,0,0,,You really think she's going to want\NAnnette back after that?
+Dialogue: 10,0:08:43.91,0:08:44.91,Subtitle,,0,0,0,,You're right.
+Dialogue: 10,0:08:44.91,0:08:46.95,Subtitle,,0,0,0,,Once the dessert comes, we should...
+Dialogue: 10,0:08:48.24,0:08:49.24,Subtitle,,0,0,0,,Erna?
+Dialogue: 10,0:08:49.24,0:08:51.31,Subtitle,,0,0,0,,I smell misfortune coming.
+Dialogue: 10,0:08:54.32,0:08:55.75,Subtitle,,0,0,0,,We're surrounded.
+Dialogue: 10,0:09:02.59,0:09:05.49,Subtitle,,0,0,0,,Pretend you're getting up to go to the bathroom.
+Dialogue: 10,0:09:05.49,0:09:07.11,Subtitle,,0,0,0,,We're going to slip out the back.
+Dialogue: 10,0:09:11.97,0:09:13.49,Subtitle,,0,0,0,,May I ask what's going on?
+Dialogue: 10,0:09:13.49,0:09:15.02,Subtitle,,0,0,0,,Keep your voice down and follow me.
+Dialogue: 10,0:09:16.27,0:09:17.45,Subtitle,,0,0,0,,Careful there.
+Dialogue: 10,0:09:17.45,0:09:18.52,Subtitle,,0,0,0,,Are you all right, ma'am?
+Dialogue: 10,0:09:18.52,0:09:20.32,Subtitle,,0,0,0,,Oh, I'm so sorry.
+Dialogue: 10,0:09:20.32,0:09:22.44,Subtitle,,0,0,0,,I think I had a bit too much to drink.
+Dialogue: 10,0:09:23.74,0:09:25.23,Subtitle,,0,0,0,,Here, I'll walk you back to your table.
+Dialogue: 10,0:09:25.23,0:09:27.07,Subtitle,,0,0,0,,That's really not necessary.
+Dialogue: 10,0:09:27.07,0:09:30.24,Subtitle,,0,0,0,,Let me stay like this for a second, and I'll be fine.
+Dialogue: 10,0:09:36.82,0:09:38.57,Subtitle,,0,0,0,,There are three shady-looking men.
+Dialogue: 10,0:09:38.57,0:09:42.36,Subtitle,,0,0,0,,They noticed you're not coming back,\Nand they're on the move.
+Dialogue: 10,0:09:46.24,0:09:47.80,Subtitle,,0,0,0,,That wasn't on purpose!
+Dialogue: 10,0:09:47.80,0:09:49.78,Subtitle,,0,0,0,,Oh, dear.
+Dialogue: 10,0:09:49.78,0:09:50.99,Subtitle,,0,0,0,,Are you all right?
+Dialogue: 10,0:09:50.99,0:09:51.99,Subtitle,,0,0,0,,Sorry about that.
+Dialogue: 10,0:09:51.99,0:09:54.31,Subtitle,,0,0,0,,I'm going to take her to the little girls' room.
+Dialogue: 10,0:09:58.52,0:10:00.03,Subtitle,,0,0,0,,Do you know who they are?
+Dialogue: 10,0:10:00.03,0:10:01.82,Subtitle,,0,0,0,,No one respectable, that's for sure.
+Dialogue: 10,0:10:01.82,0:10:03.15,Subtitle,,0,0,0,,You need to hurry, or they'll catch you.
+Dialogue: 10,0:10:03.49,0:10:06.86,Subtitle,,0,0,0,,You say that, but there's nothing around here\Nbut sea and mountains.
+Dialogue: 10,0:10:06.86,0:10:08.45,Subtitle,,0,0,0,,Can you get rid of them?
+Dialogue: 10,0:10:08.45,0:10:13.41,Subtitle,,0,0,0,,I could, but I'd rather not fire my gun\Nthis close to the restaurant.
+Dialogue: 10,0:10:13.41,0:10:15.16,Subtitle,,0,0,0,,Just run along the side of the cliff.
+Dialogue: 10,0:10:15.16,0:10:16.82,Subtitle,,0,0,0,,Follow the sound of the bell.
+Dialogue: 10,0:10:16.82,0:10:17.82,Subtitle,,0,0,0,,The what?
+Dialogue: 10,0:10:17.82,0:10:18.91,Subtitle,,0,0,0,,Just do it.
+Dialogue: 10,0:10:18.91,0:10:20.67,Subtitle,,0,0,0,,This way.
+Dialogue: 10,0:10:19.49,0:10:20.67,Subtitle-2,,0,0,0,,{\3c&H743E15&}O-Okay.
+Dialogue: 10,0:10:24.36,0:10:26.49,Subtitle,,0,0,0,,There! She ran that way!
+Dialogue: 10,0:10:26.49,0:10:28.46,Subtitle,,0,0,0,,Don't let her get away!
+Dialogue: 10,0:10:28.46,0:10:29.91,Subtitle,,0,0,0,,She's got a friend with her!
+Dialogue: 10,0:10:29.91,0:10:31.73,Subtitle,,0,0,0,,Snag 'em both!
+Dialogue: 10,0:10:41.41,0:10:43.78,Subtitle,,0,0,0,,I sent an assassin on ahead.
+Dialogue: 10,0:10:43.78,0:10:48.66,Subtitle,,0,0,0,,One who breaks all the rules and\Ncan bury her foes without a single weapon,
+Dialogue: 10,0:10:48.66,0:10:51.03,Subtitle,,0,0,0,,or letting them sense a whiff of hostility.
+Dialogue: 10,0:10:51.03,0:10:52.07,Subtitle,,0,0,0,,How unlucky…
+Dialogue: 10,0:10:54.49,0:10:56.70,Subtitle,,0,0,0,,I'm code name Fool,
+Dialogue: 10,0:10:56.70,0:10:58.58,Subtitle,,0,0,0,,and it's time to kill with everything.
+Dialogue: 10,0:11:13.45,0:11:15.64,Subtitle,,0,0,0,,Are you being hunted?
+Dialogue: 10,0:11:16.03,0:11:17.32,Subtitle,,0,0,0,,That's not...
+Dialogue: 10,0:11:17.32,0:11:21.35,Subtitle,,0,0,0,,Unless you tell me what's going on,\NI can't let you see Annette anymore.
+Dialogue: 10,0:11:23.57,0:11:25.10,Subtitle,,0,0,0,,They're debt collectors.
+Dialogue: 10,0:11:25.10,0:11:26.65,Subtitle,,0,0,0,,Do elaborate.
+Dialogue: 10,0:11:27.16,0:11:29.03,Subtitle,,0,0,0,,It all started two days ago.
+Dialogue: 10,0:11:29.03,0:11:32.32,Subtitle,,0,0,0,,I was taking a breather in the park\Nafter finishing up a job,
+Dialogue: 10,0:11:32.32,0:11:35.03,Subtitle,,0,0,0,,but when I set down my toolbox,\Nsomeone came and stole it.
+Dialogue: 10,0:11:35.32,0:11:38.82,Subtitle,,0,0,0,,I looked everywhere I could,\Nbut they'd already sold it to a pawnshop.
+Dialogue: 10,0:11:38.82,0:11:40.41,Subtitle,,0,0,0,,That's when I panicked.
+Dialogue: 10,0:11:40.70,0:11:43.49,Subtitle,,0,0,0,,I put up my passport as collateral to borrow money
+Dialogue: 10,0:11:43.49,0:11:45.70,Subtitle,,0,0,0,,so I could gamble enough to buy it back, but I lost big.
+Dialogue: 10,0:11:45.70,0:11:47.61,Subtitle,,0,0,0,,Of course you did.
+Dialogue: 10,0:11:47.61,0:11:50.91,Subtitle,,0,0,0,,Just forget the dumb toolbox and go home without it.
+Dialogue: 10,0:11:50.91,0:11:54.43,Subtitle,,0,0,0,,But there are really important things in there.
+Dialogue: 10,0:11:54.70,0:11:56.49,Subtitle,,0,0,0,,Some mom she is.
+Dialogue: 10,0:11:56.49,0:11:58.61,Subtitle,,0,0,0,,She can't hold a decent conversation\Nwith her own daughter,
+Dialogue: 10,0:11:58.61,0:12:00.24,Subtitle,,0,0,0,,and on top of that, she's loaded with debt.
+Dialogue: 10,0:12:00.24,0:12:02.68,Subtitle,,0,0,0,,I say we dump her off at the embassy\Nand be done with it!
+Dialogue: 10,0:12:02.68,0:12:04.74,Subtitle,,0,0,0,,Come on, keep your voice down.
+Dialogue: 10,0:12:04.74,0:12:06.81,Subtitle,,0,0,0,,It isn't Matilda's fault she got robbed.
+Dialogue: 10,0:12:07.24,0:12:08.31,Subtitle,,0,0,0,,Uh-huh.
+Dialogue: 10,0:12:08.99,0:12:10.69,Subtitle,,0,0,0,,This girl is an angel.
+Dialogue: 10,0:12:10.99,0:12:12.15,Subtitle,,0,0,0,,Say what now?
+Dialogue: 10,0:12:12.15,0:12:15.28,Subtitle,,0,0,0,,There I was, in the depths of despair,\Nand she came to me.
+Dialogue: 10,0:12:15.28,0:12:18.20,Subtitle,,0,0,0,,She looked just a glittering angel.
+Dialogue: 10,0:12:18.20,0:12:21.11,Subtitle,,0,0,0,,I thought my daughter was dead,\Nbut now, we've been reunited.
+Dialogue: 10,0:12:21.11,0:12:23.57,Subtitle,,0,0,0,,What would you call that, if not a miracle?!
+Dialogue: 10,0:12:23.57,0:12:26.67,Subtitle,,0,0,0,,All I want is to live together with my daughter again.
+Dialogue: 10,0:12:27.32,0:12:29.17,Subtitle,,0,0,0,,Please, let me have that second chance!
+Dialogue: 10,0:12:29.53,0:12:31.78,Subtitle,,0,0,0,,See, now she's just talking nonsense.
+Dialogue: 10,0:12:31.78,0:12:33.86,Subtitle,,0,0,0,,I've seen it, yo.
+Dialogue: 10,0:12:33.86,0:12:35.01,Subtitle,,0,0,0,,Annette?
+Dialogue: 10,0:12:35.45,0:12:39.86,Subtitle,,0,0,0,,The toolbox was cobalt blue,\Nlike the color of the sky.
+Dialogue: 10,0:12:39.86,0:12:43.22,Subtitle,,0,0,0,,Someone used to carry it around so proudly.
+Dialogue: 10,0:12:43.91,0:12:45.39,Subtitle,,0,0,0,,Are your memories coming back?!
+Dialogue: 10,0:12:45.39,0:12:50.03,Subtitle,,0,0,0,,But back then, it was so large, and so heavy,
+Dialogue: 10,0:12:50.03,0:12:53.40,Subtitle,,0,0,0,,and so hard, and so close…
+Dialogue: 10,0:12:59.78,0:13:03.16,Subtitle,,0,0,0,,Nope, I can't remember a thing!
+Dialogue: 10,0:13:06.66,0:13:07.67,Subtitle,,0,0,0,,Matilda...
+Dialogue: 10,0:13:08.24,0:13:11.63,Subtitle,,0,0,0,,Would you mind if I went\Nand got that toolbox back for you?
+Dialogue: 10,0:13:37.61,0:13:39.77,Subtitle,,0,0,0,,What? Did you come to stop me?
+Dialogue: 10,0:13:41.86,0:13:43.70,Subtitle,,0,0,0,,There's no need to help her out like this.
+Dialogue: 10,0:13:43.70,0:13:46.49,Subtitle,,0,0,0,,Is the reward really worth all this risk?
+Dialogue: 10,0:13:46.49,0:13:48.20,Subtitle,,0,0,0,,I told you already.
+Dialogue: 10,0:13:48.20,0:13:51.21,Subtitle,,0,0,0,,I want to fill up Annette's empty heart.
+Dialogue: 10,0:13:51.21,0:13:54.61,Subtitle,,0,0,0,,And what if doing that makes her\Nstop wanting to be a spy?
+Dialogue: 10,0:13:54.61,0:13:57.69,Subtitle,,0,0,0,,Then Annette can go back to being a normal girl.
+Dialogue: 10,0:13:58.36,0:13:59.22,Subtitle,,0,0,0,,Monika?
+Dialogue: 10,0:13:59.61,0:14:00.95,Subtitle,,0,0,0,,There are too many soldiers around.
+Dialogue: 10,0:14:00.95,0:14:02.86,Subtitle,,0,0,0,,It's been bothering me all day.
+Dialogue: 10,0:14:02.86,0:14:05.78,Subtitle,,0,0,0,,They've been prowling the city since this afternoon.
+Dialogue: 10,0:14:05.78,0:14:06.85,Subtitle,,0,0,0,,Don't you think that's weird?
+Dialogue: 10,0:14:06.85,0:14:08.27,Subtitle,,0,0,0,,What are you getting at?
+Dialogue: 10,0:14:08.27,0:14:11.95,Subtitle,,0,0,0,,Something messy is going down\Nright here in this city.
+Dialogue: 10,0:14:11.95,0:14:13.56,Subtitle,,0,0,0,,You still sure you want to do this?
+Dialogue: 10,0:14:13.56,0:14:14.45,Subtitle,,0,0,0,,Oh, yes.
+Dialogue: 10,0:14:14.45,0:14:16.36,Subtitle,,0,0,0,,You really are an idiot.
+Dialogue: 10,0:14:16.36,0:14:18.99,Subtitle,,0,0,0,,And after that hit you took this afternoon, too.
+Dialogue: 10,0:14:18.99,0:14:22.95,Subtitle,,0,0,0,,If you'd taken the radio, given the orders yourself,\Nand left Matilda to me,
+Dialogue: 10,0:14:22.95,0:14:24.53,Subtitle,,0,0,0,,that all would have gone a whole lot smoother.
+Dialogue: 10,0:14:24.53,0:14:26.70,Subtitle,,0,0,0,,I was the one who put us in that situation.
+Dialogue: 10,0:14:27.41,0:14:30.86,Subtitle,,0,0,0,,I couldn't let someone else shoulder all the danger,\Nand the same is true here.
+Dialogue: 10,0:14:30.86,0:14:32.99,Subtitle,,0,0,0,,Like I said, you're an idiot.
+Dialogue: 10,0:14:32.99,0:14:36.36,Subtitle,,0,0,0,,And when you get hurt, it makes me\Nlook like I'm not doing my job.
+Dialogue: 10,0:14:36.36,0:14:38.55,Subtitle,,0,0,0,,So, I'll lend you a hand.
+Dialogue: 10,0:14:40.28,0:14:41.28,Subtitle,,0,0,0,,You really—
+Dialogue: 10,0:14:41.28,0:14:43.05,Subtitle,,0,0,0,,Come on, take a hint.
+Dialogue: 10,0:14:43.05,0:14:45.11,Subtitle,,0,0,0,,I've got my ego to uphold,
+Dialogue: 10,0:14:45.11,0:14:49.11,Subtitle,,0,0,0,,and when my teammates get injured,\Nit reflects badly on me.
+Dialogue: 10,0:14:49.11,0:14:52.02,Subtitle,,0,0,0,,If you're not willing to stand down,\Nthen what choice do I have?
+Dialogue: 10,0:14:52.36,0:14:55.90,Subtitle,,0,0,0,,Just this once, I'll play along with\Nyour goody-two-shoes nonsense.
+Dialogue: 10,0:14:57.82,0:14:59.41,Subtitle,,0,0,0,,I'm here to help.
+Dialogue: 10,0:14:59.41,0:15:01.07,Subtitle,,0,0,0,,Me too, yo!
+Dialogue: 10,0:15:02.99,0:15:04.78,Subtitle,,0,0,0,,All right, let's do this!
+Dialogue: 10,0:15:04.78,0:15:06.78,Subtitle,,0,0,0,,With the four of us together, there's nothing we can't—
+Dialogue: 10,0:15:06.78,0:15:08.65,Subtitle,,0,0,0,,Please, you can skip the big speech.
+Dialogue: 10,0:15:09.20,0:15:11.95,Subtitle,,0,0,0,,We're gonna cooperate our way,
+Dialogue: 10,0:15:11.95,0:15:14.94,Subtitle,,0,0,0,,and we're gonna do it with the pride of knowing\Nthat we were the chosen ones.
+Dialogue: 10,0:15:28.97,0:15:30.52,Subtitle,,0,0,0,,This is the one.
+Dialogue: 10,0:15:30.99,0:15:34.60,Subtitle-3,,0,0,0,,A regular old toolbox would never\Nsell at a price that high.
+Dialogue: 10,0:15:35.28,0:15:38.24,Subtitle,,0,0,0,,Excuse me, I have something I'd like to sell.
+Dialogue: 10,0:15:38.24,0:15:39.61,Subtitle,,0,0,0,,Would you mind?
+Dialogue: 10,0:15:40.86,0:15:42.07,Subtitle,,0,0,0,,Let's see it.
+Dialogue: 10,0:15:42.82,0:15:44.16,Subtitle,,0,0,0,,It's this toolbox.
+Dialogue: 10,0:15:44.16,0:15:45.57,Subtitle,,0,0,0,,Would you buy it from me?
+Dialogue: 10,0:15:45.57,0:15:47.07,Subtitle,,0,0,0,,No way!
+Dialogue: 10,0:15:47.07,0:15:52.08,Subtitle,,0,0,0,,This toolbox is the exact same\Nas the one over in the display case there.
+Dialogue: 10,0:15:52.08,0:15:55.83,Subtitle,,0,0,0,,Would you be willing to give me\Nseventy percent of the sale price?
+Dialogue: 10,0:15:58.52,0:16:00.92,Subtitle,,0,0,0,,I memorized everything about it, yo.
+Dialogue: 10,0:16:00.92,0:16:03.13,Subtitle,,0,0,0,,Gimme an hour, and I'll have it finished.
+Dialogue: 10,0:16:03.13,0:16:05.15,Subtitle,,0,0,0,,Thanks for waiting!
+Dialogue: 10,0:16:06.16,0:16:08.26,Subtitle,,0,0,0,,H-How can it be the exact same?
+Dialogue: 10,0:16:08.26,0:16:09.99,Subtitle,,0,0,0,,Can you help us out?
+Dialogue: 10,0:16:09.99,0:16:12.94,Subtitle,,0,0,0,,It was really precious to her father.
+Dialogue: 10,0:16:13.77,0:16:16.44,Subtitle,,0,0,0,,Be that as it may, my hands are tied.
+Dialogue: 10,0:16:17.61,0:16:21.03,Subtitle,,0,0,0,,Please, sir, we really need the money.
+Dialogue: 10,0:16:22.74,0:16:24.15,Subtitle,,0,0,0,,What do you say?
+Dialogue: 10,0:16:28.95,0:16:31.74,Subtitle,,0,0,0,,This is the hotel we're staying at.
+Dialogue: 10,0:16:31.74,0:16:34.11,Subtitle,,0,0,0,,Don't hesitate to give me a call\Nif you change your mind.
+Dialogue: 10,0:16:35.21,0:16:36.91,Subtitle,,0,0,0,,What a shame.
+Dialogue: 10,0:16:36.91,0:16:38.31,Subtitle,,0,0,0,,Yeah.
+Dialogue: 10,0:16:39.21,0:16:41.32,Subtitle,,0,0,0,,Go on ahead back to the hotel.
+Dialogue: 10,0:16:41.32,0:16:43.11,Subtitle,,0,0,0,,I'll be there as soon as I'm done with my shopping.
+Dialogue: 10,0:16:43.11,0:16:44.56,Subtitle,,0,0,0,,You got it.
+Dialogue: 10,0:16:46.20,0:16:47.45,Subtitle,,0,0,0,,This is Dreamspeaker.
+Dialogue: 10,0:16:47.45,0:16:49.20,Subtitle,,0,0,0,,Stage one is complete.
+Dialogue: 10,0:16:49.20,0:16:51.78,Subtitle,,0,0,0,,I saw right through that shopkeeper's desires.
+Dialogue: 10,0:16:51.78,0:16:55.53,Subtitle,,0,0,0,,He's a money-grubber, just like we suspected.
+Dialogue: 10,0:16:55.53,0:16:56.48,Subtitle,,0,0,0,,Copy that.
+Dialogue: 10,0:16:56.48,0:16:57.74,Subtitle,,0,0,0,,This is Fool.
+Dialogue: 10,0:16:57.74,0:16:59.36,Subtitle,,0,0,0,,Stage two is complete.
+Dialogue: 10,0:16:59.36,0:17:01.86,Subtitle,,0,0,0,,The toolbox got stolen, just like we planned.
+Dialogue: 10,0:17:01.86,0:17:05.32,Subtitle,,0,0,0,,That means the pawnshop and the thieves\Nare definitely in cahoots.
+Dialogue: 10,0:17:05.32,0:17:06.57,Subtitle,,0,0,0,,Still, that was fast.
+Dialogue: 10,0:17:06.57,0:17:10.36,Subtitle,,0,0,0,,It disappeared while I was distracted\Nby a fountain show.
+Dialogue: 10,0:17:10.36,0:17:12.74,Subtitle,,0,0,0,,You're like a pickpocket's wet dream.
+Dialogue: 10,0:17:12.74,0:17:16.75,Subtitle,,0,0,0,,Now that you mention it,\NI think my purse is missing, too.
+Dialogue: 10,0:17:18.11,0:17:19.75,Subtitle,,0,0,0,,Annette, how's that transmitter looking?
+Dialogue: 10,0:17:20.49,0:17:22.13,Subtitle,,0,0,0,,It's working like a charm!
+Dialogue: 10,0:17:22.13,0:17:23.57,Subtitle,,0,0,0,,And it's pretty close, too.
+Dialogue: 10,0:17:23.57,0:17:24.57,Subtitle,,0,0,0,,Got it.
+Dialogue: 10,0:17:24.57,0:17:26.19,Subtitle,,0,0,0,,Can you give me the coordinates?
+Dialogue: 10,0:17:42.65,0:17:45.41,Subtitle,,0,0,0,,Looks like a couple of lowlifes who\Ncouldn't hack it as a real gang.
+Dialogue: 10,0:17:45.41,0:17:48.44,Subtitle,,0,0,0,,Well, that's fine by me.\NTime to finish this.
+Dialogue: 10,0:17:52.78,0:17:56.28,Subtitle,,0,0,0,,So, you steal valuables from tourists,\Nsell them to that pawnshop,
+Dialogue: 10,0:17:56.28,0:17:59.28,Subtitle,,0,0,0,,put them up for outrageous prices,\Nlend money to your desperate marks,
+Dialogue: 10,0:17:59.28,0:18:01.24,Subtitle,,0,0,0,,and direct them to your casinos?
+Dialogue: 10,0:18:01.24,0:18:03.38,Subtitle,,0,0,0,,This is one messed-up operation you're running.
+Dialogue: 10,0:18:03.74,0:18:05.17,Subtitle,,0,0,0,,Who the hell are you?
+Dialogue: 10,0:18:05.17,0:18:07.03,Subtitle,,0,0,0,,Just a girl on vacation.
+Dialogue: 10,0:18:07.03,0:18:10.13,Subtitle,,0,0,0,,That's a whole lot of passports\Nyou've snatched up as collateral.
+Dialogue: 10,0:18:13.89,0:18:15.72,Subtitle,,0,0,0,,Yep, figures.
+Dialogue: 10,0:18:15.72,0:18:17.43,Subtitle,,0,0,0,,Hands off the merch!
+Dialogue: 10,0:18:17.86,0:18:19.48,Subtitle,,0,0,0,,Wow, rude.
+Dialogue: 10,0:18:24.77,0:18:27.49,Subtitle,,0,0,0,,I'd be happy to take you all out myself,
+Dialogue: 10,0:18:27.49,0:18:29.78,Subtitle,,0,0,0,,but this time, I'm handing off the honors.
+Dialogue: 10,0:18:30.20,0:18:32.03,Subtitle,,0,0,0,,Yo, is it my time to shine?
+Dialogue: 10,0:18:33.66,0:18:35.41,Subtitle,,0,0,0,,I'm code name Forgetter,
+Dialogue: 10,0:18:35.41,0:18:37.83,Subtitle,,0,0,0,,and it's time to put it all together, yo!
+Dialogue: 10,0:18:53.24,0:18:55.41,Subtitle,,0,0,0,,How were you able to get it back?
+Dialogue: 10,0:18:55.41,0:18:57.81,Subtitle,,0,0,0,,Who exactly are you all?
+Dialogue: 10,0:18:57.81,0:19:00.53,Subtitle,,0,0,0,,I have a relative on the force.
+Dialogue: 10,0:19:00.53,0:19:02.56,Subtitle,,0,0,0,,All I did was ask them to do me a little favor.
+Dialogue: 10,0:19:02.56,0:19:07.94,Subtitle-3,,0,0,0,,Actually, we used that secret ledger we stole\Nto blackmail the shop owner.
+Dialogue: 10,0:19:07.94,0:19:09.66,Subtitle,,0,0,0,,I am sorry, though.
+Dialogue: 10,0:19:09.66,0:19:11.95,Subtitle,,0,0,0,,We weren't able to find your passport.
+Dialogue: 10,0:19:12.24,0:19:13.45,Subtitle,,0,0,0,,That's a shame…
+Dialogue: 10,0:19:13.45,0:19:17.49,Subtitle,,0,0,0,,Forget that stuff!\NShow me what's inside, yo!
+Dialogue: 10,0:19:17.49,0:19:18.78,Subtitle,,0,0,0,,Sure, I would be happy to.
+Dialogue: 10,0:19:18.78,0:19:22.77,Subtitle,,0,0,0,,I've been looking forward to this so much,\NI couldn't sleep last night!
+Dialogue: 10,0:19:23.83,0:19:27.36,Subtitle,,0,0,0,,I want to make sure that only the right people\Nget caught in my traps.
+Dialogue: 10,0:19:27.36,0:19:29.45,Subtitle,,0,0,0,,How can I do that?
+Dialogue: 10,0:19:29.45,0:19:30.84,Subtitle,,0,0,0,,You mean, when you're pulling pranks?
+Dialogue: 10,0:19:30.84,0:19:33.11,Subtitle,,0,0,0,,Well, you could try using this paint.
+Dialogue: 10,0:19:33.11,0:19:34.49,Subtitle,,0,0,0,,Ooh, how does it work?
+Dialogue: 10,0:19:34.49,0:19:36.28,Subtitle,,0,0,0,,It's a new kind of paint we just developed.
+Dialogue: 10,0:19:36.28,0:19:38.24,Subtitle,,0,0,0,,It dissolves when it gets wet.
+Dialogue: 10,0:19:38.24,0:19:41.41,Subtitle,,0,0,0,,Maybe you could try only telling your friends\Nhow to tell it apart from other paint.
+Dialogue: 10,0:19:41.41,0:19:42.35,Subtitle,,0,0,0,,Ooh!
+Dialogue: 10,0:19:42.35,0:19:43.91,Subtitle,,0,0,0,,This, I can get behind!
+Dialogue: 10,0:19:43.91,0:19:47.86,Subtitle,,0,0,0,,That's probably how they used to communicate,\Nback before.
+Dialogue: 10,0:19:47.86,0:19:51.11,Subtitle,,0,0,0,,There's something I should say, for the record.
+Dialogue: 10,0:19:51.11,0:19:53.99,Subtitle,,0,0,0,,I hate Annette's guts.
+Dialogue: 10,0:19:53.99,0:19:54.99,Subtitle,,0,0,0,,Why?
+Dialogue: 10,0:19:54.99,0:19:58.95,Subtitle,,0,0,0,,Isn't it obvious?!\NShe always bullies me!
+Dialogue: 10,0:19:58.95,0:20:00.57,Subtitle,,0,0,0,,Oh, right.
+Dialogue: 10,0:20:00.57,0:20:01.62,Subtitle,,0,0,0,,But…
+Dialogue: 10,0:20:01.99,0:20:04.12,Subtitle,,0,0,0,,it would still make me sad if she left.
+Dialogue: 10,0:20:07.38,0:20:09.49,Subtitle,,0,0,0,,Please, don't get the wrong idea.
+Dialogue: 10,0:20:09.49,0:20:13.28,Subtitle,,0,0,0,,I don't think that woman would\Nmake a very good mother.
+Dialogue: 10,0:20:13.28,0:20:16.32,Subtitle,,0,0,0,,If Annette wants to go live with Matilda,
+Dialogue: 10,0:20:16.32,0:20:18.49,Subtitle,,0,0,0,,I'll do everything I can to talk her out of it.
+Dialogue: 10,0:20:18.49,0:20:19.39,Subtitle,,0,0,0,,Yeep?
+Dialogue: 10,0:20:19.70,0:20:23.64,Subtitle,,0,0,0,,But if she truly makes up her mind to go,\Nthen that's her choice.
+Dialogue: 10,0:20:24.41,0:20:29.15,Subtitle,,0,0,0,,I think that's a very noble way\Nto approach things, Big Sis Thea.
+Dialogue: 10,0:20:29.86,0:20:31.27,Subtitle,,0,0,0,,I appreciate it.
+Dialogue: 10,0:20:32.86,0:20:34.49,Subtitle,,0,0,0,,And can you tell what this part is?
+Dialogue: 10,0:20:34.49,0:20:36.61,Subtitle,,0,0,0,,Ooh, I wonder?
+Dialogue: 10,0:20:52.49,0:20:55.56,Subtitle,,0,0,0,,So, this is what having a mom is like.
+Dialogue: 10,0:21:01.36,0:21:04.60,Subtitle,,0,0,0,,I'm gonna try this out on Erna first, yo!
+Dialogue: 10,0:21:04.60,0:21:07.16,Subtitle,,0,0,0,,I changed my mind.\NPlease leave now.
+Dialogue: 10,0:21:07.16,0:21:08.57,Subtitle,,0,0,0,,Good work, everyone.
+Dialogue: 10,0:21:08.57,0:21:09.82,Subtitle,,0,0,0,,You too, Monika.
+Dialogue: 10,0:21:09.82,0:21:13.36,Subtitle,,0,0,0,,Matilda was over the moon,\Nand it's all thanks to you.
+Dialogue: 10,0:21:13.36,0:21:17.49,Subtitle,,0,0,0,,We should probably go ahead\Nand tell Klaus about her.
+Dialogue: 10,0:21:17.49,0:21:19.61,Subtitle,,0,0,0,,I wonder how Teach will react?
+Dialogue: 10,0:21:19.61,0:21:21.95,Subtitle,,0,0,0,,I'm a little scared.
+Dialogue: 10,0:21:21.95,0:21:25.61,Subtitle,,0,0,0,,Nah, I'd say those specific fears are misguided.
+Dialogue: 10,0:21:25.61,0:21:26.96,Subtitle,,0,0,0,,What do you mean?
+Dialogue: 10,0:21:26.96,0:21:28.61,Subtitle,,0,0,0,,It smelled fishy.
+Dialogue: 10,0:21:28.61,0:21:30.28,Subtitle,,0,0,0,,The army was descending on the city,
+Dialogue: 10,0:21:30.28,0:21:33.41,Subtitle,,0,0,0,,and that woman refused to go to the cops\Nafter she got her stuff stolen.
+Dialogue: 10,0:21:33.41,0:21:35.46,Subtitle,,0,0,0,,I checked out my hunch,\Nand sure enough, it was right.
+Dialogue: 10,0:21:35.86,0:21:38.32,Subtitle,,0,0,0,,I found Matilda's passport.
+Dialogue: 10,0:21:38.32,0:21:40.60,Subtitle,,0,0,0,,The thing is, it had a different name on it.
+Dialogue: 10,0:21:41.36,0:21:44.41,Subtitle,,0,0,0,,You liar, you told us you never found it at all!
+Dialogue: 10,0:21:44.41,0:21:47.24,Subtitle,,0,0,0,,I've been spending the past day investigating\Nto make absolutely sure.
+Dialogue: 10,0:21:47.24,0:21:48.53,Subtitle,,0,0,0,,So, thanks.
+Dialogue: 10,0:21:48.53,0:21:51.23,Subtitle,,0,0,0,,I wouldn't have gotten to the\Nbottom of this if not for you all.
+Dialogue: 10,0:21:51.49,0:21:54.32,Subtitle,,0,0,0,,The fact is, Matilda's an Imperial spy.
+Dialogue: 10,0:21:56.70,0:21:59.77,Subtitle,,0,0,0,,I'll go ahead and report in to Klaus.
+Dialogue: 10,0:22:04.16,0:22:09.23,Subtitle,,0,0,0,,After all, we've got a responsibility to\Nhand Matilda over to the military.
+Dialogue: 10,0:22:27.14,0:22:32.52,Song-2,,0,0,0,,{\fad(150,150)}Aa, kataashi de tatte tsurai okimochi
+Dialogue: 10,0:22:27.14,0:22:32.52,Song,,0,0,0,,{\fad(150,150)}Ah, standing on one leg and feeling the pain
+Dialogue: 10,0:22:32.78,0:22:38.15,Song-2,,0,0,0,,{\fad(150,150)}Mou kyouyuu shite chanto yottemasuka?
+Dialogue: 10,0:22:32.78,0:22:38.15,Song,,0,0,0,,{\fad(150,150)}I've shared it with you, are you getting this vertigo?
+Dialogue: 10,0:22:38.15,0:22:43.78,Song-2,,0,0,0,,{\fad(150,150)}Ai o motte chigau nanika abiserare
+Dialogue: 10,0:22:38.15,0:22:43.78,Song,,0,0,0,,{\fad(150,150)}I've got love, but that's not what's washing over me
+Dialogue: 10,0:22:43.78,0:22:49.00,Song-2,,0,0,0,,{\fad(150,150)}Yakkaisou de jama na watashi, waita waita
+Dialogue: 10,0:22:43.78,0:22:49.00,Song,,0,0,0,,{\fad(150,150)}I spring up, I spring up, I'm a nuisance and I'm in the way
+Dialogue: 10,0:22:49.57,0:22:52.20,Song-2,,0,0,0,,{\fad(150,150)}Honto daijoubu?
+Dialogue: 10,0:22:49.57,0:22:52.20,Song,,0,0,0,,{\fad(150,150)}Am I "really okay"?
+Dialogue: 10,0:22:52.20,0:22:54.99,Song-2,,0,0,0,,{\fad(150,150)}Sore kiite dou suru no?
+Dialogue: 10,0:22:52.20,0:22:54.99,Song,,0,0,0,,{\fad(150,150)}What good will asking that do?
+Dialogue: 10,0:22:54.99,0:23:00.42,Song-2,,0,0,0,,{\fad(150,150)}Tada homeru dake de ii
+Dialogue: 10,0:22:54.99,0:23:00.42,Song,,0,0,0,,{\fad(150,150)}Just praise me and be on your way
+Dialogue: 10,0:23:01.18,0:23:03.99,Song-2,,0,0,0,,{\fad(150,150)}Iienai ienai kagami no sei
+Dialogue: 10,0:23:01.18,0:23:03.99,Song,,0,0,0,,{\fad(150,150)}Blame it on a mirror that's unspeakable, unhealable
+Dialogue: 10,0:23:03.99,0:23:07.31,Song-2,,0,0,0,,{\fad(150,150)}Mirenai kienai yogoreta sei
+Dialogue: 10,0:23:03.99,0:23:07.31,Song,,0,0,0,,{\fad(150,150)}A sullied life that's unseeable, unfading
+Dialogue: 10,0:23:07.31,0:23:12.02,Song-2,,0,0,0,,{\fad(150,150)}Assari kamikitte sameta me de uso o minuku
+Dialogue: 10,0:23:07.31,0:23:12.02,Song,,0,0,0,,{\fad(150,150)}Tear right on through and see through lies with frigid eyes
+Dialogue: 10,0:23:12.02,0:23:14.91,Song-2,,0,0,0,,{\fad(150,150)}Katenai kaenai na muku na hin
+Dialogue: 10,0:23:12.02,0:23:14.91,Song,,0,0,0,,{\fad(150,150)}An innocent item that's unbeatable, unbuyable
+Dialogue: 10,0:23:14.91,0:23:18.23,Song-2,,0,0,0,,{\fad(150,150)}Suteru mono nai mukurodashi
+Dialogue: 10,0:23:14.91,0:23:18.23,Song,,0,0,0,,{\fad(150,150)}It's an undiscarded corpse, after all
+Dialogue: 10,0:23:18.23,0:23:23.61,Song-2,,0,0,0,,{\fad(150,150)}Kakugo wa kakusazu hada de te ni motte aragau
+Dialogue: 10,0:23:18.23,0:23:23.61,Song,,0,0,0,,{\fad(150,150)}Fight back naked with your unconcealed resolve in hand
+Dialogue: 10,0:23:23.61,0:23:25.74,Song,,0,0,0,,{\fad(150,150)}(whoo, whoo, ooh)
+Dialogue: 10,0:23:26.11,0:23:29.04,Song-2,,0,0,0,,{\fad(150,150)}Rakugaki darake no aimai na unmei
+Dialogue: 10,0:23:26.11,0:23:29.04,Song,,0,0,0,,{\fad(150,150)}A wishy-washy destiny all covered in graffiti
+Dialogue: 10,0:23:29.32,0:23:31.50,Song,,0,0,0,,{\fad(150,150)}(whoo, whoo, ooh)
+Dialogue: 10,0:23:31.50,0:23:35.44,Song-2,,0,0,0,,{\fad(150,150)}Kami de sae keisotsu ni damashiteku
+Dialogue: 10,0:23:31.50,0:23:35.44,Song,,0,0,0,,{\fad(150,150)}Recklessly deceiving even God
+Dialogue: 0,0:02:35.49,0:02:39.33,Caption,,0,0,0,,{\pos(422.4,568.8)}{\an7}Modello Entertainment District—
+Dialogue: 0,0:02:35.49,0:02:39.33,Caption,,0,0,0,,{\pos(294.4,619.2)}{\an7}Four Days Before the Others Began Their Search
+Dialogue: 0,0:02:39.33,0:02:44.78,Caption,,0,0,0,,{\pos(870.4,619.2)}{\an7}MISSION: Forgetter II
+Dialogue: 0,0:13:18.11,0:13:22.05,Caption,,0,0,0,,{\pos(243.2,547.2)}{\an7}MISSION: Forgetter II
+
