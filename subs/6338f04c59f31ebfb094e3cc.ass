@@ -1,0 +1,453 @@
+[Script Info]
+Title: English (US)
+Original Script: ntv  [http://www.crunchyroll.com/user/ntv]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+YCbCr Matrix: TV.709
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: italicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashback italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashbacktop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0018,0
+Style: flashbackitalicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: overlaptop,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap italics,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: sign_1513_19_Kokuuma_Cream_of,Verdana,30,&H00A1776A,&H000000FF,&H003C3452,&H00000000,-1,-1,0,0,100,100,0,0,1,4,0,8,0030,0030,0020,1
+Style: sign_1939_25_Reborn_as_a_Vend,Verdana,25,&H000357F1,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0020,1
+Style: sign_2040_26_The_Vending_Mach,Trebuchet MS,19,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,7,0030,0030,0020,1
+Style: sign_2664_34_Megumi_Natural_W,Georgia,15,&H00965023,&H000000FF,&H00BB8D2C,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0030,0030,0020,1
+Style: sign_3811_54__Cold__Mineral_W,Courier New,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0030,0030,0020,1
+Style: sign_6571_118_The_Next_Day,Trebuchet MS,13,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0030,0030,0020,1
+Style: sign_29945_459_Oden,Georgia,40,&H00E0E6EF,&H000000FF,&H00343F4E,&H00000000,-1,-1,0,0,100,100,0,0,1,4,0,8,0030,0030,0020,1
+Style: sign_30314_468_How_to_enjoy_thi,Arial,10,&H00726C6E,&H000000FF,&H00CED7DF,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0030,0030,0020,1
+Style: sign_14409_157_Vending,Arial,27,&H001500B2,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0030,0030,0020,1
+Style: sign_18616_210_Outlet,Arial Black,40,&H00E0EAE2,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0030,0030,0020,1
+Style: sign_18758_213_Firm_Fit,Times New Roman,40,&H00317287,&H000000FF,&H00341C26,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0030,0030,0020,1
+Style: sign_19087_218_Healthy__Family_,Verdana,20,&H00D4E6DB,&H000000FF,&H008C4321,&H00000000,0,0,0,0,100,100,0,0,1,4,0,8,0030,0030,0020,1
+Style: sign_22108_255_Men_s_Underwear,Arial,20,&H00000000,&H000000FF,&H00DBDDDF,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0030,0030,0020,1
+Style: sign_18850_197_Automated_Extern,Times New Roman,15,&H00131116,&H000000FF,&H00C1C4C1,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,8,0030,0030,0020,1
+Style: sign_19428_213_Use_according_to,Arial,15,&H00182F42,&H000000FF,&H002C4D75,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,8,0030,0030,0020,1
+Style: sign_Verdana,Verdana,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_Arial,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_13627_129_Refreshing__Mr__,Verdana,8,&H001E90DD,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,1,0030,0030,0020,1
+Style: sign_TimesNewRoman,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_9881_78_Gentle_Cocoa,Verdana,25,&H00FAF8F2,&H000000FF,&H00E2D0C7,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,7,0030,0030,0020,1
+Style: sign_CourierNew,Courier New,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:01.29,0:00:03.56,italics,Boxxo,0000,0000,0000,,You might win an extra item!
+Dialogue: 0,0:00:06.67,0:00:08.56,main,Hulemy,0000,0000,0000,,I adjusted the transfer circle
+Dialogue: 0,0:00:08.56,0:00:12.63,main,Hulemy,0000,0000,0000,,so that you can only travel between\Nhere and the Clearflow Lake stratum.
+Dialogue: 0,0:00:12.63,0:00:15.75,main,Hulemy,0000,0000,0000,,Don't worry, I set it so \Nmonsters can't use it.
+Dialogue: 0,0:00:15.75,0:00:17.49,main,Lammis,0000,0000,0000,,Good work, Hulemy.
+Dialogue: 0,0:00:17.49,0:00:18.38,main,Mishuel,0000,0000,0000,,Well done.
+Dialogue: 0,0:00:18.38,0:00:22.71,main,Kerioyl,0000,0000,0000,,Oh, look at all the hard work.\NI'm impressed.
+Dialogue: 0,0:00:22.71,0:00:26.65,main,Kerioyl,0000,0000,0000,,Once things settle down here, we might as \Nwell go back to the Clearflow Lake stratum.
+Dialogue: 0,0:00:26.65,0:00:29.07,main,Aka,0000,0000,0000,,We're done patrolling.
+Dialogue: 0,0:00:28.47,0:00:31.46,top,Shiro,0000,0000,0000,,Looks like there are no \Nremnants in the village.
+Dialogue: 0,0:00:31.46,0:00:33.02,main,Shiro,0000,0000,0000,,I'm so tired.
+Dialogue: 0,0:00:33.02,0:00:36.20,main,Shui,0000,0000,0000,,Captain! Why am I paired \Nup with this pervert?!
+Dialogue: 0,0:00:36.50,0:00:40.34,main,Hevee,0000,0000,0000,,Good grief, I haven't \Nused any illusion magic.
+Dialogue: 0,0:00:40.34,0:00:42.91,main,Hevee,0000,0000,0000,,Where is this pervert of whom you speak?
+Dialogue: 0,0:00:42.91,0:00:45.83,main,Kerioyl,0000,0000,0000,,Because somebody has to stand watch.
+Dialogue: 0,0:00:45.83,0:00:47.41,main,Kerioyl,0000,0000,0000,,Bear with it.
+Dialogue: 0,0:00:47.41,0:00:49.61,main,Hevee,0000,0000,0000,,Oh, pay it no mind.
+Dialogue: 0,0:00:49.61,0:00:53.16,main,Hevee,0000,0000,0000,,It's a gentleman's job \Nto protect a frail lady.
+Dialogue: 0,0:00:55.10,0:00:56.73,main,Kerioyl,0000,0000,0000,,C-Calm down, Shui.
+Dialogue: 0,0:00:56.73,0:00:58.04,main,Shui,0000,0000,0000,,How can I be calm?!
+Dialogue: 0,0:00:58.04,0:01:00.60,main,Shui,0000,0000,0000,,He keeps digging shoes \Nout of collapsed houses,
+Dialogue: 0,0:01:00.60,0:01:02.76,main,Shui,0000,0000,0000,,and his nose twitches as \Nhe tries to smell them!
+Dialogue: 0,0:01:02.76,0:01:04.34,main,Shui,0000,0000,0000,,It's utterly gross!
+Dialogue: 0,0:01:04.34,0:01:07.80,main,Hevee,0000,0000,0000,,She seems to be emotionally \Nunstable, the poor thing.
+Dialogue: 0,0:01:07.80,0:01:09.05,main,Shui,0000,0000,0000,,Smell this!
+Dialogue: 0,0:01:11.62,0:01:16.62,italics,protagonist,0000,0000,0000,,This is high-level combat, but the \Nreason they're fighting is tragic.
+Dialogue: 0,0:01:16.62,0:01:19.36,main,Kerioyl,0000,0000,0000,,Hey, Boxxo. You got some time after this?
+Dialogue: 0,0:01:19.36,0:01:20.49,italics,Boxxo,0000,0000,0000,,Y-ea.
+Dialogue: 0,0:01:20.49,0:01:21.75,main,Kerioyl,0000,0000,0000,,That's good.
+Dialogue: 0,0:01:21.75,0:01:25.50,main,Kerioyl,0000,0000,0000,,I thought I'd have you stop by \Nthe Menagerie of Fools' base.
+Dialogue: 0,0:01:25.50,0:01:27.50,italics,Boxxo,0000,0000,0000,,E? H-ere?
+Dialogue: 0,0:01:27.50,0:01:30.69,main,Kerioyl,0000,0000,0000,,Yeah, it's in the Origin stratum.
+Dialogue: 0,0:01:33.13,0:01:36.01,sign_1939_25_Reborn_as_a_Vend,title,0000,0000,0000,,{\blur3\fad(773,1)\an8\fs20}Reborn as a Vending Machine, {\fnTimes New Roman\c&H020222&}I {\c&H161C79&}Now {\c&H1C379A&}Wander {\c&H1D6FE2&}the {\c&H2D9CED&}Dungeon
+Dialogue: 0,0:01:38.46,0:01:40.32,italics,protagonist,0000,0000,0000,,On the outside, a rectangular steel box.
+Dialogue: 0,0:01:40.32,0:01:42.30,italics,protagonist,0000,0000,0000,,Hidden within is a human soul!
+Dialogue: 0,0:01:42.30,0:01:47.64,italics,protagonist,0000,0000,0000,,In a world of wonder, I go to and fro \Non the back of my partner Lammis!
+Dialogue: 0,0:01:43.39,0:01:49.27,sign_1939_25_Reborn_as_a_Vend,title,0000,0000,0000,,{\blur3\fad(773,1)\an8\fs20}Reborn as a Vending Machine, {\fnTimes New Roman\c&H020222&}I {\c&H161C79&}Now {\c&H1C379A&}Wander {\c&H1D6FE2&}the {\c&H2D9CED&}Dungeon
+Dialogue: 0,0:01:47.64,0:01:50.15,italics,protagonist,0000,0000,0000,,I am Boxxo! Hello there!
+Dialogue: 0,0:01:50.15,0:01:51.88,italics,protagonist,0000,0000,0000,,That means "yes"!
+Dialogue: 0,0:03:06.10,0:03:09.98,sign_2040_26_The_Vending_Mach,text,0000,0000,0000,,{\fad(734,438)\fscx65\pos(501.4,50)}Sweet Temptation
+Dialogue: 0,0:03:06.46,0:03:11.72,italics,protagonist,0000,0000,0000,,I'm surprised that the Menagerie of Fools \Nhas its base in the Origin stratum.
+Dialogue: 0,0:03:11.72,0:03:14.28,main,Kerioyl,0000,0000,0000,,Boxxo, Lammis, Hulemy.
+Dialogue: 0,0:03:14.28,0:03:17.74,main,Kerioyl,0000,0000,0000,,There's something that it's \Nabout time we told you.
+Dialogue: 0,0:03:18.53,0:03:23.45,main,Filmina,0000,0000,0000,,Yes. It would be... best if they knew.
+Dialogue: 0,0:03:23.78,0:03:27.16,italics,protagonist,0000,0000,0000,,Did a shadow just cross Filmina's face?
+Dialogue: 0,0:03:27.88,0:03:30.64,italics,protagonist,0000,0000,0000,,I think the mood's shifted for \Nthe red/white twins, too.
+Dialogue: 0,0:03:30.64,0:03:32.03,italics,protagonist,0000,0000,0000,,Is something going on?
+Dialogue: 0,0:03:32.03,0:03:35.05,main,Kerioyl,0000,0000,0000,,That's enough messing around, you two!
+Dialogue: 0,0:03:35.05,0:03:36.84,main,Shui,0000,0000,0000,,Just give me a minute!
+Dialogue: 0,0:03:36.84,0:03:39.29,main,Shui,0000,0000,0000,,I think I can put one \Nright through his head.
+Dialogue: 0,0:03:39.29,0:03:42.96,main,Hevee,0000,0000,0000,,My, my. I haven't used any \Nmental manipulation magic,
+Dialogue: 0,0:03:42.96,0:03:45.03,main,Hevee,0000,0000,0000,,and yet I'm hearing things.
+Dialogue: 0,0:03:45.34,0:03:47.07,main,Kerioyl,0000,0000,0000,,Sorry, Boxxo.
+Dialogue: 0,0:03:47.07,0:03:49.04,main,Kerioyl,0000,0000,0000,,We'll wait for those fools to settle down,
+Dialogue: 0,0:03:49.04,0:03:51.30,main,Kerioyl,0000,0000,0000,,and then you can all come to our base.
+Dialogue: 0,0:03:51.30,0:03:52.75,italics,Boxxo,0000,0000,0000,,Hello there.
+Dialogue: 0,0:03:54.24,0:03:59.07,main,Hulemy,0000,0000,0000,,It's news to me that the Menagerie of \NFools' base is in the Origin stratum.
+Dialogue: 0,0:03:59.07,0:04:01.45,main,Shui,0000,0000,0000,,We didn't want it to stand out.
+Dialogue: 0,0:04:01.45,0:04:05.03,main,Lammis,0000,0000,0000,,How long have you been a member, Shui?
+Dialogue: 0,0:04:05.03,0:04:07.17,main,Shui,0000,0000,0000,,Less than two years, still.
+Dialogue: 0,0:04:07.17,0:04:10.70,main,Lammis,0000,0000,0000,,Does that mean Hevee has been in it longer?
+Dialogue: 0,0:04:10.70,0:04:12.96,main,Hevee,0000,0000,0000,,Yes, I am her senior.
+Dialogue: 0,0:04:12.96,0:04:18.96,main,Hevee,0000,0000,0000,,But then, we do not bother with troublesome \Nvertical hierarchy in the Menagerie.
+Dialogue: 0,0:04:18.96,0:04:24.21,main,Hevee,0000,0000,0000,,If we did, I would have to show respect \Nto Aka and Shiro for being my seniors.
+Dialogue: 0,0:04:24.21,0:04:27.46,main,Hulemy,0000,0000,0000,,That's a surprise. Aren't \Nthose twins younger than you?
+Dialogue: 0,0:04:27.46,0:04:29.16,main,Hevee,0000,0000,0000,,Yes, Hulemy.
+Dialogue: 0,0:04:29.16,0:04:32.33,main,Hevee,0000,0000,0000,,They are, but the first members \Nof the Menagerie of Fools
+Dialogue: 0,0:04:32.33,0:04:36.42,main,Hevee,0000,0000,0000,,were Captain Kerioyl, Vice Captain \NFilmina, Aka, and Shiro.
+Dialogue: 0,0:04:36.42,0:04:37.98,main,Hevee,0000,0000,0000,,Those four.
+Dialogue: 0,0:04:37.98,0:04:41.24,main,Shui,0000,0000,0000,,Oh yeah? I didn't know that.
+Dialogue: 0,0:04:41.24,0:04:43.23,italics,protagonist,0000,0000,0000,,It's the first time Shui's heard it, too?
+Dialogue: 0,0:04:43.23,0:04:46.61,main,Shui,0000,0000,0000,,Come to think of it, those four \Noften disappear all at once,
+Dialogue: 0,0:04:46.61,0:04:48.53,main,Shui,0000,0000,0000,,and they work together a lot.
+Dialogue: 0,0:04:48.79,0:04:52.24,main,Hevee,0000,0000,0000,,If you're curious, why not \Nask them about it later?
+Dialogue: 0,0:04:52.24,0:04:54.03,italics,Boxxo,0000,0000,0000,,Wa-t-s u-p?
+Dialogue: 0,0:04:54.03,0:04:56.42,main,Mishuel,0000,0000,0000,,Oh, sorry, Master Boxxo.
+Dialogue: 0,0:04:56.66,0:05:01.29,main,Mishuel,0000,0000,0000,,Hearing all that reminded me of \Nsomething I've been wondering about.
+Dialogue: 0,0:05:01.29,0:05:02.41,italics,Boxxo,0000,0000,0000,,Y-ea.
+Dialogue: 0,0:05:02.41,0:05:05.71,main,Mishuel,0000,0000,0000,,It's something I sense about \NAka's and Shiro's presence...
+Dialogue: 0,0:05:05.71,0:05:07.71,main,Mishuel,0000,0000,0000,,No, never mind.
+Dialogue: 0,0:05:07.71,0:05:10.29,main,Mishuel,0000,0000,0000,,I shouldn't go around speculating \Nabout these things.
+Dialogue: 0,0:05:10.66,0:05:13.79,italics,protagonist,0000,0000,0000,,After hearing only that much, \Nnow I'm {\i1}really{\i0} curious.
+Dialogue: 0,0:05:16.38,0:05:18.14,main,Lammis,0000,0000,0000,,Um...
+Dialogue: 0,0:05:18.38,0:05:21.22,main,Hevee,0000,0000,0000,,This is the menagerie's base.
+Dialogue: 0,0:05:21.22,0:05:23.84,main,Hulemy,0000,0000,0000,,It sure has nice ventilation.
+Dialogue: 0,0:05:23.84,0:05:25.60,main,Shui,0000,0000,0000,,Oh, that's not it.
+Dialogue: 0,0:05:26.30,0:05:29.10,main,Shui,0000,0000,0000,,It's beyond this hidden door.
+Dialogue: 0,0:05:32.10,0:05:34.36,main,Shui,0000,0000,0000,,Come on down, everyone.
+Dialogue: 0,0:05:35.86,0:05:36.62,main,Kerioyl,0000,0000,0000,,Hey.
+Dialogue: 0,0:05:36.62,0:05:38.63,main,Kerioyl,0000,0000,0000,,Sit wherever you like.
+Dialogue: 0,0:05:38.63,0:05:42.61,main,Kerioyl,0000,0000,0000,,Boxxo, would you mind dispensing \Ndrinks for everyone?
+Dialogue: 0,0:05:42.61,0:05:44.01,italics,Boxxo,0000,0000,0000,,Hello there.
+Dialogue: 0,0:05:44.25,0:05:45.76,sign_2664_34_Megumi_Natural_W,text,0000,0000,0000,,{\an8\c&H5B533F&\3c&HECEEF5&\fs20}Kocha Kadan
+Dialogue: 0,0:05:44.85,0:05:48.18,main,Kerioyl,0000,0000,0000,,Welcome to the Menagerie of Fools' hideout.
+Dialogue: 0,0:05:48.55,0:05:51.13,main,Kerioyl,0000,0000,0000,,We've gathered you here \Ntoday for one reason.
+Dialogue: 0,0:05:51.13,0:05:54.08,main,Kerioyl,0000,0000,0000,,We figured we'd tell you our objective.
+Dialogue: 0,0:05:55.64,0:05:57.53,main,Kerioyl,0000,0000,0000,,First, a quick review.
+Dialogue: 0,0:05:57.53,0:06:02.27,main,Kerioyl,0000,0000,0000,,Do you remember how you can have a wish \Ngranted if you master this dungeon?
+Dialogue: 0,0:06:02.27,0:06:07.55,main,Hevee,0000,0000,0000,,"I shall grant thee a single wish \Nfor reaching the lowest stratum.
+Dialogue: 0,0:06:07.55,0:06:11.67,main,Hevee,0000,0000,0000,,Offer the proof that thou hast \Nsubdued a mighty stratum lord."
+Dialogue: 0,0:06:11.67,0:06:13.77,main,Hevee,0000,0000,0000,,I believe that's how the legend goes.
+Dialogue: 0,0:06:14.04,0:06:17.86,main,Kerioyl,0000,0000,0000,,Yeah, and there was a team that \Nactually reached the bottom stratum
+Dialogue: 0,0:06:17.86,0:06:19.82,main,Kerioyl,0000,0000,0000,,of a dungeon in a land to the southwest.
+Dialogue: 0,0:06:19.82,0:06:23.19,main,Kerioyl,0000,0000,0000,,I hear they actually had \Ntheir wishes granted,
+Dialogue: 0,0:06:23.79,0:06:26.79,main,Kerioyl,0000,0000,0000,,and that's apparently when \Nthe dungeon ceased to exist.
+Dialogue: 0,0:06:26.79,0:06:28.18,italics,protagonist,0000,0000,0000,,Huh? That means...
+Dialogue: 0,0:06:28.18,0:06:32.86,main,Lammis,0000,0000,0000,,If somebody gets a wish granted, the \NClearflow Lake stratum will be gone?!
+Dialogue: 0,0:06:32.86,0:06:34.55,main,Kerioyl,0000,0000,0000,,Yeah, that's right.
+Dialogue: 0,0:06:34.55,0:06:38.56,main,Hulemy,0000,0000,0000,,What happens to the people inside \Na dungeon when it goes away?
+Dialogue: 0,0:06:38.56,0:06:42.13,main,Kerioyl,0000,0000,0000,,Seems they get forcefully \Nejected outside it.
+Dialogue: 0,0:06:42.13,0:06:46.32,main,Kerioyl,0000,0000,0000,,Don't worry, nobody ends up getting \Ndestroyed along with the dungeon.
+Dialogue: 0,0:06:47.81,0:06:50.78,italics,protagonist,0000,0000,0000,,Good, the residents won't \Nget caught up in it.
+Dialogue: 0,0:06:50.78,0:06:51.89,main,Kerioyl,0000,0000,0000,,So, yeah.
+Dialogue: 0,0:06:52.90,0:06:56.65,main,Kerioyl,0000,0000,0000,,The vice captain and I thought \Nwe'd reveal our wish.
+Dialogue: 0,0:06:56.65,0:06:59.58,main,Kerioyl,0000,0000,0000,,Sorry to keep it from you for so long.
+Dialogue: 0,0:07:04.32,0:07:08.21,main,Shui,0000,0000,0000,,What?! There's a door there?!
+Dialogue: 0,0:07:08.21,0:07:09.47,main,Kerioyl,0000,0000,0000,,Come this way.
+Dialogue: 0,0:07:14.84,0:07:15.84,main,Lammis,0000,0000,0000,,Huh?
+Dialogue: 0,0:07:15.84,0:07:17.60,main,Hulemy,0000,0000,0000,,What's that?
+Dialogue: 0,0:07:18.04,0:07:20.62,italics,protagonist,0000,0000,0000,,What in the world?
+Dialogue: 0,0:07:23.02,0:07:25.23,main,Mishuel,0000,0000,0000,,It's faint, but I sense a presence.
+Dialogue: 0,0:07:25.70,0:07:27.47,main,Mishuel,0000,0000,0000,,He must not be dead.
+Dialogue: 0,0:07:32.67,0:07:37.11,main,Kerioyl,0000,0000,0000,,This... is Filmina's and my child.
+Dialogue: 0,0:07:38.71,0:07:40.69,italics,protagonist,0000,0000,0000,,Huh? What'd he say?
+Dialogue: 0,0:07:40.69,0:07:43.64,main,Filmina,0000,0000,0000,,This boy is our son.
+Dialogue: 0,0:07:43.64,0:07:46.16,italics,protagonist,0000,0000,0000,,Um, I can't keep up.
+Dialogue: 0,0:07:46.73,0:07:49.41,italics,protagonist,0000,0000,0000,,Huh? Why isn't anyone having \Nmuch of a reaction?
+Dialogue: 0,0:07:49.41,0:07:52.11,italics,protagonist,0000,0000,0000,,I thought there'd be \Nshouts of surprise here.
+Dialogue: 0,0:07:52.63,0:07:53.77,main,Lammis,0000,0000,0000,,What?!
+Dialogue: 0,0:07:53.77,0:07:55.27,main,Lammis,0000,0000,0000,,You two are married?!
+Dialogue: 0,0:07:55.27,0:07:57.75,italics,protagonist,0000,0000,0000,,That's what I was waiting for, Lammis!
+Dialogue: 0,0:07:57.75,0:08:00.32,italics,protagonist,0000,0000,0000,,I did think they were quarrelsome yet close,
+Dialogue: 0,0:08:00.32,0:08:02.76,italics,protagonist,0000,0000,0000,,but I had no idea they were \Nmarried with a child.
+Dialogue: 0,0:08:03.17,0:08:06.03,italics,protagonist,0000,0000,0000,,What's more, their child \Nis asleep inside a crystal.
+Dialogue: 0,0:08:06.03,0:08:08.77,italics,protagonist,0000,0000,0000,,It'd be much more unnatural \Nnot to be surprised.
+Dialogue: 0,0:08:08.77,0:08:10.83,main,Kerioyl,0000,0000,0000,,Sorry to keep it a secret.
+Dialogue: 0,0:08:10.83,0:08:13.64,main,Kerioyl,0000,0000,0000,,It's been nearly twenty \Nyears since we got married.
+Dialogue: 0,0:08:13.64,0:08:15.77,main,Filmina,0000,0000,0000,,That it has, dear.
+Dialogue: 0,0:08:16.16,0:08:19.54,main,Kerioyl,0000,0000,0000,,And so, Aka and Shiro are our kids, too.
+Dialogue: 0,0:08:19.54,0:08:20.66,main,Lammis/protagonist,0000,0000,0000,,Ehhhh?!
+Dialogue: 0,0:08:21.09,0:08:23.19,main,Aka,0000,0000,0000,,I'm surprised you never caught on.
+Dialogue: 0,0:08:23.19,0:08:24.41,main,Shiro,0000,0000,0000,,Sorry to keep it quiet.
+Dialogue: 0,0:08:27.17,0:08:30.56,main,Mishuel,0000,0000,0000,,Now it makes sense that \NAka and Shiro's presence
+Dialogue: 0,0:08:30.56,0:08:32.79,main,Mishuel,0000,0000,0000,,seemed similar to the captain's \Nand vice captain's.
+Dialogue: 0,0:08:32.79,0:08:35.01,main,Kerioyl,0000,0000,0000,,You're not surprised, Hevee?
+Dialogue: 0,0:08:35.01,0:08:39.79,main,Kerioyl,0000,0000,0000,,I've never seen you lose your cool,\Nand I was kind of looking forward to it.
+Dialogue: 0,0:08:39.79,0:08:42.45,main,Hevee,0000,0000,0000,,Sorry to betray your expectations.
+Dialogue: 0,0:08:42.45,0:08:45.31,main,Hevee,0000,0000,0000,,I had vaguely picked up on it already.
+Dialogue: 0,0:08:45.31,0:08:47.81,main,Kerioyl,0000,0000,0000,,You really are crafty.
+Dialogue: 0,0:08:47.81,0:08:51.84,main,Lammis,0000,0000,0000,,Oh, so that means you two are \Nthat boy's big brothers?
+Dialogue: 0,0:08:51.84,0:08:52.44,main,Aka,0000,0000,0000,,Nope.
+Dialogue: 0,0:08:52.71,0:08:53.97,main,Aka,0000,0000,0000,,He's the oldest.
+Dialogue: 0,0:08:53.97,0:08:56.07,main,Shiro,0000,0000,0000,,You see, we're triplets.
+Dialogue: 0,0:08:57.82,0:09:04.64,main,Kerioyl,0000,0000,0000,,Well, we might as well tell you about our \Nsleeping son before we tell you our wishes.
+Dialogue: 0,0:09:04.95,0:09:08.95,main,Kerioyl,0000,0000,0000,,Hulemy, I bet you know what this crystal is.
+Dialogue: 0,0:09:08.95,0:09:11.94,main,Hulemy,0000,0000,0000,,Probably a crystal coffin?
+Dialogue: 0,0:09:11.94,0:09:14.30,main,Kerioyl,0000,0000,0000,,Correct as expected.
+Dialogue: 0,0:09:14.30,0:09:15.72,main,Shui,0000,0000,0000,,What's that?
+Dialogue: 0,0:09:15.72,0:09:19.57,main,Hulemy,0000,0000,0000,,They're magic items that \Nwere created long ago.
+Dialogue: 0,0:09:19.57,0:09:25.19,main,Hulemy,0000,0000,0000,,I hear when someone enters one, their time \Nstops indefinitely and they don't age.
+Dialogue: 0,0:09:25.60,0:09:29.24,main,Kerioyl,0000,0000,0000,,He has a negative blessing, as it turns out.
+Dialogue: 0,0:09:29.52,0:09:30.98,main,protagonist/Lammis,0000,0000,0000,,Negative blessing?
+Dialogue: 0,0:09:31.38,0:09:37.26,main,Kerioyl,0000,0000,0000,,As you know, blessings are super \Npowers one is granted by a good god.
+Dialogue: 0,0:09:37.26,0:09:40.39,main,Kerioyl,0000,0000,0000,,Lammis has the Blessing of Might, \Nand I guess Boxxo has his barrier.
+Dialogue: 0,0:09:40.73,0:09:46.62,main,Kerioyl,0000,0000,0000,,And so, a negative blessing is a worthless \Npower bestowed by an evil god.
+Dialogue: 0,0:09:46.87,0:09:51.37,main,Kerioyl,0000,0000,0000,,Thanks to that, he couldn't \Neven manage everyday life.
+Dialogue: 0,0:09:51.64,0:09:54.52,main,Kerioyl,0000,0000,0000,,We couldn't bear to watch \Nhim get worse by the day,
+Dialogue: 0,0:09:54.52,0:09:58.71,main,Kerioyl,0000,0000,0000,,so we decided to have him stay asleep here \Nuntil we could find a way to help him.
+Dialogue: 0,0:09:59.45,0:10:03.81,italics,protagonist,0000,0000,0000,,So, time has stood still for him \Nand he's remained the same age.
+Dialogue: 0,0:10:04.14,0:10:07.87,main,Kerioyl,0000,0000,0000,,Of the triplets, two of \Nthem had no problems,
+Dialogue: 0,0:10:07.87,0:10:10.99,main,Kerioyl,0000,0000,0000,,but he alone ended up with \Na negative blessing.
+Dialogue: 0,0:10:10.99,0:10:12.77,main,Kerioyl,0000,0000,0000,,As for what it is...
+Dialogue: 0,0:10:13.26,0:10:14.56,main,Filmina,0000,0000,0000,,It's the Blessing of Decay.
+Dialogue: 0,0:10:15.91,0:10:21.38,main,Filmina,0000,0000,0000,,An utterly horrid blessing, where not \Nonly does anything he touch rot,
+Dialogue: 0,0:10:21.38,0:10:23.65,main,Filmina,0000,0000,0000,,but his own body would \Ngradually decay as well.
+Dialogue: 0,0:10:24.13,0:10:29.16,main,Filmina,0000,0000,0000,,To make matters worse, he was born \Nwith the Blessing of Hyper-Recovery.
+Dialogue: 0,0:10:30.16,0:10:33.36,main,Filmina,0000,0000,0000,,He feels the pain of his \Nbody continuously decaying,
+Dialogue: 0,0:10:33.36,0:10:37.00,main,Filmina,0000,0000,0000,,all while it regenerates \Ndue to Hyper-Recovery,
+Dialogue: 0,0:10:37.00,0:10:40.23,main,Filmina,0000,0000,0000,,and he must go on doing \Nso until the day he dies.
+Dialogue: 0,0:10:40.67,0:10:43.06,main,Lammis,0000,0000,0000,,But why did he get a negative blessing?
+Dialogue: 0,0:10:43.27,0:10:47.46,main,Kerioyl,0000,0000,0000,,We once all but wiped out \Na certain team of hunters,
+Dialogue: 0,0:10:47.46,0:10:53.06,main,Kerioyl,0000,0000,0000,,and to get revenge they used an ancient \Ncursed item to give him the negative blessing.
+Dialogue: 0,0:10:53.34,0:11:00.56,main,Kerioyl,0000,0000,0000,,Despite that, it took me a while to realize \Nhe'd been saddled with Blessing of Decay.
+Dialogue: 0,0:11:00.87,0:11:05.86,main,Kerioyl,0000,0000,0000,,By the time I figured it out, he could \Nhardly even get around due to the pain.
+Dialogue: 0,0:11:06.37,0:11:07.95,main,Kerioyl,0000,0000,0000,,Great parenting, huh?
+Dialogue: 0,0:11:08.48,0:11:13.58,italics,protagonist,0000,0000,0000,,After hearing all this, even an idiot \Nwould know what their wish is.
+Dialogue: 0,0:11:14.14,0:11:18.40,main,Kerioyl,0000,0000,0000,,Our wish is to get rid of \Nhis negative blessing.
+Dialogue: 0,0:11:18.40,0:11:20.71,main,Kerioyl,0000,0000,0000,,We're prepared to do anything for that.
+Dialogue: 0,0:11:21.15,0:11:26.78,main,Kerioyl,0000,0000,0000,,This crystal coffin's likely to be effective \Nfor another year to two at most, maybe less.
+Dialogue: 0,0:11:27.64,0:11:29.39,main,Kerioyl,0000,0000,0000,,We don't have much time.
+Dialogue: 0,0:11:29.72,0:11:31.94,main,Kerioyl,0000,0000,0000,,This is what we wanted to discuss.
+Dialogue: 0,0:11:32.37,0:11:37.07,main,Kerioyl,0000,0000,0000,,Would you defect with us over \Nto the Netherlord's side?
+Dialogue: 0,0:11:37.98,0:11:41.99,sign_1939_25_Reborn_as_a_Vend,text,0000,0000,0000,,{\blur3\an8\fs20\pos(145,132)}Reborn as a Vending Machine,\N {\fnTimes New Roman\c&H020222&}I {\c&H161C79&}Now {\c&H1C379A&}Wander {\c&H1D6FE2&}the {\c&H2D9CED&}Dungeon
+Dialogue: 0,0:11:40.83,0:11:41.99,italics,protagonist,0000,0000,0000,,Boxxo.
+Dialogue: 0,0:11:42.32,0:11:44.98,main,Kerioyl,0000,0000,0000,,Would you defect over to \Nthe Netherlord's side?
+Dialogue: 0,0:11:46.48,0:11:48.07,main,Shui,0000,0000,0000,,Captain, that's messed up!
+Dialogue: 0,0:11:48.07,0:11:50.41,main,Shui,0000,0000,0000,,He's the one who tried to kill us all!
+Dialogue: 0,0:11:50.41,0:11:51.24,main,Shui,0000,0000,0000,,What a dumb—
+Dialogue: 0,0:11:50.62,0:11:54.46,top,Kerioyl,0000,0000,0000,,If I could exchange everyone's lives \Nto do away with my son's pain,
+Dialogue: 0,0:11:54.46,0:11:56.14,main,Kerioyl,0000,0000,0000,,I'd gladly offer them up!
+Dialogue: 0,0:11:56.14,0:11:59.00,main,Kerioyl,0000,0000,0000,,Family is what's most important to me!
+Dialogue: 0,0:11:59.00,0:12:03.49,main,Hulemy,0000,0000,0000,,Hey Captain, about this defection thing.
+Dialogue: 0,0:12:03.49,0:12:05.39,main,Hulemy,0000,0000,0000,,How would you even do it?
+Dialogue: 0,0:12:05.39,0:12:09.51,main,Kerioyl,0000,0000,0000,,The commander who was on this stratum \Nseems willing to arrange it.
+Dialogue: 0,0:12:09.51,0:12:14.39,main,Kerioyl,0000,0000,0000,,On the Netherlord's orders, she was planning \Non contacting us in the first place.
+Dialogue: 0,0:12:14.39,0:12:16.01,main,Hulemy,0000,0000,0000,,That figures.
+Dialogue: 0,0:12:16.01,0:12:19.72,main,Kerioyl,0000,0000,0000,,We want to conquer the strata \Nand get our wish granted.
+Dialogue: 0,0:12:19.72,0:12:22.68,main,Kerioyl,0000,0000,0000,,He wants us to get through \Nto the final stratum,
+Dialogue: 0,0:12:22.68,0:12:25.16,main,Kerioyl,0000,0000,0000,,so he can take full control \Nover the dungeon.
+Dialogue: 0,0:12:25.16,0:12:26.90,main,Kerioyl,0000,0000,0000,,Our interests happen to coincide.
+Dialogue: 0,0:12:26.90,0:12:30.79,main,Hulemy,0000,0000,0000,,There's no guarantee the Netherlord \Nwould honor his side of the bargain.
+Dialogue: 0,0:12:30.79,0:12:33.10,main,Kerioyl,0000,0000,0000,,I'm aware of that.
+Dialogue: 0,0:12:33.10,0:12:38.32,main,Kerioyl,0000,0000,0000,,But look, how long would it take to defeat \Nhim and get the dungeon back to normal?
+Dialogue: 0,0:12:38.32,0:12:41.18,main,Kerioyl,0000,0000,0000,,We don't have time to do this the slow way!
+Dialogue: 0,0:12:41.18,0:12:43.42,main,Kerioyl,0000,0000,0000,,Even if we know it's a trap,
+Dialogue: 0,0:12:43.42,0:12:45.68,main,Kerioyl,0000,0000,0000,,it's the only thing we can cling to!
+Dialogue: 0,0:12:47.15,0:12:52.00,main,Kerioyl,0000,0000,0000,,Aren't there any of you who'd \Nbe willing to come with us?
+Dialogue: 0,0:12:52.00,0:12:56.18,italics,protagonist,0000,0000,0000,,We know the situation now, but our \Nanswer to that question is obvious.
+Dialogue: 0,0:12:56.18,0:12:58.20,main,Kerioyl,0000,0000,0000,,So much for negotiation.
+Dialogue: 0,0:12:58.20,0:12:59.57,main,Kerioyl,0000,0000,0000,,That's too bad.
+Dialogue: 0,0:12:59.57,0:13:02.32,italics,Boxxo,0000,0000,0000,,Y-ea, too bad.
+Dialogue: 0,0:13:02.32,0:13:05.38,main,Kerioyl,0000,0000,0000,,You're the one we wanted the most, Boxxo.
+Dialogue: 0,0:13:05.38,0:13:07.82,main,Lammis,0000,0000,0000,,Boxxo will always stay with me!
+Dialogue: 0,0:13:07.82,0:13:09.57,main,Lammis,0000,0000,0000,,I'm not handing him over to anyone!
+Dialogue: 0,0:13:09.88,0:13:14.49,main,Hevee,0000,0000,0000,,Part of a clergyman's duty is to lead allies \Nfrom folly back to a righteous path.
+Dialogue: 0,0:13:14.49,0:13:18.33,main,Hevee,0000,0000,0000,,Perhaps a poke from my weapon will \Nbring you back to your senses.
+Dialogue: 0,0:13:18.33,0:13:19.58,main,Aka/Shiro,0000,0000,0000,,Or kill us.
+Dialogue: 0,0:13:19.58,0:13:22.58,main,Kerioyl,0000,0000,0000,,It's not like we're gonna \Ngo around killing anyone.
+Dialogue: 0,0:13:22.58,0:13:26.21,main,Kerioyl,0000,0000,0000,,We're just going to use the Netherlord \Nso we can conquer the dungeon!
+Dialogue: 0,0:13:26.21,0:13:29.08,main,Mishuel,0000,0000,0000,,He's probably thinking the same thing.
+Dialogue: 0,0:13:29.08,0:13:31.71,main,Mishuel,0000,0000,0000,,He'll throw your group to the \Nwolves once he's done with you.
+Dialogue: 0,0:13:31.71,0:13:35.73,italics,protagonist,0000,0000,0000,,Now what? Lammis doesn't have full \Ncontrol of her Blessing of Might.
+Dialogue: 0,0:13:35.73,0:13:38.75,italics,protagonist,0000,0000,0000,,It's too dangerous for her to fight \Nthem under those conditions.
+Dialogue: 0,0:13:38.75,0:13:39.73,italics,protagonist,0000,0000,0000,,I know!
+Dialogue: 0,0:13:39.73,0:13:42.98,italics,Boxxo,0000,0000,0000,,S-oo-i an-d S-i-s, co-m h-ea-r.
+Dialogue: 0,0:13:46.11,0:13:47.74,main,Shui,0000,0000,0000,,Thanks for the save, Boxxo.
+Dialogue: 0,0:13:47.74,0:13:50.30,main,Hulemy,0000,0000,0000,,Wait a minute! Is "Sis" supposed to be me?!
+Dialogue: 0,0:13:50.30,0:13:51.97,main,Hulemy,0000,0000,0000,,There's gotta be another option!
+Dialogue: 0,0:13:51.97,0:13:53.62,italics,Boxxo,0000,0000,0000,,S-or-ry.
+Dialogue: 0,0:13:53.94,0:13:56.62,italics,protagonist,0000,0000,0000,,I'll have to think of a \Nmore appropriate moniker.
+Dialogue: 0,0:13:56.62,0:13:59.87,main,Kerioyl,0000,0000,0000,,Great, looks like there's \Nno avoiding a fight.
+Dialogue: 0,0:14:00.17,0:14:02.09,main,Kerioyl,0000,0000,0000,,So let's do this, boys!
+Dialogue: 0,0:14:02.09,0:14:03.50,main,Aka/Shiro,0000,0000,0000,,You got it, Pops!
+Dialogue: 0,0:14:06.49,0:14:08.97,main,Kerioyl,0000,0000,0000,,Yeah, you're good at close combat, too!
+Dialogue: 0,0:14:08.97,0:14:11.09,main,Hevee,0000,0000,0000,,Only barely good enough, though.
+Dialogue: 0,0:14:11.51,0:14:13.96,main,Shiro,0000,0000,0000,,Hey, I'm here, too!
+Dialogue: 0,0:14:17.01,0:14:18.75,main,Aka,0000,0000,0000,,Whoa, that's scary!
+Dialogue: 0,0:14:18.75,0:14:20.26,main,Aka,0000,0000,0000,,One hit would be lethal!
+Dialogue: 0,0:14:20.26,0:14:21.28,main,Shiro,0000,0000,0000,,Don't worry, Aka.
+Dialogue: 0,0:14:21.28,0:14:24.51,main,Shiro,0000,0000,0000,,If you die, I'll go on dates with \Nthe girls you've tried to pick up.
+Dialogue: 0,0:14:24.51,0:14:26.91,main,Shui,0000,0000,0000,,I didn't want to fight, but it's on!
+Dialogue: 0,0:14:28.24,0:14:32.14,italics,protagonist,0000,0000,0000,,I want to jump in too, but the room's \Nso small, I'd hit my own people.
+Dialogue: 0,0:14:32.52,0:14:36.15,italics,protagonist,0000,0000,0000,,I guess I'll just have to count on \Nthe efforts of Mishuel and Hevee.
+Dialogue: 0,0:14:37.29,0:14:40.23,main,Kerioyl,0000,0000,0000,,Don't tell me you're slowing down, Hevee?
+Dialogue: 0,0:14:40.23,0:14:42.54,main,Hevee,0000,0000,0000,,I didn't expect your blades to be poisoned.
+Dialogue: 0,0:14:42.54,0:14:44.85,main,Kerioyl,0000,0000,0000,,The poison won't kill you.
+Dialogue: 0,0:14:44.85,0:14:47.24,main,Kerioyl,0000,0000,0000,,It'll just cause sharp pain all over...
+Dialogue: 0,0:14:48.17,0:14:50.75,main,Kerioyl,0000,0000,0000,,Hold on, does it not hurt?
+Dialogue: 0,0:14:50.75,0:14:55.44,main,Hevee,0000,0000,0000,,I used my blessing to \Ntemporarily relieve the pain.
+Dialogue: 0,0:14:55.44,0:14:57.44,main,Kerioyl,0000,0000,0000,,A blessing that relieves pain?
+Dialogue: 0,0:14:57.44,0:15:01.37,main,Hevee,0000,0000,0000,,Yes, the illusions and mind \Nmeddling are not magic.
+Dialogue: 0,0:15:01.37,0:15:04.00,main,Hevee,0000,0000,0000,,They're the power of the Blessing \Nof Sensory Manipulation.
+Dialogue: 0,0:15:04.00,0:15:06.93,main,Kerioyl,0000,0000,0000,,I've never heard of a blessing like that.
+Dialogue: 0,0:15:06.93,0:15:10.40,main,Hevee,0000,0000,0000,,Hulemy, perhaps you have heard of it?
+Dialogue: 0,0:15:10.40,0:15:14.79,main,Hulemy,0000,0000,0000,,Yeah. As blessings go, I hear it's \Nabout as rare as Boxxo's barrier.
+Dialogue: 0,0:15:14.79,0:15:16.51,main,Hulemy,0000,0000,0000,,You're okay with me explaining it, Hevee?
+Dialogue: 0,0:15:16.51,0:15:18.58,main,Hevee,0000,0000,0000,,Sure, I do not mind.
+Dialogue: 0,0:15:18.58,0:15:24.84,main,Hulemy,0000,0000,0000,,This blessing lets you control someone's \Nsenses, such as sight, hearing, smell, and taste.
+Dialogue: 0,0:15:24.84,0:15:27.71,main,Hulemy,0000,0000,0000,,Looks like it can also control \Nthe sensation of pain.
+Dialogue: 0,0:15:27.71,0:15:28.81,main,Kerioyl,0000,0000,0000,,Wait a minute!
+Dialogue: 0,0:15:28.81,0:15:31.34,main,Kerioyl,0000,0000,0000,,Can it get rid of my son's pain?
+Dialogue: 0,0:15:31.34,0:15:36.48,main,Hevee,0000,0000,0000,,Unfortunately, I cannot use its \Nanalgesic effect on other people.
+Dialogue: 0,0:15:36.48,0:15:38.11,main,Kerioyl,0000,0000,0000,,Oh.
+Dialogue: 0,0:15:38.47,0:15:41.21,main,Hevee,0000,0000,0000,,I apologize for not meeting \Nyour expectations.
+Dialogue: 0,0:15:43.92,0:15:46.07,main,Aka,0000,0000,0000,,This is such a pain.
+Dialogue: 0,0:15:44.96,0:15:47.14,top,Shiro,0000,0000,0000,,I wish you'd hold back more!
+Dialogue: 0,0:15:47.14,0:15:49.28,main,Mishuel,0000,0000,0000,,You'd get away if I did.
+Dialogue: 0,0:15:49.28,0:15:51.02,main,Kerioyl,0000,0000,0000,,Filmina! Aka! Shiro!
+Dialogue: 0,0:15:51.02,0:15:51.90,main,Filmina,0000,0000,0000,,Right!
+Dialogue: 0,0:15:51.02,0:15:51.90,overlap,Aka,0000,0000,0000,,Yeah!
+Dialogue: 0,0:15:51.02,0:15:51.90,top,Shiro,0000,0000,0000,,Okay!
+Dialogue: 0,0:15:51.90,0:15:52.78,main,Kerioyl,0000,0000,0000,,Here goes!
+Dialogue: 0,0:15:52.78,0:15:55.16,italics,protagonist,0000,0000,0000,,What? Are they about to try something?
+Dialogue: 0,0:15:58.74,0:15:59.98,italics,protagonist,0000,0000,0000,,What's going on?!
+Dialogue: 0,0:15:59.98,0:16:01.91,italics,protagonist,0000,0000,0000,,He was fine just a moment ago!
+Dialogue: 0,0:16:01.91,0:16:03.16,main,Mishuel,0000,0000,0000,,Hevee!
+Dialogue: 0,0:16:03.16,0:16:05.29,italics,protagonist,0000,0000,0000,,I don't know what he did to Hevee,
+Dialogue: 0,0:16:05.29,0:16:08.54,italics,protagonist,0000,0000,0000,,but whatever they try,\NI'll repel it all with my barrier!
+Dialogue: 0,0:16:08.54,0:16:12.27,main,Kerioyl,0000,0000,0000,,Hevee's not the only one who's \Nbeen hiding what he can do!
+Dialogue: 0,0:16:14.21,0:16:16.34,italics,protagonist,0000,0000,0000,,Wha? But I didn't turn it off!
+Dialogue: 0,0:16:21.22,0:16:25.07,italics,protagonist,0000,0000,0000,,This is the spell Filmina used in \Nbattle against the crocodile fiends!
+Dialogue: 0,0:16:25.07,0:16:29.26,main,Kerioyl,0000,0000,0000,,I never thought I'd have to use the secret \Nweapon I was saving for the Netherlord.
+Dialogue: 0,0:16:32.17,0:16:33.95,main,Mishuel,0000,0000,0000,,Master Boxxo! Everyone!
+Dialogue: 0,0:16:34.54,0:16:36.32,main,Mishuel,0000,0000,0000,,I will give chase immediately!
+Dialogue: 0,0:16:35.69,0:16:36.84,top,Hulemy,0000,0000,0000,,Don't do it.
+Dialogue: 0,0:16:36.84,0:16:40.70,main,Hulemy,0000,0000,0000,,We don't know what the captain's power does, \Nso chasing him alone is too dangerous!
+Dialogue: 0,0:16:41.43,0:16:43.20,main,Lammis,0000,0000,0000,,First let's see to Hevee!
+Dialogue: 0,0:16:43.50,0:16:48.20,main,Hevee,0000,0000,0000,,They really got us. I suppose he's \Nnot the captain for nothing.
+Dialogue: 0,0:16:48.83,0:16:50.48,main,Shui,0000,0000,0000,,How can you be so calm?!
+Dialogue: 0,0:16:50.48,0:16:52.96,main,Shui,0000,0000,0000,,Were you putting on an act \Nso they could get away?!
+Dialogue: 0,0:16:52.96,0:16:54.80,main,Hevee,0000,0000,0000,,Perish the thought.
+Dialogue: 0,0:16:54.80,0:16:57.80,main,Hevee,0000,0000,0000,,I was immobilized by severe \Npain until a moment ago.
+Dialogue: 0,0:16:57.80,0:17:02.35,main,Hevee,0000,0000,0000,,Right now, I'm simply once again using \Nmy blessing to relieve the sensation.
+Dialogue: 0,0:17:02.35,0:17:06.51,main,Hulemy,0000,0000,0000,,A blessing that can turn off Sensory\NManipulation, and also Boxxo's barrier...
+Dialogue: 0,0:17:06.51,0:17:09.18,main,Hulemy,0000,0000,0000,,The captain's eyes were \Nglowing red back there.
+Dialogue: 0,0:17:09.18,0:17:11.69,main,Lammis,0000,0000,0000,,I saw them, too. They were bright red.
+Dialogue: 0,0:17:11.69,0:17:13.36,italics,Boxxo,0000,0000,0000,,Y-ea. Y-ea.
+Dialogue: 0,0:17:13.36,0:17:17.71,main,Hulemy,0000,0000,0000,,In that case, what comes to mind \Nis the Blessing of Eye-Breach.
+Dialogue: 0,0:17:17.71,0:17:21.11,main,Hulemy,0000,0000,0000,,It's practically a legend, and it \Nlets you negate other blessings.
+Dialogue: 0,0:17:21.11,0:17:24.59,italics,protagonist,0000,0000,0000,,The captain's Blessing of Eye-Breach \Nmeans serious trouble for me.
+Dialogue: 0,0:17:24.59,0:17:29.14,italics,protagonist,0000,0000,0000,,If I can't use my barrier or Telekinesis, \NI'm nothing but a convenient vending machine.
+Dialogue: 0,0:17:29.14,0:17:33.06,italics,protagonist,0000,0000,0000,,Oh, right. For a vending machine, \NI suppose that's fine.
+Dialogue: 0,0:17:33.06,0:17:35.89,main,Mishuel,0000,0000,0000,,We need to report this to the director.
+Dialogue: 0,0:17:35.89,0:17:38.68,main,Mishuel,0000,0000,0000,,Shall we return to the village for now?
+Dialogue: 0,0:17:38.68,0:17:40.55,main,Hulemy,0000,0000,0000,,Yeah, let's do that.
+Dialogue: 0,0:17:40.55,0:17:43.94,main,Shui,0000,0000,0000,,They took off and left their son behind.
+Dialogue: 0,0:17:44.23,0:17:47.77,main,Hevee,0000,0000,0000,,They must think we won't harm him.
+Dialogue: 0,0:17:47.77,0:17:50.32,main,Hevee,0000,0000,0000,,He has done nothing wrong, after all.
+Dialogue: 0,0:17:56.23,0:18:01.30,main,Director Bear,0000,0000,0000,,To get right to the point, I put Kerioyl \Nand the others on the wanted list.
+Dialogue: 0,0:18:01.86,0:18:04.46,main,Director Bear,0000,0000,0000,,To think they would betray us...
+Dialogue: 0,0:18:04.46,0:18:06.87,main,Director Bear,0000,0000,0000,,It would seem I was "naïve."
+Dialogue: 0,0:18:06.87,0:18:07.88,main,Director Bear,0000,0000,0000,,Sorry.
+Dialogue: 0,0:18:08.25,0:18:12.55,main,Shui,0000,0000,0000,,I wish they had talked it over with \Nus too, before making up their minds.
+Dialogue: 0,0:18:12.55,0:18:15.90,main,Hevee,0000,0000,0000,,The vice captain's circumstances \Nprobably had something to do with it.
+Dialogue: 0,0:18:15.90,0:18:18.00,main,Hevee,0000,0000,0000,,She isn't good at asking for help.
+Dialogue: 0,0:18:18.00,0:18:20.40,main,Shui,0000,0000,0000,,I still wish they'd talked to us!
+Dialogue: 0,0:18:20.40,0:18:22.47,main,Hevee,0000,0000,0000,,Yes. Me, too.
+Dialogue: 0,0:18:23.12,0:18:25.54,main,Hevee,0000,0000,0000,,The way they left their precious son behind
+Dialogue: 0,0:18:25.54,0:18:28.74,main,Hevee,0000,0000,0000,,might be our fool captain's \Nway of sending a message.
+Dialogue: 0,0:18:29.55,0:18:31.65,italics,protagonist,0000,0000,0000,,If only they hadn't felt \Nbacked into a corner...
+Dialogue: 0,0:18:32.65,0:18:35.67,italics,protagonist,0000,0000,0000,,I should probably feel angry that \Nthey've done something so treacherous,
+Dialogue: 0,0:18:35.67,0:18:38.54,italics,protagonist,0000,0000,0000,,but I just can't bring myself to.
+Dialogue: 0,0:18:38.91,0:18:42.54,main,Director Bear,0000,0000,0000,,Well, if we believe what Kerioyl said,
+Dialogue: 0,0:18:42.54,0:18:46.65,main,Director Bear,0000,0000,0000,,they'll likely go to the final \Nstratum and begin conquering it.
+Dialogue: 0,0:18:46.65,0:18:50.79,main,Mishuel,0000,0000,0000,,How do you suppose they mean \Nto travel between strata?
+Dialogue: 0,0:18:50.79,0:18:52.63,main,Hulemy,0000,0000,0000,,Good question.
+Dialogue: 0,0:18:52.63,0:18:57.02,main,Hulemy,0000,0000,0000,,The Netherlord might have some magic \Nitem for moving between strata.
+Dialogue: 0,0:18:57.02,0:19:01.30,main,Hulemy,0000,0000,0000,,Or they could simply use the transfer \Ncircles that are deep within each stratum.
+Dialogue: 0,0:19:01.30,0:19:04.33,italics,protagonist,0000,0000,0000,,Oh right, there's a stratum lord \Nin the depths of each stratum.
+Dialogue: 0,0:19:04.33,0:19:07.03,italics,protagonist,0000,0000,0000,,A transfer circle appears if you defeat it.
+Dialogue: 0,0:19:07.77,0:19:12.43,main,Hevee,0000,0000,0000,,However, I doubt we have to worry about \Nthem conquering the dungeon anytime soon.
+Dialogue: 0,0:19:12.43,0:19:14.07,main,Director Bear,0000,0000,0000,,What do you mean?
+Dialogue: 0,0:19:14.07,0:19:17.52,main,Hevee,0000,0000,0000,,The four of them are not \Npowerful enough alone.
+Dialogue: 0,0:19:17.52,0:19:22.57,main,Hevee,0000,0000,0000,,If they mean to outmaneuver the Netherlord, \Nthey'll need trustworthy comrades.
+Dialogue: 0,0:19:22.57,0:19:27.33,main,Hulemy,0000,0000,0000,,Which means, they'll likely try to win \Nsomeone over, or recruit acquaintances.
+Dialogue: 0,0:19:28.41,0:19:30.20,main,Hulemy,0000,0000,0000,,The two remaining Menagerie members!
+Dialogue: 0,0:19:30.20,0:19:32.57,main,Hevee,0000,0000,0000,,Those two are oddballs.
+Dialogue: 0,0:19:32.57,0:19:37.72,main,Hevee,0000,0000,0000,,If the captain can cajole or bribe them, \Nthey could very well end up aiding him.
+Dialogue: 0,0:19:37.72,0:19:40.60,main,Shui,0000,0000,0000,,Yeah, we can't rule that out.
+Dialogue: 0,0:19:40.60,0:19:45.09,italics,protagonist,0000,0000,0000,,If Hevee calls them oddballs, \Nwhat exactly are they like?
+Dialogue: 0,0:19:45.09,0:19:49.61,main,Director Bear,0000,0000,0000,,Which means that while we're restoring \Nthe peace on each stratum,
+Dialogue: 0,0:19:49.61,0:19:53.40,main,Director Bear,0000,0000,0000,,we should try to be the first to make \Ncontact with the remaining members,
+Dialogue: 0,0:19:53.40,0:19:55.09,main,Director Bear,0000,0000,0000,,and win them over to our side.
+Dialogue: 0,0:19:55.09,0:19:56.48,main,Hevee,0000,0000,0000,,There you have it.
+Dialogue: 0,0:19:56.48,0:19:59.67,main,Hevee,0000,0000,0000,,But while the two of them should \Nbe somewhere inside the dungeon,
+Dialogue: 0,0:19:59.67,0:20:02.65,main,Hevee,0000,0000,0000,,I don't know which stratum they are on.
+Dialogue: 0,0:20:02.65,0:20:08.12,main,Hevee,0000,0000,0000,,It had been my responsibility to locate them,\Nbut I was shut up inside the prison.
+Dialogue: 0,0:20:08.12,0:20:12.10,italics,protagonist,0000,0000,0000,,In the middle of an important mission, \Nhe was detained for acts of perversion.
+Dialogue: 0,0:20:12.37,0:20:15.64,main,Hulemy,0000,0000,0000,,In any case, we're in a bind right now.
+Dialogue: 0,0:20:15.64,0:20:17.50,main,Hulemy,0000,0000,0000,,We can't freely travel between strata.
+Dialogue: 0,0:20:17.50,0:20:20.68,main,Director Bear,0000,0000,0000,,Then let's go back to \NClearflow Lake stratum.
+Dialogue: 0,0:20:20.68,0:20:24.88,main,Director Bear,0000,0000,0000,,Restoration has only just begun. \NThere's a long list of things to do.
+Dialogue: 0,0:20:25.14,0:20:29.85,main,Lammis,0000,0000,0000,,He's right. Let's all go back \Nto Clearflow Lake stratum!
+Dialogue: 0,0:20:30.77,0:20:33.51,italics,protagonist,0000,0000,0000,,Too many different things \Nhappened on this stratum.
+Dialogue: 0,0:20:34.20,0:20:38.03,italics,protagonist,0000,0000,0000,,And it's sure been a crazy \Ntime to be a vending machine.
+Dialogue: 0,0:20:38.50,0:20:42.94,italics,protagonist,0000,0000,0000,,Here I am, doing something as important \Nas crushing the Netherlord's ambitions.
+Dialogue: 0,0:20:42.94,0:20:46.20,italics,protagonist,0000,0000,0000,,It would make sense if I were in \Nthe role of the legendary hero.
+Dialogue: 0,0:20:46.20,0:20:48.93,italics,protagonist,0000,0000,0000,,But I'm a vending machine.
+Dialogue: 0,0:20:49.56,0:20:53.27,italics,protagonist,0000,0000,0000,,Even so, my body might be inorganic, \Nbut my heart is human.
+Dialogue: 0,0:20:53.27,0:20:54.83,italics,protagonist,0000,0000,0000,,I want to save everyone.
+Dialogue: 0,0:20:54.83,0:20:57.84,main,Lammis,0000,0000,0000,,A lot's happened, but let's \Nfight on together, Boxxo.
+Dialogue: 0,0:20:57.84,0:20:59.26,italics,Boxxo,0000,0000,0000,,Hello there.
+Dialogue: 0,0:20:59.59,0:21:03.22,italics,protagonist,0000,0000,0000,,Well, I don't know how much I can \Nmanage as a vending machine,
+Dialogue: 0,0:21:03.22,0:21:07.46,italics,protagonist,0000,0000,0000,,but I'll devote all my electricity \Nto keeping her and myself together!
+Dialogue: 0,0:21:08.97,0:21:11.23,main,Hulemy,0000,0000,0000,,All right, I'm activating it.
+Dialogue: 0,0:21:12.72,0:21:14.09,main,Hulemy,0000,0000,0000,,Has it been tampered with?!
+Dialogue: 0,0:21:14.09,0:21:14.97,main,Lammis,0000,0000,0000,,Wh-What?!
+Dialogue: 0,0:21:14.97,0:21:16.84,main,Hulemy,0000,0000,0000,,Everyone get away from the transfer circle!
+Dialogue: 0,0:21:16.84,0:21:18.30,main,Shui,0000,0000,0000,,Except I can't move!
+Dialogue: 0,0:21:18.30,0:21:21.27,main,Lammis,0000,0000,0000,,Boxxo! Boxxo!
+Dialogue: 0,0:21:25.12,0:21:26.33,italics,protagonist,0000,0000,0000,,Where am I?
+Dialogue: 0,0:21:27.78,0:21:31.68,italics,protagonist,0000,0000,0000,,Did I get sent to some \Nother stratum by myself?
+Dialogue: 0,0:21:31.68,0:21:33.77,italics,protagonist,0000,0000,0000,,Based on what Hulemy was shouting,
+Dialogue: 0,0:21:33.77,0:21:36.99,italics,protagonist,0000,0000,0000,,something must have gone wrong \Nwith the transfer circle.
+Dialogue: 0,0:21:36.99,0:21:38.87,italics,protagonist,0000,0000,0000,,I wonder if everyone's okay.
+Dialogue: 0,0:21:38.87,0:21:40.97,italics,protagonist,0000,0000,0000,,And I'm concerned about Lammis.
+Dialogue: 0,0:21:42.27,0:21:45.66,italics,protagonist,0000,0000,0000,,Oh, I'd better move, or I'll be in \Nthe way if someone else transfers.
+Dialogue: 0,0:21:50.14,0:21:52.66,italics,protagonist,0000,0000,0000,,So, now what?
+Dialogue: 0,0:21:52.66,0:21:56.91,italics,protagonist,0000,0000,0000,,Should I find a way to open the door \Nand go out, or wait here instead?
+Dialogue: 0,0:22:00.19,0:22:02.19,italics,protagonist,0000,0000,0000,,Hulemy! Director Bear!
+Dialogue: 0,0:22:02.19,0:22:03.06,italics,protagonist,0000,0000,0000,,Lammis!
+Dialogue: 0,0:22:03.06,0:22:04.95,italics,protagonist,0000,0000,0000,,Where's Lammis?!
+Dialogue: 0,0:23:34.99,0:23:39.99,sign_2040_26_The_Vending_Mach,text (upper left),0000,0000,0000,,{\pos(50,60)\fs14}Next Time
+Dialogue: 0,0:23:34.99,0:23:39.99,sign_2040_26_The_Vending_Mach,text (lower right),0000,0000,0000,,{\an1\pos(435,300)\fs18}The Animals and the Girl
+Dialogue: 0,0:23:35.00,0:23:37.03,italicstop,Boxxo,0000,0000,0000,,You might win an extra item!
+Dialogue: 0,0:23:37.91,0:23:40.04,italicstop,Boxxo,0000,0000,0000,,I look forward to your next use.
+

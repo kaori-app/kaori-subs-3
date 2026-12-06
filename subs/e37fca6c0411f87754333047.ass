@@ -1,0 +1,389 @@
+[Script Info]
+Title: English (US)
+Original Script: Kitsune-HentaiBot [http://www.crunchyroll.com/user/HentaiBot]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+Timer: 0.0000
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Helvetica,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100.0,100.0,0.0,0.0,1,1,0.3,2,0010,0010,0018,1
+Style: top,Helvetica,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100.0,100.0,0.0,0.0,1,1,0.3,8,0010,0010,0018,0
+Style: italics,Helvetica,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,1,0,0,100.0,100.0,0.0,0.0,1,1,0.3,2,0010,0010,0018,0
+Style: italicstop,Helvetica,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,1,0,0,100.0,100.0,0.0,0.0,1,1,0.3,8,0010,0010,0018,0
+Style: flashback,Helvetica,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100.0,100.0,0.0,0.0,1,1,0.3,2,0010,0010,0018,1
+Style: flashback italics,Helvetica,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,1,0,0,100.0,100.0,0.0,0.0,1,1,0.3,2,0010,0010,0018,1
+Style: flashbacktop,Helvetica,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100.0,100.0,0.0,0.0,1,1,0.3,8,0020,0020,0018,0
+Style: flashbackitalicstop,Helvetica,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,1,0,0,100.0,100.0,0.0,0.0,1,1,0.3,8,0010,0010,0018,0
+Style: overlap,Helvetica,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100.0,100.0,0.0,0.0,1,1,0.3,2,0010,0010,0018,0
+Style: overlaptop,Helvetica,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100.0,100.0,0.0,0.0,1,1,0.3,8,0010,0010,0018,0
+Style: overlap italics,Helvetica,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,1,0,0,100.0,100.0,0.0,0.0,1,1,0.3,2,0010,0010,0018,0
+Style: main,Helvetica,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100.0,100.0,0.0,0.0,1,1,0.3,2,0010,0010,0018,1
+Style: sign_generic,Arial,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100.0,100.0,0.0,0.0,1,1,0.0,2,0010,0010,0010,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.50,0:00:04.75,sign_generic,Sign,0000,0000,0000,,{\pos(320,124.717)\b1\bord2\blur3\c&HF2FFF9&\3c&H92AEB9&\fs35}Day 102
+Dialogue: 0,0:00:01.31,0:00:04.75,italics,Ogrou,0000,0000,0000,,Six days after setting out \Nfrom the Kudel Woods...
+Dialogue: 0,0:00:04.75,0:00:09.16,italics,Ogrou,0000,0000,0000,,We've arrived at our destination: \NTrient, the garrison city.
+Dialogue: 0,0:00:12.01,0:00:18.52,sign_generic,Sign,0000,0000,0000,,{\alpha150\an7\bord4\p1\c&HDBE4DB&\fscx222\fscy220\pos(295.508,268)}m 0 0 l 100 0 100 31 0 31
+Dialogue: 0,0:00:12.01,0:00:18.52,sign_generic,Sign,0000,0000,0000,,{\fnTimes New Roman\fs20\b1\c&H000F0B&\bord0\an8\pos(407.022,275.378)}Sternbert Region,\N\NGarrison City of Trient
+Dialogue: 0,0:00:12.37,0:00:14.13,italicstop,Ogrou,0000,0000,0000,,And just like we had learned beforehand,
+Dialogue: 0,0:00:14.13,0:00:18.53,italicstop,Ogrou,0000,0000,0000,,demi-humans make up about 25 percent of the\N residential area population. More than usual.
+Dialogue: 0,0:00:18.53,0:00:20.87,Default,Soldier 1,0000,0000,0000,,Don't let the suspicious ogre into the town!
+Dialogue: 0,0:00:18.53,0:00:20.87,top,Soldier 2,0000,0000,0000,,Get the guards!
+Dialogue: 0,0:00:20.87,0:00:23.29,Default,Soldier 3,0000,0000,0000,,Have the residents take cover!
+Dialogue: 0,0:00:21.53,0:00:23.70,top,Soldier 4,0000,0000,0000,,What manner of vehicle is that?!
+Dialogue: 0,0:00:23.70,0:00:28.01,italics,Ogrou,0000,0000,0000,,Looks like an ogre with a party full of \Nhumans in tow comes across as suspicious.
+Dialogue: 0,0:02:05.78,0:02:11.42,italics,Ogrou,0000,0000,0000,,Our ex-merchant friends explained \Nthe situation in broad terms,
+Dialogue: 0,0:02:11.42,0:02:14.67,italics,Ogrou,0000,0000,0000,,which let us finally reach our lodgings.
+Dialogue: 0,0:02:15.57,0:02:20.08,italics,Ogrou,0000,0000,0000,,That was when I told the \Nhuman girls something important.
+Dialogue: 0,0:02:20.56,0:02:22.74,Default,Ogrou,0000,0000,0000,,While we're staying in town,
+Dialogue: 0,0:02:22.74,0:02:26.21,Default,Ogrou,0000,0000,0000,,I want you to decide if you want to \Nstay here or head back with me.
+Dialogue: 0,0:02:27.33,0:02:30.47,Default,Ogrou,0000,0000,0000,,I'll respect whatever you decide.
+Dialogue: 0,0:02:31.09,0:02:38.20,italics,Ogrou,0000,0000,0000,,Yeah. Considering they were attacked \Nduring their travels and forcibly abducted...
+Dialogue: 0,0:02:39.26,0:02:44.05,italics,Ogrou,0000,0000,0000,,If I'm being honest, I wouldn't \Nwant to let any of them go, but...
+Dialogue: 0,0:02:45.08,0:02:50.59,sign_generic,Sign,0000,0000,0000,,{\fnTimes New Roman\b1\c&H191C1B&\3c&HE2E5E2&\move(369.778,28.222,502.222,28.222)}Bare minimum disguise
+Dialogue: 0,0:02:45.61,0:02:50.59,italics,Ogrou,0000,0000,0000,,Afterward, the short-haired redhead \Nshowed me the guild building.
+Dialogue: 0,0:02:50.59,0:02:53.04,top,Older sister,0000,0000,0000,,Are you sure you want to pay so much?
+Dialogue: 0,0:02:51.38,0:02:55.59,italics,Ogrou,0000,0000,0000,,The others sold off the products \Nand raw materials we had gathered.
+Dialogue: 0,0:02:53.04,0:02:54.50,top,Older sister,0000,0000,0000,,Thank you.
+Dialogue: 0,0:02:54.50,0:02:55.59,top,Younger sister,0000,0000,0000,,This is great!
+Dialogue: 0,0:02:55.59,0:02:56.86,top,No-actor chatter,0000,0000,0000,,It's a monster!
+Dialogue: 0,0:02:56.32,0:02:59.09,italics,Ogrou,0000,0000,0000,,I was attacked a handful of times...
+Dialogue: 0,0:02:56.86,0:02:57.92,top,No-actor chatter,0000,0000,0000,,What's it doing here?!
+Dialogue: 0,0:02:59.55,0:03:01.05,italics,Ogrou,0000,0000,0000,,But I just knocked those people out.
+Dialogue: 0,0:03:01.05,0:03:04.67,Default,Ogrou,0000,0000,0000,,See, we're running a mercenary company...
+Dialogue: 0,0:03:04.67,0:03:06.60,italics,Ogrou,0000,0000,0000,,No good. She's out on her feet.
+Dialogue: 0,0:03:07.02,0:03:10.48,Default,Guild Chief,0000,0000,0000,,Now then, is this your first time \Ndoing business with us?
+Dialogue: 0,0:03:10.94,0:03:14.60,Default,Guild Chief,0000,0000,0000,,First, you'll need to be \Nregistered as adventurers.
+Dialogue: 0,0:03:14.60,0:03:16.62,Default,Red,0000,0000,0000,,I can handle the paperwork!
+Dialogue: 0,0:03:17.31,0:03:20.99,italics,Ogrou,0000,0000,0000,,Finally, we all met up and went shopping.
+Dialogue: 0,0:03:18.11,0:03:19.94,top,Dhami(unmarked),0000,0000,0000,,What a nice selection.
+Dialogue: 0,0:03:21.31,0:03:24.84,Default,Dhami(unmarked),0000,0000,0000,,We're going to go look at clothes.
+Dialogue: 0,0:03:24.84,0:03:26.00,Default,Dhami(unmarked),0000,0000,0000,,Are you coming, Ogrou?
+Dialogue: 0,0:03:26.00,0:03:29.11,Default,Ogrou,0000,0000,0000,,I wanna gather some intel.
+Dialogue: 0,0:03:30.13,0:03:35.63,italics,Ogrou,0000,0000,0000,,I made myself look how I did \Nin my past life as Tomokui Kanata.
+Dialogue: 0,0:03:36.70,0:03:40.50,Default,Ogrou,0000,0000,0000,,I'll disguise myself as a human and\N walk through town on my own.
+Dialogue: 0,0:03:40.50,0:03:41.64,Default,Dhami,0000,0000,0000,,Okay!
+Dialogue: 0,0:03:41.94,0:03:44.77,Default,Nekki,0000,0000,0000,,Is that guy really an ogre?
+Dialogue: 0,0:03:44.77,0:03:48.14,Default,Fuuki,0000,0000,0000,,At this point, thinking \Nabout it is a waste of time.
+Dialogue: 0,0:03:48.58,0:03:53.64,italics,Ogrou,0000,0000,0000,,Walking around town, I definitely heard rumors \Nabout a tattooed ogre all over the place.
+Dialogue: 0,0:03:53.64,0:03:55.97,Default,Person 1,0000,0000,0000,,He supposedly stopped \Nby the guild the other day!
+Dialogue: 0,0:03:55.97,0:03:57.25,Default,Persona 2,0000,0000,0000,,But he's a monster!
+Dialogue: 0,0:03:56.40,0:03:59.66,italics,Ogrou,0000,0000,0000,,Ogres definitely have a savage reputation.
+Dialogue: 0,0:03:57.25,0:03:59.66,top,Person 3,0000,0000,0000,,What if he starts going berserk?!
+Dialogue: 0,0:03:59.97,0:04:03.81,italics,Ogrou,0000,0000,0000,,I'm not gonna be able to advertise \Nmy company for a while at this rate.
+Dialogue: 0,0:04:04.66,0:04:05.55,Default,Unmarked BG,0000,0000,0000,,Thank you for coming.
+Dialogue: 0,0:04:05.55,0:04:06.47,Default,Unmarked BG,0000,0000,0000,,You bet.
+Dialogue: 0,0:04:06.47,0:04:08.15,Default,Unmarked BG,0000,0000,0000,,Ma'am, can I get one?
+Dialogue: 0,0:04:13.22,0:04:15.28,italics,Ogrou,0000,0000,0000,,Six of them...
+Dialogue: 0,0:04:17.72,0:04:21.30,italics,Narrator,0000,0000,0000,,Thief. Silent Stab. Smoke Bomb.
+Dialogue: 0,0:04:17.84,0:04:19.59,sign_generic,Sign,0000,0000,0000,,{\fnTimes New Roman\bord0\c&H1A1A13&\3c&H737373&\b1\an8\fade(300,300)}You Have Learned the Ability [Job: Thief]
+Dialogue: 0,0:04:19.59,0:04:20.38,sign_generic,Sign,0000,0000,0000,,{\fnTimes New Roman\bord0\c&H1A1A13&\3c&H737373&\b1\an8\fade(300,300)}You Have Learned the Ability [Silent Stab]
+Dialogue: 0,0:04:20.38,0:04:21.26,sign_generic,Sign,0000,0000,0000,,{\fnTimes New Roman\bord0\c&H1A1A13&\3c&H737373&\b1\an8\fade(300,300)}You Have Learned the Ability [Smoke Bomb]
+Dialogue: 0,0:04:24.84,0:04:27.80,italics,Ogrou,0000,0000,0000,,They've got rings?
+Dialogue: 0,0:04:28.41,0:04:31.06,italics,Ogrou,0000,0000,0000,,And all six of them have the same design.
+Dialogue: 0,0:04:31.68,0:04:34.51,italics,Ogrou,0000,0000,0000,,Do they work for a large organization?
+Dialogue: 0,0:04:34.51,0:04:36.32,Default,Boy Knight,0000,0000,0000,,This wasn't our deal!
+Dialogue: 0,0:04:36.73,0:04:39.82,Default,Boy Knight,0000,0000,0000,,You said you'd release her \Nonce I paid the ransom!
+Dialogue: 0,0:04:39.82,0:04:44.97,Default,Man 1,0000,0000,0000,,Quit being naïve, kid. That chump \Nchange isn't gonna get anyone free.
+Dialogue: 0,0:04:45.51,0:04:50.00,Default,Man 1,0000,0000,0000,,Now, do you really want your precious \Nmistress to get some rough treatment?
+Dialogue: 0,0:04:50.00,0:04:51.18,Default,Boy Knight,0000,0000,0000,,You can't!
+Dialogue: 0,0:04:51.18,0:04:54.96,Default,Man 1,0000,0000,0000,,Three times what you just paid us \Nmight get us to consider letting her go!
+Dialogue: 0,0:04:54.96,0:04:55.99,Default,Boy Kngiht,0000,0000,0000,,T-Triple?!
+Dialogue: 0,0:04:55.99,0:04:59.62,italics,Ogrou,0000,0000,0000,,Those rings... are these guys \Npart of the same crew?
+Dialogue: 0,0:04:59.62,0:05:00.83,Default,Boy knight,0000,0000,0000,,Enough of this!
+Dialogue: 0,0:05:00.83,0:05:03.70,Default,Boy knight,0000,0000,0000,,You will take me to the princess, or else!
+Dialogue: 0,0:05:03.70,0:05:04.77,italics,Ogrou,0000,0000,0000,,A princess?
+Dialogue: 0,0:05:04.77,0:05:07.60,italics,Ogrou,0000,0000,0000,,This sounds like real trouble.
+Dialogue: 0,0:05:09.10,0:05:10.81,Default,Boy 1,0000,0000,0000,,Don't worry about it, kiddo.
+Dialogue: 0,0:05:10.81,0:05:13.79,Default,Boy 1,0000,0000,0000,,We'll get in contact with your people \Nabout the deal later...
+Dialogue: 0,0:05:14.10,0:05:17.11,Default,Boy 1,0000,0000,0000,,When we send them your carcass!
+Dialogue: 0,0:05:21.53,0:05:26.65,italics,Ogrou,0000,0000,0000,,I had one of my replicants infect them. \NThat'll help me learn where their hideout is.
+Dialogue: 0,0:05:28.23,0:05:30.50,Default,Boy Knight,0000,0000,0000,,Why did you let them leave alive?!
+Dialogue: 0,0:05:30.50,0:05:32.97,Default,Boy Knight,0000,0000,0000,,What is there to be gained \Nfrom showing mercy to filth?!
+Dialogue: 0,0:05:32.97,0:05:34.10,Default,Boy Knight,0000,0000,0000,,You could've cast judgment on—
+Dialogue: 0,0:05:34.10,0:05:35.11,Default,Ogrou,0000,0000,0000,,Shut up!
+Dialogue: 0,0:05:35.71,0:05:39.52,Default,Ogrou,0000,0000,0000,,Where do you get off lecturing \Nthe guy who just saved you?
+Dialogue: 0,0:05:39.52,0:05:41.90,Default,Ogrou,0000,0000,0000,,Besides, I let those guys go for a reason.
+Dialogue: 0,0:05:45.03,0:05:47.77,Default,Ogrou,0000,0000,0000,,If this is the kind of trouble \Nyou need to keep secret,
+Dialogue: 0,0:05:47.77,0:05:50.33,Default,Ogrou,0000,0000,0000,,then talk into the card. Call for me.
+Dialogue: 0,0:05:50.64,0:05:53.63,Default,Ogrou,0000,0000,0000,,You won't wanna let anyone \Nknow about it, though.
+Dialogue: 0,0:05:56.06,0:05:58.08,Default,Boy Knight,0000,0000,0000,,Wh-Who in the world are you?!
+Dialogue: 0,0:05:59.78,0:06:03.09,Default,Ogrou,0000,0000,0000,,Just a mercenary. See ya.
+Dialogue: 0,0:06:04.93,0:06:06.29,italics,Ogrou,0000,0000,0000,,That night...
+Dialogue: 0,0:06:07.03,0:06:12.00,Default,Boy Knight,0000,0000,0000,,The fact that the princess had been \Nstaying in town was a secret.
+Dialogue: 0,0:06:12.00,0:06:16.39,Default,Boy Knight,0000,0000,0000,,And she used that to her advantage \Nto escape our protection...
+Dialogue: 0,0:06:16.39,0:06:19.04,Default,Boy Knight,0000,0000,0000,,before getting kidnapped \Nby those people from before.
+Dialogue: 0,0:06:19.34,0:06:22.72,Default,Ogrou,0000,0000,0000,,That won't be a problem. \NI know where to find them.
+Dialogue: 0,0:06:22.72,0:06:24.82,Default,Boy Knight,0000,0000,0000,,You do?!
+Dialogue: 0,0:06:24.82,0:06:25.81,Default,Ogrou,0000,0000,0000,,Yeah.
+Dialogue: 0,0:06:26.59,0:06:30.11,italics,Ogrou,0000,0000,0000,,Their hideout is a vacant house \Non the outskirts of town.
+Dialogue: 0,0:06:30.11,0:06:32.56,italics,Ogrou,0000,0000,0000,,It used to be the villa of some noble.
+Dialogue: 0,0:06:36.56,0:06:37.34,Default,Kidnappers,0000,0000,0000,,What the—
+Dialogue: 0,0:06:37.34,0:06:38.10,Default,Kidnappers,0000,0000,0000,,Whoa...
+Dialogue: 0,0:06:44.17,0:06:45.48,Default,Boy Knight,0000,0000,0000,,Princess...
+Dialogue: 0,0:06:46.45,0:06:47.65,Default,Boy Knight,0000,0000,0000,,Princess!
+Dialogue: 0,0:06:48.95,0:06:52.87,italics,Ogrou,0000,0000,0000,,Looks like this whole thing was planned out.
+Dialogue: 0,0:06:53.45,0:06:56.00,italics,Ogrou,0000,0000,0000,,There's a lot of friction \Nwithin the kingdom
+Dialogue: 0,0:06:56.00,0:06:59.46,italics,Ogrou,0000,0000,0000,,that's centered on this tomboy princess.
+Dialogue: 0,0:06:59.74,0:07:03.69,Default,Ogrou,0000,0000,0000,,Hey, kid. Don't tell anyone \Nabout this, okay?
+Dialogue: 0,0:07:04.73,0:07:08.12,Default,Ogrou,0000,0000,0000,,You tell them the princess was the one \Nwho arranged for the kidnapping,
+Dialogue: 0,0:07:08.12,0:07:11.22,Default,Ogrou,0000,0000,0000,,and you went along with it \Nbecause she forced you.
+Dialogue: 0,0:07:11.22,0:07:12.60,Default,Boy Knight,0000,0000,0000,,But...
+Dialogue: 0,0:07:13.97,0:07:18.71,Default,Boy Knight,0000,0000,0000,,Shouldn't I at least tell \NHis Highness the truth?
+Dialogue: 0,0:07:18.71,0:07:23.11,Default,Boy Knight,0000,0000,0000,,Knowing about this could help \Nmake sure that it never happens again!
+Dialogue: 0,0:07:27.00,0:07:31.72,Default,Genki,0000,0000,0000,,If this incident ever comes to light, \Nyou will face a most dreadful punishment.
+Dialogue: 0,0:07:32.42,0:07:35.75,Default,Genki,0000,0000,0000,,I'd advise you to go along with her story \Nand let that be the end of it.
+Dialogue: 0,0:07:37.67,0:07:40.53,Default,Ogrou,0000,0000,0000,,Alright, that oughta do it.
+Dialogue: 0,0:07:40.53,0:07:43.25,italics,Ogrou,0000,0000,0000,,I made good use of Genki's hypnotism.
+Dialogue: 0,0:07:44.44,0:07:49.54,italics,Ogrou,0000,0000,0000,,And we left the scene before \Nthe boy came to his senses.
+Dialogue: 0,0:07:51.51,0:07:55.52,sign_generic,Sign,0000,0000,0000,,{\pos(320,124.717)\b1\bord2\blur3\c&HF2FFF9&\3c&H92AEB9&\fs35}Day 103
+Dialogue: 0,0:07:52.29,0:07:55.52,italics,Seiji,0000,0000,0000,,Big Brother Ogrou! It's me! Seiji!
+Dialogue: 0,0:07:55.52,0:07:57.74,Default,Ogrou,0000,0000,0000,,Hey, what's up, Seiji?
+Dialogue: 0,0:07:57.74,0:08:00.52,italics,Seiji,0000,0000,0000,,One of our Prayers has important news!
+Dialogue: 0,0:08:00.52,0:08:04.18,Default,Seiji,0000,0000,0000,,Some goblins and hobgoblins were born today!
+Dialogue: 0,0:08:04.59,0:08:06.62,Default,Seiji,0000,0000,0000,,The children and their \Nmothers are all healthy!
+Dialogue: 0,0:08:06.62,0:08:08.53,italics,Ogrou,0000,0000,0000,,Hey, that is good news!
+Dialogue: 0,0:08:08.87,0:08:11.69,italics,Ogrou,0000,0000,0000,,I'm glad to hear about \Nthe next generation being born,
+Dialogue: 0,0:08:11.69,0:08:16.03,italics,Ogrou,0000,0000,0000,,but before we set out today, \NI'm gonna get an answer from the girls.
+Dialogue: 0,0:08:16.03,0:08:18.79,italics,Ogrou,0000,0000,0000,,I just hope that's good news, too.
+Dialogue: 0,0:08:20.84,0:08:22.79,Default,Younger Sister,0000,0000,0000,,We're honestly not sure \Nwhy you bothered asking.
+Dialogue: 0,0:08:22.79,0:08:26.80,Default,Younger Sister,0000,0000,0000,,We're all packed up and ready to go home!
+Dialogue: 0,0:08:26.80,0:08:29.93,Default,Older Sister,0000,0000,0000,,There's a lot of recipes \Nwe haven't tried yet.
+Dialogue: 0,0:08:29.93,0:08:31.80,Default,Older Sister,0000,0000,0000,,I hope you'll enjoy them!
+Dialogue: 0,0:08:31.80,0:08:35.81,Default,Red,0000,0000,0000,,I wanna eat a bunch of \Nnew prey with you, Ogrou!
+Dialogue: 0,0:08:35.81,0:08:39.31,Default,Alchemist,0000,0000,0000,,And I'm still in the middle of brewing \Na new liquor that's tailored to your tastes.
+Dialogue: 0,0:08:39.60,0:08:43.31,Default,Smith,0000,0000,0000,,Let's think of some more uses \Nfor mythril together.
+Dialogue: 0,0:08:48.38,0:08:50.82,Default,Ogrou,0000,0000,0000,,Girls... thank you.
+Dialogue: 0,0:08:52.73,0:08:54.58,Default,Rubilia,0000,0000,0000,,You've kept me waiting long enough.
+Dialogue: 0,0:08:54.97,0:08:56.58,Default,Rubilia,0000,0000,0000,,Now, at last, you arrive.
+Dialogue: 0,0:08:56.58,0:09:01.74,Default,Rubilia,0000,0000,0000,,I was fast asleep last night \Nand unable to speak to you,
+Dialogue: 0,0:09:01.74,0:09:05.17,Default,Rubilia,0000,0000,0000,,but I take it you are \Nthe ogre who liberated me?
+Dialogue: 0,0:09:05.17,0:09:06.59,Default,Rubilia,0000,0000,0000,,You have my thanks.
+Dialogue: 0,0:09:06.59,0:09:08.99,Default,Red,0000,0000,0000,,Ogrou, who's this girl?
+Dialogue: 0,0:09:08.99,0:09:10.92,Default,Rubilia,0000,0000,0000,,Oh, I haven't said...
+Dialogue: 0,0:09:10.92,0:09:14.73,Default,Rubilia,0000,0000,0000,,I'm the first daughter of the \NSternbert Kingdom's first queen consort,
+Dialogue: 0,0:09:14.73,0:09:17.99,Default,Rubilia,0000,0000,0000,,Rubilia Eis Fol Sternbert!
+Dialogue: 0,0:09:20.35,0:09:25.65,Default,Boy Knight,0000,0000,0000,,Forgive me! She was insistent \Nabout thanking you in person...
+Dialogue: 0,0:09:25.65,0:09:27.29,Default,Ogrou,0000,0000,0000,,You've got a tough job, huh?
+Dialogue: 0,0:09:27.29,0:09:28.94,Default,Rubilia,0000,0000,0000,,From what I've been told,
+Dialogue: 0,0:09:29.36,0:09:32.29,Default,Rubilia,0000,0000,0000,,you're in command of a\N mercenary company, yes?
+Dialogue: 0,0:09:32.29,0:09:35.87,Default,Rubilia,0000,0000,0000,,I have come in person to assign you a job.
+Dialogue: 0,0:09:36.90,0:09:39.28,Default,Rubilia,0000,0000,0000,,Commander of Parabellum, Ogrou...
+Dialogue: 0,0:09:40.62,0:09:44.44,Default,Rubilia,0000,0000,0000,,You are to escort me \Nto the royal capital of Oswell!
+Dialogue: 0,0:09:46.01,0:09:48.88,italics,Ogrou,0000,0000,0000,,What is it? There's something \Nabout her tone of voice...
+Dialogue: 0,0:09:49.76,0:09:54.55,italics,Ogrou,0000,0000,0000,,She doesn't flinch at the sight of me at all \Nand talks like someone well past her age...
+Dialogue: 0,0:09:54.55,0:09:57.47,italics,Ogrou,0000,0000,0000,,To say nothing of this weird, \Ncharm-like power I sense.
+Dialogue: 0,0:09:58.32,0:10:01.00,italics,Ogrou,0000,0000,0000,,Who in the world is this girl?
+Dialogue: 0,0:10:02.86,0:10:03.91,Default,Ogrou,0000,0000,0000,,Not happening!
+Dialogue: 0,0:10:04.90,0:10:06.30,Default,Rubilia,0000,0000,0000,,Wh-Why not?
+Dialogue: 0,0:10:06.30,0:10:08.90,Default,Ogrou,0000,0000,0000,,You've got your own guards, don't you?
+Dialogue: 0,0:10:08.90,0:10:13.15,Default,Rubilia,0000,0000,0000,,They're no good! \NBores, every last one of them!
+Dialogue: 0,0:10:13.15,0:10:16.16,Default,Ogrou,0000,0000,0000,,We've got our own stuff to deal with!
+Dialogue: 0,0:10:16.61,0:10:21.09,italics,Ogrou,0000,0000,0000,,I get it. That explains how she was \Nable to slip out without anyone noticing.
+Dialogue: 0,0:10:21.09,0:10:24.67,italics,Ogrou,0000,0000,0000,,I thought I'd take the chance \Nto give her a good lecturing, but...
+Dialogue: 0,0:10:26.09,0:10:28.98,Default,Rubilia,0000,0000,0000,,You're the first to ever \Nlecture me like this!
+Dialogue: 0,0:10:26.09,0:10:28.98,italicstop,Ogrou,0000,0000,0000,,...It didn't have any effect.
+Dialogue: 0,0:10:28.98,0:10:31.25,Default,Rubilia,0000,0000,0000,,You're every bit as amusing as I thought!
+Dialogue: 0,0:10:31.98,0:10:35.96,Default,Boy Knight,0000,0000,0000,,In terms of payment, we're prepared \Nto offer you a gold plate.
+Dialogue: 0,0:10:36.43,0:10:40.41,Default,Boy Knight,0000,0000,0000,,Although... if you're unable to accept, \Nthen I suppose it's fine...
+Dialogue: 0,0:10:40.93,0:10:41.96,Default,Smith,0000,0000,0000,,Accept, Ogrou!
+Dialogue: 0,0:10:41.96,0:10:44.21,Default,Alchemist,0000,0000,0000,,A gold plate is worth 1,000,000 gold coins!
+Dialogue: 0,0:10:44.21,0:10:45.83,Default,Older Sister,0000,0000,0000,,That's the market value!
+Dialogue: 0,0:10:45.83,0:10:47.43,Default,Younger Sister,0000,0000,0000,,You have to accept!
+Dialogue: 0,0:10:47.43,0:10:49.94,italics,Ogrou,0000,0000,0000,,The economics here seem off!
+Dialogue: 0,0:10:50.31,0:10:53.32,italics,Ogrou,0000,0000,0000,,And I am pretty interested \Nin the royal capital...
+Dialogue: 0,0:10:53.32,0:10:56.45,italics,Ogrou,0000,0000,0000,,So, I put our return home on hold, \Nand accepted the job.
+Dialogue: 0,0:10:57.91,0:11:00.45,Default,Rubilia,0000,0000,0000,,We'll be waiting at the gate, then.
+Dialogue: 0,0:11:00.77,0:11:06.22,italics,Ogrou,0000,0000,0000,,That said, I think the amount of money \Ninvolved had me making a bad call.
+Dialogue: 0,0:11:08.82,0:11:12.36,Default,Ogrou,0000,0000,0000,,I should probably ask... \Nwhat happened to your guards?
+Dialogue: 0,0:11:12.36,0:11:14.45,Default,Rubilia,0000,0000,0000,,I left them behind, as planned!
+Dialogue: 0,0:11:14.84,0:11:15.85,Default,Ogrou,0000,0000,0000,,Kid!
+Dialogue: 0,0:11:15.85,0:11:18.61,Default,Boy Knight,0000,0000,0000,,I'm so sorry, sir! The princess \Nwould not be convinced!
+Dialogue: 0,0:11:18.61,0:11:19.85,Default,Ogrou,0000,0000,0000,,Aw, come on!
+Dialogue: 0,0:11:20.16,0:11:24.72,top,Knights,0000,0000,0000,,Princess? Princess!
+Dialogue: 0,0:11:21.55,0:11:24.72,italics,Ogrou,0000,0000,0000,,Her guards are probably panicking, \Ntrying to find her...
+Dialogue: 0,0:11:24.72,0:11:28.81,italics,Ogrou,0000,0000,0000,,And if I get found out, I'm probably \Ngonna be made out to be a kidnapper!
+Dialogue: 0,0:11:28.81,0:11:31.55,Default,Dhami,0000,0000,0000,,O-Ogrou, what're we gonna do?
+Dialogue: 0,0:11:32.92,0:11:35.87,Default,Ogrou,0000,0000,0000,,However this shakes out, \Nit's not my fault, dammit!
+Dialogue: 0,0:11:35.87,0:11:37.81,Default,Rubilia,0000,0000,0000,,Yes, very good!
+Dialogue: 0,0:11:43.17,0:11:46.61,italics,Ogrou,0000,0000,0000,,It's not like I can break a\N contract after I've accepted it...
+Dialogue: 0,0:11:48.58,0:11:51.20,Default,Rubilia,0000,0000,0000,,So swift! What exactly is this?
+Dialogue: 0,0:11:51.20,0:11:53.15,Default,Ogrou,0000,0000,0000,,The skeleton centipede.
+Dialogue: 0,0:11:55.06,0:11:57.94,Default,Rubilia,0000,0000,0000,,And what manner of creature \Nis that fuzzy thing?
+Dialogue: 0,0:11:59.75,0:12:02.85,Default,Ogrou,0000,0000,0000,,I think that's a herd of boffalo.
+Dialogue: 0,0:12:03.71,0:12:05.96,Default,Ogrou,0000,0000,0000,,Boffalo are supposed to \Nbe high-quality meat,
+Dialogue: 0,0:12:05.96,0:12:09.30,Default,Ogrou,0000,0000,0000,,and their horns are valuable as medicine.
+Dialogue: 0,0:12:09.85,0:12:11.61,Default,Ogrou,0000,0000,0000,,Let's do this!
+Dialogue: 0,0:12:16.90,0:12:19.78,sign_generic,,0000,0000,0000,,{\b1\fs25\fnGeorgia\bord0\c&H000006&\pos(320,278.889)}Boffalo Steak
+Dialogue: 0,0:12:20.75,0:12:21.93,Default,Ogrou,0000,0000,0000,,Nice!
+Dialogue: 0,0:12:22.28,0:12:27.54,italics,Ogrou,0000,0000,0000,,And now the skeleton centipede is a\N little less conspicuous disguised as a coach.
+Dialogue: 0,0:12:23.73,0:12:26.36,top,Ogrou,0000,0000,0000,,Boffalo meat is good as hell!
+Dialogue: 0,0:12:30.42,0:12:33.62,italics,Ogrou,0000,0000,0000,,This is a higher form of\N horn rabbit, a blade rabbit.
+Dialogue: 0,0:12:44.22,0:12:47.17,Default,Red,0000,0000,0000,,Alright! I think I got a bit stronger!
+Dialogue: 0,0:12:45.75,0:12:50.04,top,Ogrou,0000,0000,0000,,She needs to do that kind of thing, \Nbeing a Noir Soldat...
+Dialogue: 0,0:12:50.04,0:12:51.08,Default,Yoy Knight,0000,0000,0000,,Princess!
+Dialogue: 0,0:12:51.73,0:12:53.98,Default,Yoy Knight,0000,0000,0000,,Please get away from there, Princess!
+Dialogue: 0,0:12:53.98,0:12:57.19,Default,Rubilia,0000,0000,0000,,Look at how round and adorable it is!
+Dialogue: 0,0:12:57.61,0:12:58.61,Default,Boy Knight,0000,0000,0000,,Princess!
+Dialogue: 0,0:12:59.14,0:13:03.78,italics,Ogrou,0000,0000,0000,,Babysitting the tomboy princess \Nhas been a pain from day one.
+Dialogue: 0,0:13:04.13,0:13:06.87,italics,Ogrou,0000,0000,0000,,She nearly fell off the skeleton centipede...
+Dialogue: 0,0:13:06.87,0:13:09.24,italics,Ogrou,0000,0000,0000,,She surprised the sisters \Nwhile they were cooking.
+Dialogue: 0,0:13:10.63,0:13:14.88,Default,Ogrou,0000,0000,0000,,You oughta be able to imagine what happens \Nif you scare someone who has a knife!
+Dialogue: 0,0:13:15.38,0:13:18.00,sign_generic,Sign,0000,0000,0000,,{\pos(320,124.717)\b1\bord2\blur3\c&HF2FFF9&\3c&H92AEB9&\fs35}Day 104
+Dialogue: 0,0:13:16.49,0:13:18.00,italics,Ogrou,0000,0000,0000,,Our journey continues.
+Dialogue: 0,0:13:18.47,0:13:21.32,Default,Ogrou,0000,0000,0000,,A shelled turtle snake.
+Dialogue: 0,0:13:21.63,0:13:24.50,Default,Ogrou,0000,0000,0000,,There are 88 of them in this nest.
+Dialogue: 0,0:13:24.50,0:13:26.94,Default,Ogrou,0000,0000,0000,,Hey, could you guys help out?
+Dialogue: 0,0:13:26.94,0:13:29.43,top,Nekki,0000,0000,0000,,Why the hell should we?!
+Dialogue: 0,0:13:27.18,0:13:36.15,sign_generic,Sign; in order of appearence,0000,0000,0000,,{\fnTimes New Roman\b1\fade(200,1)\c&H0C1215&\3c&HC2C0DA&\pos(537.778,275)\fs25}Nekki
+Dialogue: 0,0:13:29.43,0:13:33.79,top,Fuuki,0000,0000,0000,,Just give it up. You're the one \Nwho encouraged him to go digging.
+Dialogue: 0,0:13:29.43,0:13:36.15,sign_generic,Sign; in order of appearence,0000,0000,0000,,{\fnTimes New Roman\b1\fade(200,1)\c&H0C1215&\3c&HC4D6D5&\fs25\pos(320,275)}Fuuki
+Dialogue: 0,0:13:31.69,0:13:36.15,sign_generic,Sign; in order of appearence,0000,0000,0000,,{\fnTimes New Roman\b1\fade(200,1)\c&H0C1215&\3c&HDFE0E1&\fs25\pos(97.778,275)}Genki
+Dialogue: 0,0:13:33.79,0:13:37.08,top,Genki,0000,0000,0000,,D-Do I really need to help out with this?
+Dialogue: 0,0:13:37.08,0:13:39.90,Default,Ogrou,0000,0000,0000,,We'll get them all at once. \NEverybody get ready...
+Dialogue: 0,0:13:39.90,0:13:41.02,Default,Ogrou,0000,0000,0000,,There!
+Dialogue: 0,0:13:42.40,0:13:45.41,Default,Ogrou,0000,0000,0000,,Sisters! Get the sauce \Nand liquor I told you about!
+Dialogue: 0,0:13:45.41,0:13:46.66,Default,Older Sister,0000,0000,0000,,One second!
+Dialogue: 0,0:13:49.66,0:13:52.16,Default,Rubilia,0000,0000,0000,,I apologize for earlier.
+Dialogue: 0,0:13:52.16,0:13:54.12,Default,Rubilia,0000,0000,0000,,Let me help, to make amends.
+Dialogue: 0,0:13:55.38,0:13:56.67,Default,Older Sister,0000,0000,0000,,Thank you.
+Dialogue: 0,0:13:59.96,0:14:03.17,top,Ogrou,0000,0000,0000,,Here we go! Specially prepared by me, \Nbroiled snake with soy sauce!
+Dialogue: 0,0:13:59.96,0:14:03.17,sign_generic,Sign,0000,0000,0000,,{\b1\fs25\fnGeorgia\bord0\c&H010201&\pos(320,278.889)\fade(200,1)}Turtle Snake Broiled With Soy Sauce
+Dialogue: 0,0:14:03.90,0:14:05.12,Default,Nekki,0000,0000,0000,,This is fantastic!
+Dialogue: 0,0:14:05.12,0:14:06.47,top,Fuuki,0000,0000,0000,,Wow!
+Dialogue: 0,0:14:05.12,0:14:06.47,Default,Dhami,0000,0000,0000,,It goes so good with the drinks!
+Dialogue: 0,0:14:06.47,0:14:08.66,Default,Red,0000,0000,0000,,How do you even come up \Nwith dishes like this?
+Dialogue: 0,0:14:15.08,0:14:18.21,italics,Ogrou,0000,0000,0000,,She knows how dangerous monsters \Nand this vehicle are
+Dialogue: 0,0:14:18.21,0:14:21.55,italics,Ogrou,0000,0000,0000,,but still does whatever \Nher curiosity leads her to.
+Dialogue: 0,0:14:21.55,0:14:24.29,italics,Ogrou,0000,0000,0000,,It's like she's trying to experience \Nas much as she can
+Dialogue: 0,0:14:24.29,0:14:27.20,italics,Ogrou,0000,0000,0000,,of the outside world as she can, \Nfor the first time ever.
+Dialogue: 0,0:14:24.75,0:14:26.02,top,Boy Knight,0000,0000,0000,,Princess!
+Dialogue: 0,0:14:28.92,0:14:34.20,italics,Ogrou,0000,0000,0000,,In a single day, my shoulder has apparently \Nbecome the tomboy princess' throne...
+Dialogue: 0,0:14:35.74,0:14:38.94,Default,Boy Knight,0000,0000,0000,,I've served the princess from an early age.
+Dialogue: 0,0:14:39.63,0:14:43.45,italics,Boy Knight,0000,0000,0000,,From what he tells me, \Nhe's a legit knight of the kingdom,
+Dialogue: 0,0:14:43.45,0:14:46.33,italics,Boy Knight,0000,0000,0000,,so I decided to have him \Njoin our morning training.
+Dialogue: 0,0:14:46.33,0:14:49.10,Default,Rubilia,0000,0000,0000,,Interesting! I shall join you as well!
+Dialogue: 0,0:14:49.10,0:14:53.07,Default,Boy Knight,0000,0000,0000,,You can't, Princess! This isn't a game!
+Dialogue: 0,0:14:53.07,0:14:56.36,Default,Rubilia,0000,0000,0000,,I realize that! I would \Ntry my hand, nonetheless.
+Dialogue: 0,0:14:56.36,0:14:58.90,Default,Rubilia,0000,0000,0000,,It may be valuable some day!
+Dialogue: 0,0:15:00.02,0:15:01.90,Default,Ogrou,0000,0000,0000,,If you insist...
+Dialogue: 0,0:15:02.51,0:15:03.90,Default,Rubilia,0000,0000,0000,,You have my gratitude!
+Dialogue: 0,0:15:07.57,0:15:12.27,italics,Ogrou,0000,0000,0000,,Like I thought, the boy knight's been reliant \Non leveling up and the benefits of his job.
+Dialogue: 0,0:15:12.27,0:15:15.42,italics,Ogrou,0000,0000,0000,,I beat into him the fact that, \Nat the end of the day,
+Dialogue: 0,0:15:15.42,0:15:18.42,italics,Ogrou,0000,0000,0000,,you can only really rely on your own body.
+Dialogue: 0,0:15:19.78,0:15:23.92,italics,Ogrou,0000,0000,0000,,And off to the side, the tomboy princess \Nwas earnestly doing practice swings...
+Dialogue: 0,0:15:25.08,0:15:28.20,italics,Ogrou,0000,0000,0000,,Something she said stuck with me.
+Dialogue: 0,0:15:29.25,0:15:32.45,italics,Ogrou,0000,0000,0000,,As we passed through a mountain pass \Nbeyond hill country,
+Dialogue: 0,0:15:32.45,0:15:34.93,italics,Ogrou,0000,0000,0000,,we discussed our route for the next day.
+Dialogue: 0,0:15:35.43,0:15:38.41,Default,Boy Knight,0000,0000,0000,,Following the cliffs would be \Nthe shortest route,
+Dialogue: 0,0:15:38.41,0:15:40.64,Default,Boy Knight,0000,0000,0000,,but it's also the most dangerous.
+Dialogue: 0,0:15:40.64,0:15:44.44,Default,Boy Knight,0000,0000,0000,,I recommend taking the longer \Nroad along the river.
+Dialogue: 0,0:15:44.44,0:15:48.03,Default,Smith,0000,0000,0000,,Isn't the cliffside road where the \Nfalaise eagles make their nest?
+Dialogue: 0,0:15:48.03,0:15:49.20,Default,Boy Knight,0000,0000,0000,,Correct.
+Dialogue: 0,0:15:49.20,0:15:51.20,Default,Ogrou,0000,0000,0000,,What's a falaise eagle?
+Dialogue: 0,0:15:51.20,0:15:54.33,Default,Boy Knight,0000,0000,0000,,The strongest race of creatures \Nin these mountains.
+Dialogue: 0,0:15:54.33,0:15:58.67,Default,Boy Knight,0000,0000,0000,,Not only are they fast, but they also have \Na paralytic toxin in their talons.
+Dialogue: 0,0:15:59.60,0:16:04.79,Default,Boy Knight,0000,0000,0000,,On top of that, their leader-class—the \Njade eagle—has the power of a blessing...
+Dialogue: 0,0:16:05.84,0:16:10.37,Default,Alchemist,0000,0000,0000,,If we encounter a jade eagle, \Nwe'll all be hunted down.
+Dialogue: 0,0:16:10.37,0:16:13.10,Default,Ogrou,0000,0000,0000,,So, there's a big shot \Nlike that around here...
+Dialogue: 0,0:16:13.55,0:16:18.03,Default,Smith,0000,0000,0000,,It's a good thing we have \Nthe info we need for a safe trip.
+Dialogue: 0,0:16:18.03,0:16:19.60,Default,Ogrou,0000,0000,0000,,Alright, that settles it!
+Dialogue: 0,0:16:20.31,0:16:23.40,Default,Ogrou,0000,0000,0000,,We're headed out for a jade eagle hunt!
+Dialogue: 0,0:16:25.11,0:16:28.36,sign_generic,Sign,0000,0000,0000,,{\pos(320,124.717)\b1\bord2\blur3\c&HF2FFF9&\3c&H92AEB9&\fs35}Day 105
+Dialogue: 0,0:16:26.28,0:16:28.38,Default,Nekki,0000,0000,0000,,I don't get it!
+Dialogue: 0,0:16:28.38,0:16:30.63,Default,Nekki,0000,0000,0000,,Why are we picking a fight \Nwith a jade eagle?!
+Dialogue: 0,0:16:30.63,0:16:32.87,Default,Fuuki,0000,0000,0000,,Don't blame us when this goes bad!
+Dialogue: 0,0:16:43.92,0:16:46.72,italicstop,Ogrou,0000,0000,0000,,Some of the eagles we caught \Nturned into breakfast.
+Dialogue: 0,0:16:43.92,0:16:49.92,sign_generic,Sign,0000,0000,0000,,{\b1\fs25\fnGeorgia\bord0\c&H070B1A&\pos(320,278.889)}Fried Falaise Eagle
+Dialogue: 0,0:16:46.72,0:16:49.92,italicstop,Ogrou,0000,0000,0000,,Who can say no to fried \Nchicken and yakitori?!
+Dialogue: 0,0:16:50.78,0:16:56.43,italics,Ogrou,0000,0000,0000,,Things had been smooth sailing so far, \Nbut I was starting to get a bad feeling...
+Dialogue: 0,0:16:58.61,0:17:01.69,Default,Ogrou,0000,0000,0000,,Incoming! All of you, stay in the carriage!
+Dialogue: 0,0:17:01.69,0:17:05.31,Default,Red,0000,0000,0000,,I-I don't want to imagine \Nyou losing, Ogrou, but...
+Dialogue: 0,0:17:05.31,0:17:07.69,Default,Red,0000,0000,0000,,Do you really have to fight right now?
+Dialogue: 0,0:17:07.99,0:17:11.41,Default,Ogrou,0000,0000,0000,,Sorry to worry you. Still...
+Dialogue: 0,0:17:13.27,0:17:18.20,Default,Ogrou,0000,0000,0000,,I've decided to try and eat \Nevery new enemy I come across.
+Dialogue: 0,0:17:23.02,0:17:25.36,Default,Nekki,0000,0000,0000,,I-It's been an hour already!
+Dialogue: 0,0:17:25.36,0:17:27.01,Default,Nekki,0000,0000,0000,,Is he gonna be okay?!
+Dialogue: 0,0:17:27.01,0:17:28.97,Default,Dhami,0000,0000,0000,,I know Ogrou will be fine.
+Dialogue: 0,0:17:30.04,0:17:34.72,Default,Dhami,0000,0000,0000,,When he fought a red bear, \Nit took him all night, but he won.
+Dialogue: 0,0:17:34.72,0:17:38.89,Default,Nekki,0000,0000,0000,,Stupid! That's just a gray bear variant!
+Dialogue: 0,0:17:38.89,0:17:41.18,Default,Nekki,0000,0000,0000,,It's nothing compared to a jade eagle!
+Dialogue: 0,0:17:41.54,0:17:46.28,Default,Nekki,0000,0000,0000,,What we need to do is figure out \Nhow to escape if he dies!
+Dialogue: 0,0:17:46.28,0:17:47.84,Default,Dhami,0000,0000,0000,,I'm not going anywhere.
+Dialogue: 0,0:17:48.23,0:17:50.06,Default,Dhami,0000,0000,0000,,I'm not.
+Dialogue: 0,0:17:50.06,0:17:56.33,Default,Dhami,0000,0000,0000,,And if he does die, I'm going to kill \Nthat bird, even if I die with it.
+Dialogue: 0,0:17:56.80,0:17:58.31,Default,Fuuki,0000,0000,0000,,H-Hey...
+Dialogue: 0,0:17:59.24,0:18:02.66,Default,Fuuki,0000,0000,0000,,Things just got really quiet.
+Dialogue: 0,0:18:02.66,0:18:04.74,Default,Nekki,0000,0000,0000,,Th-Then it's over?
+Dialogue: 0,0:18:14.34,0:18:16.66,Default,Nekki,0000,0000,0000,,Shit, I knew it!
+Dialogue: 0,0:18:17.76,0:18:19.69,Default,Fuuki,0000,0000,0000,,This really was crazy!
+Dialogue: 0,0:18:19.69,0:18:21.77,Default,Genki,0000,0000,0000,,We should escape as soon as possible!
+Dialogue: 0,0:18:22.19,0:18:26.19,Default,Nekki,0000,0000,0000,,Say something, dammit! \NOr was that all hot air earlier?
+Dialogue: 0,0:18:36.08,0:18:38.18,Default,Ogrou,0000,0000,0000,,I guess this is as far as it goes.
+Dialogue: 0,0:18:38.18,0:18:41.54,Default,Ogrou,0000,0000,0000,,I was hoping to draw things \Nout a bit more, but...
+Dialogue: 0,0:18:48.96,0:18:52.88,Default,Nekki,0000,0000,0000,,He just ate his own arm! \NHas he gone nuts or something?!
+Dialogue: 0,0:18:56.37,0:18:59.76,Default,Ogrou,0000,0000,0000,,Thanks for helping me with my training.
+Dialogue: 0,0:19:00.14,0:19:02.74,Default,Ogrou,0000,0000,0000,,I know exactly how strong you are now.
+Dialogue: 0,0:19:03.16,0:19:06.76,Default,Ogrou,0000,0000,0000,,That being the case, \Nit's time to get serious!
+Dialogue: 0,0:19:15.47,0:19:17.36,italics,Ogrou,0000,0000,0000,,You probably don't understand, do you?
+Dialogue: 0,0:19:17.36,0:19:21.42,italics,Ogrou,0000,0000,0000,,You've only gotten caught in some string, \Nbut your body suddenly feels heavier...
+Dialogue: 0,0:19:21.95,0:19:27.33,italics,Ogrou,0000,0000,0000,,You won't be able to control the wind \Nor use your wings to fly away anymore.
+Dialogue: 0,0:19:39.74,0:19:42.21,italics,Ogrou,0000,0000,0000,,I thought you'd die instantly,
+Dialogue: 0,0:19:42.21,0:19:45.90,italics,Ogrou,0000,0000,0000,,but it really is hard to kill anything \Nwith a blessing, huh?
+Dialogue: 0,0:19:47.99,0:19:51.40,Default,Ogrou,0000,0000,0000,,What's wrong with you guys? \NYou look terrified.
+Dialogue: 0,0:19:53.65,0:19:55.40,Default,Ogrou,0000,0000,0000,,What is that...?
+Dialogue: 0,0:19:57.70,0:20:01.66,Default,Ogrou,0000,0000,0000,,The stone that was next \Nto the jade eagle's heart
+Dialogue: 0,0:20:01.66,0:20:05.09,Default,Ogrou,0000,0000,0000,,was its Soul Stone, apparently.
+Dialogue: 0,0:20:07.72,0:20:09.17,italics,Ogrou,0000,0000,0000,,According to the girls,
+Dialogue: 0,0:20:09.17,0:20:11.22,top,Smith,0000,0000,0000,,I've never seen the real deal before!
+Dialogue: 0,0:20:09.87,0:20:11.22,italics,Ogrou,0000,0000,0000,,it's so rare that it only appears
+Dialogue: 0,0:20:11.22,0:20:14.15,top,Older Sister,0000,0000,0000,,You can't eat it, okay?
+Dialogue: 0,0:20:11.22,0:20:14.15,italics,Ogrou,0000,0000,0000,,in one out of 100 blessing-imbued\N boss-class monsters,
+Dialogue: 0,0:20:14.15,0:20:17.30,italics,Ogrou,0000,0000,0000,,and can be used to \Ncraft powerful magic items
+Dialogue: 0,0:20:14.74,0:20:17.30,top,Alchemist,0000,0000,0000,,We need to think of the best way to use it.
+Dialogue: 0,0:20:17.30,0:20:20.34,italics,Ogrou,0000,0000,0000,,that sell for enough money\N to buy a small country.
+Dialogue: 0,0:20:20.68,0:20:23.68,sign_generic,Sign,0000,0000,0000,,{\b1\fs25\fnGeorgia\bord0\c&H010201&\pos(320,278.889)}Grilled Jade Eagle Skewers
+Dialogue: 0,0:20:21.88,0:20:23.06,Default,Ogrou,0000,0000,0000,,Tasty!
+Dialogue: 0,0:20:23.68,0:20:25.60,Default,Ogrou,0000,0000,0000,,So tasty!
+Dialogue: 0,0:20:26.93,0:20:29.06,sign_generic,Sign,0000,0000,0000,,{\fnTimes New Roman\bord0\c&H1A1A13&\3c&H737373&\b1\an8\fade(300,300)}You Have Learned the Ability [Feather Arrow]
+Dialogue: 0,0:20:27.47,0:20:31.95,italics,Narrator,0000,0000,0000,,Feather Arrow. Sky Predator. \NBlessing of the Storm God.
+Dialogue: 0,0:20:29.06,0:20:30.52,sign_generic,Sign,0000,0000,0000,,{\fnTimes New Roman\bord0\c&H1A1A13&\3c&H737373&\b1\an8\fade(300,300)}You Have Learned the Ability [Sky Predator]
+Dialogue: 0,0:20:30.52,0:20:32.14,sign_generic,Sign,0000,0000,0000,,{\fnTimes New Roman\bord0\c&H1A1A13&\3c&H737373&\b1\an8\fade(300,300)}You Have Learned the Ability [Blessing of the Storm God]
+Dialogue: 0,0:20:31.95,0:20:36.82,italics,Narrator,0000,0000,0000,,Complete Wind Resistance. \NAdamantine Claws. Sonic Flight.
+Dialogue: 0,0:20:32.14,0:20:33.69,sign_generic,Sign,0000,0000,0000,,{\fnTimes New Roman\bord0\c&H1A1A13&\3c&H737373&\b1\an8\fade(300,300)}You Have Learned the Ability [Complete Wind Resistance]
+Dialogue: 0,0:20:33.69,0:20:35.19,sign_generic,Sign,0000,0000,0000,,{\fnTimes New Roman\bord0\c&H1A1A13&\3c&H737373&\b1\an8\fade(300,300)}You Have Learned the Ability [Adamantine Claws]
+Dialogue: 0,0:20:35.19,0:20:36.73,sign_generic,Sign,0000,0000,0000,,{\fnTimes New Roman\bord0\c&H1A1A13&\3c&H737373&\b1\an8\fade(300,300)}You Have Learned the Ability [Sonic Flight]
+Dialogue: 0,0:20:39.32,0:20:41.82,sign_generic,Sign,0000,0000,0000,,{\bord1\blur1\fnTimes New Roman\b1\pos(320.889,253.111)\c&H000703&\3c&HFFFFFF&}Ability [Exoskeleton Shell] \N<2> [Wings of the Jade Eagle] has been registered.
+Dialogue: 0,0:20:42.15,0:20:43.52,Default,Rubilia,0000,0000,0000,,Ogrou...
+Dialogue: 0,0:20:46.28,0:20:51.95,Default,Rubilia,0000,0000,0000,,Why do you always devour the\N creatures you've killed, Ogrou?
+Dialogue: 0,0:20:55.59,0:20:59.84,flashback italics,Man,0000,0000,0000,,Why do you eat everything that you kill?
+Dialogue: 0,0:20:55.59,0:21:00.34,sign_generic,Sign,0000,0000,0000,,{\fnTimes New Roman\b1\pos(320,111.556)\fs25\c&HF9FCF9&\blur2\3c&HC3C6C4&\bord1}Why do you eat everything that you kill?
+Dialogue: 0,0:21:01.53,0:21:04.85,italics,Ogrou,0000,0000,0000,,I was asked that question \Nin my past life, too.
+Dialogue: 0,0:21:05.37,0:21:07.85,italics,Ogrou,0000,0000,0000,,My answer hasn't changed.
+Dialogue: 0,0:21:09.59,0:21:12.02,Default,Ogrou,0000,0000,0000,,I eat them {\i1}because{\i0} I killed them.
+Dialogue: 0,0:21:13.26,0:21:18.08,Default,Ogrou,0000,0000,0000,,If I kill something, it's for my \Nown sake. So I can survive.
+Dialogue: 0,0:21:18.49,0:21:21.54,Default,Ogrou,0000,0000,0000,,If encountering me means death for someone,
+Dialogue: 0,0:21:21.54,0:21:26.87,Default,Ogrou,0000,0000,0000,,I eat them if I can, so I can take on \Ntheir regrets and grudges.
+Dialogue: 0,0:21:27.83,0:21:32.14,italics,Ogrou,0000,0000,0000,,The people I worked with in \Nmy past life called it weird, too.
+Dialogue: 0,0:21:35.22,0:21:37.37,Default,Rubilia,0000,0000,0000,,I see...
+Dialogue: 0,0:21:38.36,0:21:41.38,italics,Ogrou,0000,0000,0000,,She was quiet after that.
+Dialogue: 0,0:21:42.94,0:21:46.89,italics,Ogrou,0000,0000,0000,,I'm sure the tomboy princess has \Nher own thoughts on the issue.
+Dialogue: 0,0:21:48.59,0:21:52.64,italics,Ogrou,0000,0000,0000,,But I intend to keep on challenging and\Neating monsters that get in my way
+Dialogue: 0,0:21:53.21,0:21:55.90,italics,Ogrou,0000,0000,0000,,as our journey continues.
+Dialogue: 0,0:23:30.03,0:23:40.04,sign_generic,Next Eptitle sign,0000,0000,0000,,{\bord1.5\b1\pos(383.926,293.529)}Next Time:
+

@@ -1,0 +1,531 @@
+[Script Info]
+Title: English (US)
+Original Script: ntv  [http://www.crunchyroll.com/user/ntv]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+YCbCr Matrix: TV.709
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: italicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashback italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashbacktop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0018,0
+Style: flashbackitalicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: overlaptop,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap italics,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: sign_1513_19_Kokuuma_Cream_of,Verdana,30,&H00A1776A,&H000000FF,&H003C3452,&H00000000,-1,-1,0,0,100,100,0,0,1,4,0,8,0030,0030,0020,1
+Style: sign_1939_25_Reborn_as_a_Vend,Verdana,25,&H000357F1,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0020,1
+Style: sign_2040_26_The_Vending_Mach,Trebuchet MS,19,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,7,0030,0030,0020,1
+Style: sign_2664_34_Megumi_Natural_W,Georgia,15,&H00965023,&H000000FF,&H00BB8D2C,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0030,0030,0020,1
+Style: sign_3811_54__Cold__Mineral_W,Courier New,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0030,0030,0020,1
+Style: sign_6571_118_The_Next_Day,Trebuchet MS,13,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0030,0030,0020,1
+Style: sign_29945_459_Oden,Georgia,40,&H00E0E6EF,&H000000FF,&H00343F4E,&H00000000,-1,-1,0,0,100,100,0,0,1,4,0,8,0030,0030,0020,1
+Style: sign_30314_468_How_to_enjoy_thi,Arial,10,&H00726C6E,&H000000FF,&H00CED7DF,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0030,0030,0020,1
+Style: sign_14409_157_Vending,Arial,27,&H001500B2,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0030,0030,0020,1
+Style: sign_18616_210_Outlet,Arial Black,40,&H00E0EAE2,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0030,0030,0020,1
+Style: sign_18758_213_Firm_Fit,Times New Roman,40,&H00317287,&H000000FF,&H00341C26,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0030,0030,0020,1
+Style: sign_19087_218_Healthy__Family_,Verdana,20,&H00D4E6DB,&H000000FF,&H008C4321,&H00000000,0,0,0,0,100,100,0,0,1,4,0,8,0030,0030,0020,1
+Style: sign_22108_255_Men_s_Underwear,Arial,20,&H00000000,&H000000FF,&H00DBDDDF,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0030,0030,0020,1
+Style: sign_18850_197_Automated_Extern,Times New Roman,15,&H00131116,&H000000FF,&H00C1C4C1,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,8,0030,0030,0020,1
+Style: sign_19428_213_Use_according_to,Arial,15,&H00182F42,&H000000FF,&H002C4D75,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,8,0030,0030,0020,1
+Style: sign_Verdana,Verdana,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_Arial,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_13627_129_Refreshing__Mr__,Verdana,8,&H001E90DD,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,1,0030,0030,0020,1
+Style: sign_TimesNewRoman,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_9881_78_Gentle_Cocoa,Verdana,25,&H00FAF8F2,&H000000FF,&H00E2D0C7,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,7,0030,0030,0020,1
+Style: sign_CourierNew,Courier New,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_TrebuchetMS,Trebuchet MS,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_Georgia,Georgia,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:01.19,0:00:03.53,italics,protagonist,0000,0000,0000,,You might win an extra item!
+Dialogue: 0,0:00:04.31,0:00:08.76,main,Munami,0000,0000,0000,,I'm thinking of holding a \NDungeon Goddess Grand Prix.
+Dialogue: 0,0:00:08.76,0:00:10.11,italics,protagonist,0000,0000,0000,,T-Too close...
+Dialogue: 0,0:00:10.11,0:00:10.96,main,Lammis,0000,0000,0000,,Hey!
+Dialogue: 0,0:00:10.96,0:00:12.75,main,Lammis,0000,0000,0000,,Back off there, Munami!
+Dialogue: 0,0:00:13.20,0:00:14.76,main,Munami,0000,0000,0000,,Sorry, sorry.
+Dialogue: 0,0:00:15.15,0:00:19.66,main,Munami,0000,0000,0000,,And so, there are a lot more \Nrefugees in the village now.
+Dialogue: 0,0:00:19.66,0:00:23.80,main,Munami,0000,0000,0000,,This'll be a good way to deepen our \Nfriendships with the new residents.
+Dialogue: 0,0:00:23.80,0:00:26.60,main,Munami,0000,0000,0000,,I want to hold some big festival!
+Dialogue: 0,0:00:26.60,0:00:30.78,main,Munami,0000,0000,0000,,And what I came up with is the \NDungeon Goddess Grand Prix.
+Dialogue: 0,0:00:30.78,0:00:34.61,italics,protagonist,0000,0000,0000,,That's a good idea. The eating \Ncontest we held was a big success,
+Dialogue: 0,0:00:34.61,0:00:37.64,italics,protagonist,0000,0000,0000,,and this will serve as a \Ndiversion for everyone.
+Dialogue: 0,0:00:37.64,0:00:39.03,italics,Boxxo,0000,0000,0000,,Might b-ea n-igh-s.
+Dialogue: 0,0:00:39.03,0:00:40.19,main,Munami,0000,0000,0000,,I know, right!
+Dialogue: 0,0:00:40.19,0:00:43.10,main,Munami,0000,0000,0000,,And so, I'd like you to \Nhelp a little, Boxxo.
+Dialogue: 0,0:00:43.10,0:00:45.53,main,Munami,0000,0000,0000,,I'll pay you one—no, two gold coins.
+Dialogue: 0,0:00:45.53,0:00:49.13,main,Munami,0000,0000,0000,,I'd like to reward the \Nchampion with the chance
+Dialogue: 0,0:00:49.13,0:00:52.02,main,Munami,0000,0000,0000,,to get fifty of their favorite \Nproduct from you, free of charge.
+Dialogue: 0,0:00:52.02,0:00:53.20,main,Munami,0000,0000,0000,,What do you think?
+Dialogue: 0,0:00:53.20,0:00:55.49,italics,protagonist,0000,0000,0000,,At that point, I'd still \Nfinish way up in the black.
+Dialogue: 0,0:00:55.49,0:00:57.36,italics,protagonist,0000,0000,0000,,There's no reason to refuse.
+Dialogue: 0,0:00:57.36,0:00:58.85,italics,Boxxo,0000,0000,0000,,Hello there.
+Dialogue: 0,0:00:58.85,0:01:00.51,main,Munami,0000,0000,0000,,Thank you, Boxxo!
+Dialogue: 0,0:01:00.51,0:01:01.60,main,Munami,0000,0000,0000,,That's a big help!
+Dialogue: 0,0:01:01.60,0:01:03.85,main,Hulemy,0000,0000,0000,,The Dungeon Goddess Grand Prix?
+Dialogue: 0,0:01:04.67,0:01:06.68,main,Hulemy,0000,0000,0000,,Shirley might be a contender.
+Dialogue: 0,0:01:06.68,0:01:08.31,main,Lammis,0000,0000,0000,,That's true.
+Dialogue: 0,0:01:08.31,0:01:11.28,main,Lammis,0000,0000,0000,,She has the looks, and she's \Nused to public attention.
+Dialogue: 0,0:01:11.28,0:01:13.00,main,Munami,0000,0000,0000,,Hey, you two.
+Dialogue: 0,0:01:13.36,0:01:15.40,main,Munami,0000,0000,0000,,You sound like you won't be in it,
+Dialogue: 0,0:01:15.40,0:01:17.37,main,Munami,0000,0000,0000,,but I say you will be.
+Dialogue: 0,0:01:17.37,0:01:18.90,main,Lammis/Hulemy,0000,0000,0000,,Huh?!
+Dialogue: 0,0:01:18.90,0:01:20.78,main,Hulemy,0000,0000,0000,,No, I will {\i1}not{\i0} enter something like that!
+Dialogue: 0,0:01:20.78,0:01:23.32,main,Lammis,0000,0000,0000,,I don't want to either! I'm too shy!
+Dialogue: 0,0:01:23.77,0:01:27.03,main,Munami,0000,0000,0000,,I'd be willing to give you a \Nweek's worth of free meals here.
+Dialogue: 0,0:01:27.03,0:01:28.78,main,Lammis,0000,0000,0000,,Well...
+Dialogue: 0,0:01:28.78,0:01:30.82,main,Hulemy,0000,0000,0000,,I'm a no, no matter what.
+Dialogue: 0,0:01:30.82,0:01:34.29,main,Munami,0000,0000,0000,,Aw, don't you want to see \Nwhat they can do, Boxxo?
+Dialogue: 0,0:01:34.29,0:01:37.49,italics,protagonist,0000,0000,0000,,What?! Now you're putting this on me?!
+Dialogue: 0,0:01:37.49,0:01:40.52,italics,protagonist,0000,0000,0000,,What's the correct way to respond?
+Dialogue: 0,0:01:40.52,0:01:44.68,italics,protagonist,0000,0000,0000,,Should I say no, or yes, to this?!
+Dialogue: 0,0:01:44.99,0:01:46.14,italics,Boxxo,0000,0000,0000,,Too bad.
+Dialogue: 0,0:01:46.14,0:01:49.19,italics,protagonist,0000,0000,0000,,I'll say something vague that \Ncan be taken either way!
+Dialogue: 0,0:01:49.19,0:01:51.72,main,Lammis,0000,0000,0000,,Which is that supposed to mean?!
+Dialogue: 0,0:01:51.72,0:01:53.94,main,Hulemy,0000,0000,0000,,Be specific, Boxxo.
+Dialogue: 0,0:01:53.94,0:01:55.57,italics,protagonist,0000,0000,0000,,Wait, what?
+Dialogue: 0,0:01:55.80,0:01:58.74,main,Munami,0000,0000,0000,,I guess it's not good to be pushy.
+Dialogue: 0,0:01:58.74,0:02:03.68,main,Munami,0000,0000,0000,,Oh well. You know, if Shirley wins...
+Dialogue: 0,0:02:03.68,0:02:10.15,main,Munami,0000,0000,0000,,"I'm so overcome with emotion, I might grab \NBoxxo and give him a passionate kiss."
+Dialogue: 0,0:02:11.62,0:02:13.56,main,Munami,0000,0000,0000,,Or, so she was saying.
+Dialogue: 0,0:02:13.56,0:02:15.64,main,Munami,0000,0000,0000,,But you two are not in.
+Dialogue: 0,0:02:17.37,0:02:19.84,main,Munami,0000,0000,0000,,What is it, Lammis?
+Dialogue: 0,0:02:19.84,0:02:22.04,main,Lammis,0000,0000,0000,,I-I'll...
+Dialogue: 0,0:02:22.04,0:02:25.06,main,Lammis,0000,0000,0000,,I'll enter the Dungeon \NGoddess Grand Prix, too!
+Dialogue: 0,0:02:25.06,0:02:27.72,main,Munami,0000,0000,0000,,Okay, Lammis has decided to enter.
+Dialogue: 0,0:02:27.72,0:02:32.18,main,Munami,0000,0000,0000,,You're considerably popular here, so \Nthat could make you a top contender.
+Dialogue: 0,0:02:32.18,0:02:34.14,italics,protagonist,0000,0000,0000,,Munami's enjoying this.
+Dialogue: 0,0:02:34.14,0:02:35.73,main,Munami,0000,0000,0000,,What about you, Hulemy?
+Dialogue: 0,0:02:35.73,0:02:37.98,main,Munami,0000,0000,0000,,Not that you have to feel \Npressured or anything.
+Dialogue: 0,0:02:37.98,0:02:39.68,main,Hulemy,0000,0000,0000,,I-I'll...
+Dialogue: 0,0:02:40.57,0:02:43.75,main,Hulemy,0000,0000,0000,,I'll d-do it, too.
+Dialogue: 0,0:02:43.75,0:02:44.56,main,Lammis/Munami,0000,0000,0000,,Huh?
+Dialogue: 0,0:02:45.87,0:02:47.31,main,Lammis/Munami,0000,0000,0000,,What?!
+Dialogue: 0,0:02:47.31,0:02:48.08,main,Munami,0000,0000,0000,,Really?!
+Dialogue: 0,0:02:48.08,0:02:52.53,main,Hulemy,0000,0000,0000,,L-Lately I've been developing \Nan "attraction" magic item.
+Dialogue: 0,0:02:52.53,0:02:56.71,main,Hulemy,0000,0000,0000,,Entering wouldn't be so bad, and \Nit c-could help me do research.
+Dialogue: 0,0:02:56.71,0:02:59.36,main,Munami,0000,0000,0000,,Then the both of you are participating.
+Dialogue: 0,0:03:00.01,0:03:02.59,main,Munami,0000,0000,0000,,Things have gotten interesting.
+Dialogue: 0,0:03:02.59,0:03:05.96,italics,protagonist,0000,0000,0000,,Munami, you've got a super-sleazy \Nlook on your face.
+Dialogue: 0,0:03:06.29,0:03:09.18,italics,protagonist,0000,0000,0000,,I bet that bit about Shirley was a lie, too.
+Dialogue: 0,0:03:09.18,0:03:12.60,italics,protagonist,0000,0000,0000,,But hey, if they're both entering, \Nthey've got my full support!
+Dialogue: 0,0:03:15.11,0:03:17.98,sign_1939_25_Reborn_as_a_Vend,title,0000,0000,0000,,{\blur3\fad(773,1)\an8\fs20}Reborn as a Vending Machine,\N{\fnTimes New Roman\c&H020222&}I {\c&H161C79&}Now {\c&H1C379A&}Wander {\c&H1D6FE2&}the {\c&H2D9CED&}Dungeon
+Dialogue: 0,0:03:20.45,0:03:22.37,italics,protagonist,0000,0000,0000,,On the outside, a rectangular steel box.
+Dialogue: 0,0:03:22.37,0:03:24.27,italics,protagonist,0000,0000,0000,,Hidden within is a human soul!
+Dialogue: 0,0:03:24.27,0:03:29.66,italics,protagonist,0000,0000,0000,,In a world of wonder, I go to and fro \Non the back of my partner Lammis!
+Dialogue: 0,0:03:25.37,0:03:31.25,sign_1939_25_Reborn_as_a_Vend,title,0000,0000,0000,,{\blur3\fad(773,1)\an8\fs20}Reborn as a Vending Machine,\N{\fnTimes New Roman\c&H020222&}I {\c&H161C79&}Now {\c&H1C379A&}Wander {\c&H1D6FE2&}the {\c&H2D9CED&}Dungeon
+Dialogue: 0,0:03:29.66,0:03:32.09,italics,protagonist,0000,0000,0000,,I am Boxxo! Hello there!
+Dialogue: 0,0:03:32.09,0:03:33.84,italics,protagonist,0000,0000,0000,,That means "yes"!
+Dialogue: 0,0:04:48.50,0:04:50.50,italics,protagonist,0000,0000,0000,,Form change!
+Dialogue: 0,0:04:51.54,0:04:55.00,sign_2040_26_The_Vending_Mach,text,0000,0000,0000,,{\fad(734,1)\fscx100\fsp.7\pos(313,56)}The Dungeon Goddess Grand Prix
+Dialogue: 0,0:04:53.08,0:04:55.00,main,Karios,0000,0000,0000,,Oh, a festival!
+Dialogue: 0,0:04:55.00,0:04:58.87,main,Karios,0000,0000,0000,,There's been so much fighting lately, \Nit'll be nice to have one of these!
+Dialogue: 0,0:04:59.19,0:05:00.34,main,Karios,0000,0000,0000,,I'll be sure to go!
+Dialogue: 0,0:05:00.34,0:05:02.37,main,Gorth,0000,0000,0000,,Yeah, I look forward to it.
+Dialogue: 0,0:05:02.37,0:05:04.68,main,Suori,0000,0000,0000,,It's being held in a week.
+Dialogue: 0,0:05:04.68,0:05:06.66,main,Suori,0000,0000,0000,,This looks like much fun!
+Dialogue: 0,0:05:06.66,0:05:08.13,main,Suori,0000,0000,0000,,And rebuilding is coming along well.
+Dialogue: 0,0:05:08.56,0:05:12.64,main,Suori,0000,0000,0000,,My company will contribute \Nsomething as well.
+Dialogue: 0,0:05:14.88,0:05:17.55,main,Shirley,0000,0000,0000,,I'm planning on taking part, too.
+Dialogue: 0,0:05:17.55,0:05:20.38,main,Shirley,0000,0000,0000,,Festivals like this really are fun.
+Dialogue: 0,0:05:20.38,0:05:24.14,main,Shirley,0000,0000,0000,,I'm entering on behalf \Nof our local citizenry.
+Dialogue: 0,0:05:24.14,0:05:26.90,italics,protagonist,0000,0000,0000,,Sh-She won't be easy to beat!
+Dialogue: 0,0:05:27.22,0:05:29.93,italics,protagonist,0000,0000,0000,,Although I'd like to give my \Ntwo the upper hand somehow.
+Dialogue: 0,0:05:29.93,0:05:32.88,italics,protagonist,0000,0000,0000,,Do I have some product \Nthat could help them out?
+Dialogue: 0,0:05:33.39,0:05:37.02,main,Hulemy,0000,0000,0000,,Let's begin the "How Can We Win \Nthe Dungeon Goddess Grand Prix?"
+Dialogue: 0,0:05:37.02,0:05:38.95,main,Hulemy,0000,0000,0000,,emergency meeting.
+Dialogue: 0,0:05:39.90,0:05:42.99,main,Shui,0000,0000,0000,,I'll get that Boxxo gift \Ncertificate no matter what!
+Dialogue: 0,0:05:42.99,0:05:44.66,main,Shui,0000,0000,0000,,Let's do this!
+Dialogue: 0,0:05:44.84,0:05:47.53,italics,protagonist,0000,0000,0000,,It seems there will be quite a few entrants,
+Dialogue: 0,0:05:47.53,0:05:50.43,italics,protagonist,0000,0000,0000,,so these three have decided to join forces.
+Dialogue: 0,0:05:50.43,0:05:52.66,main,Hulemy,0000,0000,0000,,First, about the proceeds on the day of.
+Dialogue: 0,0:05:52.66,0:05:55.18,main,Hulemy,0000,0000,0000,,We each get a turn to go onstage \Nand introduce ourselves.
+Dialogue: 0,0:05:55.18,0:05:57.69,main,Hulemy,0000,0000,0000,,The rule for that is, we have \Nto wear our everyday outfits.
+Dialogue: 0,0:05:57.69,0:06:00.06,main,Shui,0000,0000,0000,,Maybe we should put a lot of energy into it.
+Dialogue: 0,0:06:00.06,0:06:01.94,main,Lammis,0000,0000,0000,,Yeah! That we should!
+Dialogue: 0,0:06:01.94,0:06:03.88,main,Hulemy,0000,0000,0000,,Next we demonstrate special skills.
+Dialogue: 0,0:06:03.88,0:06:08.69,main,Hulemy,0000,0000,0000,,But we also have to show off \Nour appeal at the same time.
+Dialogue: 0,0:06:08.69,0:06:11.07,main,Hulemy,0000,0000,0000,,And we can wear whatever we like.
+Dialogue: 0,0:06:11.07,0:06:12.66,main,Shui,0000,0000,0000,,Special skills?
+Dialogue: 0,0:06:12.66,0:06:14.02,main,Shui,0000,0000,0000,,That's archery, for me.
+Dialogue: 0,0:06:14.02,0:06:17.28,main,Lammis,0000,0000,0000,,I wonder if I could pick up heavy stuff?
+Dialogue: 0,0:06:17.28,0:06:20.03,main,Hulemy,0000,0000,0000,,I could try showing some inventions.
+Dialogue: 0,0:06:21.12,0:06:22.78,main,Hulemy,0000,0000,0000,,The problem is...
+Dialogue: 0,0:06:23.30,0:06:24.56,main,Hulemy/Lammis/Shui,0000,0000,0000,,...outfits.
+Dialogue: 0,0:06:24.56,0:06:25.80,main,Hulemy,0000,0000,0000,,You got it.
+Dialogue: 0,0:06:27.20,0:06:30.57,main,Shui,0000,0000,0000,,All I have besides this is \Nsleepwear and everyday clothes.
+Dialogue: 0,0:06:30.57,0:06:31.97,main,Lammis,0000,0000,0000,,Oh, same here.
+Dialogue: 0,0:06:31.97,0:06:34.85,main,Hulemy,0000,0000,0000,,I've never given much thought to dressing up.
+Dialogue: 0,0:06:35.30,0:06:37.05,italics,protagonist,0000,0000,0000,,What a sad conversation.
+Dialogue: 0,0:06:37.05,0:06:42.85,main,Shui,0000,0000,0000,,How about redoing the outfits we \Nhave now, so they show more skin?
+Dialogue: 0,0:06:42.85,0:06:45.11,main,Lammis,0000,0000,0000,,Oh, that might work!
+Dialogue: 0,0:06:45.11,0:06:46.85,main,Hulemy,0000,0000,0000,,No, not so fast.
+Dialogue: 0,0:06:46.85,0:06:50.09,main,Hulemy,0000,0000,0000,,Do you think you can beat Shirley \Nwhen it comes to showing skin?
+Dialogue: 0,0:06:51.33,0:06:53.23,main,Shui,0000,0000,0000,,I can't beat that!
+Dialogue: 0,0:06:53.55,0:06:58.47,italics,protagonist,0000,0000,0000,,In my personal opinion, they have a shot if \Nthey compete in terms of healthy beauty.
+Dialogue: 0,0:06:58.47,0:07:01.50,italics,protagonist,0000,0000,0000,,But I also think I'd like \Nthem to not expose too much.
+Dialogue: 0,0:07:01.50,0:07:02.83,main,Shui,0000,0000,0000,,Hup.
+Dialogue: 0,0:07:02.83,0:07:07.61,main,Shui,0000,0000,0000,,There's a shop that sells fabric, and \NI could always sew something together.
+Dialogue: 0,0:07:07.61,0:07:09.58,main,Lammis,0000,0000,0000,,Shui, you can make clothes by hand?
+Dialogue: 0,0:07:09.58,0:07:11.93,main,Shui,0000,0000,0000,,They've always been popular \Nat the orphanage.
+Dialogue: 0,0:07:11.93,0:07:15.39,main,Shui,0000,0000,0000,,Buying children's clothes in the \Ndungeon can be a real pain.
+Dialogue: 0,0:07:15.39,0:07:18.06,main,Hulemy,0000,0000,0000,,Then we just have to come \Nup with some designs.
+Dialogue: 0,0:07:18.06,0:07:20.40,main,Hulemy,0000,0000,0000,,But I don't think I'd do a good job.
+Dialogue: 0,0:07:20.40,0:07:23.89,main,Lammis,0000,0000,0000,,I-I'm not sure I know how \Nto do that stuff either.
+Dialogue: 0,0:07:23.89,0:07:28.77,main,Shui,0000,0000,0000,,I'm good at children's clothes, but I \Ndon't know how to do dressy outfits.
+Dialogue: 0,0:07:30.94,0:07:34.41,sign_Arial,text (yellow on blue),0000,0000,0000,,{\an7\c&H507E90&\3c&H4F594B&\shad0\bord4\fs15\fad(239,1)}Weekly Youth\N{\c&H2A3959&\3c&H556494&} Um... Would you like to join me? {\c&H757FAD&\3c&H424A7C&}Top new pin-ups!\N{\c&H5A5579&\3c&H372240&} Shonen {\c&H2F6681&}SteP
+Dialogue: 0,0:07:31.01,0:07:34.41,main,Lammis,0000,0000,0000,,Boxxo? Why'd you suddenly change shape?
+Dialogue: 0,0:07:34.57,0:07:36.66,sign_Arial,text (lower right),0000,0000,0000,,{\an7\c&H434358&\3c&H767888&\shad0\bord3\fad(279,1)}Weekly Youth\N{\c&H3C406C&} Everyone loves it!\N I want to copy it right now! How to dress SAILORS style.
+Dialogue: 0,0:07:35.17,0:07:36.65,main,Hulemy,0000,0000,0000,,What's this?
+Dialogue: 0,0:07:36.66,0:07:37.87,sign_Georgia,text (top right; right page),0000,0000,0000,,{\c&HB8A5B3&\3c&HDDADEE&\shad0\fs15\an9}Like it's the future\NA revolution in photo printing
+Dialogue: 0,0:07:36.66,0:07:42.41,sign_Georgia,text (lower right; right page),0000,0000,0000,,{\c&HB8B1B9&\3c&H78594C&\shad0\fs10\an9\pos(610,80)}This salty-sweet combo is both oversized and sporty.\N{\c&HB1B2A8&} Fresh and girly, a salty-sweet revolution of gaucho pants and sports jersey.
+Dialogue: 0,0:07:36.97,0:07:39.71,main,Hulemy,0000,0000,0000,,There are some very pretty \Npictures in these books.
+Dialogue: 0,0:07:39.71,0:07:42.41,main,Shui,0000,0000,0000,,They're wearing clothes I've never seen.
+Dialogue: 0,0:07:39.91,0:07:42.41,sign_Arial,text (lower left),0000,0000,0000,,{\an4\c&H627070&\bord3\shad0\fs15\3c&HB6E9E5&}An interview with\N SAILORS CEO Shizuka Miura!!
+Dialogue: 0,0:07:42.41,0:07:44.41,main,Lammis,0000,0000,0000,,This outfit's cute!
+Dialogue: 0,0:07:44.41,0:07:46.81,main,Hulemy,0000,0000,0000,,Oh, this sort of thing could work.
+Dialogue: 0,0:07:46.81,0:07:47.73,main,Lammis,0000,0000,0000,,Uh-huh!
+Dialogue: 0,0:07:47.73,0:07:49.38,main,Lammis,0000,0000,0000,,Oh, this is cute, too!
+Dialogue: 0,0:07:49.38,0:07:52.92,main,Shui,0000,0000,0000,,Is this what they wear in the \Nworld Boxxo's from? Wow!
+Dialogue: 0,0:07:52.92,0:07:54.93,main,Shui,0000,0000,0000,,Oh, I like this look!
+Dialogue: 0,0:07:55.27,0:07:57.18,main,Lammis,0000,0000,0000,,That would work on me!
+Dialogue: 0,0:07:57.18,0:07:58.69,main,Shui,0000,0000,0000,,This looks great, too!
+Dialogue: 0,0:07:57.30,0:07:58.68,top,Lammis,0000,0000,0000,,It really does!
+Dialogue: 0,0:07:59.22,0:08:02.21,italics,protagonist,0000,0000,0000,,I had a feeling they'd lose \Nthemselves in this sort of thing.
+Dialogue: 0,0:08:02.21,0:08:04.13,main,Lammis,0000,0000,0000,,Oh, I like this one!
+Dialogue: 0,0:08:04.13,0:08:05.88,main,Hulemy,0000,0000,0000,,How about this one?
+Dialogue: 0,0:08:08.18,0:08:11.07,main,Hulemy,0000,0000,0000,,Okay! We have some kind of plan.
+Dialogue: 0,0:08:11.07,0:08:14.01,main,Shui,0000,0000,0000,,I'll put together outfits \Nfor the three of us!
+Dialogue: 0,0:08:14.01,0:08:15.19,main,Lammis,0000,0000,0000,,Thanks!
+Dialogue: 0,0:08:15.19,0:08:18.33,main,Lammis,0000,0000,0000,,We'll think up an idea for \Nyour archery demonstration!
+Dialogue: 0,0:08:18.33,0:08:22.63,italics,protagonist,0000,0000,0000,,We've been through a lot lately,\Nso I'm just glad they're having fun.
+Dialogue: 0,0:08:22.63,0:08:26.87,italics,protagonist,0000,0000,0000,,As for what kind of outfits they settled on,\Nseems I'll find out on the day of.
+Dialogue: 0,0:08:26.87,0:08:29.13,main,Lammis/Hulemy/Shui,0000,0000,0000,,Hip hip hooray!
+Dialogue: 0,0:08:29.76,0:08:32.88,italics,protagonist,0000,0000,0000,,I'll have to see if I can come \Nup with some way to help, too.
+Dialogue: 0,0:08:33.96,0:08:38.88,italics,protagonist,0000,0000,0000,,The day has finally come for the Dungeon \NGoddess Grand Prix, or DGGP for short.
+Dialogue: 0,0:08:38.88,0:08:41.13,main,resident A,0000,0000,0000,,Clearflow's festivals are amazing!
+Dialogue: 0,0:08:41.13,0:08:43.55,main,resident B,0000,0000,0000,,I haven't had this much fun in ages!
+Dialogue: 0,0:08:43.55,0:08:44.94,main,Shui,0000,0000,0000,,Morning...
+Dialogue: 0,0:08:44.94,0:08:46.21,main,Lammis,0000,0000,0000,,Good morning, Shui!
+Dialogue: 0,0:08:46.21,0:08:47.03,main,Hulemy,0000,0000,0000,,Hey.
+Dialogue: 0,0:08:47.03,0:08:49.57,main,Shui,0000,0000,0000,,I managed to finish the outfits.
+Dialogue: 0,0:08:49.87,0:08:52.45,italics,protagonist,0000,0000,0000,,Shui must have been up all night sewing.
+Dialogue: 0,0:08:52.45,0:08:57.21,main,Lammis,0000,0000,0000,,Sorry. Like we agreed, we'll give \Nyou the prize if one of us wins.
+Dialogue: 0,0:08:57.21,0:09:00.04,main,Hulemy,0000,0000,0000,,Yeah, I don't see myself winning.
+Dialogue: 0,0:09:00.04,0:09:02.10,main,Hulemy,0000,0000,0000,,But if I'm lucky enough to \Npull it off, it's yours.
+Dialogue: 0,0:09:02.10,0:09:03.38,main,Shui,0000,0000,0000,,I appreciate it.
+Dialogue: 0,0:09:03.38,0:09:05.70,main,Lammis,0000,0000,0000,,Well, Boxxo! Cheer for us!
+Dialogue: 0,0:09:05.70,0:09:07.22,italics,Boxxo,0000,0000,0000,,S-ea you.
+Dialogue: 0,0:09:09.09,0:09:12.58,italics,protagonist,0000,0000,0000,,Oh crap! I can't see the stage from here!
+Dialogue: 0,0:09:12.59,0:09:14.59,sign_Verdana,text (orange),0000,0000,0000,,{\an8\c&H000005&\3c&H468CF4&\shad0\fs15\pos(562,65)}Hunters Association
+Dialogue: 0,0:09:12.59,0:09:14.59,sign_Verdana,text (red),0000,0000,0000,,{\an8\c&H1800DE&\3c&HFEFEFE&\shad0\fad(1984,1)\pos(451,84)\fs15\frz14.02}I'm here.
+Dialogue: 0,0:09:12.59,0:09:14.59,sign_Verdana,text (blue),0000,0000,0000,,{\c&H18170C&\3c&HFEFEFE&\shad0\bord0\fad(1984,1)\fs15\pos(330,130)}Green room
+Dialogue: 0,0:09:12.59,0:09:14.59,sign_Verdana,text (green),0000,0000,0000,,{\c&H18170C&\3c&HFEFEFE&\shad0\bord0\fad(1984,1)\fs15\pos(195,115)}Stage
+Dialogue: 0,0:09:12.59,0:09:14.59,sign_Verdana,text (yellow),0000,0000,0000,,{\c&H18170C&\3c&HFEFEFE&\shad0\bord0\fad(1984,1)\fs15\pos(74,129)}Audience
+Dialogue: 0,0:09:12.90,0:09:17.57,italics,protagonist,0000,0000,0000,,And it'd be overblown to move using the \Ncardboard-vending-machine-and-balloon combo.
+Dialogue: 0,0:09:17.57,0:09:18.71,main,Director Bear,0000,0000,0000,,Boxxo.
+Dialogue: 0,0:09:18.99,0:09:21.26,main,Director Bear,0000,0000,0000,,Thank goodness for the nice weather today.
+Dialogue: 0,0:09:21.26,0:09:23.37,main,Director Bear,0000,0000,0000,,I bet you don't have much \Nof a view from here.
+Dialogue: 0,0:09:23.37,0:09:26.75,main,Director Bear,0000,0000,0000,,I'm thinking of moving you to where \Nvisibility's best. Do you mind?
+Dialogue: 0,0:09:26.75,0:09:28.48,italics,Boxxo,0000,0000,0000,,Thank you very much.
+Dialogue: 0,0:09:28.48,0:09:30.72,italics,protagonist,0000,0000,0000,,Director Bear with the save!
+Dialogue: 0,0:09:32.82,0:09:33.92,main,audience,0000,0000,0000,,It's almost time.
+Dialogue: 0,0:09:33.92,0:09:35.85,italics,protagonist,0000,0000,0000,,What's the meaning of this?
+Dialogue: 0,0:09:35.85,0:09:38.43,main,Director Dark Forest,0000,0000,0000,,Oh, Boxxo's here, too!
+Dialogue: 0,0:09:38.43,0:09:40.83,main,Director Dark Forest,0000,0000,0000,,I've sure been lookin' forward to today!
+Dialogue: 0,0:09:40.83,0:09:43.84,main,Director Dark Forest,0000,0000,0000,,Too much so, in fact. I've got \Ndark spots under my eyes.
+Dialogue: 0,0:09:43.84,0:09:46.28,main,Director Dark Forest,0000,0000,0000,,Do you have them under yours \Ntoo, Director Clearflow?
+Dialogue: 0,0:09:44.54,0:09:48.32,top,Director Labyrinth,0000,0000,0000,,I see Director Dark is as talkative as ever.
+Dialogue: 0,0:09:46.28,0:09:49.04,overlaptop,Director Dark Forest,0000,0000,0000,,Then could you give my face a quick look,\Nand see if they're visible?
+Dialogue: 0,0:09:48.32,0:09:51.62,main,Director Labyrinth,0000,0000,0000,,Speaking of talkative, guess \Nwhat happened yesterday.
+Dialogue: 0,0:09:49.04,0:09:50.79,top,Director Dark Forest,0000,0000,0000,,But good luck even finding them!
+Dialogue: 0,0:09:50.79,0:09:53.23,top,Director Dark Forest,0000,0000,0000,,But I tell ya, bein' a \Njudge makes me nervous.
+Dialogue: 0,0:09:51.62,0:09:53.30,main,Director Labyrinth,0000,0000,0000,,We're been working feverishly
+Dialogue: 0,0:09:53.30,0:09:56.01,main,Director Labyrinth,0000,0000,0000,,to learn the Clearflow stratum's rules \Never since this place took us in.
+Dialogue: 0,0:09:53.88,0:09:57.06,italicstop,protagonist,0000,0000,0000,,Director Dark on the left, \NDirector Labyrinth on the right.
+Dialogue: 0,0:09:56.01,0:09:58.35,main,Director Labyrinth,0000,0000,0000,,So, I went to say hello to my \Nneighbor in the next tent over.
+Dialogue: 0,0:09:57.06,0:09:59.12,italicstop,protagonist,0000,0000,0000,,Worst surround sound ever.
+Dialogue: 0,0:10:00.01,0:10:03.16,main,Director Bear,0000,0000,0000,,Could you two cut down on the chatter?
+Dialogue: 0,0:10:03.16,0:10:04.51,main,Director Bear,0000,0000,0000,,We'll be starting soon.
+Dialogue: 0,0:10:04.51,0:10:07.51,main,Director Bear,0000,0000,0000,,You're judges, so I want \Nyou to judge properly.
+Dialogue: 0,0:10:07.51,0:10:09.27,main,Director Labyrinth,0000,0000,0000,,Yes, I understand.
+Dialogue: 0,0:10:09.27,0:10:12.02,main,Director Dark Forest,0000,0000,0000,,Okay, I'll give it my best shot.
+Dialogue: 0,0:10:12.02,0:10:13.92,italics,protagonist,0000,0000,0000,,Whew, good.
+Dialogue: 0,0:10:13.92,0:10:16.27,italics,protagonist,0000,0000,0000,,But wait, what am I doing here?
+Dialogue: 0,0:10:16.27,0:10:19.56,main,Director Bear,0000,0000,0000,,I thought I'd have you be a judge, Boxxo.
+Dialogue: 0,0:10:19.56,0:10:23.03,main,Director Bear,0000,0000,0000,,It was originally going \Nto be Director Origin,
+Dialogue: 0,0:10:23.03,0:10:25.95,main,Director Bear,0000,0000,0000,,but for various reasons, she can't do it.
+Dialogue: 0,0:10:25.95,0:10:28.78,main,Director Dark Forest,0000,0000,0000,,And so Boxxo got appointed instead?
+Dialogue: 0,0:10:28.78,0:10:32.30,main,Director Dark Forest,0000,0000,0000,,I trust you're still gonna be fair \Nabout it, even with friends competin'.
+Dialogue: 0,0:10:32.30,0:10:36.93,italics,protagonist,0000,0000,0000,,I'm happy to know you're confident \Nin me, but now I have to be a judge?
+Dialogue: 0,0:10:37.89,0:10:39.76,italics,protagonist,0000,0000,0000,,That's a big responsibility.
+Dialogue: 0,0:10:40.30,0:10:42.06,main,someone,0000,0000,0000,,Munami!
+Dialogue: 0,0:10:42.06,0:10:44.79,main,Munami,0000,0000,0000,,Hello, everyone! Thank you for your patience!
+Dialogue: 0,0:10:44.79,0:10:52.55,top,Munami,0000,0000,0000,,And now, for the first installment of the \NClearflow Lake stratum Dungeon Goddess Grand Prix!
+Dialogue: 0,0:10:48.60,0:10:52.56,sign_TrebuchetMS,text,0000,0000,0000,,{\an1\pos(225,295)\fs25\c&H27A7EA&\3c&HD1F2FF&\shad0\fsp3.4\fad(443,1)\blur1}Emcee Munami
+Dialogue: 0,0:10:52.55,0:10:55.56,top,Munami,0000,0000,0000,,Let's go ahead and meet our participants!
+Dialogue: 0,0:10:55.56,0:10:58.07,main,Munami,0000,0000,0000,,Here's our very first, to lead us off!
+Dialogue: 0,0:10:58.07,0:11:00.82,main,Munami,0000,0000,0000,,It's Acowi from the Exchange House!
+Dialogue: 0,0:11:01.32,0:11:03.96,main,Acowi,0000,0000,0000,,The only thing I'm after \Nis that grand prize.
+Dialogue: 0,0:11:03.96,0:11:08.82,top,Acowi,0000,0000,0000,,There's nothing in this world more enticing \Nthan something free, with no strings attached.
+Dialogue: 0,0:11:04.87,0:11:08.83,sign_TrebuchetMS,text,0000,0000,0000,,{\an1\pos(210,295)\fs25\c&HCF3C96&\3c&HD1F2FF&\shad0\blur1\fad(443,1)\fscx52}Exchange House
+Dialogue: 0,0:11:04.87,0:11:08.83,sign_TrebuchetMS,text,0000,0000,0000,,{\an1\fs25\c&HCF3C96&\3c&HD1F2FF&\shad0\blur1\fad(443,1)\fsp6\pos(323,296)}Acowi
+Dialogue: 0,0:11:10.83,0:11:13.78,main,Munami,0000,0000,0000,,Next is Fia, the pretty girl \Nfrom the item shop!
+Dialogue: 0,0:11:13.78,0:11:17.08,main,Munami,0000,0000,0000,,It turns out, she was secretly \Npopular with our male hunters,
+Dialogue: 0,0:11:17.08,0:11:22.59,top,Munami,0000,0000,0000,,but I hear there's been lots of grief ever \Nsince she started going out with Karios!
+Dialogue: 0,0:11:21.47,0:11:25.34,sign_TrebuchetMS,text,0000,0000,0000,,{\an1\fs25\c&H36BCF2&\3c&HD1F2FF&\shad0\blur1\fad(443,1)\fscx50\pos(223,291)}Item Shop
+Dialogue: 0,0:11:21.47,0:11:25.34,sign_TrebuchetMS,text,0000,0000,0000,,{\an1\fs25\c&H1CBBF2&\3c&HD1F2FF&\shad0\blur1\fad(443,1)\fsp6\pos(335,293)}Fia
+Dialogue: 0,0:11:22.59,0:11:25.35,top,Fia,0000,0000,0000,,U-Um, I'll do the best I can.
+Dialogue: 0,0:11:25.35,0:11:27.63,main,Karios,0000,0000,0000,,She's so cute!
+Dialogue: 0,0:11:29.10,0:11:31.73,main,Munami,0000,0000,0000,,Moving along, it's the sole \Nfemale in the Band of Gluttons!
+Dialogue: 0,0:11:31.73,0:11:35.05,top,Munami,0000,0000,0000,,She's quick on her paws and has \Na big appetite! It's Suco!
+Dialogue: 0,0:11:34.77,0:11:38.73,sign_TrebuchetMS,text,0000,0000,0000,,{\an1\fs25\c&H563CE2&\3c&HD1F2FF&\shad0\blur1\fad(443,1)\fscx67\pos(223,291)}Band of Gluttons
+Dialogue: 0,0:11:34.77,0:11:38.73,sign_TrebuchetMS,text,0000,0000,0000,,{\an1\fs25\c&H573CDF&\3c&HD1F2FF&\shad0\blur1\fad(443,1)\fsp.7\pos(362,291)}Suco
+Dialogue: 0,0:11:35.05,0:11:38.73,top,Suco,0000,0000,0000,,I want to win and stuff my \Nbelly with fright chikin!
+Dialogue: 0,0:11:38.73,0:11:40.98,main,Short/Pell/Mikenne,0000,0000,0000,,Suco! You can do it!
+Dialogue: 0,0:11:40.98,0:11:41.99,main,Munami,0000,0000,0000,,Entry number four!
+Dialogue: 0,0:11:41.99,0:11:44.75,main,Munami,0000,0000,0000,,She entered yesterday, which \Nwas at the last minute!
+Dialogue: 0,0:11:44.75,0:11:47.20,top,Munami,0000,0000,0000,,It's Director Origin!
+Dialogue: 0,0:11:44.78,0:11:48.24,sign_TrebuchetMS,text,0000,0000,0000,,{\fs25\c&H563CE2&\3c&HD1F2FF&\shad0\blur1\fad(443,1)\fsp.4\pos(319,294)}Director Origin
+Dialogue: 0,0:11:50.86,0:11:53.74,main,Director Dark Forest,0000,0000,0000,,You look lovely, Director Origin!
+Dialogue: 0,0:11:53.74,0:11:56.93,main,Director Dark Forest,0000,0000,0000,,Don't forget to smile! You can do it!
+Dialogue: 0,0:11:57.54,0:12:00.42,main,Director Dark Forest,0000,0000,0000,,Whoa! Did you see that glare? Scary!
+Dialogue: 0,0:12:00.42,0:12:05.08,main,Director Bear,0000,0000,0000,,It's no surprise. It was your \Nprovocations that got her to compete.
+Dialogue: 0,0:12:05.08,0:12:07.55,main,Director Dark Forest,0000,0000,0000,,No clue what you're talkin' about.
+Dialogue: 0,0:12:07.55,0:12:11.57,italics,protagonist,0000,0000,0000,,Oh, so that's why I'm here as a judge.
+Dialogue: 0,0:12:13.60,0:12:16.75,main,Director Origin,0000,0000,0000,,This stratum is looking after \Nmy stratum's residents.
+Dialogue: 0,0:12:16.75,0:12:20.56,main,Director Origin,0000,0000,0000,,I entered to liven up this \Nfestival a little more.
+Dialogue: 0,0:12:20.56,0:12:24.97,main,Origin stratum hunters,0000,0000,0000,,Director! Director! Director!
+Dialogue: 0,0:12:24.97,0:12:26.45,main,Munami,0000,0000,0000,,And now, our fifth entrant!
+Dialogue: 0,0:12:26.45,0:12:29.21,main,Munami,0000,0000,0000,,She also provided a prize \Nfor this grand prix!
+Dialogue: 0,0:12:29.21,0:12:32.40,top,Munami,0000,0000,0000,,Our corporate little lady, Suori!
+Dialogue: 0,0:12:30.70,0:12:35.12,sign_TrebuchetMS,text,0000,0000,0000,,{\an1\fs25\c&H27A7EA&\3c&HD1F2FF&\shad0\fscx64\fad(443,346)\blur1\pos(173,292)}Wealthy Merchant's Daughter
+Dialogue: 0,0:12:30.70,0:12:35.12,sign_TrebuchetMS,text,0000,0000,0000,,{\an1\fs25\c&H1CBBF2&\3c&HD1F2FF&\shad0\blur1\fad(443,346)\fsp6\pos(390,292)}Suori
+Dialogue: 0,0:12:32.40,0:12:35.17,Default,Suori,0000,0000,0000,,I'm here to win first place.
+Dialogue: 0,0:12:35.17,0:12:37.24,main,Suori,0000,0000,0000,,May this be a good contest.
+Dialogue: 0,0:12:39.01,0:12:42.68,main,Munami,0000,0000,0000,,Number six is another adorable entrant!
+Dialogue: 0,0:12:42.68,0:12:45.00,main,Munami,0000,0000,0000,,It's Kikoyu!
+Dialogue: 0,0:12:46.83,0:12:48.23,main,Kikoyu,0000,0000,0000,,I'll do my best!
+Dialogue: 0,0:12:48.23,0:12:52.40,top,Kikoyu,0000,0000,0000,,Also, don't forget that I'm selling \Nfresh vegetables over there.
+Dialogue: 0,0:12:48.55,0:12:52.39,sign_TrebuchetMS,text,0000,0000,0000,,{\an1\fs25\c&HFCDF84&\3c&HFFFFE2&\shad0\fscx76\fad(443,1)\blur1\pos(227,291)}Snow Fairy
+Dialogue: 0,0:12:48.55,0:12:52.39,sign_TrebuchetMS,text,0000,0000,0000,,{\an1\fs25\c&HFDE275&\3c&HFFFFE2&\shad0\blur1\fad(443,1)\fsp1\pos(336,292)}Kikoyu
+Dialogue: 0,0:12:55.10,0:12:58.31,main,Munami,0000,0000,0000,,Does everyone have a favorite so far?
+Dialogue: 0,0:12:58.31,0:13:01.52,main,Munami,0000,0000,0000,,But there are still more \Nyou have yet to see!
+Dialogue: 0,0:13:01.74,0:13:03.14,main,Munami,0000,0000,0000,,Number seven.
+Dialogue: 0,0:13:03.14,0:13:06.70,top,Munami,0000,0000,0000,,The hunter with the stomach of steel. Shui!
+Dialogue: 0,0:13:04.94,0:13:08.82,sign_TrebuchetMS,text,0000,0000,0000,,{\an1\fs25\c&H57FF35&\3c&HD6FFD8&\shad0\fscx65\fad(443,346)\blur1\pos(160,293)}Stomach of Steel
+Dialogue: 0,0:13:04.94,0:13:08.82,sign_TrebuchetMS,text,0000,0000,0000,,{\an1\fs25\c&H62FF38&\3c&HD6FFD8&\shad0\blur1\fad(443,346)\fsp1.5\pos(299,293)}Shui the Hunter
+Dialogue: 0,0:13:06.70,0:13:10.04,top,Shui,0000,0000,0000,,I'm going to win and fill \Nmy stomach to bursting!
+Dialogue: 0,0:13:10.04,0:13:11.75,main,Munami,0000,0000,0000,,There are only three left!
+Dialogue: 0,0:13:11.75,0:13:14.84,main,Munami,0000,0000,0000,,Who could the next challenger be?!
+Dialogue: 0,0:13:14.84,0:13:18.11,italics,protagonist,0000,0000,0000,,Manami's starting to sound \Nlike this is a prizefight.
+Dialogue: 0,0:13:18.42,0:13:23.05,top,Munami,0000,0000,0000,,Our brilliant magic item engineer, Hulemy!
+Dialogue: 0,0:13:20.58,0:13:24.51,sign_TrebuchetMS,text,0000,0000,0000,,{\an1\fs25\c&HDD459A&\3c&HD1F2FF&\shad0\fscx65\fad(443,346)\blur1\pos(174,293)}Magic Item Engineer
+Dialogue: 0,0:13:20.58,0:13:24.51,sign_TrebuchetMS,text,0000,0000,0000,,{\an1\fs25\c&HED45A8&\3c&HD1F2FF&\shad0\blur1\fad(443,346)\fsp6\pos(336,291)}Hulemy
+Dialogue: 0,0:13:23.05,0:13:25.05,top,Munami,0000,0000,0000,,Hulemy, are you pumped?
+Dialogue: 0,0:13:25.05,0:13:27.14,main,Hulemy,0000,0000,0000,,Eh, well, I'll give it a shot.
+Dialogue: 0,0:13:27.14,0:13:29.89,main,Munami,0000,0000,0000,,Now, the second from the last!
+Dialogue: 0,0:13:29.89,0:13:31.64,main,Munami,0000,0000,0000,,She's one of the favorites to win!
+Dialogue: 0,0:13:31.64,0:13:34.15,main,Munami,0000,0000,0000,,Nothing slows down this super-strong girl.
+Dialogue: 0,0:13:34.15,0:13:37.91,top,Munami,0000,0000,0000,,Lammis the hunter!
+Dialogue: 0,0:13:35.27,0:13:38.64,sign_TrebuchetMS,text,0000,0000,0000,,{\an1\fs25\c&H31E3F4&\3c&HD1F2FF&\shad0\fscx75\fad(443,1)\blur1\pos(85,288)}Super Strong and Full of Energy
+Dialogue: 0,0:13:35.27,0:13:38.64,sign_TrebuchetMS,text,0000,0000,0000,,{\an1\fs25\c&H2DE1F6&\3c&HD1F2FF&\shad0\blur1\fad(443,1)\fsp.7\pos(356,288)}Lammis the Hunter
+Dialogue: 0,0:13:38.65,0:13:42.51,main,Lammis,0000,0000,0000,,Boxxo, I'm gonna give it my best!
+Dialogue: 0,0:13:43.41,0:13:48.90,italics,protagonist,0000,0000,0000,,Huh? Could it be Lammis is \Nmore popular than I imagined?
+Dialogue: 0,0:13:48.90,0:13:52.09,main,Munami,0000,0000,0000,,And! The final entrant is...!
+Dialogue: 0,0:13:52.09,0:13:54.99,main,Munami,0000,0000,0000,,Hearsay has it she's the favorite to win!
+Dialogue: 0,0:13:55.92,0:13:58.41,main,Munami,0000,0000,0000,,You've been waiting for this!
+Dialogue: 0,0:14:00.83,0:14:03.56,top,Munami,0000,0000,0000,,It's Shirley!
+Dialogue: 0,0:14:02.00,0:14:05.92,sign_TrebuchetMS,text,0000,0000,0000,,{\fs26\c&HA017D6&\3c&HFFD3FF&\shad0\blur1\fad(443,389)\fscx75\pos(321,286)}Shirley, the Favorite to Win (No Title Needed)
+Dialogue: 0,0:14:04.85,0:14:09.23,top,Shirley,0000,0000,0000,,Everyone, please cheer for me.
+Dialogue: 0,0:14:15.42,0:14:17.32,italics,protagonist,0000,0000,0000,,What's with this cheering?!
+Dialogue: 0,0:14:17.32,0:14:18.68,italics,protagonist,0000,0000,0000,,It's on another level!
+Dialogue: 0,0:14:18.68,0:14:21.43,italics,protagonist,0000,0000,0000,,Will we be able to make up the \Ndifference in later events?!
+Dialogue: 0,0:14:21.43,0:14:25.05,main,Munami,0000,0000,0000,,Okay ladies and gentleman,\Nlet's have another big round of applause!
+Dialogue: 0,0:14:25.05,0:14:27.45,italics,protagonist,0000,0000,0000,,Sure enough, Shirley's the favorite to win.
+Dialogue: 0,0:14:27.45,0:14:30.42,main,Munami,0000,0000,0000,,Now it's time for a break, \Nso they can get changed.
+Dialogue: 0,0:14:30.42,0:14:33.94,main,Munami,0000,0000,0000,,Be sure to come back for their \Nspecial-skill demonstrations!
+Dialogue: 0,0:14:33.94,0:14:36.19,main,Hulemy,0000,0000,0000,,Boxxo, we need you for a sec!
+Dialogue: 0,0:14:36.19,0:14:38.45,main,Lammis,0000,0000,0000,,Sorry, it won't take long!
+Dialogue: 0,0:14:38.45,0:14:40.45,italics,protagonist,0000,0000,0000,,What the heck's going on?
+Dialogue: 0,0:14:41.53,0:14:43.23,main,Lammis,0000,0000,0000,,We probably don't...
+Dialogue: 0,0:14:43.23,0:14:46.18,main,Lammis,0000,0000,0000,,No, we {\i1}don't{\i0} stand a chance against Shirley,\Nas things stand!
+Dialogue: 0,0:14:46.18,0:14:48.78,main,Lammis,0000,0000,0000,,But there's nothing we can \Ndo about it by ourselves!
+Dialogue: 0,0:14:48.78,0:14:51.41,main,Hulemy,0000,0000,0000,,We know this is asking for a whole lot,
+Dialogue: 0,0:14:51.41,0:14:54.67,main,Hulemy,0000,0000,0000,,but do you have some product that \Ncan make us more appealing?
+Dialogue: 0,0:14:54.67,0:14:56.42,main,Shui,0000,0000,0000,,Anything, please!
+Dialogue: 0,0:14:57.47,0:15:00.00,italics,protagonist,0000,0000,0000,,It's not like there are no options.
+Dialogue: 0,0:15:00.00,0:15:02.97,italics,protagonist,0000,0000,0000,,But we don't have time to do \Nthis for all three of them.
+Dialogue: 0,0:15:02.97,0:15:06.92,italics,Boxxo,0000,0000,0000,,I h-a-v a pl-an b-it n-o-t e-ne-f.
+Dialogue: 0,0:15:06.92,0:15:09.66,main,Lammis,0000,0000,0000,,You have an idea, but there's \Nnot enough of something?
+Dialogue: 0,0:15:09.66,0:15:10.47,main,Lammis,0000,0000,0000,,Not enough tools?
+Dialogue: 0,0:15:10.47,0:15:11.31,italics,Boxxo,0000,0000,0000,,Too bad.
+Dialogue: 0,0:15:11.31,0:15:12.94,main,Lammis,0000,0000,0000,,Then you mean time?
+Dialogue: 0,0:15:12.94,0:15:14.16,italics,Boxxo,0000,0000,0000,,Hello there.
+Dialogue: 0,0:15:14.16,0:15:17.64,main,Hulemy,0000,0000,0000,,Meaning, there's not enough \Ntime to do all three of us?
+Dialogue: 0,0:15:17.64,0:15:19.00,italics,Boxxo,0000,0000,0000,,Hello there.
+Dialogue: 0,0:15:19.26,0:15:21.84,main,Shui,0000,0000,0000,,Then it can just be you two.
+Dialogue: 0,0:15:21.84,0:15:25.29,main,Shui,0000,0000,0000,,After all, I get the prize \Nif either of you win.
+Dialogue: 0,0:15:25.29,0:15:27.07,main,Lammis,0000,0000,0000,,Um, you sure?
+Dialogue: 0,0:15:27.07,0:15:30.96,main,Shui,0000,0000,0000,,Sure! You two are more set on \Ntaking first place anyway.
+Dialogue: 0,0:15:30.96,0:15:32.64,main,Lammis,0000,0000,0000,,Sure thing, it's a deal!
+Dialogue: 0,0:15:32.64,0:15:33.52,main,Hulemy,0000,0000,0000,,Thanks.
+Dialogue: 0,0:15:33.52,0:15:36.76,main,Lammis,0000,0000,0000,,Boxxo! Please, I'll go through anything!
+Dialogue: 0,0:15:36.76,0:15:40.42,italics,protagonist,0000,0000,0000,,I'm not confident, to be honest, \Nbut I'll do what I can!
+Dialogue: 0,0:15:41.29,0:15:43.24,italics,protagonist,0000,0000,0000,,Form change!
+Dialogue: 0,0:15:43.66,0:15:46.45,italics,protagonist,0000,0000,0000,,A cosmetics vending machine!
+Dialogue: 0,0:15:46.45,0:15:48.28,main,Hulemy,0000,0000,0000,,Wh-What's this?
+Dialogue: 0,0:15:48.54,0:15:51.26,italics,protagonist,0000,0000,0000,,Ever since the three of \Nthem decided to enter,
+Dialogue: 0,0:15:51.26,0:15:54.42,italics,protagonist,0000,0000,0000,,I've actually been reading lots \Nof fashion magazines every night,
+Dialogue: 0,0:15:54.42,0:15:57.79,italics,protagonist,0000,0000,0000,,and repeatedly practicing makeup skills \Nto see what'll grab peoples' hearts.
+Dialogue: 0,0:15:57.79,0:16:02.03,italics,protagonist,0000,0000,0000,,By the way, I bought all these cosmetics \Nin the name of vending machine fandom.
+Dialogue: 0,0:16:02.35,0:16:06.26,italics,protagonist,0000,0000,0000,,Now, time to make these two\N shine with my technique!
+Dialogue: 0,0:16:09.30,0:16:16.20,italics,protagonist,0000,0000,0000,,Boxxo vending machine power, makeup!
+Dialogue: 0,0:16:20.48,0:16:28.93,italics,protagonist,0000,0000,0000,,Boxxo vending machine power, makeup!
+Dialogue: 0,0:16:33.89,0:16:35.94,main,everyone,0000,0000,0000,,Boxxo!
+Dialogue: 0,0:16:35.94,0:16:38.82,main,Munami,0000,0000,0000,,Ladies and gentlemen, thank you for waiting!
+Dialogue: 0,0:16:39.11,0:16:41.71,main,Munami,0000,0000,0000,,It is now time for the \Nspecial-skill demonstration.
+Dialogue: 0,0:16:41.71,0:16:44.33,main,Munami,0000,0000,0000,,We'll start with #1, Acowi.
+Dialogue: 0,0:16:44.33,0:16:45.89,main,Munami,0000,0000,0000,,Take it away!
+Dialogue: 0,0:16:45.89,0:16:47.96,main,Acowi,0000,0000,0000,,High-speed sorting of gold, \Nsilver, and copper coins!
+Dialogue: 0,0:16:50.59,0:16:52.58,main,Acowi,0000,0000,0000,,Gold! Copper! Silver! Silver! \NCopper! Gold! Gold!
+Dialogue: 0,0:16:54.25,0:16:57.09,main,Fia,0000,0000,0000,,Secret rite! Mixing a high-mega potion!
+Dialogue: 0,0:16:59.53,0:17:02.01,main,Suco,0000,0000,0000,,Time to eat!
+Dialogue: 0,0:17:02.01,0:17:04.03,main,Short/Pell/Mikenne,0000,0000,0000,,Nice one!
+Dialogue: 0,0:17:13.14,0:17:14.55,main,Suori,0000,0000,0000,,Here goes.
+Dialogue: 0,0:17:18.90,0:17:20.49,main,Kikoyu,0000,0000,0000,,Go!
+Dialogue: 0,0:17:22.57,0:17:25.88,italics,protagonist,0000,0000,0000,,Suori and Kikoyu didn't \Ndo anything themselves.
+Dialogue: 0,0:17:25.88,0:17:27.59,italics,protagonist,0000,0000,0000,,Next it's finally Shui's turn.
+Dialogue: 0,0:17:27.59,0:17:30.59,italics,protagonist,0000,0000,0000,,How's she going to dress,\Nand how's she going to show off?
+Dialogue: 0,0:17:31.43,0:17:32.20,italics,protagonist,0000,0000,0000,,Huh?!
+Dialogue: 0,0:17:32.20,0:17:34.55,italics,protagonist,0000,0000,0000,,A-A gym outfit!
+Dialogue: 0,0:17:33.13,0:17:36.51,sign_Arial,text,0000,0000,0000,,{\an8\c&H363438&\3c&HF5F5F5&s\shad0\bord4\fs30}Shui
+Dialogue: 0,0:17:34.55,0:17:36.51,italics,protagonist,0000,0000,0000,,I never thought she'd choose this!
+Dialogue: 0,0:17:36.51,0:17:38.91,main,Director Labyrinth,0000,0000,0000,,That outfit looks easy to move around in.
+Dialogue: 0,0:17:38.91,0:17:42.07,main,Director Dark Forest,0000,0000,0000,,I've never seen that outfit before, \Nbut it kinda seems just right.
+Dialogue: 0,0:17:42.07,0:17:46.76,main,Director Bear,0000,0000,0000,,Yes. It's hard to put into words,\Nbut something about it seems to draw one's eyes.
+Dialogue: 0,0:17:53.55,0:17:57.06,italics,protagonist,0000,0000,0000,,This might be the best \Ncrowd response so far!
+Dialogue: 0,0:17:57.06,0:18:01.45,main,Munami,0000,0000,0000,,Moving on! Hulemy and Lammis \Nare appearing as a duo!
+Dialogue: 0,0:18:01.45,0:18:03.94,main,Munami,0000,0000,0000,,Show us what you can do!
+Dialogue: 0,0:18:09.21,0:18:13.39,italics,protagonist,0000,0000,0000,,Hulemy! I {\i1}never{\i0} thought \Nyou'd take this approach!
+Dialogue: 0,0:18:13.39,0:18:15.84,italics,protagonist,0000,0000,0000,,And I'm surprised by how \Nwell it works for you!
+Dialogue: 0,0:18:16.75,0:18:19.64,italics,protagonist,0000,0000,0000,,Lammis pulled off the blazer look!
+Dialogue: 0,0:18:19.64,0:18:20.57,italics,protagonist,0000,0000,0000,,This is...
+Dialogue: 0,0:18:20.57,0:18:23.88,italics,protagonist,0000,0000,0000,,This is undeniably cute!
+Dialogue: 0,0:18:24.22,0:18:27.89,main,Munami,0000,0000,0000,,It seems Hulemy is going to \Nunveil her new magic item!
+Dialogue: 0,0:18:27.89,0:18:29.46,main,Munami,0000,0000,0000,,Let's see!
+Dialogue: 0,0:18:31.39,0:18:33.52,main,Hulemy,0000,0000,0000,,Okay, it's ready.
+Dialogue: 0,0:18:33.52,0:18:34.66,main,Hulemy,0000,0000,0000,,Activate!
+Dialogue: 0,0:18:44.65,0:18:45.66,main,Lammis,0000,0000,0000,,Wow!
+Dialogue: 0,0:18:45.66,0:18:47.19,main,Lammis,0000,0000,0000,,Okay then!
+Dialogue: 0,0:18:48.78,0:18:50.19,main,Hulemy,0000,0000,0000,,Stupid! Don't—
+Dialogue: 0,0:18:54.14,0:18:55.29,main,Hulemy,0000,0000,0000,,Hey.
+Dialogue: 0,0:19:00.68,0:19:03.17,italics,protagonist,0000,0000,0000,,They got the crowd going the most,
+Dialogue: 0,0:19:03.17,0:19:06.25,italics,protagonist,0000,0000,0000,,and I want to have faith that the \Noutfits and makeup helped, too.
+Dialogue: 0,0:19:06.67,0:19:10.34,main,Munami,0000,0000,0000,,Now, what you've all been \Nwaiting for, our last entry!
+Dialogue: 0,0:19:13.67,0:19:15.06,main,Munami,0000,0000,0000,,What?!
+Dialogue: 0,0:19:15.06,0:19:17.72,main,Munami,0000,0000,0000,,Mom, d-do I have to read this?!
+Dialogue: 0,0:19:18.18,0:19:21.00,main,Munami,0000,0000,0000,,Uh, I beg your pardon.
+Dialogue: 0,0:19:21.00,0:19:24.33,main,Munami,0000,0000,0000,,Everyone, I apologize.
+Dialogue: 0,0:19:24.33,0:19:26.47,main,Munami,0000,0000,0000,,Shirley...
+Dialogue: 0,0:19:26.47,0:19:29.70,main,Munami,0000,0000,0000,,has suddenly fallen ill, \Nand will have to withdraw!
+Dialogue: 0,0:19:31.95,0:19:33.24,main,Karios,0000,0000,0000,,What happened?!
+Dialogue: 0,0:19:33.24,0:19:34.70,main,Gorth,0000,0000,0000,,I hope she's okay?
+Dialogue: 0,0:19:34.70,0:19:37.14,italics,protagonist,0000,0000,0000,,I never thought Shirley would drop out!
+Dialogue: 0,0:19:37.14,0:19:40.20,italics,protagonist,0000,0000,0000,,Now there's no telling who will win.
+Dialogue: 0,0:19:42.96,0:19:45.49,italics,protagonist,0000,0000,0000,,I guess we can only wait for the result.
+Dialogue: 0,0:19:45.49,0:19:48.46,main,Shirley,0000,0000,0000,,I look forward to seeing who wins.
+Dialogue: 0,0:19:48.46,0:19:49.96,italics,protagonist,0000,0000,0000,,Huh? Shirley?
+Dialogue: 0,0:19:49.96,0:19:52.27,italics,Boxxo,0000,0000,0000,,Hel-th too bad.
+Dialogue: 0,0:19:50.43,0:19:59.98,sign_2664_34_Megumi_Natural_W,text,0000,0000,0000,,{\fs25\c&H9B6444&\3c&HDFE5ED&}Kocha Kadan
+Dialogue: 0,0:19:52.27,0:19:54.76,main,Shirley,0000,0000,0000,,Yes, I'm better now.
+Dialogue: 0,0:19:54.76,0:19:57.65,main,Shirley,0000,0000,0000,,But it's too bad I had to \Nwithdraw partway through.
+Dialogue: 0,0:19:58.48,0:20:00.03,main,Shirley,0000,0000,0000,,Thank you.
+Dialogue: 0,0:20:00.03,0:20:03.93,italics,protagonist,0000,0000,0000,,She looks healthy enough to me.
+Dialogue: 0,0:20:03.93,0:20:05.12,italics,protagonist,0000,0000,0000,,What if...
+Dialogue: 0,0:20:05.12,0:20:07.44,italics,Boxxo,0000,0000,0000,,F-a-l-s a-l-a-r-m?
+Dialogue: 0,0:20:07.92,0:20:09.49,main,Shirley,0000,0000,0000,,Maybe, maybe not.
+Dialogue: 0,0:20:10.02,0:20:11.28,italics,protagonist,0000,0000,0000,,Aha.
+Dialogue: 0,0:20:11.28,0:20:13.53,italics,protagonist,0000,0000,0000,,This is just speculation,
+Dialogue: 0,0:20:13.54,0:20:16.83,italics,protagonist,0000,0000,0000,,but maybe Shirley only ever said \Nshe was going to be in the contest
+Dialogue: 0,0:20:16.83,0:20:19.17,italics,protagonist,0000,0000,0000,,to get people more excited about it.
+Dialogue: 0,0:20:19.17,0:20:21.00,italics,Boxxo,0000,0000,0000,,Thank you very much.
+Dialogue: 0,0:20:21.76,0:20:23.25,main,Shirley,0000,0000,0000,,Don't mention it.
+Dialogue: 0,0:20:23.25,0:20:27.76,main,Hevee,0000,0000,0000,,Voting has ended. All we can \Ndo now is wait for the result.
+Dialogue: 0,0:20:27.76,0:20:32.93,italics,protagonist,0000,0000,0000,,All Hevee can love is shoes, so I wonder \Nif he had any interest in this grand prix.
+Dialogue: 0,0:20:32.93,0:20:35.52,italics,Boxxo,0000,0000,0000,,P-r-e-d-i-c-t f-ers-t pl-a-s.
+Dialogue: 0,0:20:35.52,0:20:37.38,main,Hevee,0000,0000,0000,,Let's see.
+Dialogue: 0,0:20:37.38,0:20:42.72,main,Hevee,0000,0000,0000,,Personally, I think Director Origin's \Nbright red boots deserve first place.
+Dialogue: 0,0:20:42.72,0:20:43.78,italics,Boxxo,0000,0000,0000,,Too bad.
+Dialogue: 0,0:20:43.78,0:20:46.28,italics,protagonist,0000,0000,0000,,It's true, Hevee never wavers.
+Dialogue: 0,0:20:46.28,0:20:47.27,main,Munami,0000,0000,0000,,Ladies and gentlemen!
+Dialogue: 0,0:20:47.46,0:20:49.77,main,Munami,0000,0000,0000,,Thank you for being patient for so long!
+Dialogue: 0,0:20:49.77,0:20:52.28,main,Munami,0000,0000,0000,,It's finally time to announce the winner!
+Dialogue: 0,0:20:52.28,0:20:54.53,italics,protagonist,0000,0000,0000,,Oh, here it comes!
+Dialogue: 0,0:20:54.99,0:20:59.12,main,Munami,0000,0000,0000,,Now! Just who might the champion be?!
+Dialogue: 0,0:21:01.54,0:21:07.57,main,Munami,0000,0000,0000,,The honorable winner of the Clearflow Lake \Nstratum Dungeon Goddess Grand Prix...
+Dialogue: 0,0:21:08.33,0:21:12.78,main,Munami,0000,0000,0000,,is perky, super-strong Lammis!
+Dialogue: 0,0:21:12.78,0:21:14.54,italics,protagonist,0000,0000,0000,,You did it, Lammis!
+Dialogue: 0,0:21:18.54,0:21:22.32,main,Lammis,0000,0000,0000,,I did it, Boxxo!
+Dialogue: 0,0:21:22.85,0:21:26.06,main,Munami,0000,0000,0000,,We now present the champion \NLammis with her prize.
+Dialogue: 0,0:21:26.33,0:21:29.94,main,Munami,0000,0000,0000,,The grand prize is fifty Boxxo meal tickets!
+Dialogue: 0,0:21:29.94,0:21:34.82,main,Munami,0000,0000,0000,,And, this magic item provided \Nby Suori's company!
+Dialogue: 0,0:21:36.17,0:21:37.67,main,Hevee,0000,0000,0000,,Those boots!
+Dialogue: 0,0:21:38.23,0:21:39.43,main,Hevee,0000,0000,0000,,Finally...
+Dialogue: 0,0:21:41.41,0:21:43.23,main,Hevee,0000,0000,0000,,I finally found them!
+Dialogue: 0,0:21:43.91,0:21:45.34,italics,protagonist,0000,0000,0000,,What does he mean?
+Dialogue: 0,0:21:45.34,0:21:47.42,italics,protagonist,0000,0000,0000,,Is there something up with those boots?
+Dialogue: 0,0:21:51.93,0:21:54.77,main,Lammis,0000,0000,0000,,Boxxo! I won first place!
+Dialogue: 0,0:21:54.77,0:21:57.64,main,Shui,0000,0000,0000,,I hope I get to eat until I'm full!
+Dialogue: 0,0:21:57.64,0:21:58.80,italics,protagonist,0000,0000,0000,,Congratulations!
+Dialogue: 0,0:21:58.80,0:22:02.01,italics,protagonist,0000,0000,0000,,But something's come up that we \Nshould do before we celebrate!
+Dialogue: 0,0:22:03.46,0:22:07.96,main,Hevee,0000,0000,0000,,How do you do, Suori? My name is Hevee.
+Dialogue: 0,0:22:07.96,0:22:12.79,main,Hevee,0000,0000,0000,,I accompany Boxxo when he hunts \Nmonsters and explores the dungeon.
+Dialogue: 0,0:22:12.79,0:22:15.21,main,Suori,0000,0000,0000,,Thank you for your courtesy.
+Dialogue: 0,0:22:15.21,0:22:17.26,main,Suori,0000,0000,0000,,My name is Suori.
+Dialogue: 0,0:22:17.26,0:22:19.01,main,Suori,0000,0000,0000,,Pleased to make your acquaintance.
+Dialogue: 0,0:22:19.01,0:22:21.33,main,Suori,0000,0000,0000,,So, what can I do for you?
+Dialogue: 0,0:22:21.33,0:22:25.84,main,Hevee,0000,0000,0000,,Yes, it's about the boots you \Nprovided for the first-place prize.
+Dialogue: 0,0:22:25.84,0:22:28.05,main,Hevee,0000,0000,0000,,Lammis, would you show them to us?
+Dialogue: 0,0:22:28.05,0:22:29.58,main,Lammis,0000,0000,0000,,Sure, here.
+Dialogue: 0,0:22:29.84,0:22:33.15,main,Hevee,0000,0000,0000,,The shape, size, quality...
+Dialogue: 0,0:22:33.58,0:22:35.68,main,Hevee,0000,0000,0000,,Sure enough, there can be no mistake.
+Dialogue: 0,0:22:36.08,0:22:40.09,main,Hevee,0000,0000,0000,,Am I correct that these are \Nthe Untiring Godsfeet?
+Dialogue: 0,0:22:40.09,0:22:42.25,main,Suori,0000,0000,0000,,You are well informed.
+Dialogue: 0,0:22:42.25,0:22:44.62,main,Suori,0000,0000,0000,,They are one of the masterpieces of Logdiem,
+Dialogue: 0,0:22:44.62,0:22:47.49,main,Suori,0000,0000,0000,,a master craftsman renowned \Nfor their footwear.
+Dialogue: 0,0:22:47.73,0:22:54.49,main,Hevee,0000,0000,0000,,If you do not mind, I would like to \Nknow where you obtained these boots.
+Dialogue: 0,0:22:54.49,0:22:56.61,main,Suori,0000,0000,0000,,Sure, fine by me.
+Dialogue: 0,0:22:56.61,0:22:57.43,main,WIB,0000,0000,0000,,Yes, ma'am.
+Dialogue: 0,0:22:57.43,0:23:02.10,main,WIB,0000,0000,0000,,Your father said he obtained those \Nfrom the Scorching Sand stratum.
+Dialogue: 0,0:23:02.10,0:23:06.92,main,WIB,0000,0000,0000,,I recall him being quite happy,\Nas they were a considerably good find.
+Dialogue: 0,0:23:06.92,0:23:10.54,main,Hevee,0000,0000,0000,,I see. The Scorching Sand stratum.
+Dialogue: 0,0:23:10.54,0:23:12.52,main,Hevee,0000,0000,0000,,Thank you so much.
+Dialogue: 0,0:23:13.71,0:23:16.02,main,Suori,0000,0000,0000,,Uh, hey...?
+Dialogue: 0,0:23:21.91,0:23:25.99,italics,protagonist,0000,0000,0000,,I sold lots of alcohol at last \Nnight's grand prix wrap party.
+Dialogue: 0,0:23:26.28,0:23:28.95,italics,protagonist,0000,0000,0000,,I bet soup with basket clams \Nwill be in demand today.
+Dialogue: 0,0:23:28.95,0:23:30.06,main,Shui,0000,0000,0000,,Boxxo!
+Dialogue: 0,0:23:30.06,0:23:30.91,main,Shui,0000,0000,0000,,Hevee!
+Dialogue: 0,0:23:30.91,0:23:32.24,main,Shui,0000,0000,0000,,Have you seen Hevee?!
+Dialogue: 0,0:23:33.06,0:23:38.82,italicstop,protagonist,0000,0000,0000,,Shui's sorrowful cry seemed to signal \Nour brief time of fun coming to an end.
+Dialogue: 0,0:23:37.53,0:23:40.07,sign_2040_26_The_Vending_Mach,text,0000,0000,0000,,{\fs14\an1\pos(254,304)\fade(425,1)}Next Time
+Dialogue: 0,0:23:37.53,0:23:40.07,sign_2040_26_The_Vending_Mach,text,0000,0000,0000,,{\an1\fs19\fsp0\pos(417,304)\fade(425,1)}Into the Scorching Desert
+

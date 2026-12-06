@@ -1,0 +1,402 @@
+[Script Info]
+Title: [Erai-raws] English (US)
+ScaledBorderAndShadow: yes
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Main - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback_Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Sign_Basic,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Show_Title,Trebuchet MS,36,&H00000000,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,10,0,1,1,0,8,0010,0010,0030,1
+Style: Episode_Title,Georgia,20,&H00121A15,&H000000FF,&H00FFFFFF,&H50000000,0,0,0,0,100,100,1,0,1,1,1,9,0010,0040,0080,1
+Style: sign_10663_99_Meowtaro_Collabo,Arial,18,&H00FFFFFF,&H000000FF,&H00AC8649,&H00000000,-1,0,0,0,100,100,0,180,3,2,0,2,0010,0010,0202,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:03.33,0:00:06.08,Sign_Basic,ID card Sign,0000,0000,0000,,{\p1\an5\bord0\shad0\c&HF4F7F4&\move(172,244,209,220)\frz338.6}m 0 0 l 210 0 l 210 114 l 0 114
+Dialogue: 1,0:00:03.33,0:00:06.08,Sign_Basic,ID card Sign,0000,0000,0000,,{\c&H333432&\bord0\shad0\fs14\an7\frz339\fscy140\move(96,158,133,134)\fax.05\fscx80}Employee Number{\fscx} SP01zs6dg\N\NDesignation Product Development\N\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\hDevelopment Group 2\N\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\hPlanning, Team A\NName\h\h\h\h\h\h\h\h\h\hKatase Shiori
+Dialogue: 0,0:00:34.99,0:00:37.24,Sign_Basic,Office Sign,0000,0000,0000,,{\move(424,142,454,142)\an9\c&H455051&\bord0\shad0\b1}Product Development
+Dialogue: 0,0:00:34.99,0:00:37.24,Main,Office Sign,0000,0000,0000,,{\move(424,212,454,212)\an9\c&H2C3437&\bord0\shad0\b1\fs20}Group 2
+Dialogue: 0,0:00:39.74,0:00:42.50,Sign_Basic,Document Screen Sign,0000,0000,0000,,{\an5\c&H524F4C&\bord0\shad0\b1\fay.14\frx4\fry0\move(518,224,188,154)}Character Marketing Outline
+Dialogue: 0,0:00:39.74,0:00:42.50,Sign_Basic,Document Screen Sign,0000,0000,0000,,{\an6\c&H524F4C&\bord0\shad0\b1\fay.14\frx4\fry0\fs16\move(926,344,596,274)}Group 2, Team A
+Dialogue: 0,0:00:39.74,0:00:42.50,Sign_Basic,Document Screen Sign,0000,0000,0000,,{\an6\c&H524F4C&\bord0\shad0\b1\fay.13\frx4\fry0\fs16\move(926,390,596,320)}Shinozaki Takuma
+Dialogue: 0,0:00:42.94,0:00:44.49,Main,Shinozaki,0000,0000,0000,,That ought to do it.
+Dialogue: 0,0:00:44.95,0:00:46.42,Main,Shiori,0000,0000,0000,,Very good, Shinozaki-san!
+Dialogue: 0,0:00:46.42,0:00:47.75,Main,Shinozaki,0000,0000,0000,,S-Senpai...
+Dialogue: 0,0:00:49.13,0:00:50.98,Main,Shinozaki,0000,0000,0000,,Is your meeting over already?
+Dialogue: 0,0:00:50.98,0:00:54.13,Main,Shiori,0000,0000,0000,,Yep. It didn't take as long as I thought.
+Dialogue: 0,0:00:54.13,0:00:58.78,Main,Shiori,0000,0000,0000,,And it looks like you finished \Neverything I asked you to do, too.
+Dialogue: 0,0:00:58.78,0:01:00.64,Main,Shiori,0000,0000,0000,,Excellent work!
+Dialogue: 0,0:01:00.64,0:01:02.30,Main,Shinozaki,0000,0000,0000,,Aw, no...
+Dialogue: 0,0:01:02.86,0:01:06.56,Main,Shinozaki,0000,0000,0000,,It was just regular work. \NNothing worth that kind of praise.
+Dialogue: 0,0:01:07.05,0:01:10.56,Main,Shiori,0000,0000,0000,,Is there something wrong \Nwith praising regular work?
+Dialogue: 0,0:01:10.90,0:01:13.24,Main,Shinozaki,0000,0000,0000,,I actually appreciate it a lot.
+Dialogue: 0,0:01:13.24,0:01:14.24,Main,Shiori,0000,0000,0000,,Very good!
+Dialogue: 0,0:01:18.62,0:01:23.33,Main,Shiori,0000,0000,0000,,You know, I really am proud \Nof you, Shinozaki-san!
+Dialogue: 0,0:01:25.20,0:01:29.50,Italics,Shinozaki,0000,0000,0000,,There's a Senpai where I work... \Nwho is tiny, and cute.
+Dialogue: 0,0:01:42.97,0:01:47.73,Show_Title,Title sign,0000,0000,0000,,{\c&H292A2F&\bord0}My {\1a&HFF&\bord1\3c&HA183CA&}T{\3c&H000000&}iny {\bord0\1a&H00&}Senpai
+Dialogue: 0,0:03:00.97,0:03:03.97,Episode_Title,Sign,0000,0000,0000,,#01 My Senpai Is {\c&H9E88E7&}Small {\c&H121310&}and Cute
+Dialogue: 0,0:03:03.97,0:03:06.97,Sign_Basic,Sign,0000,0000,0000,,{\pos(527,296)\p1\an5\bord0\shad0\c&HEAECE7&\blur2}m 0 0 l 180 0 l 180 90 l 0 90
+Dialogue: 1,0:03:03.97,0:03:06.97,Sign_Basic,Sign,0000,0000,0000,,{\pos(527,296)\an5\fs16\c&H0D0D0D&\bord0\shad0\b1}Development Group 2\NPlanning, Team A\N{\fs24}Shinozaki Takuma\N{\fs16}(1st Year of Employment)
+Dialogue: 0,0:03:15.36,0:03:17.95,Main,Shinozaki,0000,0000,0000,,What're you doing, Senpai?
+Dialogue: 0,0:03:18.86,0:03:22.59,Main,Shiori,0000,0000,0000,,Sh-Shinozaki-san! Good morning.
+Dialogue: 0,0:03:22.59,0:03:23.74,Main,Shinozaki,0000,0000,0000,,Good morning.
+Dialogue: 0,0:03:23.74,0:03:28.35,Main - Top,Shiori,0000,0000,0000,,It's just, well... \NI saw a cat go into those bushes.
+Dialogue: 0,0:03:24.24,0:03:31.37,Sign_Basic,Sign,0000,0000,0000,,{\pos(527,296)\p1\an5\bord0\shad0\c&HF8F8F7&\blur2}m 0 0 l 180 0 l 180 90 l 0 90
+Dialogue: 1,0:03:24.24,0:03:31.37,Sign_Basic,Sign,0000,0000,0000,,{\pos(527,296)\an5\fs16\c&H0D0D0D&\bord0\shad0\b1}Development Group 2\NPlanning, Team A\N{\fs24}Katase Shiori\N{\fs16}(3rd Year of Employment)
+Dialogue: 0,0:03:28.35,0:03:31.37,Main - Top,Shiori,0000,0000,0000,,I thought it might \Ncome back out if I called to it...
+Dialogue: 0,0:03:31.68,0:03:33.58,Main,Senpai,0000,0000,0000,,That's what you were doing?!
+Dialogue: 0,0:03:33.58,0:03:36.32,Main,Shiori,0000,0000,0000,,It was the cutest thing you ever saw!
+Dialogue: 0,0:03:36.32,0:03:39.21,Main,Shiori,0000,0000,0000,,A tiny brown kitty, about this big...
+Dialogue: 0,0:03:39.21,0:03:43.13,Main,Shiori,0000,0000,0000,,Really fluffy and soft!
+Dialogue: 0,0:03:44.71,0:03:46.22,Main,Shinozaki,0000,0000,0000,,I already know you are, though.
+Dialogue: 0,0:03:46.82,0:03:48.60,Main,Shiori,0000,0000,0000,,I was talking about the cat.
+Dialogue: 0,0:03:48.60,0:03:51.68,Main,Shinozaki,0000,0000,0000,,Right! Of course! The cat!
+Dialogue: 0,0:03:52.94,0:03:54.90,Main,Shiori,0000,0000,0000,,Oh, look at the time!
+Dialogue: 0,0:03:55.18,0:03:56.81,Main,Shiori,0000,0000,0000,,Let's get moving, Shinozaki-san!
+Dialogue: 0,0:03:58.82,0:04:00.16,Main,Shinozaki,0000,0000,0000,,R-Right!
+Dialogue: 0,0:04:07.20,0:04:11.70,Sign_Basic,Sign,0000,0000,0000,,{\pos(117,296)\p1\an5\bord0\shad0\c&HF7FBF6&\blur2}m 0 0 l 180 0 l 180 90 l 0 90
+Dialogue: 1,0:04:07.20,0:04:11.70,Sign_Basic,Sign,0000,0000,0000,,{\pos(117,296)\an5\fs16\c&H0D0D0D&\bord0\shad0\b1}Development Group 2\NTeam A Manager\N{\fs24}Akina Chihiro\N{\fs16}(5th year of Employment)
+Dialogue: 0,0:04:09.88,0:04:10.99,Main,Shiori,0000,0000,0000,,Manager.
+Dialogue: 0,0:04:12.18,0:04:14.93,Main,Shiori,0000,0000,0000,,I sent the plan for our entry \Ninto the project competition,
+Dialogue: 0,0:04:14.93,0:04:16.33,Main,Shiori,0000,0000,0000,,so please check it, when you get a chance.
+Dialogue: 0,0:04:16.33,0:04:20.46,Main,Akina,0000,0000,0000,,Wait, already? There's still \Na while until the deadline.
+Dialogue: 0,0:04:20.46,0:04:24.11,Main,Shiori,0000,0000,0000,,I know! But since we'll need to \Nincorporate input from the client,
+Dialogue: 0,0:04:24.11,0:04:27.12,Main,Shiori,0000,0000,0000,,the sooner we get it checked, \Nthe sooner I can make those adjustments.
+Dialogue: 0,0:04:27.85,0:04:31.65,Main,Katase,0000,0000,0000,,Makes sense. Well done, Katase-san. \NI appreciate how timely you are.
+Dialogue: 0,0:04:31.65,0:04:33.42,Main,Shinozaki,0000,0000,0000,,Nice one, Senpai.
+Dialogue: 0,0:04:34.10,0:04:37.86,Main,Shiori,0000,0000,0000,,This is all normal stuff. \NI'm a grown-up, after all!
+Dialogue: 0,0:04:40.48,0:04:44.99,Main,Shiori,0000,0000,0000,,I have to say, desk work really does \Na number on the back and shoulders...
+Dialogue: 0,0:04:44.99,0:04:47.01,Main,Shiori,0000,0000,0000,,My whole body feels creaky.
+Dialogue: 0,0:04:47.81,0:04:50.45,Main,Shinozaki,0000,0000,0000,,It's even worse when you're \Non the computer all the time.
+Dialogue: 0,0:04:50.45,0:04:51.74,Main,Shiori,0000,0000,0000,,Definitely...
+Dialogue: 0,0:04:51.74,0:04:55.37,Main,Shiori,0000,0000,0000,,My shoulders can really seize up on me, too.
+Dialogue: 0,0:04:55.81,0:04:58.89,Italics,Shinozaki,0000,0000,0000,,I think there might be more to it \Nthan just work, in that regard...
+Dialogue: 0,0:04:59.62,0:05:01.88,Main,Shinozaki,0000,0000,0000,,It's the kind of thing that \Nmakes you want a massage, huh?
+Dialogue: 0,0:05:01.88,0:05:04.30,Main,Shiori,0000,0000,0000,,Oh, what a great idea! I'd love that!
+Dialogue: 0,0:05:04.30,0:05:10.24,Italics,Shiori,0000,0000,0000,,Wait... did I just stumble into a mildly \Nerotic situation involving a massage?
+Dialogue: 0,0:05:11.60,0:05:13.17,Main,Shinozaki,0000,0000,0000,,Want me to rub them?
+Dialogue: 0,0:05:13.17,0:05:14.52,Main,Shiori,0000,0000,0000,,Would you?
+Dialogue: 0,0:05:18.49,0:05:23.23,Main,Shiori,0000,0000,0000,,Right there... It feels... so good...!
+Dialogue: 0,0:05:26.30,0:05:30.24,Main,Shiori,0000,0000,0000,,If you keep that up... I'll...
+Dialogue: 0,0:05:31.03,0:05:32.16,Main,Shiori,0000,0000,0000,,Something wrong?
+Dialogue: 0,0:05:32.16,0:05:35.40,Main,Shinozaki,0000,0000,0000,,N-No, nothing at all!
+Dialogue: 0,0:05:36.16,0:05:40.67,Main,Shinozaki,0000,0000,0000,,I get stiff shoulders, too, so I was thinking \Nabout maybe getting a massage myself.
+Dialogue: 0,0:05:41.92,0:05:46.18,Main,Shiori,0000,0000,0000,,Sounds like a case where a hardworking \Nkohai needs some senpai encouragement!
+Dialogue: 0,0:05:46.18,0:05:50.11,Main,Shinozaki,0000,0000,0000,,Aw, come on, I couldn't ask you to do that...
+Dialogue: 0,0:05:50.11,0:05:51.78,Main,Shiori,0000,0000,0000,,Don't you worry about it.
+Dialogue: 0,0:05:51.78,0:05:54.56,Main,Shiori,0000,0000,0000,,Just don't fall asleep \Nfrom being too comfy, okay?
+Dialogue: 0,0:05:59.44,0:06:03.86,Main,Shiori,0000,0000,0000,,Squeezey, squeezey, squeezey, squeezey...
+Dialogue: 0,0:06:03.86,0:06:06.54,Italics,Shinozaki,0000,0000,0000,,Senpai's tiny hands are all over my shoulders!
+Dialogue: 0,0:06:06.54,0:06:09.01,Italics,Shinozaki,0000,0000,0000,,I'm getting squeezed! \NShe's kneading me like dough!
+Dialogue: 0,0:06:09.01,0:06:11.45,Italics,Shinozaki,0000,0000,0000,,It's like I'm in the world's \Ncomfiest theme park!
+Dialogue: 0,0:06:12.36,0:06:18.77,Main,Shiori,0000,0000,0000,,Shinozaki-san, you're so... hard, and big...
+Dialogue: 0,0:06:18.77,0:06:23.46,Main,Shiori,0000,0000,0000,,I don't know if my hands \Ncan make you feel good.
+Dialogue: 0,0:06:24.87,0:06:28.17,Main,Shinozaki,0000,0000,0000,,Senpai, uh, I think that's enough!
+Dialogue: 0,0:06:28.72,0:06:30.72,Main,Shiori,0000,0000,0000,,Did it feel good?
+Dialogue: 0,0:06:30.72,0:06:33.29,Main,Shinozaki,0000,0000,0000,,Yes! Maybe a little too good.
+Dialogue: 0,0:06:34.18,0:06:36.85,Main,Shinozaki,0000,0000,0000,,Er, forget I said anything! Really!
+Dialogue: 0,0:06:40.52,0:06:44.46,Main,Shinozaki,0000,0000,0000,,"And that is my proposal."
+Dialogue: 0,0:06:45.11,0:06:47.70,Main,Shinozaki,0000,0000,0000,,Okay, hopefully that should work.
+Dialogue: 0,0:06:47.70,0:06:49.61,Main,Shinozaki,0000,0000,0000,,Maybe I should run through it again...
+Dialogue: 0,0:06:50.02,0:06:53.42,Main,Shinozaki,0000,0000,0000,,"I'm Shinozaki Takuma \Nwith Dev Group 2's Team A."
+Dialogue: 0,0:06:53.42,0:06:56.21,Main,Shinozaki,0000,0000,0000,,"My proposal involves the upcoming anniversary
+Dialogue: 0,0:06:56.21,0:06:59.98,Main,Shinozaki,0000,0000,0000,,of our company's main mascot \Ncharacter, Meowtaro, which—"
+Dialogue: 0,0:06:58.49,0:07:00.19,Main - Top,Shiori,0000,0000,0000,,What's that you've got there?
+Dialogue: 0,0:07:01.04,0:07:02.45,Main,Shinozaki,0000,0000,0000,,S-Senpai!
+Dialogue: 0,0:07:02.45,0:07:04.44,Main,Shiori,0000,0000,0000,,Did I scare you?
+Dialogue: 0,0:07:05.80,0:07:09.23,Main,Shinozaki,0000,0000,0000,,The new employee project \Npresentations are tomorrow,
+Dialogue: 0,0:07:09.23,0:07:10.72,Main,Shinozaki,0000,0000,0000,,so I was practicing during my free time.
+Dialogue: 0,0:07:10.72,0:07:13.72,Main,Shiori,0000,0000,0000,,That takes me back! \NI remember what it was like.
+Dialogue: 0,0:07:14.15,0:07:18.69,Flashback,Shiori,0000,0000,0000,,And so, by arranging a collaboration \Nbetween popular sweets brands
+Dialogue: 0,0:07:18.69,0:07:21.01,Flashback,Shiori,0000,0000,0000,,and our company's mascot character, Meowtaro,
+Dialogue: 0,0:07:21.01,0:07:24.73,Flashback,Shiori,0000,0000,0000,,I believe we could cultivate customers \Nin a new demographic.
+Dialogue: 0,0:07:24.73,0:07:30.65,sign_10663_99_Meowtaro_Collabo,Powerpoint,0000,0000,0000,,{\pos(193.333,154.667)}Meowtaro Collabo
+Dialogue: 0,0:07:24.73,0:07:30.65,Sign_Basic,Powerpoint,0000,0000,0000,,{\frz180\fs10\b1\c&H696C6B&\bord0\shad0\an1\pos(296,104)}Currently popular sweets
+Dialogue: 0,0:07:26.71,0:07:30.32,Flashback,Shiori,0000,0000,0000,,Er, uh, pardon me...!
+Dialogue: 0,0:07:30.74,0:07:34.03,Main,Shiori,0000,0000,0000,,I made some goofs \Nwith the materials for my proposal.
+Dialogue: 0,0:07:34.03,0:07:38.58,Main,Shiori,0000,0000,0000,,But as you can see, I'm still here, \Nso relax and give your best shot!
+Dialogue: 0,0:07:38.58,0:07:40.00,Italics,Shinozaki,0000,0000,0000,,What a random bit of encouragement!
+Dialogue: 0,0:07:40.94,0:07:42.73,Main,Shinozaki,0000,0000,0000,,Thank you, Senpai.
+Dialogue: 0,0:07:43.32,0:07:48.50,Main,Shinozaki,0000,0000,0000,,I just have this tendency to get \Nsuper nervous when it's showtime...
+Dialogue: 0,0:07:49.10,0:07:52.02,Main,Shinozaki,0000,0000,0000,,They say writing the kanji for "person" in your \Nhand and pretending to swallow it helps.
+Dialogue: 0,0:07:52.02,0:07:53.51,Main,Shinozaki,0000,0000,0000,,What do you think?
+Dialogue: 0,0:07:53.51,0:07:55.87,Main,Shinozaki,0000,0000,0000,,It's probably just a superstition...
+Dialogue: 0,0:07:55.87,0:07:58.29,Main,Shinozaki,0000,0000,0000,,Although one theory says the palm \Nhas certain pressure points,
+Dialogue: 0,0:07:58.29,0:08:02.58,Main,Shinozaki,0000,0000,0000,,and by tracing the kanji for "person" \Nyou can press them for a relaxation effect—
+Dialogue: 0,0:08:00.72,0:08:02.40,Main - Top,Shiori,0000,0000,0000,,Shinozaki-san!
+Dialogue: 0,0:08:05.02,0:08:07.11,Main,Shiori,0000,0000,0000,,Something to relax you.
+Dialogue: 0,0:08:07.60,0:08:10.32,Main,Shiori,0000,0000,0000,,Specially made by your Senpai, \Nit's the kanji for "person."
+Dialogue: 0,0:08:10.32,0:08:12.11,Main,Shiori,0000,0000,0000,,I hope you enjoy it!
+Dialogue: 0,0:08:12.11,0:08:16.62,Italics,Shinozaki,0000,0000,0000,,S-So close! Senpai's tiny hand \Nis right in front of me!
+Dialogue: 0,0:08:17.43,0:08:20.20,Main,Shinozaki,0000,0000,0000,,I-It almost seems like a waste to eat it!
+Dialogue: 0,0:08:22.09,0:08:24.46,Main,Shiori,0000,0000,0000,,I can always make more.
+Dialogue: 0,0:08:24.96,0:08:26.78,Main,Shiori,0000,0000,0000,,So, by all means, eat up!
+Dialogue: 0,0:08:26.78,0:08:29.13,Italics,Shinozaki,0000,0000,0000,,She is so wifely, it's killing me!
+Dialogue: 0,0:08:29.69,0:08:33.13,Main,Shinozaki,0000,0000,0000,,Th-Then, in that case, don't mind if I do...
+Dialogue: 0,0:08:39.51,0:08:43.55,Main,Shinozaki,0000,0000,0000,,Uh, er, did my breath tickle?
+Dialogue: 0,0:08:43.55,0:08:45.90,Main,Shiori,0000,0000,0000,,Oh, no, it's f-fine!
+Dialogue: 0,0:08:45.90,0:08:47.27,Main,Shiori,0000,0000,0000,,H-How do you feel?
+Dialogue: 0,0:08:47.79,0:08:50.11,Main,Shinozaki,0000,0000,0000,,Better! I think I can do this.
+Dialogue: 0,0:08:50.68,0:08:52.78,Main,Shinozaki,0000,0000,0000,,Thank you so much, Senpai.
+Dialogue: 0,0:08:52.78,0:08:55.81,Main,Shinozaki,0000,0000,0000,,I'll be looking forward to another \Ntomorrow, before my presentation.
+Dialogue: 0,0:08:55.81,0:08:59.08,Main,Shiori,0000,0000,0000,,Not a problem! I'll be there.
+Dialogue: 0,0:09:02.29,0:09:04.02,Main,Shinozaki,0000,0000,0000,,Yamagishi-san.
+Dialogue: 0,0:09:03.79,0:09:07.29,Sign_Basic,Sign,0000,0000,0000,,{\p1\an5\bord0\shad0\c&HFCFBFD&\blur2\pos(518,282)}m 0 0 l 180 0 l 180 90 l 0 90
+Dialogue: 1,0:09:03.79,0:09:07.29,Sign_Basic,Sign,0000,0000,0000,,{\an5\fs16\c&H0D0D0D&\bord0\shad0\b1\pos(518,282)}Development Group 2\NTeam B, Designer\N{\fs24}Yamagishi Aiko\N{\fs16}(1st Year of Employment)
+Dialogue: 0,0:09:04.02,0:09:06.03,Main - Top,Shinozaki,0000,0000,0000,,Will you be coming to the \Nend-of-month drinking party?
+Dialogue: 0,0:09:06.03,0:09:07.29,Main,Yamagishi,0000,0000,0000,,Oh, you bet!
+Dialogue: 0,0:09:07.29,0:09:09.23,Main,Shinozaki,0000,0000,0000,,That's plus one, then.
+Dialogue: 0,0:09:09.23,0:09:11.23,Main,Yamagishi,0000,0000,0000,,You're organizing, Shinozaki-kun?
+Dialogue: 0,0:09:11.23,0:09:13.80,Main,Shinozaki,0000,0000,0000,,Yeah, I drew the short stick.
+Dialogue: 0,0:09:14.19,0:09:17.24,Main,Shinozaki,0000,0000,0000,,Hey, Hayakawa, you coming to \Nthe end of month drinking party?
+Dialogue: 0,0:09:17.93,0:09:20.18,Sign_Basic,Sign,0000,0000,0000,,{\p1\an5\bord0\shad0\c&HF0F8F7&\blur2\pos(116,284)}m 0 0 l 180 0 l 180 90 l 0 90
+Dialogue: 1,0:09:17.93,0:09:20.18,Sign_Basic,Sign,0000,0000,0000,,{\an5\fs16\c&H0D0D0D&\bord0\shad0\b1\pos(116,284)}Development Group 2\NTeam A, Designer\N{\fs24\fscx96}Hayakawa Chinatsu\N{\fs16\fscx}(1st Year of Employment)
+Dialogue: 0,0:09:20.07,0:09:20.80,Main,Hayakawa,0000,0000,0000,,I'll pass.
+Dialogue: 0,0:09:20.80,0:09:23.82,Main,Shinozaki,0000,0000,0000,,Again? Sociable as ever, I see.
+Dialogue: 0,0:09:23.82,0:09:26.64,Main,Hayakawa,0000,0000,0000,,Quit whining. I attended once, remember?
+Dialogue: 0,0:09:26.64,0:09:28.78,Main,Shinozaki,0000,0000,0000,,Yeah, once. The first time.
+Dialogue: 0,0:09:27.62,0:09:29.68,Italics - Top,Yamagishi,0000,0000,0000,,Stare...
+Dialogue: 0,0:09:28.78,0:09:30.40,Main,Hayakawa,0000,0000,0000,,Once is plenty, isn't it?
+Dialogue: 0,0:09:31.57,0:09:33.32,Italics - Top,Yamagishi,0000,0000,0000,,Staaare...
+Dialogue: 0,0:09:35.90,0:09:37.57,Main,Yamagishi,0000,0000,0000,,Are you two going out?
+Dialogue: 0,0:09:37.83,0:09:38.70,Main,Shinozaki/Hayakawa,0000,0000,0000,,What?!
+Dialogue: 0,0:09:38.70,0:09:42.08,Main,Yamagishi,0000,0000,0000,,It's just, Shinozaki-kun seems \Nweirdly frank with you, Hayakawa-san.
+Dialogue: 0,0:09:42.08,0:09:46.06,Main,Shinozaki,0000,0000,0000,,Th-That's not it! Hayakawa...san \Nhere is just a childhood friend!
+Dialogue: 0,0:09:46.06,0:09:49.34,Main,Hayakwa,0000,0000,0000,,Yeah, exactly! We just grew up near each other!
+Dialogue: 0,0:09:51.34,0:09:54.80,Italics,Shinozaki,0000,0000,0000,,Dating her? Is that really how it looks?
+Dialogue: 0,0:09:54.80,0:09:56.20,Main,Shiori,0000,0000,0000,,Shinozaki-san.
+Dialogue: 0,0:09:56.72,0:09:59.42,Main,Shiori,0000,0000,0000,,Do you and Hayakawa-san get along?
+Dialogue: 0,0:09:59.42,0:10:00.72,Italics,Shinozaki,0000,0000,0000,,You, too, Senpai?!
+Dialogue: 0,0:10:01.07,0:10:03.56,Main,Shinozaki,0000,0000,0000,,It's less that and more...
+Dialogue: 0,0:10:04.39,0:10:05.92,Main,Shinozaki,0000,0000,0000,,We were neighbors,
+Dialogue: 0,0:10:05.92,0:10:09.50,Main,Shinozaki,0000,0000,0000,,and we attended preschool, \Nelementary, and middle school together.
+Dialogue: 0,0:10:09.50,0:10:13.17,Main,Shinozaki,0000,0000,0000,,Then we just happened to end up \Nworking at the same company.
+Dialogue: 0,0:10:13.17,0:10:15.07,Main,Shinozaki,0000,0000,0000,,It's kinda like we're cursed.
+Dialogue: 0,0:10:17.05,0:10:20.32,Main,Shiori,0000,0000,0000,,You seemed to be pretty friendly, though.
+Dialogue: 0,0:10:20.32,0:10:23.52,Italics,Shinozaki,0000,0000,0000,,Wait, what? Is she jealous?
+Dialogue: 0,0:10:23.52,0:10:25.87,Italics,Shinozaki,0000,0000,0000,,No, come on, Senpai would never...
+Dialogue: 0,0:10:26.52,0:10:30.54,Main,Shinozaki,0000,0000,0000,,It's really nothing special. \NSure, we chat casually...
+Dialogue: 0,0:10:31.13,0:10:32.29,Main,Shiori,0000,0000,0000,,I'm jealous.
+Dialogue: 0,0:10:35.56,0:10:40.50,Italics,Shinozaki,0000,0000,0000,,S-S-Senpai?! She just said she was jealous! \NI did hear that, didn't I?!
+Dialogue: 0,0:10:40.50,0:10:43.64,Italics,Shinozaki,0000,0000,0000,,And she does seem to be kind of sulky...
+Dialogue: 0,0:10:44.78,0:10:47.55,Italics,Shinozaki,0000,0000,0000,,Senpai's... jealous?
+Dialogue: 0,0:10:48.01,0:10:51.69,Italics,Shinozaki,0000,0000,0000,,That'd mean she... about me... for real?
+Dialogue: 0,0:10:53.45,0:10:55.32,Main,Shiori,0000,0000,0000,,Shinozaki-san.
+Dialogue: 0,0:10:56.65,0:10:57.98,Main,Shiori,0000,0000,0000,,I...
+Dialogue: 0,0:11:02.17,0:11:05.70,Main,Shiori,0000,0000,0000,,I... well...
+Dialogue: 0,0:11:09.30,0:11:14.01,Main,Shiori,0000,0000,0000,,I want to be friends with Hayakawa-san, too.
+Dialogue: 0,0:11:16.59,0:11:20.02,Main,Shiori,0000,0000,0000,,I've always thought she seems rather neat,
+Dialogue: 0,0:11:20.02,0:11:23.22,Main,Shiori,0000,0000,0000,,but we've never really had \Na chance to connect outside of work.
+Dialogue: 0,0:11:23.22,0:11:25.79,Main,Shiori,0000,0000,0000,,If you wouldn't mind, \Ncould you maybe introduce me...?
+Dialogue: 0,0:11:25.79,0:11:26.96,Italics,Shinozaki,0000,0000,0000,,That's what she meant?!
+Dialogue: 0,0:11:27.67,0:11:29.10,Main,Shiori,0000,0000,0000,,What's wrong?
+Dialogue: 0,0:11:30.58,0:11:33.23,Italics,Shinozaki,0000,0000,0000,,Just regretting my arrogance, that's all.
+Dialogue: 0,0:11:35.27,0:11:36.53,Main,Server,0000,0000,0000,,Welcome!
+Dialogue: 0,0:11:36.53,0:11:39.14,Main,Server,0000,0000,0000,,A party of three? I'll show you to your seats.
+Dialogue: 0,0:11:47.58,0:11:50.27,Main,Hayakawa,0000,0000,0000,,Y'know, I tend to attract cats for some reason.
+Dialogue: 0,0:11:50.27,0:11:51.52,Main,Shinozaki,0000,0000,0000,,I can tell.
+Dialogue: 0,0:11:52.41,0:11:55.66,Main,Shiori/Eyecatch Sign,0000,0000,0000,,{\i1}My Tiny Senpai{\i0}!
+Dialogue: 0,0:11:58.49,0:12:02.18,Main,Shiori,0000,0000,0000,,This cardboard box is actually pretty heavy.
+Dialogue: 0,0:12:02.18,0:12:04.01,Main,Shinozaki,0000,0000,0000,,Let me get that for you, Senpai!
+Dialogue: 0,0:12:04.52,0:12:06.32,Main,BG Coworker (Female),0000,0000,0000,,I'm so sorry...
+Dialogue: 0,0:12:06.76,0:12:09.68,Main,Shiori,0000,0000,0000,,No, no, don't let it bother you.
+Dialogue: 0,0:12:09.68,0:12:11.98,Main,Shiori,0000,0000,0000,,These kinds of things happen.
+Dialogue: 0,0:12:11.98,0:12:14.19,Main,Shiori,0000,0000,0000,,Just let me know if you need any more help.
+Dialogue: 0,0:12:14.19,0:12:15.68,Main,BG Coworker (Female),0000,0000,0000,,Thank you so much.
+Dialogue: 0,0:12:16.38,0:12:17.92,Main,Shiori,0000,0000,0000,,Shinozaki-san.
+Dialogue: 0,0:12:18.33,0:12:19.78,Main,Shinozaki,0000,0000,0000,,Did something happen?
+Dialogue: 0,0:12:20.28,0:12:22.92,Main,Shiori,0000,0000,0000,,There was a bit of a mix up with some data...
+Dialogue: 0,0:12:23.80,0:12:25.78,Main,Shiori,0000,0000,0000,,But it should be fine, now.
+Dialogue: 0,0:12:27.70,0:12:32.50,Sign_Basic,BG Sign,0000,0000,0000,,{\pos(332,36)\an8\fnTimes New Roman\c&H92D5E5&\bord0\b1\4c&H456070&\shad2}40th Anniversary
+Dialogue: 0,0:12:33.85,0:12:36.73,Main,Shinozaki,0000,0000,0000,,You never seem to get mad at people, Senpai.
+Dialogue: 0,0:12:37.25,0:12:38.58,Main,Shiori,0000,0000,0000,,You think so?
+Dialogue: 0,0:12:38.58,0:12:40.00,Main,Shinozaki,0000,0000,0000,,I mean, just now...
+Dialogue: 0,0:12:42.06,0:12:44.64,Main,Shiori,0000,0000,0000,,If someone's already upset \Nabout their mistakes,
+Dialogue: 0,0:12:44.64,0:12:47.01,Main,Shiori,0000,0000,0000,,I'm not going to make it worse for them.
+Dialogue: 0,0:12:47.46,0:12:50.75,Main,Shiori,0000,0000,0000,,Besides, you can scold someone \Nwithout getting mad at them.
+Dialogue: 0,0:12:52.06,0:12:54.13,Main,Shiori,0000,0000,0000,,More importantly, Shinozaki-san!
+Dialogue: 0,0:12:54.13,0:12:54.68,Main,Shinozaki,0000,0000,0000,,Yes?!
+Dialogue: 0,0:12:54.98,0:12:57.58,Main,Shiori,0000,0000,0000,,You haven't been reporting in enough, lately!
+Dialogue: 0,0:12:58.46,0:12:59.98,Italics,Shinozaki,0000,0000,0000,,I haven't?!
+Dialogue: 0,0:12:59.98,0:13:03.11,Italics,Shinozaki,0000,0000,0000,,Did I... screw up with work somehow?
+Dialogue: 0,0:13:03.11,0:13:04.24,Italics,Shinozaki,0000,0000,0000,,And wait...
+Dialogue: 0,0:13:04.76,0:13:07.24,Italics,Shinozaki,0000,0000,0000,,Am I getting scolded, right now?
+Dialogue: 0,0:13:07.61,0:13:10.62,Main,Shinozaki,0000,0000,0000,,Uh, well... I...
+Dialogue: 0,0:13:11.34,0:13:15.37,Main,Shiori,0000,0000,0000,,When you work hard, \NI expect you to tell me about it.
+Dialogue: 0,0:13:16.34,0:13:19.02,Main,Shinozaki,0000,0000,0000,,J-Just when I work hard?
+Dialogue: 0,0:13:19.02,0:13:20.13,Main,Shiori,0000,0000,0000,,Exactly!
+Dialogue: 0,0:13:20.51,0:13:25.13,Main,Shiori,0000,0000,0000,,I don't want to miss your efforts, \Nespecially when you put your heart into them.
+Dialogue: 0,0:13:27.51,0:13:30.80,Italics,Shinozaki,0000,0000,0000,,If this is supposed to be discipline, \Nthen sign me up!
+Dialogue: 0,0:13:32.98,0:13:34.43,Main,Shiori,0000,0000,0000,,It's a senpai's duty...
+Dialogue: 0,0:13:37.50,0:13:40.65,Main,Shiori,0000,0000,0000,,to praise a job well done.
+Dialogue: 0,0:13:46.49,0:13:49.36,Main,Shinozaki,0000,0000,0000,,Okay, next time I work hard on something...
+Dialogue: 0,0:13:50.12,0:13:52.87,Main,Shiori,0000,0000,0000,,I'll try to make sure and notice, too.
+Dialogue: 0,0:13:53.69,0:13:55.24,Main,Shinozaki,0000,0000,0000,,I appreciate that.
+Dialogue: 0,0:13:58.46,0:14:02.13,Main,Shiori,0000,0000,0000,,Come on, we're back \Nto the office and back to work!
+Dialogue: 0,0:14:03.27,0:14:05.63,Main,Shinozaki,0000,0000,0000,,Right! Wait up, Senpai!
+Dialogue: 0,0:14:13.31,0:14:16.19,Italics,Shinozaki,0000,0000,0000,,It's getting late, \Nbut I wanna keep going a bit longer...
+Dialogue: 0,0:14:16.84,0:14:18.89,Italics,Shinozaki,0000,0000,0000,,Let's finish this up, at least.
+Dialogue: 0,0:14:24.28,0:14:28.43,Main,Shiori,0000,0000,0000,,I bought two by mistake. \NYou're welcome to one.
+Dialogue: 0,0:14:28.92,0:14:30.53,Main,Shinozaki,0000,0000,0000,,Thanks so much!
+Dialogue: 0,0:14:30.53,0:14:32.73,Main,Shinozaki,0000,0000,0000,,Oh, I should pay you...
+Dialogue: 0,0:14:32.73,0:14:35.41,Main,Shiori,0000,0000,0000,,No, it's fine, don't worry.
+Dialogue: 0,0:14:35.93,0:14:38.46,Main,Shiori,0000,0000,0000,,I'm forcing something off onto my subordinate.
+Dialogue: 0,0:14:38.46,0:14:41.65,Main,Shiori,0000,0000,0000,,Think of it as an abuse of authority!
+Dialogue: 0,0:14:41.65,0:14:44.04,Italics,Shinozaki,0000,0000,0000,,Best abuse of authority ever!
+Dialogue: 0,0:14:44.30,0:14:47.04,Main,Shiori,0000,0000,0000,,Are you still not finished for today?
+Dialogue: 0,0:14:47.67,0:14:51.55,Main,Shinozaki,0000,0000,0000,,Well, I was just trying to \Nget to a good place to stop...
+Dialogue: 0,0:14:52.42,0:14:54.30,Main,Shiori,0000,0000,0000,,I'll help you out!
+Dialogue: 0,0:14:54.30,0:14:58.06,Main,Shinozaki,0000,0000,0000,,But, I couldn't ask you to \Ntrouble yourself, Senpai...
+Dialogue: 0,0:14:58.06,0:15:01.49,Main,Shiori,0000,0000,0000,,It's a senpai's duty to help a kohai in need!
+Dialogue: 0,0:15:01.49,0:15:02.44,Main,Shiori,0000,0000,0000,,Besides,
+Dialogue: 0,0:15:02.83,0:15:05.84,Main,Shiori,0000,0000,0000,,once we're done, I'm going to abuse \Nmy authority and treat you to dinner!
+Dialogue: 0,0:15:05.84,0:15:08.82,Italics,Shinozaki,0000,0000,0000,,They made a sequel to \Nthe best abuse of authority ever!
+Dialogue: 0,0:15:08.82,0:15:12.19,Main,Shinozaki,0000,0000,0000,,Th-then I'd appreciate the help.
+Dialogue: 0,0:15:12.19,0:15:13.32,Main,Shiori,0000,0000,0000,,Sure!
+Dialogue: 0,0:15:15.00,0:15:18.19,Main,Shiori,0000,0000,0000,,That was faster than I thought!
+Dialogue: 0,0:15:18.19,0:15:21.33,Main,Shinozaki,0000,0000,0000,,Only because of you. Thanks again, Senpai.
+Dialogue: 0,0:15:21.74,0:15:23.83,Main,Shinozaki,0000,0000,0000,,I'll pay for dinner!
+Dialogue: 0,0:15:23.83,0:15:26.34,Main,Shiori,0000,0000,0000,,No, not happening. I'm paying.
+Dialogue: 0,0:15:26.34,0:15:27.58,Main,Shinozaki,0000,0000,0000,,No, me!
+Dialogue: 0,0:15:27.58,0:15:28.35,Main,Shiori,0000,0000,0000,,It'll be me.
+Dialogue: 0,0:15:28.35,0:15:29.07,Main,Shinozaki,0000,0000,0000,,Me!
+Dialogue: 0,0:15:29.07,0:15:29.84,Main,Shiori,0000,0000,0000,,Me!
+Dialogue: 0,0:15:31.59,0:15:34.75,Main,Shiori,0000,0000,0000,,It's still a bit cold at night.
+Dialogue: 0,0:15:34.75,0:15:37.10,Main,Shiori,0000,0000,0000,,Come on, let's hurry to the restaurant.
+Dialogue: 0,0:15:39.85,0:15:41.55,Main,Shiori,0000,0000,0000,,Sh-Shinozaki-san?!
+Dialogue: 0,0:15:41.55,0:15:42.60,Main,Shinozaki,0000,0000,0000,,Please, just wear it.
+Dialogue: 0,0:15:42.60,0:15:44.56,Main,Shiori,0000,0000,0000,,B-But...
+Dialogue: 0,0:15:44.56,0:15:46.34,Main,Shinozaki,0000,0000,0000,,Put your arms through the sleeves, please.
+Dialogue: 0,0:15:46.34,0:15:48.29,Main,Shiori,0000,0000,0000,,But I... I'll be fine...
+Dialogue: 0,0:15:48.29,0:15:49.36,Main,Shinozaki,0000,0000,0000,,No, you won't.
+Dialogue: 0,0:15:49.68,0:15:53.36,Main,Shinozaki,0000,0000,0000,,Y'know, you don't need to have \Nauthority to abuse your power...
+Dialogue: 0,0:15:56.26,0:15:59.62,Main,Shiori,0000,0000,0000,,I-I'll keep that in mind.
+Dialogue: 0,0:16:03.50,0:16:06.81,Main,Shinozaki,0000,0000,0000,,There should be plenty of places open still.
+Dialogue: 0,0:16:07.52,0:16:08.48,Main,Shiori,0000,0000,0000,,Okay.
+Dialogue: 0,0:16:09.02,0:16:12.66,Main,Shiori,0000,0000,0000,,Um, aren't you cold, Shinozaki-san?
+Dialogue: 0,0:16:12.66,0:16:14.51,Main,Shinozaki,0000,0000,0000,,Nope. I'm okay.
+Dialogue: 0,0:16:16.43,0:16:21.04,Italics,Shiori,0000,0000,0000,,This jacket he lent me is really warm...
+Dialogue: 0,0:16:21.04,0:16:25.40,Italics,Shiori,0000,0000,0000,,I guess because he was \Njust wearing it, but still...
+Dialogue: 0,0:16:25.79,0:16:29.33,Italics,Shiori,0000,0000,0000,,Something about the size and the warmth...
+Dialogue: 0,0:16:29.33,0:16:32.54,Italics,Shiori,0000,0000,0000,,makes it feel like he's hugging me.
+Dialogue: 0,0:16:33.54,0:16:35.91,Main,Shiori,0000,0000,0000,,Wh-What in the world am I thinking?!
+Dialogue: 0,0:16:36.73,0:16:38.44,Main,Shiori,0000,0000,0000,,U-um...
+Dialogue: 0,0:16:39.97,0:16:44.72,Main,Shiori,0000,0000,0000,,I-I don't know... \Nif I can continue wearing this...
+Dialogue: 0,0:16:44.72,0:16:45.96,Main,Shinozaki,0000,0000,0000,,What happened?!
+Dialogue: 0,0:16:46.30,0:16:47.82,Main,Shiori,0000,0000,0000,,You can have it back!
+Dialogue: 0,0:16:47.82,0:16:49.01,Main,Shinozaki,0000,0000,0000,,But...
+Dialogue: 0,0:16:49.01,0:16:51.21,Main,Shiori,0000,0000,0000,,W-we're almost at the restaurant, so...
+Dialogue: 0,0:16:51.58,0:16:53.02,Main,Shiori,0000,0000,0000,,And besides,
+Dialogue: 0,0:16:53.02,0:16:57.47,Main,Shiori,0000,0000,0000,,we're close to the office... \NWhat if someone saw?
+Dialogue: 0,0:16:58.09,0:16:59.20,Main,Shinozaki,0000,0000,0000,,Good point.
+Dialogue: 0,0:17:00.31,0:17:03.48,Main,Shinozaki,0000,0000,0000,,I'm sorry. I should have considered that.
+Dialogue: 0,0:17:03.60,0:17:06.98,Main,Shiori,0000,0000,0000,,No, no, I appreciate you letting me wear it!
+Dialogue: 0,0:17:07.28,0:17:09.66,Main,Shiori,0000,0000,0000,,Come on, let's head in.
+Dialogue: 0,0:17:09.66,0:17:11.48,Main,Shiori,0000,0000,0000,,I'm feeling hungry!
+Dialogue: 0,0:17:13.53,0:17:14.49,Main,Shinozaki,0000,0000,0000,,Right.
+Dialogue: 0,0:17:14.49,0:17:17.49,Sign_Basic,Sign,0000,0000,0000,,{\move(260,96,288,96)\fnTimes New Roman\c&H95C8C5&\3c&HF7FEFE&\shad0\fay.3\frx4\fry22}Odo Eatery
+Dialogue: 0,0:17:16.17,0:17:17.49,Main,Server,0000,0000,0000,,Welcome!
+Dialogue: 0,0:17:17.49,0:17:20.62,Main,Server,0000,0000,0000,,Party of two? I'll show you to your seats.
+Dialogue: 0,0:17:22.87,0:17:25.62,Main,Server,0000,0000,0000,,The jacket smells like Senpai, \Nand that's a great smell!
+Dialogue: 0,0:17:25.62,0:17:27.31,Main,Shiori,0000,0000,0000,,Something wrong?
+Dialogue: 0,0:17:27.31,0:17:29.63,Main,Shinozaki,0000,0000,0000,,I-It's nothing!
+Dialogue: 0,0:17:29.63,0:17:32.19,Main,Shinozaki,0000,0000,0000,,S-Since it's nice and warm in here,
+Dialogue: 0,0:17:32.74,0:17:35.00,Main,Shinozaki,0000,0000,0000,,I think I'll take this off.
+Dialogue: 0,0:17:37.40,0:17:39.58,Main,Shiori,0000,0000,0000,,What should I order...?
+Dialogue: 0,0:17:39.58,0:17:43.94,Main,Shiori,0000,0000,0000,,There're so many options, \NI don't know where to start.
+Dialogue: 0,0:17:43.94,0:17:46.32,Main,Shinozaki,0000,0000,0000,,You can take your time to decide.
+Dialogue: 0,0:17:47.14,0:17:50.00,Main,Shiori,0000,0000,0000,,Have you made up your mind, Shinozaki-san?
+Dialogue: 0,0:17:50.00,0:17:51.65,Main,Shinozaki,0000,0000,0000,,I think I have, yes.
+Dialogue: 0,0:17:51.65,0:17:53.78,Main,Shiori,0000,0000,0000,,Then, I better decide, fast!
+Dialogue: 0,0:17:53.78,0:17:55.82,Main,Shinozaki,0000,0000,0000,,You can take your time, really!
+Dialogue: 0,0:17:59.37,0:18:01.66,Main,Shinozaki,0000,0000,0000,,Okay, I've got it!
+Dialogue: 0,0:18:01.66,0:18:05.16,Sign_Basic,Sign,0000,0000,0000,,{\frz24.78\fs18\frx342\fry24\c&H302B2E\bord0\shad0\pos(364.667,235.333)}Press button for service
+Dialogue: 0,0:18:03.40,0:18:05.16,Main,Server,0000,0000,0000,,I'll be right there!
+Dialogue: 0,0:18:05.99,0:18:10.59,Main,Shiori,0000,0000,0000,,I'll take the miso-glazed beef tongue \Nand mixed vegetable stew dinner.
+Dialogue: 0,0:18:10.59,0:18:13.65,Main,Shiori,0000,0000,0000,,And a fluffy soy milk pudding for dessert.
+Dialogue: 0,0:18:13.65,0:18:16.48,Main,Shinozaki,0000,0000,0000,,I'll have the saikyo-yaki \Ncooked mackerel dinner.
+Dialogue: 0,0:18:16.48,0:18:17.26,Main,Shinozaki,0000,0000,0000,,That'll be enough.
+Dialogue: 0,0:18:17.26,0:18:19.02,Main,Shiori,0000,0000,0000,,What about dessert?
+Dialogue: 0,0:18:19.68,0:18:21.74,Main,Shiori,0000,0000,0000,,Pudding is really good, y'know!
+Dialogue: 0,0:18:21.74,0:18:26.78,Main,Shiori,0000,0000,0000,,I'm a big fan, it's so soft, and sweet, \Nand just plain makes you happy!
+Dialogue: 0,0:18:25.70,0:18:27.39,Main - Top,Shinozaki,0000,0000,0000,,I'll take one, too, then.
+Dialogue: 0,0:18:26.78,0:18:28.94,Main,Shiori,0000,0000,0000,,Pudding, pudding, more pudding!
+Dialogue: 0,0:18:27.39,0:18:28.94,Main,Server,0000,0000,0000,,Understood.
+Dialogue: 0,0:18:28.94,0:18:30.83,Main,Server,0000,0000,0000,,It'll be just a moment.
+Dialogue: 0,0:18:31.74,0:18:34.99,Main,Shinozaki,0000,0000,0000,,Senpai, I wanna thank you for your help.
+Dialogue: 0,0:18:35.33,0:18:37.01,Main,Shinozaki,0000,0000,0000,,And not just for today.
+Dialogue: 0,0:18:37.01,0:18:38.07,Main,Shiori,0000,0000,0000,,What other day?
+Dialogue: 0,0:18:41.42,0:18:46.02,Main,Shinozaki,0000,0000,0000,,I managed to make it through my project \Nproposal without clamming up, thanks to you.
+Dialogue: 0,0:18:46.02,0:18:47.41,Main,Shiori,0000,0000,0000,,No, no...
+Dialogue: 0,0:18:47.41,0:18:51.18,Main,Shiori,0000,0000,0000,,It went well because \Nyou worked hard, Shinozaki-san.
+Dialogue: 0,0:18:51.18,0:18:53.92,Main,Shiori,0000,0000,0000,,I just helped out a tiny bit!
+Dialogue: 0,0:18:54.32,0:18:58.67,Main,Shiori,0000,0000,0000,,Besides, I'm obviously going to help \Na kohai who could use it.
+Dialogue: 0,0:18:59.32,0:19:01.43,Main,Shiori,0000,0000,0000,,Because I'm your senpai!
+Dialogue: 0,0:19:01.94,0:19:05.52,Main,Shinozaki,0000,0000,0000,,W-Well, I appreciate all that help!
+Dialogue: 0,0:19:05.52,0:19:06.81,Main,Shiori,0000,0000,0000,,Certainly.
+Dialogue: 0,0:19:06.81,0:19:07.68,Main,Shiori,0000,0000,0000,,Although...
+Dialogue: 0,0:19:08.10,0:19:11.71,Main,Shiori,0000,0000,0000,,Don't try and push yourself \Nto work overtime like today, okay?
+Dialogue: 0,0:19:11.71,0:19:16.19,Main,Shiori,0000,0000,0000,,Working hard is good, \Nbut overwork is not. Okay?
+Dialogue: 0,0:19:17.98,0:19:18.93,Main,Shinozaki,0000,0000,0000,,Right!
+Dialogue: 0,0:19:18.93,0:19:20.95,Main,Server,0000,0000,0000,,Here you are.
+Dialogue: 0,0:19:21.30,0:19:25.95,Main,Server,0000,0000,0000,,Saikyo-yaki cooked mackerel, \Nand a miso-glazed beef tongue stew.
+Dialogue: 0,0:19:26.27,0:19:27.69,Main,Server,0000,0000,0000,,Please, enjoy.
+Dialogue: 0,0:19:28.50,0:19:30.08,Main,Shiori,0000,0000,0000,,Come on, let's eat.
+Dialogue: 0,0:19:30.92,0:19:33.07,Main,Shiori,0000,0000,0000,,We'll have a nutritious meal,
+Dialogue: 0,0:19:33.07,0:19:36.46,Main,Shiori,0000,0000,0000,,and then give it our best at work tomorrow!
+Dialogue: 0,0:19:36.80,0:19:37.71,Main,Shinozaki,0000,0000,0000,,Right!
+Dialogue: 0,0:19:38.81,0:19:40.59,Main,Shiori,0000,0000,0000,,Time to eat!
+Dialogue: 0,0:19:41.51,0:19:42.50,Main,Shiori,0000,0000,0000,,Hot!
+Dialogue: 0,0:19:42.50,0:19:43.95,Main,Shinozaki,0000,0000,0000,,Are you okay?
+Dialogue: 0,0:19:43.95,0:19:45.39,Main,Shiori,0000,0000,0000,,Y-Yeah...
+Dialogue: 0,0:19:45.39,0:19:47.34,Main,Shinozaki,0000,0000,0000,,Sensitive to hot food like a cat, too, huh?
+Dialogue: 0,0:19:47.34,0:19:48.11,Main,Shiori,0000,0000,0000,,What do you mean, "too"?
+Dialogue: 0,0:19:48.11,0:19:50.60,Main,Shinozaki,0000,0000,0000,,Oh, never mind me!
+Dialogue: 0,0:20:03.13,0:20:05.21,Main,Shinozaki,0000,0000,0000,,Good morning, Senpai.
+Dialogue: 0,0:20:06.62,0:20:09.66,Main,Shiori,0000,0000,0000,,Good morning, Shinozaki-san.
+Dialogue: 0,0:20:09.66,0:20:11.37,Main,Shinozaki,0000,0000,0000,,Calling out to another cat?
+Dialogue: 0,0:20:11.68,0:20:14.25,Main,Shiori,0000,0000,0000,,Yes, indeed I was!
+Dialogue: 0,0:20:14.86,0:20:17.75,Main,Shiori,0000,0000,0000,,I heard it meowing a second ago...
+Dialogue: 0,0:20:24.34,0:20:27.82,Main,Shiori,0000,0000,0000,,Did you hear that?! It answered me!
+Dialogue: 0,0:20:27.82,0:20:28.85,Main,Shinozaki,0000,0000,0000,,Sure.
+Dialogue: 0,0:20:30.46,0:20:35.34,Main,Shiori,0000,0000,0000,,That was deeper than before, though. \NMaybe there's a second cat?
+Dialogue: 0,0:20:40.94,0:20:44.51,Main,Shiori,0000,0000,0000,,You! You! I can't believe you made fun of me!
+Dialogue: 0,0:20:44.51,0:20:47.49,Main,Shinozaki,0000,0000,0000,,S-Sorry! I didn't think \Nyou'd react like that...
+Dialogue: 0,0:20:47.82,0:20:51.95,Main,Shiori,0000,0000,0000,,As punishment, for today, \Nyou have to be kitty Shinozaki!
+Dialogue: 0,0:20:51.95,0:20:53.92,Main,Shinozaki,0000,0000,0000,,Kitty Shinozaki...?
+Dialogue: 0,0:20:53.92,0:20:55.20,Main,Shiori,0000,0000,0000,,I expect you to meow in response!
+Dialogue: 0,0:20:55.20,0:20:56.58,Main,Shinozaki,0000,0000,0000,,M... Meow.
+Dialogue: 0,0:20:56.58,0:20:58.32,Main,Shinozaki,0000,0000,0000,,Y'know, this might be too much...
+Dialogue: 0,0:20:58.32,0:20:59.36,Main,Shiori,0000,0000,0000,,Excuse me?
+Dialogue: 0,0:20:59.36,0:21:00.84,Main,Shinozaki,0000,0000,0000,,It's kind of embarrassing—
+Dialogue: 0,0:21:00.84,0:21:02.78,Main - Top,Shiori,0000,0000,0000,,These are orders from your senpai!
+Dialogue: 0,0:21:02.78,0:21:03.54,Main - Top,Shinozaki,0000,0000,0000,,Okay...
+Dialogue: 0,0:21:03.54,0:21:06.40,Main - Top,Shiori,0000,0000,0000,,Do you understand?! You respond with "meow!"
+Dialogue: 0,0:21:05.05,0:21:06.66,Main,Hayakawa,0000,0000,0000,,Good morning, Manager.
+Dialogue: 0,0:21:06.66,0:21:09.28,Main,Akina,0000,0000,0000,,Oh, good morning, Hayakawa-san.
+Dialogue: 0,0:21:07.16,0:21:08.14,Main - Top,Shiori,0000,0000,0000,,Meow!
+Dialogue: 0,0:21:09.28,0:21:11.38,Main,Hayakawa,0000,0000,0000,,You look happy. Something good happen?
+Dialogue: 0,0:21:11.38,0:21:15.58,Main,Akina,0000,0000,0000,,Just glad that my team is getting long!
+Dialogue: 0,0:21:15.58,0:21:16.31,Main,Hayakawa,0000,0000,0000,,They are?
+Dialogue: 0,0:21:16.64,0:21:19.01,Main,Shiori,0000,0000,0000,,All right, Meowzaki, we're going to work!
+Dialogue: 0,0:21:19.01,0:21:20.65,Main,Shinozaki,0000,0000,0000,,Right, Senpai!
+Dialogue: 0,0:21:20.65,0:21:23.08,Main,Shiori,0000,0000,0000,,You're supposed to say "Meow!" Okay?
+Dialogue: 0,0:21:23.08,0:21:24.89,Main,Shinozaki,0000,0000,0000,,M-Meow!
+Dialogue: 0,0:21:28.23,0:21:32.24,Main,Shiori,0000,0000,0000,,Let's give it our best today, Meowzaki!
+

@@ -1,0 +1,461 @@
+[Script Info]
+Title: English (US)
+Original Script: ntv  [http://www.crunchyroll.com/user/ntv]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+YCbCr Matrix: TV.709
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: italicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashback italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashbacktop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0018,0
+Style: flashbackitalicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: overlaptop,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap italics,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: sign_1513_19_Kokuuma_Cream_of,Verdana,30,&H00A1776A,&H000000FF,&H003C3452,&H00000000,-1,-1,0,0,100,100,0,0,1,4,0,8,0030,0030,0020,1
+Style: sign_1939_25_Reborn_as_a_Vend,Verdana,25,&H000357F1,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0020,1
+Style: sign_2040_26_The_Vending_Mach,Trebuchet MS,19,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,7,0030,0030,0020,1
+Style: sign_2664_34_Megumi_Natural_W,Georgia,15,&H00965023,&H000000FF,&H00BB8D2C,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0030,0030,0020,1
+Style: sign_3811_54__Cold__Mineral_W,Courier New,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0030,0030,0020,1
+Style: sign_6571_118_The_Next_Day,Trebuchet MS,13,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0030,0030,0020,1
+Style: sign_29945_459_Oden,Georgia,40,&H00E0E6EF,&H000000FF,&H00343F4E,&H00000000,-1,-1,0,0,100,100,0,0,1,4,0,8,0030,0030,0020,1
+Style: sign_30314_468_How_to_enjoy_thi,Arial,10,&H00726C6E,&H000000FF,&H00CED7DF,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0030,0030,0020,1
+Style: sign_14409_157_Vending,Arial,27,&H001500B2,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0030,0030,0020,1
+Style: sign_18616_210_Outlet,Arial Black,40,&H00E0EAE2,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0030,0030,0020,1
+Style: sign_18758_213_Firm_Fit,Times New Roman,40,&H00317287,&H000000FF,&H00341C26,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0030,0030,0020,1
+Style: sign_19087_218_Healthy__Family_,Verdana,20,&H00D4E6DB,&H000000FF,&H008C4321,&H00000000,0,0,0,0,100,100,0,0,1,4,0,8,0030,0030,0020,1
+Style: sign_22108_255_Men_s_Underwear,Arial,20,&H00000000,&H000000FF,&H00DBDDDF,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0030,0030,0020,1
+Style: sign_18850_197_Automated_Extern,Times New Roman,15,&H00131116,&H000000FF,&H00C1C4C1,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,8,0030,0030,0020,1
+Style: sign_19428_213_Use_according_to,Arial,15,&H00182F42,&H000000FF,&H002C4D75,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,8,0030,0030,0020,1
+Style: sign_Verdana,Verdana,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_Arial,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_13627_129_Refreshing__Mr__,Verdana,8,&H001E90DD,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,1,0030,0030,0020,1
+Style: sign_TimesNewRoman,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_9881_78_Gentle_Cocoa,Verdana,25,&H00FAF8F2,&H000000FF,&H00E2D0C7,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,7,0030,0030,0020,1
+Style: sign_CourierNew,Courier New,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_TrebuchetMS,Trebuchet MS,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_Georgia,Georgia,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:02.43,0:00:04.36,italics,protagonist,0000,0000,0000,,On the outside, a rectangular steel box.
+Dialogue: 0,0:00:04.36,0:00:06.29,italics,protagonist,0000,0000,0000,,Hidden within is a human soul!
+Dialogue: 0,0:00:06.29,0:00:11.66,italics,protagonist,0000,0000,0000,,In a world of wonder, I go to and fro \Non the back of my partner Lammis!
+Dialogue: 0,0:00:07.29,0:00:13.26,sign_1939_25_Reborn_as_a_Vend,title,0000,0000,0000,,{\blur3\fad(1773,1)\an8\fs20}Reborn as a Vending Machine,\N{\fnTimes New Roman\c&H020222&}I {\c&H161C79&}Now {\c&H1C379A&}Wander {\c&H1D6FE2&}the {\c&H2D9CED&}Dungeon
+Dialogue: 0,0:00:11.66,0:00:14.19,italics,protagonist,0000,0000,0000,,I am Boxxo! Hello there!
+Dialogue: 0,0:00:14.19,0:00:15.86,italics,protagonist,0000,0000,0000,,That means "yes"!
+Dialogue: 0,0:00:30.38,0:00:32.19,main,Hevee,0000,0000,0000,,Leave this to me.
+Dialogue: 0,0:00:37.44,0:00:40.20,main,Hulemy,0000,0000,0000,,Was Hevee's strength {\i1}that{\i0} superhuman?
+Dialogue: 0,0:00:40.20,0:00:45.45,italics,protagonist,0000,0000,0000,,I knew he had Blessing of Might, but I \Nguess he's been holding back quite a bit.
+Dialogue: 0,0:00:45.71,0:00:49.21,main,Shui,0000,0000,0000,,Whatever happened to him \Nbeing against telling lies?
+Dialogue: 0,0:00:54.86,0:00:57.46,main,Tashtay,0000,0000,0000,,A-Are you some monster?
+Dialogue: 0,0:00:57.71,0:01:00.10,main,Tashtay,0000,0000,0000,,Is a clergyman supposed to murder people?!
+Dialogue: 0,0:01:00.76,0:01:04.22,main,Hevee,0000,0000,0000,,I am a mere human before I'm a clergyman.
+Dialogue: 0,0:01:05.10,0:01:06.35,main,Tashtay,0000,0000,0000,,I-I'm sorry!
+Dialogue: 0,0:01:06.83,0:01:08.29,main,Tashtay,0000,0000,0000,,I'll stop being bad!
+Dialogue: 0,0:01:08.29,0:01:10.73,main,Tashtay,0000,0000,0000,,S-So just spare my life!
+Dialogue: 0,0:01:10.73,0:01:17.22,main,Hevee,0000,0000,0000,,The gods say, death is serene,\Nand it comes to everyone impartially.
+Dialogue: 0,0:01:17.75,0:01:20.50,main,Hevee,0000,0000,0000,,But there is one point on \Nwhich I beg to differ.
+Dialogue: 0,0:01:20.50,0:01:21.55,main,Tashtay,0000,0000,0000,,W-Wait!
+Dialogue: 0,0:01:21.55,0:01:22.74,main,Tashtay,0000,0000,0000,,I'll pay you any amount!
+Dialogue: 0,0:01:22.74,0:01:26.75,main,Hevee,0000,0000,0000,,Death must not be impartial \Nwhen it comes to scumbags.
+Dialogue: 0,0:01:26.75,0:01:29.06,main,Tashtay,0000,0000,0000,,And all the women you want, so—
+Dialogue: 0,0:01:41.89,0:01:46.40,main,Tashtay,0000,0000,0000,,Don't think you can make such a \Nfool of me and get away with it!
+Dialogue: 0,0:01:47.51,0:01:50.22,main,Tashtay,0000,0000,0000,,You guys are finished.
+Dialogue: 0,0:01:55.07,0:01:58.95,sign_2040_26_The_Vending_Mach,text,0000,0000,0000,,{\fad(357,450)\fscx70\pos(476.8,52.4)}Blizzard in the Desert
+Dialogue: 0,0:01:57.28,0:01:59.73,main,Hulemy,0000,0000,0000,,This must be the stratum lord!
+Dialogue: 0,0:01:59.73,0:02:04.49,main,Mishuel,0000,0000,0000,,The ogre stratum lord said to dwell on \Nthe top floor of the Desert Pillar?
+Dialogue: 0,0:02:04.49,0:02:06.87,main,Tashtay,0000,0000,0000,,You're all finished.
+Dialogue: 0,0:02:06.87,0:02:09.53,main,Tashtay,0000,0000,0000,,Now wake up, Dual Ogre!
+Dialogue: 0,0:02:10.83,0:02:12.01,main,Dual Ogre (male),0000,0000,0000,,Mealtime?
+Dialogue: 0,0:02:12.01,0:02:13.13,main,Dual Ogre (female),0000,0000,0000,,Mealtime.
+Dialogue: 0,0:02:13.13,0:02:15.63,main,Tashtay,0000,0000,0000,,Feel free to eat them, monster.
+Dialogue: 0,0:02:18.17,0:02:20.33,main,Tashtay,0000,0000,0000,,Hey! Stop!
+Dialogue: 0,0:02:20.33,0:02:21.60,main,Tashtay,0000,0000,0000,,I'm your—
+Dialogue: 0,0:02:24.64,0:02:27.23,main,Hevee,0000,0000,0000,,I will not yield my prey.
+Dialogue: 0,0:02:27.23,0:02:28.61,main,Dual Ogre (male),0000,0000,0000,,Hey you!
+Dialogue: 0,0:02:28.61,0:02:29.97,main,Dual Ogre (female),0000,0000,0000,,Don't steal from us!
+Dialogue: 0,0:02:29.97,0:02:34.24,main,Hevee,0000,0000,0000,,Right back at you. I staked \Nmy claim on him first.
+Dialogue: 0,0:02:35.85,0:02:37.23,italics,Boxxo,0000,0000,0000,,F-ight t-igh-m.
+Dialogue: 0,0:02:37.23,0:02:38.35,main,Lammis,0000,0000,0000,,Yeah!
+Dialogue: 0,0:02:42.20,0:02:43.83,main,Hulemy,0000,0000,0000,,I'll deal with him!
+Dialogue: 0,0:02:43.83,0:02:44.99,main,Kikoyu,0000,0000,0000,,Be careful!
+Dialogue: 0,0:02:45.35,0:02:47.53,main,Shui,0000,0000,0000,,I promised you I'd help!
+Dialogue: 0,0:02:47.53,0:02:49.62,main,Hevee,0000,0000,0000,,I appreciate it.
+Dialogue: 0,0:02:49.62,0:02:52.75,main,Lammis,0000,0000,0000,,Let's hurry up and take down this monster!
+Dialogue: 0,0:02:52.75,0:02:56.01,main,Mishuel,0000,0000,0000,,With Master Boxxo and everyone here,\Nwe won't have any problem!
+Dialogue: 0,0:02:58.67,0:03:01.43,main,Dual Ogre (male),0000,0000,0000,,Meat! Meat! Can we eat?
+Dialogue: 0,0:03:01.43,0:03:03.52,main,Dual Ogre (female),0000,0000,0000,,I want the thighs and entrails!
+Dialogue: 0,0:03:03.91,0:03:07.26,italics,protagonist,0000,0000,0000,,Time for this stratum's final showdown!
+Dialogue: 0,0:03:15.27,0:03:17.09,main,Mishuel,0000,0000,0000,,You underestimate humans too—
+Dialogue: 0,0:03:17.09,0:03:18.64,main,Mishuel,0000,0000,0000,,No way! Run, everybo—
+Dialogue: 0,0:03:19.37,0:03:21.66,italics,protagonist,0000,0000,0000,,Uh-oh! Barrier time!
+Dialogue: 0,0:03:22.65,0:03:25.65,main,narration,0000,0000,0000,,Points decreased by 2,222.
+Dialogue: 0,0:03:25.65,0:03:26.96,italics,protagonist,0000,0000,0000,,Huh?!
+Dialogue: 0,0:03:26.96,0:03:31.04,italics,protagonist,0000,0000,0000,,When I only lost a {\i0}thousand{\i1} points when that \Nmonstrous Eight-Legged Crocodile rammed me?!
+Dialogue: 0,0:03:32.58,0:03:34.44,main,Dual Ogre (male),0000,0000,0000,,You won't smash us.
+Dialogue: 0,0:03:35.29,0:03:37.79,main,Lammis,0000,0000,0000,,Why didn't that take it down?!
+Dialogue: 0,0:03:39.38,0:03:41.42,italics,Boxxo,0000,0000,0000,,Too bad. Too bad. Too bad.
+Dialogue: 0,0:03:41.42,0:03:44.92,italics,protagonist,0000,0000,0000,,If those attacks keep hitting \Nme, I'll be scrap in no time!
+Dialogue: 0,0:03:44.92,0:03:47.76,main,Hevee,0000,0000,0000,,This is beyond us. Let us retreat!
+Dialogue: 0,0:03:53.04,0:03:54.04,italics,protagonist,0000,0000,0000,,Not a good plan!
+Dialogue: 0,0:03:54.04,0:03:57.18,italics,protagonist,0000,0000,0000,,Come to think of it, this is the first \Ntime we've fought a stratum lord head-on!
+Dialogue: 0,0:03:57.18,0:03:59.24,italics,protagonist,0000,0000,0000,,Until now, we've exploited their weak points!
+Dialogue: 0,0:03:59.24,0:04:03.69,italics,protagonist,0000,0000,0000,,And being under the Netherlord's command \Nmight have made them weaker than usual!
+Dialogue: 0,0:04:03.69,0:04:05.95,italics,protagonist,0000,0000,0000,,Form change!
+Dialogue: 0,0:04:13.17,0:04:13.91,main,Kikoyu,0000,0000,0000,,This way!
+Dialogue: 0,0:04:13.91,0:04:14.96,main,Hulemy,0000,0000,0000,,Let's split!
+Dialogue: 0,0:04:16.34,0:04:19.37,main,Dual Ogre (female),0000,0000,0000,,Don't run away!
+Dialogue: 0,0:04:19.37,0:04:21.54,italics,protagonist,0000,0000,0000,,As if that would make anyone stop running!
+Dialogue: 0,0:04:24.29,0:04:27.30,main,Lammis,0000,0000,0000,,Hey, Boxxo! There's a lot \Nof loud noise behind us!
+Dialogue: 0,0:04:27.66,0:04:29.80,italics,Boxxo,0000,0000,0000,,You might win an extra item!
+Dialogue: 0,0:04:42.15,0:04:43.99,italics,protagonist,0000,0000,0000,,Damn! What should I do?!
+Dialogue: 0,0:04:43.99,0:04:47.02,italics,protagonist,0000,0000,0000,,Think! Water, ice, flames...
+Dialogue: 0,0:04:49.54,0:04:50.90,main,Dual Ogre (male),0000,0000,0000,,Lots of food!
+Dialogue: 0,0:04:50.90,0:04:52.78,main,Dual Ogre (female),0000,0000,0000,,Meat! Meat!
+Dialogue: 0,0:04:52.78,0:04:53.82,italics,protagonist,0000,0000,0000,,Wha?
+Dialogue: 0,0:04:55.96,0:04:57.75,italics,protagonist,0000,0000,0000,,I-It's eating monsters!
+Dialogue: 0,0:04:57.75,0:05:00.00,italics,protagonist,0000,0000,0000,,Oh, I get it. They're really hungry.
+Dialogue: 0,0:05:00.00,0:05:02.23,italics,protagonist,0000,0000,0000,,Their empty stomach must \Noutweigh their anger!
+Dialogue: 0,0:05:02.23,0:05:03.28,italics,protagonist,0000,0000,0000,,In that case!
+Dialogue: 0,0:05:02.80,0:05:03.34,sign_TimesNewRoman,text,0000,0000,0000,,{\an8\c&H1F1B2F&\3c&H1F505F&\shad0\bord4}Umai Barbecue Sauce
+Dialogue: 0,0:05:03.28,0:05:07.48,italics,protagonist,0000,0000,0000,,I'll give 'em my personal fave, \Nauthentic barbecue sauce!
+Dialogue: 0,0:05:06.22,0:05:07.97,sign_TimesNewRoman,text,0000,0000,0000,,{\an8\c&H1F1B2F&\3c&H1F505F&\shad0\bord4}Umai Barbecue Sauce
+Dialogue: 0,0:05:10.43,0:05:11.47,main,Dual Ogre (male),0000,0000,0000,,What's that?
+Dialogue: 0,0:05:11.47,0:05:13.21,main,Dual Ogre (female),0000,0000,0000,,It smells yummy!
+Dialogue: 0,0:05:15.01,0:05:17.62,main,Dual Ogre (female),0000,0000,0000,,It {\i1}is{\i0} good!
+Dialogue: 0,0:05:19.98,0:05:21.92,italics,protagonist,0000,0000,0000,,That's the authentic stuff for you!
+Dialogue: 0,0:05:21.92,0:05:24.03,italics,protagonist,0000,0000,0000,,This should buy us a little time!
+Dialogue: 0,0:05:27.23,0:05:32.53,main,Hulemy,0000,0000,0000,,Sorry. I should have told you more \Nabout the stratum lord in advance.
+Dialogue: 0,0:05:32.53,0:05:35.50,main,Lammis,0000,0000,0000,,What are we supposed to do \Nagainst an opponent like that?
+Dialogue: 0,0:05:35.84,0:05:40.69,italics,protagonist,0000,0000,0000,,Normally, I'd respond with a carefree, \N"Hello there," but I don't know either.
+Dialogue: 0,0:05:41.43,0:05:44.11,main,Mishuel,0000,0000,0000,,I was a burden instead of being useful.
+Dialogue: 0,0:05:44.11,0:05:46.20,main,Mishuel,0000,0000,0000,,I'm sorry, Master Boxxo.
+Dialogue: 0,0:05:46.20,0:05:49.15,main,Hevee,0000,0000,0000,,And I became angrier than I should have.
+Dialogue: 0,0:05:49.15,0:05:52.26,main,Hevee,0000,0000,0000,,I apologize for exposing everyone to danger.
+Dialogue: 0,0:05:52.65,0:05:56.02,italics,Boxxo,0000,0000,0000,,T-igh-m to p-l-a-n.
+Dialogue: 0,0:05:56.02,0:06:00.03,main,Kikoyu,0000,0000,0000,,He's right. Apologizing to one another \Nwill not improve the situation.
+Dialogue: 0,0:06:00.03,0:06:02.64,main,Kikoyu,0000,0000,0000,,Let us think on what to do about that ogre.
+Dialogue: 0,0:06:03.14,0:06:04.95,main,Hulemy,0000,0000,0000,,We have two options.
+Dialogue: 0,0:06:04.95,0:06:07.31,main,Hulemy,0000,0000,0000,,We run away from here, or we defeat it.
+Dialogue: 0,0:06:07.31,0:06:09.45,main,Hevee,0000,0000,0000,,It's too strong an opponent.
+Dialogue: 0,0:06:09.45,0:06:11.32,main,Hevee,0000,0000,0000,,I think we should consider running.
+Dialogue: 0,0:06:11.32,0:06:13.90,main,Shui,0000,0000,0000,,Are you sure? We left Tashtay behind.
+Dialogue: 0,0:06:13.90,0:06:18.78,main,Hevee,0000,0000,0000,,Chances are, he's already dead, \Nor the Dual Ogre will eat him.
+Dialogue: 0,0:06:18.78,0:06:22.17,main,Hevee,0000,0000,0000,,Even that skull ring didn't \Nhave it under control.
+Dialogue: 0,0:06:22.17,0:06:25.46,main,Hulemy,0000,0000,0000,,The ring can only handle simple commands.
+Dialogue: 0,0:06:25.46,0:06:27.23,main,Hulemy,0000,0000,0000,,When it comes to a stratum lord,
+Dialogue: 0,0:06:27.23,0:06:29.88,main,Hulemy,0000,0000,0000,,signaling it to attack is probably \Nthe most one can hope for.
+Dialogue: 0,0:06:29.88,0:06:31.93,main,Lammis,0000,0000,0000,,Tashtay's skull ring.
+Dialogue: 0,0:06:31.93,0:06:36.31,main,Lammis,0000,0000,0000,,The Dual Ogre wouldn't take command \Nif it ate that, would it?
+Dialogue: 0,0:06:36.98,0:06:39.03,main,Hulemy,0000,0000,0000,,I'm sure that's...
+Dialogue: 0,0:06:39.03,0:06:41.78,main,Hulemy,0000,0000,0000,,not necessarily impossible.
+Dialogue: 0,0:06:42.23,0:06:46.57,main,Hevee,0000,0000,0000,,In that case, the stratum lord would \Nsuddenly be in control of some monsters.
+Dialogue: 0,0:06:46.57,0:06:49.41,main,Lammis,0000,0000,0000,,If it were to go attack the village...
+Dialogue: 0,0:06:49.41,0:06:53.15,main,Mishuel,0000,0000,0000,,I guess maybe we'd best \Ntake it down here and now.
+Dialogue: 0,0:06:53.15,0:06:55.16,main,Mishuel,0000,0000,0000,,What do you think, Master Boxxo?
+Dialogue: 0,0:06:55.16,0:06:59.41,italics,protagonist,0000,0000,0000,,Would you mind not leaving a decision \Nlike that up to me, Mishuel?
+Dialogue: 0,0:06:59.41,0:07:04.69,italics,protagonist,0000,0000,0000,,Um, guys, exactly what are you \Nhoping for from a vending machine?
+Dialogue: 0,0:07:04.69,0:07:06.91,italics,protagonist,0000,0000,0000,,But I guess I can't talk like that!
+Dialogue: 0,0:07:06.91,0:07:09.93,italics,Boxxo,0000,0000,0000,,O-er-s a-b-i-l-i-t-ease.
+Dialogue: 0,0:07:10.19,0:07:12.67,main,Hulemy,0000,0000,0000,,You want information first, huh?
+Dialogue: 0,0:07:13.72,0:07:15.37,main,Hulemy,0000,0000,0000,,It has two heads.
+Dialogue: 0,0:07:15.37,0:07:17.66,main,Hulemy,0000,0000,0000,,The right is male, the left, female.
+Dialogue: 0,0:07:17.66,0:07:21.94,main,Hulemy,0000,0000,0000,,They seem to disagree on things sometimes, \Nbut they basically get along.
+Dialogue: 0,0:07:21.94,0:07:25.81,main,Hulemy,0000,0000,0000,,Its body is harder than steel, \Nand you've seen its power.
+Dialogue: 0,0:07:25.81,0:07:29.45,main,Hulemy,0000,0000,0000,,It probably tops even Lammis, \Nin terms of raw strength.
+Dialogue: 0,0:07:29.45,0:07:31.63,main,Hevee,0000,0000,0000,,My attacks are one thing,
+Dialogue: 0,0:07:31.63,0:07:36.95,main,Hevee,0000,0000,0000,,but can't attacks by Mishuel and Lammis \Npenetrate something as strong as steel?
+Dialogue: 0,0:07:36.95,0:07:39.56,main,Hulemy,0000,0000,0000,,Let's also discuss the Dual Ogre's blessings.
+Dialogue: 0,0:07:39.56,0:07:41.96,main,Hulemy,0000,0000,0000,,I think you'll agree it \Nhas Blessing of Might?
+Dialogue: 0,0:07:43.74,0:07:46.20,italics,protagonist,0000,0000,0000,,Yeah, that power was off the charts.
+Dialogue: 0,0:07:46.20,0:07:48.55,main,Hulemy,0000,0000,0000,,And the problematic one is Hardening.
+Dialogue: 0,0:07:48.55,0:07:50.21,main,Hulemy,0000,0000,0000,,That makes it way tougher all around.
+Dialogue: 0,0:07:50.21,0:07:53.30,main,Lammis,0000,0000,0000,,That would be why my attack didn't work.
+Dialogue: 0,0:07:53.30,0:07:54.75,main,Hulemy,0000,0000,0000,,Blessing of Might and Hardening.
+Dialogue: 0,0:07:54.75,0:07:57.59,main,Hulemy,0000,0000,0000,,It's simple, but that's what \Nmakes it so unmanageable.
+Dialogue: 0,0:07:57.59,0:08:01.08,main,Shui,0000,0000,0000,,We maybe could have worked something \Nout, if the captain were here.
+Dialogue: 0,0:08:01.08,0:08:03.22,main,Hevee,0000,0000,0000,,Yes, the Blessing of Eye-Breach.
+Dialogue: 0,0:08:03.22,0:08:05.59,main,Hulemy,0000,0000,0000,,No use wishing for what we don't have.
+Dialogue: 0,0:08:05.59,0:08:07.60,main,Hulemy,0000,0000,0000,,We'll have to work with what we've got.
+Dialogue: 0,0:08:07.60,0:08:09.09,italics,protagonist,0000,0000,0000,,True.
+Dialogue: 0,0:08:09.09,0:08:10.57,main,Hulemy,0000,0000,0000,,Also...
+Dialogue: 0,0:08:11.10,0:08:13.37,main,Hulemy,0000,0000,0000,,I hear it's a big eater and a heavy drinker.
+Dialogue: 0,0:08:13.37,0:08:16.19,italics,protagonist,0000,0000,0000,,Huh, that sounds a lot like Japanese ogres.
+Dialogue: 0,0:08:16.19,0:08:19.41,italics,protagonist,0000,0000,0000,,There are old tales about attacking \Nthem after you get them drunk.
+Dialogue: 0,0:08:19.41,0:08:21.28,italics,protagonist,0000,0000,0000,,Drunk? Alcohol!
+Dialogue: 0,0:08:21.28,0:08:23.35,italics,protagonist,0000,0000,0000,,I can offer it limitless alcohol!
+Dialogue: 0,0:08:23.35,0:08:24.47,italics,protagonist,0000,0000,0000,,Okay!
+Dialogue: 0,0:08:24.79,0:08:27.38,sign_TimesNewRoman,text,0000,0000,0000,,{\an8\c&H5B4934&\3c&HFCFEFE&\shad0\bord4}Ogre Killer
+Dialogue: 0,0:08:27.54,0:08:30.38,sign_TimesNewRoman,text,0000,0000,0000,,{\an8\c&H5B4934&\3c&HFCFEFE&\shad0\bord4\pos(520,23)}Ogre Killer
+Dialogue: 0,0:08:29.00,0:08:30.38,sign_TimesNewRoman,text,0000,0000,0000,,{\an8\c&H09181B&\3c&HA3EDFB&\shad0\bord4}Bakufu Dance
+Dialogue: 0,0:08:32.39,0:08:33.86,main,Hulemy,0000,0000,0000,,This is...
+Dialogue: 0,0:08:34.67,0:08:35.88,main,Hulemy,0000,0000,0000,,booze?
+Dialogue: 0,0:08:35.88,0:08:37.61,main,Mishuel,0000,0000,0000,,There's so much of it.
+Dialogue: 0,0:08:37.61,0:08:39.49,main,Shui,0000,0000,0000,,Do we get that thing to drink this?
+Dialogue: 0,0:08:39.49,0:08:40.63,main,Lammis,0000,0000,0000,,How?
+Dialogue: 0,0:08:40.63,0:08:42.13,italics,protagonist,0000,0000,0000,,Good point.
+Dialogue: 0,0:08:42.13,0:08:45.05,main,Lammis,0000,0000,0000,,Maybe they'll drink if a \Npretty girl pours for them.
+Dialogue: 0,0:08:45.05,0:08:47.94,main,Hulemy,0000,0000,0000,,We have no idea what an \Nogre would find beautiful.
+Dialogue: 0,0:08:48.23,0:08:51.58,main,Lammis,0000,0000,0000,,Hmm, what if it were a pretty ogre?
+Dialogue: 0,0:08:51.58,0:08:52.94,main,Hulemy,0000,0000,0000,,Where would we find one?
+Dialogue: 0,0:08:52.94,0:08:55.82,main,Shui,0000,0000,0000,,Can it be an ogre hallucination?
+Dialogue: 0,0:08:55.82,0:09:00.60,main,Hevee,0000,0000,0000,,I've had several encounters with ogres, \Nso it's not out of the question.
+Dialogue: 0,0:09:00.60,0:09:03.07,main,Hevee,0000,0000,0000,,I don't know how to speak \Ntheir language, though.
+Dialogue: 0,0:09:03.07,0:09:06.25,main,Hulemy,0000,0000,0000,,I can teach you a smattering, at least.
+Dialogue: 0,0:09:06.25,0:09:09.59,main,Hulemy,0000,0000,0000,,I don't know if it'll work or not,\Nbut we might as well try.
+Dialogue: 0,0:09:09.59,0:09:11.25,italics,Boxxo,0000,0000,0000,,Hello there.
+Dialogue: 0,0:09:12.63,0:09:16.09,sign_1939_25_Reborn_as_a_Vend,text,0000,0000,0000,,{\blur3\fad(189,1)\an8\fs20\pos(479,130)}Reborn as a Vending Machine,\N {\fnTimes New Roman\c&H020222&}I {\c&H161C79&}Now {\c&H1C379A&}Wander {\c&H1D6FE2&}the {\c&H2D9CED&}Dungeon
+Dialogue: 0,0:09:15.04,0:09:16.08,italics,protagonist,0000,0000,0000,,Boxxo.
+Dialogue: 0,0:09:16.37,0:09:18.80,italics,protagonist,0000,0000,0000,,A rock ogre monster.
+Dialogue: 0,0:09:18.80,0:09:21.34,italics,protagonist,0000,0000,0000,,But it's actually Hevee,\Nwith an illusion cast on him.
+Dialogue: 0,0:09:21.78,0:09:26.85,italics,protagonist,0000,0000,0000,,And on his back is myself, transformed \Ninto a children's vending machine.
+Dialogue: 0,0:09:26.85,0:09:29.18,italics,protagonist,0000,0000,0000,,Thirty 2L plastic bottles.
+Dialogue: 0,0:09:29.18,0:09:32.10,italics,protagonist,0000,0000,0000,,All the water inside's been replaced \Nwith various alcoholic drinks.
+Dialogue: 0,0:09:32.38,0:09:34.23,main,Rock Ogre (Hevee),0000,0000,0000,,Well, here goes.
+Dialogue: 0,0:09:35.48,0:09:38.43,main,Hulemy,0000,0000,0000,,If you decide it's dangerous, \Ncome right back.
+Dialogue: 0,0:09:38.43,0:09:40.25,main,Kikoyu,0000,0000,0000,,Please be careful.
+Dialogue: 0,0:09:51.02,0:09:52.11,main,Dual Ogre (male),0000,0000,0000,,Who're you?
+Dialogue: 0,0:09:52.11,0:09:54.50,main,Dual Ogre (female),0000,0000,0000,,What's a rock ogre doing here?
+Dialogue: 0,0:09:55.51,0:09:57.47,italics,protagonist,0000,0000,0000,,That's ogre-speak we learned from Hulemy.
+Dialogue: 0,0:09:57.47,0:09:58.76,italics,protagonist,0000,0000,0000,,It's an affirmation.
+Dialogue: 0,0:09:59.51,0:10:00.58,main,Dual Ogre (male),0000,0000,0000,,What's that?
+Dialogue: 0,0:10:00.58,0:10:01.43,main,Dual Ogre (female),0000,0000,0000,,Water?
+Dialogue: 0,0:10:01.43,0:10:03.55,italics,protagonist,0000,0000,0000,,Now, get rid of the strings and caps!
+Dialogue: 0,0:10:06.35,0:10:07.46,main,Dual Ogre (female),0000,0000,0000,,This scent!
+Dialogue: 0,0:10:07.46,0:10:08.88,main,Dual Ogre (male),0000,0000,0000,,It's booze?
+Dialogue: 0,0:10:11.64,0:10:14.41,italics,protagonist,0000,0000,0000,,It's true, they do like to drink!
+Dialogue: 0,0:10:14.41,0:10:16.64,italics,protagonist,0000,0000,0000,,But it wouldn't hurt to slow down!
+Dialogue: 0,0:10:18.35,0:10:20.27,main,Dual Ogre (female),0000,0000,0000,,Gimme this one, too!
+Dialogue: 0,0:10:20.98,0:10:22.18,main,Dual Ogre (female),0000,0000,0000,,That's good!
+Dialogue: 0,0:10:22.18,0:10:24.16,main,Dual Ogre (female),0000,0000,0000,,I've never had a drink \Nthat tastes like this!
+Dialogue: 0,0:10:24.16,0:10:26.04,main,Dual Ogre (male),0000,0000,0000,,More! More!
+Dialogue: 0,0:10:26.04,0:10:28.18,main,Dual Ogre (male),0000,0000,0000,,I was just feeling thirsty, too!
+Dialogue: 0,0:10:28.18,0:10:29.91,main,Dual Ogre (female),0000,0000,0000,,What a thoughtful rock ogre.
+Dialogue: 0,0:10:35.66,0:10:37.33,italics,protagonist,0000,0000,0000,,Is there enough?!
+Dialogue: 0,0:10:37.33,0:10:40.62,italics,protagonist,0000,0000,0000,,But those two last bottles \Nare the strongest!
+Dialogue: 0,0:10:43.18,0:10:46.33,main,Dual Ogre (male),0000,0000,0000,,I feel nice and sleepy.
+Dialogue: 0,0:10:46.33,0:10:49.14,main,Dual Ogre (female),0000,0000,0000,,What a waste. Let's drink more.
+Dialogue: 0,0:10:59.46,0:11:00.69,italics,protagonist,0000,0000,0000,,It worked!
+Dialogue: 0,0:11:01.09,0:11:04.19,italics,protagonist,0000,0000,0000,,Looks like a drunk ogre isn't \Ngoing to wake up easily.
+Dialogue: 0,0:11:06.68,0:11:08.49,main,Lammis,0000,0000,0000,,What do we do with that?
+Dialogue: 0,0:11:08.49,0:11:10.46,main,Hulemy,0000,0000,0000,,It's filled with booze. Watch.
+Dialogue: 0,0:11:11.03,0:11:12.97,main,Hulemy,0000,0000,0000,,Okay, the needle went in.
+Dialogue: 0,0:11:13.31,0:11:16.83,main,Hulemy,0000,0000,0000,,Looks like they have to be \Nconscious to use Hardening.
+Dialogue: 0,0:11:16.83,0:11:19.96,main,Hulemy,0000,0000,0000,,This syringe was for injecting a \Nchemical into the elder tree fiend,
+Dialogue: 0,0:11:19.96,0:11:21.96,main,Hulemy,0000,0000,0000,,but it came in handy in an unexpected place.
+Dialogue: 0,0:11:23.97,0:11:27.24,main,Lammis,0000,0000,0000,,I feel bad for attacking \Nit while it's asleep.
+Dialogue: 0,0:11:27.24,0:11:31.56,main,Mishuel,0000,0000,0000,,It pains me as well, but I figure there's \Nno need for pity in a duel to the death.
+Dialogue: 0,0:11:31.56,0:11:33.22,main,Mishuel,0000,0000,0000,,Right, Master Boxxo?
+Dialogue: 0,0:11:33.22,0:11:34.41,italics,Boxxo,0000,0000,0000,,Y-ea.
+Dialogue: 0,0:11:34.41,0:11:36.99,main,Lammis,0000,0000,0000,,Well, I'll take this side.
+Dialogue: 0,0:11:36.99,0:11:39.09,main,Lammis,0000,0000,0000,,Can you deal with that side, Mishuel?
+Dialogue: 0,0:11:39.09,0:11:40.01,main,Mishuel,0000,0000,0000,,All right.
+Dialogue: 0,0:11:40.01,0:11:41.36,italics,Boxxo,0000,0000,0000,,L-a-i-s.
+Dialogue: 0,0:11:41.36,0:11:42.77,main,Lammis,0000,0000,0000,,What is it, Boxxo?
+Dialogue: 0,0:11:42.77,0:11:45.52,italics,Boxxo,0000,0000,0000,,B-ea-t th-e-m wi-th m-ea.
+Dialogue: 0,0:11:45.52,0:11:47.34,main,Lammis,0000,0000,0000,,Huh? With you?
+Dialogue: 0,0:11:47.34,0:11:48.28,italics,Boxxo,0000,0000,0000,,Y-ea.
+Dialogue: 0,0:11:48.28,0:11:52.82,main,Hulemy,0000,0000,0000,,I get it. If you defeat the enemy,\Nyou'll gain points.
+Dialogue: 0,0:11:52.82,0:11:54.29,italics,Boxxo,0000,0000,0000,,Y-ea, y-ea.
+Dialogue: 0,0:11:54.29,0:11:55.91,main,Lammis,0000,0000,0000,,Oh, okay.
+Dialogue: 0,0:11:55.91,0:11:59.05,main,Lammis,0000,0000,0000,,Let's see, then. With Boxxo...
+Dialogue: 0,0:11:59.05,0:12:01.72,main,Mishuel,0000,0000,0000,,Lammis, let's do this at the same time.
+Dialogue: 0,0:12:01.72,0:12:02.80,main,Lammis,0000,0000,0000,,Sure thing.
+Dialogue: 0,0:12:02.80,0:12:04.43,main,Lammis,0000,0000,0000,,One, two!
+Dialogue: 0,0:12:09.18,0:12:11.06,italics,protagonist,0000,0000,0000,,That's a stratum lord for you!
+Dialogue: 0,0:12:11.06,0:12:13.58,italics,protagonist,0000,0000,0000,,Even though I split it three \Nways with Lammis and Mishuel,
+Dialogue: 0,0:12:13.58,0:12:15.81,italics,protagonist,0000,0000,0000,,I got over a million points!
+Dialogue: 0,0:12:15.81,0:12:18.45,main,Kikoyu,0000,0000,0000,,Is it all right if I absorb the Dual Ogre?
+Dialogue: 0,0:12:18.45,0:12:19.98,main,Hulemy,0000,0000,0000,,Hang on a minute.
+Dialogue: 0,0:12:19.98,0:12:23.72,main,Hulemy,0000,0000,0000,,There's a valuable part, and I'm cool \Nwith you doing it after I retrieve that.
+Dialogue: 0,0:12:24.23,0:12:25.45,main,Hulemy,0000,0000,0000,,Go ahead, Kikoyu.
+Dialogue: 0,0:12:25.76,0:12:27.37,main,Kikoyu,0000,0000,0000,,Thank you.
+Dialogue: 0,0:12:40.96,0:12:44.53,main,Hulemy,0000,0000,0000,,We'd better go check and see \Nwhat became of Tashtay.
+Dialogue: 0,0:12:44.53,0:12:47.21,main,Hevee,0000,0000,0000,,Yes. Thank you.
+Dialogue: 0,0:12:50.71,0:12:52.57,main,Lammis,0000,0000,0000,,Isn't it kind of cold?
+Dialogue: 0,0:12:52.57,0:12:54.94,main,Hulemy,0000,0000,0000,,Yeah. Is it coming from up above?
+Dialogue: 0,0:12:54.94,0:12:56.49,main,Hevee,0000,0000,0000,,This is strange.
+Dialogue: 0,0:12:56.49,0:13:00.51,main,Hevee,0000,0000,0000,,It's too much colder than the outside for \Nit to be the night chill creeping in.
+Dialogue: 0,0:13:00.51,0:13:02.95,main,Mishuel,0000,0000,0000,,What could this mean, Master Boxxo?
+Dialogue: 0,0:13:02.95,0:13:04.92,italics,protagonist,0000,0000,0000,,Don't ask me.
+Dialogue: 0,0:13:11.82,0:13:13.30,main,Lammis,0000,0000,0000,,It's so cold!
+Dialogue: 0,0:13:13.30,0:13:17.22,main,Shui,0000,0000,0000,,Very cold! Are we really \Nin the middle of a desert?
+Dialogue: 0,0:13:17.48,0:13:20.30,main,Kikoyu,0000,0000,0000,,This cold... This sensation...
+Dialogue: 0,0:13:21.06,0:13:22.08,main,Kikoyu,0000,0000,0000,,Could it be?
+Dialogue: 0,0:13:27.60,0:13:29.90,main,Hulemy,0000,0000,0000,,Huh? He's frozen in ice?!
+Dialogue: 0,0:13:29.90,0:13:32.71,main,Kikoyu,0000,0000,0000,,Everyone, please gather around Boxxo!
+Dialogue: 0,0:13:34.10,0:13:35.85,main,Kikoyu,0000,0000,0000,,Boxxo, your barrier.
+Dialogue: 0,0:13:35.85,0:13:38.10,italics,protagonist,0000,0000,0000,,Good call. Activate barrier!
+Dialogue: 0,0:13:40.34,0:13:43.04,main,Lammis,0000,0000,0000,,Snow?! In the Scorching Sand stratum?!
+Dialogue: 0,0:13:43.04,0:13:47.61,main,Hulemy,0000,0000,0000,,Whoa, I've never heard of any monster \Non this stratum that controls cold air.
+Dialogue: 0,0:13:58.39,0:14:00.37,main,Kikoyu,0000,0000,0000,,You are a snow fairy.
+Dialogue: 0,0:14:02.12,0:14:05.31,main,Kikoyu,0000,0000,0000,,You are mistaken if you \Nregard us as enemies.
+Dialogue: 0,0:14:05.31,0:14:08.87,main,Kikoyu,0000,0000,0000,,We simply came here to see that man.
+Dialogue: 0,0:14:17.02,0:14:18.90,main,Kikoyu,0000,0000,0000,,Wh-What was that for?
+Dialogue: 0,0:14:18.90,0:14:22.90,main,Kikoyu,0000,0000,0000,,Snow fairies are not a race \Nthat wantonly kill people!
+Dialogue: 0,0:14:22.90,0:14:26.03,main,Sulream,0000,0000,0000,,What's a snow child doing with humans?
+Dialogue: 0,0:14:26.03,0:14:27.95,main,Kikoyu,0000,0000,0000,,These people are my friends!
+Dialogue: 0,0:14:27.95,0:14:29.63,main,Sulream,0000,0000,0000,,Humans are scum.
+Dialogue: 0,0:14:29.63,0:14:31.52,main,Sulream,0000,0000,0000,,You know that too, don't you?
+Dialogue: 0,0:14:31.99,0:14:35.29,main,Kikoyu,0000,0000,0000,,It's true that I've lived my \Nlife on the run from humans.
+Dialogue: 0,0:14:35.54,0:14:40.87,italics,protagonist,0000,0000,0000,,Director Bear told me before about the \Nmysterious powers snow children like Kikoyu have.
+Dialogue: 0,0:14:40.87,0:14:44.07,flashback,Director Bear,0000,0000,0000,,It's said that if you behead a snow \Nchild on the day it becomes an adult,
+Dialogue: 0,0:14:44.07,0:14:47.43,flashback,Director Bear,0000,0000,0000,,they turn into an ice \Nstatue that never melts.
+Dialogue: 0,0:14:47.43,0:14:52.34,flashback,Director Bear,0000,0000,0000,,And that the severed head will \Ncontinue to utter curses,
+Dialogue: 0,0:14:52.34,0:14:54.55,flashback,Director Bear,0000,0000,0000,,resulting in regional contamination.
+Dialogue: 0,0:14:54.87,0:14:57.69,main,Kikoyu,0000,0000,0000,,But there are also humans you can trust!
+Dialogue: 0,0:14:57.69,0:15:00.50,main,Kikoyu,0000,0000,0000,,And not just humans,\Nbut even dependable Field.
+Dialogue: 0,0:15:00.50,0:15:02.69,main,Kikoyu,0000,0000,0000,,There are many such people!
+Dialogue: 0,0:15:02.69,0:15:06.59,main,Sulream,0000,0000,0000,,You poor thing. The humans have tricked you.
+Dialogue: 0,0:15:06.59,0:15:08.50,main,Kikoyu,0000,0000,0000,,No they haven't! You misunderstand!
+Dialogue: 0,0:15:08.50,0:15:10.44,main,Kikoyu,0000,0000,0000,,We are not your enemies!
+Dialogue: 0,0:15:10.44,0:15:11.70,main,Sulream,0000,0000,0000,,Not my enemies?
+Dialogue: 0,0:15:11.70,0:15:12.79,main,Kikoyu,0000,0000,0000,,Indeed.
+Dialogue: 0,0:15:12.79,0:15:15.49,main,Sulream,0000,0000,0000,,Then you work for the Netherlord?
+Dialogue: 0,0:15:15.49,0:15:17.95,main,Kikoyu,0000,0000,0000,,The Netherlord?
+Dialogue: 0,0:15:21.20,0:15:22.81,main,Sulream,0000,0000,0000,,No, you must not.
+Dialogue: 0,0:15:22.81,0:15:25.02,main,Sulream,0000,0000,0000,,Now that I look closely at that steel box,
+Dialogue: 0,0:15:25.02,0:15:28.83,main,Sulream,0000,0000,0000,,it looks just like that Boxxo magic \Nitem of which the Netherlord spoke.
+Dialogue: 0,0:15:28.83,0:15:31.85,italics,protagonist,0000,0000,0000,,How about that? I'm famous \Nand didn't even know it.
+Dialogue: 0,0:15:31.85,0:15:34.85,main,Kikoyu,0000,0000,0000,,That means {\i1}you{\i0} work for the Netherlord?
+Dialogue: 0,0:15:34.85,0:15:37.76,main,Sulream,0000,0000,0000,,Yes, I am Medicine General Sulream.
+Dialogue: 0,0:15:37.76,0:15:39.55,main,Kikoyu,0000,0000,0000,,The Demon Lord's general?
+Dialogue: 0,0:15:39.55,0:15:44.59,main,Sulream,0000,0000,0000,,The Netherlord saved me just before some \Nhumans who caught me were about to kill me,
+Dialogue: 0,0:15:44.59,0:15:46.86,main,Sulream,0000,0000,0000,,and I've been by his side ever since.
+Dialogue: 0,0:15:47.13,0:15:49.45,italics,protagonist,0000,0000,0000,,That's so well timed it bugs me.
+Dialogue: 0,0:15:49.45,0:15:53.50,italics,protagonist,0000,0000,0000,,What if the Netherlord set that up so he \Ncould get his hands on a snow fairy's powers?
+Dialogue: 0,0:15:53.50,0:15:55.37,italics,protagonist,0000,0000,0000,,It's something he'd try.
+Dialogue: 0,0:15:55.37,0:15:58.52,main,Sulream,0000,0000,0000,,His words mean everything to me.
+Dialogue: 0,0:15:58.52,0:16:00.61,main,Sulream,0000,0000,0000,,All of you stand in our way.
+Dialogue: 0,0:16:03.99,0:16:05.81,italics,Narration,0000,0000,0000,,Points dropped by ten.
+Dialogue: 0,0:16:04.92,0:16:06.93,overlap italics,Narration,0000,0000,0000,,Points dropped by ten.
+Dialogue: 0,0:16:05.60,0:16:07.74,italicstop,Narration,0000,0000,0000,,Points dropped by ten.
+Dialogue: 0,0:16:06.62,0:16:08.13,italics,Narration,0000,0000,0000,,Points dropped by ten.
+Dialogue: 0,0:16:07.74,0:16:09.10,overlap italics,Narration,0000,0000,0000,,Points dropped by ten.
+Dialogue: 0,0:16:08.22,0:16:09.74,italics,Narration,0000,0000,0000,,Points dropped by ten.
+Dialogue: 0,0:16:09.74,0:16:13.26,main,Hulemy,0000,0000,0000,,We're in trouble. The second \Nwe step outside, we'll freeze.
+Dialogue: 0,0:16:13.26,0:16:17.14,italics,protagonist,0000,0000,0000,,Well, I have plenty of points, \Nso I {\i1}could{\i0} tough this out.
+Dialogue: 0,0:16:17.14,0:16:21.01,main,Lammis,0000,0000,0000,,Does every snow fairy have \Nsuch incredible powers?
+Dialogue: 0,0:16:21.30,0:16:25.32,main,Kikoyu,0000,0000,0000,,We each differ, but it's unusual \Nto see someone on this level.
+Dialogue: 0,0:16:25.32,0:16:27.02,main,Kikoyu,0000,0000,0000,,She is quite powerful.
+Dialogue: 0,0:16:27.02,0:16:29.46,main,Hulemy,0000,0000,0000,,How long will this blizzard last?
+Dialogue: 0,0:16:29.46,0:16:33.40,main,Kikoyu,0000,0000,0000,,With her power, it might go \Non for two or three days.
+Dialogue: 0,0:16:33.65,0:16:36.79,main,Lammis,0000,0000,0000,,Boxxo, how long do you think \Nyour barrier will last?
+Dialogue: 0,0:16:36.79,0:16:40.40,italics,protagonist,0000,0000,0000,,Let's see, if I'm using \Nup ten points a second.
+Dialogue: 0,0:16:40.40,0:16:42.03,italics,protagonist,0000,0000,0000,,Based on my current points...
+Dialogue: 0,0:16:42.33,0:16:43.78,italics,Boxxo,0000,0000,0000,,W-u-n d-a-y.
+Dialogue: 0,0:16:48.05,0:16:50.33,italics,Kikoyu,0000,0000,0000,,I'll try again to persuade her.
+Dialogue: 0,0:16:50.33,0:16:51.34,italics,protagonist,0000,0000,0000,,How?
+Dialogue: 0,0:16:51.34,0:16:53.58,italics,Kikoyu,0000,0000,0000,,I'll be fine even if I step outside.
+Dialogue: 0,0:16:53.58,0:16:54.71,italics,protagonist,0000,0000,0000,,Really?
+Dialogue: 0,0:16:54.71,0:16:57.07,italics,Kikoyu,0000,0000,0000,,Thank you for your concern.
+Dialogue: 0,0:16:57.07,0:17:00.02,italics,Kikoyu,0000,0000,0000,,But I want to stop her.
+Dialogue: 0,0:17:00.94,0:17:04.71,italics,Kikoyu,0000,0000,0000,,She is the me who never met Field.
+Dialogue: 0,0:17:04.71,0:17:10.16,italics,Kikoyu,0000,0000,0000,,Had I also met the Netherlord before I met \NField, I'm sure I'd turn out the same way.
+Dialogue: 0,0:17:10.52,0:17:12.16,italics,protagonist,0000,0000,0000,,You feel sorry for her?
+Dialogue: 0,0:17:12.51,0:17:16.36,italics,Kikoyu,0000,0000,0000,,I would be lying if I said I did not,\Nbut there is more to it.
+Dialogue: 0,0:17:16.36,0:17:17.52,italics,Kikoyu,0000,0000,0000,,Please trust me.
+Dialogue: 0,0:17:17.82,0:17:19.91,italics,protagonist,0000,0000,0000,,Okay. I'll trust in that.
+Dialogue: 0,0:17:19.91,0:17:20.78,italics,protagonist,0000,0000,0000,,But...
+Dialogue: 0,0:17:20.78,0:17:23.29,italics,Kikoyu,0000,0000,0000,,Boxxo, what time is it?
+Dialogue: 0,0:17:23.63,0:17:27.40,italics,protagonist,0000,0000,0000,,Um, it'll be midnight in less than a minute.
+Dialogue: 0,0:17:27.40,0:17:29.03,italics,Kikoyu,0000,0000,0000,,Then I will be back!
+Dialogue: 0,0:17:36.85,0:17:39.94,italics,protagonist,0000,0000,0000,,Say what? Those two are strangely calm.
+Dialogue: 0,0:17:39.94,0:17:41.30,italics,protagonist,0000,0000,0000,,Do they know something?
+Dialogue: 0,0:17:41.30,0:17:44.60,main,Lammis,0000,0000,0000,,Huh? Is snow also blowing \Nfrom the opposite direction?
+Dialogue: 0,0:17:44.60,0:17:47.57,main,Hulemy,0000,0000,0000,,And it's pushing back on \Nthe original blizzard?
+Dialogue: 0,0:18:03.82,0:18:06.83,main,Lammis,0000,0000,0000,,Um, who's that? A snow fairy?
+Dialogue: 0,0:18:06.83,0:18:10.55,main,Shui,0000,0000,0000,,You think she's come to save us?
+Dialogue: 0,0:18:10.55,0:18:14.47,main,Hevee,0000,0000,0000,,Her boots are exactly the same as Kikoyu's.
+Dialogue: 0,0:18:14.47,0:18:15.78,main,Mishuel,0000,0000,0000,,Master Boxxo.
+Dialogue: 0,0:18:15.78,0:18:18.94,main,Mishuel,0000,0000,0000,,It's ballooned up far \Nbeyond what I felt before,
+Dialogue: 0,0:18:18.94,0:18:21.42,main,Mishuel,0000,0000,0000,,but I sense the same type \Nof energy as Kikoyu's.
+Dialogue: 0,0:18:21.42,0:18:23.09,main,Mishuel,0000,0000,0000,,What could this mean?
+Dialogue: 0,0:18:23.09,0:18:25.90,italics,protagonist,0000,0000,0000,,That means, she's Kikoyu.
+Dialogue: 0,0:18:25.90,0:18:29.58,italics,protagonist,0000,0000,0000,,I get it, she grew up \Nin the blink of an eye.
+Dialogue: 0,0:18:29.58,0:18:31.11,italics,protagonist,0000,0000,0000,,Wait, what?!
+Dialogue: 0,0:18:31.11,0:18:32.88,main,Hulemy,0000,0000,0000,,That's Kikoyu?
+Dialogue: 0,0:18:32.88,0:18:34.49,main,Lammis,0000,0000,0000,,Huh?! No way!
+Dialogue: 0,0:18:34.49,0:18:38.23,main,Hulemy,0000,0000,0000,,I hear the moment snow fairies \Nreach their eighteenth birthday,
+Dialogue: 0,0:18:38.23,0:18:40.85,main,Hulemy,0000,0000,0000,,they suddenly grow into adults.
+Dialogue: 0,0:18:40.85,0:18:43.86,main,Lammis,0000,0000,0000,,Then today's Kikoyu's birthday?!
+Dialogue: 0,0:18:43.86,0:18:48.55,italics,protagonist,0000,0000,0000,,Oh! That's why she's been paying attention \Nto her calendar the past several days!
+Dialogue: 0,0:18:48.55,0:18:50.41,italics,protagonist,0000,0000,0000,,Today's the day with the \Nred circle around it.
+Dialogue: 0,0:18:50.41,0:18:53.12,italics,protagonist,0000,0000,0000,,And we just passed midnight!
+Dialogue: 0,0:18:53.12,0:18:56.09,main,Hevee,0000,0000,0000,,Her magical powers are far \Nbeyond what they were.
+Dialogue: 0,0:18:56.09,0:18:58.59,main,Hevee,0000,0000,0000,,I didn't know the change \Nwould be so dramatic.
+Dialogue: 0,0:18:58.59,0:19:01.84,main,Shui,0000,0000,0000,,She's rivaling the Demon Lord's \Ngeneral. That's so amazing!
+Dialogue: 0,0:19:01.84,0:19:03.11,main,Mishuel,0000,0000,0000,,It's an equal match.
+Dialogue: 0,0:19:03.11,0:19:05.50,main,Mishuel,0000,0000,0000,,No, Kikoyu is pushing back.
+Dialogue: 0,0:19:05.50,0:19:08.75,main,Kikoyu,0000,0000,0000,,This is my final request. \NWould you leave this place?
+Dialogue: 0,0:19:08.75,0:19:11.18,main,Kikoyu,0000,0000,0000,,I have something I need to do.
+Dialogue: 0,0:19:11.77,0:19:13.79,main,Sulream,0000,0000,0000,,I can't afford to die here.
+Dialogue: 0,0:19:13.79,0:19:15.67,main,Sulream,0000,0000,0000,,I have my own mission.
+Dialogue: 0,0:19:16.28,0:19:18.27,main,Sulream,0000,0000,0000,,Fine, I'll leave.
+Dialogue: 0,0:19:28.67,0:19:32.30,main,Kikoyu,0000,0000,0000,,It's still a little cold, \Nbut you can come out.
+Dialogue: 0,0:19:36.18,0:19:38.92,main,Lammis,0000,0000,0000,,Um, you are Kikoyu, right?
+Dialogue: 0,0:19:38.92,0:19:40.98,main,Kikoyu,0000,0000,0000,,Yes, that's right.
+Dialogue: 0,0:19:44.60,0:19:47.85,main,Hulemy,0000,0000,0000,,I wish I could have seen the \Nmoment she became an adult.
+Dialogue: 0,0:19:47.85,0:19:51.17,italics,protagonist,0000,0000,0000,,I wonder if it's like a transformation \Nsequence in a magical girl anime.
+Dialogue: 0,0:19:51.17,0:19:52.85,italics,protagonist,0000,0000,0000,,I'd like to have recorded it.
+Dialogue: 0,0:19:54.11,0:19:57.61,main,Lammis,0000,0000,0000,,Boxxo, are you having weird thoughts again?
+Dialogue: 0,0:19:57.61,0:19:59.83,italics,Boxxo,0000,0000,0000,,You might win an extra item!
+Dialogue: 0,0:19:59.83,0:20:02.10,main,Lammis,0000,0000,0000,,There you go playing innocent again!
+Dialogue: 0,0:20:02.10,0:20:06.68,main,Hulemy,0000,0000,0000,,Well, I guess we can say things \Nare settled on this stratum, too.
+Dialogue: 0,0:20:06.68,0:20:08.12,main,Hulemy,0000,0000,0000,,I feel bad for Hevee, though.
+Dialogue: 0,0:20:13.87,0:20:15.67,main,Shui,0000,0000,0000,,Are you good to go?
+Dialogue: 0,0:20:15.67,0:20:19.75,main,Hevee,0000,0000,0000,,Yes. Tashtay received even more \Nthan he had coming to him.
+Dialogue: 0,0:20:19.75,0:20:23.60,main,Hevee,0000,0000,0000,,Besides, watching him suffer was \Nprobably never going to clear
+Dialogue: 0,0:20:23.60,0:20:26.90,main,Hevee,0000,0000,0000,,this haze that's inside my heart.
+Dialogue: 0,0:20:26.90,0:20:27.89,main,Hevee,0000,0000,0000,,And so...
+Dialogue: 0,0:20:28.57,0:20:30.28,main,Hevee,0000,0000,0000,,I am fine with this outcome.
+Dialogue: 0,0:20:30.63,0:20:34.39,italics,protagonist,0000,0000,0000,,Huh, I didn't know he could \Nmake such an uplifting face.
+Dialogue: 0,0:20:34.70,0:20:36.70,main,Shui,0000,0000,0000,,Looks like you're gonna be okay.
+Dialogue: 0,0:20:36.70,0:20:40.50,main,Hevee,0000,0000,0000,,Oh, were you concerned about me?
+Dialogue: 0,0:20:40.50,0:20:43.67,main,Shui,0000,0000,0000,,Who'd be concerned about a boot pervert?!
+Dialogue: 0,0:20:43.67,0:20:47.78,main,Shui,0000,0000,0000,,But then, I guess boots don't \Nmatter anymore. Too bad.
+Dialogue: 0,0:20:47.78,0:20:51.66,main,Shui,0000,0000,0000,,If you were still feeling down, I would've \Nbeen willing to give you my boots.
+Dialogue: 0,0:20:52.29,0:20:54.91,main,Hevee,0000,0000,0000,,Were you being sincere just now?
+Dialogue: 0,0:20:54.91,0:20:58.54,main,Shui,0000,0000,0000,,Huh? You don't care about \Nboots anymore, right?
+Dialogue: 0,0:20:58.54,0:21:01.44,main,Hevee,0000,0000,0000,,It's true that revenge was driving \Nme to search for footwear,
+Dialogue: 0,0:21:01.44,0:21:03.93,main,Hevee,0000,0000,0000,,but it's also true that I've \Nawakened to its appeal.
+Dialogue: 0,0:21:03.93,0:21:07.41,main,Hevee,0000,0000,0000,,Now, please make good on what you \Nsaid and take off those boots.
+Dialogue: 0,0:21:07.41,0:21:11.86,main,Hevee,0000,0000,0000,,I have no interest in you personally, but I've\Nhad my eye on your boots for some time.
+Dialogue: 0,0:21:11.86,0:21:15.16,main,Hevee,0000,0000,0000,,You're indifferent about your clothing,\Nso I suspect those boots you've been wearing
+Dialogue: 0,0:21:15.16,0:21:17.06,main,Hevee,0000,0000,0000,,will give off the most exquisite fragrance.
+Dialogue: 0,0:21:17.06,0:21:18.69,main,Shui,0000,0000,0000,,Die, you freak!
+Dialogue: 0,0:21:18.69,0:21:20.79,main,Shui,0000,0000,0000,,I take back what I said!
+Dialogue: 0,0:21:20.79,0:21:22.70,main,Lammis,0000,0000,0000,,I wanna play, too!
+Dialogue: 0,0:21:22.70,0:21:24.31,main,Hulemy,0000,0000,0000,,That's too big!
+Dialogue: 0,0:21:24.31,0:21:26.69,main,Kikoyu,0000,0000,0000,,I can produce any amount of snow you like.
+Dialogue: 0,0:21:32.08,0:21:35.15,italics,protagonist,0000,0000,0000,,At some point, a snowball fight broke out.
+Dialogue: 0,0:21:36.08,0:21:39.09,main,Mishuel,0000,0000,0000,,Shall we take part as well, Master Boxxo?
+Dialogue: 0,0:21:39.09,0:21:43.17,italics,protagonist,0000,0000,0000,,Sure, a snowball fight on the Scorching \NSand stratum sounds sweet.
+Dialogue: 0,0:21:43.17,0:21:44.62,italics,Boxxo,0000,0000,0000,,Hello there.
+Dialogue: 0,0:23:19.80,0:23:22.73,main,Sulream,0000,0000,0000,,You know the ones the Netherlord is wary of?
+Dialogue: 0,0:23:22.73,0:23:24.65,main,Kerioyl,0000,0000,0000,,Boxxo and Lammis?
+Dialogue: 0,0:23:24.65,0:23:29.32,main,Sulream,0000,0000,0000,,Your group must assist \Nme in dealing with them.
+Dialogue: 0,0:23:32.07,0:23:34.17,italics,Boxxo,0000,0000,0000,,You might win an extra item!
+Dialogue: 0,0:23:35.70,0:23:37.08,italics,Boxxo,0000,0000,0000,,You win!
+Dialogue: 1,0:23:37.41,0:23:45.16,sign_Verdana,text,0000,0000,0000,,{\pos(321,208)\fs40\shad0\c&HACF3F0&\3c&H262DD5&\fsp6\fad(401,1)}Season 3 is coming!
+Dialogue: 0,0:23:37.41,0:23:45.16,sign_Verdana,text,0000,0000,0000,,{\pos(321,208)\fs40\shad0\c&HACF3F0&\3c&HFFFEFF&\fsp6\bord4\fad(401,1)}Season 3 is coming!
+

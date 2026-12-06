@@ -1,0 +1,470 @@
+[Script Info]
+Title: English (US)
+Original Script: Crunchyroll
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+Timer: 0.0000
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: DefaultItalics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: DefaultTop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: DefaultItalicsTop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: FlashbackItalics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: FlashbackTop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0018,0
+Style: FlashbackItalicsTop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Signs,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0030,0030,0010,0
+Style: Signs_EpTitle,Times New Roman,30,&H00393227,&H000000FF,&H00D8E3E8,&H00393227,-1,0,0,0,100,100,0,0,1,2,3,7,0030,0030,0010,0
+Style: Signs_NextEp,Times New Roman,24,&H00000000,&H000000FF,&H00FFFFFF,&H78000000,-1,0,0,0,100,100,0,0,1,1,1,7,0030,0030,0010,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:01.00,0:00:06.27,Narration,Narration,0000,0000,0000,,It's said that there are \Nmysterious powers in this world
+Dialogue: 0,0:00:06.70,0:00:10.57,Narration,Narration,0000,0000,0000,,that modern science still cannot explain...
+Dialogue: 0,0:00:18.93,0:00:24.89,Signs,Title,0000,0000,0000,,{\fad(1360,2431)\t(25,5572,\fscx122.83\fscy122.83)\fnTimes New Roman\c&H2115A2&\3c&H2115A2&\bord4\fs26\move(320,68.5,320,42.8,25,5572)}Delusional  {\c&HB546A3&\3c&HB546A3&}Monthly  {\c&H2115A2&\3c&H2115A2&}Magazine
+Dialogue: 1,0:00:18.93,0:00:24.89,Signs,Title,0000,0000,0000,,{\fad(1360,2431)\t(25,5572,\fscx122.83\fscy122.83)\fnTimes New Roman\c&H61E3FE&\3c&H000000&\bord1.5\fs26\move(320,68.5,320,42.8,25,5572)}Delusional  {\c&HB546A3&\3c&HFFFFFF&\bord3}Monthly  {\c&H61E3FE&\3c&H000000&\bord1.5}Magazine
+Dialogue: 0,0:01:41.23,0:01:47.06,Signs_EpTitle,Eptitle sign,0000,0000,0000,,{\fad(141,1)\fnGeorgia\pos(165,131.5)\blur0.3}Issue 1\N\N\N\NMore than Shocking!\N\N\N\NTaro's Transformation!
+Dialogue: 0,0:02:01.95,0:02:03.11,Default,Goro,0000,0000,0000,,Whoa!
+Dialogue: 0,0:02:01.95,0:02:04.07,DefaultTop,Owner,0000,0000,0000,,Hey! Cut that out! Come on, this way!
+Dialogue: 0,0:02:03.67,0:02:05.28,Default,Goro,0000,0000,0000,,Sorry about that.
+Dialogue: 0,0:02:05.96,0:02:08.34,Signs,Note sign,0000,0000,0000,,{\fad(1,484)\bord3\fnComic Sans MS\an7\c&H4F5A4F&\3c&HEDF1F3&}Most City\N1 Morinakaro\NMoriderasagaru\NIwaro Building\N2nd Floor
+Dialogue: 0,0:02:14.68,0:02:16.59,Signs,Sign,0000,0000,0000,,{\fs13\b0\bord2\fnTimes New Roman\c&HD5E7E7&\3c&H859995&\frz-7.72\fax0.17\move(486,123.5,486,357,16,1893)}Central Ward Business Center
+Dialogue: 0,0:02:17.68,0:02:20.18,Signs,Door sign,0000,0000,0000,,{\fnArial Black\c&HFCF0FB&\3c&H736874&\bord1\pos(199,99)}Moment Marriage
+Dialogue: 0,0:02:17.68,0:02:20.18,Signs,Door sign,0000,0000,0000,,{\fnArial Black\c&HFCF0FB&\3c&H736874&\bord1\pos(442,99)}Moment Marriage
+Dialogue: 0,0:02:18.15,0:02:20.18,Default,Nancy,0000,0000,0000,,Hey, who's this?
+Dialogue: 0,0:02:20.69,0:02:23.68,Default,Taro,0000,0000,0000,,I mean, it's pretty obviously me?
+Dialogue: 0,0:02:26.32,0:02:28.57,Default,Nancy,0000,0000,0000,,Who are you trying to fool here?
+Dialogue: 0,0:02:29.11,0:02:30.20,Default,Taro,0000,0000,0000,,Whoa, come on!
+Dialogue: 0,0:02:30.20,0:02:33.90,Default,Taro,0000,0000,0000,,First of all, no one would go \Nfor the dude in this picture!
+Dialogue: 0,0:02:31.40,0:02:33.90,Signs,Signs,0000,0000,0000,,{\blur0.2\fs14\an8\c&H4E5857&\frz24.57\pos(485.5,54)}Birthday\N\N\N\N\NHeight\N\N\N\N\NBuild\N\N\N\N\NOccupation\N\N\N\N\NAnnual Income\N\N\N\N\NWorkplace
+Dialogue: 0,0:02:33.90,0:02:36.28,Default,Taro,0000,0000,0000,,It cuts my appeal in half.
+Dialogue: 0,0:02:36.28,0:02:37.95,Default,Taro,0000,0000,0000,,I'm paying you a lot here,
+Dialogue: 0,0:02:38.33,0:02:41.95,Default,Taro,0000,0000,0000,,so I expect you to use a cool picture \Nof me to find me a nice lady.
+Dialogue: 0,0:02:43.19,0:02:45.92,Default,Nancy,0000,0000,0000,,Taro J. Suzuki. 28 years old.
+Dialogue: 0,0:02:45.92,0:02:49.03,Default,Nancy,0000,0000,0000,,Occupation: part-time magazine editor.
+Dialogue: 0,0:02:49.03,0:02:52.77,Default,Nancy,0000,0000,0000,,His ideal match is someone with a job.
+Dialogue: 0,0:02:52.77,0:02:54.55,Default,Nancy,0000,0000,0000,,Wants to marry and start a family,
+Dialogue: 0,0:02:54.55,0:02:57.81,Default,Nancy,0000,0000,0000,,with an aim toward becoming \Na dedicated househusband, "heart mark."
+Dialogue: 0,0:02:57.81,0:02:59.17,Default,Taro,0000,0000,0000,,Exactly!
+Dialogue: 0,0:02:59.51,0:03:01.76,Default,Taro,0000,0000,0000,,I can't wait to be a househusband!
+Dialogue: 0,0:03:02.12,0:03:04.12,Default,Taro,0000,0000,0000,,That's all I really want.
+Dialogue: 0,0:03:04.12,0:03:05.96,Default,Taro,0000,0000,0000,,I don't care about looks, age, or nationality.
+Dialogue: 0,0:03:05.96,0:03:08.89,Default,Taro,0000,0000,0000,,I just want a career girl I can \Ndedicate my body and soul to!
+Dialogue: 0,0:03:08.89,0:03:10.95,Default,Taro,0000,0000,0000,,Doesn't that make me sound awesome, Nancy?
+Dialogue: 0,0:03:10.95,0:03:14.07,Default,Nancy,0000,0000,0000,,Honestly... it makes you sound terrible.
+Dialogue: 0,0:03:14.46,0:03:17.99,Default,Nancy,0000,0000,0000,,If you want to get married, then first of all,\Nyou need to get your own act together.
+Dialogue: 0,0:03:17.99,0:03:22.08,Default,Taro,0000,0000,0000,,But I don't want to work! \NThat's why I want to get married!
+Dialogue: 0,0:03:22.41,0:03:26.30,Default,Nancy,0000,0000,0000,,Look, if I were to introduce my clients \Nto some slacker, it'd be bad for business!
+Dialogue: 0,0:03:26.30,0:03:27.92,Default,Taro,0000,0000,0000,,Aw, come on!
+Dialogue: 0,0:03:27.92,0:03:31.92,Default,Nancy,0000,0000,0000,,Less whining and more working! Got it?!
+Dialogue: 0,0:03:32.85,0:03:38.45,Default,Taro,0000,0000,0000,,Man, why's everybody so dead set \Non a guy who can earn?
+Dialogue: 0,0:03:38.45,0:03:41.39,Default,Taro,0000,0000,0000,,Was it a lie that women love a domestic man?
+Dialogue: 0,0:03:41.39,0:03:44.22,Default,Goro,0000,0000,0000,,Huh? I was just here...
+Dialogue: 0,0:03:44.22,0:03:48.18,Default,Taro,0000,0000,0000,,Man, I wanna be a househusband ASAP!
+Dialogue: 0,0:03:45.17,0:03:48.18,DefaultTop,Goro,0000,0000,0000,,That's odd. Which way should I be going?
+Dialogue: 0,0:03:48.18,0:03:49.46,Default,Taro,0000,0000,0000,,Yow!
+Dialogue: 0,0:03:49.46,0:03:50.64,Default,Taro,0000,0000,0000,,Ow, ow, ow...
+Dialogue: 0,0:03:50.64,0:03:52.73,Default,Goro,0000,0000,0000,,Pardon me! Are you all right?
+Dialogue: 0,0:03:53.23,0:03:54.48,Default,Goro,0000,0000,0000,,You're not hurt, are you?
+Dialogue: 0,0:04:00.65,0:04:03.85,Default,Goro,0000,0000,0000,,Oh, since we've run into each other, \NI was wondering...
+Dialogue: 0,0:04:04.55,0:04:06.68,Default,Goro,0000,0000,0000,,I'm looking for this address.
+Dialogue: 0,0:04:08.66,0:04:11.26,Default,Taro,0000,0000,0000,,That way! Go that way!
+Dialogue: 0,0:04:11.26,0:04:14.04,Default,Goro,0000,0000,0000,,That way, then? I should've known!
+Dialogue: 0,0:04:14.49,0:04:16.25,Default,Goro,0000,0000,0000,,Thank you so...
+Dialogue: 0,0:04:16.74,0:04:17.74,Default,Goro,0000,0000,0000,,Huh?
+Dialogue: 0,0:04:19.15,0:04:22.58,Default,Taro,0000,0000,0000,,What was that guy's deal?! \NThat was freakin' terrifying!
+Dialogue: 0,0:04:22.58,0:04:24.15,Default,Taro,0000,0000,0000,,Ugh, I can't run anymore.
+Dialogue: 0,0:04:24.91,0:04:25.76,Default,Taro,0000,0000,0000,,This sucks.
+Dialogue: 0,0:04:26.66,0:04:29.27,Default,Taro,0000,0000,0000,,Huh? That address...
+Dialogue: 0,0:04:31.85,0:04:33.86,Signs,Sign,0000,0000,0000,,{\bord2\fnTimes New Roman\fs24\c&H3D423A&\3c&H8F908B&\frz-14.28\pos(311,212)\fax0.19}Iwaro Building
+Dialogue: 0,0:04:32.45,0:04:33.86,Default,Goro,0000,0000,0000,,This is it!
+Dialogue: 0,0:04:34.25,0:04:35.32,Default,Goro,0000,0000,0000,,Okay.
+Dialogue: 0,0:04:36.32,0:04:44.82,Signs,Sign,0000,0000,0000,,{\fad(1,183)\blur0.2\fs17\fnComic Sans MS\c&H5D635D&\frz8.99\pos(427,74)}If you need to contact editorial,
+Dialogue: 0,0:04:36.32,0:04:44.82,Signs,Sign,0000,0000,0000,,{\fad(1,183)\blur0.2\fs17\fnComic Sans MS\c&H5D635D&\frz8.99\pos(372.16,119.29)}go here
+Dialogue: 0,0:04:36.32,0:04:44.82,Signs,Sign,0000,0000,0000,,{\fad(1,183)\an7\blur0.2\fs15\fnComic Sans MS\c&H5D635D&\frz8.99\pos(447.66,129.79)\3c&HDEE3E0&\bord4}Cafe "Rock" on\Nthe first floor\Nof the building,\Ntable six
+Dialogue: 0,0:04:36.32,0:04:44.82,Signs,Sign,0000,0000,0000,,{\fad(1,183)\b0\blur0.2\fs13\fnComic Sans MS\c&H5D635D&\frz345.8\pos(372.16,166.29)}See matches
+Dialogue: 0,0:04:38.79,0:04:41.48,Default,Goro,0000,0000,0000,,"If you need to contact editorial, go here.
+Dialogue: 0,0:04:41.48,0:04:45.03,Default,Goro,0000,0000,0000,,Cafe Rock on the first floor \Nof the building, table six..."
+Dialogue: 0,0:04:51.30,0:04:53.24,Default,Goro,0000,0000,0000,,Pardon me!
+Dialogue: 0,0:04:53.92,0:04:55.27,Default,Goro,0000,0000,0000,,Hey...
+Dialogue: 0,0:04:56.92,0:04:59.29,Default,Goro,0000,0000,0000,,Is there really no one around?
+Dialogue: 0,0:05:07.73,0:05:10.21,Default,Jiro,0000,0000,0000,,Hey, did you hear something \Ncoming from upstairs?
+Dialogue: 0,0:05:10.21,0:05:11.49,Default,Rock,0000,0000,0000,,Naw.
+Dialogue: 0,0:05:11.94,0:05:14.58,Default,Jiro,0000,0000,0000,,Maybe it's Taro? Probably not, though.
+Dialogue: 0,0:05:15.19,0:05:21.09,Default,Jiro,0000,0000,0000,,Ugh, I'm so bored! I wish \Nsomething fun would happen.
+Dialogue: 0,0:05:28.54,0:05:29.70,Default,Goro,0000,0000,0000,,Another dog?!
+Dialogue: 0,0:05:30.85,0:05:32.68,Default,Jiro,0000,0000,0000,,Quiet, Saburo!
+Dialogue: 0,0:05:33.64,0:05:35.00,Default,Jiro,0000,0000,0000,,You okay?
+Dialogue: 0,0:05:35.46,0:05:39.42,Default,Goro,0000,0000,0000,,Uh, yes. Just a bit surprised.
+Dialogue: 0,0:05:40.46,0:05:45.91,Default,Goro,0000,0000,0000,,I know! Tell me, son, are there \Nany adults I could talk to here?
+Dialogue: 0,0:05:45.91,0:05:46.89,Default,Jiro,0000,0000,0000,,Why?
+Dialogue: 0,0:05:47.54,0:05:51.14,Default,Goro,0000,0000,0000,,I've got business with {\i1}Monthly Moso Science{\i0}'s\Neditorial department, on the second floor,
+Dialogue: 0,0:05:51.49,0:05:54.31,Default,Goro,0000,0000,0000,,but a sign said to go to \Ntable six in this cafe...
+Dialogue: 0,0:05:54.84,0:05:56.65,Default,Jiro,0000,0000,0000,,Then let's hear it.
+Dialogue: 0,0:05:56.65,0:06:00.90,Default,Goro,0000,0000,0000,,Come on, son, I'm not sure \Nyou'd understand what I mean.
+Dialogue: 0,0:06:01.22,0:06:05.16,Default,Goro,0000,0000,0000,,Actually, shouldn't you be in school? \NWhat are you doing here?
+Dialogue: 0,0:06:05.48,0:06:07.17,Default,Goro,0000,0000,0000,,Where are your parents?
+Dialogue: 0,0:06:08.69,0:06:12.29,Default,Jiro,0000,0000,0000,,I don't think I wanna discuss anything \Nwith a guy who has corns on his big toes.
+Dialogue: 0,0:06:12.29,0:06:15.46,Default,Goro,0000,0000,0000,,How'd you know about my corns?!
+Dialogue: 0,0:06:17.46,0:06:19.53,Default,Taro,0000,0000,0000,,Man, I'm exhausted.
+Dialogue: 0,0:06:22.34,0:06:24.60,Default,Goro,0000,0000,0000,,Oh, thank you for earlier.
+Dialogue: 0,0:06:25.88,0:06:27.39,Default,Taro,0000,0000,0000,,You really did come here!
+Dialogue: 0,0:06:27.70,0:06:29.32,Default,Jiro,0000,0000,0000,,What, do you know him?
+Dialogue: 0,0:06:29.32,0:06:32.00,Default,Taro,0000,0000,0000,,What do you want with our editorial staff?!
+Dialogue: 0,0:06:32.00,0:06:34.44,Default,Goro,0000,0000,0000,,Then you're actually...
+Dialogue: 0,0:06:34.72,0:06:36.94,Signs,Cover headlines,0000,0000,0000,,{\fad(188,1)\fs22\bord3\an7\fnTimes New Roman\fax-0.1\c&H3984E8&\3c&H353A39&\pos(143.5,166)}The Man-Faced Fish, Discovered!
+Dialogue: 0,0:06:34.72,0:06:36.94,Signs,Cover headlines,0000,0000,0000,,{\fad(188,1)\bord2\an7\fnTimes New Roman\fax-0.1\c&HCB8369&\3c&H353A39&\pos(218,233)}Infiltrating the Tsuchinoko's Palace!
+Dialogue: 0,0:06:35.14,0:06:38.82,Default,Goro,0000,0000,0000,,an editor for {\i1}Monthly Moso Science{\i0}?!
+Dialogue: 0,0:06:38.82,0:06:40.51,Default,Taro,0000,0000,0000,,A-A-And what if I am?!
+Dialogue: 0,0:06:40.51,0:06:43.96,Default,Goro,0000,0000,0000,,I'm terribly sorry. Let me give you my card.
+Dialogue: 0,0:06:46.60,0:06:48.18,Default,Goro,0000,0000,0000,,Huh? Where did he go?
+Dialogue: 0,0:06:48.18,0:06:49.23,Default,Jiro,0000,0000,0000,,To the bathroom?
+Dialogue: 0,0:06:49.23,0:06:51.42,Default,Goro,0000,0000,0000,,It must have been an emergency.
+Dialogue: 0,0:06:51.42,0:06:54.29,Default,Jiro,0000,0000,0000,,I don't think so. \NMaybe I should check on him.
+Dialogue: 0,0:06:54.29,0:06:58.29,Signs,Sign,0000,0000,0000,,{\blur0.2\fnTimes New Roman\c&H3E4748&\frz7.778\fax-0.17\pos(290,203)}Bathroom
+Dialogue: 0,0:06:56.68,0:07:00.26,Default,Jiro,0000,0000,0000,,Hey, Taro, did you see \Nsomething scary with him?
+Dialogue: 0,0:07:00.26,0:07:02.60,Default,Taro,0000,0000,0000,,Scary doesn't begin to describe it!
+Dialogue: 0,0:07:02.60,0:07:05.91,Default,Taro,0000,0000,0000,,I bet he's got really nasty \Nkarma from a past life,
+Dialogue: 0,0:07:05.91,0:07:09.05,Default,Taro,0000,0000,0000,,like from trying to annihilate \Nhumanity, or something!
+Dialogue: 0,0:07:13.51,0:07:15.81,Signs,Card sign,0000,0000,0000,,{\fad(193,1)\blur0.2\fs18\b0\fnVerdana\c&HB2726C&\frz-18.43\fax-0.15\pos(321,60)}Science Laboratories
+Dialogue: 0,0:07:13.51,0:07:15.81,Signs,Card sign,0000,0000,0000,,{\fad(193,1)\blur0.2\fs14\b0\fnVerdana\c&H3E4342&\frz-18.43\fax-0.15\pos(248.5,96.5)}Researcher
+Dialogue: 0,0:07:13.51,0:07:15.81,Signs,Card sign,0000,0000,0000,,{\fad(193,1)\blur0.2\fs24\b0\fnVerdana\c&H3E4342&\frz-18.43\fax-0.15\pos(299,183)}Goro Sato
+Dialogue: 0,0:07:14.64,0:07:17.32,Default,Jiro,0000,0000,0000,,So you're a scientist \Nfrom Science Laboratories.
+Dialogue: 0,0:07:17.32,0:07:18.26,Default,Jiro,0000,0000,0000,,One of the elite.
+Dialogue: 0,0:07:18.26,0:07:21.00,Default,Goro,0000,0000,0000,,Now, son, about your friend...
+Dialogue: 0,0:07:21.52,0:07:23.96,Default,Jiro,0000,0000,0000,,How about you stop \Nthat "son" stuff right now?
+Dialogue: 0,0:07:23.96,0:07:26.10,Default,Jiro,0000,0000,0000,,My name is Jiro.
+Dialogue: 0,0:07:26.10,0:07:29.66,Default,Jiro,0000,0000,0000,,And order something, because this is a cafe.
+Dialogue: 0,0:07:29.66,0:07:31.66,Default,Goro,0000,0000,0000,,O-Okay.
+Dialogue: 0,0:07:33.83,0:07:37.50,Default,Goro,0000,0000,0000,,Tell me, so—er, Jiro-kun, \Ndoes your family own this place?
+Dialogue: 0,0:07:37.50,0:07:38.92,Default,Goro,0000,0000,0000,,Are you helping out?
+Dialogue: 0,0:07:39.29,0:07:41.51,Default,Jiro,0000,0000,0000,,Stop treating me like a child.
+Dialogue: 0,0:07:41.51,0:07:42.62,Default,Goro,0000,0000,0000,,Sorry.
+Dialogue: 0,0:07:42.62,0:07:47.08,Default,Jiro,0000,0000,0000,,I help out here every now and then \Nbecause I owe the owner,
+Dialogue: 0,0:07:47.08,0:07:50.55,Default,Jiro,0000,0000,0000,,but I'm an assistant at {\i1}Monthly Moso Science{\i0}.
+Dialogue: 0,0:07:51.10,0:07:51.93,Default,Goro,0000,0000,0000,,You are?!
+Dialogue: 0,0:07:51.93,0:07:53.23,Default,Jiro,0000,0000,0000,,Are you ready to order?
+Dialogue: 0,0:07:53.23,0:07:56.82,Default,Goro,0000,0000,0000,,W-Well, I'll take a cream soda...
+Dialogue: 0,0:07:58.02,0:08:01.27,Default,Jiro,0000,0000,0000,,I'll hear you out, \Nbut it'll have to wait a sec.
+Dialogue: 0,0:08:01.77,0:08:04.98,Default,Jiro,0000,0000,0000,,Master! One cream soda!
+Dialogue: 0,0:08:05.35,0:08:06.47,Default,Rock,0000,0000,0000,,You got it.
+Dialogue: 0,0:08:06.47,0:08:08.70,Default,Goro,0000,0000,0000,,Oh, there's someone else working here.
+Dialogue: 0,0:08:09.64,0:08:11.87,Default,Goro,0000,0000,0000,,What is this? A fortune-telling machine?
+Dialogue: 0,0:08:11.87,0:08:13.86,Default,Goro,0000,0000,0000,,I guess I can try it.
+Dialogue: 0,0:08:17.67,0:08:19.16,Default,Goro,0000,0000,0000,,Let's see.
+Dialogue: 0,0:08:19.79,0:08:21.54,Signs,Sign,0000,0000,0000,,{\t(20,1731,\fscy87.74)\t(20,1731,\fscx87.74)\blur0.2\fnTimes New Roman\bord2\c&H1E0AA7&\3c&HDDE3E0&\frz20.15\fax-0.03\move(284.5,95,287.39,95.34,20,1731)}Super Bad
+Dialogue: 0,0:08:19.79,0:08:21.54,Signs,Sign,0000,0000,0000,,{\t(20,1731,\fscy87.74)\t(20,1731,\fscx87.74)\blur0.2\an7\fs16\fnTimes New Roman\c&H565763&\frz20.15\fax-0.03\move(341.39,276.78,337.3,254.83,20,1731)}Oh man,\Nyou're in\Nbig, big,\Nbiiiiiiiiig\Ntrouble!
+Dialogue: 0,0:08:21.77,0:08:23.02,Default,Goro,0000,0000,0000,,Huh?
+Dialogue: 0,0:08:24.04,0:08:26.09,Default,Jiro,0000,0000,0000,,Here you are.
+Dialogue: 0,0:08:27.46,0:08:31.66,Default,Jiro,0000,0000,0000,,So, what's this story you have for us?
+Dialogue: 0,0:08:32.76,0:08:36.43,Default,Goro,0000,0000,0000,,Well... Have you heard of the Mo Continent?
+Dialogue: 0,0:08:36.43,0:08:38.73,Default,Jiro,0000,0000,0000,,Nope. What is it?
+Dialogue: 0,0:08:38.73,0:08:41.54,Default,Goro,0000,0000,0000,,That makes sense. Considering your age...
+Dialogue: 0,0:08:41.54,0:08:43.94,Default,Goro,0000,0000,0000,,Er, I didn't mean it that way!
+Dialogue: 0,0:08:44.64,0:08:47.93,Default,Goro,0000,0000,0000,,It used to be a topic of \Nconversation a fair while back.
+Dialogue: 0,0:08:48.27,0:08:52.16,Default,Goro,0000,0000,0000,,My late great-grandmother used to \Nmention it from time to time.
+Dialogue: 0,0:08:53.24,0:08:55.45,Default,Jiro,0000,0000,0000,,And where exactly is this continent?
+Dialogue: 0,0:08:55.45,0:08:57.56,Default,Goro,0000,0000,0000,,It doesn't exist anymore.
+Dialogue: 0,0:08:57.56,0:09:01.96,Default,Goro,0000,0000,0000,,Well, to be honest, there are doubts \Nabout whether it existed at all.
+Dialogue: 0,0:09:02.34,0:09:04.05,Default,Jiro,0000,0000,0000,,What do you mean?
+Dialogue: 0,0:09:04.05,0:09:07.45,Default,Goro,0000,0000,0000,,A lot of it has to do with \Nthe mysteries surrounding it.
+Dialogue: 0,0:09:08.22,0:09:12.11,Default,Goro,0000,0000,0000,,The Mo Continent was said \Nto be home to the Motarians,
+Dialogue: 0,0:09:12.11,0:09:14.13,Default,Goro,0000,0000,0000,,who wielded power beyond human conception.
+Dialogue: 0,0:09:14.51,0:09:17.69,Default,Goro,0000,0000,0000,,They ruled over the world with \Ntheir highly advanced civilization,
+Dialogue: 0,0:09:17.69,0:09:22.34,Default,Goro,0000,0000,0000,,and in their glory,\N guided humanity, or so it's said.
+Dialogue: 0,0:09:22.34,0:09:26.88,Default,Goro,0000,0000,0000,,But then, suddenly, the entire continent \Nsank into the sea overnight,
+Dialogue: 0,0:09:26.88,0:09:30.25,Default,Goro,0000,0000,0000,,and the advanced civilization \Nof the Motarians was no more.
+Dialogue: 0,0:09:31.25,0:09:33.21,Default,Jiro,0000,0000,0000,,Out of nowhere, just like that?
+Dialogue: 0,0:09:33.21,0:09:34.83,Default,Goro,0000,0000,0000,,Out of nowhere, just like that.
+Dialogue: 0,0:09:34.83,0:09:36.29,Default,Jiro,0000,0000,0000,,Sounds weird.
+Dialogue: 0,0:09:37.18,0:09:39.59,Default,Jiro,0000,0000,0000,,If these people were so advanced,
+Dialogue: 0,0:09:39.59,0:09:42.92,Default,Jiro,0000,0000,0000,,why couldn't they keep \Ntheir continent from sinking?
+Dialogue: 0,0:09:42.92,0:09:44.69,Default,Goro,0000,0000,0000,,That's the thing!
+Dialogue: 0,0:09:44.69,0:09:47.63,Default,Goro,0000,0000,0000,,And why would they all sink \Nalong with the continent?
+Dialogue: 0,0:09:47.63,0:09:49.34,Default,Goro,0000,0000,0000,,That might be the biggest mystery.
+Dialogue: 0,0:09:49.99,0:09:53.01,Default,Goro,0000,0000,0000,,All of the literature I could find \Nregarding it here in Most City
+Dialogue: 0,0:09:53.01,0:09:56.98,Default,Goro,0000,0000,0000,,is missing pieces from over the ages \Nor has been overwritten.
+Dialogue: 0,0:09:56.98,0:09:59.76,Default,Goro,0000,0000,0000,,None of it can be considered trustworthy.
+Dialogue: 0,0:10:01.28,0:10:03.77,Default,Goro,0000,0000,0000,,It's as if someone doesn't \Nwant the truth to be found.
+Dialogue: 0,0:10:04.60,0:10:09.52,Default,Goro,0000,0000,0000,,Even I used to think the Mo \NContinent was a kind of fable.
+Dialogue: 0,0:10:10.26,0:10:12.10,Default,Goro,0000,0000,0000,,Until I found it.
+Dialogue: 0,0:10:17.56,0:10:19.27,Default,Goro,0000,0000,0000,,And what I found was...
+Dialogue: 0,0:10:20.37,0:10:23.87,Default,Goro,0000,0000,0000,,one of the MOParts!
+Dialogue: 0,0:10:24.21,0:10:26.09,Default,Jiro,0000,0000,0000,,Mo what now?
+Dialogue: 0,0:10:26.09,0:10:27.13,Default,Goro,0000,0000,0000,,MOParts!
+Dialogue: 0,0:10:27.13,0:10:29.86,Default,Goro,0000,0000,0000,,Mysterious artifacts believed \Nto come from the Mo Continent!
+Dialogue: 0,0:10:29.86,0:10:31.53,Default,Goro,0000,0000,0000,,Upon examination, they were clearly made
+Dialogue: 0,0:10:31.53,0:10:33.45,Default,Goro,0000,0000,0000,,from unknown elements with an \Nunidentified atomic structure,
+Dialogue: 0,0:10:33.45,0:10:35.83,Default,Goro,0000,0000,0000,,but the real shocker is that they \Nseemed to have been mentioned
+Dialogue: 0,0:10:35.83,0:10:37.86,Default,Goro,0000,0000,0000,,in some of the material that I had seen \Nthat referenced the Mo Continent!
+Dialogue: 0,0:10:37.86,0:10:40.30,Default,Goro,0000,0000,0000,,I believe this discovery could turn science—
+Dialogue: 0,0:10:40.30,0:10:42.89,Default,Goro,0000,0000,0000,,no, global history itself on its head!
+Dialogue: 0,0:10:42.89,0:10:44.99,Default,Goro,0000,0000,0000,,And so I quickly put together this paper!
+Dialogue: 0,0:10:46.52,0:10:50.12,Default,Goro,0000,0000,0000,,And when I was getting ready \Nto present it academically...
+Dialogue: 0,0:10:50.60,0:10:54.24,Default,Goro,0000,0000,0000,,my laboratory's board of directors rejected it.
+Dialogue: 0,0:10:54.24,0:10:56.38,Default,Jiro,0000,0000,0000,,Maybe it was too much writing for them?
+Dialogue: 0,0:10:56.38,0:10:58.91,Default,Goro,0000,0000,0000,,I believe this is an appropriate \Namount of material
+Dialogue: 0,0:10:58.91,0:11:02.41,Default,Goro,0000,0000,0000,,to cover artifacts from a continent like Mo \Nthat previously only existed speculatively...
+Dialogue: 0,0:11:02.81,0:11:05.84,Default,Goro,0000,0000,0000,,Plus, the board seemed very interested
+Dialogue: 0,0:11:05.84,0:11:09.57,Default,Goro,0000,0000,0000,,when I originally announced \NI had discovered a mystery material...
+Dialogue: 0,0:11:09.57,0:11:13.62,Default,Goro,0000,0000,0000,,right up until I proved the connection \Nto the Mo Continent.
+Dialogue: 0,0:11:13.98,0:11:16.94,Default,Goro,0000,0000,0000,,And when I asked why it had been rejected, \Nthey wouldn't tell me anything.
+Dialogue: 0,0:11:17.43,0:11:21.15,Default,Goro,0000,0000,0000,,That was when I saw {\i1}Monthly \NMoso Science{\i0} in a bookstore
+Dialogue: 0,0:11:21.15,0:11:23.43,Default,Goro,0000,0000,0000,,and thought you might be interested!
+Dialogue: 0,0:11:23.43,0:11:27.48,Default,Jiro,0000,0000,0000,,We're not exactly a rigorous scientific \Njournal. You sure about this?
+Dialogue: 0,0:11:27.48,0:11:30.66,Default,Goro,0000,0000,0000,,Oh, don't say that! I've read a number \Nof your back issues,
+Dialogue: 0,0:11:30.66,0:11:34.44,Default,Goro,0000,0000,0000,,and I believe a fair bit of your material \Nmay be related to the Mo Continent.
+Dialogue: 0,0:11:34.44,0:11:36.30,Default,Goro,0000,0000,0000,,The man-faced fish from \Nthis month's cover story
+Dialogue: 0,0:11:34.44,0:11:39.94,Signs,Sign,0000,0000,0000,,{\an7\3c&H242726&\bord1\frz332.7\pos(389,96)}Finally Discovered!\N\h\h\h\h\h\h\h\h\h{\c&H7D7F7F&}The Man-Faced Fish!!!
+Dialogue: 0,0:11:36.30,0:11:39.95,Default,Goro,0000,0000,0000,,is referred to in the Mo Continent \Ndocuments I've seen!
+Dialogue: 0,0:11:39.95,0:11:41.75,Default,Jiro,0000,0000,0000,,I... see.
+Dialogue: 0,0:11:41.75,0:11:44.65,Default,Goro,0000,0000,0000,,If you agree to print my story, \NI'm willing to show you the MOPart.
+Dialogue: 0,0:11:44.65,0:11:45.95,Default,Jiro,0000,0000,0000,,You have it with you?!
+Dialogue: 0,0:11:46.45,0:11:49.08,Default,Goro,0000,0000,0000,,You'll be a believer, too, after seeing this!
+Dialogue: 0,0:11:53.43,0:11:54.09,Default,Taro,0000,0000,0000,,Bwha—?!
+Dialogue: 0,0:11:54.56,0:11:56.79,Default,Goro,0000,0000,0000,,Just look at that shine!
+Dialogue: 0,0:11:58.47,0:12:00.77,Default,Taro,0000,0000,0000,,Dude, what did you bring in here?!
+Dialogue: 0,0:12:00.77,0:12:02.28,Default,Taro,0000,0000,0000,,That's gotta be dangerous!
+Dialogue: 0,0:12:03.28,0:12:07.23,Default,Goro,0000,0000,0000,,Do you understand how \Namazing it is?! What a relief!
+Dialogue: 0,0:12:07.23,0:12:10.07,Default,Goro,0000,0000,0000,,It's so wonderful to meet \Nsomeone else who gets it!
+Dialogue: 0,0:12:08.08,0:12:10.07,DefaultTop,Taro,0000,0000,0000,,Stay back! I mean it!
+Dialogue: 0,0:12:12.74,0:12:15.24,Default,Taro,0000,0000,0000,,We are not running this story! Hell no!
+Dialogue: 0,0:12:15.24,0:12:16.88,Default,Goro,0000,0000,0000,,But—
+Dialogue: 0,0:12:16.88,0:12:18.37,Default,Taro,0000,0000,0000,,Goodbye!
+Dialogue: 0,0:12:19.65,0:12:21.84,Default,Taro,0000,0000,0000,,Man, that was a close one.
+Dialogue: 0,0:12:21.84,0:12:23.42,Default,Jiro,0000,0000,0000,,You sure about this, Taro?
+Dialogue: 0,0:12:23.42,0:12:26.83,Default,Taro,0000,0000,0000,,Yeah, I'm sure! You don't need \Nto worry about his story, Jiro.
+Dialogue: 0,0:12:26.83,0:12:29.96,Default,Jiro,0000,0000,0000,,He didn't pay for his cream soda yet.
+Dialogue: 0,0:12:31.54,0:12:33.52,Default,Taro,0000,0000,0000,,I'll pay, then!
+Dialogue: 0,0:12:34.05,0:12:38.11,Default,Taro,0000,0000,0000,,Aw, man, this is too much.
+Dialogue: 0,0:12:38.11,0:12:40.64,DefaultTop,Taro,0000,0000,0000,,I'm gonna need three days off.
+Dialogue: 0,0:12:39.05,0:12:43.03,Default,Jiro,0000,0000,0000,,What is it, Saburo? \NYou want me to heal Taro?
+Dialogue: 0,0:12:42.03,0:12:45.67,DefaultTop,Taro,0000,0000,0000,,How did I get wrapped up in such a mess?
+Dialogue: 0,0:12:44.18,0:12:45.69,Default,Jiro,0000,0000,0000,,No way.
+Dialogue: 0,0:12:45.69,0:12:47.09,DefaultTop,Taro,0000,0000,0000,,Maybe I'm getting too old for this.
+Dialogue: 0,0:12:46.18,0:12:48.43,Signs,Paper sign,0000,0000,0000,,{\fs14\b0\fnTimes New Roman\c&H858B8C&\fax-0.6\frz164.3\pos(233,146)}The Relationship Between the New Element
+Dialogue: 0,0:12:46.18,0:12:48.43,Signs,Paper sign,0000,0000,0000,,{\fs14\b0\fnTimes New Roman\c&H858B8C&\fax-0.6\frz164.3\pos(259.5,118.5)}and the Existence of the Mo Continent
+Dialogue: 0,0:12:46.18,0:12:48.43,Signs,Paper sign,0000,0000,0000,,{\fs18\b0\fnTimes New Roman\c&H858B8C&\fax-0.6\frz164.3\pos(312,81.5)}Goro Sato
+Dialogue: 0,0:12:47.09,0:12:48.43,Default,Jiro,0000,0000,0000,,He forgot it...
+Dialogue: 0,0:12:50.44,0:12:55.06,Default,Goro,0000,0000,0000,,So much for that. I sure wish \NI could find {\i1}some{\i0} way to publish it.
+Dialogue: 0,0:12:57.18,0:12:58.94,Default,Perch,0000,0000,0000,,You're sure that's him?
+Dialogue: 0,0:12:59.55,0:13:02.04,Default,Noin,0000,0000,0000,,Then let's get to work.
+Dialogue: 0,0:13:07.29,0:13:09.83,Default,Jiro,0000,0000,0000,,The Mo Continent and MOParts, huh...
+Dialogue: 0,0:13:10.52,0:13:13.11,Default,Taro,0000,0000,0000,,Are you still reading that sketchy crap?
+Dialogue: 0,0:13:13.11,0:13:17.14,Default,Jiro,0000,0000,0000,,He did a pretty good job putting it together.\NAnd there's a ton of data.
+Dialogue: 0,0:13:17.14,0:13:20.22,Default,Taro,0000,0000,0000,,Doesn't matter. I am {\i1}not{\i0} getting involved.
+Dialogue: 0,0:13:20.22,0:13:23.72,Default,Jiro,0000,0000,0000,,But if you feel so strongly about it...
+Dialogue: 0,0:13:23.72,0:13:25.58,Default,Taro,0000,0000,0000,,That's exactly why.
+Dialogue: 0,0:13:25.58,0:13:31.23,Default,Taro,0000,0000,0000,,I just write whatever so that I can secure \Na bare minimum of living expenses.
+Dialogue: 0,0:13:31.60,0:13:34.48,Default,Taro,0000,0000,0000,,I want to live life without \Ntaking any unnecessary risks.
+Dialogue: 0,0:13:34.95,0:13:37.39,Default,Taro,0000,0000,0000,,Just like Old Man Rock, the cafe's owner.
+Dialogue: 0,0:13:40.39,0:13:44.52,Default,Taro,0000,0000,0000,,Besides, I'm only doing this job \Nuntil I get married, anyway.
+Dialogue: 0,0:13:46.12,0:13:49.04,Default,Jiro,0000,0000,0000,,What's wrong, Saburo? \NWhat's the newspaper for?
+Dialogue: 0,0:13:49.74,0:13:52.00,Signs,Newspaper sign,0000,0000,0000,,{\blur0.2\fs30\fnTimes New Roman\c&H171A19&\frz-23.45\pos(506.5,52)}Life Saved by Big Bag
+Dialogue: 0,0:13:49.74,0:13:52.00,Signs,Newspaper sign,0000,0000,0000,,{\blur0.2\fs30\fnVerdana\c&H171A19&\frz333.9\pos(244,249)}Goro Sato
+Dialogue: 1,0:13:50.50,0:13:51.64,Default,Jiro,0000,0000,0000,,Isn't that...
+Dialogue: 0,0:13:51.99,0:13:53.06,Default,Taro,0000,0000,0000,,What is it?
+Dialogue: 0,0:13:53.06,0:13:56.77,Default,Jiro,0000,0000,0000,,That elite scientist who wrote \Nthis paper was in the news.
+Dialogue: 0,0:13:56.77,0:13:58.33,Default,Taro,0000,0000,0000,,Did he do something?
+Dialogue: 0,0:13:58.33,0:14:01.26,Default,Jiro,0000,0000,0000,,It says he almost got hit by a car.
+Dialogue: 0,0:14:01.26,0:14:06.57,Default,Jiro,0000,0000,0000,,"The victim, Goro Sato (18), \Nwas having trouble walking
+Dialogue: 0,0:14:06.57,0:14:09.76,Default,Jiro,0000,0000,0000,,due to having corns \Non both of his big toes."
+Dialogue: 0,0:14:09.76,0:14:11.88,Default,Jiro,0000,0000,0000,,"Stricken with sudden stomach pains,
+Dialogue: 0,0:14:11.88,0:14:14.43,Default,Jiro,0000,0000,0000,,he was crossing the street \Nin search of a bathroom
+Dialogue: 0,0:14:14.43,0:14:16.77,Default,Jiro,0000,0000,0000,,when he was struck by a vehicle \Nthat had run a red light,
+Dialogue: 0,0:14:16.77,0:14:19.46,Default,Jiro,0000,0000,0000,,but was miraculously unharmed due \Nto the large backpack he was wearing
+Dialogue: 0,0:14:19.46,0:14:21.78,Default,Jiro,0000,0000,0000,,acting as a cushion."
+Dialogue: 0,0:14:22.11,0:14:25.72,Default,Jiro,0000,0000,0000,,You think that might've been \Nbecause of the MOPart he has?
+Dialogue: 0,0:14:26.15,0:14:28.03,Default,Taro,0000,0000,0000,,Yeah. He's probably cursed.
+Dialogue: 0,0:14:28.03,0:14:31.93,Default,Jiro,0000,0000,0000,,Having corns on both feet... \Nthat does seem really bad.
+Dialogue: 0,0:14:31.93,0:14:33.16,Default,Taro,0000,0000,0000,,That's what caught your attention?
+Dialogue: 0,0:14:33.48,0:14:37.17,Default,Rock,0000,0000,0000,,Those things really hurt, let me tell you.
+Dialogue: 0,0:14:39.94,0:14:42.26,Default,Rock,0000,0000,0000,,Yeah, yeah, yeah...
+Dialogue: 0,0:14:42.26,0:14:44.79,Default,Rock,0000,0000,0000,,Yeah? This is Cafe Rock.
+Dialogue: 0,0:14:44.79,0:14:46.65,Default,Rock,0000,0000,0000,,One moment, please.
+Dialogue: 0,0:14:46.65,0:14:49.48,Default,Rock,0000,0000,0000,,Taro, it's your editor-in-chief.
+Dialogue: 0,0:14:49.96,0:14:52.59,Default,Taro,0000,0000,0000,,Ugh, Catherine?
+Dialogue: 0,0:14:53.48,0:14:55.06,Default,Taro,0000,0000,0000,,Hello?
+Dialogue: 0,0:14:55.06,0:14:59.56,Default,Catherine,0000,0000,0000,,You boys have quite the story \Non your hands, don't you?
+Dialogue: 0,0:14:59.56,0:15:03.05,DefaultItalics,Taro,0000,0000,0000,,Uh, I have no idea what \Nyou're talking abou—
+Dialogue: 0,0:15:03.05,0:15:04.67,Default,Catherine,0000,0000,0000,,It sounds fascinating.
+Dialogue: 0,0:15:04.67,0:15:08.09,Default,Catherine,0000,0000,0000,,I want you to look into \Nthat scientist's story.
+Dialogue: 0,0:15:08.09,0:15:09.62,Default,Taro,0000,0000,0000,,Seriously?
+Dialogue: 0,0:15:09.62,0:15:12.96,Default,Taro,0000,0000,0000,,I mean, we don't really need to. \NI can find another story to—
+Dialogue: 0,0:15:11.81,0:15:12.96,DefaultTop,Catherine,0000,0000,0000,,Listen.
+Dialogue: 0,0:15:12.96,0:15:17.51,DefaultTop,Catherine,0000,0000,0000,,Our readers are already tired \Nof your flippantly delusional articles.
+Dialogue: 0,0:15:17.51,0:15:19.40,DefaultTop,Catherine,0000,0000,0000,,I want {\i1}this{\i0} story.
+Dialogue: 0,0:15:19.40,0:15:20.37,Default,Taro,0000,0000,0000,,But—
+Dialogue: 0,0:15:21.30,0:15:23.09,Default,Taro,0000,0000,0000,,Aw, come on...
+Dialogue: 0,0:15:23.48,0:15:25.33,Default,Jiro,0000,0000,0000,,What'd Catherine want?
+Dialogue: 0,0:15:25.33,0:15:29.13,Default,Taro,0000,0000,0000,,She says we have to do a story \Non that scientist's paper.
+Dialogue: 0,0:15:30.28,0:15:31.64,Default,Jiro,0000,0000,0000,,How'd she know?
+Dialogue: 0,0:15:31.64,0:15:35.19,Default,Taro,0000,0000,0000,,Hell if I know. Maybe she \Nhas the place bugged.
+Dialogue: 0,0:15:35.19,0:15:37.23,Default,Taro,0000,0000,0000,,Man, what a drag.
+Dialogue: 0,0:15:37.23,0:15:39.20,Default,Jiro,0000,0000,0000,,Gah! That scared me!
+Dialogue: 0,0:15:40.31,0:15:42.22,Default,Jiro,0000,0000,0000,,Hello, this is Cafe Rock—
+Dialogue: 0,0:15:41.63,0:15:44.16,DefaultItalicsTop,Goro,0000,0000,0000,,P-Please! You have to save me!
+Dialogue: 0,0:15:44.82,0:15:48.32,Default,Jiro,0000,0000,0000,,Are you the scientist from before? \NWhat happened?
+Dialogue: 0,0:15:48.32,0:15:50.84,DefaultItalics,Goro,0000,0000,0000,,W-Well... At the laboratory...
+Dialogue: 0,0:15:52.13,0:15:53.12,DefaultItalics,Goro,0000,0000,0000,,Help—
+Dialogue: 0,0:15:53.59,0:15:56.66,Default,Jiro,0000,0000,0000,,Hello? Hello?
+Dialogue: 0,0:15:56.66,0:15:57.98,Default,Taro,0000,0000,0000,,What was that?
+Dialogue: 0,0:15:57.98,0:16:00.87,Default,Jiro,0000,0000,0000,,I dunno. He asked for help, and it cut off.
+Dialogue: 0,0:16:04.37,0:16:05.94,Default,Taro,0000,0000,0000,,What? An earthquake?!
+Dialogue: 0,0:16:05.94,0:16:06.92,Default,Jiro,0000,0000,0000,,Could it be—
+Dialogue: 0,0:16:06.92,0:16:07.92,Default,Taro,0000,0000,0000,,Could it be what?!
+Dialogue: 0,0:16:10.63,0:16:11.30,Default,Taro,0000,0000,0000,,Jiro!
+Dialogue: 0,0:16:11.30,0:16:13.23,Default,Taro,0000,0000,0000,,What the heck is going on?
+Dialogue: 0,0:16:13.23,0:16:14.49,Default,Jiro,0000,0000,0000,,Look!
+Dialogue: 0,0:16:15.78,0:16:17.81,Default,Taro,0000,0000,0000,,Huh? That's...
+Dialogue: 0,0:16:17.81,0:16:19.56,Default,Jiro,0000,0000,0000,,That direction...
+Dialogue: 0,0:16:20.52,0:16:22.46,Default,Both,0000,0000,0000,,It's Science Laboratories!
+Dialogue: 0,0:16:26.53,0:16:28.62,Default,Jiro,0000,0000,0000,,Taro, get a move on!
+Dialogue: 0,0:16:30.65,0:16:31.74,Default,Taro,0000,0000,0000,,Wait up!
+Dialogue: 0,0:16:36.24,0:16:38.79,Default,Jiro,0000,0000,0000,,Excuse me. We need to go inside.
+Dialogue: 0,0:16:38.79,0:16:42.13,Default,Security,0000,0000,0000,,Not right now. There's been an explosion.
+Dialogue: 0,0:16:42.13,0:16:53.14,Signs,Sign sign,0000,0000,0000,,{\fs16\fnTimes New Roman\bord2\c&H344039&\3c&H5C6763&\pos(549.5,68)}Science\NLaboratories
+Dialogue: 0,0:16:43.61,0:16:44.78,Default,Taro,0000,0000,0000,,What's up?
+Dialogue: 0,0:16:44.78,0:16:46.06,Default,Jiro,0000,0000,0000,,He says we can't go in.
+Dialogue: 0,0:16:46.06,0:16:48.50,Default,Taro,0000,0000,0000,,Really? Let's head back, then.
+Dialogue: 0,0:16:48.50,0:16:50.89,Default,Jiro,0000,0000,0000,,I don't think so. \NNot after coming all this way.
+Dialogue: 0,0:16:51.31,0:16:53.14,Default,Jiro,0000,0000,0000,,What is it, Saburo?
+Dialogue: 0,0:16:54.76,0:16:57.39,Default,Jiro,0000,0000,0000,,We can sneak in from here? \NCan we make it over?
+Dialogue: 0,0:16:57.39,0:16:58.64,Default,Taro,0000,0000,0000,,Are you serious?
+Dialogue: 0,0:16:59.09,0:16:59.85,Default,Jiro,0000,0000,0000,,Hup...
+Dialogue: 0,0:16:59.85,0:17:02.15,Default,Jiro,0000,0000,0000,,Nice! Now all the way up!
+Dialogue: 0,0:17:02.15,0:17:03.72,Default,Jiro,0000,0000,0000,,I actually made it!
+Dialogue: 0,0:17:07.48,0:17:08.68,Default,Jiro,0000,0000,0000,,Come on, Taro!
+Dialogue: 0,0:17:08.68,0:17:10.78,Default,Taro,0000,0000,0000,,Uh, I'm gonna wait here!
+Dialogue: 0,0:17:12.28,0:17:15.53,Default,Taro,0000,0000,0000,,Fine, fine! Damn it all.
+Dialogue: 0,0:17:15.53,0:17:18.84,Default,Taro,0000,0000,0000,,Come on, this isn't gonna work! \NI can't make it over the...
+Dialogue: 0,0:17:27.13,0:17:29.76,Default,Jiro,0000,0000,0000,,Where do you think he is?
+Dialogue: 0,0:17:29.76,0:17:31.63,Default,Taro,0000,0000,0000,,Are you enjoying yourself that much, Jiro?
+Dialogue: 0,0:17:33.11,0:17:34.70,Default,Jiro,0000,0000,0000,,No, not really.
+Dialogue: 0,0:17:34.70,0:17:39.08,Default,Jiro,0000,0000,0000,,It's just... if something happened to the \Nsubject of a story, Catherine would get mad.
+Dialogue: 0,0:17:39.08,0:17:40.77,Default,Jiro,0000,0000,0000,,Taro! Look over there.
+Dialogue: 0,0:17:41.44,0:17:43.65,Default,Taro,0000,0000,0000,,Whoa, what is this?
+Dialogue: 0,0:17:44.23,0:17:46.11,Default,Taro,0000,0000,0000,,Was the explosion here?
+Dialogue: 0,0:17:46.11,0:17:47.70,Default,Jiro,0000,0000,0000,,You think he's still alive?
+Dialogue: 0,0:17:47.70,0:17:48.97,Default,Taro,0000,0000,0000,,No clue.
+Dialogue: 0,0:17:51.04,0:17:54.14,Default,Jiro,0000,0000,0000,,But why would there be \Nan explosion out here?
+Dialogue: 0,0:17:54.14,0:17:55.32,Default,Goro,0000,0000,0000,,Help!
+Dialogue: 0,0:17:56.24,0:17:57.28,Default,Jiro,0000,0000,0000,,He's alive!
+Dialogue: 0,0:17:58.15,0:18:00.25,Default,Taro,0000,0000,0000,,And that thing is still with him...
+Dialogue: 0,0:18:04.27,0:18:05.58,Default,Goro,0000,0000,0000,,You guys!
+Dialogue: 0,0:18:05.58,0:18:08.74,Default,Goro,0000,0000,0000,,It's me! Goro Sato!
+Dialogue: 0,0:18:07.17,0:18:09.30,DefaultTop,Taro,0000,0000,0000,,Whoa, whoa! Don't come at us!
+Dialogue: 0,0:18:09.30,0:18:11.22,Default,Goro,0000,0000,0000,,Wait, wait, wait!
+Dialogue: 0,0:18:13.59,0:18:15.87,Default,Goro,0000,0000,0000,,You came to save me!
+Dialogue: 0,0:18:16.43,0:18:19.16,Default,Taro,0000,0000,0000,,That was actually \Nthe last thing I wanted to do!
+Dialogue: 0,0:18:19.16,0:18:22.54,Default,Taro,0000,0000,0000,,Ow! Watch it! Can't you run normally?!
+Dialogue: 0,0:18:22.54,0:18:23.94,Default,Goro,0000,0000,0000,,My corns hurt too much!
+Dialogue: 0,0:18:25.55,0:18:26.69,Default,Jiro,0000,0000,0000,,Yeowch...
+Dialogue: 0,0:18:26.69,0:18:29.19,Default,Jiro,0000,0000,0000,,Okay. No other way around it.
+Dialogue: 0,0:18:38.50,0:18:40.69,Default,Goro,0000,0000,0000,,The pain... is gone!
+Dialogue: 0,0:18:40.69,0:18:42.45,Default,Goro,0000,0000,0000,,Right this way, you two!
+Dialogue: 0,0:18:42.45,0:18:45.37,Default,Taro,0000,0000,0000,,That's a rare sight. You actually healed him.
+Dialogue: 0,0:18:45.37,0:18:47.29,Default,Jiro,0000,0000,0000,,It's kind of an emergency!
+Dialogue: 0,0:18:47.29,0:18:48.60,Default,Jiro,0000,0000,0000,,Come on, let's go!
+Dialogue: 0,0:18:48.60,0:18:50.51,Default,Taro,0000,0000,0000,,He's absolutely enjoying this.
+Dialogue: 0,0:18:57.89,0:18:59.72,Default,Goro,0000,0000,0000,,We should be safe here.
+Dialogue: 0,0:18:59.72,0:19:01.47,Default,Taro,0000,0000,0000,,Who the hell are those people?
+Dialogue: 0,0:19:01.47,0:19:02.96,Default,Goro,0000,0000,0000,,I'd like to know that myself!
+Dialogue: 0,0:19:02.96,0:19:05.03,Default,Goro,0000,0000,0000,,I came to the lab, and then they attacked me!
+Dialogue: 0,0:19:05.03,0:19:06.27,Default,Jiro,0000,0000,0000,,What about the explosion?
+Dialogue: 0,0:19:06.60,0:19:09.47,Default,Goro,0000,0000,0000,,They caught me once \Nwhen I was on the phone.
+Dialogue: 0,0:19:09.47,0:19:13.40,Default,Goro,0000,0000,0000,,They said, "You'd better stay put, \Nor we'll do this" and then, boom!
+Dialogue: 0,0:19:13.40,0:19:15.33,Default,Jiro,0000,0000,0000,,But you still ran?
+Dialogue: 0,0:19:15.33,0:19:17.62,Default,Goro,0000,0000,0000,,I thought they'd blow me up \Neither way, honestly.
+Dialogue: 0,0:19:17.62,0:19:19.35,Default,Taro,0000,0000,0000,,You're gutsier than I figured.
+Dialogue: 0,0:19:19.35,0:19:24.16,Default,Jiro,0000,0000,0000,,Are these guys after that MOPart of yours?
+Dialogue: 0,0:19:24.16,0:19:26.62,Default,Goro,0000,0000,0000,,Could that be it?!
+Dialogue: 0,0:19:26.62,0:19:29.72,Default,Goro,0000,0000,0000,,No, it has to be!
+Dialogue: 0,0:19:29.72,0:19:32.13,Default,Goro,0000,0000,0000,,They've probably been \Nthreatening the board, too!
+Dialogue: 0,0:19:32.50,0:19:35.00,Default,Taro,0000,0000,0000,,Come on. You're letting your \Nimagination run away with you.
+Dialogue: 0,0:19:35.00,0:19:37.43,Default,Taro,0000,0000,0000,,You could always just try and hand it over.
+Dialogue: 0,0:19:37.43,0:19:42.58,Default,Goro,0000,0000,0000,,I can't! I've sworn to dedicate \Nmy life to studying MOParts!
+Dialogue: 0,0:19:48.88,0:19:50.41,Default,MIB A,0000,0000,0000,,Is this really a good idea?
+Dialogue: 0,0:19:50.41,0:19:53.85,Default,MIB B,0000,0000,0000,,Since this is the first time, the bosses \Nsaid we should go at it kinda hard.
+Dialogue: 0,0:19:54.90,0:19:59.16,Default,MIB B,0000,0000,0000,,Stop resisting, and hand the bag over!
+Dialogue: 0,0:19:59.16,0:20:01.41,Default,Goro,0000,0000,0000,,You mean the MOPart?!
+Dialogue: 0,0:20:02.60,0:20:04.91,Default,MIB B,0000,0000,0000,,Do I mean the MOPart?
+Dialogue: 0,0:20:04.91,0:20:08.94,Default,MIB A,0000,0000,0000,,No clue. We weren't given the specifics.
+Dialogue: 0,0:20:09.49,0:20:10.92,Default,MIB B,0000,0000,0000,,Probably, yeah!
+Dialogue: 0,0:20:10.92,0:20:12.46,Default,Goro,0000,0000,0000,,In that case, never!
+Dialogue: 0,0:20:12.46,0:20:13.79,Default,Taro,0000,0000,0000,,Okay, let's hand it over!
+Dialogue: 0,0:20:13.79,0:20:15.61,Default,Goro,0000,0000,0000,,Hey! What are you saying?!
+Dialogue: 0,0:20:15.61,0:20:18.93,Default,Taro,0000,0000,0000,,Just do it! These guys are serious!
+Dialogue: 0,0:20:18.93,0:20:22.22,Default,Taro,0000,0000,0000,,Besides, maybe all your bad luck is coming \Nfrom that crazy crap you've got!
+Dialogue: 0,0:20:22.22,0:20:23.76,Default,Taro,0000,0000,0000,,Giving it away would solve everything!
+Dialogue: 0,0:20:23.76,0:20:26.27,Default,Goro,0000,0000,0000,,Never! I'm going to make it my life's work!
+Dialogue: 0,0:20:26.27,0:20:28.35,Default,Taro,0000,0000,0000,,Just let go!
+Dialogue: 0,0:20:28.35,0:20:29.23,DefaultTop,Goro,0000,0000,0000,,No!
+Dialogue: 0,0:20:28.35,0:20:30.10,Default,Jiro,0000,0000,0000,,What're you two doing?!
+Dialogue: 0,0:20:29.23,0:20:30.34,DefaultTop,Taro,0000,0000,0000,,Let go already!
+Dialogue: 0,0:20:30.34,0:20:31.90,Default,Goro,0000,0000,0000,,Never! I will not—
+Dialogue: 0,0:20:33.11,0:20:34.23,Default,MIB B,0000,0000,0000,,Oh, no!
+Dialogue: 0,0:20:35.48,0:20:37.69,Default,Taro,0000,0000,0000,,I'm dead!
+Dialogue: 0,0:20:39.53,0:20:40.99,Default,Goro,0000,0000,0000,,My MOPart!
+Dialogue: 0,0:20:41.70,0:20:42.78,Default,Goro,0000,0000,0000,,Sorry!
+Dialogue: 0,0:21:17.44,0:21:18.80,Default,Jiro,0000,0000,0000,,What the heck?!
+Dialogue: 0,0:21:23.86,0:21:25.81,Default,Goro,0000,0000,0000,,I-Is that Taro-san?
+Dialogue: 0,0:21:25.81,0:21:27.12,Default,Jiro,0000,0000,0000,,It... seems like it.
+Dialogue: 0,0:21:30.39,0:21:31.21,Default,Taro,0000,0000,0000,,Wow!
+Dialogue: 0,0:21:31.21,0:21:32.50,Default,MIB B,0000,0000,0000,,What is that thing?!
+Dialogue: 0,0:21:32.50,0:21:34.00,Default,MIB A,0000,0000,0000,,No one warned us about this!
+Dialogue: 0,0:21:38.17,0:21:40.67,Default,Jiro,0000,0000,0000,,That's going too far, Taro! Come on!
+Dialogue: 0,0:21:40.67,0:21:42.99,Default,Jiro,0000,0000,0000,,Stop! Enough!
+Dialogue: 0,0:21:40.67,0:21:42.99,DefaultTop,MIB A,0000,0000,0000,,Everybody run!
+Dialogue: 0,0:21:44.96,0:21:47.14,Default,Jiro,0000,0000,0000,,He's not listening!
+Dialogue: 0,0:21:52.14,0:21:54.15,Default,Noin,0000,0000,0000,,That's a Motarian!
+Dialogue: 0,0:21:54.66,0:21:56.79,Default,Perch,0000,0000,0000,,What's a Motarian doing here?
+Dialogue: 0,0:21:56.79,0:21:58.62,Default,Noin,0000,0000,0000,,Damn it! Let's go!
+Dialogue: 0,0:21:58.62,0:21:59.61,Default,Perch,0000,0000,0000,,Wait, Noin.
+Dialogue: 0,0:21:59.61,0:22:01.03,Default,Noin,0000,0000,0000,,But, Perch—
+Dialogue: 0,0:22:01.03,0:22:06.51,Default,Perch,0000,0000,0000,,If a Motarian is involved, our priority \Nbecomes informing the boss about it.
+Dialogue: 0,0:22:07.98,0:22:09.16,Default,Noin,0000,0000,0000,,Yeah...
+Dialogue: 0,0:22:22.67,0:22:24.01,Default,Edward,0000,0000,0000,,I see.
+Dialogue: 0,0:22:24.38,0:22:28.19,Default,Edward,0000,0000,0000,,Then a Motarian has ruined our plan.
+Dialogue: 0,0:22:28.51,0:22:30.72,Default,Perch,0000,0000,0000,,Yes, sir. What should we do now?
+Dialogue: 0,0:22:30.72,0:22:32.64,Default,Noin,0000,0000,0000,,You want us to catch him, Boss?!
+Dialogue: 0,0:22:32.64,0:22:35.27,Default,Edward,0000,0000,0000,,No, let's wait.
+Dialogue: 0,0:22:37.13,0:22:38.88,Default,Edward,0000,0000,0000,,I've got an idea.
+Dialogue: 0,0:22:40.82,0:22:42.82,Default,Taro,0000,0000,0000,,Ow, ow, ow...
+Dialogue: 0,0:22:43.15,0:22:46.66,Default,Taro,0000,0000,0000,,Damn it, why do I hurt all over?
+Dialogue: 0,0:22:46.66,0:22:49.81,Default,Taro,0000,0000,0000,,It's like I've got muscle strain \Nacross my whole body.
+Dialogue: 0,0:22:50.46,0:22:53.23,Default,Jiro,0000,0000,0000,,So you seriously don't remember?
+Dialogue: 0,0:22:53.23,0:22:56.14,Default,Taro,0000,0000,0000,,Don't remember what?!
+Dialogue: 0,0:22:56.14,0:22:58.22,Default,Taro,0000,0000,0000,,Ow, ow, ow...
+Dialogue: 0,0:22:59.04,0:23:00.54,Default,Jiro,0000,0000,0000,,Welcome—
+Dialogue: 0,0:23:01.22,0:23:02.80,Default,Goro,0000,0000,0000,,Thanks for yesterday.
+Dialogue: 0,0:23:02.80,0:23:06.12,Default,Taro,0000,0000,0000,,Ugh, you again? What is it no—
+Dialogue: 0,0:23:06.12,0:23:06.80,Default,Taro,0000,0000,0000,,Ow, ow, ow!
+Dialogue: 0,0:23:06.80,0:23:10.81,Default,Goro,0000,0000,0000,,Well! Starting today, I, Goro Sato,
+Dialogue: 0,0:23:10.81,0:23:15.88,Default,Goro,0000,0000,0000,,will be joining the {\i1}Monthly \NMoso Science{\i0} editorial staff!
+Dialogue: 0,0:23:15.88,0:23:17.45,Default,Goro,0000,0000,0000,,It's a pleasure to be working with you!
+Dialogue: 0,0:23:25.06,0:23:40.08,Signs,Title,0000,0000,0000,,{\fsp-0.75\fnTimes New Roman\c&H2115A2&\3c&H2115A2&\bord3\fs17\pos(534,78)}Delusional  {\c&HB546A3&\3c&HB546A3&}Monthly  {\c&H2115A2&\3c&H2115A2&}Magazine
+Dialogue: 1,0:23:25.06,0:23:40.08,Signs,Title,0000,0000,0000,,{\fsp-0.75\fnTimes New Roman\c&H61E3FE&\3c&H000000&\bord1\fs17\pos(534,78)}Delusional  {\c&HB546A3&\3c&HFFFFFF&\bord2}Monthly  {\c&H61E3FE&\3c&H000000&\bord1}Magazine
+Dialogue: 0,0:23:25.75,0:23:27.20,Default,Saburo,0000,0000,0000,,Taro, Jiro...
+Dialogue: 0,0:23:27.20,0:23:29.78,Default,Saburo,0000,0000,0000,,If you were thinking "This is gonna \Nbe like that movie {\i1}****rctica{\i0},"
+Dialogue: 0,0:23:29.78,0:23:32.79,Default,Saburo,0000,0000,0000,,this might be the perfect anime for you.
+Dialogue: 0,0:23:32.79,0:23:37.19,Default,Saburo,0000,0000,0000,,{\i1}Delusional Monthly Magazine{\i0} issue 2: \NHold on a Moment, Why Are You Working Here?!
+Dialogue: 0,0:23:32.86,0:23:40.08,Signs_NextEp,Next episode sign,0000,0000,0000,,{\fad(488,1)\bord1.2\shad1.2\pos(149.5,78)}Issue 2\N\N\N\NHold on a Moment,\N\N\N\NWhy Are You Working Here?!
+Dialogue: 0,0:23:37.19,0:23:40.04,Default,Saburo,0000,0000,0000,,We'll be howling wisely next time, too!
+
