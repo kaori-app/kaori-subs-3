@@ -1,0 +1,473 @@
+[Script Info]
+Title: English (US)
+ScaledBorderAndShadow: yes
+Original Script: rakuteninc  [http://www.crunchyroll.com/user/rakuteninc]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,75,75,20,1
+Style: top,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,8,75,75,20,1
+Style: italics,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,-1,0,0,100,100,0,0,1,1.2,0.5,2,75,75,20,1
+Style: italicstop,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,-1,0,0,100,100,0,0,1,1.2,0.5,8,75,75,20,1
+Style: flashback,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,75,75,20,1
+Style: flashback italics,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,-1,0,0,100,100,0,0,1,1.2,0.5,2,75,75,20,1
+Style: flashbacktop,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,8,75,75,20,1
+Style: flashbackitalicstop,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,-1,0,0,100,100,0,0,1,1.2,0.5,8,75,75,20,1
+Style: overlap,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: overlaptop,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap italics,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: sign_generic,Arial,20,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0010,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:01:30.01,0:01:32.76,sign_generic,text,0000,0000,0000,,{\b1\3c&H9BBDDC&\c&HFDFDF9&\frx14\fry322\frz17.16\move(212,84,180,84)}Z Coffee
+Dialogue: 1,0:01:30.51,0:01:35.01,top,Koichi,0000,0000,0000,,If his wedding isn't done properly, \Nour family will lose face!
+Dialogue: 0,0:01:30.51,0:01:37.01,sign_generic,text,0000,0000,0000,,{\fade(400,550)\fnGeorgia\b1\blur2\an7\bord1.5\3c&HEFEEEA&\pos(277.196,289.977)}Can We Share Our Predicaments?
+Dialogue: 0,0:01:36.25,0:01:37.50,top,Takuya,0000,0000,0000,,Honjoji-san!
+Dialogue: 0,0:01:40.05,0:01:41.31,Default,Rika,0000,0000,0000,,Ohara-kun.
+Dialogue: 0,0:01:44.33,0:01:46.82,Default,Koichi,0000,0000,0000,,Takuya, it's been a while.
+Dialogue: 0,0:01:46.82,0:01:48.22,Default,Takuya,0000,0000,0000,,Y-Yes, well...
+Dialogue: 0,0:01:48.22,0:01:49.93,Default,Rika,0000,0000,0000,,Um, Ohara-kun.
+Dialogue: 0,0:01:49.93,0:01:51.78,Default,Rika,0000,0000,0000,,I need to talk to you about work.
+Dialogue: 0,0:01:51.78,0:01:54.28,Default,Rika,0000,0000,0000,,Sorry, this way. This way.
+Dialogue: 0,0:01:54.28,0:01:55.36,Default,Rika,0000,0000,0000,,This way.
+Dialogue: 0,0:01:57.16,0:01:59.30,Default,Takuya,0000,0000,0000,,Sorry I took so long.
+Dialogue: 0,0:01:59.30,0:02:01.14,Default,Rika,0000,0000,0000,,Let me bring you up to speed.
+Dialogue: 0,0:02:01.57,0:02:06.50,Default,Rika,0000,0000,0000,,It looks like your father heard about the \Nmarriage somewhere and came straight here.
+Dialogue: 0,0:02:06.50,0:02:08.37,Default,Takuya,0000,0000,0000,,Where could he have heard that?
+Dialogue: 0,0:02:08.37,0:02:10.65,Default,Rika,0000,0000,0000,,I don't know.
+Dialogue: 0,0:02:10.65,0:02:15.25,Default,Rika,0000,0000,0000,,But he doesn't seem to \Nhave realized I'm involved.
+Dialogue: 0,0:02:15.25,0:02:18.31,Default,Takuya,0000,0000,0000,,In that case, I'll tell him \Nit's an unfounded rumor
+Dialogue: 0,0:02:18.31,0:02:20.02,Default,Takuya,0000,0000,0000,,and send him on his way.
+Dialogue: 0,0:02:20.93,0:02:22.86,Default,Takuya,0000,0000,0000,,Sorry for the trouble.
+Dialogue: 0,0:02:25.78,0:02:26.83,Default,Takuya,0000,0000,0000,,Sorry about that.
+Dialogue: 0,0:02:27.20,0:02:28.32,Default,Koichi,0000,0000,0000,,Sure.
+Dialogue: 0,0:02:28.32,0:02:30.72,Default,Takuya,0000,0000,0000,,Um, Dad, did you hear some weird—
+Dialogue: 0,0:02:30.72,0:02:32.43,Default,Koichi,0000,0000,0000,,Takuya, wait.
+Dialogue: 0,0:02:33.26,0:02:37.49,Default,Koichi,0000,0000,0000,,Miss, feel free to return to work.
+Dialogue: 0,0:02:37.49,0:02:38.50,Default,Takuya,0000,0000,0000,,Huh?!
+Dialogue: 0,0:02:38.99,0:02:41.73,italics,Rika,0000,0000,0000,,I can't simply turn him away.
+Dialogue: 0,0:02:41.73,0:02:44.51,italics,Rika,0000,0000,0000,,I need to tell him this is my lie.
+Dialogue: 0,0:02:44.51,0:02:48.33,Default,Koichi,0000,0000,0000,,I'm sorry for making you listen \Nto all that foolishness.
+Dialogue: 0,0:02:48.33,0:02:49.89,Default,Takuya,0000,0000,0000,,Foolishness?
+Dialogue: 0,0:02:49.89,0:02:51.75,Default,Rika,0000,0000,0000,,I-It wasn't foolish.
+Dialogue: 0,0:02:51.75,0:02:54.97,Default,Rika,0000,0000,0000,,He let me know all about Kumamoto weddings.
+Dialogue: 0,0:02:55.71,0:02:58.22,Default,Rika,0000,0000,0000,,They sound like very grand events.
+Dialogue: 0,0:02:58.99,0:03:01.97,Default,Koichi,0000,0000,0000,,I'm sorry, what I said wasn't true.
+Dialogue: 0,0:03:02.81,0:03:04.93,Default,Koichi,0000,0000,0000,,That was how things used to work.
+Dialogue: 0,0:03:05.38,0:03:08.14,Default,Koichi,0000,0000,0000,,It's all become much simpler now.
+Dialogue: 0,0:03:08.14,0:03:10.44,Default,Koichi,0000,0000,0000,,Not many people are getting \Nmarried to begin with,
+Dialogue: 0,0:03:10.93,0:03:13.62,Default,Koichi,0000,0000,0000,,and our population continues to dwindle.
+Dialogue: 0,0:03:13.62,0:03:16.20,Default,Koichi,0000,0000,0000,,Things are inconvenient \Nand plain out in the country,
+Dialogue: 0,0:03:16.20,0:03:18.54,Default,Koichi,0000,0000,0000,,and young people leave for the big city.
+Dialogue: 0,0:03:18.54,0:03:20.95,Default,Koichi,0000,0000,0000,,What can you do?
+Dialogue: 0,0:03:20.95,0:03:22.96,italics,Takuya,0000,0000,0000,,This again...
+Dialogue: 0,0:03:22.96,0:03:25.20,italics,Takuya,0000,0000,0000,,At least I haven't had to hear it in a while.
+Dialogue: 0,0:03:25.20,0:03:26.71,Default,Rika,0000,0000,0000,,E-Excuse me.
+Dialogue: 0,0:03:26.71,0:03:30.46,Default,Rika,0000,0000,0000,,Aso is not plain. \NI think it's a special place.
+Dialogue: 0,0:03:30.46,0:03:34.20,Default,Rika,0000,0000,0000,,There are so many people living in the \Ncaldera, and trains even run through it.
+Dialogue: 0,0:03:34.20,0:03:36.84,Default,Koichi,0000,0000,0000,,Oh, you know a lot about it.
+Dialogue: 0,0:03:36.84,0:03:41.35,Default,Rika,0000,0000,0000,,I've been wondering what it's like \Never since I saw it in an atlas.
+Dialogue: 0,0:03:37.80,0:03:41.35,sign_generic,text,0000,0000,0000,,{\b1\bord1.5\c&H655D28&\3c&HB8E9A5&\fade(250,1)\pos(344,207.777)}High-Quality Maps
+Dialogue: 0,0:03:42.23,0:03:44.54,Default,Koichi,0000,0000,0000,,Do you always have that with you?
+Dialogue: 0,0:03:44.54,0:03:46.30,Default,Rika,0000,0000,0000,,Yes, ever since I was a child.
+Dialogue: 0,0:03:47.02,0:03:49.77,sign_generic,text (top),0000,0000,0000,,{\pos(374.222,38)\c&H1D282F&\bord0}National Park
+Dialogue: 0,0:03:47.02,0:03:49.77,sign_generic,text (center),0000,0000,0000,,{\c&H1D282F&\bord0\pos(302.222,139.333)}Mount Aso
+Dialogue: 0,0:03:47.02,0:03:49.77,sign_generic,text (upper right),0000,0000,0000,,{\c&H1D282F&\bord0\pos(553.778,58.444)}Hohi Main Line
+Dialogue: 0,0:03:47.02,0:03:49.77,sign_generic,text (bottom),0000,0000,0000,,{\c&H1D282F&\bord0\frz335\pos(264,298.444)}Minamiaso Railway
+Dialogue: 1,0:03:47.55,0:03:49.77,Default,Koichi,0000,0000,0000,,Yes, this route map!
+Dialogue: 0,0:03:49.77,0:03:53.13,Default,Koichi,0000,0000,0000,,Diesel locomotives run through \Nthe paddy fields.
+Dialogue: 0,0:03:53.13,0:03:56.03,Default,Koichi,0000,0000,0000,,Aso is beautiful this time of year.
+Dialogue: 0,0:03:56.55,0:03:58.01,flashback,young Takuya,0000,0000,0000,,Yay!
+Dialogue: 0,0:03:59.48,0:04:04.16,Default,Koichi,0000,0000,0000,,I often used to take my kids \Nto watch the sightseeing trains.
+Dialogue: 0,0:04:04.44,0:04:07.00,Default,Koichi,0000,0000,0000,,They'd watch all day, never losing interest.
+Dialogue: 0,0:04:07.30,0:04:11.00,Default,Koichi,0000,0000,0000,,While waiting for trains, they'd \Ncatch frogs in the rice paddies.
+Dialogue: 0,0:04:11.00,0:04:13.88,Default,Koichi,0000,0000,0000,,Takuya was an expert at that.
+Dialogue: 0,0:04:13.88,0:04:16.96,Default,Koichi,0000,0000,0000,,He'd catch lots of them in no time.
+Dialogue: 0,0:04:17.63,0:04:21.31,italics,Rika,0000,0000,0000,,Oh? Ohara-kun had a mischievous side?
+Dialogue: 0,0:04:21.31,0:04:22.14,italics,Rika,0000,0000,0000,,That's unexpected.
+Dialogue: 0,0:04:22.86,0:04:24.89,Default,Koichi,0000,0000,0000,,I remember it well.
+Dialogue: 0,0:04:25.24,0:04:27.98,Default,Koichi,0000,0000,0000,,On the way home, \Nthe paddy-field breeze felt cool,
+Dialogue: 0,0:04:28.33,0:04:31.27,Default,Koichi,0000,0000,0000,,with the evening sun \Nshining on the crater rim.
+Dialogue: 0,0:04:31.27,0:04:33.58,Default,Koichi,0000,0000,0000,,It truly was beautiful.
+Dialogue: 0,0:04:34.12,0:04:37.74,Default,Koichi,0000,0000,0000,,But when people aren't around,
+Dialogue: 0,0:04:37.74,0:04:40.24,Default,Koichi,0000,0000,0000,,the mountains and the paddies \Nquickly turn into wilderness.
+Dialogue: 0,0:04:40.24,0:04:42.74,Default,Koichi,0000,0000,0000,,That's the way of things in the country.
+Dialogue: 0,0:04:43.33,0:04:45.81,Default,Koichi,0000,0000,0000,,Aso is where I was born.
+Dialogue: 0,0:04:46.15,0:04:48.07,Default,Koichi,0000,0000,0000,,I have to protect it.
+Dialogue: 0,0:04:49.50,0:04:52.48,italics,Rika,0000,0000,0000,,I feel like I understand what he's saying.
+Dialogue: 0,0:04:53.04,0:04:57.54,italics,Rika,0000,0000,0000,,Any place seems like home \Nonce you've been there long enough.
+Dialogue: 0,0:04:53.63,0:04:58.01,sign_generic,text,0000,0000,0000,,{\c&H1D282F&\bord0\fs25\move(277.333,132.222,273.777,126)}Mount Aso
+Dialogue: 0,0:04:58.34,0:05:01.51,italics,Takuya,0000,0000,0000,,I've long known what Dad's trying to say.
+Dialogue: 0,0:05:01.51,0:05:03.51,italics,Takuya,0000,0000,0000,,But what am I supposed to do about it?
+Dialogue: 0,0:05:03.51,0:05:07.75,italics,Takuya,0000,0000,0000,,Don't throw stuff about weddings \Nand the countryside in my face.
+Dialogue: 0,0:05:07.75,0:05:08.75,Default,Koichi,0000,0000,0000,,Takuya.
+Dialogue: 0,0:05:09.52,0:05:15.48,Default,Koichi,0000,0000,0000,,Before coming to Tokyo, I heard from the \NKumamoto JTC that you were getting married.
+Dialogue: 0,0:05:15.48,0:05:17.54,italics,Takuya,0000,0000,0000,,I-It's spread that far?!
+Dialogue: 0,0:05:17.54,0:05:19.36,italics,Rika,0000,0000,0000,,Fear the almighty rumor mill!
+Dialogue: 0,0:05:19.36,0:05:23.36,Default,Koichi,0000,0000,0000,,Oh, that's right. \NI heard your fiancée's name too.
+Dialogue: 0,0:05:23.78,0:05:26.91,Default,Koichi,0000,0000,0000,,Let's see, what was it again?
+Dialogue: 0,0:05:26.91,0:05:30.41,Default,Koichi,0000,0000,0000,,I think, H-Hon... Honjo—
+Dialogue: 0,0:05:30.41,0:05:31.37,Default,Takuya,0000,0000,0000,,Dad!
+Dialogue: 0,0:05:33.75,0:05:37.29,Default,Takuya,0000,0000,0000,,All right already. \NI'll come back to Aso this weekend.
+Dialogue: 0,0:05:38.00,0:05:42.74,Default,Takuya,0000,0000,0000,,We'll have a long talk about... \Nme getting married.
+Dialogue: 0,0:05:50.97,0:05:55.35,Default,Rika,0000,0000,0000,,Ohara-kun, a-are you really \Ngoing back to Kumamoto?
+Dialogue: 0,0:05:55.35,0:05:59.11,Default,Takuya,0000,0000,0000,,Yes, and while I'm there\N I'll tell them it's all made-up.
+Dialogue: 0,0:05:59.72,0:06:01.56,Default,Rika,0000,0000,0000,,You'll go just for that?
+Dialogue: 0,0:06:01.56,0:06:05.21,Default,Takuya,0000,0000,0000,,Yes, and there are a number \Nof other things to discuss.
+Dialogue: 0,0:06:05.83,0:06:09.75,italics,Rika,0000,0000,0000,,Something tells me the problem \Nhas gotten bigger again.
+Dialogue: 0,0:06:09.75,0:06:14.61,italics,Rika,0000,0000,0000,,I shouldn't be intruding when it \Ncomes to his hometown and family.
+Dialogue: 1,0:06:17.29,0:06:20.81,Default,Kurokawa,0000,0000,0000,,Where've you been, Ohara? \NDo you have time to talk?
+Dialogue: 0,0:06:17.84,0:06:21.59,sign_generic,text (top),0000,0000,0000,,{\fs13\b1\c&HCD9057&\move(448,351.778,448,65.556)\frx2\fry14}\hJTC Tourist\N JTC Travel
+Dialogue: 0,0:06:19.75,0:06:21.59,sign_generic,text,0000,0000,0000,,{\b1\shad1.5\bord1.5\c&H48A0EF&\3c&H404771&\4c&H404771&\fs13\frz13.39\move(462.222,390,462.222,246)}Go to Hawaii!!
+Dialogue: 0,0:06:20.81,0:06:21.59,Default,Takuya,0000,0000,0000,,Yes, ma'am.
+Dialogue: 0,0:06:21.94,0:06:25.97,Default,Kurokawa,0000,0000,0000,,This is a big ask, but could you \Nact as attendant for someone?
+Dialogue: 0,0:06:25.97,0:06:28.36,Default,Takuya,0000,0000,0000,,Attendant? Me?
+Dialogue: 1,0:06:28.36,0:06:31.45,Default,Kurokawa,0000,0000,0000,,A Liechtbourg princess \Nis currently visiting Japan,
+Dialogue: 0,0:06:28.80,0:06:30.97,sign_generic,text,0000,0000,0000,,{\fs14\move(323.556,182,323.556,384.667)}The other day, Princess Claudia Maria von Liechtbourg\Nattracted public attention with her visit to Japan.
+Dialogue: 0,0:06:29.72,0:06:32.47,sign_generic,text,0000,0000,0000,,{\b1\an8}Princess Claudia of\N Liechtbourg Visits Japan
+Dialogue: 0,0:06:31.45,0:06:35.99,Default,Kurokawa,0000,0000,0000,,and get this, she wants to tour Tokyo \Nincognito on her last day here.
+Dialogue: 0,0:06:35.99,0:06:38.40,Default,Kurokawa,0000,0000,0000,,We've been asked to show her around!
+Dialogue: 0,0:06:38.40,0:06:40.71,Default,Takuya,0000,0000,0000,,Why me, though?
+Dialogue: 0,0:06:40.71,0:06:42.40,Default,Kurokawa,0000,0000,0000,,Well, this princess...
+Dialogue: 0,0:06:42.97,0:06:46.24,Default,Kurokawa,0000,0000,0000,,It seems... she can't \Nkeep her hands off the men.
+Dialogue: 0,0:06:46.96,0:06:51.63,Default,Kurokawa,0000,0000,0000,,She takes male attendants everywhere she \Ngoes, and she requested one this time too.
+Dialogue: 0,0:06:52.24,0:06:54.84,Default,Takuya,0000,0000,0000,,But the princess is married, isn't she?
+Dialogue: 0,0:06:54.84,0:06:57.76,Default,Kurokawa,0000,0000,0000,,She is, but I guess she has her reasons.
+Dialogue: 0,0:06:58.33,0:07:01.07,Default,Kurokawa,0000,0000,0000,,I want her to have a proper guide, though.
+Dialogue: 0,0:07:01.07,0:07:04.12,Default,Kurokawa,0000,0000,0000,,The other guys seem likely \Nto just have a good time with her.
+Dialogue: 0,0:07:04.38,0:07:07.04,Default,Kurokawa,0000,0000,0000,,But you, Ohara, are harmless on that front.
+Dialogue: 0,0:07:07.04,0:07:08.70,Default,Kurokawa,0000,0000,0000,,Plus, you're getting married!
+Dialogue: 0,0:07:07.30,0:07:09.64,sign_generic,text,0000,0000,0000,,{\an8\fnGeorgia\fs28\b1\bord0\fade(225,1)\pos(310.572,10)}Safe
+Dialogue: 0,0:07:08.70,0:07:09.64,Default,Takuya,0000,0000,0000,,Huh?!
+Dialogue: 0,0:07:09.64,0:07:14.39,sign_generic,text,0000,0000,0000,,{\bord0\b1\blur1\pos(152,198.889)\c&HFCFFFF&\fs23\frz1.106}Europe
+Dialogue: 0,0:07:10.17,0:07:14.39,Default,Kurokawa,0000,0000,0000,,Liechtbourg is super popular, and \Nall the travel agencies want a piece.
+Dialogue: 1,0:07:14.39,0:07:17.90,Default,Kurokawa,0000,0000,0000,,The future of JTC rides \Non this attendant gig.
+Dialogue: 0,0:07:14.76,0:07:17.90,sign_generic,text,0000,0000,0000,,{\bord0\b1\fs35\c&HFEFDFF&\move(320,-13,320,323.333)}Europe
+Dialogue: 0,0:07:17.90,0:07:19.41,Default,Takuya,0000,0000,0000,,Y-Yes, ma'am.
+Dialogue: 0,0:07:19.41,0:07:21.93,Default,Kurokawa,0000,0000,0000,,Meet me in Asakusa tomorrow afternoon.
+Dialogue: 0,0:07:23.28,0:07:26.78,Default,Komiya,0000,0000,0000,,What?! Attendant for \Nthe Liechtbourg princess?!
+Dialogue: 0,0:07:26.78,0:07:29.69,Default,Itsuki,0000,0000,0000,,Why Ohara-san? \NHe's in the Planning Department.
+Dialogue: 0,0:07:29.69,0:07:32.39,Default,Gonda,0000,0000,0000,,Is he going to be able to handle this?
+Dialogue: 0,0:07:32.39,0:07:35.37,Default,Itsuki,0000,0000,0000,,If he messes up with a princess, \Nit'll be a big problem.
+Dialogue: 0,0:07:35.84,0:07:37.85,Default,Gonda,0000,0000,0000,,Talk about a major responsibility.
+Dialogue: 0,0:07:38.67,0:07:38.96,sign_generic,text (top),0000,0000,0000,,{\frz13.73\pos(329.778,154.444)\b1\fade(1,150)}Princess Claudia\N Data Summary
+Dialogue: 0,0:07:38.67,0:07:38.96,sign_generic,text (bottom),0000,0000,0000,,{\frz13.73\b1\fade(1,150)\pos(355.556,225.555)\fs15\clip(m 408 162 l 399 224 384 231 371 248 271 274 254 219)}Created by: Ohara Takuya
+Dialogue: 0,0:07:38.67,0:07:42.71,italics,Takuya,0000,0000,0000,,Princess Claudia von Liechtbourg, age 28.
+Dialogue: 0,0:07:42.71,0:07:44.82,italics,Takuya,0000,0000,0000,,Her husband is extremely rich.
+Dialogue: 0,0:07:45.09,0:07:47.30,sign_generic,text (middle section heading),0000,0000,0000,,{\an7\bord0\p1\fscy220\c&HF4F7F4&\alpha&H20&\fade(150,1)}m 0 0 l 200 0 200 80 0 80
+Dialogue: 1,0:07:45.09,0:07:47.30,sign_generic,text (middle section heading),0000,0000,0000,,{\bord0\b1\fs18\pos(104,33.555)\fade(150,1)}Overview
+Dialogue: 1,0:07:45.09,0:07:47.30,sign_generic,text (middle section body),0000,0000,0000,,{\fs12\bord0\an7\pos(22.444,43.777)\fade(150,1)}Population as of 12/31/20: 62,989\N Liechtbourg has a population of \Nsixty thousand, and is the tenth \Nsmallest nation in the world. Its \Nprimary industries include tourism, \Ndairy farming, and cheese. The official \Nlanguages are German and English, \Nand the capital city of Liechtbourg is \Nlocated in the country's geographical \Ncenter.
+Dialogue: 0,0:07:45.44,0:07:47.30,italics,Takuya,0000,0000,0000,,It's the world's tenth-smallest microstate,
+Dialogue: 0,0:07:47.81,0:07:51.72,italics,Takuya,0000,0000,0000,,and its main industries include \Ndairy farming and tourism.
+Dialogue: 0,0:07:51.72,0:07:55.60,italics,Takuya,0000,0000,0000,,I haven't been an attendant \Nin years, so why me?
+Dialogue: 0,0:07:56.02,0:07:59.55,italics,Takuya,0000,0000,0000,,And I'm nervous that the princess \Nlooks like a celebrity party girl.
+Dialogue: 0,0:08:01.07,0:08:03.31,italics,Takuya,0000,0000,0000,,I also have to go back home to the country.
+Dialogue: 0,0:08:04.06,0:08:05.53,italics,Takuya,0000,0000,0000,,What'll I do about Kama?
+Dialogue: 0,0:08:05.53,0:08:09.08,italics,Takuya,0000,0000,0000,,I've got so much to think about, \Nmy head's going to burst!
+Dialogue: 0,0:08:09.74,0:08:13.74,italics,Rika,0000,0000,0000,,I feel bad for Ohara-kun \Nhaving to deal with a celebrity.
+Dialogue: 0,0:08:13.74,0:08:16.97,italics,Rika,0000,0000,0000,,Maybe there's some way I can help out.
+Dialogue: 0,0:08:17.72,0:08:19.00,italics,Rika,0000,0000,0000,,What am I thinking?!
+Dialogue: 0,0:08:19.47,0:08:22.88,italics,Rika,0000,0000,0000,,Help someone else do {\i0}their{\i1} job? \NWho do I think I am?!
+Dialogue: 0,0:08:23.61,0:08:26.94,italics,Rika,0000,0000,0000,,What the heck's gotten into me?
+Dialogue: 0,0:08:29.09,0:08:30.42,sign_generic,text,0000,0000,0000,,{\b1\frx8\fry350\frz11.76\c&H5AF9FC&\3c&H51A151&\move(332.445,118,332.445,-2)}Kinryu-zan
+Dialogue: 0,0:08:36.72,0:08:39.39,Default,Takuya,0000,0000,0000,,They look like they fit the bill.
+Dialogue: 0,0:08:39.69,0:08:41.76,Default,Takuya,0000,0000,0000,,Are they with the princess?
+Dialogue: 0,0:08:41.76,0:08:43.36,Default,Claudia,0000,0000,0000,,Hello.
+Dialogue: 0,0:08:43.36,0:08:46.28,Default,Claudia,0000,0000,0000,,Are you my attendant?
+Dialogue: 0,0:08:47.11,0:08:49.61,Default,Claudia,0000,0000,0000,,I am Claudia.
+Dialogue: 0,0:08:51.24,0:08:54.26,italics,Takuya,0000,0000,0000,,Huh? Princess Claudia herself?!
+Dialogue: 0,0:08:54.26,0:08:56.50,italics,Takuya,0000,0000,0000,,I thought she'd get out of one of those cars.
+Dialogue: 0,0:08:56.50,0:08:58.12,Default,Claudia,0000,0000,0000,,JTC.
+Dialogue: 0,0:08:58.55,0:09:00.62,Default,Claudia,0000,0000,0000,,JTC?
+Dialogue: 0,0:09:00.97,0:09:05.10,Default,Claudia,0000,0000,0000,,Um, I'm sorry. "JTC"?!
+Dialogue: 0,0:09:05.63,0:09:09.63,italics,Takuya,0000,0000,0000,,I'm fully prepared. Got to remain calm!
+Dialogue: 0,0:09:05.64,0:09:08.55,top,Claudia,0000,0000,0000,,What is your name?
+Dialogue: 0,0:09:09.09,0:09:11.01,top,Claudia,0000,0000,0000,,"JTC"?!
+Dialogue: 0,0:09:11.01,0:09:13.39,sign_generic,text,0000,0000,0000,,{\bord1.5\c&HFDFEFC&\3c&H040405&\pos(320,287.358)}Princess, English is fine.
+Dialogue: 0,0:09:13.51,0:09:17.26,sign_generic,text,0000,0000,0000,,{\bord1.5\c&HFDFEFC&\3c&H040405&\pos(320,287.358)}I am Takuya Ohara from JTC Kinshicho Branch.
+Dialogue: 0,0:09:17.51,0:09:20.77,sign_generic,text,0000,0000,0000,,{\bord1.5\c&HFDFEFC&\3c&H040405&\pos(320,287.358)}I am honored to serve as your guide today.
+Dialogue: 0,0:09:21.77,0:09:27.90,sign_generic,text,0000,0000,0000,,{\bord1.5\c&HFDFEFC&\3c&H040405&\pos(320,287.358)}Oh, good! I was having trouble with \NJapanese because it's so difficult.
+Dialogue: 0,0:09:28.28,0:09:30.28,sign_generic,text,0000,0000,0000,,{\fnTimes New Roman\b1\bord0\c&HFCFFFF&\fs25\pos(328,133.111)}From here, their dialogue will be dubbed in Japanese.
+Dialogue: 0,0:09:30.28,0:09:32.38,Default,Claudia,0000,0000,0000,,Let's get going, then.
+Dialogue: 0,0:09:32.90,0:09:34.60,Default,Takuya,0000,0000,0000,,U-Um, Princess!
+Dialogue: 0,0:09:34.60,0:09:37.12,Default,Takuya,0000,0000,0000,,None of your people are coming along?
+Dialogue: 0,0:09:37.58,0:09:40.12,Default,Claudia,0000,0000,0000,,Do we need them to?
+Dialogue: 0,0:09:40.41,0:09:43.87,Default,Claudia,0000,0000,0000,,Those people are here for the princess.
+Dialogue: 0,0:09:43.87,0:09:46.84,Default,Claudia,0000,0000,0000,,Right now, I am simply Claudia.
+Dialogue: 0,0:09:46.84,0:09:49.05,Default,Claudia,0000,0000,0000,,I don't want to talk about such things.
+Dialogue: 0,0:09:49.05,0:09:51.09,Default,Takuya,0000,0000,0000,,I-I beg your pardon.
+Dialogue: 0,0:09:51.09,0:09:53.59,italics,Takuya,0000,0000,0000,,Crap, I said something thoughtless.
+Dialogue: 0,0:09:53.59,0:09:56.61,italics,Takuya,0000,0000,0000,,Today, I need to focus on letting \Nthe princess enjoy herself.
+Dialogue: 0,0:09:56.61,0:09:59.81,italics,Takuya,0000,0000,0000,,Got to get out of Planning Department \Nmode or I'm in trouble!
+Dialogue: 0,0:10:01.46,0:10:02.81,Default,Takuya,0000,0000,0000,,Princess.
+Dialogue: 0,0:10:03.10,0:10:05.07,Default,Takuya,0000,0000,0000,,Do you have any requests for today?
+Dialogue: 0,0:10:05.07,0:10:07.27,Default,Claudia,0000,0000,0000,,Yes! Of course I do!
+Dialogue: 0,0:10:07.63,0:10:10.92,Default,Claudia,0000,0000,0000,,I want to encounter something fabulous.
+Dialogue: 0,0:10:10.92,0:10:13.15,Default,Claudia,0000,0000,0000,,Something I can't see anywhere else!
+Dialogue: 0,0:10:13.49,0:10:15.07,italics,Takuya,0000,0000,0000,,In other words, she has no plan.
+Dialogue: 0,0:10:15.07,0:10:16.92,italics,Takuya,0000,0000,0000,,The first challenge is here already.
+Dialogue: 0,0:10:16.92,0:10:18.83,italics,Takuya,0000,0000,0000,,But I was expecting this.
+Dialogue: 0,0:10:18.83,0:10:21.83,sign_generic,text (top line),0000,0000,0000,,{\an9\bord0\p1\fscy220\alpha&H20&\c&HFCFFFD&}m 0 0 l 200 0 200 85 0 85
+Dialogue: 0,0:10:18.83,0:10:21.83,sign_generic,text (top line),0000,0000,0000,,{\bord0\fs15\pos(528,33.555)}Asakusa area guide ideas
+Dialogue: 0,0:10:18.83,0:10:21.83,sign_generic,text (next line),0000,0000,0000,,{\fs13\an7\bord0\pos(444.666,42.889)}Plan 1 - Fun at Asakusa's\N amusement park
+Dialogue: 0,0:10:18.83,0:10:21.83,sign_generic,text (next line),0000,0000,0000,,{\fs13\an7\bord0\pos(444.667,77)}Plan 2 - Downtown shopping
+Dialogue: 0,0:10:18.83,0:10:21.83,sign_generic,text (next line),0000,0000,0000,,{\fs13\an7\bord0\pos(445.556,102.444)}Plan 3 - See the pandas at the zoo
+Dialogue: 0,0:10:18.83,0:10:21.83,sign_generic,text (next line),0000,0000,0000,,{\fs13\an7\bord0\pos(446.444,127.333)}Plan 4 - The big guns!!\N Dinosaur museum
+Dialogue: 0,0:10:18.83,0:10:21.83,sign_generic,text (next line),0000,0000,0000,,{\fs13\an7\bord0\pos(448.222,162.889)}Plan 5 - Check out the penguins\N on an aquarium tour
+Dialogue: 0,0:10:19.16,0:10:21.83,italics,Takuya,0000,0000,0000,,I just need to suggest \Nsome places I have in store.
+Dialogue: 0,0:10:23.28,0:10:25.17,Default,Takuya,0000,0000,0000,,Here we go then, Princess.
+Dialogue: 0,0:10:31.57,0:10:33.65,Default,Claudia,0000,0000,0000,,Wonderful cat statues!
+Dialogue: 0,0:10:33.65,0:10:35.68,Default,Claudia,0000,0000,0000,,What an adorable place!
+Dialogue: 0,0:10:36.14,0:10:40.60,Default,Takuya,0000,0000,0000,,In Japan, these cats are symbols of \Nbusiness prosperity and marriage ties.
+Dialogue: 1,0:10:40.60,0:10:43.35,Default,Claudia,0000,0000,0000,,Marriage ties! Splendid!
+Dialogue: 0,0:10:42.77,0:10:44.14,sign_generic,text (leftmost red),0000,0000,0000,,{\frz15.93\b1\c&H334EB0&\fade(150,1)\pos(160.889,112.89)\3c&H7CC3DF&}Marriage ties
+Dialogue: 0,0:10:42.77,0:10:44.14,sign_generic,text (leftmost black),0000,0000,0000,,{\frz15.93\bord0\b1\c&H183A59&\fade(150,1)\fs18\frx356\fry18\pos(232,328.666)}Imado Shrine
+Dialogue: 0,0:10:42.77,0:10:44.14,sign_generic,text (next over; red),0000,0000,0000,,{\b1\c&H334EB0&\fade(150,1)\fs13\3c&H83CEE2&\frz9.664\frx354\fry36\pos(392.889,116.446)}Dedication
+Dialogue: 0,0:10:42.77,0:10:44.14,sign_generic,text (next over; black),0000,0000,0000,,{\fade(150,1)\3c&H65B1D7&\fs12\c&H1C394C&\b1\frx354\fry34\frz15.63\pos(409.778,248.666)}Imado Shrine
+Dialogue: 0,0:10:44.14,0:10:45.70,Default,Claudia,0000,0000,0000,,Oh, great!
+Dialogue: 0,0:10:46.73,0:10:48.63,top,Claudia,0000,0000,0000,,Votive tablets!
+Dialogue: 0,0:10:46.73,0:10:50.19,italics,Takuya,0000,0000,0000,,This was a success. \NI'm glad I trusted my gut.
+Dialogue: 0,0:10:50.99,0:10:53.87,italics,Claudia,0000,0000,0000,,She's famous on social media \Nfor being a cat lover.
+Dialogue: 0,0:10:54.38,0:10:57.49,italics,Claudia,0000,0000,0000,,She walked right past \Nthe Kaminarimon and ignored it.
+Dialogue: 0,0:10:57.49,0:11:00.28,italics,Claudia,0000,0000,0000,,She's not into famous tourist attractions.
+Dialogue: 0,0:10:57.49,0:11:00.28,sign_generic,text,0000,0000,0000,,{\an7\3c&HBBD8E1&\c&H868BE0&\b1}Fulfillment
+Dialogue: 0,0:11:01.12,0:11:03.32,italics,Takuya,0000,0000,0000,,Which means, from here we should go—
+Dialogue: 0,0:11:04.12,0:11:06.23,Default,Kurokawa,0000,0000,0000,,Ohara! Where are you right now?!
+Dialogue: 0,0:11:06.23,0:11:08.71,Default,Kurokawa,0000,0000,0000,,The princess isn't here, \Nand they're making a fuss!
+Dialogue: 0,0:11:08.71,0:11:11.96,Default,Takuya,0000,0000,0000,,Oh, well, the princess is with me.
+Dialogue: 0,0:11:11.17,0:11:14.19,top,Claudia,0000,0000,0000,,Oh, please wait, kitty!
+Dialogue: 0,0:11:11.96,0:11:15.56,Default,Takuya,0000,0000,0000,,Oh, I have to keep an eye on her! Got to go!
+Dialogue: 0,0:11:15.56,0:11:16.67,Default,Kurokawa,0000,0000,0000,,Ohara?!
+Dialogue: 0,0:11:17.28,0:11:19.01,italics,Kurokawa,0000,0000,0000,,He's with the princess?
+Dialogue: 0,0:11:19.01,0:11:20.46,italics,Kurokawa,0000,0000,0000,,Will they be okay?
+Dialogue: 1,0:11:19.01,0:11:22.26,sign_generic,text,0000,0000,0000,,{\fs12\b1\c&H65BEB9&\3c&H56884B&\frx352\fry12\frz358.4\move(123.556,236.222,152.889,236.222)}Kinryu-zan
+Dialogue: 0,0:11:20.46,0:11:21.87,italics,Kurokawa,0000,0000,0000,,Will they?
+Dialogue: 0,0:11:22.26,0:11:24.77,sign_generic,text (rightmost),0000,0000,0000,,{\b1\3c&HB4C0BE&\c&H242A29&\fs25\frz12.59\frx12\fry350\move(497.778,39.778,634.667,39.778)}Kyochan
+Dialogue: 0,0:11:22.26,0:11:24.77,sign_generic,text (middle; black),0000,0000,0000,,{\b1\fs14\c&H2C2730&\3c&HE4F0EE&\frz15.14\frx18\fry338\move(301.333,174,435.555,174)}Asakusa Yakisoba
+Dialogue: 0,0:11:22.26,0:11:24.77,sign_generic,text (red),0000,0000,0000,,{\b1\3c&HE8F5F1&\c&H50418F&\frz3.485\frx10\fry350\move(128.889,210.444,266.667,210.444)}Mahoro Beer
+Dialogue: 0,0:11:22.55,0:11:24.77,sign_generic,text (below blue),0000,0000,0000,,{\fs12\b1\frx16\fry28\frz348.3\3c&HDAF3F3&\c&H282E2F&\move(-25.777,196.222,90.667,196.222)}Asaki Beer
+Dialogue: 0,0:11:24.77,0:11:27.27,sign_generic,text (left),0000,0000,0000,,{\c&H6E616F&\3c&HD3E5EC&\b1\fnTimes New Roman\frx14\fry48\move(64,217.556,64.889,55.445)\frz342.2}Saya Fortunetelling
+Dialogue: 0,0:11:24.77,0:11:27.27,sign_generic,text (right),0000,0000,0000,,{\c&H99F339&\b1\fs25\frx10\fry292\frz37.42\move(581.333,220.22,581.333,58.666)}Eight {\c&H707DCE&}Cut
+Dialogue: 0,0:11:27.27,0:11:29.40,sign_generic,text (red bg; below mitt),0000,0000,0000,,{\fnGeorgia\bord1.5\3c&HDCDCE1&\c&H233251&\frx10\fry342\frz10.96\move(177.778,190.888,177.778,253.999)}Asakusa
+Dialogue: 0,0:11:27.27,0:11:29.40,sign_generic,text (blue bg),0000,0000,0000,,{\c&H7EE0CA&\3c&H743E40&\move(299.555,243.333,299.555,309.111)}Batting Stadium
+Dialogue: 0,0:11:39.97,0:11:42.73,Default,Claudia,0000,0000,0000,,Everywhere in Tokyo is wonderful.
+Dialogue: 0,0:11:42.73,0:11:45.29,Default,Claudia,0000,0000,0000,,It's like a giant jewelry box.
+Dialogue: 0,0:11:45.29,0:11:46.54,Default,Takuya,0000,0000,0000,,Much appreciated.
+Dialogue: 0,0:11:46.54,0:11:51.04,Default,Claudia,0000,0000,0000,,I'm sure the next place will be \Nlike a glittering amethyst.
+Dialogue: 0,0:11:51.32,0:11:53.87,italics,Takuya,0000,0000,0000,,That's another challenging request.
+Dialogue: 0,0:11:53.87,0:11:57.30,italics,Takuya,0000,0000,0000,,But I'm confident this next place \Nis absolutely unusual.
+Dialogue: 0,0:11:57.30,0:12:00.36,italics,Takuya,0000,0000,0000,,The question is whether \Nshe'll like it or not.
+Dialogue: 0,0:12:00.36,0:12:02.68,italics,Takuya,0000,0000,0000,,Everything's going to depend on this one.
+Dialogue: 0,0:12:03.58,0:12:07.71,Default,Takuya,0000,0000,0000,,What do you say to somewhere \Nhigh up, Princess?
+Dialogue: 0,0:12:07.71,0:12:10.07,Default,Takuya,0000,0000,0000,,Are we going to go up that tower?
+Dialogue: 0,0:12:10.07,0:12:11.14,Default,Takuya,0000,0000,0000,,No.
+Dialogue: 0,0:12:11.14,0:12:13.53,Default,Takuya,0000,0000,0000,,It's more unusual than the tower.
+Dialogue: 0,0:12:13.53,0:12:16.72,Default,Takuya,0000,0000,0000,,People worldwide desire \Nto go there, but few can.
+Dialogue: 0,0:12:23.90,0:12:25.45,Default,Claudia,0000,0000,0000,,Splendid!
+Dialogue: 0,0:12:25.73,0:12:27.58,Default,Claudia,0000,0000,0000,,A school rooftop!
+Dialogue: 0,0:12:27.58,0:12:31.52,Default,Takuya,0000,0000,0000,,Princess, did you watch Japanese \Nanimation when you were a child?
+Dialogue: 0,0:12:32.04,0:12:33.04,Default,Claudia,0000,0000,0000,,Yes!
+Dialogue: 0,0:12:33.34,0:12:35.05,Default,Claudia,0000,0000,0000,,{\i1}Sailor Witch{\i0}!
+Dialogue: 0,0:12:35.05,0:12:38.11,Default,Takuya,0000,0000,0000,,Yes, this is a familiar locale in that anime.
+Dialogue: 0,0:12:38.60,0:12:42.77,Default,Claudia,0000,0000,0000,,Oh! This place is wonderful.
+Dialogue: 0,0:12:43.32,0:12:45.95,Default,Claudia,0000,0000,0000,,It reminds me of my childhood.
+Dialogue: 0,0:12:47.06,0:12:50.67,italics,Takuya,0000,0000,0000,,Japanese schools are actually \Na popular spot with foreigners.
+Dialogue: 0,0:12:51.20,0:12:54.02,italics,Takuya,0000,0000,0000,,Because they all grew up \Nwatching Japanese anime.
+Dialogue: 0,0:12:54.02,0:12:56.70,Default,Takuya,0000,0000,0000,,Princess, I also prepared this.
+Dialogue: 0,0:12:58.61,0:13:01.32,Default,Claudia,0000,0000,0000,,Oh, a uniform!
+Dialogue: 0,0:13:01.32,0:13:03.53,Default,Claudia,0000,0000,0000,,I'm a student! Wow!
+Dialogue: 0,0:13:03.53,0:13:06.79,italics,Takuya,0000,0000,0000,,I didn't think she'd \Nput it on just like that.
+Dialogue: 0,0:13:04.79,0:13:06.79,top,Claudia,0000,0000,0000,,JK!
+Dialogue: 0,0:13:06.79,0:13:08.16,sign_generic,text (top),0000,0000,0000,,{\fs15\b1\3c&HCEE9F7&\c&HBD957C&\pos(424.001,86.889)\frx26\fry330\frz18.6}\hJTC Tourist\N JTC Travel
+Dialogue: 0,0:13:07.48,0:13:10.20,Default,Komiya,0000,0000,0000,,I wonder how the princess attendant gig went?
+Dialogue: 0,0:13:10.20,0:13:12.75,Default,Gonda,0000,0000,0000,,Neither Kurokawa-san nor \NOhara-san have come back.
+Dialogue: 0,0:13:12.75,0:13:14.40,Default,Gonda,0000,0000,0000,,It's closing time already.
+Dialogue: 0,0:13:14.40,0:13:16.22,Default,Itsuki,0000,0000,0000,,Maybe Ohara-san...
+Dialogue: 0,0:13:16.82,0:13:19.32,Default,Itsuki,0000,0000,0000,,and the princess found a room somewhere.
+Dialogue: 0,0:13:19.32,0:13:21.09,Default,Itsuki,0000,0000,0000,,I hear she likes the men.
+Dialogue: 0,0:13:21.09,0:13:24.00,Default,Gonda,0000,0000,0000,,Hey Keisuke-san, not a good idea!
+Dialogue: 0,0:13:24.00,0:13:26.21,Default,Itsuki,0000,0000,0000,,I'm only kidding.
+Dialogue: 0,0:13:26.21,0:13:30.93,italics,Rika,0000,0000,0000,,Good idea or not, Ohara-kun \Nisn't my lover or anything.
+Dialogue: 0,0:13:30.93,0:13:35.31,sign_generic,text (top link),0000,0000,0000,,{\an7\bord0\p1\fscy220\alpha&H80&\c&HFDFFFD&}m 0 0 l 200 0 200 120 0 120
+Dialogue: 1,0:13:30.93,0:13:35.31,sign_generic,text (top link),0000,0000,0000,,{\an7\fs15\bord0\c&HBD3871&\pos(18.889,18.889)}Claudia Maria von Liechtbourg\N- Miipedia
+Dialogue: 1,0:13:30.93,0:13:35.31,sign_generic,text (2nd link),0000,0000,0000,,{\an7\fs15\bord0\c&HBD3871&\pos(19.778,58.889)}6 things we'd like to know \Nabout Princess Claudia
+Dialogue: 1,0:13:30.93,0:13:35.31,sign_generic,text (3rd link),0000,0000,0000,,{\an7\fs15\bord0\c&HBD3871&\pos(20.667,97.111)}Dramatic Princess Claudia \Ngoes to Japan
+Dialogue: 0,0:13:30.93,0:13:35.31,italics,Rika,0000,0000,0000,,I have this page open for work research.
+Dialogue: 1,0:13:31.69,0:13:35.31,sign_generic,text (4th link),0000,0000,0000,,{\an7\fs15\bord0\c&HBD3871&\pos(21.556,136.222)}News flash about\N Liechtbourg's Princess Claudia
+Dialogue: 1,0:13:33.14,0:13:35.31,sign_generic,text (5th link),0000,0000,0000,,{\an7\fs15\bord0\c&HBD3871&\pos(22.444,174.444)}Princess Claudia's social \Nmedia; photo feature
+Dialogue: 1,0:13:34.27,0:13:35.31,sign_generic,text (6th link),0000,0000,0000,,{\an7\fs15\bord0\c&HBD3871&\pos(23.333,214.444)}Princess Claudia of \NLiechtbourg goes to Japan\N (Wi News)
+Dialogue: 0,0:13:35.31,0:13:37.83,italics,Rika,0000,0000,0000,,It doesn't matter to me at all.
+Dialogue: 0,0:13:38.32,0:13:39.67,Default,Claudia,0000,0000,0000,,Magi-Magi!
+Dialogue: 0,0:13:39.67,0:13:42.78,Default,Claudia,0000,0000,0000,,Magical Charge! Sailor Witch Super!
+Dialogue: 0,0:13:42.78,0:13:43.80,Default,Takuya,0000,0000,0000,,Yay.
+Dialogue: 0,0:13:43.80,0:13:46.57,Default,Claudia,0000,0000,0000,,Super has a different pose \Nthan the original series.
+Dialogue: 0,0:13:46.57,0:13:49.81,Default,Takuya,0000,0000,0000,,So, it's nighttime now. \NMaybe we should head back?
+Dialogue: 0,0:13:49.81,0:13:50.54,Default,Claudia,0000,0000,0000,,Nighttime!
+Dialogue: 0,0:13:50.54,0:13:53.16,sign_generic,text (green bottle),0000,0000,0000,,{\fnComic Sans MS\b1\bord1\c&H1F2B5D&\fs15\move(207.111,110,176,110)\3c&HCFCFD0&}Tasty \NTea
+Dialogue: 0,0:13:50.54,0:13:53.16,sign_generic,text (assorted bars),0000,0000,0000,,{\b1\c&HD2D2E2&\3c&H4F49A2&\bord1.5\fs13\shad2\4c&H42476D&\frz6.88\move(339.556,238.889,309.334,238.889)}Yum!
+Dialogue: 0,0:13:50.54,0:13:53.16,sign_generic,text (assorted bars),0000,0000,0000,,{\b1\c&HD2D2E2&\3c&H4F49A2&\bord1.5\fs13\shad2\4c&H42476D&\frz348.2\move(282.667,231.778,249.778,231.778)}Yum!
+Dialogue: 0,0:13:50.54,0:13:53.16,sign_generic,text (blue bottle),0000,0000,0000,,{\shad1\bord1\3c&HA2997F&\4c&HA2997F&\c&HF2ECE5&\fnTimes New Roman\fs12\frx344\fry314\frz343.6\move(296.889,37.111,265.778,37.111)}Natural Water
+Dialogue: 0,0:13:50.54,0:13:53.16,sign_generic,text (rightmost bag),0000,0000,0000,,{\b1\fs13\bord1.75\c&H3E48A0&\3c&HC4C4D2&\move(560.889,238.889,527.111,238.889)\frx24\fry2\frz314.4}Potato Chips
+Dialogue: 0,0:13:51.09,0:13:54.03,Default,Claudia,0000,0000,0000,,Oh, I had so much fun.
+Dialogue: 0,0:13:54.03,0:13:58.32,Default,Claudia,0000,0000,0000,,Thanks to you, today turned out \Nto be an important day for me.
+Dialogue: 0,0:13:58.32,0:14:00.84,italics,Takuya,0000,0000,0000,,I-I don't think it went {\i0}that{\i1} well.
+Dialogue: 0,0:14:01.24,0:14:03.50,italics,Takuya,0000,0000,0000,,But I'm glad she enjoyed it.
+Dialogue: 0,0:14:03.50,0:14:05.36,italics,Takuya,0000,0000,0000,,I'll finally be released.
+Dialogue: 0,0:14:05.36,0:14:07.47,italics,Takuya,0000,0000,0000,,It was so stressful!
+Dialogue: 0,0:14:07.47,0:14:08.81,Default,Claudia,0000,0000,0000,,Takuya.
+Dialogue: 0,0:14:09.39,0:14:12.64,Default,Claudia,0000,0000,0000,,There's one last place I'd like to go.
+Dialogue: 0,0:14:14.98,0:14:18.98,Default,Claudia,0000,0000,0000,,Please take me to your apartment.
+Dialogue: 0,0:14:34.34,0:14:38.59,italics,Rika,0000,0000,0000,,For some reason, here I am \Nat Ohara-kun's apartment.
+Dialogue: 0,0:14:38.59,0:14:43.30,italics,Rika,0000,0000,0000,,Even I have to wonder what \Na person like me is thinking.
+Dialogue: 0,0:14:43.75,0:14:47.09,italics,Rika,0000,0000,0000,,I just h-have something \NI'd like to give him.
+Dialogue: 0,0:14:48.32,0:14:52.47,italics,Rika,0000,0000,0000,,He's probably still doing the attendant gig, \Nso I'll put it in the mail slot.
+Dialogue: 0,0:14:54.48,0:14:57.03,italics,Rika,0000,0000,0000,,It doesn't fit. What now?
+Dialogue: 0,0:15:07.15,0:15:10.14,italics,Rika,0000,0000,0000,,It would be easier to understand \Nif I leave it in front of his door.
+Dialogue: 0,0:15:11.55,0:15:12.45,italics,Rika,0000,0000,0000,,Huh?
+Dialogue: 0,0:15:12.45,0:15:14.91,italics,Rika,0000,0000,0000,,He must be done with the gig.
+Dialogue: 0,0:15:17.21,0:15:19.90,Default,Claudia,0000,0000,0000,,Takuya! Please go!
+Dialogue: 0,0:15:21.89,0:15:23.28,Default,Claudia,0000,0000,0000,,Oh wow!
+Dialogue: 0,0:15:23.70,0:15:26.39,italics,Rika,0000,0000,0000,,Hold on! Peeping?! What am I thinking?!
+Dialogue: 0,0:15:26.39,0:15:27.66,italics,Rika,0000,0000,0000,,I'll just leave.
+Dialogue: 0,0:15:30.04,0:15:32.76,Default,Claudia,0000,0000,0000,,I love it. Wonderful!
+Dialogue: 0,0:15:35.68,0:15:39.28,italics,Rika,0000,0000,0000,,Princess Claudia?! \NWhy's she in a school uniform?!
+Dialogue: 0,0:15:40.67,0:15:44.19,flashback,Itsuki,0000,0000,0000,,Maybe Ohara-san and the princess \Nfound a room somewhere.
+Dialogue: 0,0:15:44.19,0:15:46.17,flashback,Komiya,0000,0000,0000,,I heard she likes to party.
+Dialogue: 0,0:15:46.17,0:15:49.20,flashback,Gonda,0000,0000,0000,,Celebs are incredible. \NAnd this, despite being married?
+Dialogue: 0,0:15:49.54,0:15:51.88,italics,Rika,0000,0000,0000,,No, there's no way.
+Dialogue: 0,0:15:51.88,0:15:55.62,italics,Rika,0000,0000,0000,,But this gig was supposed \Nto be about sightseeing.
+Dialogue: 0,0:15:55.62,0:15:59.18,flashback italics,Itsuki,0000,0000,0000,,Maybe Ohara-san and the princess \Nfound a room somewhere.
+Dialogue: 0,0:15:59.18,0:16:02.96,italics,Rika,0000,0000,0000,,No! No! No! Today was {\i0}supposed{\i1} \Nto be about sightseeing!
+Dialogue: 0,0:16:04.21,0:16:07.10,flashback italics,Itsuki,0000,0000,0000,,Maybe they found a room somewhere.
+Dialogue: 0,0:16:07.10,0:16:09.84,italics,Rika,0000,0000,0000,,Ohara-kun doesn't seem \Nlike that kind of person.
+Dialogue: 0,0:16:10.59,0:16:12.74,Default,Claudia,0000,0000,0000,,Takuya! There's someone there!
+Dialogue: 0,0:16:12.74,0:16:13.43,Default,Takuya,0000,0000,0000,,Huh?
+Dialogue: 0,0:16:14.94,0:16:17.17,Default,Takuya,0000,0000,0000,,There's no one there.
+Dialogue: 0,0:16:17.17,0:16:18.06,Default,Claudia,0000,0000,0000,,Oh.
+Dialogue: 0,0:16:18.52,0:16:20.84,Default,Takuya,0000,0000,0000,,It's a walkway outside. People pass by.
+Dialogue: 0,0:16:20.84,0:16:22.31,Default,Claudia,0000,0000,0000,,Oh, right.
+Dialogue: 0,0:16:23.78,0:16:25.82,Default,Claudia,0000,0000,0000,,I want to thank you, Takuya.
+Dialogue: 0,0:16:26.44,0:16:30.09,Default,Claudia,0000,0000,0000,,I really like your place here.
+Dialogue: 0,0:16:30.09,0:16:31.99,Default,Takuya,0000,0000,0000,,M-Much appreciated.
+Dialogue: 0,0:16:32.77,0:16:34.82,italics,Rika,0000,0000,0000,,It doesn't matter.
+Dialogue: 0,0:16:34.82,0:16:35.89,italics,Rika,0000,0000,0000,,I'm leaving.
+Dialogue: 0,0:16:36.79,0:16:40.92,italics,Rika,0000,0000,0000,,There must have been \Nsome unavoidable situation.
+Dialogue: 0,0:16:40.92,0:16:43.38,italics,Rika,0000,0000,0000,,He has to do what the princess requests.
+Dialogue: 0,0:16:44.11,0:16:47.82,italics,Rika,0000,0000,0000,,But Ohara-kun could have dropped me a line.
+Dialogue: 0,0:16:48.22,0:16:51.20,italics,Rika,0000,0000,0000,,W-Well, not that he's obligated to do so.
+Dialogue: 0,0:16:51.20,0:16:52.89,italics,Rika,0000,0000,0000,,And I chose to come here.
+Dialogue: 0,0:16:52.89,0:16:55.31,italics,Rika,0000,0000,0000,,But is there any need to \Nlet her into his apartment?
+Dialogue: 0,0:16:55.31,0:16:58.14,italics,Rika,0000,0000,0000,,Ohara-kun doesn't like having people over.
+Dialogue: 0,0:16:58.64,0:17:01.04,italics,Rika,0000,0000,0000,,I mean, I know she's a princess.
+Dialogue: 0,0:17:02.05,0:17:04.64,italics,Rika,0000,0000,0000,,Enough! Why am I thinking about this?!
+Dialogue: 0,0:17:04.64,0:17:05.89,italics,Rika,0000,0000,0000,,And on my hands and knees!
+Dialogue: 0,0:17:06.23,0:17:09.58,italics,Rika,0000,0000,0000,,I'm no good at thinking \Nthrough these things...
+Dialogue: 0,0:17:10.15,0:17:12.39,Default,Claudia,0000,0000,0000,,Takuya, what is this room?
+Dialogue: 0,0:17:12.39,0:17:14.95,Default,Takuya,0000,0000,0000,,Princess! Not that room!
+Dialogue: 0,0:17:25.96,0:17:27.26,Default,Rika,0000,0000,0000,,Sorry to intrude.
+Dialogue: 0,0:17:27.26,0:17:29.09,Default,Takuya,0000,0000,0000,,Honjoji-san?! What brings you here?!
+Dialogue: 0,0:17:31.47,0:17:36.47,Default,Rika,0000,0000,0000,,W-Well, I'm... not so good \Nat thinking about these things.
+Dialogue: 0,0:17:38.06,0:17:40.83,Default,Rika,0000,0000,0000,,You have trouble with this \Nsort of thing too, don't you?
+Dialogue: 0,0:17:40.83,0:17:42.76,Default,Takuya,0000,0000,0000,,Uh, yes. But—
+Dialogue: 0,0:17:42.76,0:17:46.15,Default,Rika,0000,0000,0000,,Please consider complications\N like this off limits.
+Dialogue: 0,0:17:46.15,0:17:47.41,Default,Takuya,0000,0000,0000,,U-Um...
+Dialogue: 0,0:17:47.41,0:17:51.15,Default,Rika,0000,0000,0000,,So, please stop letting other women \Ninto your apartment.
+Dialogue: 0,0:17:51.50,0:17:52.67,Default,Rika,0000,0000,0000,,All right?
+Dialogue: 0,0:17:53.15,0:17:55.41,Default,Takuya,0000,0000,0000,,S-Sure.
+Dialogue: 0,0:17:55.41,0:17:58.62,Default,Claudia,0000,0000,0000,,Oh! You must be Rika-san!
+Dialogue: 0,0:17:58.62,0:18:00.30,Default,Claudia,0000,0000,0000,,I finally get to meet you!
+Dialogue: 0,0:18:01.66,0:18:04.54,sign_generic,text (top),0000,0000,0000,,{\an7\frz343.5\move(170,10,170,70.444)}Sorry to bother you when you're busy. \NCan you spare some time...?
+Dialogue: 0,0:18:01.66,0:18:04.54,sign_generic,text (bottom),0000,0000,0000,,{\an7\frz342.6\move(110.445,125.555,110.445,182.444)}Sorry to keep texting you, but is it all right if I call you?
+Dialogue: 1,0:18:02.25,0:18:07.76,Default,Takuya,0000,0000,0000,,I tried contacting you a few times, but the \Nprincess was insistent about meeting you.
+Dialogue: 0,0:18:08.29,0:18:09.88,Default,Rika,0000,0000,0000,,I-I'm sorry!
+Dialogue: 0,0:18:09.88,0:18:12.09,Default,Rika,0000,0000,0000,,I didn't notice and caused \Nall this confusion!
+Dialogue: 0,0:18:12.09,0:18:15.64,Default,Takuya,0000,0000,0000,,It's okay. I should have just called you.
+Dialogue: 0,0:18:16.11,0:18:19.43,italics,Rika,0000,0000,0000,,I barged in here based on my own delusions.
+Dialogue: 0,0:18:19.43,0:18:21.98,italics,Rika,0000,0000,0000,,What a humiliating thing to do!
+Dialogue: 0,0:18:21.98,0:18:23.77,italics,Rika,0000,0000,0000,,I want to leave.
+Dialogue: 0,0:18:23.77,0:18:26.61,italics,Rika,0000,0000,0000,,I want to go straight home, \Nforget all this, and go to sleep.
+Dialogue: 0,0:18:29.65,0:18:32.95,flashback,Takuya,0000,0000,0000,,Princess, I can't take you to my place.
+Dialogue: 0,0:18:33.44,0:18:36.78,flashback,Takuya,0000,0000,0000,,I-I'm engaged to someone.
+Dialogue: 0,0:18:38.79,0:18:42.78,Default,Claudia,0000,0000,0000,,Takuya said he could show me his place \Nif you were there too,
+Dialogue: 0,0:18:42.78,0:18:44.71,Default,Claudia,0000,0000,0000,,so I had him invite you to join us.
+Dialogue: 0,0:18:44.71,0:18:47.67,Default,Claudia,0000,0000,0000,,He truly is a faithful person.
+Dialogue: 0,0:18:47.67,0:18:50.96,Default,Claudia,0000,0000,0000,,He really takes you into \Nconsideration as his fiancée.
+Dialogue: 0,0:18:51.88,0:18:54.11,Default,Rika,0000,0000,0000,,D-Don't use words like "fiancée"!
+Dialogue: 0,0:18:54.11,0:18:55.94,Default,Takuya,0000,0000,0000,,It just sounds so...
+Dialogue: 0,0:18:58.18,0:18:59.88,Default,Claudia,0000,0000,0000,,I see now.
+Dialogue: 0,0:18:59.88,0:19:03.81,Default,Claudia,0000,0000,0000,,So, this is how a regular \Nmarried couple live.
+Dialogue: 0,0:19:05.33,0:19:10.32,Default,Claudia,0000,0000,0000,,I'm actually thinking of leaving \Nthe Liechtbourg royal family.
+Dialogue: 0,0:19:11.17,0:19:12.07,Default,both,0000,0000,0000,,What?!
+Dialogue: 0,0:19:12.55,0:19:15.61,Default,Claudia,0000,0000,0000,,I'm going to be candid with you two.
+Dialogue: 0,0:19:15.61,0:19:21.58,Default,Claudia,0000,0000,0000,,I have a lover, and we swore long ago\Nto spend our futures together.
+Dialogue: 0,0:19:21.58,0:19:24.58,Default,Takuya,0000,0000,0000,,And they're not your current spouse?
+Dialogue: 0,0:19:25.86,0:19:28.54,Default,Claudia,0000,0000,0000,,This is my beloved.
+Dialogue: 0,0:19:28.94,0:19:31.60,Default,Claudia,0000,0000,0000,,This person is your lover?
+Dialogue: 0,0:19:31.60,0:19:33.55,Default,Claudia,0000,0000,0000,,Yes, her name is Marie.
+Dialogue: 0,0:19:34.21,0:19:39.05,Default,Claudia,0000,0000,0000,,The love we share for each other is genuine.
+Dialogue: 0,0:19:39.52,0:19:43.89,Default,Claudia,0000,0000,0000,,But I also have my position \Nas princess to consider,
+Dialogue: 0,0:19:43.89,0:19:46.45,Default,Claudia,0000,0000,0000,,and I started a family for my country's sake.
+Dialogue: 0,0:19:46.45,0:19:48.57,Default,Claudia,0000,0000,0000,,I believed it was the right thing to do.
+Dialogue: 0,0:19:48.90,0:19:52.90,Default,Claudia,0000,0000,0000,,But as the years go by, \NI've started to think
+Dialogue: 0,0:19:53.23,0:19:55.15,Default,Claudia,0000,0000,0000,,about the meaning of marriage.
+Dialogue: 0,0:19:55.15,0:19:59.65,Default,Claudia,0000,0000,0000,,Even if I weren't married, it changes \Nnothing for the country or its people.
+Dialogue: 0,0:19:59.65,0:20:06.08,Default,Claudia,0000,0000,0000,,So I want to pass \Nthe years with the one I love.
+Dialogue: 0,0:20:06.08,0:20:09.30,Default,Claudia,0000,0000,0000,,Two people who love each other \Nshare their lives together.
+Dialogue: 0,0:20:09.71,0:20:13.93,Default,Claudia,0000,0000,0000,,I want a simple and \Ngenuine marriage like that.
+Dialogue: 0,0:20:14.34,0:20:15.90,Default,Claudia,0000,0000,0000,,Like the two of you.
+Dialogue: 0,0:20:16.59,0:20:18.09,Default,Rika,0000,0000,0000,,I-I see.
+Dialogue: 0,0:20:18.62,0:20:23.81,Default,Claudia,0000,0000,0000,,You're like a lovely couple \Nright out of a story.
+Dialogue: 0,0:20:24.12,0:20:26.88,Default,Claudia,0000,0000,0000,,You inspire me with love and courage.
+Dialogue: 0,0:20:26.88,0:20:28.15,Default,Rika,0000,0000,0000,,You exaggerate!
+Dialogue: 0,0:20:28.15,0:20:29.81,Default,Takuya,0000,0000,0000,,W-Well, that's...
+Dialogue: 0,0:20:31.60,0:20:35.98,Default,Claudia,0000,0000,0000,,I spend all my time around men \Nso I don't worry Marie.
+Dialogue: 0,0:20:35.98,0:20:39.42,Default,Claudia,0000,0000,0000,,Because of that, they say I fool around \Nwith men and party all the time!
+Dialogue: 0,0:20:39.42,0:20:42.71,Default,Claudia,0000,0000,0000,,Men try to hit on me everywhere \NI go, it's such a pain!
+Dialogue: 0,0:20:42.71,0:20:44.62,top,Claudia,0000,0000,0000,,I can't stand it!
+Dialogue: 0,0:20:42.71,0:20:44.92,italics,Takuya,0000,0000,0000,,Now it all makes sense.
+Dialogue: 0,0:20:48.04,0:20:52.92,Default,Claudia,0000,0000,0000,,Someday, I'd like to be happy like you two,
+Dialogue: 0,0:20:52.92,0:20:56.25,Default,Claudia,0000,0000,0000,,not as a princess, but as a person.
+Dialogue: 0,0:20:57.25,0:20:59.59,Default,Claudia,0000,0000,0000,,Today meant a lot to me.
+Dialogue: 0,0:21:00.10,0:21:01.28,Default,Claudia,0000,0000,0000,,Thank you.
+Dialogue: 0,0:21:10.66,0:21:14.06,Default,Rika,0000,0000,0000,,Um, is it okay not to tell her the truth?
+Dialogue: 0,0:21:14.35,0:21:16.18,Default,Takuya,0000,0000,0000,,I think it's fine.
+Dialogue: 0,0:21:16.80,0:21:19.30,Default,Takuya,0000,0000,0000,,She'd probably reach the same \Nconclusion no matter what we say.
+Dialogue: 0,0:21:21.18,0:21:22.81,Default,Rika,0000,0000,0000,,I'm sorry about today.
+Dialogue: 0,0:21:22.81,0:21:24.27,Default,Rika,0000,0000,0000,,Please forget all about it.
+Dialogue: 0,0:21:24.27,0:21:28.08,Default,Takuya,0000,0000,0000,,Uh, you didn't do anything \Nyou need to apologize for.
+Dialogue: 0,0:21:29.73,0:21:32.13,Default,Takuya,0000,0000,0000,,Was there some reason you came over?
+Dialogue: 0,0:21:32.81,0:21:35.03,Default,Takuya,0000,0000,0000,,You hadn't looked at your smartphone.
+Dialogue: 0,0:21:35.03,0:21:37.83,Default,Takuya,0000,0000,0000,,Did you come here to do something else?
+Dialogue: 0,0:21:41.91,0:21:43.01,Default,Rika,0000,0000,0000,,It was this.
+Dialogue: 0,0:21:43.50,0:21:45.26,Default,Rika,0000,0000,0000,,I thought I'd give it to you.
+Dialogue: 0,0:21:49.22,0:21:51.77,Default,Takuya,0000,0000,0000,,A frog-shaped stone?
+Dialogue: 0,0:21:52.07,0:21:57.63,Default,Rika,0000,0000,0000,,Your father was talking about frogs, \Nso I thought I'd give you this.
+Dialogue: 0,0:21:58.05,0:22:00.68,Default,Rika,0000,0000,0000,,Collecting stones is a hobby of mine.
+Dialogue: 0,0:22:00.68,0:22:02.99,Default,Takuya,0000,0000,0000,,Th-Thank you.
+Dialogue: 0,0:22:03.33,0:22:07.41,italics,Rika,0000,0000,0000,,I came here to give him this silly thing \Nand wound up humiliating myself.
+Dialogue: 0,0:22:07.41,0:22:08.77,italics,Rika,0000,0000,0000,,I'll never do it again.
+Dialogue: 0,0:22:09.44,0:22:11.74,Default,Rika,0000,0000,0000,,W-Well, if you'll excuse me.
+Dialogue: 0,0:22:11.74,0:22:13.08,Default,Takuya,0000,0000,0000,,S-Sure.
+Dialogue: 0,0:22:13.69,0:22:17.39,italics,Rika,0000,0000,0000,,Oh, what if my face was all red?
+Dialogue: 0,0:22:17.84,0:22:20.41,italics,Rika,0000,0000,0000,,I'll hurry home and forget all about this.
+Dialogue: 0,0:22:23.24,0:22:24.30,italics,Takuya,0000,0000,0000,,Honjoji-san.
+Dialogue: 0,0:22:25.28,0:22:27.93,italicstop,Takuya,0000,0000,0000,,She does the cutest things.
+Dialogue: 0,0:22:28.81,0:22:32.31,italics,Takuya,0000,0000,0000,,If I were to marry her...
+Dialogue: 0,0:22:34.56,0:22:36.86,italics,Takuya,0000,0000,0000,,I'll take good care of this.
+Dialogue: 0,0:22:50.08,0:22:52.57,Default,Claudia,0000,0000,0000,,Let's become happy together!
+

@@ -1,0 +1,509 @@
+[Script Info]
+Title: English (US)
+ScaledBorderAndShadow: yes
+Original Script: mbsjp  [http://www.crunchyroll.com/user/mbsjp]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: DefaultItalics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: DefaultTop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: DefaultItalicsTop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: FlashbackItalics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: FlashbackTop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0018,0
+Style: FlashbackItalicsTop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Signs,Arial,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0030,0030,0010,0
+Style: Signs_EpTitle,Verdana,18,&H00FFFFFF,&H000000FF,&H00575047,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,3,0030,0030,0010,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.81,0:00:03.00,Default,Ami,0000,0000,0000,,Are you ready to order?
+Dialogue: 0,0:00:03.84,0:00:06.27,Default,Kid,0000,0000,0000,,That lady's dressed funny!
+Dialogue: 0,0:00:07.63,0:00:10.76,Signs,Text,0000,0000,0000,,{\alpha&H33&\an7\bord0\blur0.2\p1\pos(295.5,14)\c&HD3A95A&\fscx332\fscy147}m 0 0 l 100 0 100 100 0 100
+Dialogue: 1,0:00:07.63,0:00:10.76,Signs,Text,0000,0000,0000,,{\an9\fs16\bord2\c&H569A75&\3c&H7DF4A6&\pos(612,25)}Glad it's coming along so well.\N\N\N\N\N\N\NWe're off that day, so we'll stop by.
+Dialogue: 1,0:00:07.63,0:00:10.76,Signs,Text,0000,0000,0000,,{\an7\fs16\bord2\c&H919191&\3c&HE7F3EE&\pos(310,49)}We'll be able to hold our\Npre-opening this Thursday!\N\N\N\N\NPre-opening tomorrow as planned!\NHope to see all of the Familia crew there!
+Dialogue: 0,0:00:07.90,0:00:10.76,Default,Hayato,0000,0000,0000,,Ririka and the other girls are \Nhaving their pre-opening, huh?
+Dialogue: 0,0:00:11.18,0:00:15.38,Default,Hayato,0000,0000,0000,,We have nothing left in savings, \Nand our local rival is coming back.
+Dialogue: 0,0:00:15.77,0:00:18.82,Default,Hayato,0000,0000,0000,,Maybe I was too quick to help her...
+Dialogue: 0,0:00:18.82,0:00:21.64,Default,Ami,0000,0000,0000,,Hayacchi! What're you grumbling about?
+Dialogue: 0,0:00:22.16,0:00:25.27,Default,Hayato,0000,0000,0000,,Must be nice not to have a \Ncare in the world like you.
+Dialogue: 0,0:00:25.52,0:00:28.09,Default,Ami,0000,0000,0000,,A hero of justice has nothing to worry about!
+Dialogue: 0,0:00:29.71,0:00:32.36,Default,Ami,0000,0000,0000,,I'll protect the peace in our world!
+Dialogue: 0,0:00:32.90,0:00:35.78,Signs,Text,0000,0000,0000,,{\t(27,2864,\fscx85.43\fscy85.43)\fs36\fnTimes New Roman\c&H2D2745&\move(322,108.5,321.67,119.05,27,2864)}Chiyoda Diner
+Dialogue: 0,0:00:34.00,0:00:35.78,Default,Hayato,0000,0000,0000,,"Chiyoda Diner"?
+Dialogue: 0,0:00:36.03,0:00:37.71,Default,Shiragiku,0000,0000,0000,,It looks...
+Dialogue: 0,0:00:37.71,0:00:40.03,Default,Riho,0000,0000,0000,,...a lot different now, huh?
+Dialogue: 0,0:00:43.74,0:00:45.47,Default,Five,0000,0000,0000,,Come on in!
+Dialogue: 0,0:00:45.47,0:00:48.72,Default,Five,0000,0000,0000,,Welcome to Chiyoda Diner!
+Dialogue: 0,0:01:10.65,0:01:12.69,Signs,Title,0000,0000,0000,,{\q2\fad(815,1)\blur0.2\fnGeorgia\b0\pos(320,100)\fsp8\t(22,1320,0.3,\fsp0)\c&H1600E9&}T{\c&H000000&}he {\c&H9EA72C&}C{\c&H000000&}afé {\c&H21BBFA&}T{\c&H000000&}errace and {\c&HAB80F1&}I{\c&H000000&}ts {\c&H89C36D&}G{\c&H000000&}oddesses
+Dialogue: 0,0:02:19.55,0:02:22.19,DefaultTop,Ririka,0000,0000,0000,,Today is Chiyoda Diner's pre-opening day!
+Dialogue: 0,0:02:19.55,0:02:23.51,Signs_EpTitle,Text,0000,0000,0000,,{\fad(200,1)\move(606,304,606,316,1,200)\pos(610,350)\alpha&H00&}E{\alpha&HFF&}pisode 17: A Hot Spring Trip for the Familia Party
+Dialogue: 0,0:02:19.56,0:02:23.51,Signs_EpTitle,Text,0000,0000,0000,,{\fad(200,1)\move(606,304,606,316,1,200)\pos(610,350)\alpha&HFF&}E{\alpha&H00&}p{\alpha&HFF&}isode 17: A Hot Spring Trip for the Familia Party
+Dialogue: 0,0:02:19.58,0:02:23.51,Signs_EpTitle,Text,0000,0000,0000,,{\fad(200,1)\move(606,304,606,316,1,200)\pos(610,350)\alpha&HFF&}Ep{\alpha&H00&}i{\alpha&HFF&}sode 17: A Hot Spring Trip for the Familia Party
+Dialogue: 0,0:02:19.60,0:02:23.51,Signs_EpTitle,Text,0000,0000,0000,,{\fad(200,1)\move(606,304,606,316,1,200)\pos(610,350)\alpha&HFF&}Epi{\alpha&H00&}s{\alpha&HFF&}ode 17: A Hot Spring Trip for the Familia Party
+Dialogue: 0,0:02:19.62,0:02:23.51,Signs_EpTitle,Text,0000,0000,0000,,{\fad(200,1)\move(606,304,606,316,1,200)\pos(610,350)\alpha&HFF&}Epis{\alpha&H00&}o{\alpha&HFF&}de 17: A Hot Spring Trip for the Familia Party
+Dialogue: 0,0:02:19.63,0:02:23.51,Signs_EpTitle,Text,0000,0000,0000,,{\fad(200,1)\move(606,304,606,316,1,200)\pos(610,350)\alpha&HFF&}Episo{\alpha&H00&}d{\alpha&HFF&}e 17: A Hot Spring Trip for the Familia Party
+Dialogue: 0,0:02:19.65,0:02:23.51,Signs_EpTitle,Text,0000,0000,0000,,{\fad(200,1)\move(606,304,606,316,1,200)\pos(610,350)\alpha&HFF&}Episod{\alpha&H00&}e{\alpha&HFF&} 17: A Hot Spring Trip for the Familia Party
+Dialogue: 0,0:02:19.67,0:02:23.51,Signs_EpTitle,Text,0000,0000,0000,,{\fad(200,1)\move(606,304,606,316,1,200)\pos(610,350)\alpha&HFF&}Episode {\alpha&H00&}1{\alpha&HFF&}7: A Hot Spring Trip for the Familia Party
+Dialogue: 0,0:02:19.69,0:02:23.51,Signs_EpTitle,Text,0000,0000,0000,,{\fad(200,1)\move(606,304,606,316,1,200)\pos(610,350)\alpha&HFF&}Episode 1{\alpha&H00&}7{\alpha&HFF&}: A Hot Spring Trip for the Familia Party
+Dialogue: 0,0:02:19.71,0:02:23.51,Signs_EpTitle,Text,0000,0000,0000,,{\fad(200,1)\move(606,304,606,316,1,200)\pos(610,350)\alpha&HFF&}Episode 17{\alpha&H00&}:{\alpha&HFF&} A Hot Spring Trip for the Familia Party
+Dialogue: 0,0:02:19.72,0:02:23.51,Signs_EpTitle,Text,0000,0000,0000,,{\fad(200,1)\move(606,304,606,316,1,200)\pos(610,350)\alpha&HFF&}Episode 17: {\alpha&H00&}A{\alpha&HFF&} Hot Spring Trip for the Familia Party
+Dialogue: 0,0:02:19.74,0:02:23.51,Signs_EpTitle,Text,0000,0000,0000,,{\fad(200,1)\move(606,304,606,316,1,200)\pos(610,350)\alpha&HFF&}Episode 17: A {\alpha&H00&}H{\alpha&HFF&}ot Spring Trip for the Familia Party
+Dialogue: 0,0:02:19.76,0:02:23.51,Signs_EpTitle,Text,0000,0000,0000,,{\fad(200,1)\move(606,304,606,316,1,200)\pos(610,350)\alpha&HFF&}Episode 17: A H{\alpha&H00&}o{\alpha&HFF&}t Spring Trip for the Familia Party
+Dialogue: 0,0:02:19.78,0:02:23.51,Signs_EpTitle,Text,0000,0000,0000,,{\fad(200,1)\move(606,304,606,316,1,200)\pos(610,350)\alpha&HFF&}Episode 17: A Ho{\alpha&H00&}t{\alpha&HFF&} Spring Trip for the Familia Party
+Dialogue: 0,0:02:19.80,0:02:23.51,Signs_EpTitle,Text,0000,0000,0000,,{\fad(200,1)\move(606,304,606,316,1,200)\pos(610,350)\alpha&HFF&}Episode 17: A Hot {\alpha&H00&}S{\alpha&HFF&}pring Trip for the Familia Party
+Dialogue: 0,0:02:19.81,0:02:23.51,Signs_EpTitle,Text,0000,0000,0000,,{\fad(200,1)\move(606,304,606,316,1,200)\pos(610,350)\alpha&HFF&}Episode 17: A Hot S{\alpha&H00&}p{\alpha&HFF&}ring Trip for the Familia Party
+Dialogue: 0,0:02:19.83,0:02:23.51,Signs_EpTitle,Text,0000,0000,0000,,{\fad(200,1)\move(606,304,606,316,1,200)\pos(610,350)\alpha&HFF&}Episode 17: A Hot Sp{\alpha&H00&}r{\alpha&HFF&}ing Trip for the Familia Party
+Dialogue: 0,0:02:19.85,0:02:23.51,Signs_EpTitle,Text,0000,0000,0000,,{\fad(200,1)\move(606,304,606,316,1,200)\pos(610,350)\alpha&HFF&}Episode 17: A Hot Spr{\alpha&H00&}i{\alpha&HFF&}ng Trip for the Familia Party
+Dialogue: 0,0:02:19.87,0:02:23.51,Signs_EpTitle,Text,0000,0000,0000,,{\fad(200,1)\move(606,304,606,316,1,200)\pos(610,350)\alpha&HFF&}Episode 17: A Hot Spri{\alpha&H00&}n{\alpha&HFF&}g Trip for the Familia Party
+Dialogue: 0,0:02:19.88,0:02:23.51,Signs_EpTitle,Text,0000,0000,0000,,{\fad(200,1)\move(606,304,606,316,1,200)\pos(610,350)\alpha&HFF&}Episode 17: A Hot Sprin{\alpha&H00&}g{\alpha&HFF&} Trip for the Familia Party
+Dialogue: 0,0:02:19.90,0:02:23.51,Signs_EpTitle,Text,0000,0000,0000,,{\fad(200,1)\move(606,304,606,316,1,200)\pos(610,350)\alpha&HFF&}Episode 17: A Hot Spring {\alpha&H00&}T{\alpha&HFF&}rip for the Familia Party
+Dialogue: 0,0:02:19.92,0:02:23.51,Signs_EpTitle,Text,0000,0000,0000,,{\fad(200,1)\move(606,304,606,316,1,200)\pos(610,350)\alpha&HFF&}Episode 17: A Hot Spring T{\alpha&H00&}r{\alpha&HFF&}ip for the Familia Party
+Dialogue: 0,0:02:19.94,0:02:23.51,Signs_EpTitle,Text,0000,0000,0000,,{\fad(200,1)\move(606,304,606,316,1,200)\pos(610,350)\alpha&HFF&}Episode 17: A Hot Spring Tr{\alpha&H00&}i{\alpha&HFF&}p for the Familia Party
+Dialogue: 0,0:02:19.96,0:02:23.51,Signs_EpTitle,Text,0000,0000,0000,,{\fad(200,1)\move(606,304,606,316,1,200)\pos(610,350)\alpha&HFF&}Episode 17: A Hot Spring Tri{\alpha&H00&}p{\alpha&HFF&} for the Familia Party
+Dialogue: 0,0:02:19.97,0:02:23.51,Signs_EpTitle,Text,0000,0000,0000,,{\fad(200,1)\move(606,304,606,316,1,200)\pos(610,350)\alpha&HFF&}Episode 17: A Hot Spring Trip {\alpha&H00&}f{\alpha&HFF&}or the Familia Party
+Dialogue: 0,0:02:19.99,0:02:23.51,Signs_EpTitle,Text,0000,0000,0000,,{\fad(200,1)\move(606,304,606,316,1,200)\pos(610,350)\alpha&HFF&}Episode 17: A Hot Spring Trip f{\alpha&H00&}o{\alpha&HFF&}r the Familia Party
+Dialogue: 0,0:02:20.01,0:02:23.51,Signs_EpTitle,Text,0000,0000,0000,,{\fad(200,1)\move(606,304,606,316,1,200)\pos(610,350)\alpha&HFF&}Episode 17: A Hot Spring Trip fo{\alpha&H00&}r{\alpha&HFF&} the Familia Party
+Dialogue: 0,0:02:20.03,0:02:23.51,Signs_EpTitle,Text,0000,0000,0000,,{\fad(200,1)\move(606,304,606,316,1,200)\pos(610,350)\alpha&HFF&}Episode 17: A Hot Spring Trip for {\alpha&H00&}t{\alpha&HFF&}he Familia Party
+Dialogue: 0,0:02:20.05,0:02:23.51,Signs_EpTitle,Text,0000,0000,0000,,{\fad(200,1)\move(606,304,606,316,1,200)\pos(610,350)\alpha&HFF&}Episode 17: A Hot Spring Trip for t{\alpha&H00&}h{\alpha&HFF&}e Familia Party
+Dialogue: 0,0:02:20.06,0:02:23.51,Signs_EpTitle,Text,0000,0000,0000,,{\fad(200,1)\move(606,304,606,316,1,200)\pos(610,350)\alpha&HFF&}Episode 17: A Hot Spring Trip for th{\alpha&H00&}e{\alpha&HFF&} Familia Party
+Dialogue: 0,0:02:20.08,0:02:23.51,Signs_EpTitle,Text,0000,0000,0000,,{\fad(200,1)\move(606,304,606,316,1,200)\pos(610,350)\alpha&HFF&}Episode 17: A Hot Spring Trip for the {\alpha&H00&}F{\alpha&HFF&}amilia Party
+Dialogue: 0,0:02:20.10,0:02:23.51,Signs_EpTitle,Text,0000,0000,0000,,{\fad(200,1)\move(606,304,606,316,1,200)\pos(610,350)\alpha&HFF&}Episode 17: A Hot Spring Trip for the F{\alpha&H00&}a{\alpha&HFF&}milia Party
+Dialogue: 0,0:02:20.12,0:02:23.51,Signs_EpTitle,Text,0000,0000,0000,,{\fad(200,1)\move(606,304,606,316,1,200)\pos(610,350)\alpha&HFF&}Episode 17: A Hot Spring Trip for the Fa{\alpha&H00&}m{\alpha&HFF&}ilia Party
+Dialogue: 0,0:02:20.13,0:02:23.51,Signs_EpTitle,Text,0000,0000,0000,,{\fad(200,1)\move(606,304,606,316,1,200)\pos(610,350)\alpha&HFF&}Episode 17: A Hot Spring Trip for the Fam{\alpha&H00&}i{\alpha&HFF&}lia Party
+Dialogue: 0,0:02:20.15,0:02:23.51,Signs_EpTitle,Text,0000,0000,0000,,{\fad(200,1)\move(606,304,606,316,1,200)\pos(610,350)\alpha&HFF&}Episode 17: A Hot Spring Trip for the Fami{\alpha&H00&}l{\alpha&HFF&}ia Party
+Dialogue: 0,0:02:20.17,0:02:23.51,Signs_EpTitle,Text,0000,0000,0000,,{\fad(200,1)\move(606,304,606,316,1,200)\pos(610,350)\alpha&HFF&}Episode 17: A Hot Spring Trip for the Famil{\alpha&H00&}i{\alpha&HFF&}a Party
+Dialogue: 0,0:02:20.19,0:02:23.51,Signs_EpTitle,Text,0000,0000,0000,,{\fad(200,1)\move(606,304,606,316,1,200)\pos(610,350)\alpha&HFF&}Episode 17: A Hot Spring Trip for the Famili{\alpha&H00&}a{\alpha&HFF&} Party
+Dialogue: 0,0:02:20.21,0:02:23.51,Signs_EpTitle,Text,0000,0000,0000,,{\fad(200,1)\move(606,304,606,316,1,200)\pos(610,350)\alpha&HFF&}Episode 17: A Hot Spring Trip for the Familia {\alpha&H00&}P{\alpha&HFF&}arty
+Dialogue: 0,0:02:20.22,0:02:23.51,Signs_EpTitle,Text,0000,0000,0000,,{\fad(200,1)\move(606,304,606,316,1,200)\pos(610,350)\alpha&HFF&}Episode 17: A Hot Spring Trip for the Familia P{\alpha&H00&}a{\alpha&HFF&}rty
+Dialogue: 0,0:02:20.24,0:02:23.51,Signs_EpTitle,Text,0000,0000,0000,,{\fad(200,1)\move(606,304,606,316,1,200)\pos(610,350)\alpha&HFF&}Episode 17: A Hot Spring Trip for the Familia Pa{\alpha&H00&}r{\alpha&HFF&}ty
+Dialogue: 0,0:02:20.26,0:02:23.51,Signs_EpTitle,Text,0000,0000,0000,,{\fad(200,1)\move(606,304,606,316,1,200)\pos(610,350)\alpha&HFF&}Episode 17: A Hot Spring Trip for the Familia Par{\alpha&H00&}t{\alpha&HFF&}y
+Dialogue: 0,0:02:20.28,0:02:23.51,Signs_EpTitle,Text,0000,0000,0000,,{\fad(200,1)\move(606,304,606,316,1,200)\pos(610,350)\alpha&HFF&}Episode 17: A Hot Spring Trip for the Familia Part{\alpha&H00&}y
+Dialogue: 0,0:02:22.19,0:02:23.51,DefaultTop,Ririka,0000,0000,0000,,Try these, guys!
+Dialogue: 0,0:02:23.51,0:02:25.64,Default,Ouka,0000,0000,0000,,Wow, it all looks great!
+Dialogue: 0,0:02:26.61,0:02:29.14,Default,Hayato,0000,0000,0000,,So you decided on a Japanese-style set menu?
+Dialogue: 0,0:02:29.41,0:02:32.02,Default,Ririka,0000,0000,0000,,Now there'll be no overlap with Familia.
+Dialogue: 0,0:02:32.02,0:02:34.21,Default,Ami,0000,0000,0000,,Let's dig in!
+Dialogue: 0,0:02:34.21,0:02:37.53,Default,Hayato,0000,0000,0000,,I kinda feel bad for making you work around us.
+Dialogue: 0,0:02:37.53,0:02:39.04,Default,Ririka,0000,0000,0000,,Don't worry about it.
+Dialogue: 0,0:02:39.04,0:02:42.66,Default,Ririka,0000,0000,0000,,Moemi-chan says she's better \Nat making Japanese food, anyway.
+Dialogue: 0,0:02:43.03,0:02:48.79,Default,Ririka,0000,0000,0000,,Plus, we're on good terms with the fishmonger \Nand the ladies at the farmers' market now.
+Dialogue: 0,0:02:48.79,0:02:51.17,Signs,Text,0000,0000,0000,,{\fs24\fnArial Black\c&HBAB37A&\3c&HF0F7EF&\bord2}Miura {\c&H9186B0&}Mikan Picking\N{\fs18\c&HBAB37A&}Fresh Vegetables\N{\fs24\c&H9186B0&}Miura Farmers' Market
+Dialogue: 0,0:02:49.06,0:02:54.67,Default,Ririka,0000,0000,0000,,We thought they'd be happier to support a \Nrestaurant that uses fresh, local ingredients.
+Dialogue: 0,0:02:56.04,0:02:57.30,Default,Ami,0000,0000,0000,,Nyummy!
+Dialogue: 0,0:02:57.91,0:02:59.83,Default,Shiragiku,0000,0000,0000,,It really is good.
+Dialogue: 0,0:02:59.83,0:03:02.68,Default,Shiragiku,0000,0000,0000,,Moemi-chan has the skills of a professional.
+Dialogue: 0,0:03:02.68,0:03:07.68,Default,Mao,0000,0000,0000,,Her parents actually run a Japanese \Nrestaurant called Souya Kadan.
+Dialogue: 0,0:03:07.97,0:03:12.19,Default,Shiragiku,0000,0000,0000,,What?! You mean the famous traditional \Nrestaurant that's been around since Edo times?
+Dialogue: 0,0:03:12.81,0:03:13.19,Signs,Text,0000,0000,0000,,{\fs32\fnTimes New Roman\c&H504839&\3c&HFDFFFD&\an5\pos(320,30)}Sou{\alpha&HFF&}ya Kadan
+Dialogue: 0,0:03:12.92,0:03:16.18,Default,Mao,0000,0000,0000,,"I've been helping them out since I was little!"
+Dialogue: 0,0:03:13.19,0:03:13.94,Signs,Text,0000,0000,0000,,{\fs32\fnTimes New Roman\c&H504839&\3c&HFDFFFD&\an5\pos(320,30)}Souya {\alpha&HFF&}Kadan
+Dialogue: 0,0:03:13.94,0:03:14.15,Signs,Text,0000,0000,0000,,{\fs32\fnTimes New Roman\c&H504839&\3c&HFDFFFD&\an5\pos(320,30)}Souya Ka{\alpha&HFF&}dan
+Dialogue: 0,0:03:14.15,0:03:17.32,Signs,Text,0000,0000,0000,,{\fs32\fnTimes New Roman\c&H504839&\3c&HFDFFFD&\an5\t(1565,1732,\blur0.6\alpha&H33&)\pos(320,30)}Souya Kadan
+Dialogue: 1,0:03:15.81,0:03:17.32,Signs,Text,0000,0000,0000,,{\pos(320,30)\q2\fs32\fnTimes New Roman\c&H504839&\3c&HFDFFFD&\blur0.6\alpha&H99&\an5\t(30,155,\fscx150\fscy150)\t(155,1490,\fscx100\fscy100)}Souya Kadan
+Dialogue: 0,0:03:16.18,0:03:17.32,Default,Mao,0000,0000,0000,,...she said.
+Dialogue: 0,0:03:17.58,0:03:19.88,Default,Shiragiku,0000,0000,0000,,Moemi-chan's really amazing!
+Dialogue: 0,0:03:19.88,0:03:22.59,Default,Mao,0000,0000,0000,,Yeah, she is, but...
+Dialogue: 0,0:03:22.59,0:03:24.82,Default,Hayato,0000,0000,0000,,Is there some kind of problem?
+Dialogue: 0,0:03:25.28,0:03:28.58,Default,Moemi,0000,0000,0000,,I told you that filtering bonito dashi \Nproduces a bitter taste,
+Dialogue: 0,0:03:28.58,0:03:32.58,Default,Moemi,0000,0000,0000,,and that's why you shouldn't \Nstrain it, Hekiru-san.
+Dialogue: 0,0:03:32.58,0:03:35.83,Default,Hekiru,0000,0000,0000,,I'm sorry! I thought I'd get \Nmore dashi out of it that way!
+Dialogue: 0,0:03:36.21,0:03:39.55,Default,Moemi,0000,0000,0000,,And this konbu dashi has lost its flavor.
+Dialogue: 0,0:03:39.55,0:03:40.71,Default,Moemi,0000,0000,0000,,Hekiru-san...
+Dialogue: 0,0:03:41.14,0:03:42.84,Default,Moemi,0000,0000,0000,,You boiled it, didn't you?
+Dialogue: 0,0:03:42.84,0:03:46.10,Default,Hekiru,0000,0000,0000,,I'm sorry! I thought I'd get \Nmore dashi out of it that way!
+Dialogue: 0,0:03:46.10,0:03:49.26,Default,Mao,0000,0000,0000,,"I really get serious \Nwhen I put my chef's cap on!"
+Dialogue: 0,0:03:49.26,0:03:50.21,Default,Mao,0000,0000,0000,,...she said.
+Dialogue: 0,0:03:50.21,0:03:52.10,Default,Hayato,0000,0000,0000,,Uh, she's a totally different person!
+Dialogue: 0,0:03:52.70,0:03:54.94,Default,Ouka,0000,0000,0000,,Well, good luck tomorrow and beyond.
+Dialogue: 0,0:03:55.22,0:03:56.86,Default,Ouka,0000,0000,0000,,We'll promote you at our place, too.
+Dialogue: 0,0:03:56.86,0:03:57.86,Default,Mao,0000,0000,0000,,Thank you.
+Dialogue: 0,0:03:57.86,0:04:01.69,Default,Ouka,0000,0000,0000,,I know! Let's make flyers to hand out \Nat each other's restaurants!
+Dialogue: 0,0:03:59.74,0:04:00.74,DefaultTop,Ririka,0000,0000,0000,,Senpai...
+Dialogue: 0,0:04:01.69,0:04:03.74,Default,Ririka,0000,0000,0000,,Tsukishima-senpai, over here.
+Dialogue: 0,0:04:04.13,0:04:05.50,Default,Ririka,0000,0000,0000,,Do you have a minute?
+Dialogue: 0,0:04:05.92,0:04:07.24,Default,Riho,0000,0000,0000,,What is it?
+Dialogue: 0,0:04:07.24,0:04:08.59,Default,Ririka,0000,0000,0000,,Here. For you.
+Dialogue: 0,0:04:07.49,0:04:09.37,Signs,Text,0000,0000,0000,,{\fad(527,1)\b0\fnTimes New Roman\bord1.5\an7\c&HF8F8F8&\3c&H7C8499&}Koudan Hot Spring Inn \N{\c&H141D30&\fs17}1 day, 2 nights, 2 meals included \N{\fs24}Complimentary Ticket
+Dialogue: 0,0:04:09.68,0:04:13.37,Default,Ririka,0000,0000,0000,,I won it in a lottery \Nin the shopping district yesterday.
+Dialogue: 0,0:04:13.46,0:04:17.38,Signs,Text,0000,0000,0000,,{\fad(313,1)\bord2\fnArial Black\fs16\pos(240,213.5)\c&H321CCF&\3c&HF9FDFA&}A Thank-You Event\N{\fs26}Lottery
+Dialogue: 0,0:04:13.74,0:04:16.74,Default,Ririka,0000,0000,0000,,I can't go, since I'll be busy \Nwith the restaurant...
+Dialogue: 0,0:04:17.38,0:04:19.60,Default,Ririka,0000,0000,0000,,So you can have it!
+Dialogue: 0,0:04:19.60,0:04:22.75,Default,Riho,0000,0000,0000,,But this is a really nice inn.
+Dialogue: 0,0:04:22.75,0:04:24.63,Default,Riho,0000,0000,0000,,Are you sure you want me to have this?
+Dialogue: 0,0:04:24.63,0:04:26.24,Default,Ririka,0000,0000,0000,,Of course!
+Dialogue: 0,0:04:26.59,0:04:29.00,Default,Ririka,0000,0000,0000,,You've done so much for me, after all.
+Dialogue: 0,0:04:29.56,0:04:33.52,Default,Ririka,0000,0000,0000,,Use it to go on a hot spring trip \Nalone with Hayato-kun.
+Dialogue: 0,0:04:34.00,0:04:34.89,Default,Riho,0000,0000,0000,,Huh?
+Dialogue: 0,0:04:35.33,0:04:39.02,Default,Riho,0000,0000,0000,,Wh-Why should Hayato-kun \Nand I go on a trip alone?!
+Dialogue: 0,0:04:39.33,0:04:43.03,Default,Ririka,0000,0000,0000,,Anyone can tell just by looking \Nat you that you like him.
+Dialogue: 0,0:04:44.11,0:04:45.72,Default,Riho,0000,0000,0000,,B-But...
+Dialogue: 0,0:04:46.32,0:04:51.03,Default,Riho,0000,0000,0000,,If I did that, it'd make things \Nawkward at the café...
+Dialogue: 0,0:04:51.03,0:04:52.29,Default,Ririka,0000,0000,0000,,Senpai...
+Dialogue: 0,0:04:52.56,0:04:55.72,Default,Riho,0000,0000,0000,,Why are you talking like a middle schooler?
+Dialogue: 0,0:04:56.48,0:04:59.17,Default,Ririka,0000,0000,0000,,If you want something, you take it by force!
+Dialogue: 0,0:04:59.51,0:05:02.17,Default,Ririka,0000,0000,0000,,Isn't that the law of show business?!
+Dialogue: 0,0:05:02.48,0:05:03.47,Default,Riho,0000,0000,0000,,Is it?
+Dialogue: 0,0:05:03.47,0:05:05.18,Default,Ririka,0000,0000,0000,,Yes, it is!
+Dialogue: 0,0:05:05.18,0:05:06.30,Default,Riho,0000,0000,0000,,But...
+Dialogue: 0,0:05:06.30,0:05:12.64,Default,Riho,0000,0000,0000,,I can't imagine Hayato-kun \Nagreeing to a trip with just me...
+Dialogue: 0,0:05:13.01,0:05:13.90,Default,Riho,0000,0000,0000,,And...
+Dialogue: 0,0:05:13.90,0:05:15.64,Default,Ririka,0000,0000,0000,,If you keep talking like that,
+Dialogue: 0,0:05:15.64,0:05:17.59,Default,Ririka,0000,0000,0000,,someone else will take him from you!
+Dialogue: 0,0:05:17.59,0:05:21.14,Default,Ririka,0000,0000,0000,,You're pretty, so you can \Nafford to be aggressive!
+Dialogue: 0,0:05:21.14,0:05:24.53,Default,Riho,0000,0000,0000,,R-Really? I'm pretty?
+Dialogue: 0,0:05:24.53,0:05:27.60,Default,Ririka,0000,0000,0000,,You are! You're a little cutie-pie!
+Dialogue: 0,0:05:27.60,0:05:28.42,Default,Riho,0000,0000,0000,,A what?
+Dialogue: 0,0:05:28.42,0:05:30.03,Default,Ririka,0000,0000,0000,,Oops, sorry.
+Dialogue: 0,0:05:30.50,0:05:33.41,Default,Hayato,0000,0000,0000,,What're you doing, Riho? We're going home.
+Dialogue: 0,0:05:33.41,0:05:34.72,Default,Riho,0000,0000,0000,,C-Coming!
+Dialogue: 0,0:05:34.72,0:05:36.67,Default,Ririka,0000,0000,0000,,Go get 'em, Senpai!
+Dialogue: 0,0:05:37.41,0:05:40.29,Signs,Text,0000,0000,0000,,{\fad(1,304)\bord2\fnArial Black\3c&HAB7C7F&\pos(329.5,76.5)}The Chef's Cap Is Her True Form?!
+Dialogue: 0,0:05:37.79,0:05:40.29,Default,Four,0000,0000,0000,,The Chef's Cap Is Her True Form?!
+Dialogue: 0,0:05:40.29,0:05:42.58,Default,Moemi,0000,0000,0000,,Dashi is fundamental in Japanese cooking.
+Dialogue: 0,0:05:42.58,0:05:44.26,Default,Moemi,0000,0000,0000,,If you get careless with it...
+Dialogue: 0,0:05:44.26,0:05:44.90,Default,Tina,0000,0000,0000,,Yoink!
+Dialogue: 0,0:05:44.90,0:05:47.46,Default,Moemi,0000,0000,0000,,You'll make the poor dashi cry!
+Dialogue: 0,0:05:47.46,0:05:48.10,Default,Tina,0000,0000,0000,,Plonk!
+Dialogue: 0,0:05:48.10,0:05:51.64,Default,Moemi,0000,0000,0000,,The intention to serve our customers \Nthe finest flavor possible...
+Dialogue: 0,0:05:51.64,0:05:52.42,Default,Tina,0000,0000,0000,,Yoink!
+Dialogue: 0,0:05:52.42,0:05:55.83,Default,Moemi,0000,0000,0000,,...is really important! \NIf we can't do it, I'll cry, too!
+Dialogue: 0,0:05:55.83,0:05:56.40,Default,Tina,0000,0000,0000,,Plonk!
+Dialogue: 0,0:05:56.40,0:05:57.89,Default,Moemi,0000,0000,0000,,Arf! Arf!
+Dialogue: 0,0:05:57.89,0:05:59.31,Default,Hayato,0000,0000,0000,,Quit playing around!
+Dialogue: 0,0:06:04.90,0:06:07.57,Flashback,Shiragiku,0000,0000,0000,,Well, I have class in the afternoon.
+Dialogue: 0,0:06:07.92,0:06:10.19,Flashback,Ouka,0000,0000,0000,,We're gonna go do some shopping.
+Dialogue: 0,0:06:10.19,0:06:11.57,Flashback,Ami,0000,0000,0000,,Expander!
+Dialogue: 0,0:06:12.03,0:06:14.70,Flashback,Akane,0000,0000,0000,,Later. I've got band practice.
+Dialogue: 0,0:06:15.35,0:06:17.96,DefaultItalics,Riho,0000,0000,0000,,Could their timing have been \Nany more on the nose?
+Dialogue: 0,0:06:18.30,0:06:21.02,DefaultItalics,Riho,0000,0000,0000,,If I'm going to invite him \Non this trip, now's the time!
+Dialogue: 0,0:06:22.75,0:06:25.21,Default,Riho,0000,0000,0000,,H-Hey, so...
+Dialogue: 0,0:06:27.71,0:06:30.85,Default,Riho,0000,0000,0000,,Um... I...
+Dialogue: 0,0:06:30.85,0:06:31.84,Default,Hayato,0000,0000,0000,,What's up?
+Dialogue: 0,0:06:32.69,0:06:35.10,DefaultItalics,Riho,0000,0000,0000,,Wanna to a hot spring inn \Ntogether, have dinner,
+Dialogue: 0,0:06:35.10,0:06:37.47,DefaultItalics,Riho,0000,0000,0000,,get all cozy, and, and, and...
+Dialogue: 0,0:06:37.47,0:06:41.22,DefaultItalics,Riho,0000,0000,0000,,get in the outdoor bath together... maybe...
+Dialogue: 0,0:06:41.22,0:06:42.72,DefaultItalics,Ami,0000,0000,0000,,Riho-san!
+Dialogue: 0,0:06:43.98,0:06:45.04,Default,Hayato,0000,0000,0000,,Hey, Riho?
+Dialogue: 0,0:06:45.04,0:06:49.45,Default,Riho,0000,0000,0000,,Oh! I-Is our café doing okay? \NBusiness-wise, I mean?
+Dialogue: 0,0:06:49.78,0:06:50.93,Default,Hayato,0000,0000,0000,,Oh...
+Dialogue: 0,0:06:50.93,0:06:54.45,Default,Hayato,0000,0000,0000,,Don't worry. It's getting colder, \Nso we'll be getting more customers.
+Dialogue: 0,0:06:55.08,0:06:56.92,Default,Riho,0000,0000,0000,,I hope so...
+Dialogue: 0,0:06:56.92,0:07:01.23,Default,Riho,0000,0000,0000,,But working nonstop for so long \Nhas been exhausting, hasn't it?
+Dialogue: 0,0:07:01.23,0:07:02.46,Default,Riho,0000,0000,0000,,Lately...
+Dialogue: 0,0:07:02.90,0:07:06.34,Default,Riho,0000,0000,0000,,I've been thinking it'd be nice \Nto relax in a hot spring for a change.
+Dialogue: 0,0:07:06.69,0:07:07.84,Default,Hayato,0000,0000,0000,,Yeah, I guess...
+Dialogue: 0,0:07:08.15,0:07:10.47,Default,Hayato,0000,0000,0000,,Not that we have that kind of money.
+Dialogue: 0,0:07:11.97,0:07:14.08,Default,Riho,0000,0000,0000,,So you'd go if it were free?
+Dialogue: 0,0:07:14.08,0:07:16.72,Default,Hayato,0000,0000,0000,,Huh? I mean, yeah, if it were free.
+Dialogue: 0,0:07:17.16,0:07:21.73,Default,Riho,0000,0000,0000,,Actually, Ririka-chan gave me a ticket \Nfor two to a hot spring resort.
+Dialogue: 0,0:07:21.73,0:07:22.98,Default,Hayato,0000,0000,0000,,Huh...
+Dialogue: 0,0:07:23.80,0:07:24.73,Default,Riho,0000,0000,0000,,Here it is.
+Dialogue: 0,0:07:25.08,0:07:27.68,Default,Riho,0000,0000,0000,,She said to go with the person I like.
+Dialogue: 0,0:07:40.77,0:07:43.87,Default,Riho,0000,0000,0000,,Come on. Go with me.
+Dialogue: 0,0:07:45.77,0:07:48.63,Default,Riho,0000,0000,0000,,It's fine, right? \NWe can close the café for a while.
+Dialogue: 0,0:07:48.99,0:07:49.65,Default,Ririka,0000,0000,0000,,Okay?
+Dialogue: 0,0:07:50.79,0:07:52.63,Default,Hayato,0000,0000,0000,,But... a trip?
+Dialogue: 0,0:07:52.63,0:07:55.73,Default,Hayato,0000,0000,0000,,Just the two of us would be... Y'know...
+Dialogue: 0,0:07:55.73,0:07:59.26,Default,Riho,0000,0000,0000,,But I can't help that. It's a ticket for two.
+Dialogue: 0,0:07:59.26,0:08:03.14,Default,Hayato,0000,0000,0000,,So go with Shiragiku, then. \NYou're good friends, right?
+Dialogue: 0,0:08:03.14,0:08:05.40,Default,Riho,0000,0000,0000,,Why would you say that?
+Dialogue: 0,0:08:05.65,0:08:09.07,Default,Riho,0000,0000,0000,,Do you hate the idea of \Ngoing with me... that much?
+Dialogue: 0,0:08:09.07,0:08:11.54,Default,Hayato,0000,0000,0000,,I-I'm not saying I hate it...
+Dialogue: 0,0:08:12.40,0:08:13.60,Default,Riho,0000,0000,0000,,Then...
+Dialogue: 0,0:08:14.78,0:08:16.34,Default,Riho,0000,0000,0000,,Then what's the problem?
+Dialogue: 0,0:08:18.78,0:08:20.29,Default,Ouka/Ami,0000,0000,0000,,We're back!
+Dialogue: 0,0:08:21.33,0:08:24.04,Default,Riho,0000,0000,0000,,Yeah, that's definitely a cavity! \NGive me a better look!
+Dialogue: 0,0:08:24.36,0:08:26.29,Default,Ouka,0000,0000,0000,,What're you guys up to?
+Dialogue: 0,0:08:26.29,0:08:28.14,Default,Ouka,0000,0000,0000,,Hey, anyway, look at this!
+Dialogue: 0,0:08:28.14,0:08:33.30,Default,Ouka,0000,0000,0000,,I won a ticket for two to a hot spring inn \Nfrom the shopping district lottery!
+Dialogue: 0,0:08:33.59,0:08:34.55,Default,Hayato,0000,0000,0000,,Wha?
+Dialogue: 0,0:08:34.55,0:08:36.74,Default,Ouka,0000,0000,0000,,I know! Awesome, right?
+Dialogue: 0,0:08:36.74,0:08:38.22,Default,Akane/Shiragiku,0000,0000,0000,,We're back.
+Dialogue: 0,0:08:38.98,0:08:40.52,Default,Shiragiku,0000,0000,0000,,Hey, look at this!
+Dialogue: 0,0:08:40.52,0:08:44.69,Default,Shiragiku,0000,0000,0000,,I won a ticket for two to a hot spring inn \Nfrom the shopping district lottery!
+Dialogue: 0,0:08:45.09,0:08:45.72,Default,Ouka,0000,0000,0000,,Huh?
+Dialogue: 0,0:08:45.72,0:08:46.30,Default,Ami,0000,0000,0000,,Huh?
+Dialogue: 0,0:08:46.30,0:08:47.23,Default,Riho,0000,0000,0000,,Huh?
+Dialogue: 0,0:08:47.23,0:08:50.30,Default,Ouka,0000,0000,0000,,Shiragiku-san, you won one, too?
+Dialogue: 0,0:08:50.30,0:08:54.07,Default,Ouka,0000,0000,0000,,Wait, that ticket... Riho, you have one, too?!
+Dialogue: 0,0:08:54.34,0:08:56.63,Default,Shiragiku,0000,0000,0000,,What, you girls won them, as well?
+Dialogue: 0,0:08:56.63,0:08:58.14,Default,Ouka,0000,0000,0000,,That's wild!
+Dialogue: 0,0:08:58.14,0:08:59.79,Default,Akane,0000,0000,0000,,We've got enough for six, then.
+Dialogue: 0,0:08:59.79,0:09:02.36,Default,Ami,0000,0000,0000,,Yay! We can all go!
+Dialogue: 0,0:09:04.21,0:09:07.34,Default,Riho,0000,0000,0000,,Just how many tickets for two are out there?!
+Dialogue: 0,0:09:07.34,0:09:08.33,Default,Shiragiku,0000,0000,0000,,Riho-chan?!
+Dialogue: 0,0:09:08.33,0:09:10.90,Default,Riho,0000,0000,0000,,And Hayato-kun, don't just sit there in a daze!
+Dialogue: 0,0:09:14.22,0:09:17.59,Default,Ouka,0000,0000,0000,,Wow, look! It's the ocean!
+Dialogue: 0,0:09:17.59,0:09:20.03,Default,Riho,0000,0000,0000,,We see the ocean all the time.
+Dialogue: 0,0:09:20.03,0:09:22.10,Default,Shiragiku,0000,0000,0000,,You sure are fired up, Ouka-chan.
+Dialogue: 0,0:09:22.54,0:09:24.94,Default,Ouka,0000,0000,0000,,I mean, we're all on a trip together!
+Dialogue: 0,0:09:24.94,0:09:29.61,Default,Ouka,0000,0000,0000,,This must be a reward from Grandma \Nfor working so hard!
+Dialogue: 0,0:09:29.90,0:09:31.60,Default,Akane,0000,0000,0000,,Yeah, you might be right.
+Dialogue: 0,0:09:31.60,0:09:33.86,Default,Akane,0000,0000,0000,,What were the odds we'd get tickets for six?
+Dialogue: 0,0:09:34.16,0:09:37.56,Default,Riho,0000,0000,0000,,Sheesh. Grandma's really done it this time.
+Dialogue: 0,0:09:37.56,0:09:43.37,Default,Akane,0000,0000,0000,,Anyway, it was pretty generous of you \Nto pay everyone's train fare.
+Dialogue: 0,0:09:43.65,0:09:47.23,Default,Hayato,0000,0000,0000,,Well, this technically counts \Nas a company trip.
+Dialogue: 0,0:09:47.23,0:09:49.88,Default,Hayato,0000,0000,0000,,Plus, my stocks have been \Nfaring pretty well lately.
+Dialogue: 0,0:09:49.88,0:09:53.19,Default,Riho,0000,0000,0000,,He's still doing that? He never learns.
+Dialogue: 0,0:09:53.19,0:09:55.89,Default,Ouka,0000,0000,0000,,I just hope they don't crash again.
+Dialogue: 0,0:09:55.89,0:09:56.76,Default,Hayato,0000,0000,0000,,Cut it out!
+Dialogue: 0,0:09:58.83,0:10:01.89,Default,Shiragiku,0000,0000,0000,,Anyway, Ami-chan's awfully quiet today.
+Dialogue: 0,0:10:04.21,0:10:07.42,Default,Hayato,0000,0000,0000,,I'm not gonna call out your nonsense today. \NI can't be bothered.
+Dialogue: 0,0:10:11.15,0:10:14.65,Default,Hayato,0000,0000,0000,,This is the place? \NIt looks a lot nicer than I expected.
+Dialogue: 0,0:10:16.14,0:10:17.66,Default,Hostess,0000,0000,0000,,Welcome.
+Dialogue: 0,0:10:17.66,0:10:19.14,Default,Ouka,0000,0000,0000,,Oh, wow...
+Dialogue: 0,0:10:19.14,0:10:20.92,Default,Ouka,0000,0000,0000,,It's gorgeous!
+Dialogue: 0,0:10:20.92,0:10:23.28,Default,Hayato,0000,0000,0000,,We have a reservation for six under "Kasukabe."
+Dialogue: 0,0:10:23.63,0:10:26.06,Default,Hostess,0000,0000,0000,,Thank you for traveling all this way.
+Dialogue: 0,0:10:26.06,0:10:29.14,Default,Hostess,0000,0000,0000,,I understand you have three tickets,
+Dialogue: 0,0:10:29.14,0:10:32.35,Default,Hostess,0000,0000,0000,,so I've set aside three rooms for two.
+Dialogue: 0,0:10:33.16,0:10:34.80,DefaultItalics,Kiku/Riho/Akane,0000,0000,0000,,For two...
+Dialogue: 0,0:10:35.60,0:10:37.80,DefaultItalics,Shiragiku,0000,0000,0000,,Alone with Hayato-kun...
+Dialogue: 0,0:10:38.36,0:10:40.21,DefaultItalics,Akane,0000,0000,0000,,...in the same room...
+Dialogue: 0,0:10:41.42,0:10:43.24,DefaultItalics,Riho,0000,0000,0000,,...to get as cozy as we want?
+Dialogue: 0,0:10:44.63,0:10:45.64,Default,Hayato,0000,0000,0000,,What's wrong?
+Dialogue: 0,0:10:45.64,0:10:47.26,Default,Riho,0000,0000,0000,,Someone's gotta take one for the team.
+Dialogue: 0,0:10:47.26,0:10:50.31,Default,Riho,0000,0000,0000,,Okay, I guess I can put up with \Nsharing a room with Hayat—
+Dialogue: 0,0:10:50.31,0:10:52.24,DefaultTop,Riho,0000,0000,0000,,Ow, ow, ow!
+Dialogue: 0,0:10:50.75,0:10:53.15,Default,Akane,0000,0000,0000,,That's enough joking around.
+Dialogue: 0,0:10:53.49,0:10:55.66,Default,Shiragiku,0000,0000,0000,,Well, shall we, Hayato-kun?
+Dialogue: 0,0:10:55.66,0:10:57.28,Default,Hayato,0000,0000,0000,,Uh, right...
+Dialogue: 0,0:10:57.83,0:10:59.78,Default,Riho,0000,0000,0000,,What are you doing, Kiku-chan?
+Dialogue: 0,0:10:59.78,0:11:01.91,Default,Akane,0000,0000,0000,,I'm shocked. No, seriously.
+Dialogue: 0,0:11:02.18,0:11:06.03,Default,Ouka,0000,0000,0000,,Okay, let's stop being silly \Nand draw lots for it.
+Dialogue: 0,0:11:06.03,0:11:08.01,Default,Kiku/Riho/Akane,0000,0000,0000,,Draw lots?
+Dialogue: 0,0:11:08.66,0:11:12.29,Default,Staff2,0000,0000,0000,,Um... If I may explain the room...
+Dialogue: 0,0:11:12.29,0:11:16.04,Default,Hayato,0000,0000,0000,,Okay, I get it. I'll call you out \Non the glasses. Just take 'em off.
+Dialogue: 0,0:11:16.38,0:11:19.55,Default,Ouka,0000,0000,0000,,Shiragiku-san, come over here! \NThere are beds in this one!
+Dialogue: 0,0:11:19.55,0:11:23.63,Default,Shiragiku,0000,0000,0000,,Okay... but why don't we listen \Nto the staff's explanation first?
+Dialogue: 0,0:11:23.63,0:11:25.87,Default,Ouka,0000,0000,0000,,Oh, I wonder what the restroom's like!
+Dialogue: 0,0:11:27.01,0:11:29.31,Default,Akane,0000,0000,0000,,Well, I guess we're safe if it's Ami.
+Dialogue: 0,0:11:29.73,0:11:32.27,Default,Akane,0000,0000,0000,,Aren't you gonna have some \Ndumplings? They're good.
+Dialogue: 0,0:11:32.27,0:11:33.33,Default,Riho,0000,0000,0000,,Don't want any.
+Dialogue: 0,0:11:38.69,0:11:41.15,Signs,Text,0000,0000,0000,,{\alpha&H33&\an7\bord0\blur0.2\p1\c&H56F3E5&\pos(323.5,14)\fscx305\fscy125}m 0 0 l 100 0 100 100 0 100
+Dialogue: 1,0:11:38.69,0:11:41.15,Signs,Text,0000,0000,0000,,{\an7\fs16\bord2.5\c&H919191&\3c&HE7F3EE&\pos(339,24)}I'm sure we'll face a lot of challenges,\Nbut we'll do our best!\N\N\N\NSenpai! How are you?\NHow's the trip with Hayato-kun going?\NAre you getting lovey-dovey yet?
+Dialogue: 1,0:11:38.69,0:11:41.15,Signs,Text,0000,0000,0000,,{\an9\fs16\bord2.5\c&H569A75&\3c&H7DF4A6&\pos(610,58)}Good luck!
+Dialogue: 0,0:11:43.16,0:11:44.95,Signs,Text,0000,0000,0000,,{\fscx85.43\fscy85.43\fs36\fnTimes New Roman\c&H2D2745&\pos(321.67,119.05)}Chiyoda Diner
+Dialogue: 0,0:11:44.57,0:11:48.05,Default,Ririka,0000,0000,0000,,Oh, there she is! I hope she's doing... good...
+Dialogue: 0,0:11:48.05,0:11:48.72,Default,Ririka,0000,0000,0000,,Huh?
+Dialogue: 0,0:11:49.41,0:11:51.13,Default,Ririka,0000,0000,0000,,Wait, what is this?
+Dialogue: 0,0:11:50.95,0:11:52.91,Signs,Text,0000,0000,0000,,{\fad(113,1)\fs20\bord2\c&H808080&\3c&HEFF4F1&\frz18.06\pos(209.5,260.5)}This is how it's going!!
+Dialogue: 0,0:11:51.64,0:11:52.91,Default,Ririka,0000,0000,0000,,What does that mean?
+Dialogue: 0,0:11:54.01,0:11:55.67,Default,Ouka,0000,0000,0000,,It really is nice, isn't it?
+Dialogue: 0,0:11:56.13,0:11:59.04,Default,Riho,0000,0000,0000,,It sure is. A view of the autumn twilight...
+Dialogue: 0,0:11:59.04,0:12:01.17,Default,Shiragiku,0000,0000,0000,,...while we sit in an outdoor bath.
+Dialogue: 0,0:12:01.17,0:12:02.42,Default,Akane,0000,0000,0000,,Can't beat that.
+Dialogue: 0,0:12:02.42,0:12:04.43,Default,Guest1,0000,0000,0000,,What're you doing, boy?
+Dialogue: 0,0:12:04.43,0:12:06.55,Default,Guest2,0000,0000,0000,,Just jump right in!
+Dialogue: 0,0:12:06.55,0:12:08.31,Default,Hayato,0000,0000,0000,,But... I can't!
+Dialogue: 0,0:12:08.31,0:12:09.43,DefaultTop,Guest1,0000,0000,0000,,Aw, just do it!
+Dialogue: 0,0:12:08.87,0:12:10.93,Default,Ouka,0000,0000,0000,,Huh? Hayato-kun?
+Dialogue: 0,0:12:09.43,0:12:10.00,DefaultTop,Hayato,0000,0000,0000,,Hey!
+Dialogue: 0,0:12:10.00,0:12:10.93,DefaultTop,Guest2,0000,0000,0000,,Get in!
+Dialogue: 0,0:12:11.98,0:12:12.81,DefaultTop,Hayato,0000,0000,0000,,That's hot!
+Dialogue: 0,0:12:12.81,0:12:15.31,Default,Ouka,0000,0000,0000,,He's always making such a fuss.
+Dialogue: 0,0:12:13.83,0:12:15.31,DefaultTop,Hayato,0000,0000,0000,,For crying out loud...
+Dialogue: 0,0:12:17.12,0:12:20.77,Default,Guest1,0000,0000,0000,,Whoa! Your ____ is huge, boy!
+Dialogue: 0,0:12:21.25,0:12:22.94,Default,Guest1,0000,0000,0000,,It's like a whole sushi roll!
+Dialogue: 0,0:12:24.49,0:12:26.28,Default,Hayato,0000,0000,0000,,It's not {\i1}that{\i0} big!
+Dialogue: 0,0:12:26.28,0:12:27.82,Default,Kiku/Riho/Akane,0000,0000,0000,,Whole sushi roll...
+Dialogue: 0,0:12:28.37,0:12:32.33,Default,Ouka,0000,0000,0000,,Ugh, way to ruin this amazing view.
+Dialogue: 0,0:12:32.62,0:12:34.43,Default,Riho,0000,0000,0000,,I guess it really {\i1}is{\i0} big.
+Dialogue: 0,0:12:34.43,0:12:35.55,Default,Shiragiku,0000,0000,0000,,Seems that way.
+Dialogue: 0,0:12:35.55,0:12:37.83,Default,Akane,0000,0000,0000,,The sushi comparison somehow \Nmakes it seem more real.
+Dialogue: 0,0:12:38.25,0:12:40.16,Default,Ouka,0000,0000,0000,,Enough with the lewd stuff!
+Dialogue: 0,0:12:40.16,0:12:42.46,Default,Ouka,0000,0000,0000,,And Ami-chan, get rid of those glasses already!
+Dialogue: 0,0:12:43.90,0:12:48.53,Default,Ouka,0000,0000,0000,,This is awful. Maybe I'll get in \Nthe family bath later.
+Dialogue: 0,0:12:48.53,0:12:50.35,Default,Kiku/Riho/Akane,0000,0000,0000,,Huh? Family bath?
+Dialogue: 0,0:12:50.35,0:12:54.29,Default,Ouka,0000,0000,0000,,Yeah. I saw it on the inn's directory earlier.
+Dialogue: 0,0:12:54.29,0:12:55.98,Default,Ouka,0000,0000,0000,,You can reserve a bath in advance
+Dialogue: 0,0:12:55.98,0:12:59.85,Default,Ouka,0000,0000,0000,,for your family's own private use...
+Dialogue: 0,0:12:59.23,0:13:01.86,Signs,Text,0000,0000,0000,,{\fad(777,1)\an7\fs16\bord2\fnComic Sans MS\c&H4D7281&\3c&HB7E4F3&\pos(25.5,73.5)}I thought about\N\N\N\Nreserving it...
+Dialogue: 0,0:12:59.23,0:13:01.86,Signs,Text,0000,0000,0000,,{\fad(777,1)\an7\fs16\bord2\fnComic Sans MS\c&H6D5E7C&\3c&HD6C2EA&\pos(168.5,11.5)}I thought about\N\N\N\Nreserving it...
+Dialogue: 0,0:12:59.23,0:13:01.86,Signs,Text,0000,0000,0000,,{\b0\fad(777,1)\an7\fs15\bord2\fnVerdana\c&H4E7F5A&\3c&HA6DBB0&\pos(497.5,24.5)}I thought about\N\N\N\Nreserving it...
+Dialogue: 0,0:13:00.70,0:13:01.86,Default,Ouka,0000,0000,0000,,What?
+Dialogue: 0,0:13:01.86,0:13:03.65,Default,Akane,0000,0000,0000,,I won't let you steal a march on me.
+Dialogue: 0,0:13:03.65,0:13:05.20,Default,Riho,0000,0000,0000,,Wh-Wh-What are you talking about?
+Dialogue: 0,0:13:05.20,0:13:06.26,Default,Shiragiku,0000,0000,0000,,How about me, then?
+Dialogue: 0,0:13:06.26,0:13:07.44,Default,Akane,0000,0000,0000,,Shiragiku!
+Dialogue: 0,0:13:06.26,0:13:07.44,DefaultTop,Riho,0000,0000,0000,,Kiku-chan!
+Dialogue: 0,0:13:08.07,0:13:09.74,Default,Hayato,0000,0000,0000,,Ugh, I got overheated...
+Dialogue: 0,0:13:10.53,0:13:14.62,Default,Hayato,0000,0000,0000,,Oh, yeah... I need to ask Ririka \Nhow Sachiko's doing.
+Dialogue: 0,0:13:12.24,0:13:14.62,Signs,Text,0000,0000,0000,,{\fs18\bord2\fnComic Sans MS\c&H69696B&\3c&HDFE3E4&\pos(169.5,92.5)}Asked Ririka to take care of Sachiko
+Dialogue: 0,0:13:14.62,0:13:17.67,Default,Hayato,0000,0000,0000,,He does eat a lot of food...
+Dialogue: 0,0:13:17.67,0:13:18.88,Default,Ami,0000,0000,0000,,I'm back.
+Dialogue: 0,0:13:20.48,0:13:23.65,Default,Hayato,0000,0000,0000,,H-Hey. You were in the bath a...
+Dialogue: 0,0:13:23.65,0:13:25.13,Default,Hayato,0000,0000,0000,,long time...
+Dialogue: 0,0:13:25.44,0:13:28.20,Default,Ami,0000,0000,0000,,They said dinner's ready.
+Dialogue: 0,0:13:28.20,0:13:29.00,Default,Ami,0000,0000,0000,,Let's go.
+Dialogue: 0,0:13:29.00,0:13:29.76,Default,Hayato,0000,0000,0000,,Hold up!
+Dialogue: 0,0:13:30.28,0:13:32.76,Default,Ami,0000,0000,0000,,What? Everyone's waiting.
+Dialogue: 0,0:13:33.32,0:13:34.52,Default,Hayato,0000,0000,0000,,Is there...
+Dialogue: 0,0:13:34.92,0:13:38.28,Default,Hayato,0000,0000,0000,,someone here that you don't want to see?
+Dialogue: 0,0:13:39.55,0:13:43.28,Default,Hayato,0000,0000,0000,,You suddenly went all quiet after you \Nfound out we were coming here,
+Dialogue: 0,0:13:43.28,0:13:46.40,Default,Hayato,0000,0000,0000,,and those glasses can't just be a gag. \NYou've had them on too long.
+Dialogue: 0,0:13:47.11,0:13:50.52,Default,Hayato,0000,0000,0000,,You did say you grew up \Nin the Tohoku region, right?
+Dialogue: 0,0:13:51.16,0:13:54.61,Default,Hayato,0000,0000,0000,,This is actually your hometown, isn't it?
+Dialogue: 0,0:13:54.61,0:13:57.16,Default,Ami,0000,0000,0000,,Of course not!
+Dialogue: 0,0:13:57.16,0:14:00.44,Default,Ami,0000,0000,0000,,Ah... It was the kind of comedy where \Nyou just keep dragging out the same gag.
+Dialogue: 0,0:14:00.44,0:14:01.90,Default,Ami,0000,0000,0000,,Was it not funny?
+Dialogue: 0,0:14:01.90,0:14:04.68,Default,Hayato,0000,0000,0000,,Even during our long break \Nand Obon season, you made excuses
+Dialogue: 0,0:14:04.68,0:14:06.35,Default,Hayato,0000,0000,0000,,to avoid going back home.
+Dialogue: 0,0:14:06.88,0:14:10.44,Default,Ami,0000,0000,0000,,Okay, then! For the second phase...
+Dialogue: 0,0:14:10.44,0:14:12.14,Default,Ami,0000,0000,0000,,I'll go with these.
+Dialogue: 0,0:14:13.39,0:14:16.14,Default,Hayato,0000,0000,0000,,Hey! Are you listening to me?!
+Dialogue: 0,0:14:16.14,0:14:18.44,Default,Ami,0000,0000,0000,,Hurry up, Hayacchi!
+Dialogue: 0,0:14:19.31,0:14:21.66,Default,Staff1,0000,0000,0000,,Oh? Wasn't that young lady...
+Dialogue: 0,0:14:21.66,0:14:22.65,Default,Staff2,0000,0000,0000,,You know her?
+Dialogue: 0,0:14:22.65,0:14:25.41,Default,Staff1,0000,0000,0000,,Yes, I know that voice and that hairdo.
+Dialogue: 0,0:14:25.41,0:14:28.30,Default,Staff1,0000,0000,0000,,I think it's the Tsurugas' girl, Ami-chan.
+Dialogue: 0,0:14:30.89,0:14:34.78,Default,Ouka,0000,0000,0000,,Wow! It all looks so good!
+Dialogue: 0,0:14:35.44,0:14:38.50,Default,Ouka,0000,0000,0000,,Hey, you guys! Where should we start?
+Dialogue: 0,0:14:41.29,0:14:44.67,Default,Ouka,0000,0000,0000,,Wh-What's going on? Why is it so awkward?
+Dialogue: 0,0:14:45.09,0:14:47.86,Default,Riho,0000,0000,0000,,Then what about reserving the family bath
+Dialogue: 0,0:14:47.86,0:14:51.12,Default,Riho,0000,0000,0000,,and having Hayato-kun get in it by himself?
+Dialogue: 0,0:14:49.17,0:14:50.65,DefaultTop,Hayato,0000,0000,0000,,Everything here looks fantastic.
+Dialogue: 0,0:14:51.12,0:14:52.59,Default,Riho,0000,0000,0000,,No objections to that?
+Dialogue: 0,0:14:51.26,0:14:53.47,DefaultTop,Hayato,0000,0000,0000,,Are all the ingredients locally sourced?
+Dialogue: 0,0:14:52.59,0:14:53.76,Default,Akane,0000,0000,0000,,None from me.
+Dialogue: 0,0:14:53.76,0:14:54.80,Default,Ouka,0000,0000,0000,,Huh?
+Dialogue: 0,0:14:54.13,0:14:54.80,DefaultTop,Staff2,0000,0000,0000,,Yes!
+Dialogue: 0,0:14:55.23,0:14:58.82,Default,Akane,0000,0000,0000,,He's not the type to agree if one of us \Nasks to get in with him alone.
+Dialogue: 0,0:14:58.82,0:14:59.98,Default,Shiragiku,0000,0000,0000,,Yeah.
+Dialogue: 0,0:14:59.98,0:15:00.94,Default,Ouka,0000,0000,0000,,Wha?
+Dialogue: 0,0:15:01.72,0:15:04.34,Default,Staff2,0000,0000,0000,,This is a type of fish \Ncalled albatross greeneye.
+Dialogue: 0,0:15:04.34,0:15:05.32,Default,Hayato,0000,0000,0000,,It's delicious!
+Dialogue: 0,0:15:05.67,0:15:08.14,Default,Riho,0000,0000,0000,,But if one of us were to join him later...
+Dialogue: 0,0:15:08.14,0:15:11.81,Default,Riho,0000,0000,0000,,He'd probably freak out a little, \Nbut I don't think he'd run away.
+Dialogue: 0,0:15:11.81,0:15:14.59,Default,Akane,0000,0000,0000,,Yeah. We're better off \Nbeing a little bit pushy.
+Dialogue: 0,0:15:14.59,0:15:17.95,Default,Shiragiku,0000,0000,0000,,He does seem like he'd cave \Nsurprisingly easily to pressure.
+Dialogue: 0,0:15:18.27,0:15:21.35,Default,Riho,0000,0000,0000,,We're not little girls \Nin middle school anymore.
+Dialogue: 0,0:15:21.35,0:15:23.58,Default,Riho,0000,0000,0000,,We should stop holding each other back.
+Dialogue: 0,0:15:24.00,0:15:26.51,Default,Riho,0000,0000,0000,,We can agree that we're all \Ngoing to get in with him
+Dialogue: 0,0:15:26.51,0:15:29.13,Default,Riho,0000,0000,0000,,and not get in each other's way, right?
+Dialogue: 0,0:15:29.97,0:15:31.31,Default,Akane,0000,0000,0000,,I'm in.
+Dialogue: 0,0:15:31.31,0:15:34.20,Default,Akane,0000,0000,0000,,A single reservation is for thirty minutes,
+Dialogue: 0,0:15:34.20,0:15:36.22,Default,Akane,0000,0000,0000,,which gives us ten minutes each.
+Dialogue: 0,0:15:36.61,0:15:38.47,Default,Shiragiku,0000,0000,0000,,That's fine, but...
+Dialogue: 0,0:15:38.47,0:15:43.10,Default,Shiragiku,0000,0000,0000,,We should at least decide \Nhow far we're allowed to go.
+Dialogue: 0,0:15:43.35,0:15:46.44,Default,Akane,0000,0000,0000,,I'd say we can all just go with it \Nand do whatever we want.
+Dialogue: 0,0:15:46.44,0:15:47.98,Default,Shiragiku,0000,0000,0000,,B-But...
+Dialogue: 0,0:15:48.26,0:15:51.86,Default,Shiragiku,0000,0000,0000,,That would mean the order \Nwe get in makes a big difference.
+Dialogue: 0,0:15:53.11,0:15:55.26,Default,Riho,0000,0000,0000,,That's a good point.
+Dialogue: 0,0:15:55.73,0:16:01.00,Default,Riho,0000,0000,0000,,If Hayato-kun is ____, \Nten minutes might be enough to ____.
+Dialogue: 0,0:16:01.35,0:16:06.13,Default,Riho,0000,0000,0000,,And then if he's ____, whoever comes \Nnext will be at a disadvantage.
+Dialogue: 0,0:16:07.51,0:16:09.99,Default,Akane,0000,0000,0000,,But on the other hand, if he ____,
+Dialogue: 0,0:16:09.99,0:16:12.01,Default,Akane,0000,0000,0000,,whoever's next could have the advantage.
+Dialogue: 0,0:16:12.01,0:16:14.51,Default,Riho,0000,0000,0000,,Ah, I get it. So it'd be a gamble.
+Dialogue: 0,0:16:14.51,0:16:20.02,Default,Shiragiku,0000,0000,0000,,But ________________________  \Nwould just be too much!
+Dialogue: 0,0:16:21.33,0:16:23.88,Default,Shiragiku,0000,0000,0000,,We might as well all get in at once, then!
+Dialogue: 0,0:16:23.88,0:16:25.17,Default,Shiragiku,0000,0000,0000,,We {\i1}are{\i0} a family!
+Dialogue: 0,0:16:25.17,0:16:28.82,Default,Ouka,0000,0000,0000,,Would you guys get it together?! \NYou're making this trip weird!
+Dialogue: 0,0:16:28.82,0:16:31.04,Default,Hayato,0000,0000,0000,,Would you tone it down already?!
+Dialogue: 0,0:16:33.81,0:16:37.11,Default,Hayato,0000,0000,0000,,Ami, something's definitely wrong with you.
+Dialogue: 0,0:16:37.11,0:16:38.18,Default,Eri,0000,0000,0000,,Ami-chan?
+Dialogue: 0,0:16:39.91,0:16:44.83,Default,Eri,0000,0000,0000,,It {\i1}is{\i0} you, isn't it? You should've \Nlet me know you were coming home.
+Dialogue: 0,0:16:46.42,0:16:49.28,Default,Eri,0000,0000,0000,,I'm sorry to interrupt your meal.
+Dialogue: 0,0:16:49.91,0:16:52.92,Default,Eri,0000,0000,0000,,Ami-chan, the inn staff got in touch with me.
+Dialogue: 0,0:16:53.19,0:16:55.96,Default,Eri,0000,0000,0000,,They told me someone who \Nlooked like you was staying here.
+Dialogue: 0,0:16:56.79,0:16:59.05,Default,Ami,0000,0000,0000,,Well, now, who might you be?
+Dialogue: 0,0:16:59.38,0:17:03.18,Default,Eri,0000,0000,0000,,I'm sure Grandma would love to see you, too.
+Dialogue: 0,0:17:04.90,0:17:07.31,Default,Ami,0000,0000,0000,,Wait, you mean Grandma got better?!
+Dialogue: 0,0:17:07.95,0:17:08.74,Default,Eri,0000,0000,0000,,Huh?
+Dialogue: 0,0:17:09.52,0:17:10.94,Default,Eri,0000,0000,0000,,W-Well...
+Dialogue: 0,0:17:13.71,0:17:16.20,Flashback,Katsuyo,0000,0000,0000,,Whose child are you?
+Dialogue: 0,0:17:20.47,0:17:22.35,Default,Ami,0000,0000,0000,,You're a liar, Eri-neechan!
+Dialogue: 0,0:17:22.35,0:17:24.70,Default,Ami,0000,0000,0000,,I said I wasn't coming home \Nuntil she got better!
+Dialogue: 0,0:17:25.13,0:17:26.46,Default,Eri,0000,0000,0000,,Ami-chan...
+Dialogue: 0,0:17:27.97,0:17:31.28,FlashbackItalics,Eri,0000,0000,0000,,She lost both of her parents \Nin an accident when she was little.
+Dialogue: 0,0:17:31.80,0:17:34.09,FlashbackItalics,Eri,0000,0000,0000,,Her grandma is her only living relative.
+Dialogue: 0,0:17:34.97,0:17:37.23,FlashbackItalics,Eri,0000,0000,0000,,Not long after the accident,
+Dialogue: 0,0:17:37.23,0:17:39.70,FlashbackItalics,Eri,0000,0000,0000,,her grandma started a business \Ncalled Family Home,
+Dialogue: 0,0:17:39.70,0:17:44.10,Flashback,Eri,0000,0000,0000,,where she took in and raised kids \Nfrom all kinds of troubled backgrounds.
+Dialogue: 0,0:17:44.60,0:17:47.04,Flashback,Eri,0000,0000,0000,,I was in her care while I was in school,
+Dialogue: 0,0:17:47.04,0:17:50.16,Flashback,Eri,0000,0000,0000,,and I was helping her \Nout there until just recently.
+Dialogue: 0,0:17:51.34,0:17:55.61,Flashback,Eri,0000,0000,0000,,Grandma had a live-in job \Nin Tokyo when she was young.
+Dialogue: 0,0:17:55.91,0:17:58.74,Flashback,Eri,0000,0000,0000,,She's said that the time she spent \Nwith her coworkers and family there
+Dialogue: 0,0:17:58.74,0:18:01.14,Flashback,Eri,0000,0000,0000,,was a lot of fun for her.
+Dialogue: 0,0:18:01.90,0:18:06.08,Flashback,Eri,0000,0000,0000,,That might even be why \Nshe decided to open Home.
+Dialogue: 0,0:18:06.70,0:18:10.75,Flashback,Shiragiku,0000,0000,0000,,And... is something wrong \Nwith Ami-chan's grandma?
+Dialogue: 0,0:18:11.09,0:18:14.38,Flashback,Ouka,0000,0000,0000,,She said she wasn't going home \Nuntil her grandma was better.
+Dialogue: 0,0:18:14.38,0:18:17.63,Flashback,Riho,0000,0000,0000,,Isn't that all the more reason \Nto go home sooner?
+Dialogue: 0,0:18:18.01,0:18:21.35,FlashbackItalics,Eri,0000,0000,0000,,Yes... I think that's exactly right.
+Dialogue: 0,0:18:21.35,0:18:22.51,FlashbackItalics,Eri,0000,0000,0000,,But...
+Dialogue: 0,0:18:22.78,0:18:25.76,FlashbackItalics,Eri,0000,0000,0000,,When Ami-chan came home back in March,
+Dialogue: 0,0:18:25.76,0:18:27.89,FlashbackItalics,Eri,0000,0000,0000,,she got a pretty nasty shock.
+Dialogue: 0,0:18:28.46,0:18:30.65,Flashback,Ami,0000,0000,0000,,I'm back, Grandma!
+Dialogue: 0,0:18:31.97,0:18:33.27,Flashback,Ami,0000,0000,0000,,Grandma!
+Dialogue: 0,0:18:33.84,0:18:36.65,Flashback,Katsuyo,0000,0000,0000,,And... who are you, now?
+Dialogue: 0,0:18:37.97,0:18:40.66,Flashback,Ami,0000,0000,0000,,Sorry! It's me, Ami!
+Dialogue: 0,0:18:42.20,0:18:43.66,Flashback,Ami,0000,0000,0000,,Grandma?
+Dialogue: 0,0:18:43.91,0:18:46.82,Flashback,Katsuyo,0000,0000,0000,,Whose child are you?
+Dialogue: 0,0:18:51.26,0:18:52.62,Default,Hayato,0000,0000,0000,,I see.
+Dialogue: 0,0:18:53.93,0:18:56.80,Default,Hayato,0000,0000,0000,,She's the same as me.
+Dialogue: 0,0:18:57.49,0:18:59.80,Default,Hayato,0000,0000,0000,,No, in a way...
+Dialogue: 0,0:19:01.33,0:19:03.23,Default,Hayato,0000,0000,0000,,she's got it even worse.
+Dialogue: 0,0:19:31.74,0:19:33.21,Default,Ami,0000,0000,0000,,Hey, Hayacchi...
+Dialogue: 0,0:19:33.95,0:19:35.08,Default,Hayato,0000,0000,0000,,What?
+Dialogue: 0,0:19:36.11,0:19:39.24,Default,Ami,0000,0000,0000,,Can I... sleep next to you?
+Dialogue: 0,0:19:45.55,0:19:47.08,Default,Hayato,0000,0000,0000,,If you want.
+Dialogue: 0,0:19:48.27,0:19:52.09,Default,Ami,0000,0000,0000,,Did Eri-neechan tell you... about Grandma?
+Dialogue: 0,0:19:52.88,0:19:53.74,Default,Hayato,0000,0000,0000,,Yeah.
+Dialogue: 0,0:19:54.46,0:19:58.12,Default,Hayato,0000,0000,0000,,Seems like she's in bad enough shape \Nthat she can't care for kids anymore.
+Dialogue: 0,0:19:58.61,0:20:00.94,Default,Hayato,0000,0000,0000,,And she couldn't live by herself,
+Dialogue: 0,0:20:00.94,0:20:03.50,Default,Hayato,0000,0000,0000,,so your foster sister \Nput her in a nursing home.
+Dialogue: 0,0:20:04.23,0:20:09.12,Default,Ami,0000,0000,0000,,But with just a little more time, \Nthey'll invent better medicine, right?
+Dialogue: 0,0:20:11.12,0:20:15.38,Default,Ami,0000,0000,0000,,And if she takes it, Grandma will \Ngo back to the way she was, right?
+Dialogue: 0,0:20:16.36,0:20:19.53,Default,Ami,0000,0000,0000,,Then she'll remember who I am, right?
+Dialogue: 0,0:20:20.47,0:20:23.37,Default,Hayato,0000,0000,0000,,Well... I guess there's a possibility.
+Dialogue: 0,0:20:23.76,0:20:26.38,Default,Ami,0000,0000,0000,,So I'm not going home until then.
+Dialogue: 0,0:20:26.38,0:20:29.14,Default,Ami,0000,0000,0000,,The Grandma who's there now \Nisn't the real one, so...
+Dialogue: 0,0:20:29.76,0:20:30.75,Default,Ami,0000,0000,0000,,I won't see her.
+Dialogue: 0,0:20:31.64,0:20:34.89,Default,Hayato,0000,0000,0000,,I see. Well, it's your life.
+Dialogue: 0,0:20:35.22,0:20:37.24,Default,Hayato,0000,0000,0000,,You can do whatever you want.
+Dialogue: 0,0:20:38.11,0:20:38.94,Default,Ami,0000,0000,0000,,Yeah.
+Dialogue: 0,0:20:40.65,0:20:45.02,Default,Hayato,0000,0000,0000,,Oh... But just for the record...
+Dialogue: 0,0:20:46.87,0:20:48.99,Default,Hayato,0000,0000,0000,,To this day, I still regret
+Dialogue: 0,0:20:49.92,0:20:54.33,Default,Hayato,0000,0000,0000,,not going to see my grandma \Nwhile she was still alive.
+Dialogue: 0,0:20:59.35,0:21:02.32,Default,Hayato,0000,0000,0000,,Well, goodnight.
+Dialogue: 0,0:21:10.45,0:21:12.68,Flashback,Masahiro,0000,0000,0000,,What are you doing, Private Tatsuta?
+Dialogue: 0,0:21:13.21,0:21:16.10,Flashback,Masahiro,0000,0000,0000,,How many cups must you break?
+Dialogue: 0,0:21:17.43,0:21:18.94,Flashback,Katsuyo,0000,0000,0000,,I tripped!
+Dialogue: 0,0:21:18.94,0:21:20.19,Flashback,Masahiro,0000,0000,0000,,You little—
+Dialogue: 0,0:21:20.19,0:21:22.14,Flashback,Katsuyo,0000,0000,0000,,S-Sorry, Captain!
+Dialogue: 0,0:21:22.75,0:21:24.12,Flashback,Hayato,0000,0000,0000,,I swear...
+Dialogue: 0,0:21:24.12,0:21:26.45,Flashback,Sachiko,0000,0000,0000,,She's a real troublemaker, isn't she?
+Dialogue: 0,0:21:27.56,0:21:32.02,Flashback,Sachiko,0000,0000,0000,,Take good care of Katsuyo-chan \Nfor me, won't you, Hayato?
+Dialogue: 0,0:21:40.07,0:21:41.93,Default,Hayato,0000,0000,0000,,Just a dream...
+Dialogue: 0,0:21:42.68,0:21:45.04,Default,Hayato,0000,0000,0000,,Why did I see Grandma in her younger days?
+Dialogue: 0,0:21:45.56,0:21:48.82,Default,Ami,0000,0000,0000,,Morning, Hayacchi! You're finally awake?
+Dialogue: 0,0:21:48.82,0:21:50.86,Default,Ami,0000,0000,0000,,Breakfast is ready!
+Dialogue: 0,0:21:52.01,0:21:54.72,Default,Hayato,0000,0000,0000,,What's up? You're suddenly all cheerful.
+Dialogue: 0,0:21:55.04,0:21:58.00,Default,Ami,0000,0000,0000,,This is who I really am!
+Dialogue: 0,0:21:58.00,0:22:00.48,Default,Ami,0000,0000,0000,,A hero of justice must always be cheerful!
+Dialogue: 0,0:22:04.00,0:22:08.28,Default,Ami,0000,0000,0000,,Hayacchi... I'm gonna go see my grandma.
+Dialogue: 0,0:22:08.72,0:22:09.99,Default,Hayato,0000,0000,0000,,I see.
+Dialogue: 0,0:23:40.04,0:23:55.05,Signs_EpTitle,Text,0000,0000,0000,,{\pos(604,312)\blur3\3a&H66&}Episode 18: The End of a Scary Dream
+Dialogue: 1,0:23:40.04,0:23:55.05,Signs_EpTitle,Text,0000,0000,0000,,{\pos(604,312)\bord0.8}Episode 18: The End of a Scary Dream
+Dialogue: 0,0:23:40.61,0:23:43.49,DefaultTop,Riho,0000,0000,0000,,How did we all win hot spring inn \Ntickets in the lottery?!
+Dialogue: 0,0:23:43.49,0:23:46.21,DefaultTop,Ririka,0000,0000,0000,,Protagonists in rom-coms have a special power
+Dialogue: 0,0:23:46.21,0:23:48.80,DefaultTop,Ririka,0000,0000,0000,,that makes them attract \Ntickets for two from lotteries.
+Dialogue: 0,0:23:48.80,0:23:50.37,DefaultTop,Riho,0000,0000,0000,,It's a special power?!
+Dialogue: 0,0:23:50.37,0:23:51.96,DefaultTop,Ririka,0000,0000,0000,,There's no other explanation.
+Dialogue: 0,0:23:51.96,0:23:54.70,DefaultTop,Mao,0000,0000,0000,,I feel like we shouldn't touch \Non this topic any more...
+
