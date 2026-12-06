@@ -1,0 +1,593 @@
+[Script Info]
+Title: English (US)
+Original Script: dmmcorp  [http://www.crunchyroll.com/user/dmmcorp]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+YCbCr Matrix: TV.709
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Main - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback_Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Narration - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Show_Title,Arial,34,&H006A1FD5,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0168,0168,0040,1
+Style: Ep_Title,Trebuchet MS,24,&H0066C8E9,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,0,1,3,0022,0045,0060,1
+Style: Eyecatch,Trebuchet MS,24,&H00661FCB,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0027,0407,0120,1
+Style: Next_Ep_Title,Trebuchet MS,28,&H000A9FF7,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,0,0,2,0010,0010,0110,1
+Style: Signs,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,0010,0010,0018,1
+Style: Signs2,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0010,0010,0018,1
+Style: Signs3,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0010,0010,0018,1
+Style: Signs4,Trebuchet MS,24,&H00241D41,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,8,0010,0010,0018,1
+Style: sign_1296_30_Her_name_is_Mizu,Trebuchet MS,48,&H00872FF4,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,10.25,1,0,0,2,0582,0000,0432,1
+Style: sign_1112_29_Rent_A_Girlfrien,Arial,80,&H006D1BD8,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0277,0277,0030,1
+Style: sign_996_28_After_just_one__,Trebuchet MS,68,&H0002FFF5,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,2,8,0072,0072,0040,1
+Style: sign_49_22_Mizuhara_Chizuru,Trebuchet MS,100,&H008A36EE,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0000,0831,0000,1
+Style: sign_352_23_By_Appointment,Arial,100,&H005635DE,&H000000FF,&H0006B3E7,&H0019B2E5,-1,0,0,0,100,100,0,0,1,3,2,8,0207,0207,0040,1
+Style: sign_0_16_1_00_PM,Trebuchet MS,100,&H0016102A,&H000000FF,&H00FDF6F5,&H00000000,0,0,0,0,100,100,0,0,3,2,0,4,0253,0649,0434,1
+Style: sign_198_22_Admirable_and_Ha,Trebuchet MS,48,&H006F1ADF,&H000000FF,&H00FFFFFF,&H50000000,-1,0,0,0,80,100,0,0,1,3,2,2,0000,0462,0550,1
+Style: sign_204_23_Sakurasawa_Sumi,Trebuchet MS,48,&H00FFFFFF,&H000000FF,&H00B200CF,&H00EB17FF,-1,0,0,0,100,100,0,0,1,2,2,2,0148,0718,0245,1
+Style: sign_122_20_T_r_e_m_b_l_e,Comic Sans MS,50,&H008EF6FD,&H000000FF,&H003171EB,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,5,0677,0567,0000,1
+Style: sign_598_27_H_e_h,Arial,100,&H00CA10B7,&H000000FF,&H00D6D2D1,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0328,0870,0000,1
+Style: sign_3819_35_Now,Trebuchet MS,16,&H002B2B2B,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,28.19,1,0,0,2,0500,0106,0341,1
+Style: sign_3836_37_Mizuhara,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,23.5,1,0,0,2,0078,0451,0239,1
+Style: sign_3867_42_When__hwill__h_h,Comic Sans MS,30,&H00282324,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,16.5,1,0,0,5,0064,0396,0000,1
+Style: sign_4242_48_Numa,Trebuchet MS,16,&H00D0CDCB,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,339.7,1,0,0,2,0267,0327,0265,1
+Style: sign_5030_55_Receipt__Kinoshi,Trebuchet MS,16,&H00BAB856,&H000000FF,&H00E1DADE,&H00000000,0,0,0,0,100,100,0,9.223,3,3,0,5,0141,0142,0000,1
+Style: sign_6119_72_Nagomi_Sake,Times New Roman,16,&H00262F2F,&H000000FF,&H00A4EBFD,&H00000000,-1,0,0,0,100,100,0,341,1,2,0,2,0254,0284,0144,1
+Style: sign_6119_73_Calling,Trebuchet MS,16,&H00E3CB97,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,342,1,0,0,2,0230,0357,0076,1
+Style: sign_6764_86_Ohohoho,Comic Sans MS,24,&H004347BE,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,17.96,1,0,0,2,0113,0437,0314,1
+Style: sign_6865_90_Home,Trebuchet MS,18,&H00385C93,&H000000FF,&H00DDEDF9,&H00000000,0,0,0,0,100,100,0,344.5,1,1,0,2,0128,0461,0095,1
+Style: sign_12144_168_Sorry___,Comic Sans MS,30,&H0065504C,&H000000FF,&H00523E66,&H00000000,-1,0,0,0,100,100,0,22.63,1,1,0,5,0035,0495,0000,1
+Style: sign_13743_188__Girlfriend_Mode,Trebuchet MS,24,&H00A056DA,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0210,0210,0085,1
+Style: sign_17296_230_Lab_and_Seminar_,Trebuchet MS,10,&H0054514B,&H000000FF,&H00A1A283,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,0234,0294,0170,1
+Style: sign_23313_319_D__Don_t_push_yo,Trebuchet MS,24,&H005E6E77,&H000000FF,&H00C4E9FA,&H00000000,0,0,0,0,100,100,0,0,3,4,0,5,0044,0536,0000,1
+Style: sign_423_8_Let_s_break_up__,Comic Sans MS,20,&H005F6F6E,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,279.6,1,0,0,1,0182,0265,0196,1
+Style: sign_33545_464_Wha__,Trebuchet MS,18,&H002E241F,&H000000FF,&H00FADAEF,&H00000000,-1,0,0,0,100,100,0,8,1,0,0,8,0180,0396,0032,1
+Style: sign_33683_464_W_e_l_c_o_m_e___,Trebuchet MS,12,&H00FDEAF8,&H000000FF,&H00FADAEF,&H00000000,0,0,0,0,100,100,0,180,1,1,0,8,0280,0343,0018,1
+Style: sign_685_9_Favorite_Comebac,Comic Sans MS,20,&H002B1653,&H000000FF,&H00500000,&H00500000,-1,0,0,0,100,100,0,277.5,1,0,0,5,0000,0391,0000,1
+Style: sign_1255_15_Look_at_the_time,Trebuchet MS,26,&H002F2F2F,&H000000FF,&H00FEFEFE,&H00000000,0,0,0,0,100,125,0,0,3,2,0,7,0117,0010,0032,1
+Style: sign_5607_49_Ferry_Pier,Trebuchet MS,14,&H0065A8D6,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0506,0062,0052,1
+Style: sign_10630_102_Shock,Comic Sans MS,24,&H003623CC,&H000000FF,&H0094FEF8,&H008A766B,-1,0,0,0,100,100,0,0,1,4,1,5,0323,0254,0000,1
+Style: sign_12534_139_Wave,Comic Sans MS,24,&H00DC7567,&H000000FF,&H00523E66,&H00000000,-1,0,0,0,100,100,0,10.34,1,0,0,5,0361,0221,0000,1
+Style: sign_12733_148_Her_eyes_aren_t_,Comic Sans MS,16,&H009D5221,&H000000FF,&H00523E66,&H00000000,-1,0,0,0,100,100,0,22.63,1,0,0,5,0052,0492,0000,1
+Style: sign_15543_173_Shake,Comic Sans MS,24,&H0036CAEF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,0288,0288,0245,1
+Style: sign_20780_250_Hasewo_tei,Times New Roman,36,&H0006111F,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,1.552,1,0,0,2,0224,0224,0136,1
+Style: sign_2949_32_Jiggle,Trebuchet MS,24,&H00DCC9ED,&H000000FF,&H00BF93E0,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0519,0050,0240,1
+Style: sign_4453_59_Nashigi_kan,Times New Roman,24,&H0082551B,&H000000FF,&H00472810,&H00000000,-1,0,0,0,100,100,0,2.824,1,2,0,2,0237,0262,0082,1
+Style: sign_9507_102__A_Few_Days_Late,Trebuchet MS,24,&H001D2123,&H000000FF,&H00F9FBFD,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0200,0200,0018,1
+Style: sign_10102_111_I_m_so_jelly__I_,Trebuchet MS,12,&H0063BFD2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,8,0248,0305,0137,1
+Style: sign_16475_210_Look__You_can_se,Trebuchet MS,16,&H0049CEFB,&H000000FF,&H002C9FDC,&H00A6F0FF,-1,0,0,0,100,100,0,349.2,1,1,2,2,0514,0022,0207,1
+Style: sign_17946_239_Goal,Trebuchet MS,24,&H004F5B21,&H000000FF,&H007218E2,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0125,0461,0168,1
+Style: sign_19126_262_Snicker,Arial,30,&H00C1C5FD,&H000000FF,&H00000000,&H009895E0,-1,0,0,0,100,100,0,0,1,0,2,8,0259,0259,0018,1
+Style: sign_8518_101_Type__Younger_Si,Trebuchet MS,16,&H0075C5E1,&H000000FF,&H00D9FEFC,&H00D9FEFC,-1,0,0,0,100,100,0,0,3,4,2,4,0502,0000,0000,1
+Style: sign_11110_146_There_s_no_telli,Trebuchet MS,16,&H004E6A61,&H000000FF,&HDC000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,0548,0037,0239,1
+Style: sign_31949_418_What_s_wrong__,Times New Roman,16,&H00795F39,&H000000FF,&H00F0E9E3,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0252,0322,0300,1
+Style: sign_32686_425_Lub_dub___,Comic Sans MS,24,&H002E231A,&H000000FF,&H00F0E9E3,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,0109,0420,0270,1
+Style: sign_33065_436_Requirements,Trebuchet MS,24,&H00774037,&H000000FF,&H00F0E9E3,&H00000000,-1,0,0,0,100,100,0,349,1,2,0,2,0369,0101,0156,1
+Style: sign_33086_437_Heart_Rate,Trebuchet MS,20,&H00957D76,&H000000FF,&H00ECE5DB,&H00000000,0,0,0,0,100,100,0,20.58,1,2,0,2,0049,0485,0265,1
+Style: sign_8411_129_Kibe_Yoshiaki,Trebuchet MS,16,&H00FEFEFE,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0406,0131,0056,1
+Style: sign_15179_227_Aquarium__Very_T,Comic Sans MS,24,&H00B1693E,&H000000FF,&H00D9E39B,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,8,0054,0458,0040,1
+Style: sign_15394_230_Knows_a_thing_or,Times New Roman,24,&H00441DD8,&H000000FF,&H00422AB1,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,8,0000,0405,0022,1
+Style: sign_16447_246_Sullen,Comic Sans MS,30,&H00F0E3C2,&H000000FF,&H00928C8B,&H00000000,0,0,0,0,100,100,0,0,1,1,0,2,0219,0343,0166,1
+Style: sign_17404_266_Has_taken_more_d,Arial,16,&H00251F32,&H000000FF,&H00DBDCD9,&H00000000,-1,0,0,0,100,100,0,343.1,1,2,0,2,0391,0086,0154,1
+Style: sign_17380_264_Rattle,Arial,24,&H00DF8EB3,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,330.7,1,0,0,8,0378,0187,0036,1
+Style: sign_3232_49_Sending,Trebuchet MS,16,&H004D4340,&H000000FF,&H00C0B8B4,&H00000000,0,0,0,0,100,100,0,0,1,3,0,2,0193,0386,0142,1
+Style: sign_383_6_Beam,Arial,24,&H0090FBFE,&H000000FF,&H002D24D2,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0111,0455,0130,1
+Style: sign_383_8_Happy,Trebuchet MS,30,&H00985CE4,&H000000FF,&H00985CE5,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,0064,0480,0110,1
+Style: sign_786_16_Grin,Trebuchet MS,40,&H006C28D0,&H000000FF,&H00C3ADFA,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0277,0277,0018,1
+Style: sign_1114_21_Anon_Trying_Thei,Trebuchet MS,24,&H00648064,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0226,0136,0000,1
+Style: sign_1114_22_i_m_still_using_,Trebuchet MS,24,&H004B4D4D,&H000000FF,&H00000000,&H00000000,0,0,0,0,80,100,0,0,1,0,0,4,0025,0000,0000,1
+Style: sign_4444_72_Nom,Times New Roman,34,&H003E23A7,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0534,0026,0110,1
+Style: sign_5048_83_Pull,Trebuchet MS,18,&H002A1554,&H000000FF,&H00EBE6EE,&H00000000,-1,0,0,0,100,100,0,8.712,1,1,0,8,0370,0235,0140,1
+Style: sign_5339_91_Z_o_o_m______,Trebuchet MS,40,&H00A9491A,&H000000FF,&H00EBD5CB,&H00000000,-1,0,0,0,100,100,0,7.191,1,2,0,5,0376,0226,0000,1
+Style: sign_8863_133_Imposing,Arial,36,&H00AA3120,&H000000FF,&H00621E2F,&H00EFE9F2,-1,0,0,0,100,100,0,0,1,2,2,8,0230,0230,0018,1
+Style: sign_9172_139_Y_e_p__,Comic Sans MS,40,&H005B32A4,&H000000FF,&H00EBD5CB,&H00000000,-1,0,0,0,100,100,0,12.59,1,0,0,5,0145,0471,0000,1
+Style: sign_16858_246_Starry,Arial,34,&H00B98CF6,&H000000FF,&H007F67F0,&H00000000,-1,0,0,0,100,100,0,341.1,1,2,0,8,0083,0447,0114,1
+Style: sign_21750_324_Nom,Arial,24,&H00A52E1B,&H000000FF,&H00F3F2EF,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0272,0308,0028,1
+Style: sign_30231_436_Other_people_s_o,Times New Roman,20,&H002B2F31,&H000000FF,&H00F4FBFC,&H00000000,0,0,0,0,100,100,0,0,1,2,0,9,0010,0040,0020,1
+Style: sign_1_1_Karaoke_Village,Arial,30,&H00F8FCF9,&H000000FF,&H007E7E87,&H008680DC,-1,0,0,0,100,100,0,0,1,1,2,8,0194,0194,0018,1
+Style: sign_9806_173_A_rental_girl__f,Trebuchet MS,20,&H005D5671,&H000000FF,&H00F5F5F5,&H00000000,0,0,0,0,100,100,0,0,3,4,0,5,0476,0104,0000,1
+Style: sign_11606_205_Rookie_Batch,Trebuchet MS,18,&H0021FAF4,&H000000FF,&H005EE2CE,&H00000000,0,0,0,0,100,100,0,356.3,1,2,0,8,0121,0405,0012,1
+Style: sign_12529_219_Asakusa_Hanayash,Times New Roman,24,&H00211E26,&H000000FF,&H00EAE9EC,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0194,0194,0050,1
+Style: sign_13611_231_Monitoring,Trebuchet MS,20,&H004C3B60,&H000000FF,&H00F6F3EF,&H00000000,0,0,0,0,100,100,0,358.7,1,1,0,2,0309,0228,0108,1
+Style: sign_17933_291_Absolutely_not_,Arial,18,&H003E3173,&H000000FF,&H00000000,&H00767290,-1,0,0,0,100,100,0,13.38,1,0,1,2,0282,0211,0212,1
+Style: sign_20153_319_T_r_e_m_b_l_e,Comic Sans MS,20,&H002B2A36,&H000000FF,&H00DBDCE0,&H00000000,-1,0,0,0,100,100,0,9.363,1,2,0,5,0403,0223,0000,1
+Style: sign_27636_424_9PM,Trebuchet MS,28,&H004C3B60,&H000000FF,&H00F6F3EF,&H00000000,0,0,0,0,100,100,0,346,1,1,0,4,0273,0312,0000,1
+Style: sign_31769_497_Can_t_hear_you_t,Comic Sans MS,18,&H0035272F,&H000000FF,&H00EAE9EC,&H00000000,-1,0,0,0,100,100,0,14.94,1,1,0,8,0298,0210,0040,1
+Style: sign_16279_216_Rare_Footage_of_,Comic Sans MS,24,&H008838E2,&H000000FF,&H00F9FEF6,&H00000000,-1,0,0,0,90,100,0,0,1,3,0,2,0063,0063,0091,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:26.48,0:00:29.82,Show_Title,TITLECARD,0000,0000,0000,,{\fad(200,200)\bord0}R{\c&H13B3ED&}e{\c&H6A21DD&}n{\c&H13B3ED&}t{\c&H6A21DD&}-{\c&H13B3ED&}a{\c&H6A21DD&}-{\c&H13B3ED&}G{\c&H6A21DD&}i{\c&H13B3ED&}r{\c&H6A21DD&}l{\c&H13B3ED&}f{\c&H6A21DD&}r{\c&H13B3ED&}i{\c&H6A21DD&}e{\c&H13B3ED&}n{\c&H6A21DD&}d
+Dialogue: 0,0:01:31.07,0:01:36.48,Flashback,MINI,0000,0000,0000,,{\an8}...a neighbor asking a girl out \Nfor dinner wouldn't piss her off.
+Dialogue: 0,0:01:31.54,0:01:35.51,Ep_Title,EPTITLE,0000,0000,0000,,{\fad(475,500)}"{\c&HB7BE4F&}S{\c}i{\c&HB7BE4F&}g{\c}h {\c&HB7BE4F&}a{\c}n{\c&HB7BE4F&}d {\c}G{\c&HB7BE4F&}i{\c}r{\c&HB7BE4F&}l{\c}f{\c&HB7BE4F&}r{\c}i{\c&HB7BE4F&}e{\c}n{\c&HB7BE4F&}d{\c}"
+Dialogue: 0,0:01:33.92,0:01:36.84,Signs3,SIGN,0000,0000,0000,,{\fad(225,375)\c&HF4D67F&\3c&HA47F5C&\b1\fs18\pos(140,248)}If anything, you're making\Ntoo big a deal out of it
+Dialogue: 0,0:01:40.34,0:01:40.85,Signs4,SIGN,0000,0000,0000,,{\pos(415.333,6)}Drain
+Dialogue: 0,0:01:40.85,0:01:41.35,Signs4,SIGN,0000,0000,0000,,{\pos(436,104)}sweat
+Dialogue: 0,0:01:41.35,0:01:41.80,Signs4,SIGN,0000,0000,0000,,{\pos(270,6.667)}sweat sweat sweat
+Dialogue: 0,0:01:41.80,0:01:44.27,Signs4,SIGN,0000,0000,0000,,{\pos(488.667,11.333)}Wha?
+Dialogue: 0,0:01:42.06,0:01:44.27,Italics,KAZUYA,0000,0000,0000,,What am I saying?!
+Dialogue: 0,0:01:42.56,0:01:44.27,Signs4,SIGN,0000,0000,0000,,{\pos(114,10.667)}What did I do?
+Dialogue: 0,0:01:42.81,0:01:44.27,Signs,SIGN,0000,0000,0000,,{\pos(315.333,180.667)\fnTimes New Roman\b1\fs16\c&H000000&\3c&H1600B0&\bord4}These internal thoughts take place over the span of {\c&HFFFFFF&}a whole second
+Dialogue: 0,0:01:44.27,0:01:50.53,Signs4,SIGN,0000,0000,0000,,{\fad(0,250)\fs20\pos(514,4)}I didn't want\Nthis to end,
+Dialogue: 0,0:01:44.27,0:01:50.53,Signs4,SIGN,0000,0000,0000,,{\fs20\pos(108,7)}and Yaemori-san's\Nwords came to mind
+Dialogue: 0,0:01:44.75,0:01:46.62,Italics,KAZUYA,0000,0000,0000,,I'm a fool! An absolute moron!
+Dialogue: 0,0:01:46.62,0:01:50.31,Italics,KAZUYA,0000,0000,0000,,Thinking about Mizuhara made \Nme shout out my heart's desire!
+Dialogue: 0,0:01:52.78,0:01:56.91,Signs4,SIGN,0000,0000,0000,,{\fs14\b1\c&H62C180&\3c&HE1F5F7&\move(-72,30,712,30)}Allow me to explain!\NWhat did "Can we get lunch?"\Ntruly mean?
+Dialogue: 0,0:01:53.10,0:01:54.20,Main,SUMI,0000,0000,0000,,Huh?
+Dialogue: 0,0:01:53.78,0:01:57.99,Signs4,SIGN,0000,0000,0000,,{\fs14\b1\c&H62C180&\3c&HE1F5F7&\move(-86,30,724,30)}It may have seemed like\Ntwo friendly college students\Ngetting coffee together, but we're\Ntechnically rental GF and client.
+Dialogue: 0,0:01:54.20,0:01:58.23,Main,SUMI,0000,0000,0000,,Uh, you don't really have to read all this.
+Dialogue: 0,0:01:55.07,0:01:59.62,Signs4,SIGN,0000,0000,0000,,{\fs14\b1\c&H62C180&\3c&HE1F5F7&\move(-110,15,754,15)}Mizuhara simply wanted to talk money.\NThat was the only reason she was\Nwith a loser like me!
+Dialogue: 0,0:01:56.95,0:02:01.29,Signs4,SIGN,0000,0000,0000,,{\fs14\b1\c&H62C180&\3c&HE1F5F7&\move(-95,30,735,30)}And yet I crossed the line.\NFrom her POV, I got cocky after\Nseeing her cry and started acting\Nlike her BF or a trusted friend.
+Dialogue: 0,0:01:58.23,0:02:00.85,Main,SUMI,0000,0000,0000,,L-Look at me instead.
+Dialogue: 0,0:01:58.49,0:02:01.62,Signs4,SIGN,0000,0000,0000,,{\fs14\b1\c&H62C180&\3c&HE1F5F7&\move(-68,15,532,15)}I was being a super delusional,\Ncreepy virgin!!
+Dialogue: 0,0:02:02.86,0:02:07.38,Italics,KAZUYA,0000,0000,0000,,Talk about crazy. \NI'm the delusional loser of the century!
+Dialogue: 0,0:02:04.37,0:02:10.08,Signs4,SIGN,0000,0000,0000,,{\pos(586.667,172)}Gah
+Dialogue: 0,0:02:07.37,0:02:10.08,Signs4,SIGN,0000,0000,0000,,{\fs16\frz318.2\pos(238,63.334)}Could you be any more\Nof a scumbag?!
+Dialogue: 0,0:02:07.37,0:02:10.08,Signs4,SIGN,0000,0000,0000,,{\fs18\pos(306.666,212.667)}2 seconds into\Nthe future
+Dialogue: 0,0:02:07.38,0:02:10.08,Main,CHIZURU,0000,0000,0000,,Wha? Creepy! Gross! Scary!
+Dialogue: 0,0:02:10.08,0:02:13.59,Italics,KAZUYA,0000,0000,0000,,I can't do it! I can't look \NMizuhara in the eye!
+Dialogue: 0,0:02:13.59,0:02:15.98,Italics,KAZUYA,0000,0000,0000,,But there's no turning back!
+Dialogue: 0,0:02:15.98,0:02:17.83,Main,KAZUYA,0000,0000,0000,,I mean, look at the time.
+Dialogue: 0,0:02:17.83,0:02:19.97,Main,KAZUYA,0000,0000,0000,,Just figured we might wanna get lunch.
+Dialogue: 0,0:02:20.37,0:02:23.74,Main,CHIZURU,0000,0000,0000,,But that'd be unfair to my other clients, so...
+Dialogue: 0,0:02:24.22,0:02:26.10,Main,KAZUYA,0000,0000,0000,,R-Right?!
+Dialogue: 0,0:02:26.10,0:02:27.51,Main,KAZUYA,0000,0000,0000,,It's fine. Forget I said anything.
+Dialogue: 0,0:02:26.68,0:02:29.14,Signs4,SIGN,0000,0000,0000,,{\pos(512,8)}I've got bread at home
+Dialogue: 0,0:02:26.68,0:02:29.14,Signs4,SIGN,0000,0000,0000,,{\pos(83.333,148)}Round 2
+Dialogue: 0,0:02:27.51,0:02:29.14,Main,KAZUYA,0000,0000,0000,,Just thought of it 'cause of the time.
+Dialogue: 0,0:02:29.14,0:02:30.82,Main,KAZUYA,0000,0000,0000,,O-Okay, bye.
+Dialogue: 0,0:02:31.60,0:02:35.57,Italics,KAZUYA,0000,0000,0000,,Gah, she turned me down! \NOf course she did. She's a rental GF!
+Dialogue: 0,0:02:35.57,0:02:39.53,Signs4,SIGN,0000,0000,0000,,{\fs20\pos(145.334,10)}Goodbye, my fleeting romance
+Dialogue: 0,0:02:35.84,0:02:40.37,Italics,KAZUYA,0000,0000,0000,,She saw right through my intentions! \NSomebody kill me!
+Dialogue: 0,0:02:41.72,0:02:43.16,Main,CHIZURU,0000,0000,0000,,On second thought, it's okay.
+Dialogue: 0,0:02:48.78,0:02:50.28,Main,CHIZURU,0000,0000,0000,,Let's go get lunch.
+Dialogue: 0,0:02:59.60,0:03:01.16,Italics,KAZUYA,0000,0000,0000,,H-Huh?
+Dialogue: 0,0:03:01.80,0:03:03.32,Italics,KAZUYA,0000,0000,0000,,What?!
+Dialogue: 0,0:03:03.84,0:03:05.56,Main,KAZUYA,0000,0000,0000,,Y-You sure?
+Dialogue: 0,0:03:05.56,0:03:09.06,Main,CHIZURU,0000,0000,0000,,I mean, it's a bit late to worry about \Nspecial treatment. And I'm hungry.
+Dialogue: 0,0:03:09.06,0:03:11.31,Italics,KAZUYA,0000,0000,0000,,No way! Is she for real? \NYou're okay with this, Mizuhara?!
+Dialogue: 0,0:03:09.38,0:03:11.31,Main - Top,CHIZURU,0000,0000,0000,,Now to figure out where.
+Dialogue: 0,0:03:12.59,0:03:15.11,Main,KAZUYA,0000,0000,0000,,H-Hold on, let me look for a good place!
+Dialogue: 0,0:03:13.15,0:03:15.11,Signs4,SIGN,0000,0000,0000,,{\fs20\pos(246,2.667)}Let me handle it!!
+Dialogue: 0,0:03:13.90,0:03:15.11,Signs4,SIGN,0000,0000,0000,,{\fs20\pos(199.334,222.667)}You just sit tight
+Dialogue: 0,0:03:15.11,0:03:20.19,Signs,SIGN,0000,0000,0000,,{\an7\fs14\b0\pos(229.333,120.666)\c&H69665D&\frz354.3}Restaurants
+Dialogue: 0,0:03:15.56,0:03:17.23,Italics - Top,KAZUYA,0000,0000,0000,,Where should we go?
+Dialogue: 0,0:03:16.86,0:03:20.19,Signs4,SIGN,0000,0000,0000,,{\fs20\frz18.12\pos(438,153.334)}I can't make her\Nfind us a place
+Dialogue: 0,0:03:17.23,0:03:20.19,Italics - Top,KAZUYA,0000,0000,0000,,She's pretty, so I bet she's been \Nto a bunch of nice places.
+Dialogue: 0,0:03:20.47,0:03:23.34,Italics,KAZUYA,0000,0000,0000,,I can't take her to my usual mom-and-pop diner.
+Dialogue: 0,0:03:20.78,0:03:25.03,Signs4,SIGN,0000,0000,0000,,{\pos(90,138.666)}Wish I'd looked\Nit up earlier!
+Dialogue: 0,0:03:23.34,0:03:25.03,Italics,KAZUYA,0000,0000,0000,,I need something fancier!
+Dialogue: 0,0:03:25.03,0:03:30.81,Signs4,SIGN,0000,0000,0000,,{\fad(0,208)}grind grind
+Dialogue: 0,0:03:25.41,0:03:30.71,Italics,KAZUYA,0000,0000,0000,,We always planned out our rental dates, \Nso it's my first time thinking on the fly!
+Dialogue: 0,0:03:30.71,0:03:33.04,Italics,KAZUYA,0000,0000,0000,,Behind me is a hottie twiddling her thumbs!
+Dialogue: 0,0:03:33.04,0:03:37.46,Signs4,SIGN,0000,0000,0000,,{\pos(537.333,6.667)}Move, my fingers
+Dialogue: 0,0:03:33.04,0:03:37.46,Signs4,SIGN,0000,0000,0000,,{\an7\frz347.2\pos(152,82)}I need to prove\Nmy worth
+Dialogue: 0,0:03:33.53,0:03:37.46,Italics,KAZUYA,0000,0000,0000,,My ability to take the lead is \Nreally being put to the test now!
+Dialogue: 0,0:03:34.75,0:03:37.46,Signs,SIGN,0000,0000,0000,,{\fnTimes New Roman\b1\fs16\c&H000000&\3c&HF3F6F3&\bord4\pos(320,220)}A human operates at {\c&H29059F&}1.5x {\c&H000000&}their usual capacity in these situations
+Dialogue: 0,0:03:37.46,0:03:41.84,Signs4,SIGN,0000,0000,0000,,Our special homemade pasta can only be experienced here!\NWe welcome same-day telephone reservations!
+Dialogue: 0,0:03:37.75,0:03:40.56,Italics,KAZUYA,0000,0000,0000,,An Italian restaurant, rated 3.5 stars \Nand less than a five-minute walk away!
+Dialogue: 0,0:03:40.56,0:03:41.84,Italics,KAZUYA,0000,0000,0000,,It's well within budget, too!
+Dialogue: 0,0:03:41.84,0:03:43.14,Italics,KAZUYA,0000,0000,0000,,Yeah, this is it!
+Dialogue: 0,0:03:42.27,0:03:45.55,Main - Top,KAZUYA,0000,0000,0000,,H-Hello, my name is Kinoshita. \NCould I get a table for two...
+Dialogue: 0,0:03:45.55,0:03:48.72,Italics,WAITRESS,0000,0000,0000,,I'm very sorry, but we're currently full.
+Dialogue: 0,0:03:48.72,0:03:50.14,Main,KAZUYA,0000,0000,0000,,Th-Thanks.
+Dialogue: 0,0:03:51.49,0:03:53.69,Italics,WAITRESS,0000,0000,0000,,There's currently a wait of 30 to 60 minutes.
+Dialogue: 0,0:03:55.07,0:03:56.31,Italics,WAITER,0000,0000,0000,,We're closed today...
+Dialogue: 0,0:03:57.02,0:04:00.43,Italics,KAZUYA,0000,0000,0000,,Gah! Why does this have to happen now?!
+Dialogue: 0,0:04:00.43,0:04:01.92,Main,CHIZURU,0000,0000,0000,,What's wrong? Can't find a place?
+Dialogue: 0,0:04:01.92,0:04:02.99,Italics,KAZUYA,0000,0000,0000,,Ack!
+Dialogue: 0,0:04:02.03,0:04:02.99,Signs4,SIGN,0000,0000,0000,,{\pos(121.333,11.333)}ack
+Dialogue: 0,0:04:03.57,0:04:05.32,Main,KAZUYA,0000,0000,0000,,I-It's fine. Just give me a bit.
+Dialogue: 0,0:04:05.32,0:04:06.73,Main,KAZUYA,0000,0000,0000,,I'll find us something.
+Dialogue: 0,0:04:07.81,0:04:10.91,Main,CHIZURU,0000,0000,0000,,What are you talking about? \NWe can just go there.
+Dialogue: 0,0:04:10.91,0:04:11.88,Signs4,SIGN,0000,0000,0000,,{\3c&HA6E349&\c&HFFFFFF&\fs14\pos(128,97.333)\frx354\fry6\fay-.065}Italian Ristorante E Caffè\N{\fs20\c&H5D48D7&\3c&HFFFFFF&}Saizeriya
+Dialogue: 0,0:04:11.87,0:04:12.60,Main,KAZUYA,0000,0000,0000,,Huh?
+Dialogue: 0,0:04:13.44,0:04:14.53,Main,KAZUYA,0000,0000,0000,,You're good with that?
+Dialogue: 0,0:04:14.53,0:04:15.96,Main,CHIZURU,0000,0000,0000,,What's wrong with it?
+Dialogue: 0,0:04:16.39,0:04:20.43,Main,CHIZURU,0000,0000,0000,,Don't waste money. \NYou gotta save up for a rainy day.
+Dialogue: 0,0:04:27.00,0:04:29.85,Italics,KAZUYA,0000,0000,0000,,So much for taking the lead.
+Dialogue: 0,0:04:32.43,0:04:35.94,Flashback,MINI,0000,0000,0000,,He's in love with you!
+Dialogue: 0,0:04:36.54,0:04:39.34,Flashback,KAZUYA,0000,0000,0000,,My ideal girlfriend...
+Dialogue: 0,0:04:42.67,0:04:46.49,Italics,KAZUYA,0000,0000,0000,,I didn't think Mizuhara was \Nthe type to go to Saize.
+Dialogue: 0,0:04:47.12,0:04:50.45,Italics,KAZUYA,0000,0000,0000,,Kinda funny imagining her eating here.
+Dialogue: 0,0:04:50.75,0:04:53.17,Italics,KAZUYA,0000,0000,0000,,It's just so down-to-earth...
+Dialogue: 0,0:04:51.53,0:04:54.04,Main,CHIZURU,0000,0000,0000,,Hey, the menu's changed.
+Dialogue: 0,0:04:55.23,0:04:57.25,Main,CHIZURU,0000,0000,0000,,I wanna get the popcorn shrimp!
+Dialogue: 0,0:04:57.50,0:04:59.50,Signs4,SIGN,0000,0000,0000,,{\pos(529.333,122)}Popcorn shrimp,
+Dialogue: 0,0:04:57.50,0:04:59.50,Signs4,SIGN,0000,0000,0000,,{\pos(267.333,234)}she says
+Dialogue: 0,0:04:58.28,0:04:59.54,Italics - Top,KAZUYA,0000,0000,0000,,...and cute!
+Dialogue: 0,0:05:00.21,0:05:03.21,Signs4,SIGN,0000,0000,0000,,{\fs18\an7\pos(269.333,60)}Small talk\Nto distract himself
+Dialogue: 0,0:05:00.55,0:05:02.23,Main,KAZUYA,0000,0000,0000,,D-Do you come here often?
+Dialogue: 0,0:05:02.09,0:05:06.22,Signs4,SIGN,0000,0000,0000,,{\pos(140.667,44)}It's cheap\Nand tasty
+Dialogue: 0,0:05:02.23,0:05:06.21,Main,CHIZURU,0000,0000,0000,,Don't you? Saize is a boon to \Ncollege students everywhere.
+Dialogue: 0,0:05:06.21,0:05:08.32,Main,CHIZURU,0000,0000,0000,,Their meat-sauce doria is a classic.
+Dialogue: 0,0:05:06.22,0:05:08.09,Signs4,SIGN,0000,0000,0000,,{\pos(100.667,4.667)\fs20}Like the focaccia
+Dialogue: 0,0:05:08.22,0:05:09.43,Signs4,SIGN,0000,0000,0000,,{\an9\fs20\pos(500.667,148)}Actually,\NI'm here all the time
+Dialogue: 0,0:05:09.72,0:05:12.76,Main,CHIZURU,0000,0000,0000,,Oh, wow. The Italian Hamburg \Nsteak sounds good, too!
+Dialogue: 0,0:05:17.64,0:05:18.92,Main,CHIZURU,0000,0000,0000,,Excuse me.
+Dialogue: 0,0:05:18.92,0:05:20.38,Main,WAITRESS,0000,0000,0000,,Ready to order?
+Dialogue: 0,0:05:20.38,0:05:21.65,Main,CHIZURU,0000,0000,0000,,Well...
+Dialogue: 0,0:05:22.71,0:05:23.86,Italics,KAZUYA,0000,0000,0000,,Sheesh.
+Dialogue: 0,0:05:24.32,0:05:28.00,Italics,KAZUYA,0000,0000,0000,,What kind of woman looks good \Neating either crab or Saize?
+Dialogue: 0,0:05:28.86,0:05:30.93,Main,CHIZURU,0000,0000,0000,,I'll also have a glass of white wine.
+Dialogue: 0,0:05:30.93,0:05:31.70,Main,KAZUYA,0000,0000,0000,,What?
+Dialogue: 0,0:05:31.70,0:05:32.90,Main,KAZUYA,0000,0000,0000,,For lunch?
+Dialogue: 0,0:05:32.90,0:05:36.79,Main,CHIZURU,0000,0000,0000,,What's the problem? I'd already \Ndecided to take the day off.
+Dialogue: 0,0:05:33.83,0:05:36.79,Signs4,SIGN,0000,0000,0000,,{\pos(90,14)}Let me indulge
+Dialogue: 0,0:05:37.16,0:05:39.12,Signs4,SIGN,0000,0000,0000,,{\pos(548,15.333)}cat
+Dialogue: 0,0:05:37.23,0:05:39.12,Main,CHIZURU,0000,0000,0000,,I'm gonna drink. Don't stop me.
+Dialogue: 0,0:05:39.12,0:05:41.50,Signs4,SIGN,0000,0000,0000,,{\pos(106.666,8.666)}I-I'll just get\None too, then
+Dialogue: 0,0:05:39.12,0:05:41.70,Main,KAZUYA,0000,0000,0000,,O-Okay, I'll have a beer.
+Dialogue: 0,0:05:41.50,0:05:43.46,Signs4,SIGN,0000,0000,0000,,{\pos(542.667,31.333)}I just feel like it
+Dialogue: 0,0:05:41.70,0:05:43.46,Main,CHIZURU,0000,0000,0000,,Oh, you don't have to.
+Dialogue: 0,0:05:44.00,0:05:46.42,Italics,KAZUYA,0000,0000,0000,,Mizuhara's day drinking...
+Dialogue: 0,0:05:46.85,0:05:49.39,Italics,KAZUYA,0000,0000,0000,,All of this is just so new to me.
+Dialogue: 0,0:05:49.89,0:05:52.26,Italics,KAZUYA,0000,0000,0000,,But hey, if it's just a glass or two...
+Dialogue: 0,0:05:54.24,0:05:55.29,Main,KAZUYA/CHIZURU,0000,0000,0000,,Cheers.
+Dialogue: 0,0:05:55.81,0:06:00.27,sign_9507_102__A_Few_Days_Late,SIGN,0000,0000,0000,,1 Hour Later
+Dialogue: 0,0:06:02.99,0:06:08.70,Signs4,SIGN,0000,0000,0000,,{\move(478,-5,478,332)\an2}dazed...
+Dialogue: 0,0:06:09.06,0:06:11.66,Italics,KAZUYA,0000,0000,0000,,This has gone way beyond a glass or two!
+Dialogue: 0,0:06:13.10,0:06:14.80,Italics,KAZUYA,0000,0000,0000,,O-Oh?
+Dialogue: 0,0:06:15.12,0:06:18.83,Italics,KAZUYA,0000,0000,0000,,What's with her? Something's clearly up!
+Dialogue: 0,0:06:19.12,0:06:24.34,Italics,KAZUYA,0000,0000,0000,,Her eyes are kinda glazed over, \Nand her cheeks are cutely flushed!
+Dialogue: 0,0:06:24.80,0:06:28.55,Signs4,SIGN,0000,0000,0000,,{\fs16\pos(82,282.667)}The lights are on,\Nbut nobody's home
+Dialogue: 0,0:06:25.34,0:06:27.84,Italics,KAZUYA,0000,0000,0000,,She's drunk. She's gotta be drunk.
+Dialogue: 0,0:06:28.14,0:06:28.79,Main,CHIZURU,0000,0000,0000,,Hey.
+Dialogue: 0,0:06:28.79,0:06:30.13,Main,KAZUYA,0000,0000,0000,,Y-Yes, ma'am?!
+Dialogue: 0,0:06:30.55,0:06:32.52,Main,CHIZURU,0000,0000,0000,,What's that say?
+Dialogue: 0,0:06:33.67,0:06:35.35,Main,KAZUYA,0000,0000,0000,,O-Oh, my T-shirt?
+Dialogue: 0,0:06:35.72,0:06:38.68,Main,KAZUYA,0000,0000,0000,,I think it says "fish" in Italian.
+Dialogue: 0,0:06:39.41,0:06:42.70,Main,KAZUYA,0000,0000,0000,,I found it at my favorite aquarium's \Nmerch shop and took a liking to it.
+Dialogue: 0,0:06:42.70,0:06:45.27,Main,CHIZURU,0000,0000,0000,,You buy clothes at an aquarium shop?!
+Dialogue: 0,0:06:47.88,0:06:50.20,Italics,KAZUYA,0000,0000,0000,,She's not gonna say that's uncool, right?
+Dialogue: 0,0:06:51.72,0:06:54.16,Main,CHIZURU,0000,0000,0000,,Just how much do you love your fish?!
+Dialogue: 0,0:06:54.16,0:07:01.50,Signs4,SIGN,0000,0000,0000,,{\pos(420,132)}cackle cackle
+Dialogue: 0,0:06:54.70,0:06:58.92,Main,CHIZURU,0000,0000,0000,,Not even the biggest fans would wear \Na T-shirt with a logo that says "fish"!
+Dialogue: 0,0:06:59.39,0:07:01.50,Main,CHIZURU,0000,0000,0000,,And why in Italian?!
+Dialogue: 0,0:07:01.50,0:07:03.83,Main,KAZUYA,0000,0000,0000,,Y-You don't have to laugh about it!
+Dialogue: 0,0:07:03.83,0:07:06.80,Main,CHIZURU,0000,0000,0000,,Sorry, it's just tickling my funny bone!
+Dialogue: 0,0:07:08.23,0:07:14.26,Italics,KAZUYA,0000,0000,0000,,Why's she cracking up over something \Nso silly? She'd normally never...
+Dialogue: 0,0:07:17.72,0:07:21.52,Main,CHIZURU,0000,0000,0000,,Sorry, that was rude. Let me calm down.
+Dialogue: 0,0:07:21.52,0:07:23.19,Signs4,SIGN,0000,0000,0000,,{\fad(200,0)\pos(149.333,192)}You do that
+Dialogue: 0,0:07:25.65,0:07:27.30,Main,CHIZURU,0000,0000,0000,,Sorry, I can't!
+Dialogue: 0,0:07:29.56,0:07:30.69,Main,CHIZURU,0000,0000,0000,,That's so funny!
+Dialogue: 0,0:07:32.44,0:07:34.29,Italics,KAZUYA,0000,0000,0000,,So cute!
+Dialogue: 0,0:07:35.84,0:07:38.70,Main,CHIZURU,0000,0000,0000,,The family-sized tiramisu is way too much!
+Dialogue: 0,0:07:38.70,0:07:40.16,Italics,KAZUYA,0000,0000,0000,,Even that's cracking you up?!
+Dialogue: 0,0:07:40.16,0:07:42.28,Main,CHIZURU,0000,0000,0000,,It's for six!
+Dialogue: 0,0:07:42.89,0:07:45.38,Italics,KAZUYA,0000,0000,0000,,Is she a giggly drunk?
+Dialogue: 0,0:07:46.62,0:07:49.66,Italics,KAZUYA,0000,0000,0000,,She's so cute when drunk.
+Dialogue: 0,0:07:50.63,0:07:53.92,Italics,KAZUYA,0000,0000,0000,,She's laughing so much with me.
+Dialogue: 0,0:07:56.64,0:08:01.98,Signs4,SIGN,0000,0000,0000,,{\move(126,74,162,74)\c&HFFFFFF&\3c&H292147&}The ideal couple image
+Dialogue: 0,0:07:57.08,0:08:01.98,Italics,KAZUYA,0000,0000,0000,,Man, I wish this would go on \Nfor another 60 years!
+Dialogue: 0,0:08:01.98,0:08:10.82,Signs4,SIGN,0000,0000,0000,,{\fs20\an7\move(6,55,96,55)}They say it's not about\Nhow much you drink...
+Dialogue: 0,0:08:02.83,0:08:07.39,Italics,KAZUYA,0000,0000,0000,,This is unusual, though. We've had \Ndrinks on our rental dates before...
+Dialogue: 0,0:08:07.39,0:08:10.18,Italics,KAZUYA,0000,0000,0000,,And she was perfectly fine at that one boozer.
+Dialogue: 0,0:08:11.20,0:08:16.93,Italics,KAZUYA,0000,0000,0000,,Is this a sign that she's opening up to me?
+Dialogue: 0,0:08:18.38,0:08:21.82,Main,KAZUYA,0000,0000,0000,,Hey, uh, you sure about\Ngetting lunch with me?
+Dialogue: 0,0:08:21.82,0:08:22.41,Main,CHIZURU,0000,0000,0000,,Huh?
+Dialogue: 0,0:08:23.08,0:08:27.36,Main,KAZUYA,0000,0000,0000,,I know I was the one who asked, \Nbut you'd normally refuse.
+Dialogue: 0,0:08:29.92,0:08:32.42,Main,CHIZURU,0000,0000,0000,,Like I said, it's too late to worry about that.
+Dialogue: 0,0:08:32.42,0:08:33.72,Main,CHIZURU,0000,0000,0000,,I don't mean anything by this.
+Dialogue: 0,0:08:34.36,0:08:35.44,Italics,KAZUYA,0000,0000,0000,,Oh...
+Dialogue: 0,0:08:35.44,0:08:36.71,Main,CHIZURU,0000,0000,0000,,Excuse me.
+Dialogue: 0,0:08:36.71,0:08:37.99,Main,WAITRESS,0000,0000,0000,,You called?
+Dialogue: 0,0:08:37.99,0:08:41.18,Main,CHIZURU,0000,0000,0000,,I'll have a hazelnut cake and a chocolate cake.
+Dialogue: 0,0:08:41.18,0:08:41.85,Main,KAZUYA,0000,0000,0000,,Huh?
+Dialogue: 0,0:08:41.85,0:08:43.41,Main,CHIZURU,0000,0000,0000,,Is that a problem?
+Dialogue: 0,0:08:41.85,0:08:46.06,Signs4,SIGN,0000,0000,0000,,{\pos(564,205.333)}Drunk cat
+Dialogue: 0,0:08:43.41,0:08:46.06,Main,KAZUYA,0000,0000,0000,,Sure you don't wanna count the calories?
+Dialogue: 0,0:08:46.37,0:08:50.74,Main,CHIZURU,0000,0000,0000,,I mean, my grandma died. \NThere's no time limit to my grieving period.
+Dialogue: 0,0:08:52.69,0:08:54.83,Main,CHIZURU,0000,0000,0000,,I'll get back to the grind tomorrow.
+Dialogue: 0,0:08:56.10,0:08:59.07,Italics,KAZUYA,0000,0000,0000,,I never expected her to \Nsay something like that.
+Dialogue: 0,0:08:59.47,0:09:02.29,Flashback,CHIZURU,0000,0000,0000,,Putting things off turns people into children.
+Dialogue: 0,0:09:02.66,0:09:07.75,Flashback,CHIZURU,0000,0000,0000,,If there's something you want, you have \Nto go all-out to claim it for yourself.
+Dialogue: 0,0:09:03.90,0:09:08.51,Italics - Top,KAZUYA,0000,0000,0000,,She's probably been stuck \Nbetween her dreams and reality,
+Dialogue: 0,0:09:08.07,0:09:10.58,Flashback,CHIZURU,0000,0000,0000,,Only fools look back \Non the past with regret.
+Dialogue: 0,0:09:08.51,0:09:10.58,Italics - Top,KAZUYA,0000,0000,0000,,constantly disciplining herself.
+Dialogue: 0,0:09:11.36,0:09:14.04,Italics,KAZUYA,0000,0000,0000,,She's allowed to have this moment for herself.
+Dialogue: 0,0:09:14.04,0:09:15.38,Italics,KAZUYA,0000,0000,0000,,But I wonder...
+Dialogue: 0,0:09:15.87,0:09:19.54,Italics,KAZUYA,0000,0000,0000,,If she has this weak side to her, \Ndoes she need someone to lean on?
+Dialogue: 0,0:09:20.12,0:09:24.77,Italics,KAZUYA,0000,0000,0000,,Does she want someone like... \Na boyfriend, for example?
+Dialogue: 0,0:09:25.33,0:09:28.23,Italics,KAZUYA,0000,0000,0000,,If only I could be that for her...
+Dialogue: 0,0:09:33.75,0:09:36.90,Main,CHIZURU,0000,0000,0000,,Are you in love with me?
+Dialogue: 0,0:09:40.52,0:09:41.37,Main,KAZUYA,0000,0000,0000,,Huh?
+Dialogue: 0,0:09:41.99,0:09:43.99,Eyecatch,EYECATCH,0000,0000,0000,,{\pos(130,230)}R{\c&H13B3ED&}e{\c}n{\c&H13B3ED&}t{\c}-{\c&H13B3ED&}a{\c}-{\c&H13B3ED&}G{\c}i{\c&H13B3ED&}r{\c}l{\c&H13B3ED&}f{\c}r{\c&H13B3ED&}i{\c}e{\c&H13B3ED&}n{\c}d
+Dialogue: 0,0:09:45.15,0:09:48.98,Main,CHIZURU,0000,0000,0000,,Are you in love with me?
+Dialogue: 0,0:09:53.60,0:09:54.42,Italics,KAZUYA,0000,0000,0000,,Wha?
+Dialogue: 0,0:09:54.70,0:09:56.38,Main,KAZUYA,0000,0000,0000,,Wh-Where'd that come from?!
+Dialogue: 0,0:09:56.75,0:09:58.79,Italics,KAZUYA,0000,0000,0000,,Love? Did she just say "in love"?!
+Dialogue: 0,0:09:58.79,0:10:00.98,Italics,KAZUYA,0000,0000,0000,,Why is she asking that?!
+Dialogue: 0,0:10:00.98,0:10:02.37,Main,CHIZURU,0000,0000,0000,,Your "ideal girlfriend."
+Dialogue: 0,0:10:03.35,0:10:09.31,Main,CHIZURU,0000,0000,0000,,That stuff you said at the park. \NA lot of it sounded familiar.
+Dialogue: 0,0:10:03.71,0:10:07.20,Flashback - Top,KAZUYA,0000,0000,0000,,And though she usually always puts \Non a smile when she's with me...
+Dialogue: 0,0:10:09.88,0:10:11.90,Main,CHIZURU,0000,0000,0000,,You were talking about me, weren't you?
+Dialogue: 0,0:10:13.86,0:10:17.57,Main,KAZUYA,0000,0000,0000,,Uh, I dunno about you specifically...
+Dialogue: 0,0:10:17.86,0:10:19.89,Italics,KAZUYA,0000,0000,0000,,She really did figure it out!
+Dialogue: 0,0:10:19.89,0:10:20.94,Main,CHIZURU,0000,0000,0000,,I get it.
+Dialogue: 0,0:10:22.07,0:10:26.45,Main,CHIZURU,0000,0000,0000,,I know you said all that because you \Ncouldn't bear to see me in so much pain,
+Dialogue: 0,0:10:26.45,0:10:28.75,Main,CHIZURU,0000,0000,0000,,and that you made that \N"ideal girlfriend" up on the spot.
+Dialogue: 0,0:10:30.25,0:10:33.84,Main,CHIZURU,0000,0000,0000,,But if I'm wrong, that changes things.
+Dialogue: 0,0:10:34.88,0:10:37.84,Main,CHIZURU,0000,0000,0000,,Also, Yaemori-san told me before...
+Dialogue: 0,0:10:38.70,0:10:42.04,Main,CHIZURU,0000,0000,0000,,that you're in love with me.
+Dialogue: 0,0:10:44.44,0:10:46.70,Main,CHIZURU,0000,0000,0000,,Last time I asked, you said you weren't.
+Dialogue: 0,0:10:46.70,0:10:49.39,Main,CHIZURU,0000,0000,0000,,But I have my clients, and you have Ruka-chan.
+Dialogue: 0,0:10:50.40,0:10:53.46,Main,CHIZURU,0000,0000,0000,,I figured I should ask again and make sure.
+Dialogue: 0,0:10:54.88,0:10:56.58,Main,CHIZURU,0000,0000,0000,,So, what's the deal?
+Dialogue: 0,0:10:59.42,0:11:01.81,Main,CHIZURU,0000,0000,0000,,Do you love me?
+Dialogue: 0,0:11:04.69,0:11:08.74,Flashback_Italics,KAZUYA,0000,0000,0000,,I really am in love with Mizuhara.
+Dialogue: 0,0:11:18.09,0:11:19.72,Main,WAITRESS,0000,0000,0000,,Here's your order!
+Dialogue: 0,0:11:20.95,0:11:22.57,Main,WAITRESS,0000,0000,0000,,Enjoy yourselves.
+Dialogue: 0,0:11:24.73,0:11:26.64,Main,CHIZURU,0000,0000,0000,,Sorry for asking out of the blue.
+Dialogue: 0,0:11:28.43,0:11:31.55,Main,CHIZURU,0000,0000,0000,,I mean, it can't be, right? Forget I asked.
+Dialogue: 0,0:11:33.04,0:11:34.47,Main,CHIZURU,0000,0000,0000,,Let's have these cakes and head home.
+Dialogue: 0,0:11:38.94,0:11:40.86,Italics,KAZUYA,0000,0000,0000,,If I had five more seconds...
+Dialogue: 0,0:11:40.86,0:11:42.59,Italics,KAZUYA,0000,0000,0000,,I probably would've told her.
+Dialogue: 0,0:11:41.55,0:11:44.32,Main - Top,CHIZURU,0000,0000,0000,,Saize truly is great!
+Dialogue: 0,0:11:45.01,0:11:47.52,Main - Top,CHIZURU,0000,0000,0000,,It's a miracle that they have \Nwine for 100 yen a glass!
+Dialogue: 0,0:11:45.23,0:11:47.52,Italics,KAZUYA,0000,0000,0000,,I've even told her before that \N"You're the one I want!"
+Dialogue: 0,0:11:48.35,0:11:52.42,Italics,KAZUYA,0000,0000,0000,,She was cracking up in the middle there, \Nbut she pulled herself together.
+Dialogue: 0,0:11:49.04,0:11:52.91,Signs4,SIGN,0000,0000,0000,,{\an7\pos(216.667,199.333)}Ended up having\Ntwo drinks
+Dialogue: 0,0:11:53.29,0:11:56.52,Italics,KAZUYA,0000,0000,0000,,I did kinda wanna see her wasted, though.
+Dialogue: 0,0:11:56.92,0:11:57.92,Signs4,SIGN,0000,0000,0000,,{\fs20\pos(235.333,40.667)}That would've\Nbeen nice, too
+Dialogue: 0,0:12:00.35,0:12:03.38,Main,KAZUYA,0000,0000,0000,,Hey, I've been wanting to ask.
+Dialogue: 0,0:12:05.24,0:12:08.82,Main,KAZUYA,0000,0000,0000,,Did you manage to tell your \Ngrandma the truth about us?
+Dialogue: 0,0:12:10.40,0:12:11.65,Main,CHIZURU,0000,0000,0000,,I couldn't.
+Dialogue: 0,0:12:12.51,0:12:15.31,Main,CHIZURU,0000,0000,0000,,I tried to, but she said \Nshe was fine either way.
+Dialogue: 0,0:12:17.24,0:12:19.70,Main,CHIZURU,0000,0000,0000,,That if I wanted to talk, she'd listen,
+Dialogue: 0,0:12:19.70,0:12:21.96,Main,CHIZURU,0000,0000,0000,,but if I didn't, then she didn't want to, either.
+Dialogue: 0,0:12:24.22,0:12:29.40,Main,CHIZURU,0000,0000,0000,,When she said that, I just couldn't \Nbring myself to tell her.
+Dialogue: 0,0:12:30.57,0:12:32.35,Main,CHIZURU,0000,0000,0000,,I don't regret it, though.
+Dialogue: 0,0:12:32.96,0:12:33.98,Main,CHIZURU,0000,0000,0000,,I mean it.
+Dialogue: 0,0:12:35.29,0:12:39.71,Main,CHIZURU,0000,0000,0000,,That dilemma helped me consider what I was \Ndoing for her, and what was for myself,
+Dialogue: 0,0:12:40.24,0:12:42.16,Main,CHIZURU,0000,0000,0000,,right until the very end.
+Dialogue: 0,0:12:42.16,0:12:44.86,Main,CHIZURU,0000,0000,0000,,And I'm thankful that you presented it to me.
+Dialogue: 0,0:12:47.63,0:12:50.58,Main,CHIZURU,0000,0000,0000,,But also, it's made it harder to come clean...
+Dialogue: 0,0:12:52.31,0:12:55.71,Main,CHIZURU,0000,0000,0000,,If we tell Granny Nagomi the truth now,
+Dialogue: 0,0:12:55.71,0:13:01.07,Main,CHIZURU,0000,0000,0000,,she'll despise us for lying to my \Ngrandma until her last breath.
+Dialogue: 0,0:13:04.71,0:13:06.86,Main,KAZUYA,0000,0000,0000,,I won't let that happen.
+Dialogue: 0,0:13:08.28,0:13:10.19,Main,KAZUYA,0000,0000,0000,,I'm the one responsible here.
+Dialogue: 0,0:13:10.89,0:13:14.06,Main,KAZUYA,0000,0000,0000,,I swear I'll protect you from the blame!
+Dialogue: 0,0:13:17.10,0:13:18.29,Main,CHIZURU,0000,0000,0000,,How, exactly?
+Dialogue: 0,0:13:20.29,0:13:23.33,Main,CHIZURU,0000,0000,0000,,Anyway, our relationship's \Nback to where it used to be.
+Dialogue: 0,0:13:23.33,0:13:23.98,Main,KAZUYA,0000,0000,0000,,Huh?
+Dialogue: 0,0:13:24.48,0:13:29.15,Main,CHIZURU,0000,0000,0000,,I said I'd be there for you as your rental \Ngirlfriend until you landed a real one.
+Dialogue: 0,0:13:29.57,0:13:30.76,Main,CHIZURU,0000,0000,0000,,Remember that?
+Dialogue: 0,0:13:33.85,0:13:35.36,Main,CHIZURU,0000,0000,0000,,Better get on that!
+Dialogue: 0,0:13:35.36,0:13:38.37,Main,CHIZURU,0000,0000,0000,,Get yourself the greatest \Ngirlfriend ever, or I'll beat you up!
+Dialogue: 0,0:13:41.26,0:13:42.02,Main,CHIZURU,0000,0000,0000,,Bye.
+Dialogue: 0,0:13:43.59,0:13:45.44,Italics,KAZUYA,0000,0000,0000,,She's right.
+Dialogue: 0,0:13:46.46,0:13:49.63,Italics,KAZUYA,0000,0000,0000,,I don't have it in me to protect her.
+Dialogue: 0,0:13:50.26,0:13:54.32,Italics,KAZUYA,0000,0000,0000,,I'm just her client, \Njust her next-door neighbor.
+Dialogue: 0,0:13:54.72,0:13:56.93,Italics,KAZUYA,0000,0000,0000,,Not her boyfriend or anything.
+Dialogue: 0,0:14:00.24,0:14:01.81,Main,KAZUYA,0000,0000,0000,,I didn't make that up!
+Dialogue: 0,0:14:04.19,0:14:06.91,Main,KAZUYA,0000,0000,0000,,I meant every word of what I said.
+Dialogue: 0,0:14:06.91,0:14:09.54,Main,KAZUYA,0000,0000,0000,,My ideal girlfriend {\i1}is{\i0} you.
+Dialogue: 0,0:14:10.95,0:14:14.05,Main,KAZUYA,0000,0000,0000,,This might get me in a \Nwhole lot of trouble, but...
+Dialogue: 0,0:14:16.17,0:14:19.66,Main,KAZUYA,0000,0000,0000,,You were always the one I've been in...
+Dialogue: 0,0:14:21.41,0:14:22.85,Main,TAKESHI,0000,0000,0000,,Oh, found Kazuya.
+Dialogue: 0,0:14:22.85,0:14:24.94,Main,YOSHIAKI,0000,0000,0000,,What're you doing out here?
+Dialogue: 0,0:14:26.53,0:14:29.28,Main,KAZUYA,0000,0000,0000,,K-Kibe? Why are you here?!
+Dialogue: 0,0:14:29.28,0:14:31.97,Main,YOSHIAKI,0000,0000,0000,,We're going out drinking, remember? \NCame to pick you up.
+Dialogue: 0,0:14:30.78,0:14:32.28,Signs4,SIGN,0000,0000,0000,,{\fs18\pos(376.667,28)}We're hitting up\Nthe batting cages first
+Dialogue: 0,0:14:31.97,0:14:33.54,Main,KAZUYA,0000,0000,0000,,It's only 2 PM!
+Dialogue: 0,0:14:32.28,0:14:33.03,Signs4,SIGN,0000,0000,0000,,{\pos(282.667,36.667)}It's not open yet!
+Dialogue: 0,0:14:33.03,0:14:35.79,Signs4,SIGN,0000,0000,0000,,{\pos(432.667,18.667)}Scary...
+Dialogue: 0,0:14:33.54,0:14:35.76,Main,YOSHIAKI,0000,0000,0000,,Actually, were you saying something?
+Dialogue: 0,0:14:35.76,0:14:37.37,Main,KAZUYA,0000,0000,0000,,Of course not, you moron!
+Dialogue: 0,0:14:35.79,0:14:37.37,Signs4,SIGN,0000,0000,0000,,{\pos(258,24.667)}Just your imagination
+Dialogue: 0,0:14:39.58,0:14:41.54,Signs4,SIGN,0000,0000,0000,,badump badump
+Dialogue: 0,0:14:39.88,0:14:41.54,Italics,KAZUYA,0000,0000,0000,,Sh-She's gone!
+Dialogue: 0,0:14:41.81,0:14:45.66,Italics,KAZUYA,0000,0000,0000,,Oh, she must've rushed inside \Nwhen she saw these guys.
+Dialogue: 0,0:14:48.71,0:14:49.74,Main,YOSHIAKI,0000,0000,0000,,Whoa, what?
+Dialogue: 0,0:14:49.74,0:14:53.84,Italics,KAZUYA,0000,0000,0000,,I mustered up all that courage for what?!
+Dialogue: 0,0:14:51.72,0:14:54.18,Signs,SIGN,0000,0000,0000,,{\move(414,146,456,146)\frz17.28\c&H767C70&\3c&HE7F2E0&\bord2}Ichinose
+Dialogue: 0,0:14:56.44,0:14:58.06,Main,CHIZURU,0000,0000,0000,,So hot.
+Dialogue: 0,0:15:00.89,0:15:04.23,Flashback,CHIZURU,0000,0000,0000,,Are you in love with me?
+Dialogue: 0,0:15:04.64,0:15:08.21,Flashback,KAZUYA,0000,0000,0000,,You were always the one I've been in...
+Dialogue: 0,0:15:08.83,0:15:10.70,Main,CHIZURU,0000,0000,0000,,I'm such an idiot.
+Dialogue: 0,0:15:11.32,0:15:15.29,Main,CHIZURU,0000,0000,0000,,Sheesh, I have to do something about this.
+Dialogue: 0,0:15:17.41,0:15:19.87,Signs,SIGN,0000,0000,0000,,{\c&H3071A0&\3c&H25D2EA&\bord2\fs20\fnTimes New Roman\fsp2\frz357.8\pos(311.334,134)}Grill'n'Pub {\b1}Gold Ship
+Dialogue: 0,0:15:17.41,0:15:19.87,Signs,SIGN,0000,0000,0000,,{\c&HFFFAFE&\3c&H8CCDA7&\bord2\fs20\fnArial\b1\fsp2\frz357.8\pos(356,269.334)}Ghost
+Dialogue: 0,0:15:19.87,0:15:22.46,Main,KAZUYA,0000,0000,0000,,How do you ask a girl out?
+Dialogue: 0,0:15:22.75,0:15:25.59,Main,YOSHIAKI,0000,0000,0000,,You planning on cheating? What an asshole.
+Dialogue: 0,0:15:25.59,0:15:27.86,Main,TAKESHI,0000,0000,0000,,You did the same thing recently, dude.
+Dialogue: 0,0:15:27.86,0:15:30.42,Main,YOSHIAKI,0000,0000,0000,,I did not! I was just texting her.
+Dialogue: 0,0:15:30.69,0:15:34.26,Main,TAKESHI,0000,0000,0000,,This just means you're pent up, bro.
+Dialogue: 0,0:15:34.26,0:15:38.10,Signs4,SIGN,0000,0000,0000,,{\c&H000000&\an7\fs14\bord4}Nangu, their junior\NWas part of a famous\NHS baseball team\NBatted 7th, played left field\NFavorite musician:\NClariS
+Dialogue: 0,0:15:34.26,0:15:38.10,Main,YOSHIAKI,0000,0000,0000,,Yeah, ask Chizuru-san for a quickie \Nand get it over with.
+Dialogue: 1,0:15:34.81,0:15:38.10,Main - Top,NANGU,0000,0000,0000,,Can I go ahead and eat the \Ntail of the fried shrimp?
+Dialogue: 0,0:15:38.84,0:15:41.82,Main,YOSHIAKI,0000,0000,0000,,Damn, you have it good! Go bald!
+Dialogue: 0,0:15:41.73,0:15:43.69,Signs4,SIGN,0000,0000,0000,,{\fs20\pos(96,44.667)}Don't say it if it's\Ngonna get you down
+Dialogue: 0,0:15:41.82,0:15:43.69,Main,KAZUYA,0000,0000,0000,,You okay, bro?
+Dialogue: 0,0:15:43.69,0:15:47.24,Main,TAKESHI,0000,0000,0000,,You know how to ask a girl out. \NYou've done it before.
+Dialogue: 0,0:15:47.24,0:15:49.82,Main,IWAFUNE,0000,0000,0000,,Yeah, yeah. What'd you say that time?
+Dialogue: 0,0:15:49.82,0:15:53.53,Italics,KAZUYA,0000,0000,0000,,Uh, all I did was agree to \Nthe terms and hit confirm.
+Dialogue: 0,0:15:50.69,0:15:53.53,Signs4,SIGN,0000,0000,0000,,{\fs20\pos(457.333,11.334)}Dunno if you can\Ncall that a\Nreal relationship
+Dialogue: 0,0:15:53.53,0:15:56.16,Main,KAZUYA,0000,0000,0000,,G-Get off my case.
+Dialogue: 0,0:15:56.16,0:15:57.50,Main,TAKESHI,0000,0000,0000,,Yikes, he's blushing. Gross.
+Dialogue: 0,0:15:57.50,0:15:58.49,Main,YOSHIAKI,0000,0000,0000,,Gross as heck.
+Dialogue: 0,0:15:59.17,0:16:00.61,Main,NANGU,0000,0000,0000,,Can I have this tail, too?
+Dialogue: 0,0:16:00.61,0:16:02.21,Italics,KAZUYA,0000,0000,0000,,If, by some chance...
+Dialogue: 0,0:16:02.21,0:16:04.92,Flashback - Top,KAZUYA,0000,0000,0000,,You were always the one I've been in...
+Dialogue: 0,0:16:02.54,0:16:04.92,Italics,KAZUYA,0000,0000,0000,,Mizuhara heard what I said...
+Dialogue: 0,0:16:05.29,0:16:06.49,Main,CHIZURU,0000,0000,0000,,Wha?!
+Dialogue: 0,0:16:08.01,0:16:09.52,Main,CHIZURU,0000,0000,0000,,What are you thinking?
+Dialogue: 0,0:16:09.52,0:16:11.09,Main,CHIZURU,0000,0000,0000,,What do you mean, you're in love with me?!
+Dialogue: 0,0:16:10.13,0:16:11.09,Signs4,SIGN,0000,0000,0000,,Face frozen in place
+Dialogue: 0,0:16:11.09,0:16:13.22,Main,CHIZURU,0000,0000,0000,,I'm a rental girlfriend, damn it!
+Dialogue: 0,0:16:11.09,0:16:16.68,Signs4,SIGN,0000,0000,0000,,{\pos(194.667,153.333)}cat
+Dialogue: 0,0:16:13.22,0:16:16.68,Main,CHIZURU,0000,0000,0000,,How many times must I tell you \Nthat we will never be a thing?!
+Dialogue: 0,0:16:17.05,0:16:18.66,Main,CHIZURU,0000,0000,0000,,And what do you mean, "always"?
+Dialogue: 0,0:16:18.66,0:16:22.39,Main,CHIZURU,0000,0000,0000,,You mean you were trying to get in my pants \Neven while we were shooting the movie?!
+Dialogue: 0,0:16:22.39,0:16:25.99,Main,CHIZURU,0000,0000,0000,,Did you think you were in because \NI cried in front of you?!
+Dialogue: 0,0:16:25.99,0:16:30.40,Main,CHIZURU,0000,0000,0000,,I was a fool for trusting you when you said \Nit was for my grandma, you lust demon!
+Dialogue: 0,0:16:30.40,0:16:34.30,Main,CHIZURU,0000,0000,0000,,I'm moving out tomorrow! \NNever contact me again!
+Dialogue: 0,0:16:34.30,0:16:37.45,Italics,KAZUYA,0000,0000,0000,,There's not even a sliver of hope!
+Dialogue: 0,0:16:38.66,0:16:45.12,Signs,SIGN,0000,0000,0000,,{\c&HE4703E&\fs16\pos(161.334,26)}scratch scratch
+Dialogue: 0,0:16:39.03,0:16:41.76,Italics,KAZUYA,0000,0000,0000,,Looking back, I nearly blew it!
+Dialogue: 0,0:16:39.91,0:16:45.12,Signs4,SIGN,0000,0000,0000,,{\an7\fs18\pos(384.667,40.667)}Got a big head\Nafter those two beers
+Dialogue: 0,0:16:41.76,0:16:46.23,Italics,KAZUYA,0000,0000,0000,,I know I was just answering her \Nquestion, but what was I thinking?!
+Dialogue: 0,0:16:42.41,0:16:45.12,Signs4,SIGN,0000,0000,0000,,{\an7\fs18\pos(144.667,119.333)}You a cat now,\NKazuya?
+Dialogue: 0,0:16:46.24,0:16:49.25,Italics,KAZUYA,0000,0000,0000,,But it shows that I've \Nreached the breaking point!
+Dialogue: 0,0:16:49.25,0:16:52.55,Signs4,SIGN,0000,0000,0000,,{\bord2\fs20\pos(321.334,89.334)\3c&H6DECEE&}Wanna date her
+Dialogue: 0,0:16:49.65,0:16:52.72,Italics,KAZUYA,0000,0000,0000,,My desire to date her for real \Nis about to explode!
+Dialogue: 0,0:16:53.71,0:16:58.46,Italics,KAZUYA,0000,0000,0000,,I get that a girl like Mizuhara \Nwould never give me the time of day!
+Dialogue: 0,0:16:58.46,0:17:02.93,Italics,KAZUYA,0000,0000,0000,,Wanting to be her boyfriend for real \Nis way beyond a pipe dream!
+Dialogue: 0,0:17:03.23,0:17:05.25,Italics,KAZUYA,0000,0000,0000,,But my heart's screaming out!
+Dialogue: 0,0:17:06.03,0:17:06.94,Italics,KAZUYA,0000,0000,0000,,I wanna go out with her.
+Dialogue: 0,0:17:06.94,0:17:07.86,Italics,KAZUYA,0000,0000,0000,,I wanna go out with her...
+Dialogue: 0,0:17:07.86,0:17:09.36,Italics,KAZUYA,0000,0000,0000,,I wanna go out with her!
+Dialogue: 0,0:17:09.74,0:17:11.86,Italics,KAZUYA,0000,0000,0000,,But there's no way! Not with a loser like me!
+Dialogue: 0,0:17:12.27,0:17:15.61,Italics,KAZUYA,0000,0000,0000,,We've been through this before! \NLike, 500 million times!
+Dialogue: 0,0:17:16.11,0:17:28.83,Signs4,SIGN,0000,0000,0000,,{\an7\fs18\pos(437.333,218.667)}Sorry for\Ngetting mad earlier
+Dialogue: 0,0:17:16.19,0:17:19.87,Main,KAZUYA,0000,0000,0000,,Thanks for coming to pick me up. \NI love you, Kibe.
+Dialogue: 0,0:17:19.87,0:17:23.10,Main,YOSHIAKI,0000,0000,0000,,Dude, you're being kinda unhinged.
+Dialogue: 0,0:17:19.87,0:17:28.83,Signs4,SIGN,0000,0000,0000,,{\pos(134,6.667)}Are {\i1}you{\i0} okay, bro?
+Dialogue: 0,0:17:23.10,0:17:25.58,Main,YOSHIAKI,0000,0000,0000,,Oh, right, I nearly forgot.
+Dialogue: 0,0:17:25.58,0:17:28.83,Main,KAZUYA,0000,0000,0000,,What? What's up? You can tell me anything.
+Dialogue: 0,0:17:29.19,0:17:33.17,Main,KAZUYA,0000,0000,0000,,I went to see Nagomi-san the other day, \Nand Mami-chan showed up.
+Dialogue: 0,0:17:35.01,0:17:35.80,Main,KAZUYA,0000,0000,0000,,Huh?
+Dialogue: 0,0:17:36.37,0:17:37.49,Main,KAZUYA,0000,0000,0000,,Why?
+Dialogue: 0,0:17:37.49,0:17:43.23,Main,YOSHIAKI,0000,0000,0000,,Nagomi-san said she wanted another advisor, \Nand it turned out to be Mami-chan.
+Dialogue: 0,0:17:43.10,0:17:48.69,Signs4,SIGN,0000,0000,0000,,{\pos(133.333,16.667)}I never had them meet!
+Dialogue: 0,0:17:43.23,0:17:45.54,Main,KAZUYA,0000,0000,0000,,G-G-Grandma brought her? Why?
+Dialogue: 0,0:17:45.54,0:17:46.98,Main,KAZUYA,0000,0000,0000,,How'd they meet?!
+Dialogue: 0,0:17:46.98,0:17:48.63,Main,YOSHIAKI,0000,0000,0000,,Twitter DMs, apparently.
+Dialogue: 0,0:17:48.63,0:17:49.98,Main,KAZUYA,0000,0000,0000,,Twitter?!
+Dialogue: 0,0:17:49.98,0:17:58.95,Signs4,SIGN,0000,0000,0000,,{\pos(471.333,45.333)}blank
+Dialogue: 0,0:17:50.24,0:17:54.11,Italics,KAZUYA,0000,0000,0000,,Hang on. Grandma and\NMami-chan know each other?
+Dialogue: 0,0:17:53.53,0:17:58.95,Signs4,SIGN,0000,0000,0000,,{\fad(450,0)\c&H11030B&\3c&HB4F1F9&\fnTimes New Roman\move(140,80,6,80)}Nagomi\N{\fs16}Sake Shop
+Dialogue: 0,0:17:54.11,0:17:56.84,Italics,KAZUYA,0000,0000,0000,,Twitter? So, the Nagomi Sake Shop account?
+Dialogue: 0,0:17:56.84,0:17:58.95,Italics,KAZUYA,0000,0000,0000,,Then she should've known my family runs it.
+Dialogue: 0,0:17:59.45,0:18:02.23,Main,KAZUYA,0000,0000,0000,,What'd Mami-chan say? What's in it for her?!
+Dialogue: 0,0:18:02.23,0:18:05.62,Main,YOSHIAKI,0000,0000,0000,,I was suspicious at first, too...
+Dialogue: 0,0:18:06.06,0:18:09.28,Flashback,YOSHIAKI,0000,0000,0000,,What we need to figure out now, in terms \Nof satisfying customer needs as well,
+Dialogue: 0,0:18:09.28,0:18:13.07,Flashback,YOSHIAKI,0000,0000,0000,,is what kind of romances \Nsenior citizens are looking for.
+Dialogue: 0,0:18:13.07,0:18:15.84,Flashback,MAMI,0000,0000,0000,,I have a suggestion regarding that.
+Dialogue: 0,0:18:17.34,0:18:21.14,Flashback,MAMI,0000,0000,0000,,How about we seriously consider \Ndeveloping a dating app?
+Dialogue: 0,0:18:21.14,0:18:27.02,Flashback,MAMI,0000,0000,0000,,Data says 77% of senior citizens \Nnow have a smartphone.
+Dialogue: 0,0:18:27.02,0:18:30.15,Flashback,MAMI,0000,0000,0000,,And that's all the younger \Ngeneration needs to find love.
+Dialogue: 0,0:18:30.51,0:18:34.57,Flashback,MAMI,0000,0000,0000,,I don't think modern dating would \Ndiffer between young and old.
+Dialogue: 0,0:18:35.04,0:18:36.57,Flashback,NAGOMI,0000,0000,0000,,An app, huh?
+Dialogue: 0,0:18:36.86,0:18:40.62,Flashback,MAMI,0000,0000,0000,,A basic app would only cost \Naround a million yen to make.
+Dialogue: 0,0:18:40.62,0:18:44.99,Flashback,MAMI,0000,0000,0000,,And I think it's essential when you consider \Nfuture scaling and value generation.
+Dialogue: 0,0:18:44.99,0:18:47.70,Flashback,NAGOMI,0000,0000,0000,,Indeed. Trust Mami-dono to know.
+Dialogue: 0,0:18:48.47,0:18:51.57,Main,KAZUYA,0000,0000,0000,,What, you mean she's being a huge help?
+Dialogue: 0,0:18:49.08,0:18:56.50,Signs4,SIGN,0000,0000,0000,,{\fad(225,0)\pos(498,2)\bord0}R-
+Dialogue: 0,0:18:50.58,0:18:56.50,Signs4,SIGN,0000,0000,0000,,{\fad(225,0)\bord0\pos(280,10.667)}Really...?
+Dialogue: 0,0:18:52.24,0:18:56.50,Main,YOSHIAKI,0000,0000,0000,,She is, in fact, \Ngiving a lot of useful opinions.
+Dialogue: 0,0:18:53.08,0:18:56.50,Signs4,SIGN,0000,0000,0000,,{\fad(225,0)\bord0\an7\pos(14.667,35.333)}She's really motivated
+Dialogue: 0,0:18:56.87,0:18:59.62,Main - Top,YOSHIAKI,0000,0000,0000,,It makes sense that Nagomi-san \Nwould bring her along as an advisor.
+Dialogue: 0,0:18:56.89,0:19:01.84,Italics,KAZUYA,0000,0000,0000,,Uh, hang on. Even if that's true, \Nwhy team up with my grandma?
+Dialogue: 0,0:18:59.62,0:19:01.84,Main - Top,YOSHIAKI,0000,0000,0000,,She's done her research, too.
+Dialogue: 0,0:19:01.84,0:19:05.33,Signs3,SIGN,0000,0000,0000,,{\fad(0,917)\c&H3071A0&\3c&H25D2EA&\bord2\fs20\fnTimes New Roman\fsp2\frz357.8\pos(311.334,113)}Grill'n'Pub {\b1}Gold Ship
+Dialogue: 0,0:19:01.84,0:19:05.33,Signs3,SIGN,0000,0000,0000,,{\fad(0,917)\c&HFFFAFE&\3c&H8CCDA7&\bord2\fs20\fnArial\b1\fsp2\frz357.8\pos(356,247.334)}Ghost
+Dialogue: 0,0:19:02.22,0:19:04.82,Italics,KAZUYA,0000,0000,0000,,I feel nothing but fear...
+Dialogue: 0,0:19:05.64,0:19:08.60,Signs2,SIGN,0000,0000,0000,,{\pos(339.333,196)\fs20\frz5.245}Kinoshita Nagomi
+Dialogue: 0,0:19:07.82,0:19:08.60,Main,KAZUYA,0000,0000,0000,,Damn.
+Dialogue: 0,0:19:09.20,0:19:11.66,Main,KAZUYA,0000,0000,0000,,I keep trying, but I can't get in touch.
+Dialogue: 0,0:19:12.06,0:19:15.59,Signs4,SIGN,0000,0000,0000,,{\fad(0,209)\an7\pos(426.667,213.333)}Is she on a trip\Nor something?
+Dialogue: 0,0:19:12.43,0:19:16.07,Italics,KAZUYA,0000,0000,0000,,Yeah, no. I can't get what I heard \Nlast night out of my head.
+Dialogue: 0,0:19:16.07,0:19:19.22,Italics,KAZUYA,0000,0000,0000,,Is Mami-chan just interested in that work?
+Dialogue: 0,0:19:19.22,0:19:22.91,Italics,KAZUYA,0000,0000,0000,,But she can't have known about it \Nwhen she sent the first DM.
+Dialogue: 0,0:19:23.34,0:19:25.87,Italics,KAZUYA,0000,0000,0000,,Why did she get in touch with my grandma?
+Dialogue: 0,0:19:26.19,0:19:29.39,Italics,KAZUYA,0000,0000,0000,,I don't think she knows \NMizuhara and I are still meeting up.
+Dialogue: 0,0:19:29.39,0:19:33.09,Italics,KAZUYA,0000,0000,0000,,And she said back then that she \Nwasn't planning on telling anyone.
+Dialogue: 0,0:19:35.04,0:19:35.42,Signs4,SIGN,0000,0000,0000,,{\fs12\c&H000000&\3c&H1EA7F8&\frx42\fry346\frz189.5\pos(366,228.666)}Business Administration\N{\c&HD6F4FC&}Qualification Exam\N{\c&H02679A&}Guide
+Dialogue: 0,0:19:40.67,0:19:41.40,Main,KAZUYA,0000,0000,0000,,Huh?
+Dialogue: 0,0:19:42.67,0:19:44.14,Main,MAMI,0000,0000,0000,,Oh, hey, Kazu-kun.
+Dialogue: 0,0:19:45.85,0:19:49.85,Italics,KAZUYA,0000,0000,0000,,Gah, Mami-chan?! \NSpeak of the devil and she appears!
+Dialogue: 0,0:19:46.38,0:19:50.56,Main - Top,MAMI,0000,0000,0000,,I feel like I'm always \Npicking up your textbooks.
+Dialogue: 0,0:19:50.56,0:19:54.44,Signs4,SIGN,0000,0000,0000,,{\fad(325,0)\fs12\c&H000000&\3c&H1EA7F8&\frx8\fry356\pos(400.667,45.333)\frz337.8}Business Administration\N{\c&HD6F4FC&}Qualification Exam\N{\c&H02679A&}Guide
+Dialogue: 0,0:19:50.85,0:19:51.46,Main,MAMI,0000,0000,0000,,Here.
+Dialogue: 0,0:19:51.06,0:19:52.44,Signs4,SIGN,0000,0000,0000,,{\pos(167.333,162.667)}Be more careful
+Dialogue: 0,0:19:51.46,0:19:52.86,Main,KAZUYA,0000,0000,0000,,Th-Thanks.
+Dialogue: 0,0:19:52.86,0:19:55.56,Main,MAMI,0000,0000,0000,,I feel like I haven't seen you in ages.
+Dialogue: 0,0:19:53.56,0:19:55.56,Signs4,SIGN,0000,0000,0000,,{\fs20\pos(547.333,97.333)}What'd you do\Nover summer break?
+Dialogue: 0,0:19:55.56,0:19:57.02,Italics,KAZUYA,0000,0000,0000,,This is a great chance!
+Dialogue: 0,0:19:57.02,0:19:59.48,Main,KAZUYA,0000,0000,0000,,S-So, I heard from Kibe...
+Dialogue: 0,0:19:59.48,0:20:02.45,Main,MAMI,0000,0000,0000,,Oh, about Granny Nagomi?
+Dialogue: 0,0:20:02.72,0:20:07.16,Main,MAMI,0000,0000,0000,,I'm so sorry about that! I wasn't trying \Nto give you a nasty surprise or anything.
+Dialogue: 0,0:20:07.43,0:20:10.26,Main,MAMI,0000,0000,0000,,I've gotten hooked on sake lately.
+Dialogue: 0,0:20:11.46,0:20:14.45,Main,MAMI,0000,0000,0000,,And I just happened to \Nfind Nagomi-san's account.
+Dialogue: 0,0:20:14.45,0:20:17.07,Main,MAMI,0000,0000,0000,,I figured your grandma \Nwould be a nice person,
+Dialogue: 0,0:20:17.07,0:20:19.99,Main,MAMI,0000,0000,0000,,and the perfect person to ask about sake.
+Dialogue: 0,0:20:19.99,0:20:20.99,Main,KAZUYA,0000,0000,0000,,I-I see.
+Dialogue: 0,0:20:20.99,0:20:22.09,Italics,KAZUYA,0000,0000,0000,,Sake? Really?
+Dialogue: 0,0:20:22.09,0:20:32.60,Signs4,SIGN,0000,0000,0000,,{\fad(0,500)\pos(320.667,4)}I had no idea Kibe ran the thing
+Dialogue: 0,0:20:22.34,0:20:26.69,Main,MAMI,0000,0000,0000,,And we ended up talking up \Na storm about the website.
+Dialogue: 0,0:20:26.69,0:20:29.70,Main,MAMI,0000,0000,0000,,I could make it the topic of my grad thesis,
+Dialogue: 0,0:20:29.70,0:20:32.86,Main,MAMI,0000,0000,0000,,so I wanted to give it a shot \Nto help my future prospects.
+Dialogue: 0,0:20:32.86,0:20:34.11,Main,MAMI,0000,0000,0000,,Should I not have?
+Dialogue: 0,0:20:34.11,0:20:36.56,Main,KAZUYA,0000,0000,0000,,Oh, I wouldn't say that.
+Dialogue: 0,0:20:34.85,0:20:36.56,Signs4,SIGN,0000,0000,0000,,{\fs20\frz15.77\pos(135.334,179.333)}Might help my\Ngrandma feel younger!
+Dialogue: 0,0:20:36.90,0:20:39.80,Main,MAMI,0000,0000,0000,,I haven't told her we're exes,
+Dialogue: 0,0:20:39.80,0:20:42.53,Main,MAMI,0000,0000,0000,,but it's not something we \Nreally need to mention, right?
+Dialogue: 0,0:20:43.48,0:20:45.90,Main,MAMI,0000,0000,0000,,The work's just so much fun!
+Dialogue: 0,0:20:45.90,0:20:48.74,Main,MAMI,0000,0000,0000,,I'm stupid, but I might just make \Na good businesswoman!
+Dialogue: 0,0:20:49.12,0:20:51.23,Main,KAZUYA,0000,0000,0000,,Oh, you're not stupid.
+Dialogue: 0,0:20:51.23,0:20:53.24,Main,MAMI,0000,0000,0000,,Hey, you don't believe me, do you?
+Dialogue: 0,0:20:53.24,0:20:54.58,Main,KAZUYA,0000,0000,0000,,Perish the thought!
+Dialogue: 0,0:20:57.00,0:20:58.64,Main,MAMI,0000,0000,0000,,Prepare to be surprised.
+Dialogue: 0,0:20:58.64,0:21:00.80,Main,KAZUYA,0000,0000,0000,,I-I look forward to it.
+Dialogue: 0,0:21:08.34,0:21:10.31,Signs4,SIGN,0000,0000,0000,,{\c&H7F7B5B&\3c&HCFF0F4&\fnTimes New Roman\frz19.58\frx2\fry0\pos(365.333,182)}Nagomi\N{\fs16}Sake Shop
+Dialogue: 0,0:21:10.31,0:21:12.77,Signs4,SIGN,0000,0000,0000,,{\an7\c&HF9FDEF&\3c&HF4EB86&\bord3\pos(19.333,11.333)}I'll have that thing\Ndone by next week.\NLet's talk soon.
+Dialogue: 0,0:21:21.19,0:21:22.96,Italics,KAZUYA,0000,0000,0000,,Wow, she seemed really into it.
+Dialogue: 0,0:21:22.96,0:21:27.16,Italics,KAZUYA,0000,0000,0000,,Am I overthinking this? Maybe I should \Ntrust Kibe and Mami-chan here.
+Dialogue: 0,0:21:27.63,0:21:30.23,Italics,KAZUYA,0000,0000,0000,,Maybe there's nothing to worry about.
+Dialogue: 0,0:21:30.23,0:21:32.49,Main,YOKO,0000,0000,0000,,That's so funny!
+Dialogue: 0,0:21:35.36,0:21:36.53,Main,YUKI,0000,0000,0000,,Hey, it's you.
+Dialogue: 0,0:21:36.53,0:21:37.54,Main,YOKO,0000,0000,0000,,Kazuya-kun!
+Dialogue: 0,0:21:37.54,0:21:38.79,Main,KAZUYA,0000,0000,0000,,H-Heya.
+Dialogue: 0,0:21:38.79,0:21:40.77,Main,YOKO,0000,0000,0000,,You're not drinking too much, are you?
+Dialogue: 0,0:21:40.77,0:21:43.21,Main,YUKI,0000,0000,0000,,You probably shouldn't play that game again.
+Dialogue: 0,0:21:40.84,0:21:43.50,Signs4,SIGN,0000,0000,0000,,{\fad(200,0)\pos(320.667,159.333)\fs18}You were wasted last time
+Dialogue: 0,0:21:43.91,0:21:44.75,Main,CHIZURU,0000,0000,0000,,Let's go.
+Dialogue: 0,0:21:44.75,0:21:46.01,Main,YOKO,0000,0000,0000,,Y-Yeah.
+Dialogue: 0,0:21:46.01,0:21:47.51,Italics,KAZUYA,0000,0000,0000,,M-Mizuhara...
+Dialogue: 0,0:21:49.22,0:21:52.47,Main,YUKI,0000,0000,0000,,Chizuru? Why are you in such a hurry?
+Dialogue: 0,0:21:52.47,0:21:54.26,Main - Top,CHIZURU,0000,0000,0000,,Our next class starts soon.
+Dialogue: 0,0:21:52.76,0:21:56.37,Italics,KAZUYA,0000,0000,0000,,I need to let her know \Nabout the Mami-chan thing.
+Dialogue: 0,0:21:54.26,0:21:56.59,Main - Top,YOKO,0000,0000,0000,,Huh? We have plenty of time.
+Dialogue: 0,0:21:56.37,0:21:58.69,Main,KAZUYA,0000,0000,0000,,Actually, wasn't that a bit cold of her?
+Dialogue: 0,0:22:00.28,0:22:04.34,Main,YOKO,0000,0000,0000,,Then Take-kun said he was too \Nscared to go to the bathroom!
+Dialogue: 0,0:22:04.34,0:22:08.11,Main,YUKI,0000,0000,0000,,Wow, he looks like a tough guy \Nbut has a cute side, huh?
+Dialogue: 0,0:22:08.11,0:22:10.76,Main,YOKO,0000,0000,0000,,Excuse me? He looks cute, too!
+Dialogue: 0,0:22:12.81,0:22:15.09,Flashback,KAZUYA,0000,0000,0000,,You were always the one I've been in...
+Dialogue: 0,0:23:57.69,0:23:59.85,Main,MAMI,0000,0000,0000,,We haven't done a preview \Ntogether in ages, Kazu-kun.
+Dialogue: 0,0:23:59.85,0:24:01.02,Main,KAZUYA,0000,0000,0000,,You're right, actually.
+Dialogue: 0,0:24:01.02,0:24:02.73,Main,MAMI,0000,0000,0000,,When was the last time we did it?
+Dialogue: 0,0:24:02.73,0:24:07.15,Main,MAMI,0000,0000,0000,,It was my first time, \Nand I expected you to take the lead.
+Dialogue: 0,0:24:07.15,0:24:09.19,Main,MAMI,0000,0000,0000,,But you were so stiff...
+Dialogue: 0,0:24:08.31,0:24:10.36,Main,KAZUYA,0000,0000,0000,,Phrasing! Phrasing, Mami-chan!
+Dialogue: 0,0:24:10.36,0:24:13.51,Main,MAMI,0000,0000,0000,,How'd it go when you and Chizuru-chan \Ndid it for the first time?
+Dialogue: 0,0:24:13.51,0:24:15.44,Main,CHIZURU,0000,0000,0000,,We haven't done anything of the sort!
+Dialogue: 0,0:24:15.44,0:24:18.22,Main,MAMI,0000,0000,0000,,Huh? But you did the previews \Nright from the start.
+Dialogue: 0,0:24:18.22,0:24:19.89,Main,CHIZURU,0000,0000,0000,,Oh, you meant the previews.
+Dialogue: 0,0:24:19.89,0:24:22.14,Main,CHIZURU,0000,0000,0000,,Anyway, what's next time on {\i1}Rent-a-Girlfriend{\i0}?
+Dialogue: 0,0:24:22.14,0:24:23.08,Main,KAZUYA,0000,0000,0000,,"Daikanyama and...
+Dialogue: 0,0:24:23.08,0:24:23.72,Main,CHIZURU,0000,0000,0000,,...Girlfriend."
+Dialogue: 0,0:24:23.50,0:24:27.00,Next_Ep_Title,NEXTEPTITLE,0000,0000,0000,,{\c&H7A01D4&}"{\c&HBD722A&}D{\c&H7A01D4&}a{\c&HBD722A&}i{\c&H7A01D4&}k{\c&HBD722A&}a{\c&H7A01D4&}n{\c&HBD722A&}y{\c&H7A01D4&}a{\c&HBD722A&}m{\c&H7A01D4&}a {\c&HBD722A&}a{\c&H7A01D4&}n{\c&HBD722A&}d {\c&H7A01D4&}G{\c&HBD722A&}i{\c&H7A01D4&}r{\c&HBD722A&}l{\c&H7A01D4&}f{\c&HBD722A&}r{\c&H7A01D4&}i{\c&HBD722A&}e{\c&H7A01D4&}n{\c&HBD722A&}d{\c&H7A01D4&}"
+Dialogue: 0,0:24:23.72,0:24:25.90,Main,MAMI,0000,0000,0000,,Oh, so you haven't done it.
+
