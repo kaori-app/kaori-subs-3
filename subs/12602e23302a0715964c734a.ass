@@ -1,0 +1,490 @@
+[Script Info]
+Title: [SubsPlus+]
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,2,225,225,60,1
+Style: Alt,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00743E15,&HA0000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,2,225,225,60,1
+Style: Song,Varela,69,&H00FFFFFF,&H00FFFFFF,&H005F0C72,&HA0000000,-1,0,0,0,100,100,0.1,0,1,3.3,0,8,60,60,38,1
+Style: Caption,Roboto,75,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,1.5,7,30,30,30,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 10,0:01:03.48,0:01:05.04,Song,,0,0,0,,{\fad(150,150)}Yaritai o yannakucha!
+Dialogue: 10,0:01:05.04,0:01:08.54,Song,,0,0,0,,{\fad(150,150)}3! 2! 1! Yeah!
+Dialogue: 10,0:01:14.00,0:01:17.46,Song,,0,0,0,,{\fad(150,150)}Konomama demo ii toka honki de ittennno?
+Dialogue: 10,0:01:17.46,0:01:21.51,Song,,0,0,0,,{\fad(150,150)}Achira (kochira) sochira (dochira) meutsuri shitenjan
+Dialogue: 10,0:01:21.51,0:01:24.76,Song,,0,0,0,,{\fad(150,150)}Muchuu ni nareru mono o sagashiteru nara
+Dialogue: 10,0:01:24.76,0:01:27.14,Song,,0,0,0,,{\fad(150,150)}Shoshinsha san mo daikangei!
+Dialogue: 10,0:01:27.14,0:01:28.79,Song,,0,0,0,,{\fad(150,150)}Yume no round e shoutai! (Shoutai!)
+Dialogue: 10,0:01:28.79,0:01:30.81,Song,,0,0,0,,{\fad(150,150)}Saa kibun wa doudai? (Woo!)
+Dialogue: 10,0:01:30.81,0:01:34.31,Song,,0,0,0,,{\fad(150,150)}Shoubu wa katta maketa dake janai desho
+Dialogue: 10,0:01:34.31,0:01:36.02,Song,,0,0,0,,{\fad(150,150)}Karabuttatte ii jan
+Dialogue: 10,0:01:36.02,0:01:37.76,Song,,0,0,0,,{\fad(150,150)}Hora oshare shitatte ii jan
+Dialogue: 10,0:01:37.76,0:01:41.49,Song,,0,0,0,,{\fad(150,150)}Suki na koto yatchatte iin dayo
+Dialogue: 10,0:01:41.49,0:01:44.99,Song,,0,0,0,,{\fad(150,150)}Shujinkou ni narou shujinkou ni narou
+Dialogue: 10,0:01:44.99,0:01:48.58,Song,,0,0,0,,{\fad(150,150)}Yaritai o yannakucha Dare no tame no jinsei?!
+Dialogue: 10,0:01:48.58,0:01:52.00,Song,,0,0,0,,{\fad(150,150)}Shujinkou ni narou shujinkou ni narou
+Dialogue: 10,0:01:52.00,0:01:55.61,Song,,0,0,0,,{\fad(150,150)}Zettai special na tokubetsu ni naru... Yokan!
+Dialogue: 10,0:01:55.61,0:01:57.80,Song,,0,0,0,,{\fad(150,150)}Aa yatchatta yatchatta
+Dialogue: 10,0:01:57.80,0:01:59.51,Song,,0,0,0,,{\fad(150,150)}Kitto tabun meguri atchatta
+Dialogue: 10,0:01:59.51,0:02:01.13,Song,,0,0,0,,{\fad(150,150)}Aaa yatchatta yatchatta
+Dialogue: 10,0:02:01.13,0:02:03.55,Song,,0,0,0,,{\fad(150,150)}Nee nani sono wakuwaku
+Dialogue: 10,0:02:03.55,0:02:04.80,Song,,0,0,0,,{\fad(150,150)}Yatchatta yatchatta
+Dialogue: 10,0:02:04.80,0:02:06.76,Song,,0,0,0,,{\fad(150,150)}Tanoshimi de nemurenaku natchatta
+Dialogue: 10,0:02:06.76,0:02:10.35,Song,,0,0,0,,{\fad(150,150)}Odori dasu sekai sorezore no style
+Dialogue: 10,0:02:10.35,0:02:14.93,Song,,0,0,0,,{\fad(150,150)}Kagayakeru nosa unmei nante jibun shidai daze
+Dialogue: 10,0:02:16.71,0:02:19.25,Song,,0,0,0,,{\fad(150,150)}Jibun shidai daze
+Dialogue: 10,0:02:21.68,0:02:23.53,Song,,0,0,0,,{=1}{\fad(150,150)}Yaritai o yannakucha!
+Dialogue: 10,0:01:03.48,0:01:05.04,Song,,0,0,0,,{\fad(150,150)\b0\an2}You've gotta do what you wanna do!
+Dialogue: 10,0:01:05.04,0:01:08.54,Song,,0,0,0,,{\fad(150,150)\b0\an2}3! 2! 1! Yeah!
+Dialogue: 10,0:01:14.00,0:01:17.46,Song,,0,0,0,,{\fad(150,150)\b0\an2}Are you seriously okay with things staying like this?
+Dialogue: 10,0:01:17.46,0:01:21.51,Song,,0,0,0,,{\fad(150,150)\b0\an2}Looking here (or there), distracted everywhere you turn!
+Dialogue: 10,0:01:21.51,0:01:24.76,Song,,0,0,0,,{\fad(150,150)\b0\an2}If you're searching for something to get excited about,
+Dialogue: 10,0:01:24.76,0:01:27.14,Song,,0,0,0,,{\fad(150,150)\b0\an2}Beginners are always welcome here!
+Dialogue: 10,0:01:27.14,0:01:28.79,Song,,0,0,0,,{\fad(150,150)\b0\an2}Invitation to your dream round! (Come join!)
+Dialogue: 10,0:01:28.79,0:01:30.81,Song,,0,0,0,,{\fad(150,150)\b0\an2}So, how do you feel right now? (Woo!)
+Dialogue: 10,0:01:30.81,0:01:34.31,Song,,0,0,0,,{\fad(150,150)\b0\an2}Winning or losing isn't all there is—
+Dialogue: 10,0:01:34.31,0:01:36.02,Song,,0,0,0,,{\fad(150,150)\b0\an2}Who cares if you swing and miss?
+Dialogue: 10,0:01:36.02,0:01:37.76,Song,,0,0,0,,{\fad(150,150)\b0\an2}Who says you can't dress up a bit?
+Dialogue: 10,0:01:37.76,0:01:41.49,Song,,0,0,0,,{\fad(150,150)\b0\an2}It's totally fine to do whatever makes you smile!
+Dialogue: 10,0:01:41.49,0:01:44.99,Song,,0,0,0,,{\fad(150,150)\b0\an2}Be the Hero! Be the Hero!
+Dialogue: 10,0:01:44.99,0:01:48.58,Song,,0,0,0,,{\fad(150,150)\b0\an2}You've gotta do what you wanna do—whose life is it anyway?!
+Dialogue: 10,0:01:48.58,0:01:52.00,Song,,0,0,0,,{\fad(150,150)\b0\an2}Be the Hero! Be the Hero!
+Dialogue: 10,0:01:52.00,0:01:55.61,Song,,0,0,0,,{\fad(150,150)\b0\an2}I've got a feeling something special's gonna happen... just watch!
+Dialogue: 10,0:01:55.61,0:01:57.80,Song,,0,0,0,,{\fad(150,150)\b0\an2}Ah, I've done it now, I've done it now!
+Dialogue: 10,0:01:57.80,0:01:59.51,Song,,0,0,0,,{\fad(150,150)\b0\an2}I've totally stumbled onto something great!
+Dialogue: 10,0:01:59.51,0:02:01.13,Song,,0,0,0,,{\fad(150,150)\b0\an2}Oh yeah, I did it, I did it!
+Dialogue: 10,0:02:01.13,0:02:03.55,Song,,0,0,0,,{\fad(150,150)\b0\an2}Hey, what's this feeling? I'm so excited!
+Dialogue: 10,0:02:03.55,0:02:04.80,Song,,0,0,0,,{\fad(150,150)\b0\an2}Did it again, did it again!
+Dialogue: 10,0:02:04.80,0:02:06.76,Song,,0,0,0,,{\fad(150,150)\b0\an2}I'm too hyped to even sleep tonight!
+Dialogue: 10,0:02:06.76,0:02:10.35,Song,,0,0,0,,{\fad(150,150)\b0\an2}This world is dancing, each in our own style!
+Dialogue: 10,0:02:10.35,0:02:14.93,Song,,0,0,0,,{\fad(150,150)\b0\an2}You can shine—destiny's up to you!
+Dialogue: 10,0:02:16.71,0:02:19.25,Song,,0,0,0,,{\fad(150,150)\b0\an2}It's all up to you!
+Dialogue: 10,0:02:21.68,0:02:23.53,Song,,0,0,0,,{=12}{\fad(150,150)\b0\an2}You've gotta do what you wanna do!
+Dialogue: 10,0:00:04.84,0:00:06.51,Default,,0,0,0,,Izumi! Izumi!
+Dialogue: 10,0:00:06.51,0:00:09.17,Default,,0,0,0,, You're awfully cheerful this morning, Minami.
+Dialogue: 10,0:00:12.72,0:00:13.64,Default,,0,0,0,,Oh?
+Dialogue: 10,0:00:14.64,0:00:17.39,Default,,0,0,0,, Look! My very own Excalibur!
+Dialogue: 10,0:00:17.68,0:00:19.44,Default,,0,0,0,, Huh. It's pretty cute.
+Dialogue: 10,0:00:19.44,0:00:23.44,Default,,0,0,0,, That headcover is cute too, but the real star is underneath!
+Dialogue: 10,0:00:23.44,0:00:27.07,Default,,0,0,0,, Wow, it's definitely shiny enough to deserve the name Excalibur.
+Dialogue: 10,0:00:27.40,0:00:29.95,Default,,0,0,0,, So, have you leveled up?
+Dialogue: 10,0:00:29.95,0:00:34.74,Default,,0,0,0,, Of course! At the shop, I hit 110 yards with it!
+Dialogue: 10,0:00:34.74,0:00:37.45,Default,,0,0,0,, How far is 110 yards in meters?
+Dialogue: 10,0:00:37.45,0:00:40.33,Default,,0,0,0,, Hmm... maybe around 100 meters?
+Dialogue: 10,0:00:40.33,0:00:42.50,Default,,0,0,0,, Don't answer my question with another question.
+Dialogue: 10,0:00:42.50,0:00:46.59,Default,,0,0,0,, Anyway! It went super far, which makes it super powerful!
+Dialogue: 10,0:00:46.59,0:00:49.84,Default,,0,0,0,, I'm going to practice a ton and get even better!
+Dialogue: 10,0:00:49.84,0:00:51.18,Default,,0,0,0,,I see...
+Dialogue: 10,0:00:51.76,0:00:54.93,Default,,0,0,0,, By the way, remember we have exams starting next week?
+Dialogue: 10,0:00:54.93,0:00:56.18,Default,,0,0,0,,What?!
+Dialogue: 10,0:00:57.77,0:00:59.06,Default,,0,0,0,,What...?
+Dialogue: 10,0:02:35.57,0:02:38.74,Default,,0,0,0,, Well, today's the first day trying out these clubs...
+Dialogue: 10,0:02:40.16,0:02:43.00,Default,,0,0,0,, I'll just study hard tomorrow!
+Dialogue: 10,0:02:54.26,0:02:55.97,Default,,0,0,0,,That's weird...
+Dialogue: 10,0:02:55.97,0:03:00.39,Default,,0,0,0,, Maybe this ultimate gear just can't keep up with me?
+Dialogue: 10,0:03:00.39,0:03:03.81,Default,,0,0,0,, Minami-chan looks like a real angel today.
+Dialogue: 10,0:03:03.81,0:03:07.39,Default,,0,0,0,, Doesn't she always look like one to you, Masa-san?
+Dialogue: 10,0:03:07.39,0:03:12.07,Default,,0,0,0,, Ah, that swing's just a little too upright, isn't it?
+Dialogue: 10,0:03:12.07,0:03:16.82,Default,,0,0,0,, Exactly. You should start with a compact, harmonious swing—
+Dialogue: 10,0:03:16.82,0:03:20.91,Default,,0,0,0,, No, I think shallowing it out would simplify things—
+Dialogue: 10,0:03:22.41,0:03:24.16,Default,,0,0,0,,Umm...is something wrong?
+Dialogue: 10,0:03:24.16,0:03:25.33,Default,,0,0,0,,Your swing!
+Dialogue: 10,0:03:25.33,0:03:26.66,Default,,0,0,0,, No, it's the harmonious motion—
+Dialogue: 10,0:03:26.66,0:03:27.25,Default,,0,0,0,, No, it needs shallowing!
+Dialogue: 10,0:03:27.71,0:03:29.29,Default,,0,0,0,,U-Um...
+Dialogue: 10,0:03:27.71,0:03:29.29,Default,,0,0,0,,{\an8}It's the harmony!
+Dialogue: 10,0:03:28.00,0:03:31.09,Alt,,0,0,0,,{\an8}It's the shallow! The shallow!
+Dialogue: 10,0:03:29.79,0:03:31.09,Default,,0,0,0,,Okay, okay!
+Dialogue: 10,0:03:31.09,0:03:34.17,Default,,0,0,0,,I know you're excited to coach our cute Minami-chan,
+Dialogue: 10,0:03:34.17,0:03:37.26,Default,,0,0,0,,but you're overwhelming her, so let's ease up, okay?
+Dialogue: 10,0:03:37.26,0:03:39.09,Default,,0,0,0,,Ah, right, sorry.
+Dialogue: 10,0:03:39.09,0:03:41.72,Default,,0,0,0,,That was poor etiquette.
+Dialogue: 10,0:03:41.72,0:03:45.97,Default,,0,0,0,, We just got carried away—we see Minami-chan as our own granddaughter!
+Dialogue: 10,0:03:45.97,0:03:47.48,Default,,0,0,0,,Sorry.
+Dialogue: 10,0:03:47.48,0:03:49.73,Default,,0,0,0,,They get like that sometimes.
+Dialogue: 10,0:03:49.73,0:03:52.31,Default,,0,0,0,,It's because they love golf so much.
+Dialogue: 10,0:03:52.31,0:03:54.27,Default,,0,0,0,,That makes sense.
+Dialogue: 10,0:03:54.27,0:03:55.11,Default,,0,0,0,,So, Minami...
+Dialogue: 10,0:03:55.44,0:03:57.82,Default,,0,0,0,,You seem extra motivated today!
+Dialogue: 10,0:03:58.99,0:04:00.61,Default,,0,0,0,,Yeah! It's my new club,
+Dialogue: 10,0:04:00.61,0:04:01.45,Default,,0,0,0,,That's why...
+Dialogue: 10,0:04:01.45,0:04:05.66,Default,,0,0,0,,I want to surpass my limits and unleash its true power!
+Dialogue: 10,0:04:05.66,0:04:07.16,Default,,0,0,0,, “Surpass your limits,” huh?
+Dialogue: 10,0:04:07.16,0:04:08.00,Default,,0,0,0,,Exactly!
+Dialogue: 10,0:04:08.46,0:04:11.08,Default,,0,0,0,,This Excalibur and I will reach the top together!
+Dialogue: 10,0:04:11.08,0:04:12.29,Default,,0,0,0,,The top...?
+Dialogue: 10,0:04:12.29,0:04:17.17,Default,,0,0,0,, But it's weird—it's not going as far as it did in the store.
+Dialogue: 10,0:04:17.17,0:04:21.30,Default,,0,0,0,,Well, the balls used here are \Ndifferent from the ones at the shop.
+Dialogue: 10,0:04:21.30,0:04:23.43,Default,,0,0,0,,Range balls prioritize durability,
+Dialogue: 10,0:04:23.72,0:04:26.89,Default,,0,0,0,,so the distances vary.
+Dialogue: 10,0:04:26.89,0:04:30.98,Default,,0,0,0,, Eh?! So I didn't actually hit 110 yards?
+Dialogue: 10,0:04:30.98,0:04:35.32,Default,,0,0,0,, Maybe you did, maybe you didn't. It's hard to say.
+Dialogue: 10,0:04:35.73,0:04:39.49,Default,,0,0,0,, Then watch me closely now!
+Dialogue: 10,0:04:41.36,0:04:44.62,Default,,0,0,0,,I'm working right now, so later, okay?
+Dialogue: 10,0:04:48.29,0:04:50.96,Default,,0,0,0,,No! I'm sure I can do it!
+Dialogue: 10,0:04:51.50,0:04:55.04,Default,,0,0,0,,Excalibur's brilliance will guide me!
+Dialogue: 10,0:05:10.43,0:05:12.85,Default,,0,0,0,,Oh no! Not even close.
+Dialogue: 10,0:05:12.85,0:05:16.82,Default,,0,0,0,,Something's wrong. It won't listen to me.
+Dialogue: 10,0:05:17.15,0:05:19.28,Default,,0,0,0,,Is this club in its rebellious phase or something?
+Dialogue: 10,0:05:20.07,0:05:21.24,Default,,0,0,0,,Well?
+Dialogue: 10,0:05:21.24,0:05:22.82,Default,,0,0,0,, How's practice going?
+Dialogue: 10,0:05:22.82,0:05:25.95,Default,,0,0,0,,This kid won't listen to me at all!
+Dialogue: 10,0:05:25.95,0:05:29.24,Default,,0,0,0,,Haruka-san, please give it a good scolding for me!
+Dialogue: 10,0:05:29.24,0:05:33.75,Default,,0,0,0,,Honestly, it was so obedient and straight at first—
+Dialogue: 10,0:05:33.75,0:05:36.42,Default,,0,0,0,, You sound like a mom raising a kid.
+Dialogue: 10,0:05:33.75,0:05:36.42,Alt,,0,0,0,,{\an8}how did it become so stubborn?
+Dialogue: 10,0:05:36.71,0:05:38.38,Default,,0,0,0,,Alright, I'll give you a special tip...
+Dialogue: 10,0:05:38.84,0:05:41.67,Default,,0,0,0,,from Coach Haruka!
+Dialogue: 10,0:05:41.67,0:05:42.93,Default,,0,0,0,,Whoa!
+Dialogue: 10,0:05:42.93,0:05:46.22,Default,,0,0,0,,In golf, to achieve distance,
+Dialogue: 10,0:05:46.22,0:05:48.43,Default,,0,0,0,,the key is your lower body.
+Dialogue: 10,0:05:48.81,0:05:53.02,Default,,0,0,0,,Transfer your power smoothly from your legs through your hips, core,
+Dialogue: 10,0:05:53.31,0:05:56.48,Default,,0,0,0,,and arms to the club.
+Dialogue: 10,0:05:56.48,0:05:58.36,Default,,0,0,0,,Lower body...
+Dialogue: 10,0:05:58.36,0:06:00.07,Default,,0,0,0,,So...
+Dialogue: 10,0:06:01.07,0:06:02.15,Default,,0,0,0,,Like this!
+Dialogue: 10,0:06:07.24,0:06:08.91,Default,,0,0,0,,That's the basic idea.
+Dialogue: 10,0:06:08.91,0:06:09.87,Default,,0,0,0,,What...?
+Dialogue: 10,0:06:09.87,0:06:11.83,Default,,0,0,0,,But honestly, the real key is visualization.
+Dialogue: 10,0:06:11.83,0:06:15.42,Default,,0,0,0,,Picture exactly how and where you want to hit the ball.
+Dialogue: 10,0:06:15.96,0:06:17.33,Default,,0,0,0,,Visualization...
+Dialogue: 10,0:06:17.79,0:06:20.88,Default,,0,0,0,,When you're on a course, you may want\Nto hit the ball in a certain way.
+Dialogue: 10,0:06:20.88,0:06:23.72,Default,,0,0,0,,If you can clearly imagine your shot,
+Dialogue: 10,0:06:23.72,0:06:26.05,Default,,0,0,0,,your body moves naturally.
+Dialogue: 10,0:06:28.01,0:06:32.98,Default,,0,0,0,,Feeling the wind, visualizing your ideal swing—
+Dialogue: 10,0:06:33.27,0:06:37.23,Default,,0,0,0,,those images guide you.
+Dialogue: 10,0:06:40.02,0:06:41.07,Default,,0,0,0,,Minami?
+Dialogue: 10,0:06:42.73,0:06:47.99,Default,,0,0,0,,I can't... I've only played a short course once...
+Dialogue: 10,0:06:47.99,0:06:49.49,Default,,0,0,0,,That's true...
+Dialogue: 10,0:06:49.49,0:06:52.24,Default,,0,0,0,,Then let's try more courses.
+Dialogue: 10,0:06:52.24,0:06:56.75,Default,,0,0,0,,Experience helps you visualize better.
+Dialogue: 10,0:06:56.75,0:06:59.08,Default,,0,0,0,, Isn't that just because you want to play, Haruka-san?
+Dialogue: 10,0:06:59.08,0:07:01.17,Default,,0,0,0,,Well, yeah! There's that too.
+Dialogue: 10,0:07:03.17,0:07:04.13,Default,,0,0,0,,For me...
+Dialogue: 10,0:07:04.76,0:07:08.59,Default,,0,0,0,,Honestly, I just hope you grow to love golf, Minami.
+Dialogue: 10,0:07:09.14,0:07:11.10,Default,,0,0,0,,Even if you struggle a bit at first.
+Dialogue: 10,0:07:13.93,0:07:18.94,Default,,0,0,0,,But if I'm going to play rounds with you and Ayaka-san,
+Dialogue: 10,0:07:18.94,0:07:21.40,Default,,0,0,0,,I want to get a little better.
+Dialogue: 10,0:07:21.82,0:07:26.28,Default,,0,0,0,,But every time I hit the ball, I \Nstart realizing how difficult it is...
+Dialogue: 10,0:07:26.28,0:07:30.78,Default,,0,0,0,,If I could at least clear the 100-yard sign,
+Dialogue: 10,0:07:30.78,0:07:32.74,Default,,0,0,0,,maybe I'd gain some confidence—
+Dialogue: 10,0:07:33.24,0:07:35.66,Default,,0,0,0,, Ayaka says next week is good!
+Dialogue: 10,0:07:35.66,0:07:37.96,Default,,0,0,0,, Wait, what is?
+Dialogue: 10,0:07:37.96,0:07:40.21,Default,,0,0,0,, You said you wanted to play a round, right?
+Dialogue: 10,0:07:40.21,0:07:44.42,Default,,0,0,0,, But that was only if I could hit 100 yards...
+Dialogue: 10,0:07:44.71,0:07:47.97,Default,,0,0,0,, So let's start special training now, shall we?
+Dialogue: 10,0:07:49.84,0:07:51.80,Default,,0,0,0,,Yes! Please!
+Dialogue: 10,0:07:52.72,0:07:55.18,Default,,0,0,0,,Oh! B-But...
+Dialogue: 10,0:07:55.18,0:07:58.64,Default,,0,0,0,,Next week I have midterms...
+Dialogue: 10,0:08:00.73,0:08:02.94,Default,,0,0,0,,So determined, Minami.
+Dialogue: 10,0:08:02.94,0:08:07.49,Default,,0,0,0,,I promised Haruka-san and Ayaka-san we'd go golfing after exams,
+Dialogue: 10,0:08:07.49,0:08:10.78,Default,,0,0,0,,so I have to study or I might fail...
+Dialogue: 10,0:08:12.70,0:08:16.95,Default,,0,0,0,,Ugh! Hey Izumi, you took good notes, right?
+Dialogue: 10,0:08:16.95,0:08:20.17,Default,,0,0,0,,I just took normal notes, you know?
+Dialogue: 10,0:08:20.17,0:08:23.17,Default,,0,0,0,, Please teach me, Izumi-sensei!
+Dialogue: 10,0:08:23.17,0:08:24.50,Default,,0,0,0,, I'll never ask you for anything else again!
+Dialogue: 10,0:08:24.50,0:08:28.22,Default,,0,0,0,, Hmm, no can do. You have to ask cutely, like a puppy.
+Dialogue: 10,0:08:28.55,0:08:31.34,Default,,0,0,0,, P...Please, woof!
+Dialogue: 10,0:08:32.80,0:08:37.56,Default,,0,0,0,,We covered this stuff in class already.\NDidn't the teacher even say it’d be on the test?
+Dialogue: 10,0:08:37.56,0:08:39.43,Default,,0,0,0,, Huh? Really?
+Dialogue: 10,0:08:39.43,0:08:40.85,Default,,0,0,0,, Yes, really.
+Dialogue: 10,0:08:40.85,0:08:42.40,Default,,0,0,0,,Oh! But, but—
+Dialogue: 10,0:08:42.40,0:08:43.94,Default,,0,0,0,,No buts!
+Dialogue: 10,0:08:43.94,0:08:46.57,Default,,0,0,0,,Do you wanna fail your tests and miss out on golf,
+Dialogue: 10,0:08:46.57,0:08:49.61,Default,,0,0,0,,or do you want to work hard? Which is it?
+Dialogue: 10,0:09:04.25,0:09:06.34,Default,,0,0,0,, By the way, where's Minami-chan?
+Dialogue: 10,0:09:06.34,0:09:07.92,Default,,0,0,0,, She's busy with tests.
+Dialogue: 10,0:09:07.92,0:09:12.43,Default,,0,0,0,, Ah, exams... Must be tough being a high schooler.
+Dialogue: 10,0:09:12.43,0:09:16.10,Default,,0,0,0,, Wait, if Minami-chan’s taking exams, shouldn't you be too, Haruka?
+Dialogue: 10,0:09:16.51,0:09:19.60,Default,,0,0,0,,I'm fine. I'm the type who can manage when I need to.
+Dialogue: 10,0:09:19.60,0:09:20.93,Default,,0,0,0,,What?
+Dialogue: 10,0:09:24.60,0:09:25.65,Default,,0,0,0,,I know!
+Dialogue: 10,0:09:25.65,0:09:27.77,Default,,0,0,0,,Let's send Minami some moral support!
+Dialogue: 10,0:09:27.77,0:09:29.90,Default,,0,0,0,,Something like, “Golf is waiting for you!”
+Dialogue: 10,0:09:29.90,0:09:33.16,Default,,0,0,0,, But isn't she busy studying? \NWouldn't that just stress her out?
+Dialogue: 10,0:09:33.16,0:09:34.99,Default,,0,0,0,,Nah, she'll be fine!
+Dialogue: 10,0:09:34.99,0:09:37.24,Default,,0,0,0,,It'll motivate her instead.
+Dialogue: 10,0:09:59.64,0:10:01.56,Default,,0,0,0,,Finally done...
+Dialogue: 10,0:10:01.56,0:10:03.64,Default,,0,0,0,,Minami, you okay?
+Dialogue: 10,0:10:03.64,0:10:06.77,Default,,0,0,0,, I'm dying... My brain overheated...
+Dialogue: 10,0:10:06.77,0:10:09.94,Default,,0,0,0,,Guess golf is out then. How about we grab some crepes?
+Dialogue: 10,0:10:09.94,0:10:12.57,Default,,0,0,0,, Ah! Wait, I need to practice golf!
+Dialogue: 10,0:10:12.57,0:10:13.07,Default,,0,0,0,,What?!
+Dialogue: 10,0:10:13.07,0:10:15.16,Default,,0,0,0,,See you later, Izumi!
+Dialogue: 10,0:10:13.53,0:10:15.16,Alt,,0,0,0,,{\an8}Hey! Wait...
+Dialogue: 10,0:10:17.41,0:10:19.03,Default,,0,0,0,,What about the crepes...?
+Dialogue: 10,0:10:20.16,0:10:21.54,Default,,0,0,0,,Haruka-san!
+Dialogue: 10,0:10:21.54,0:10:26.00,Default,,0,0,0,,Exams are finally over!\NNow I can golf all I want!
+Dialogue: 10,0:10:26.00,0:10:27.29,Default,,0,0,0,, Good job!
+Dialogue: 10,0:10:27.29,0:10:30.50,Default,,0,0,0,,Ayaka and I picked out a great course for you.
+Dialogue: 10,0:10:30.50,0:10:32.59,Default,,0,0,0,,I wonder what kind of course it is!
+Dialogue: 10,0:10:32.59,0:10:37.18,Default,,0,0,0,,Look forward to it!\NAyaka’s picking us up tomorrow morning in her car.
+Dialogue: 10,0:10:37.18,0:10:39.01,Default,,0,0,0,,Tomorrow? Morning...?
+Dialogue: 10,0:10:39.01,0:10:44.06,Default,,0,0,0,, Yeah! Don't you wanna move around after all that studying?
+Dialogue: 10,0:10:44.06,0:10:45.69,Default,,0,0,0,,But isn't this too sudden?
+Dialogue: 10,0:10:45.69,0:10:48.81,Default,,0,0,0,,I have no time to prepare!
+Dialogue: 10,0:10:48.81,0:10:53.36,Default,,0,0,0,, Don't worry—if we start special training now, you'll be ready in time.
+Dialogue: 10,0:10:54.07,0:10:55.49,Default,,0,0,0,,Really?
+Dialogue: 10,0:10:55.49,0:10:58.49,Default,,0,0,0,, Leave everything to Coach Haruka!
+Dialogue: 10,0:11:09.92,0:11:12.00,Default,,0,0,0,,Um, Haruka-san?
+Dialogue: 10,0:11:12.00,0:11:16.34,Default,,0,0,0,, Is muscle training really necessary for golf?
+Dialogue: 10,0:11:16.34,0:11:22.10,Default,,0,0,0,,Absolutely! Strength training helps improve your driving distance.
+Dialogue: 10,0:11:22.10,0:11:24.14,Default,,0,0,0,, The lower body is especially important, remember?
+Dialogue: 10,0:11:24.14,0:11:27.31,Default,,0,0,0,, Oh, you mean like the advice you gave before?
+Dialogue: 10,0:11:27.31,0:11:31.65,Default,,0,0,0,,Exactly! When swinging, you twist your body, right?
+Dialogue: 10,0:11:31.65,0:11:34.69,Default,,0,0,0,,At that moment, your lower half of\Nyour body becomes the foundation.
+Dialogue: 10,0:11:34.69,0:11:37.28,Default,,0,0,0,,If it's stable, you'll swing without wobbling.
+Dialogue: 10,0:11:37.53,0:11:40.91,Default,,0,0,0,,Also, having a strong core ensures
+Dialogue: 10,0:11:40.91,0:11:42.78,Default,,0,0,0,,your upper body can keep up with the swing.
+Dialogue: 10,0:11:42.78,0:11:44.49,Default,,0,0,0,,I-I see...
+Dialogue: 10,0:11:44.49,0:11:48.92,Default,,0,0,0,,Minami, you need to build a strong body so you can always perform your best—
+Dialogue: 10,0:11:47.71,0:11:48.92,Alt,,0,0,0,,{\an8}Gently...
+Dialogue: 10,0:11:48.92,0:11:49.67,Default,,0,0,0,,Huh?!
+Dialogue: 10,0:11:50.79,0:11:53.38,Default,,0,0,0,, Wow, it's like Orichalcum...
+Dialogue: 10,0:11:52.67,0:11:53.38,Alt,,0,0,0,,{\an8}Uh, Minami!
+Dialogue: 10,0:11:53.67,0:11:55.01,Default,,0,0,0,,Stop that!
+Dialogue: 10,0:11:56.01,0:11:57.26,Default,,0,0,0,,Amazing!
+Dialogue: 10,0:11:59.97,0:12:02.51,Default,,0,0,0,,Let’s start your training now, okay?
+Dialogue: 10,0:12:02.51,0:12:03.51,Default,,0,0,0,,Okay!
+Dialogue: 10,0:12:04.81,0:12:06.98,Default,,0,0,0,,Ugh! I can't anymore...
+Dialogue: 10,0:12:06.98,0:12:09.39,Default,,0,0,0,, Haruka-san, I can't do it anymore!
+Dialogue: 10,0:12:09.39,0:12:11.56,Default,,0,0,0,, You can do it! One more!
+Dialogue: 10,0:12:11.56,0:12:13.52,Default,,0,0,0,, It won't go up anymore!
+Dialogue: 10,0:12:13.52,0:12:16.86,Default,,0,0,0,, It doesn't count if you don't fully lift it!
+Dialogue: 10,0:12:18.57,0:12:20.99,Default,,0,0,0,, And that's still only the first set, Minami.
+Dialogue: 10,0:12:24.16,0:12:26.75,Default,,0,0,0,, Alright, warm-up is over!
+Dialogue: 10,0:12:26.75,0:12:27.45,Default,,0,0,0,,Huh?
+Dialogue: 10,0:12:27.45,0:12:29.41,Default,,0,0,0,,That was just the warm-up?!
+Dialogue: 10,0:12:29.41,0:12:31.00,Default,,0,0,0,, This is special training, remember?
+Dialogue: 10,0:12:31.00,0:12:32.75,Default,,0,0,0,,I'll die!
+Dialogue: 10,0:12:33.08,0:12:36.71,Default,,0,0,0,, You’ll be fine! You’ll enjoy it soon enough.
+Dialogue: 10,0:12:36.71,0:12:39.80,Default,,0,0,0,, Lies! That's definitely a lie!
+Dialogue: 10,0:12:41.97,0:12:44.47,Default,,0,0,0,, Haruka, Minami-chan, exams are ove—
+Dialogue: 10,0:12:45.81,0:12:49.02,Default,,0,0,0,, It's working! Just like you said, \NHaruka-san! It's really working!
+Dialogue: 10,0:12:49.31,0:12:51.14,Default,,0,0,0,, Nice, Minami! You've got good sense!
+Dialogue: 10,0:12:51.14,0:12:53.02,Default,,0,0,0,, Wait...what's going on here?
+Dialogue: 10,0:12:55.48,0:12:58.28,Default,,0,0,0,,Ayaka-san, it's so effective...
+Dialogue: 10,0:12:58.28,0:13:02.11,Default,,0,0,0,, Are you alright, Minami-chan? You have a golf round tomorrow...
+Dialogue: 10,0:13:02.11,0:13:04.45,Default,,0,0,0,,My muscles are so happy,
+Dialogue: 10,0:13:04.45,0:13:07.70,Default,,0,0,0,,they're giving me muscle soreness as a thank-you present!
+Dialogue: 10,0:13:08.16,0:13:10.29,Default,,0,0,0,,You're already getting sore muscles?!
+Dialogue: 10,0:13:10.29,0:13:13.92,Default,,0,0,0,,Yes! It's like a burning hot present.
+Dialogue: 10,0:13:13.92,0:13:18.17,Default,,0,0,0,, You're already feeling sore today?! Is this what teenage youth looks like?
+Dialogue: 10,0:13:18.17,0:13:20.76,Default,,0,0,0,, Ayaka, don't you usually get sore two days later?
+Dialogue: 10,0:13:20.76,0:13:22.43,Default,,0,0,0,,Quiet, you.
+Dialogue: 10,0:13:24.43,0:13:26.35,Default,,0,0,0,, This area right here should do nicely.
+Dialogue: 10,0:13:28.01,0:13:30.77,Default,,0,0,0,,The important thing is to relax.
+Dialogue: 10,0:13:30.77,0:13:34.81,Default,,0,0,0,,When both your mind and body relax, unnecessary tension disappears,
+Dialogue: 10,0:13:34.81,0:13:37.02,Default,,0,0,0,,and you'll swing more naturally.
+Dialogue: 10,0:13:37.27,0:13:39.28,Default,,0,0,0,,R-Relax...
+Dialogue: 10,0:13:39.90,0:13:41.03,Default,,0,0,0,,And the best way to relax is...
+Dialogue: 10,0:13:43.32,0:13:44.70,Default,,0,0,0,,Tea!
+Dialogue: 10,0:13:44.70,0:13:46.87,Default,,0,0,0,, Still as fancy as ever, I see!
+Dialogue: 10,0:13:47.41,0:13:51.04,Default,,0,0,0,, Especially Darjeeling. It's great for relieving fatigue.
+Dialogue: 10,0:13:51.66,0:13:52.75,Default,,0,0,0,,Wow...
+Dialogue: 10,0:13:56.50,0:13:59.34,Default,,0,0,0,,If we add protein powder to this, it'll be perfect!
+Dialogue: 10,0:13:59.34,0:14:01.01,Default,,0,0,0,, Please don't do that!
+Dialogue: 10,0:14:01.01,0:14:06.14,Default,,0,0,0,, Protein powder is best with water, you know. It absorbs quickest that way.
+Dialogue: 10,0:14:06.43,0:14:09.06,Default,,0,0,0,, Haruka, please just keep quiet.
+Dialogue: 10,0:14:09.06,0:14:10.10,Default,,0,0,0,,Okay, okay.
+Dialogue: 10,0:14:10.43,0:14:14.19,Default,,0,0,0,, Anyway, tea isn't my only relaxation method.
+Dialogue: 10,0:14:14.64,0:14:17.44,Default,,0,0,0,, Let me show you another one of my training routines.
+Dialogue: 10,0:14:17.73,0:14:18.82,Default,,0,0,0,,Whoa!
+Dialogue: 10,0:14:18.82,0:14:24.20,Default,,0,0,0,, Yoga is fantastic for calming the mind and improving focus.
+Dialogue: 10,0:14:24.20,0:14:26.74,Default,,0,0,0,, Is...this right?
+Dialogue: 10,0:14:26.74,0:14:30.91,Default,,0,0,0,, Wait, how are you so flexible?!
+Dialogue: 10,0:14:30.91,0:14:32.66,Default,,0,0,0,, That flexibility might actually be too much...
+Dialogue: 10,0:14:32.66,0:14:36.83,Default,,0,0,0,, But with flexibility like that, \Nyour swing will definitely benefit.
+Dialogue: 10,0:14:36.83,0:14:42.42,Default,,0,0,0,,Aaah... But I can't hold poses like you, Ayaka-san...
+Dialogue: 10,0:14:42.80,0:14:46.80,Default,,0,0,0,, Don't move too much—it's important to hold steady.
+Dialogue: 10,0:14:46.80,0:14:50.31,Default,,0,0,0,, Try breathing slowly, like you're meditating...
+Dialogue: 10,0:14:52.56,0:14:54.18,Default,,0,0,0,,Whoa! So bright!
+Dialogue: 10,0:14:55.19,0:14:57.73,Default,,0,0,0,, See? This is my relaxation method.
+Dialogue: 10,0:14:57.73,0:15:01.52,Default,,0,0,0,, You can drink tea anywhere, and yoga can easily be done at home.
+Dialogue: 10,0:15:02.03,0:15:06.53,Default,,0,0,0,, True, tea and yoga would be easy at home.
+Dialogue: 10,0:15:07.24,0:15:10.37,Default,,0,0,0,, Minami, muscle training is easy \Nto do at home too, you know!
+Dialogue: 10,0:15:10.37,0:15:14.75,Default,,0,0,0,, Minami-chan shouldn't follow your methods, Haruka.
+Dialogue: 10,0:15:14.75,0:15:19.21,Default,,0,0,0,, She should relax mentally, like me—
+Dialogue: 10,0:15:19.21,0:15:19.96,Default,,0,0,0,,Huh?
+Dialogue: 10,0:15:19.96,0:15:24.09,Default,,0,0,0,, Maybe that's why you're always so overly concerned about certain areas?
+Dialogue: 10,0:15:24.09,0:15:25.80,Default,,0,0,0,, Hey! Those areas are important!
+Dialogue: 10,0:15:25.80,0:15:28.38,Default,,0,0,0,, Sounds like a convenient excuse~
+Dialogue: 10,0:15:27.01,0:15:28.38,Alt,,0,0,0,,{\an8}Gently...
+Dialogue: 10,0:15:30.35,0:15:30.97,Default,,0,0,0,,Hey!
+Dialogue: 10,0:15:30.97,0:15:33.77,Default,,0,0,0,, Amazing! You feel so mature!
+Dialogue: 10,0:15:31.22,0:15:32.43,Alt,,0,0,0,,{\an8} H-Hey, Minami-chan?!
+Dialogue: 10,0:15:36.48,0:15:38.69,Default,,0,0,0,, Looks like Minami got you too, Ayaka.
+Dialogue: 10,0:15:38.69,0:15:39.73,Default,,0,0,0,,So...
+Dialogue: 10,0:15:41.02,0:15:45.82,Default,,0,0,0,,Minami-chan... Between my training and Haruka's, whose did you like better?
+Dialogue: 10,0:15:45.82,0:15:48.03,Default,,0,0,0,, Eh...whose...?
+Dialogue: 10,0:15:48.03,0:15:50.32,Default,,0,0,0,, Of course you'll pick me, right?
+Dialogue: 10,0:15:50.32,0:15:53.83,Default,,0,0,0,, What are you saying? She's obviously picking me.
+Dialogue: 10,0:15:54.12,0:15:58.67,Default,,0,0,0,, Both of your methods and ideas are fresh and fun to me.
+Dialogue: 10,0:15:58.67,0:16:01.71,Default,,0,0,0,, So, I'll work hard with both!
+Dialogue: 10,0:16:03.42,0:16:08.09,Default,,0,0,0,, Seems like our opinions are running parallel, Ayaka.
+Dialogue: 10,0:16:08.09,0:16:11.34,Default,,0,0,0,, Minami-chan, you'll have to seriously decide.
+Dialogue: 10,0:16:11.34,0:16:13.51,Default,,0,0,0,, Let's settle this once and for all.
+Dialogue: 10,0:16:13.51,0:16:14.89,Default,,0,0,0,,Agreed.
+Dialogue: 10,0:16:14.89,0:16:16.35,Default,,0,0,0,,What...?
+Dialogue: 10,0:16:23.73,0:16:27.49,Default,,0,0,0,, Um, this is my first time in a sauna with everyone...
+Dialogue: 10,0:16:27.49,0:16:30.74,Default,,0,0,0,, This sauna always hits just right.
+Dialogue: 10,0:16:30.74,0:16:34.49,Default,,0,0,0,, Isn't it way too hot? It feels like it's burning my lungs...
+Dialogue: 10,0:16:34.49,0:16:40.00,Default,,0,0,0,, Saunas heal your golfing fatigue and realign your mind and body.
+Dialogue: 10,0:16:40.00,0:16:45.17,Default,,0,0,0,, But honestly, if you're going to sweat, \Nisn't working out better?
+Dialogue: 10,0:16:45.17,0:16:49.01,Default,,0,0,0,, You're so naïve, Haruka. Like a \N160-yard par-four kind of naïve.
+Dialogue: 10,0:16:49.01,0:16:53.09,Default,,0,0,0,,Saunas cleanse your body of toxins, remove fatigue,
+Dialogue: 10,0:16:53.09,0:16:56.06,Default,,0,0,0,,and sharpen your mental core.
+Dialogue: 10,0:16:59.85,0:17:04.23,Default,,0,0,0,, I can handle this easily, but how about you, Haruka?
+Dialogue: 10,0:17:04.86,0:17:07.73,Default,,0,0,0,,Do you really think you'll beat me?
+Dialogue: 10,0:17:07.73,0:17:09.90,Default,,0,0,0,,This sauna is my home turf.
+Dialogue: 10,0:17:09.90,0:17:11.49,Default,,0,0,0,,There's no way I'll lose.
+Dialogue: 10,0:17:13.07,0:17:16.28,Default,,0,0,0,, I wonder if you'll still feel that way when we leave.
+Dialogue: 10,0:17:16.28,0:17:20.12,Default,,0,0,0,, Um... What about my opinion?
+Dialogue: 10,0:17:20.12,0:17:21.25,Default,,0,0,0,, Bring it on!
+Dialogue: 10,0:17:22.37,0:17:24.00,Default,,0,0,0,,Take that!
+Dialogue: 10,0:17:24.00,0:17:25.17,Default,,0,0,0,,It's hot!
+Dialogue: 10,0:17:25.17,0:17:27.09,Default,,0,0,0,,Minami, where are you going?
+Dialogue: 10,0:17:27.46,0:17:31.17,Default,,0,0,0,, Um, it's too hot... I thought I'd step out...
+Dialogue: 10,0:17:31.17,0:17:35.30,Default,,0,0,0,,We're settling this for your sake.
+Dialogue: 10,0:17:35.30,0:17:40.27,Default,,0,0,0,,If you leave, what's the point?
+Dialogue: 10,0:18:06.83,0:18:08.67,Default,,0,0,0,, I'm completely refreshed...
+Dialogue: 10,0:18:09.71,0:18:11.63,Default,,0,0,0,, The breeze feels amazing...
+Dialogue: 10,0:18:12.13,0:18:14.68,Default,,0,0,0,, I'm melting...
+Dialogue: 10,0:18:14.68,0:18:16.93,Default,,0,0,0,,What should we do after this?
+Dialogue: 10,0:18:20.35,0:18:22.10,Default,,0,0,0,,Wanna eat something?
+Dialogue: 10,0:18:22.43,0:18:23.89,Default,,0,0,0,, Maybe sweets?
+Dialogue: 10,0:18:23.89,0:18:26.56,Default,,0,0,0,, I was thinking something hearty.
+Dialogue: 10,0:18:26.56,0:18:28.82,Default,,0,0,0,, Oh, to have your youthful appetite...
+Dialogue: 10,0:18:28.82,0:18:31.73,Default,,0,0,0,, Ayaka-san, aren't you about the same age as us?
+Dialogue: 10,0:18:31.73,0:18:37.91,Default,,0,0,0,, Minami, we're a bit young still, but apparently there's something called "the wall of twenty."
+Dialogue: 10,0:18:37.91,0:18:40.37,Default,,0,0,0,, Hey, stop saying weird stuff!
+Dialogue: 10,0:18:40.37,0:18:44.12,Default,,0,0,0,, Doesn't that just mean you're becoming an adult?
+Dialogue: 10,0:18:44.46,0:18:46.58,Default,,0,0,0,,Aw... Minami-chan...
+Dialogue: 10,0:18:46.58,0:18:49.71,Default,,0,0,0,,You're such a good kid, unlike a certain stubborn someone!
+Dialogue: 10,0:18:49.71,0:18:51.21,Default,,0,0,0,,What?!
+Dialogue: 10,0:18:51.21,0:18:53.97,Default,,0,0,0,,I'm not stubborn at all.
+Dialogue: 10,0:18:54.59,0:18:58.51,Default,,0,0,0,, Yeah, Haruka-san’s rock-solid like Orichalcum.
+Dialogue: 10,0:18:58.51,0:18:59.93,Default,,0,0,0,,Is that supposed to be a compliment?
+Dialogue: 10,0:18:59.93,0:19:04.73,Default,,0,0,0,, It's the hardest metal, legendary for making armor!
+Dialogue: 10,0:19:06.14,0:19:09.73,Default,,0,0,0,, Hear that? You're the hardest metal. \NGood for you, Haruka.
+Dialogue: 10,0:19:09.73,0:19:13.11,Default,,0,0,0,,Haha... Guess I don't need armor then!
+Dialogue: 10,0:19:13.53,0:19:17.28,Default,,0,0,0,, By the way, where are we playing golf tomorrow?
+Dialogue: 10,0:19:17.28,0:19:20.41,Default,,0,0,0,,You'll really like it.
+Dialogue: 10,0:19:20.41,0:19:24.50,Default,,0,0,0,,It's a course Ayaka and I played when Ayaka first started golfing.
+Dialogue: 10,0:19:24.50,0:19:27.29,Default,,0,0,0,, I even made an eagle there once!
+Dialogue: 10,0:19:27.29,0:19:29.25,Default,,0,0,0,,Eagle...
+Dialogue: 10,0:19:29.25,0:19:32.67,Default,,0,0,0,,that’s even better than a birdie, right?
+Dialogue: 10,0:19:32.92,0:19:34.34,Default,,0,0,0,, Exactly. You've done your homework!
+Dialogue: 10,0:19:34.34,0:19:39.72,Default,,0,0,0,, It’ll be perfect for you, Minami-chan. You'll be able to visualize clearly there. Highly recommended!
+Dialogue: 10,0:19:39.72,0:19:42.81,Default,,0,0,0,, Oh! By the way, what happened with your earlier contest?
+Dialogue: 10,0:19:42.81,0:19:50.65,Default,,0,0,0,, Ah... well, it felt like we kind of dragged you into that, so...\N Let’s just say you both lost this time.
+Dialogue: 10,0:19:50.65,0:19:51.40,Default,,0,0,0,,What?!
+Dialogue: 10,0:19:51.40,0:19:53.40,Default,,0,0,0,, But we tried so hard...
+Dialogue: 10,0:19:53.73,0:19:58.65,Default,,0,0,0,,Well, I'll call it a draw for now.\NAnyway, want to head to the practice range?
+Dialogue: 10,0:20:01.03,0:20:03.91,Default,,0,0,0,, I feel like I can hit it perfectly right now!
+Dialogue: 10,0:20:16.21,0:20:18.42,Default,,0,0,0,,If I can hit 100 yards now,
+Dialogue: 10,0:20:18.42,0:20:22.30,Default,,0,0,0,,tomorrow I'll be confident enough to play alongside Haruka-san and Ayaka-san...
+Dialogue: 10,0:20:22.60,0:20:23.93,Default,,0,0,0,,and together...
+Dialogue: 10,0:20:45.70,0:20:46.95,Default,,0,0,0,,I did it!
+Dialogue: 10,0:20:46.95,0:20:47.79,Default,,0,0,0,,Did you see—
+Dialogue: 10,0:20:47.79,0:20:48.20,Default,,0,0,0,,Mmph!
+Dialogue: 10,0:20:48.66,0:20:50.58,Default,,0,0,0,, Good job! Here's your reward!
+Dialogue: 10,0:20:55.42,0:20:57.76,Default,,0,0,0,,You've learned how to keep your upper body relaxed,
+Dialogue: 10,0:20:57.76,0:21:00.22,Default,,0,0,0,,and you're using your lower body perfectly now.
+Dialogue: 10,0:21:00.22,0:21:03.51,Default,,0,0,0,, It's all thanks to your special training!
+Dialogue: 10,0:21:03.51,0:21:06.01,Default,,0,0,0,, Looks like tomorrow's round will be fine!
+Dialogue: 10,0:21:06.01,0:21:08.27,Default,,0,0,0,, Yeah! I'll do my absolute best tomorrow!
+Dialogue: 10,0:21:08.27,0:21:10.48,Default,,0,0,0,, You deserve my popsicle too!
+Dialogue: 10,0:21:10.48,0:21:11.77,Default,,0,0,0,,Oof! Mmm...
+Dialogue: 10,0:21:23.49,0:21:28.08,Default,,0,0,0,, Minami? It's time for your first round. Come downstairs~
+Dialogue: 10,0:21:28.79,0:21:30.54,Default,,0,0,0,,Hey, Minami!
+Dialogue: 10,0:21:30.79,0:21:32.33,Default,,0,0,0,,You awake?
+Dialogue: 10,0:21:32.33,0:21:33.83,Default,,0,0,0,,I wonder if she's asleep.
+Dialogue: 10,0:21:35.92,0:21:37.55,Default,,0,0,0,,Oh, Minami!
+Dialogue: 10,0:21:37.55,0:21:40.55,Default,,0,0,0,, We'll wait downstairs, so take your time.
+Dialogue: 10,0:21:40.55,0:21:43.47,Default,,0,0,0,, Y-yes, coming! Coming right away!
+Dialogue: 10,0:21:45.47,0:21:46.60,Default,,0,0,0,,Right away!
+Dialogue: 10,0:21:46.60,0:21:47.72,Default,,0,0,0,,I'll...!
+Dialogue: 10,0:21:48.01,0:21:49.97,Default,,0,0,0,,Be right there!
+Dialogue: 10,0:23:25.40,0:23:27.03,Default,,0,0,0,,Ayaka, are you a dog or cat person?
+Dialogue: 10,0:23:27.03,0:23:30.32,Default,,0,0,0,, Dog person. My family has a Shiba Inu.
+Dialogue: 10,0:23:30.32,0:23:31.28,Default,,0,0,0,, How about you?
+Dialogue: 10,0:23:31.28,0:23:33.62,Default,,0,0,0,, I'm a dog person too. And Minami is...
+Dialogue: 10,0:23:33.62,0:23:35.12,Default,,0,0,0,, She's like a cute little puppy, isn't she?
+Dialogue: 10,0:23:35.54,0:23:37.29,Default,,0,0,0,, Doesn't that just mean she's puppy-like?
+Dialogue: 10,0:23:37.29,0:23:39.42,Default,,0,0,0,,{=13}Next time: "Special Round."
+Dialogue: 10,0:21:56.52,0:22:08.09,Song,,0,0,0,,{\fad(150,150)}Mienai suiheisen o kimi to mada sagashite iru
+Dialogue: 10,0:22:08.59,0:22:11.35,Song,,0,0,0,,{\fad(150,150)}Tada aruite iru
+Dialogue: 10,0:22:12.49,0:22:22.57,Song,,0,0,0,,{\fad(150,150)}Dokoka ni magitte shimatta yona oroka de baka na kizu ni
+Dialogue: 10,0:22:22.57,0:22:27.20,Song,,0,0,0,,{\fad(150,150)}Arata na kaze ga fukikonde
+Dialogue: 10,0:22:27.20,0:22:29.37,Song,,0,0,0,,{\fad(150,150)}Kao o agete
+Dialogue: 10,0:22:29.37,0:22:32.28,Song,,0,0,0,,{\fad(150,150)}Te o furu kimi ga ita
+Dialogue: 10,0:22:34.26,0:22:37.45,Song,,0,0,0,,{\fad(150,150)}Kawari yuku hibi kawaranai mono
+Dialogue: 10,0:22:38.87,0:22:41.33,Song,,0,0,0,,{\fad(150,150)}Kawari yuke
+Dialogue: 10,0:22:41.33,0:22:51.92,Song,,0,0,0,,{\fad(150,150)}Aa mienai suiheisen o sora iro ni kono te de egakou
+Dialogue: 10,0:22:51.92,0:22:56.04,Song,,0,0,0,,{\fad(150,150)}Mushakusha nijinde ii
+Dialogue: 10,0:22:56.04,0:23:02.00,Song,,0,0,0,,{\fad(150,150)}Watashi iro de egaku watashi no sora
+Dialogue: 10,0:23:02.00,0:23:04.67,Song,,0,0,0,,{\fad(150,150)}Warawaretemo ii
+Dialogue: 10,0:23:04.67,0:23:07.12,Song,,0,0,0,,{\fad(150,150)}Karakawaretemo ii yo
+Dialogue: 10,0:23:07.12,0:23:09.58,Song,,0,0,0,,{\fad(150,150)}Sono mama de iyou
+Dialogue: 10,0:23:09.58,0:23:12.10,Song,,0,0,0,,{\fad(150,150)}Kimi to nara rin to mune o hareru
+Dialogue: 10,0:23:12.10,0:23:22.66,Song,,0,0,0,,{=14}{\fad(150,150)}Ichimen ni hirogaru sora ni ookiku te o nobashite
+Dialogue: 10,0:21:56.52,0:22:08.09,Song,,0,0,0,,{\fad(150,150)\b0\an2}I'm still searching with you, for the horizon we cannot yet see
+Dialogue: 10,0:22:08.59,0:22:11.35,Song,,0,0,0,,{\fad(150,150)\b0\an2}Simply walking ahead
+Dialogue: 10,0:22:12.49,0:22:22.57,Song,,0,0,0,,{\fad(150,150)\b0\an2}Somewhere along the way, lost in foolish, clumsy wounds
+Dialogue: 10,0:22:22.57,0:22:27.20,Song,,0,0,0,,{\fad(150,150)\b0\an2}A fresh wind suddenly blew in
+Dialogue: 10,0:22:27.20,0:22:29.37,Song,,0,0,0,,{\fad(150,150)\b0\an2}And there you were, lifting your head
+Dialogue: 10,0:22:29.37,0:22:32.28,Song,,0,0,0,,{\fad(150,150)\b0\an2}Waving at me
+Dialogue: 10,0:22:34.26,0:22:37.45,Song,,0,0,0,,{\fad(150,150)\b0\an2}Days keep changing, yet some things remain constant—
+Dialogue: 10,0:22:38.87,0:22:41.33,Song,,0,0,0,,{\fad(150,150)\b0\an2}May they continue to change
+Dialogue: 10,0:22:41.33,0:22:51.92,Song,,0,0,0,,{\fad(150,150)\b0\an2}Ah, with my own hands, I'll paint this invisible horizon sky-blue
+Dialogue: 10,0:22:51.92,0:22:56.04,Song,,0,0,0,,{\fad(150,150)\b0\an2}Even if it smears or blurs, that's fine
+Dialogue: 10,0:22:56.04,0:23:02.00,Song,,0,0,0,,{\fad(150,150)\b0\an2}I'll paint my world in colors that are truly mine
+Dialogue: 10,0:23:02.00,0:23:04.67,Song,,0,0,0,,{\fad(150,150)\b0\an2}Let them laugh, I don't care
+Dialogue: 10,0:23:04.67,0:23:07.12,Song,,0,0,0,,{\fad(150,150)\b0\an2}Let them tease
+Dialogue: 10,0:23:07.12,0:23:09.58,Song,,0,0,0,,{\fad(150,150)\b0\an2}I'll stay just as I am
+Dialogue: 10,0:23:09.58,0:23:12.10,Song,,0,0,0,,{\fad(150,150)\b0\an2}Together with you, I can hold my head high
+Dialogue: 10,0:23:12.10,0:23:22.66,Song,,0,0,0,,{=15}{\fad(150,150)\b0\an2}Reaching out boldly into the endless, open sky
+Dialogue: 0,0:00:01.99,0:00:02.90,Caption,,0,0,0,,{\fnCalibri Light\fs46\c&HFFFFFF&\pos(787,648)}To cancel
+Dialogue: 0,0:00:01.99,0:00:02.90,Caption,,0,0,0,,{\fnCalibri Light\fs46\c&HFFFFFF&\pos(864,767)}To allow
+Dialogue: 0,0:00:01.99,0:00:02.90,Caption,,0,0,0,,{\fnCalibri Light\fs46\c&HFFFFFF&\pos(883,875)}To decide
+Dialogue: 0,0:02:29.02,0:02:31.27,Caption,,0,0,0,,{\fnEbrima\fs68\c&H01EBFE&\pos(634,389)}Nishitokyo Golf Center
+Dialogue: 0,0:04:02.97,0:04:05.65,Caption,,0,0,0,,{\fnCalibri Light\fs46\c&HFFFFFF&\pos(864,259)}The ultimate almighty club.
+Dialogue: 0,0:04:02.97,0:04:05.65,Caption,,0,0,0,,{\fnCalibri Light\fs46\c&HFFFFFF&\pos(883,486)}The ruler of the fairway.
+Dialogue: 0,0:04:19.46,0:04:21.16,Caption,,0,0,0,,{\fnTahoma\fs46\c&HFF8000&\pos(422,767)}Range ball
+Dialogue: 0,0:04:19.46,0:04:21.16,Caption,,0,0,0,,{\fnTahoma\fs46\c&H8000FF&\pos(1286,767)}Regular ball
+Dialogue: 0,0:04:21.16,0:04:23.42,Caption,,0,0,0,,{\fnTahoma\fs34\c&H8000FF&\pos(307,346)}Regular ball
+Dialogue: 0,0:04:21.16,0:04:23.42,Caption,,0,0,0,,{\fnTahoma\fs34\c&HFF8000&\pos(749,594)}Range ball
+Dialogue: 0,0:07:41.65,0:07:44.41,Caption,,0,0,0,,{\fnSegoe Print\fs68\c&H6177F8&\pos(1402,680)}yards
+Dialogue: 0,0:08:54.90,0:08:57.87,Caption,,0,0,0,,{\fnMead Bold\fs68\c&HFFFFFF&\pos(461,86)}Time remaining until midterm exams 3 days
+Dialogue: 0,0:09:01.54,0:09:04.24,Caption,,0,0,0,,{\fnCalibri Light\fs24\c&HFFFFFF&\pos(1190,637)}Driving
+Dialogue: 0,0:09:01.54,0:09:04.24,Caption,,0,0,0,,{\fnCalibri Light\fs24\c&HFFFFFF&\pos(1190,713)}range
+Dialogue: 0,0:09:01.54,0:09:04.24,Caption,,0,0,0,,{\fnCalibri Light\fs24\c&HFFFFFF&\pos(1190,788)}entrance
+Dialogue: 0,0:09:41.45,0:09:48.02,Caption,,0,0,0,,{\fnMead Bold\fs68\c&HFFFFFF&\pos(480,86)}Time remaining until midterm exams 2 days
+Dialogue: 0,0:09:48.02,0:09:51.46,Caption,,0,0,0,,{\fnMead Bold\fs68\c&HFFFFFF&\pos(480,86)}Time remaining until midterm exams 1 day
+Dialogue: 0,0:09:51.46,0:09:55.21,Caption,,0,0,0,,{\fnMead Bold\fs34\c&HFFFFFF&\pos(595,184)}Midterm exams Day 1
+Dialogue: 0,0:09:51.46,0:09:55.21,Caption,,0,0,0,,{\fnMead Bold\fs34\c&HFFFFFF&\pos(269,259)}1. Integrated Language Arts
+Dialogue: 0,0:09:51.46,0:09:55.21,Caption,,0,0,0,,{\fnMead Bold\fs34\c&HFFFFFF&\pos(346,335)}2. English
+Dialogue: 0,0:09:51.46,0:09:55.21,Caption,,0,0,0,,{\fnMead Bold\fs34\c&HFFFFFF&\pos(326,410)}3. Mathematics I
+Dialogue: 0,0:21:03.50,0:21:15.52,Caption,,0,0,0,,{\fnCalibri Light\fs34\c&HFFFFFF&\pos(1478,605)}Driving
+Dialogue: 0,0:21:03.50,0:21:15.52,Caption,,0,0,0,,{\fnCalibri Light\fs34\c&HFFFFFF&\pos(1498,680)}range
+Dialogue: 0,0:21:03.50,0:21:15.52,Caption,,0,0,0,,{\fnCalibri Light\fs34\c&HFFFFFF&\pos(1478,756)}entrance
+Dialogue: 0,0:21:19.23,0:21:21.53,Caption,,0,0,0,,{\fnCalibri Light\fs46\c&HFFFFFF&\pos(883,227)}Haru
+Dialogue: 0,0:23:24.98,0:23:39.99,Caption,,0,0,0,,{\fnAdLib BT\fs57\c&HFFFFFF&\pos(154,173)}Next Episode
+Dialogue: 0,0:23:24.98,0:23:39.99,Caption,,0,0,0,,{\fnAdLib BT\fs57\c&HFFFFFF&\pos(230,248)}Preview
+Dialogue: 0,0:23:37.44,0:23:39.99,Caption,,0,0,0,,{=16}{\fnAdLib BT\fs68\c&HFFFFFF&\pos(730,659)}Special Round
+Comment: 0,0:01:01.46,0:01:03.46,Song,,0,0,0,,{=0}--OP_ROMAJI--
+Comment: 0,0:01:01.46,0:01:03.46,Song,,0,0,0,,{=2}--OP_ENG--
+Comment: 0,0:00:04.82,0:00:06.82,Default,,0,0,0,,{=10}--DIALOGUE--
+Comment: 0,0:21:54.50,0:21:56.50,Song,,0,0,0,,{=4}--ED_ROMAJI--
+Comment: 0,0:21:54.50,0:21:56.50,Song,,0,0,0,,{=6}--ED_ENG--
+Comment: 0,0:00:01.98,0:00:03.98,Caption,,0,0,0,,{=8}--SIGNS--
+
