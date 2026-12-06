@@ -1,0 +1,388 @@
+[Script Info]
+Title: [Erai-raws]
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Default - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Title,Arial Black,35,&H00B844F2,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,10,10,70,1
+Style: Ep_Title,Arial Black,22,&H00B844F2,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,3,10,38,48,1
+Style: Sign,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,18,18,18,1
+Style: Sign - Box,Arial,20,&H00505050,&H000000FF,&H00F9F9F9,&H00000000,0,0,0,0,100,100,0,0,3,2,0,8,18,18,18,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:19.26,0:00:22.01,Title,Sign,0,0,0,,{\move(320,-30,320,18,0,610)\fs120\q2\bord5\t(0,610,\bord2.5\fs35)}Plus-sized Misadventures {\c&HEED269&}in {\c&HB844F2&}Love{\c&HEED269&}!
+Dialogue: 0,0:01:54.50,0:01:57.50,Italics,Narrator,0,0,0,,Introducing Saibara's Ramune Chips!
+Dialogue: 0,0:01:57.50,0:02:00.03,Italics,Narrator,0,0,0,,A truly one-of-a-kind taste!
+Dialogue: 0,0:02:09.65,0:02:11.24,Default,High schooler B,0,0,0,,Whoa, they're actually blue!
+Dialogue: 0,0:02:11.24,0:02:12.67,Default,High schooler A,0,0,0,,This will go viral!
+Dialogue: 0,0:02:12.67,0:02:14.48,Default,High schooler E,0,0,0,,Hey, the chips from that commercial!
+Dialogue: 0,0:02:14.48,0:02:16.97,Default,High schooler D,0,0,0,,Are they? I thought those looked familiar.
+Dialogue: 0,0:02:16.97,0:02:19.33,Default,High schooler C,0,0,0,,Hey! Whatcha looking at?
+Dialogue: 0,0:02:15.91,0:02:17.67,Italics - Top,Streamer,0,0,0,,These Ramune Chips \Nare getting a lot of buzz!
+Dialogue: 0,0:02:17.67,0:02:20.00,Italics - Top,Streamer,0,0,0,,I think I'll try some for myself.
+Dialogue: 0,0:02:23.18,0:02:25.67,Italics,Streamer,0,0,0,,Yeah, not bad! It's super fizzy.
+Dialogue: 0,0:02:25.67,0:02:28.68,Italics,Streamer,0,0,0,,This is really new! You should give them a try!
+Dialogue: 0,0:02:28.68,0:02:30.99,Default,High schoolers,0,0,0,,What? No way!
+Dialogue: 0,0:02:30.19,0:02:34.19,Sign,Sign,0,0,0,,{\an1\bord3\fnTimes New Roman\c&H000000&\3c&HFAFAFA&\fs13\b1\move(407,343.5,407,0)}This product is currently out \Nof stock due to high demand. \NWe apologize for any inconvenience.
+Dialogue: 0,0:02:31.85,0:02:34.19,Sign - Box,Sign,0,0,0,,{\move(339,367,339,166)\3c&H6256D8&\b1\fs16\c&H3BC5CC&}New {\c&HDEDDED&}Release{\c&H3BC5CC&}!
+Dialogue: 0,0:02:32.56,0:02:34.19,Sign,Sign,0,0,0,,{\fnComic Sans MS\3c&HD3D4DA&\b1\fs11\c&H424948&\move(336,366,336,225)}Saibara Ramune Chips
+Dialogue: 0,0:02:31.98,0:02:34.19,Sign,Sign,0,0,0,,{\c&HEAEBF2&\bord1.8\fs14\fscx85\frz12.06\move(220,370,220,178)\3c&H222223&}Most Popular!
+Dialogue: 0,0:02:31.85,0:02:34.19,Sign,Sign,0,0,0,,{\fnArial Black\c&H0B0B0C&\fs16\fscx80\3c&HEAEBF2&\frz347.2\move(481,355,481,152.5)}Ramune Chips
+Dialogue: 1,0:02:30.99,0:02:33.15,Default,High schooler,0,0,0,,Ugh! They're sold out here, too?!
+Dialogue: 1,0:02:33.15,0:02:35.41,Default,High schooler,0,0,0,,Where can we even find them?
+Dialogue: 0,0:02:36.61,0:02:40.05,Default,Secretary,0,0,0,,The Ramune Chips are performing brilliantly.
+Dialogue: 0,0:02:40.05,0:02:43.70,Default,Secretary,0,0,0,,We're forecast to exceed our targets, \Nand it's only been two weeks since release.
+Dialogue: 0,0:02:44.03,0:02:45.87,Default,Yuki,0,0,0,,Great. Thanks for the update.
+Dialogue: 0,0:02:45.87,0:02:49.30,Default,Secretary,0,0,0,,This is the first hit product for \Nthe First Planning Division in a while.
+Dialogue: 0,0:02:49.30,0:02:51.28,Default,Secretary,0,0,0,,Should we prepare a special bonus?
+Dialogue: 0,0:02:51.28,0:02:53.96,Default,Yuki,0,0,0,,Yeah, could you get that lined up?
+Dialogue: 0,0:02:53.96,0:02:54.89,Default,Secretary,0,0,0,,Certainly.
+Dialogue: 0,0:02:56.69,0:02:57.79,Default,Yuki,0,0,0,,Yamashita.
+Dialogue: 0,0:02:58.20,0:02:59.14,Default,Secretary,0,0,0,,Yes?
+Dialogue: 0,0:02:59.84,0:03:02.50,Default,Yuki,0,0,0,,Can I ask you to arrange one more thing?
+Dialogue: 0,0:03:03.35,0:03:05.60,Default,Yumeko,0,0,0,,What? A barbecue?!
+Dialogue: 0,0:03:05.90,0:03:09.17,Default,Tamai,0,0,0,,"To celebrate the performance \Nof the Ramune Chips,
+Dialogue: 0,0:03:09.17,0:03:12.84,Default,Tamai,0,0,0,,and for the team to get \Ntogether and have fun."
+Dialogue: 0,0:03:12.84,0:03:15.67,Default,Tamai,0,0,0,,It's from Yamashita-san\N in the VP's Office.
+Dialogue: 0,0:03:15.67,0:03:18.10,Default,Shigemori,0,0,0,,That means the vice prez might attend, too.
+Dialogue: 0,0:03:19.29,0:03:23.49,Italics,Yumeko,0,0,0,,Keisuke-san... at a barbecue?!
+Dialogue: 0,0:03:23.77,0:03:25.46,Default,Yuki,0,0,0,,Here, have some meat.
+Dialogue: 0,0:03:25.46,0:03:28.06,Default,Yuki,0,0,0,,Koda-san, you're just as pretty \Nwhen you're grilling.
+Dialogue: 0,0:03:28.39,0:03:30.52,Italics,Yumeko,0,0,0,,How lovely!
+Dialogue: 0,0:03:30.52,0:03:32.20,Default,Tamai,0,0,0,,What are you grinning about?
+Dialogue: 0,0:03:32.73,0:03:35.93,Default,Yumeko,0,0,0,,You said it was to celebrate \Nthe Ramune Chips, right?
+Dialogue: 0,0:03:35.93,0:03:37.47,Default,Yumeko,0,0,0,,Then that means...
+Dialogue: 0,0:03:38.79,0:03:40.53,Default,Yumeko,0,0,0,,We've gotta invite Degawa-san, too!
+Dialogue: 0,0:03:40.53,0:03:42.37,Default,Yumeko,0,0,0,,You don't mind, do you, Chief?!
+Dialogue: 0,0:03:43.22,0:03:44.55,Default,Maezono,0,0,0,,Do whatever you want.
+Dialogue: 0,0:03:44.55,0:03:47.45,Default,Yumeko,0,0,0,,Great! I'm so excited!
+Dialogue: 0,0:03:57.23,0:03:59.64,Default,Yuki,0,0,0,,This terrine is really good.
+Dialogue: 0,0:04:05.01,0:04:07.15,Default,Yuki,0,0,0,,Sorry, let me get this. It might be work.
+Dialogue: 0,0:04:09.54,0:04:13.48,Italics,Yumeko,0,0,0,,"Hi there! Thank you for \Nplanning the barbecue.
+Dialogue: 0,0:04:13.48,0:04:15.15,Italics,Yumeko,0,0,0,,I'm so excited!"
+Dialogue: 0,0:04:09.53,0:04:15.87,Sign,Sign,0,0,0,,{\fnVerdana\fs16\bord0\fax0.08\c&HFBE9E5&\frz13.46\pos(299.765,61.176)}Yumeko-chan
+Dialogue: 0,0:04:09.53,0:04:13.58,Sign,Sign,0,0,0,,{\an7\fax0.05\c&H353433&\bord2\fs12\3c&HFFFEFF&\frz13.67\pos(225.412,181.176)\b1}Hi there! Thank you for planning\N the BBQ. I'm so excited!
+Dialogue: 0,0:04:18.62,0:04:20.16,Default,Rikako,0,0,0,,You seem happy.
+Dialogue: 0,0:04:20.16,0:04:23.62,Default,Yuki,0,0,0,,Huh? Oh, yeah.
+Dialogue: 0,0:04:24.50,0:04:27.54,Default,Yuki,0,0,0,,Work's been pretty fun again lately.
+Dialogue: 0,0:04:28.00,0:04:30.77,Default,Yuki,0,0,0,,I was terrified when I first \Nbecame the vice president.
+Dialogue: 0,0:04:30.77,0:04:32.95,Default,Yuki,0,0,0,,I wanted to go back to Planning so bad.
+Dialogue: 0,0:04:32.95,0:04:36.43,Default,Yuki,0,0,0,,I felt like they needed me there, you know?
+Dialogue: 0,0:04:37.03,0:04:39.87,Default,Yuki,0,0,0,,But the new team's working really hard.
+Dialogue: 0,0:04:40.27,0:04:41.93,Default,Yuki,0,0,0,,They're moving forward.
+Dialogue: 0,0:04:42.38,0:04:45.05,Default,Yuki,0,0,0,,I have to move on from the past, too.
+Dialogue: 0,0:04:45.05,0:04:48.94,Default,Yuki,0,0,0,,So I decided to do what I can \Nfor them as vice president.
+Dialogue: 0,0:04:49.30,0:04:52.25,Default,Yuki,0,0,0,,I'm actually hosting a barbecue for them.
+Dialogue: 0,0:04:52.96,0:04:57.51,Default,Yuki,0,0,0,,That way, I can hear their honest thoughts \Nin a casual setting.
+Dialogue: 0,0:04:57.51,0:04:58.71,Default,Rikako,0,0,0,,...me.
+Dialogue: 0,0:04:58.71,0:05:03.33,Default,Yuki,0,0,0,,Little by little, I think I'm growing \Ninto my VP role.
+Dialogue: 0,0:05:04.92,0:05:06.71,Italics,Rikako,0,0,0,,Don't leave me.
+Dialogue: 0,0:05:07.45,0:05:09.62,Default,Yuki,0,0,0,,I hope I can step up even more.
+Dialogue: 0,0:05:10.27,0:05:12.08,Italics,Rikako,0,0,0,,Don't leave me!
+Dialogue: 0,0:05:23.23,0:05:25.98,Default,Yumeko,0,0,0,,Wow, this is awesome!
+Dialogue: 0,0:05:25.98,0:05:28.25,Default,Hosoi,0,0,0,,Is that the vice president?
+Dialogue: 0,0:05:30.73,0:05:33.81,Default,Shigemori,0,0,0,,The VP's getting his hands dirty.
+Dialogue: 0,0:05:33.81,0:05:35.98,Default,Hosoi,0,0,0,,We should go help, too.
+Dialogue: 0,0:05:35.98,0:05:37.21,Default,Tamai,0,0,0,,Sounds good.
+Dialogue: 0,0:05:39.35,0:05:41.54,Italics,Yumeko,0,0,0,,Keisuke-san preparing a grill...
+Dialogue: 0,0:05:43.16,0:05:44.25,Italics,Yumeko,0,0,0,,How handsome!
+Dialogue: 0,0:05:44.56,0:05:46.35,Default,Yumeko,0,0,0,,Keisuke-san!
+Dialogue: 0,0:05:51.30,0:05:52.77,Default,Yumeko,0,0,0,,Oh, Chief.
+Dialogue: 0,0:05:53.43,0:05:55.02,Default,Yuki,0,0,0,,Maezono-san!
+Dialogue: 0,0:05:55.53,0:05:59.02,Default,Yuki,0,0,0,,I'm glad you came. Thank you.
+Dialogue: 0,0:06:06.02,0:06:07.91,Italics,Yumeko,0,0,0,,Remember our promise, Chief?
+Dialogue: 0,0:06:07.91,0:06:11.02,Italics,Yumeko,0,0,0,,On the return trip from Hokkaido...
+Dialogue: 0,0:06:11.29,0:06:14.53,Italics,Yumeko,0,0,0,,You promised you'd be nice \Nto the vice president.
+Dialogue: 0,0:06:18.03,0:06:21.05,Default,Maezono,0,0,0,,Thanks for having me.
+Dialogue: 0,0:06:21.05,0:06:22.15,Default,Yuki,0,0,0,,Of course!
+Dialogue: 0,0:06:26.35,0:06:27.49,Default,Yuki,0,0,0,,Thanks.
+Dialogue: 0,0:06:29.83,0:06:33.16,Default,Degawa,0,0,0,,'Sup, Koda. I'm here.
+Dialogue: 0,0:06:33.57,0:06:35.05,Default,Yumeko,0,0,0,,Degawa-san!
+Dialogue: 0,0:06:36.11,0:06:38.23,Default,Degawa,0,0,0,,The Ramune Chips are flying off the shelf!
+Dialogue: 0,0:06:38.23,0:06:40.35,Default,Yumeko,0,0,0,,I know, right?! I'm so happy!
+Dialogue: 0,0:06:40.35,0:06:42.25,Default,Yumeko,0,0,0,,I'll grab us some drinks.
+Dialogue: 0,0:06:42.25,0:06:43.53,Default,Yumeko,0,0,0,,Does a beer sound okay?
+Dialogue: 0,0:06:43.53,0:06:45.82,Default,Yumeko,0,0,0,,Go ahead and chat with the VP!
+Dialogue: 0,0:06:45.82,0:06:48.06,Default,Degawa,0,0,0,,Huh? The VP?
+Dialogue: 0,0:06:49.32,0:06:50.57,Default,Yuki,0,0,0,,Hi there.
+Dialogue: 0,0:06:52.76,0:06:55.92,Default,Yuki,0,0,0,,Thank you for the great design.
+Dialogue: 0,0:06:55.92,0:06:57.11,Default,Yuki,0,0,0,,It was brilliant.
+Dialogue: 0,0:06:57.11,0:06:59.55,Default,Degawa,0,0,0,,Uh, sure...
+Dialogue: 0,0:07:00.12,0:07:02.46,Sign,Sign,0,0,0,,{\move(313,109,313,0,2100,2322)\fs25\bord1.2\fsp3\c&H3E2B2A&\3c&H9A887B&\t(2075,2322,\fs28\3c&HECE8E5&}Silence
+Dialogue: 0,0:07:02.22,0:07:05.96,Default,Yumeko,0,0,0,,Who knew marshmallows were so good roasted?
+Dialogue: 0,0:07:05.96,0:07:07.21,Default,Yumeko,0,0,0,,Here you go.
+Dialogue: 0,0:07:07.21,0:07:08.10,Default,Yumeko,0,0,0,,And for you.
+Dialogue: 0,0:07:08.51,0:07:13.16,Default,Yumeko,0,0,0,,You can drizzle them with chocolate \Nor use them as toppings for hot cocoa!
+Dialogue: 0,0:07:13.16,0:07:16.42,Default,Yumeko,0,0,0,,Oh! I forgot the drinks!
+Dialogue: 0,0:07:25.09,0:07:28.53,Default,Yuki,0,0,0,,S'more Dips... Could we market that?
+Dialogue: 0,0:07:28.53,0:07:31.42,Default,Degawa,0,0,0,,You read my mind! \NWith red packaging for winter!
+Dialogue: 0,0:07:31.73,0:07:33.06,Default,Yuki,0,0,0,,Great idea!
+Dialogue: 0,0:07:38.15,0:07:40.39,Default,Degawa,0,0,0,,I made a promise with Koda.
+Dialogue: 0,0:07:40.93,0:07:41.73,Default,Yuki,0,0,0,,Huh?
+Dialogue: 0,0:07:43.06,0:07:48.65,Default,Degawa,0,0,0,,The idea that one day, we'll be able \Nto smile together again...
+Dialogue: 0,0:07:50.70,0:07:53.01,Default,Degawa,0,0,0,,I promised not to give up hope about that.
+Dialogue: 0,0:07:54.51,0:07:57.43,Default,Degawa,0,0,0,,Still! I'm pissed about what you did.
+Dialogue: 0,0:07:57.43,0:07:59.51,Default,Degawa,0,0,0,,I still haven't forgiven you for it!
+Dialogue: 0,0:08:01.02,0:08:04.46,Default,Degawa,0,0,0,,But for today, I've decided to enjoy myself.
+Dialogue: 0,0:08:04.92,0:08:08.66,Default,Degawa,0,0,0,,Koda! Can I get a highball instead?
+Dialogue: 0,0:08:15.35,0:08:16.78,Default,Secretary,0,0,0,,Greetings, everyone.
+Dialogue: 0,0:08:16.78,0:08:19.79,Default,Secretary,0,0,0,,I hope you're all having a good time.
+Dialogue: 0,0:08:19.79,0:08:26.29,Default,Secretary,0,0,0,,We'd like to take a moment for \Nthe vice president to present an award.
+Dialogue: 0,0:08:26.58,0:08:29.84,Default,Secretary,0,0,0,,Yumeko Koda from the \NFirst Planning Division,
+Dialogue: 0,0:08:29.84,0:08:31.62,Default,Secretary,0,0,0,,please come forward.
+Dialogue: 0,0:08:35.77,0:08:37.21,Default,Yumeko,0,0,0,,Me?!
+Dialogue: 0,0:08:37.52,0:08:40.50,Default,Yumeko,0,0,0,,Oh my gosh!
+Dialogue: 0,0:08:47.42,0:08:49.31,Default,Shigemori,0,0,0,,What is this, the Oscars?!
+Dialogue: 0,0:08:49.79,0:08:53.16,Default,Yuki,0,0,0,,Your innovative potato chips \Nembody the corporate philosophy
+Dialogue: 0,0:08:53.16,0:08:59.32,Default,Yuki,0,0,0,,of spreading happiness through sweets, \Nand brought smiles to many people's faces.
+Dialogue: 0,0:08:59.96,0:09:02.75,Default,Yuki,0,0,0,,With this award, we celebrate \Nyour achievement.
+Dialogue: 0,0:09:04.07,0:09:05.75,Default,Yumeko,0,0,0,,Wow!
+Dialogue: 0,0:09:06.85,0:09:08.38,Default,Yuki,0,0,0,,Congrats on the hit product.
+Dialogue: 0,0:09:11.87,0:09:14.68,Default,Secretary,0,0,0,,Koda-san, if you would \Nplease say a few words.
+Dialogue: 0,0:09:15.25,0:09:17.64,Default,Yumeko,0,0,0,,A speech, you mean? No problem!
+Dialogue: 0,0:09:21.34,0:09:25.36,Default,Yumeko,0,0,0,,To everyone here, thank you \Nfor celebrating me today!
+Dialogue: 0,0:09:25.36,0:09:28.62,Default,Yumeko,0,0,0,,These Ramune Chips \Nwouldn't have been possible
+Dialogue: 0,0:09:28.62,0:09:31.66,Default,Yumeko,0,0,0,,without the help of all of you here today.
+Dialogue: 0,0:09:32.23,0:09:35.18,Default,Yumeko,0,0,0,,Tamai-san, you stayed up \Nall night to help me.
+Dialogue: 0,0:09:35.18,0:09:38.96,Default,Yumeko,0,0,0,,Shigemori-san and Hosoi-san \Ngave me so much encouragement.
+Dialogue: 0,0:09:38.96,0:09:42.25,Default,Yumeko,0,0,0,,Chief, you came along on my business trip.
+Dialogue: 0,0:09:42.25,0:09:44.21,Default,Maezono,0,0,0,,That was {\i1}my{\i0} business trip...
+Dialogue: 0,0:09:44.67,0:09:47.96,Default,Yumeko,0,0,0,,Degawa-san, you brought \Na beautiful package design to life.
+Dialogue: 0,0:09:47.96,0:09:49.46,Default,Yumeko,0,0,0,,Also...
+Dialogue: 0,0:09:49.46,0:09:50.67,Default,Yumeko,0,0,0,,Vice President.
+Dialogue: 0,0:09:52.12,0:09:54.41,Default,Yumeko,0,0,0,,You gave me the advice that I needed.
+Dialogue: 0,0:09:54.96,0:09:58.61,Default,Yumeko,0,0,0,,It really is... thanks to all of you.
+Dialogue: 0,0:09:58.95,0:10:00.67,Default,Tamai,0,0,0,,Koda-san...
+Dialogue: 0,0:10:01.10,0:10:04.47,Default,Yumeko,0,0,0,,And of course, I can't forget... myself!
+Dialogue: 0,0:10:04.77,0:10:06.98,Default,Yumeko,0,0,0,,I really worked so hard!
+Dialogue: 0,0:10:07.28,0:10:09.54,Default,Yumeko,0,0,0,,Even without my memories, I had my talent.
+Dialogue: 0,0:10:09.54,0:10:13.98,Default,Yumeko,0,0,0,,As everyone's shining light,\N I'm glad I didn't die that day!
+Dialogue: 0,0:10:12.30,0:10:15.44,Default - Top,Shigemori,0,0,0,,All right, everyone. Ready for a toast?
+Dialogue: 0,0:10:13.98,0:10:17.97,Default,Yumeko,0,0,0,,I'm so glad to be alive!
+Dialogue: 0,0:10:15.44,0:10:17.97,Default - Top,Employees,0,0,0,,Cheers!
+Dialogue: 0,0:10:41.13,0:10:44.94,Default,Yumeko,0,0,0,,Let's see. Where's the ladies' room?
+Dialogue: 0,0:10:44.94,0:10:47.22,Default,Yumeko,0,0,0,,Oh, Vice President!
+Dialogue: 0,0:10:49.53,0:10:51.13,Default,Yuki,0,0,0,,Having fun?
+Dialogue: 0,0:10:51.13,0:10:54.08,Default,Yumeko,0,0,0,,Yes, very much so! How about you?
+Dialogue: 0,0:10:54.65,0:10:57.77,Default,Yuki,0,0,0,,Me, too... or so I'd like to say.
+Dialogue: 0,0:10:58.54,0:11:02.42,Default,Yuki,0,0,0,,To tell you the truth, I can't fully \Nbe myself around the employees.
+Dialogue: 0,0:11:02.82,0:11:04.90,Default,Yuki,0,0,0,,Even if this isn't technically work.
+Dialogue: 0,0:11:05.30,0:11:08.91,Default,Yuki,0,0,0,,I wish I could be my whole self \Nlike you, Koda-san.
+Dialogue: 0,0:11:09.53,0:11:12.32,Default,Yumeko,0,0,0,,No worries! No one's in a rush!
+Dialogue: 0,0:11:12.32,0:11:16.05,Default,Yumeko,0,0,0,,I'm sure everyone wants to talk with you.
+Dialogue: 0,0:11:16.05,0:11:18.69,Default,Yumeko,0,0,0,,I know! Why not try\N complimenting people's outfits?
+Dialogue: 0,0:11:18.69,0:11:20.63,Default,Yumeko,0,0,0,,That should get the ball rolling!
+Dialogue: 0,0:11:20.63,0:11:23.43,Default,Yumeko,0,0,0,,Also, the girls love talking about romance.
+Dialogue: 0,0:11:23.43,0:11:26.55,Default,Yumeko,0,0,0,,Not that you should try \Ntoo hard. Just smile.
+Dialogue: 0,0:11:28.10,0:11:29.70,Default,Yuki,0,0,0,,You really are adorable.
+Dialogue: 0,0:11:31.87,0:11:34.00,Default,Yuki,0,0,0,,I like spending time with you.
+Dialogue: 0,0:11:38.89,0:11:40.31,Default,Secretary,0,0,0,,Vice President?
+Dialogue: 0,0:11:41.16,0:11:42.29,Default,Yuki,0,0,0,,Over here!
+Dialogue: 0,0:11:42.85,0:11:45.41,Default,Yuki,0,0,0,,Well then, I hope you have fun.
+Dialogue: 0,0:11:47.36,0:11:50.13,Default,Yumeko,0,0,0,,"I like spending time with you"?
+Dialogue: 0,0:11:50.68,0:11:53.50,Default,Yumeko,0,0,0,,Which means... he wants \Nto spend {\i1}forever{\i0} with me?
+Dialogue: 0,0:11:54.50,0:11:56.37,Default,Yumeko,0,0,0,,Which means... that was a {\i1}proposal{\i0}?!
+Dialogue: 0,0:11:56.37,0:11:58.87,Default,Yumeko,0,0,0,,He must have been tipsy to be so forward!
+Dialogue: 0,0:11:58.87,0:12:00.50,Default,Yumeko,0,0,0,,I love that about him!
+Dialogue: 0,0:12:06.38,0:12:09.97,Default,Rikako,0,0,0,,Why are you always the one laughing?
+Dialogue: 0,0:12:11.55,0:12:15.15,Default,Rikako,0,0,0,,You're stealing my happiness again.
+Dialogue: 0,0:12:17.94,0:12:21.64,Default,Rikako,0,0,0,,Yumeko Koda... I won't forgive you for this!
+Dialogue: 0,0:12:25.66,0:12:29.87,Default,Rikako,0,0,0,,Oh, I'm sorry. I seem to have gotten lost.
+Dialogue: 0,0:12:31.26,0:12:34.62,Italics,Yumeko,0,0,0,,Is she...? I'm sure of it.
+Dialogue: 0,0:12:35.07,0:12:38.22,Default,Yumeko,0,0,0,,Ri...kako-san?
+Dialogue: 0,0:12:38.22,0:12:42.21,Default,Rikako,0,0,0,,Y-You know who I am?
+Dialogue: 0,0:12:42.21,0:12:45.88,Default,Yumeko,0,0,0,,Well... um...
+Dialogue: 0,0:12:45.88,0:12:49.72,Default,Yumeko,0,0,0,,You're Chief Maezono's wife!
+Dialogue: 0,0:12:49.72,0:12:51.60,Default,Yumeko,0,0,0,,Sure I know you!
+Dialogue: 0,0:12:52.79,0:12:54.45,Default,Yumeko,0,0,0,,What brings you out here?
+Dialogue: 0,0:12:54.81,0:12:57.27,Default,Yumeko,0,0,0,,Oh! The barbecue is over there!
+Dialogue: 0,0:12:57.27,0:12:59.31,Default,Yumeko,0,0,0,,We just started grilling the seafood.
+Dialogue: 0,0:12:59.67,0:13:02.03,Default,Rikako,0,0,0,,N-No, that's okay.
+Dialogue: 0,0:13:02.03,0:13:05.05,Default,Rikako,0,0,0,,I was just heading home.
+Dialogue: 0,0:13:05.05,0:13:07.29,Default,Rikako,0,0,0,,Besides, I don't know anyone there.
+Dialogue: 0,0:13:07.29,0:13:09.02,Default,Yumeko,0,0,0,,That's not true!
+Dialogue: 0,0:13:09.02,0:13:12.83,Default,Yumeko,0,0,0,,The chief and the vice president are there. \NOh, and Degawa-san, too!
+Dialogue: 0,0:13:12.83,0:13:13.99,Default,Rikako,0,0,0,,Degawa-san?
+Dialogue: 0,0:13:14.90,0:13:16.34,Default,Rikako,0,0,0,,It's been forever...
+Dialogue: 0,0:13:16.72,0:13:20.04,Default,Yumeko,0,0,0,,I heard you used to work together.
+Dialogue: 0,0:13:20.79,0:13:21.95,Default,Rikako,0,0,0,,Yes...
+Dialogue: 0,0:13:22.54,0:13:25.63,Default,Rikako,0,0,0,,Yes, we did.
+Dialogue: 0,0:13:26.14,0:13:29.62,Default,Rikako,0,0,0,,We used to get together for meetings.
+Dialogue: 0,0:13:29.62,0:13:31.04,Default,Rikako,0,0,0,,Whenever it got late,
+Dialogue: 0,0:13:31.04,0:13:34.05,Default,Rikako,0,0,0,,my husband, who was my boyfriend \Nat the time, would take me home.
+Dialogue: 0,0:13:34.74,0:13:37.20,Default,Rikako,0,0,0,,He took such good care of me.
+Dialogue: 0,0:13:38.00,0:13:40.22,Default,Rikako,0,0,0,,Keisuke and I go way back.
+Dialogue: 0,0:13:40.83,0:13:42.66,Default,Rikako,0,0,0,,We know everything about each other.
+Dialogue: 0,0:13:42.66,0:13:44.26,Default,Rikako,0,0,0,,It's a relationship of trust.
+Dialogue: 0,0:13:44.68,0:13:47.06,Default,Rikako,0,0,0,,I had so much fun back then.
+Dialogue: 0,0:13:47.53,0:13:52.96,Italics,Yumeko,0,0,0,,Wait... I've heard that phrase \Nsomewhere before...
+Dialogue: 0,0:13:52.96,0:13:54.57,Default,Rikako,0,0,0,,Koda-san, is something wrong?
+Dialogue: 0,0:13:56.58,0:13:58.95,Default,Yumeko,0,0,0,,No, it's nothing.
+Dialogue: 0,0:13:59.92,0:14:04.07,Italics,Yumeko,0,0,0,,Hold on. Why does she know my name?
+Dialogue: 0,0:14:04.50,0:14:06.59,Default,Yumeko,0,0,0,,Um, Rikako-san?
+Dialogue: 0,0:14:06.59,0:14:07.42,Default,Rikako,0,0,0,,What is it?
+Dialogue: 0,0:14:07.42,0:14:10.78,Default,Yumeko,0,0,0,,Have we met somewhere before?
+Dialogue: 0,0:14:11.29,0:14:15.14,Default,Rikako,0,0,0,,No, we haven't. I just met you.
+Dialogue: 0,0:14:15.14,0:14:18.18,Default,Yumeko,0,0,0,,Right! Sorry for asking an odd question—
+Dialogue: 0,0:14:18.18,0:14:19.12,Default,Yuki,0,0,0,,Rikako!
+Dialogue: 0,0:14:21.85,0:14:24.92,Default,Yuki,0,0,0,,Rikako, what did you do to her?!
+Dialogue: 0,0:14:28.21,0:14:29.84,Default,Yumeko,0,0,0,,Vice President?
+Dialogue: 0,0:14:31.18,0:14:33.66,Default,Rikako,0,0,0,,Stop it, Keisuke.
+Dialogue: 0,0:14:33.66,0:14:36.91,Default,Rikako,0,0,0,,You make it sound like I'm the bad guy.
+Dialogue: 0,0:14:36.91,0:14:38.82,Default,Rikako,0,0,0,,I just got lost, that's all.
+Dialogue: 0,0:14:39.75,0:14:41.40,Default,Rikako,0,0,0,,Right, Koda-san?
+Dialogue: 0,0:14:41.40,0:14:43.91,Default,Yumeko,0,0,0,,Yes, we were just talking!
+Dialogue: 0,0:14:43.91,0:14:45.74,Default,Yumeko,0,0,0,,Weren't we, Rikako-san?
+Dialogue: 0,0:14:46.89,0:14:48.26,Default,Yuki,0,0,0,,Fine...
+Dialogue: 0,0:14:48.90,0:14:50.87,Default,Yuki,0,0,0,,You showed up out of nowhere.
+Dialogue: 0,0:14:51.66,0:14:53.06,Default,Yuki,0,0,0,,Either way, we're going home.
+Dialogue: 0,0:14:54.76,0:14:58.70,Default,Yuki,0,0,0,,Could you let my secretary know that \Nsomething came up so I had to leave?
+Dialogue: 0,0:14:58.70,0:15:01.47,Default,Yumeko,0,0,0,,O-Okay.
+Dialogue: 0,0:15:05.21,0:15:07.48,Italics,Yumeko,0,0,0,,Have we met before?
+Dialogue: 0,0:15:09.27,0:15:11.15,Italics,Yumeko,0,0,0,,I can't remember...
+Dialogue: 0,0:15:17.40,0:15:19.38,Default,Tanigawa,0,0,0,,This is bad, Minami-san!
+Dialogue: 0,0:15:19.38,0:15:21.88,Default,Tanigawa,0,0,0,,It's a party full of suspects!
+Dialogue: 0,0:15:21.88,0:15:23.15,Default,Minami,0,0,0,,Lemme see.
+Dialogue: 0,0:15:25.44,0:15:26.64,Default,Tanigawa,0,0,0,,We should go!
+Dialogue: 0,0:15:27.32,0:15:28.60,Default,Minami,0,0,0,,No need for that.
+Dialogue: 0,0:15:28.60,0:15:29.89,Default,Tanigawa,0,0,0,,B-But...
+Dialogue: 0,0:15:29.89,0:15:33.31,Default,Minami,0,0,0,,No one's gonna do anything \Nduring a midday barbecue.
+Dialogue: 0,0:15:33.89,0:15:36.16,Default,Tanigawa,0,0,0,,Koda-san almost got killed!
+Dialogue: 0,0:15:36.16,0:15:37.89,Default,Tanigawa,0,0,0,,The culprit will be back for sure!
+Dialogue: 0,0:15:38.30,0:15:42.67,Default,Minami,0,0,0,,Then we can catch them red-handed.
+Dialogue: 0,0:15:43.22,0:15:44.74,Default,Tanigawa,0,0,0,,Minami-san...
+Dialogue: 0,0:15:45.82,0:15:48.53,Default,Minami,0,0,0,,Don't worry. We won't let \Nanything get out of hand.
+Dialogue: 0,0:15:48.53,0:15:50.91,Default,Minami,0,0,0,,That's what we're here for.
+Dialogue: 0,0:15:52.00,0:15:55.12,Default,Minami,0,0,0,,We'll save her this time. No matter what.
+Dialogue: 0,0:15:55.91,0:15:59.92,Title,Sign,0,0,0,,{\fs18\an3\fscx90\bord1.5\pos(605,292)}Plus-sized Misadventures {\c&HEED269&}in {\c&HB844F2&}Love{\c&HEED269&}!
+Dialogue: 0,0:15:58.38,0:15:59.64,Italics - Top,Rikako (Mid-Credits),0,0,0,,Plus-sized Love.
+Dialogue: 0,0:16:01.49,0:16:02.38,Default,Hosoi,0,0,0,,Got it!
+Dialogue: 0,0:16:03.12,0:16:04.24,Default,Shigemori,0,0,0,,Mine!
+Dialogue: 0,0:16:07.12,0:16:09.25,Default,Degawa,0,0,0,,Come on, get it together!
+Dialogue: 0,0:16:09.69,0:16:13.26,Italics,Yumeko,0,0,0,,Neither of them noticed Rikako-san.
+Dialogue: 0,0:16:13.78,0:16:16.20,Italics,Yumeko,0,0,0,,Degawa-san was worried about her.
+Dialogue: 0,0:16:16.20,0:16:18.96,Italics,Yumeko,0,0,0,,Should I tell her she was here?
+Dialogue: 0,0:16:18.96,0:16:22.22,Italics,Yumeko,0,0,0,,Or would that worry her even more?
+Dialogue: 0,0:16:22.22,0:16:26.01,Italics,Yumeko,0,0,0,,Besides, what was Rikako-san \Ndoing here, anyway?
+Dialogue: 0,0:16:26.01,0:16:27.86,Italics,Yumeko,0,0,0,,Was she looking for Keisuke-san?
+Dialogue: 0,0:16:27.86,0:16:30.79,Italics,Yumeko,0,0,0,,Why did she talk to me, then?
+Dialogue: 0,0:16:30.79,0:16:33.59,Italics,Yumeko,0,0,0,,And that phrase... \NI've heard it somewhere before.
+Dialogue: 0,0:16:33.98,0:16:35.94,Italics,Yumeko,0,0,0,,Someone was crying.
+Dialogue: 0,0:16:35.94,0:16:38.79,Italics,Yumeko,0,0,0,,I was so sad and hurt...
+Dialogue: 0,0:16:38.79,0:16:39.92,Default,Hosoi,0,0,0,,Koda-san!
+Dialogue: 0,0:16:47.05,0:16:48.91,Default,Yumeko,0,0,0,,No worries, everyone.
+Dialogue: 0,0:16:48.91,0:16:51.59,Default,Yumeko,0,0,0,,I'm a woman who came back from the dead.
+Dialogue: 0,0:16:51.59,0:16:53.53,Default,Yumeko,0,0,0,,This is nothing but a scratch.
+Dialogue: 0,0:16:53.53,0:16:56.08,Default,Shigemori,0,0,0,,Um, you're bleeding pretty bad.
+Dialogue: 0,0:16:58.88,0:17:00.72,Flashback_Italics,Rikako,0,0,0,,Then you deserve to die!
+Dialogue: 0,0:17:00.72,0:17:01.96,Italics,Yumeko,0,0,0,,Rikako-san?!
+Dialogue: 0,0:17:03.08,0:17:08.60,Italics,Yumeko,0,0,0,,Wait... That was the same vision \NI had at the scene.
+Dialogue: 0,0:17:11.18,0:17:13.27,Default,Tamai,0,0,0,,Koda-san? Are you okay?
+Dialogue: 0,0:17:14.65,0:17:16.73,Default,Shigemori,0,0,0,,Hey, someone grab a bandage!
+Dialogue: 0,0:17:16.73,0:17:19.40,Default,Hosoi,0,0,0,,Maybe she should get some rest.
+Dialogue: 0,0:17:28.15,0:17:29.83,Default,Degawa,0,0,0,,How are you feeling?
+Dialogue: 0,0:17:34.75,0:17:36.38,Default,Yumeko,0,0,0,,Degawa-san...
+Dialogue: 0,0:17:36.84,0:17:40.09,Default,Degawa,0,0,0,,The event's almost over. \NEveryone's cleaning up.
+Dialogue: 0,0:17:40.38,0:17:41.50,Default,Yumeko,0,0,0,,I should help.
+Dialogue: 0,0:17:41.50,0:17:44.12,Default,Degawa,0,0,0,,No, don't worry about it! You get some rest.
+Dialogue: 0,0:17:45.44,0:17:49.80,Default,Degawa,0,0,0,,Apparently, your VP left \Nbecause of some emergency, too.
+Dialogue: 0,0:17:50.75,0:17:54.76,Default,Degawa,0,0,0,,I guess higher-ups can't be bothered \Nto spend time with the riffraff for long.
+Dialogue: 0,0:17:54.76,0:17:56.25,Default,Degawa,0,0,0,,How stuck-up!
+Dialogue: 0,0:17:57.37,0:17:59.57,Default,Yumeko,0,0,0,,I don't think that's what happened.
+Dialogue: 0,0:17:59.57,0:18:02.84,Default,Degawa,0,0,0,,But I got to talk to Yuki \Nfor the first time in years.
+Dialogue: 0,0:18:02.84,0:18:04.87,Default,Degawa,0,0,0,,I'm glad you invited me.
+Dialogue: 0,0:18:05.72,0:18:06.80,Default,Degawa,0,0,0,,Thanks.
+Dialogue: 0,0:18:07.58,0:18:09.66,Default,Yumeko,0,0,0,,Really? I'm happy to hear that!
+Dialogue: 0,0:18:10.72,0:18:14.71,Default,Degawa,0,0,0,,You know, I've been thinking \Nabout things, and...
+Dialogue: 0,0:18:14.71,0:18:19.30,Default,Degawa,0,0,0,,I'm starting to think there must be a reason \Nwhy Yuki can't leave Rika-chan's side.
+Dialogue: 0,0:18:19.61,0:18:23.34,Italics,Yumeko,0,0,0,,Degawa-san... I've got to tell her.
+Dialogue: 0,0:18:25.61,0:18:26.76,Default,Yumeko,0,0,0,,Listen.
+Dialogue: 0,0:18:26.76,0:18:31.73,Default,Yumeko,0,0,0,,The reason the vice president left \Nwas to take Rikako-san home.
+Dialogue: 0,0:18:32.19,0:18:34.59,Default,Degawa,0,0,0,,What? Take Rika-chan home?
+Dialogue: 0,0:18:34.59,0:18:36.02,Default,Degawa,0,0,0,,What do you mean?
+Dialogue: 0,0:18:36.02,0:18:40.16,Default,Yumeko,0,0,0,,I assumed she was here for the barbecue, \Nso I invited her to join us.
+Dialogue: 0,0:18:40.16,0:18:44.51,Default,Yumeko,0,0,0,,But then the vice president arrived. \NHe looked really upset and took her home.
+Dialogue: 0,0:18:44.51,0:18:49.67,Default,Yumeko,0,0,0,,You see, I feel like I've met \NRikako-san somewhere before...
+Dialogue: 0,0:18:51.72,0:18:57.34,Default,Yumeko,0,0,0,,I think something may have happened \Nbetween Rikako-san and me.
+Dialogue: 0,0:18:57.92,0:19:01.37,Default,Degawa,0,0,0,,I don't get it. Like what?
+Dialogue: 0,0:19:01.37,0:19:04.67,Default,Yumeko,0,0,0,,Right, I haven't told you yet.
+Dialogue: 0,0:19:04.67,0:19:06.80,Default,Yumeko,0,0,0,,It's a long story...
+Dialogue: 0,0:19:08.16,0:19:10.88,Default,Yumeko,0,0,0,,but I actually have amnesia.
+Dialogue: 0,0:19:11.81,0:19:13.91,Default,Degawa,0,0,0,,Did you hit your head back there?!
+Dialogue: 0,0:19:13.91,0:19:16.24,Default,Degawa,0,0,0,,You sure we shouldn't \Ntake you to the hospital?!
+Dialogue: 0,0:19:16.24,0:19:17.78,Default,Yumeko,0,0,0,,N-No, it's not like that!
+Dialogue: 0,0:19:17.78,0:19:20.27,Default,Yumeko,0,0,0,,Well, it is, but it happened a while back!
+Dialogue: 0,0:19:20.27,0:19:22.40,Default,Yumeko,0,0,0,,J-Just hear me out!
+Dialogue: 0,0:19:25.41,0:19:27.51,Default,Degawa,0,0,0,,So it wasn't a joke?
+Dialogue: 0,0:19:28.07,0:19:30.16,Default,Degawa,0,0,0,,Sorry for not believing you.
+Dialogue: 0,0:19:30.16,0:19:32.50,Default,Yumeko,0,0,0,,No, it can't be helped.
+Dialogue: 0,0:19:32.50,0:19:37.33,Default,Yumeko,0,0,0,,It's rare to be able to go right back \Nto work with amnesia like I did.
+Dialogue: 0,0:19:37.78,0:19:38.98,Default,Degawa,0,0,0,,Yeah, no kidding.
+Dialogue: 0,0:19:39.45,0:19:43.40,Default,Yumeko,0,0,0,,What I'm about to tell you \Nhas to be off the report.
+Dialogue: 0,0:19:43.40,0:19:44.68,Default,Degawa,0,0,0,,You mean "off the record."
+Dialogue: 0,0:19:44.68,0:19:49.51,Default,Yumeko,0,0,0,,You know how I used to be like the air, \Nand now I'm like the sun?
+Dialogue: 0,0:19:49.51,0:19:54.69,Default,Yumeko,0,0,0,,I'm so cute, talented, \Nand have this amazing body...
+Dialogue: 0,0:19:55.44,0:20:00.69,Default,Yumeko,0,0,0,,I completely understand why others \Nwould admire me or be jealous—
+Dialogue: 0,0:20:00.69,0:20:02.57,Default,Degawa,0,0,0,,Get to the point!
+Dialogue: 0,0:20:02.57,0:20:03.70,Default,Yumeko,0,0,0,,Oh, right!
+Dialogue: 0,0:20:03.70,0:20:08.82,Default,Yumeko,0,0,0,,The detectives think my accident \Nwas actually attempted murder.
+Dialogue: 0,0:20:09.24,0:20:10.33,Default,Degawa,0,0,0,,What?!
+Dialogue: 0,0:20:10.33,0:20:11.71,Default,Degawa,0,0,0,,Oops, sorry.
+Dialogue: 0,0:20:12.47,0:20:15.39,Default,Yumeko,0,0,0,,Apparently, there was evidence of a struggle.
+Dialogue: 0,0:20:15.39,0:20:19.44,Default,Yumeko,0,0,0,,From the looks of it, there was \Nanother man and woman there.
+Dialogue: 0,0:20:19.86,0:20:23.72,Default,Yumeko,0,0,0,,And I'm starting to think Rikako-san \Nwas who I was talking to.
+Dialogue: 0,0:20:23.72,0:20:25.42,Default,Degawa,0,0,0,,Hang on one second.
+Dialogue: 0,0:20:25.42,0:20:29.27,Default,Degawa,0,0,0,,Are you saying Rika-chan tried to kill you?
+Dialogue: 0,0:20:29.27,0:20:32.05,Default,Degawa,0,0,0,,She couldn't do something like that!
+Dialogue: 0,0:20:32.05,0:20:34.39,Default,Degawa,0,0,0,,I can't let that slide, even from you, Koda!
+Dialogue: 0,0:20:34.39,0:20:36.63,Default,Degawa,0,0,0,,It could be the other guy that was there.
+Dialogue: 0,0:20:37.09,0:20:39.41,Default,Degawa,0,0,0,,Wait, was that... Yuki?
+Dialogue: 0,0:20:39.41,0:20:40.04,Default,Yumeko,0,0,0,,Wha—
+Dialogue: 0,0:20:40.04,0:20:42.28,Default,Yumeko,0,0,0,,You're doubting him too, Degawa-san?!
+Dialogue: 0,0:20:42.28,0:20:43.40,Default,Yumeko,0,0,0,,I won't let that slide!
+Dialogue: 0,0:20:43.40,0:20:45.69,Default,Degawa,0,0,0,,Oh, yeah? What're you gonna do, huh?
+Dialogue: 0,0:20:45.69,0:20:48.18,Default,Yumeko,0,0,0,,I'll do some of this! And this!
+Dialogue: 0,0:20:48.18,0:20:49.07,Default,Degawa/Yumeko,0,0,0,,Hmph!
+Dialogue: 0,0:20:51.75,0:20:55.90,Default,Degawa,0,0,0,,Wait, there's no point in us fighting.
+Dialogue: 0,0:20:55.90,0:20:57.08,Default,Degawa,0,0,0,,Sorry about that.
+Dialogue: 0,0:20:57.74,0:21:00.70,Default,Yumeko,0,0,0,,So am I. I got a bit heated.
+Dialogue: 0,0:21:00.70,0:21:03.70,Default,Degawa,0,0,0,,Did Rika-chan say anything to you today?
+Dialogue: 0,0:21:03.70,0:21:05.58,Default,Yumeko,0,0,0,,That's the thing...
+Dialogue: 0,0:21:05.58,0:21:11.78,Default,Yumeko,0,0,0,,I asked if we had met before, \Nand she said no.
+Dialogue: 0,0:21:12.51,0:21:17.72,Default,Yumeko,0,0,0,,But she knew my name. How?
+Dialogue: 0,0:21:18.13,0:21:20.15,Flashback,Rikako,0,0,0,,Koda-san, is something wrong?
+Dialogue: 0,0:21:22.31,0:21:24.60,Default,Yumeko,0,0,0,,Of course! I know why!
+Dialogue: 0,0:21:24.60,0:21:25.87,Default,Degawa,0,0,0,,Why?!
+Dialogue: 0,0:21:25.87,0:21:28.41,Default,Yumeko,0,0,0,,It's because I'm famous!
+Dialogue: 0,0:21:28.41,0:21:30.45,Default,Yumeko,0,0,0,,Oh, the woes of being popular...
+Dialogue: 0,0:21:30.45,0:21:31.87,Default,Degawa,0,0,0,,That's definitely not it!
+Dialogue: 0,0:21:32.40,0:21:36.38,Default,Degawa,0,0,0,,Fine, let's go to Rika-chan's place.
+Dialogue: 0,0:21:36.38,0:21:40.63,Default,Degawa,0,0,0,,We're asking her directly \Nif she had anything to do with your case.
+Dialogue: 0,0:21:42.38,0:21:43.56,Default,Degawa,0,0,0,,Can you get up?
+Dialogue: 0,0:21:43.56,0:21:44.61,Default,Yumeko,0,0,0,,Yeah.
+Dialogue: 0,0:21:47.49,0:21:48.67,Default,Degawa,0,0,0,,Maezono-kun.
+Dialogue: 0,0:21:49.03,0:21:50.24,Italics,Yumeko,0,0,0,,Chief!
+Dialogue: 0,0:21:50.96,0:21:54.20,Italics,Yumeko,0,0,0,,Did he hear that just now?
+Dialogue: 0,0:23:10.17,0:23:15.01,Sign,Sign,0,0,0,,{\fad(0,100)\fs11\an3\bord1.5\3c&HD995F0&\blur2\fnTimes New Roman\b0}Translation: Teresa Aohori Albright\N\N\NTiming: Edgar Cruz\N\N\NEditing & Typesetting: L.C.\N\N\NQuality Check: SMR\N\N\NTranslation Check: Elizabeth Ellis
+Dialogue: 1,0:23:10.17,0:23:15.01,Sign,Sign,0,0,0,,{\fad(0,100)\fs11\an3\bord0.5\3c&HB681A4&\fnTimes New Roman\b0\c&HFFFFFF&}Translation: Teresa Aohori Albright\N\N\NTiming: Edgar Cruz\N\N\NEditing & Typesetting: L.C.\N\N\NQuality Check: SMR\N\N\NTranslation Check: Elizabeth Ellis
+Dialogue: 0,0:23:25.45,0:23:27.13,Italics - Top,Rikako,0,0,0,,It's me, Rikako.
+Dialogue: 0,0:23:27.13,0:23:29.57,Italics - Top,Rikako,0,0,0,,The story ends next week...
+Dialogue: 0,0:23:29.57,0:23:32.54,Italics - Top,Rikako,0,0,0,,But we still haven't learned \Nthe truth about anything!
+Dialogue: 0,0:23:32.54,0:23:34.73,Italics - Top,Rikako,0,0,0,,The original manga hasn't even finished yet!
+Dialogue: 0,0:23:35.19,0:23:38.44,Italics - Top,Rikako,0,0,0,,Next week: "Your Smile Is My Happiness."
+Dialogue: 0,0:23:34.32,0:23:40.03,Ep_Title,Sign,0,0,0,,{\fsp0.5}Your Smile Is My Happiness
+Dialogue: 0,0:23:38.44,0:23:40.33,Italics - Top,Rikako,0,0,0,,Please... watch next week!
+
