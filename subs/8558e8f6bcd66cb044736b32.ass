@@ -1,0 +1,343 @@
+[Script Info]
+Title: English (US)
+Original Script: Kitsune-HentaiBot [http://www.crunchyroll.com/user/HentaiBot]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+Timer: 0.0000
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,60,60,18,1
+Style: sign_generic,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,2,10,10,10,1
+Style: sign_stat_screen_header_dark,Arial,24,&H00CCFBF9,&H000000FF,&H00386472,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,10,10,10,1
+Style: location_text,Arial,22,&H00FCFDFB,&H000000FF,&H00262724,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.54,0:00:03.50,Default,Riell,0,0,0,,Hey, you're here.
+Dialogue: 0,0:00:04.25,0:00:06.46,Default,Takumi,0,0,0,,It's everyone from Lion Fang.
+Dialogue: 0,0:00:06.46,0:00:08.38,Default,Heath,0,0,0,,Takumi, you came.
+Dialogue: 0,0:00:08.38,0:00:10.68,Default,Takumi,0,0,0,,What's going on in Wedgefort?
+Dialogue: 0,0:00:10.97,0:00:13.64,Default,Barack,0,0,0,,A horde of monsters is stampeding toward it.
+Dialogue: 0,0:00:14.01,0:00:15.60,Default,Takumi,0,0,0,,A stampede of monsters?
+Dialogue: 0,0:00:15.93,0:00:20.06,Default,Hans,0,0,0,,Some say they're being lured by \Nthe presence of people in Wedgefort.
+Dialogue: 0,0:00:20.06,0:00:23.06,Default,Barack,0,0,0,,Captain Dorn has asked for our assistance.
+Dialogue: 0,0:00:23.06,0:00:26.98,Default,Barack,0,0,0,,Given what we're up against, we've only \Nsummoned rank B and higher adveturers,
+Dialogue: 0,0:00:26.98,0:00:28.40,Default,Barack,0,0,0,,but the timing is not in our favor.
+Dialogue: 0,0:00:28.40,0:00:30.20,Default,Takumi,0,0,0,,What do you mean?
+Dialogue: 0,0:00:30.20,0:00:33.53,Default,Heath,0,0,0,,Apparently, most parties \Nare out on other quests.
+Dialogue: 0,0:00:33.53,0:00:36.74,Default,Takumi,0,0,0,,Then you mean it's just us?
+Dialogue: 0,0:00:36.74,0:00:40.50,Default,Hans,0,0,0,,Well, at least the three parties \Nthat happened to be around
+Dialogue: 0,0:00:40.50,0:00:43.21,Default,Hans,0,0,0,,are capable of doing the work of a hundred.
+Dialogue: 0,0:00:43.67,0:00:45.17,Default,Riell,0,0,0,,Hold it right there!
+Dialogue: 0,0:00:45.17,0:00:46.42,Default,Riell,0,0,0,,Three...
+Dialogue: 0,0:00:46.42,0:00:49.63,Default,Riell,0,0,0,,Are you telling me {\i1}they're{\i0} here, too?
+Dialogue: 0,0:00:49.63,0:00:54.22,Default,Hans,0,0,0,,Yeah. Lion Fang, the Wings of Nolyn, and...
+Dialogue: 0,0:00:54.85,0:00:56.60,Default,Merilda,0,0,0,,The Crimson Rose.
+Dialogue: 0,0:00:56.76,0:01:01.56,location_text,Sign,0,0,0,,{\3c&H261A1F&\c&HF5FFFE&\blur1\pos(455,304)\fade(524,0)}Crimson Rose, Merilda
+Dialogue: 0,0:00:58.06,0:01:00.73,Default,Merilda,0,0,0,,{\an8}I'm the leader of the Crimson Rose, Merilda.
+Dialogue: 0,0:01:00.73,0:01:01.56,Default,Merilda,0,0,0,,{\an8}Nice to meet you.
+Dialogue: 0,0:01:01.56,0:01:04.02,location_text,Sign,0,0,0,,{\blur1\pos(320,304)}Baralai
+Dialogue: 0,0:01:01.56,0:01:03.31,Default,Merilda,0,0,0,,{\an8}This is our tank, Baralai,
+Dialogue: 0,0:01:04.02,0:01:05.94,Default,Merilda,0,0,0,,{\an8}our mage, Mary,
+Dialogue: 0,0:01:04.02,0:01:06.48,location_text,Sign,0,0,0,,{\blur1\pos(320,304)}Mary
+Dialogue: 0,0:01:06.48,0:01:09.94,location_text,Sign,0,0,0,,{\3c&H261A1F&\c&HF5FFFE&\blur1\pos(180,304)}Linda
+Dialogue: 0,0:01:06.48,0:01:09.94,location_text,Sign,0,0,0,,{\3c&H261A1F&\c&HF2FFFE&\blur1\pos(488,304)}Paula
+Dialogue: 0,0:01:06.86,0:01:08.28,Default,Merilda,0,0,0,,{\an8}our healer, Paula,
+Dialogue: 0,0:01:08.28,0:01:09.94,Default,Merilda,0,0,0,,{\an8}and our scout, Linda.
+Dialogue: 0,0:01:10.36,0:01:13.49,Default,Merilda,0,0,0,,We've heard the rumors \Nabout the Wings of Nolyn.
+Dialogue: 0,0:01:13.49,0:01:15.03,Default,Merilda,0,0,0,,You must be Sofia.
+Dialogue: 0,0:01:15.41,0:01:17.95,Default,Riell,0,0,0,,Of course it's you all.
+Dialogue: 0,0:01:17.95,0:01:19.41,Default,Heath,0,0,0,,It's been a while.
+Dialogue: 0,0:01:19.62,0:01:23.17,Default,Merilda,0,0,0,,I've heard you two have still \Nbeen active as Lion Fang.
+Dialogue: 0,0:01:23.17,0:01:26.13,Default,Riell,0,0,0,,Hey! There's {\i1}three{\i0} of us in Lion Fang!
+Dialogue: 0,0:01:26.13,0:01:28.67,Default,Merilda,0,0,0,,Oh, Riell. You're still alive?
+Dialogue: 0,0:01:28.67,0:01:29.92,Default,Riell,0,0,0,,Hah!
+Dialogue: 0,0:01:29.92,0:01:31.22,Default,Riell,0,0,0,,Man...
+Dialogue: 0,0:01:31.22,0:01:34.14,Default,Riell,0,0,0,,This is why I can't stand you all.
+Dialogue: 0,0:01:34.93,0:01:38.10,Default,Barack,0,0,0,,Captain Dorn will be leadin' a \Nsquad of knights there soon.
+Dialogue: 0,0:01:38.35,0:01:42.94,Default,Barack,0,0,0,,Takumi, go with Lion Fang and \NCrimson Rose ahead of 'em.
+Dialogue: 0,0:01:42.94,0:01:44.02,Default,Takumi,0,0,0,,Alright!
+Dialogue: 0,0:03:16.57,0:03:21.58,sign_generic,Sign,0,0,0,,{\an1\c&H5B02E2&\3c&H997168&\b1\shad00.25\bord2\fs22\pos(34,340)\fade(400,400)}Episode 12\NWhen Bonds Are Tested
+Dialogue: 1,0:03:16.57,0:03:21.58,sign_generic,Sign,0,0,0,,{\an1\c&H5B02E2&\3c&HF2D7F8&\b1\bord1\fs22\pos(34,340)\fade(400,400)}Episode 12\NWhen Bonds Are Tested
+Dialogue: 0,0:03:17.57,0:03:21.62,Default,Takumi,0,0,0,,{\i1\an8}We all left for Wedgefort immediately.
+Dialogue: 0,0:03:22.24,0:03:25.37,Default,Takumi,0,0,0,,{\i1}We left Akane and Lulu behind at the mansion,
+Dialogue: 0,0:03:25.71,0:03:27.71,Default,Takumi,0,0,0,,{\i1}and assigned Titan to guard them.
+Dialogue: 0,0:03:31.63,0:03:35.09,Default,Takumi,0,0,0,,This is the Holy Sword Amaterasu \Nthat I just synthesized recently.
+Dialogue: 0,0:03:35.67,0:03:40.55,Default,Takumi,0,0,0,,It's made from the orichalcum\Nwe obtained in that dungeon.
+Dialogue: 0,0:03:40.55,0:03:42.26,Default,Sofia,0,0,0,,Orihalcum...
+Dialogue: 0,0:03:42.26,0:03:44.35,Default,Takumi,0,0,0,,I'd like you to use it, Sofia.
+Dialogue: 0,0:03:45.14,0:03:47.56,Default,Takumi,0,0,0,,It's something of a sister sword
+Dialogue: 0,0:03:47.56,0:03:50.48,Default,Takumi,0,0,0,,to the other one I synthesized, \Nthe Sublime Sword Tsukuyomi.
+Dialogue: 0,0:03:51.69,0:03:54.90,Default,Takumi,0,0,0,,While Amaterasu delivers \Ndevastating damage to its foes,
+Dialogue: 0,0:03:54.90,0:03:57.95,Default,Takumi,0,0,0,,Tsukuyomi inflicts mental damage \Nfrom even the slightest scratches.
+Dialogue: 0,0:03:58.70,0:04:01.24,Default,Takumi,0,0,0,,If we can chain attacks\Nfrom these two swords,
+Dialogue: 0,0:04:01.24,0:04:03.45,Default,Takumi,0,0,0,,it should prove quite efficient.
+Dialogue: 0,0:04:03.45,0:04:04.70,Default,Sofia,0,0,0,,Chain them?
+Dialogue: 0,0:04:05.16,0:04:08.37,Default,Takumi,0,0,0,,It means we'll need teamwork.
+Dialogue: 0,0:04:09.79,0:04:11.08,Default,Takumi,0,0,0,,Can I count on you?
+Dialogue: 0,0:04:13.09,0:04:14.80,Default,Sofia,0,0,0,,The honor is mine.
+Dialogue: 0,0:04:15.59,0:04:18.26,Default,Maria,0,0,0,,Wedgefort should be coming into view soon.
+Dialogue: 0,0:04:18.26,0:04:20.18,Default,Merilda,0,0,0,,It's almost dawn.
+Dialogue: 0,0:04:20.18,0:04:23.39,Default,Riell,0,0,0,,Now to find out what we're walking into.
+Dialogue: 0,0:04:24.18,0:04:28.81,Default,Reyva,0,0,0,,There aren't that many monsters that \Ncan get over those tall ramparts.
+Dialogue: 0,0:04:28.81,0:04:30.69,Default,Máni,0,0,0,,I'm sure they'll be fine.
+Dialogue: 0,0:04:31.90,0:04:33.77,Default,Maple,0,0,0,,Master! Bad news!
+Dialogue: 0,0:04:44.74,0:04:46.87,Default,Takumi,0,0,0,,Winged monsters?!
+Dialogue: 0,0:04:46.87,0:04:49.00,Default,Sofia,0,0,0,,They're passing over the ramparts?!
+Dialogue: 0,0:04:49.00,0:04:51.83,Default,Riell,0,0,0,,We can't dawdle around, now can we!
+Dialogue: 0,0:04:51.83,0:04:52.83,Default,Heath,0,0,0,,Riell!
+Dialogue: 0,0:04:59.55,0:05:00.97,Default,Takumi,0,0,0,,Thor's Hammer!
+Dialogue: 0,0:05:01.51,0:05:02.47,Default,Sofia,0,0,0,,Tornado!
+Dialogue: 0,0:05:14.48,0:05:15.82,Default,Maria,0,0,0,,Camellia!
+Dialogue: 0,0:05:27.16,0:05:29.83,Default,KnightCaptain,0,0,0,,Oh! It's Mr. Iruma!
+Dialogue: 0,0:05:29.83,0:05:31.62,Default,KC,0,0,0,,Lower the drawbridge!
+Dialogue: 0,0:05:34.63,0:05:37.13,Default,Heath,0,0,0,,Takumi, leave this area to us!
+Dialogue: 0,0:05:37.13,0:05:39.76,Default,Merilda,0,0,0,,We'll go the opposite way \Naround the ramparts!
+Dialogue: 0,0:05:40.21,0:05:41.42,Default,Takumi,0,0,0,,Thank you!
+Dialogue: 0,0:05:57.77,0:06:01.07,Default,Takumi,0,0,0,,That's every monster inside the walls.
+Dialogue: 0,0:06:01.07,0:06:01.86,Default,Sofia,0,0,0,,Yes.
+Dialogue: 0,0:06:02.36,0:06:04.32,Default,Villagers,0,0,0,,Mr. Takumi! Mr. Takumi!
+Dialogue: 0,0:06:04.32,0:06:06.12,Default,Villagers,0,0,0,,Sofia!
+Dialogue: 0,0:06:06.12,0:06:07.74,Default,Villagers,0,0,0,,Maria! Reyva!
+Dialogue: 0,0:06:07.74,0:06:08.78,Default,Villagers,0,0,0,,Máni!
+Dialogue: 0,0:06:09.03,0:06:11.79,Default,Takumi,0,0,0,,You've all done well protecting the village.
+Dialogue: 0,0:06:11.79,0:06:13.75,Default,Villagers,0,0,0,,Because we had faith in you all!
+Dialogue: 0,0:06:14.67,0:06:17.67,Default,Takumi,0,0,0,,Reyva and Máni, please treat the injured.
+Dialogue: 0,0:06:18.29,0:06:22.88,Default,Takumi,0,0,0,,Sofia and Maria, come with me and Maple \Nto back up Heath and the others!
+Dialogue: 0,0:06:25.59,0:06:27.34,Default,Takumi,0,0,0,,Sorry we're late!
+Dialogue: 0,0:06:27.55,0:06:28.39,Default,Heath,0,0,0,,Look.
+Dialogue: 0,0:06:33.06,0:06:34.44,Default,Maria,0,0,0,,They're going into the woods?
+Dialogue: 0,0:06:34.44,0:06:36.35,Default,Sofia,0,0,0,,Does this mean they're retreating?
+Dialogue: 0,0:06:37.06,0:06:39.02,Default,Merilda,0,0,0,,And all at once, too.
+Dialogue: 0,0:06:39.02,0:06:40.19,Default,Takumi,0,0,0,,All at once?
+Dialogue: 0,0:06:40.19,0:06:45.65,Default,Knight,0,0,0,,It's almost like the monsters are\Ncoordinating their movements.
+Dialogue: 0,0:06:45.65,0:06:47.62,Default,Riell,0,0,0,,No way.
+Dialogue: 0,0:06:47.62,0:06:49.33,Default,Riell,0,0,0,,Monsters can't work together.
+Dialogue: 0,0:06:49.87,0:06:53.87,Default,Knight,0,0,0,,Yet just when we thought they were \Nattacking, they've pulled back,
+Dialogue: 0,0:06:54.33,0:06:58.83,Default,Knight,0,0,0,,and then attacked again when \Nwe were resting, over and over.
+Dialogue: 0,0:06:59.08,0:07:02.84,Default,Takumi,0,0,0,,Maybe there's some kind of \Nleader among the monsters.
+Dialogue: 0,0:07:02.84,0:07:05.05,Default,Heath,0,0,0,,A monster capable of leading other monsters?
+Dialogue: 0,0:07:05.05,0:07:07.38,Default,Heath,0,0,0,,I've never seen anything like that before.
+Dialogue: 0,0:07:07.84,0:07:09.93,Default,Takumi,0,0,0,,There's one reason I can think of.
+Dialogue: 0,0:07:10.55,0:07:14.27,Default,Takumi,0,0,0,,When Sidonia summoned the \Nheroes several months ago,
+Dialogue: 0,0:07:14.64,0:07:17.23,Default,Takumi,0,0,0,,we felt a large fluctuation of mana.
+Dialogue: 0,0:07:18.56,0:07:24.78,Default,Takumi,0,0,0,,Is it possible it caused \Nsome monsters to evolve?
+Dialogue: 0,0:07:25.78,0:07:29.53,Default,Paula,0,0,0,,Are you saying that surge of mana was \Nlarge enough to cause evolution?
+Dialogue: 0,0:07:30.16,0:07:34.54,Default,Takumi,0,0,0,,The summoning spell is powerful \Nenough that Lady Nolyn forbade it.
+Dialogue: 0,0:07:35.04,0:07:38.12,Default,Takumi,0,0,0,,It wouldn't be a surprise if \Nit affected the monsters.
+Dialogue: 0,0:07:38.71,0:07:43.46,Default,Merilda,0,0,0,,Apparently this monster extermination \Nisn't going to be like the rest.
+Dialogue: 0,0:07:47.05,0:07:52.05,location_text,Sign,0,0,0,,{\3c&H070A07&\blur1\pos(320,304)\fade(0,894)}Holy Empire of Sidonia
+Dialogue: 0,0:07:47.72,0:07:52.68,Default,Walbarr,0,0,0,,{\an8}A stampede of monsters is attacking the \Nfortress near the Kingdom of Barcula?
+Dialogue: 0,0:07:53.06,0:07:53.93,Default,Musudan,0,0,0,,Yes.
+Dialogue: 0,0:07:53.93,0:07:58.19,Default,Musudan,0,0,0,,We've received reports that the monsters \Nnumber enough to wipe out a nation.
+Dialogue: 0,0:07:58.19,0:08:03.77,Default,Walbarr,0,0,0,,And if they were to destroy the fortress \Nand invade the lands of Barcula?
+Dialogue: 0,0:08:04.07,0:08:07.86,Default,Musudan,0,0,0,,Damage that would tip the balance of power \Namong nations would be unavoidable.
+Dialogue: 0,0:08:08.24,0:08:11.49,Default,Walbarr,0,0,0,,Makes you want to support \Nthe monsters, doesn't it?
+Dialogue: 0,0:08:11.49,0:08:12.20,Default,Musudan,0,0,0,,Indeed.
+Dialogue: 0,0:08:12.20,0:08:14.49,Default,Walbarr,0,0,0,,We must act on this opportunity.
+Dialogue: 0,0:08:14.49,0:08:17.91,Default,Walbarr,0,0,0,,Ready the troops to deploy\Nat a moment's notice.
+Dialogue: 0,0:08:17.91,0:08:19.12,Default,Elizabeth,0,0,0,,Father.
+Dialogue: 0,0:08:19.12,0:08:24.50,Default,Elizabeth,0,0,0,,Why not take this chance to deal damage \Nto the nations allied with Barcula?
+Dialogue: 0,0:08:25.25,0:08:27.26,Default,Walbarr,0,0,0,,You mean the Kingdom of Samandor?
+Dialogue: 0,0:08:28.13,0:08:31.68,Default,Elizabeth,0,0,0,,We should render them incapable of lending \NBarcula aid when the time comes,
+Dialogue: 0,0:08:31.68,0:08:33.26,Default,Elizabeth,0,0,0,,so we must strike first.
+Dialogue: 0,0:08:33.26,0:08:35.64,Default,Walbarr,0,0,0,,Hm... And how?
+Dialogue: 0,0:08:35.93,0:08:38.89,Default,Elizabeth,0,0,0,,With the heroes, of course.
+Dialogue: 0,0:08:47.48,0:08:50.03,Default,Sofia,0,0,0,,{\i1}There are more injured\Nthan I had anticipated.
+Dialogue: 0,0:08:52.28,0:08:53.87,Default,Reyva,0,0,0,,Here's your meal.
+Dialogue: 0,0:08:56.37,0:08:57.49,Default,Sofia,0,0,0,,Thank you.
+Dialogue: 0,0:08:59.50,0:09:00.87,Default,Sofia,0,0,0,,What's wrong?
+Dialogue: 0,0:09:00.87,0:09:02.50,Default,Reyva,0,0,0,,It's Mr. Takumi.
+Dialogue: 0,0:09:02.50,0:09:04.33,Default,Reyva,0,0,0,,I'm worried about him.
+Dialogue: 0,0:09:07.05,0:09:11.01,Default,Reyva,0,0,0,,He's providing every potion \Nwe have to the injured.
+Dialogue: 0,0:09:11.76,0:09:13.93,Default,Sofia,0,0,0,,Do we not have any in storage?
+Dialogue: 0,0:09:13.93,0:09:17.97,Default,Reyva,0,0,0,,We just delivered the \NPapek Company's order the other day,
+Dialogue: 0,0:09:18.27,0:09:21.31,Default,Reyva,0,0,0,,and we haven't had the time \Nto start on the next batch.
+Dialogue: 0,0:09:26.52,0:09:30.49,Default,Takumi,0,0,0,,Potions are only worth \Nanything when used, Sofia.
+Dialogue: 0,0:09:30.49,0:09:33.61,Default,Sofia,0,0,0,,However, the monsters will be \Nattacking again after this.
+Dialogue: 0,0:09:33.61,0:09:35.99,Default,Sofia,0,0,0,,At least keep some to use for yourself.
+Dialogue: 0,0:09:36.70,0:09:40.04,Default,Takumi,0,0,0,,I just need to avoid any injuries\N that would require taking a potion,
+Dialogue: 0,0:09:40.95,0:09:42.66,Default,Takumi,0,0,0,,and I can moderate my stamina use.
+Dialogue: 0,0:09:43.08,0:09:44.71,Default,Sofia,0,0,0,,Mr. Takumi.
+Dialogue: 0,0:09:47.71,0:09:50.55,Default,Sofia,0,0,0,,{\i1}This is the man Takumi Iruma is.
+Dialogue: 0,0:09:51.26,0:09:54.47,Default,Sofia,0,0,0,,{\i1}He'll prioritize the wounded over himself.
+Dialogue: 0,0:09:54.47,0:09:58.26,Default,Sofia,0,0,0,,{\i1}Though I swore my loyalty to him \Nprecisely because that is who he is!
+Dialogue: 0,0:09:59.77,0:10:01.73,Default,Sofia,0,0,0,,{\i1}I'll protect Mr. Takumi.
+Dialogue: 0,0:10:02.10,0:10:03.85,Default,Sofia,0,0,0,,{\i1}Even if it costs my life!
+Dialogue: 0,0:10:05.98,0:10:09.69,Default,Takumi,0,0,0,,Gather the children in one place \Nand keep them from going outside.
+Dialogue: 0,0:10:09.69,0:10:13.15,Default,Takumi,0,0,0,,Reyva, Máni, Maple, guard the children.
+Dialogue: 0,0:10:13.36,0:10:14.66,Default,Reyva,0,0,0,,Yes.
+Dialogue: 0,0:10:14.66,0:10:15.86,Default,Máni,0,0,0,,Got it!
+Dialogue: 0,0:10:16.99,0:10:18.33,Default,Maple,0,0,0,,{\i1}Master!
+Dialogue: 0,0:10:18.74,0:10:21.33,Default,Maple,0,0,0,,{\i1}The forest is stirring again!
+Dialogue: 0,0:10:23.08,0:10:25.00,Default,Heath,0,0,0,,Takumi, what's the strategy?
+Dialogue: 0,0:10:25.29,0:10:27.54,Default,Takumi,0,0,0,,It's not worth calling a strategy,
+Dialogue: 0,0:10:28.38,0:10:31.92,Default,Takumi,0,0,0,,but first we'll rain down magic, \Nthen I'll have Camellia charge in.
+Dialogue: 0,0:10:32.92,0:10:36.64,Default,Takumi,0,0,0,,After that, I plan to slaughter \Nany I can get my hands on.
+Dialogue: 0,0:10:37.09,0:10:39.05,Default,Merilda,0,0,0,,I think that's a good offensive.
+Dialogue: 0,0:10:39.05,0:10:42.39,Default,Merilda,0,0,0,,It'll be best for each of our parties \Nto work together and take them down.
+Dialogue: 0,0:10:47.23,0:10:49.31,Default,KnightCaptain,0,0,0,,There are more of them than ever before!
+Dialogue: 0,0:10:53.03,0:10:55.49,Default,Sofia,0,0,0,,They may be launching an all-out attack.
+Dialogue: 0,0:10:55.49,0:10:57.99,Default,Takumi,0,0,0,,Mary, it's almost time.
+Dialogue: 0,0:11:06.12,0:11:07.33,Default,Takumi,0,0,0,,Thor's Hammer!
+Dialogue: 0,0:11:07.33,0:11:08.21,Default,Sofia,0,0,0,,Tornado!
+Dialogue: 0,0:11:08.21,0:11:09.59,Default,Mary,0,0,0,,Fire Storm!
+Dialogue: 0,0:11:10.09,0:11:11.38,Default,Reyva,0,0,0,,Foxfire Barrage!
+Dialogue: 0,0:11:11.38,0:11:13.05,Default,Maria,0,0,0,,Fire Storm!
+Dialogue: 0,0:11:19.01,0:11:20.05,Default,Takumi,0,0,0,,Camellia!
+Dialogue: 0,0:11:20.93,0:11:22.89,Default,Heath,0,0,0,,Let's go!
+Dialogue: 0,0:11:48.79,0:11:50.83,Default,Reyva,0,0,0,,I'm going to protect the children!
+Dialogue: 0,0:11:50.83,0:11:51.96,Default,Maria,0,0,0,,Go!
+Dialogue: 0,0:11:54.34,0:11:57.22,Default,Heath,0,0,0,,Takumi, we'll go left!
+Dialogue: 0,0:11:58.38,0:12:00.93,Default,Merilda,0,0,0,,Crimson Rose will take the right!
+Dialogue: 0,0:12:07.43,0:12:08.56,Default,Takumi,0,0,0,,Sofia!
+Dialogue: 0,0:12:09.39,0:12:10.56,Default,Sofia,0,0,0,,Tornado!
+Dialogue: 0,0:12:17.49,0:12:18.57,Default,Takumi,0,0,0,,Sofia!
+Dialogue: 0,0:12:18.57,0:12:20.24,Default,Takumi,0,0,0,,You're advancing too quickly! Come back!
+Dialogue: 0,0:12:20.24,0:12:21.41,Default,Sofia,0,0,0,,It's fine!
+Dialogue: 0,0:12:32.21,0:12:34.92,Default,Takumi,0,0,0,,{\i1}The monsters fell back?
+Dialogue: 0,0:13:04.62,0:13:06.41,Default,Takumi,0,0,0,,This is their leader?!
+Dialogue: 0,0:13:17.96,0:13:20.34,Default,Takumi,0,0,0,,I should've brought Titan with us!
+Dialogue: 0,0:13:23.30,0:13:25.39,Default,Sofia,0,0,0,,Over here, you big lizard!
+Dialogue: 0,0:13:25.39,0:13:27.01,Default,Takumi,0,0,0,,Sofia, stop!
+Dialogue: 0,0:13:27.01,0:13:29.47,Default,Sofia,0,0,0,,Come here! Over here!
+Dialogue: 0,0:13:43.03,0:13:44.49,Default,Takumi,0,0,0,,Sofia!
+Dialogue: 0,0:14:02.51,0:14:03.88,Default,Takumi,0,0,0,,Thor's Hammer!
+Dialogue: 0,0:14:04.47,0:14:05.59,Default,Sofia,0,0,0,,Tornado!
+Dialogue: 0,0:14:14.23,0:14:15.48,Default,Sofia,0,0,0,,Mr. Takumi!
+Dialogue: 0,0:14:18.32,0:14:19.78,Default,Takumi,0,0,0,,Amaterasu!
+Dialogue: 0,0:14:23.53,0:14:25.03,Default,Takumi,0,0,0,,Tsukuyomi!
+Dialogue: 0,0:14:26.99,0:14:29.62,Default,Takumi,0,0,0,,{\i1}Give it all the mana I have left!
+Dialogue: 0,0:14:45.68,0:14:47.47,Default,Maple; Maria; Reyva,0,0,0,,He did it!
+Dialogue: 0,0:14:55.14,0:14:56.14,Default,Takumi,0,0,0,,Heal.
+Dialogue: 0,0:14:57.48,0:15:00.65,Default,Sofia,0,0,0,,Tend to yourself before me.
+Dialogue: 0,0:15:01.27,0:15:04.03,Default,Takumi,0,0,0,,Why... were you so reckless?
+Dialogue: 0,0:15:06.20,0:15:08.66,Default,Sofia,0,0,0,,I just wanted...
+Dialogue: 0,0:15:08.66,0:15:10.95,Default,Sofia,0,0,0,,to protect you.
+Dialogue: 0,0:15:11.24,0:15:14.41,Default,Takumi,0,0,0,,Sofia, you could've died.
+Dialogue: 0,0:15:14.70,0:15:18.63,Default,Takumi,0,0,0,,If Maria and the others had arrived \Neven a moment later...
+Dialogue: 0,0:15:19.13,0:15:20.84,Default,Sofia,0,0,0,,My life isn't worth that much.
+Dialogue: 0,0:15:22.50,0:15:25.76,Default,Takumi,0,0,0,,You shouldn't... throw your life away.
+Dialogue: 0,0:15:35.18,0:15:36.27,Default,Heath,0,0,0,,What's wrong?
+Dialogue: 0,0:15:36.64,0:15:39.02,Default,Takumi,0,0,0,,What happened to the other monsters?
+Dialogue: 0,0:15:39.02,0:15:41.11,Default,Merilda,0,0,0,,They've turned tail and fled.
+Dialogue: 0,0:15:41.44,0:15:43.48,Default,Merilda,0,0,0,,We've defeated all the stragglers.
+Dialogue: 0,0:15:44.19,0:15:47.15,Default,Takumi,0,0,0,,That's good.
+Dialogue: 0,0:15:47.86,0:15:49.28,Default,Sofia,0,0,0,,Mr. Takumi?
+Dialogue: 0,0:15:49.28,0:15:51.03,Default,Sofia,0,0,0,,Mr. Takumi!
+Dialogue: 0,0:15:59.21,0:16:00.58,Default,Maple; Maria,0,0,0,,Mr. Takumi!
+Dialogue: 0,0:16:00.58,0:16:01.67,Default,Maple,0,0,0,,Master!
+Dialogue: 0,0:16:01.67,0:16:04.63,Default,Reyva,0,0,0,,Mr. Takumi is awake!
+Dialogue: 0,0:16:04.63,0:16:07.26,Default,Villager,0,0,0,,Thank goodness.
+Dialogue: 0,0:16:07.26,0:16:09.80,Default,Villager,0,0,0,,I was worried about Mr. Takumi.
+Dialogue: 0,0:16:09.80,0:16:13.35,Default,Merilda,0,0,0,,Your leader really is an impressive man.
+Dialogue: 0,0:16:16.60,0:16:22.77,Default,Takumi,0,0,0,,{\i1}Several days later, we returned to Bolton \Nafter helping the village rebuild.
+Dialogue: 0,0:16:26.03,0:16:28.70,Default,Akira,0,0,0,,I feel {\i1}much{\i0} better.
+Dialogue: 0,0:16:28.70,0:16:30.99,Default,Yamato,0,0,0,,I still haven't had enough action.
+Dialogue: 0,0:16:31.24,0:16:34.66,Default,Akira,0,0,0,,We can manage just fine,\Neven without Akane!
+Dialogue: 0,0:16:36.08,0:16:38.71,Default,Yamato,0,0,0,,Because we're the heroes!
+Dialogue: 0,0:16:48.09,0:16:50.34,Default,Maria,0,0,0,,Please eat up.
+Dialogue: 0,0:16:50.72,0:16:53.35,Default,Máni,0,0,0,,There's plenty more.
+Dialogue: 0,0:16:53.80,0:16:55.51,Default,Maple,0,0,0,,Meat!
+Dialogue: 0,0:16:55.76,0:16:58.23,Default,Maple,0,0,0,,Meat! Meat!
+Dialogue: 0,0:16:59.39,0:17:00.69,Default,Reyva,0,0,0,,Maria.
+Dialogue: 0,0:17:06.40,0:17:08.94,Default,Akane,0,0,0,,What's wrong with Sofia?
+Dialogue: 0,0:17:08.94,0:17:13.20,Default,Lulu,0,0,0,,She's been like that since \Nwe returned from Wedgefort.
+Dialogue: 0,0:17:17.45,0:17:18.29,Default,Takumi,0,0,0,,Huh?
+Dialogue: 0,0:17:18.29,0:17:19.29,Default,Takumi,0,0,0,,What?
+Dialogue: 0,0:17:19.29,0:17:24.25,Default,Maria,0,0,0,,Why do you think we're\Nthrowing a party?
+Dialogue: 0,0:17:29.67,0:17:31.88,Default,Reyva; Máni,0,0,0,,Stare.
+Dialogue: 0,0:17:34.26,0:17:35.30,Default,Takumi,0,0,0,,Right.
+Dialogue: 0,0:17:40.18,0:17:43.44,Default,Maria,0,0,0,,I can't believe I took such an \Noppressive attitude with Mr. Takumi!
+Dialogue: 0,0:17:43.44,0:17:49.73,Default,Maria,0,0,0,,I'm even lower than a \Ntoilet regurgitating water!
+Dialogue: 0,0:17:51.11,0:17:52.40,Default,Takumi,0,0,0,,It's freshly roasted.
+Dialogue: 0,0:17:53.03,0:17:55.37,Default,Sofia,0,0,0,,Mr. Takumi?
+Dialogue: 0,0:18:00.25,0:18:02.58,Default,Takumi,0,0,0,,I'm sorry for shouting at you like that.
+Dialogue: 0,0:18:03.08,0:18:03.87,Default,Sofia,0,0,0,,No...
+Dialogue: 0,0:18:04.96,0:18:06.71,Default,Sofia,0,0,0,,I was in the wrong.
+Dialogue: 0,0:18:08.17,0:18:12.76,Default,Takumi,0,0,0,,You took that reckless action to protect me.
+Dialogue: 0,0:18:12.76,0:18:13.88,Default,Takumi,0,0,0,,I know that.
+Dialogue: 0,0:18:14.47,0:18:18.18,Default,Sofia,0,0,0,,I wanted to protect you,
+Dialogue: 0,0:18:18.18,0:18:19.89,Default,Sofia,0,0,0,,even if it cost my life.
+Dialogue: 0,0:18:19.89,0:18:22.23,Default,Takumi,0,0,0,,I'm grateful for that sentiment,
+Dialogue: 0,0:18:22.23,0:18:27.77,Default,Takumi,0,0,0,,but I don't want you to \Nsacrifice yourself, Sofia.
+Dialogue: 0,0:18:27.77,0:18:29.82,Default,Takumi,0,0,0,,We both rely on and support each other.
+Dialogue: 0,0:18:29.82,0:18:31.65,Default,Takumi,0,0,0,,We both believe in each other.
+Dialogue: 0,0:18:32.15,0:18:36.24,Default,Takumi,0,0,0,,That's the kind of partners I want us to be.
+Dialogue: 0,0:18:39.08,0:18:42.20,Default,Takumi,0,0,0,,I want you to live, and be by my side.
+Dialogue: 0,0:18:42.75,0:18:44.41,Default,Takumi,0,0,0,,Forever, if possible.
+Dialogue: 0,0:18:44.87,0:18:48.04,Default,Sofia,0,0,0,,Mr. Takumi...
+Dialogue: 0,0:18:49.67,0:18:52.88,Default,Takumi,0,0,0,,If you're okay with that, that is.
+Dialogue: 0,0:18:54.97,0:18:57.80,Default,Sofia,0,0,0,,I'll stay with you forever.
+Dialogue: 0,0:19:05.02,0:19:06.77,Default,Akane,0,0,0,,The meat's ready!
+Dialogue: 0,0:19:06.77,0:19:10.27,Default,Maria,0,0,0,,Ah, Akane, they were...
+Dialogue: 0,0:19:11.32,0:19:14.74,Default,Akane,0,0,0,,{\an8}C'mon! Let's eat together already!
+Dialogue: 0,0:19:12.15,0:19:15.07,Default,Reyva,0,0,0,,...just getting into a good mood.
+Dialogue: 0,0:19:14.74,0:19:17.45,Default,Maria,0,0,0,,{\an8}You didn't have to bring it up right {\i1}now!{\i0}
+Dialogue: 0,0:19:15.53,0:19:18.41,Default,Máni,0,0,0,,What an impeccable lack of awareness.
+Dialogue: 0,0:19:17.45,0:19:20.28,Default,Akane,0,0,0,,{\an8}We should eat while it's hot!
+Dialogue: 0,0:19:19.24,0:19:21.49,Default,Lulu,0,0,0,,I'm so sorry.
+Dialogue: 0,0:19:23.04,0:19:24.25,Default,Takumi,0,0,0,,{\i1}Several days later...
+Dialogue: 0,0:19:25.04,0:19:27.46,Default,Takumi,0,0,0,,{\i1}I took Akane and Lulu to visit the lord,
+Dialogue: 0,0:19:27.46,0:19:32.34,Default,Takumi,0,0,0,,{\i1}and asked if I could harbor them \Nin my mansion for a while.
+Dialogue: 0,0:19:32.96,0:19:38.97,Default,Takumi,0,0,0,,{\i1}The lord agreed, and now they'll \Nbe staying with us.
+Dialogue: 0,0:19:39.59,0:19:44.06,Default,Takumi,0,0,0,,{\i1}The lord also told me about the massacre \Nof a village in the Kingdom of Samandor,
+Dialogue: 0,0:19:44.85,0:19:49.02,Default,Takumi,0,0,0,,{\i1}along with the fact that Sidonia's \Ntwo heroes were behind it.
+Dialogue: 0,0:19:50.81,0:19:52.32,Default,Lulu,0,0,0,,Akane?
+Dialogue: 0,0:19:53.27,0:19:54.57,Default,Akane,0,0,0,,If I...
+Dialogue: 0,0:19:54.57,0:19:57.45,Default,Akane,0,0,0,,If I had stopped those two...
+Dialogue: 0,0:19:58.32,0:20:00.03,Default,Akane,0,0,0,,If I had been with them...
+Dialogue: 0,0:20:00.03,0:20:01.66,Default,Takumi,0,0,0,,It's not your fault.
+Dialogue: 0,0:20:02.74,0:20:08.12,Default,Akane,0,0,0,,At some point in the future, \NI'll have to face those two.
+Dialogue: 0,0:20:08.67,0:20:09.62,Default,Akane,0,0,0,,But...
+Dialogue: 0,0:20:11.13,0:20:12.13,Default,Akane,0,0,0,,Next time...
+Dialogue: 0,0:20:13.42,0:20:14.92,Default,Akane,0,0,0,,I won't run!
+Dialogue: 0,0:20:17.17,0:20:22.85,Default,Takumi,0,0,0,,{\i1}Sidonia has forced this innocent \Ngirl to shoulder a heavy fate
+Dialogue: 0,0:20:22.85,0:20:25.35,Default,Takumi,0,0,0,,{\i1}for the sake of its selfish ambitions.
+Dialogue: 0,0:20:26.93,0:20:28.73,Default,Nolyn,0,0,0,,Long time, no see!
+Dialogue: 0,0:20:29.69,0:20:30.90,Default,Takumi,0,0,0,,Lady Nolyn.
+Dialogue: 0,0:20:31.27,0:20:34.48,Default,Takumi,0,0,0,,There was a reason that \Nyou sent me a year before
+Dialogue: 0,0:20:34.48,0:20:36.40,Default,Takumi,0,0,0,,of the hero summoning, wasn't there?
+Dialogue: 0,0:20:36.69,0:20:38.40,Default,Takumi,0,0,0,,The Heroes, Sidonia...
+Dialogue: 0,0:20:38.40,0:20:41.03,Default,Takumi,0,0,0,,They're steadily growing more \Nentangled with my life.
+Dialogue: 0,0:20:41.57,0:20:44.74,Default,Takumi,0,0,0,,You have some kind of plan, \Ndon't you, Lady Nolyn?
+Dialogue: 0,0:20:45.12,0:20:46.33,Default,Nolyn,0,0,0,,I told you, right?
+Dialogue: 0,0:20:46.33,0:20:48.83,Default,Nolyn,0,0,0,,It's all up to you.
+Dialogue: 0,0:20:50.67,0:20:51.79,Default,Takumi,0,0,0,,Just one thing.
+Dialogue: 0,0:20:52.25,0:20:56.67,Default,Takumi,0,0,0,,I will protect what's precious \Nto me in this world.
+Dialogue: 0,0:20:57.42,0:20:58.51,Default,Takumi,0,0,0,,No matter what.
+Dialogue: 0,0:20:59.34,0:21:04.01,Default,Takumi,0,0,0,,After all, as an alchemist, I get to \Ncreate all the things I could ever want!
+Dialogue: 0,0:21:04.01,0:21:06.26,Default,Takumi,0,0,0,,It's the greatest life ever!
+Dialogue: 0,0:21:06.77,0:21:10.19,Default,Takumi,0,0,0,,I really like the life I have now.
+Dialogue: 0,0:21:10.98,0:21:12.02,Default,Nolyn,0,0,0,,Mm-hmm.
+Dialogue: 0,0:21:12.98,0:21:13.98,Default,Takumi,0,0,0,,Here.
+Dialogue: 0,0:21:14.48,0:21:16.94,Default,Takumi,0,0,0,,The sweets you requested.
+Dialogue: 0,0:21:18.61,0:21:20.65,Default,Nolyn,0,0,0,,Good! I'm satisfied.
+Dialogue: 0,0:21:22.82,0:21:23.62,Default,Nolyn,0,0,0,,{\i1}Takumi.
+Dialogue: 0,0:21:24.87,0:21:28.50,Default,Nolyn,0,0,0,,{\i1}The fate awaiting you isn't an easy one.
+Dialogue: 0,0:21:29.45,0:21:33.12,Default,Nolyn,0,0,0,,{\i1}You are the sole hope for Mildgard.
+Dialogue: 0,0:21:34.75,0:21:38.17,Default,Nolyn,0,0,0,,{\i1}If you grow strong, \Nthen the future will change.
+Dialogue: 0,0:21:39.17,0:21:41.93,Default,Nolyn,0,0,0,,{\i1}I'm counting on you, Takumi Iruma.
+Dialogue: 0,0:21:43.59,0:21:44.47,Default,Nolyn,0,0,0,,{\i1}One day,
+Dialogue: 0,0:21:45.26,0:21:48.60,Default,Nolyn,0,0,0,,{\i1}you could possibly be the \Ngreatest alchemist of all time.
+Dialogue: 0,0:21:50.77,0:21:58.11,sign_stat_screen_header_dark,Sign,0,0,0,,{\an7\bord0\p1\fscy220\alpha&H10&\c&HDDFEFB&\pos(7.666,8.999)}m 0 0 l 610 0 610 150 0 150
+Dialogue: 0,0:21:50.77,0:21:58.11,sign_stat_screen_header_dark,Sign,0,0,0,,{\an7\fs15\pos(13.333,10.666)}Name: {\c&H567577&\bord0}Takumi Iruma\h\h\h\h\h{\c&HCCFBF9&\3c&H386472&\bord2}Race: {\c&H567577&\bord0}Human\N{\c&HCCFBF9&\3c&H386472&\bord2}Age: {\c&H567577&\bord0}17 {\c&HCCFBF9&\3c&H386472&\bord2}Level: {\c&H567577&\bord0}117 {\c&HCCFBF9&\3c&H386472&\bord2}Condition: {\c&H567577&\bord0}Healthy\N{\c&HCCFBF9&\3c&H386472&\bord2}Job: {\c&H567577&\bord0}Magic Swordsman {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv88,\N{\c&H567577&\bord0}Pugilist {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv80 {\c&H567577&\bord0}(Mage {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv64{\c&H567577&\bord0},\NEnchanter {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv82{\c&H567577&\bord0}, Carpenter {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv58{\c&H567577&\bord0},\NSeamster {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv68{\c&H567577&\bord0}, Alchemist {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv94{\c&H567577&\bord0},\NBlacksmith {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv92{\c&H567577&\bord0})\N{\c&HCCFBF9&\3c&H386472&\bord2}Vitality {\c&H567577&\bord0}995 {\c&HCCFBF9&\3c&H386472&\bord2}Mana {\c&H567577&\bord0}1225 {\c&HCCFBF9&\3c&H386472&\bord2}Strength {\c&H567577&\bord0}600\N{\c&HCCFBF9&\3c&H386472&\bord2}Agility {\c&H567577&\bord0}585 {\c&HCCFBF9&\3c&H386472&\bord2}Stamina {\c&H567577&\bord0}670 {\c&HCCFBF9&\3c&H386472&\bord2}Dexterity {\c&H567577&\bord0}600\N{\c&HCCFBF9&\3c&H386472&\bord2}Intelligence {\c&H567577&\bord0}625\N{\c&HCCFBF9&\3c&H386472&\bord2}Blessing: {\c&H567577&\bord0}Lady Nolyn's Blessing {\c&H8AF4F6&\3c&H335967&\bord2}(Hidden)\N{\c&HCCFBF9&\3c&H386472&\bord2}Pets: {\c&H567577&\bord0}Unique Species, Arachne (Maple)\NDragon Horse (Camellia)\N{\c&HCCFBF9&\3c&H386472&\bord2}Titles: {\c&H567577&\bord0}Giant Killer, Dragon Slayer,\NThe One Who Will Overcome the Deluge
+Dialogue: 0,0:21:50.77,0:21:58.11,sign_stat_screen_header_dark,Sign,0,0,0,,{\an7\fs15\pos(289.333,10.666)}Unique Skills: {\c&H567577&\bord0}Appraisal EX, Item Box EX {\c&H8AF4F6&\3c&H335967&\bord2}(Hidden)\N{\c&HCCFBF9&\3c&H386472&\bord2}Passive Skills: {\c&H567577&\bord0}Brute Strength {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv7{\c&H567577&\bord0}, Intuition {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv9{\c&H567577&\bord0},\NPoison Resistance {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv2{\c&H567577&\bord0}, Paralysis Resistance {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv2{\c&H567577&\bord0},\NEvasion {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv9{\c&H567577&\bord0}, Body Control {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv8{\c&H567577&\bord0},\NIncreased Mana Recovery Rate {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv5{\c&H567577&\bord0},\NRapid Thinking {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv5\N{\c&HCCFBF9&\3c&H386472&\bord2}Active Skills: {\c&H567577&\bord0}Master Spearmanship {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv3{\c&H567577&\bord0},\NAxemanship {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv5{\c&H567577&\bord0}, Master Swordsmanship {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv1{\c&H567577&\bord0},\NThrowing {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv8{\c&H567577&\bord0}, Martial Arts {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv10{\c&H567577&\bord0},\NMaster Martial Arts {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv6{\c&H567577&\bord0}, Magic Combat {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv10{\c&H567577&\bord0},\NEnemy Detection {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv8{\c&H567577&\bord0}, Sense Presence {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv9{\c&H567577&\bord0},\NStealth {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv9{\c&H567577&\bord0}, Tame {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv3{\c&H567577&\bord0}, Physical Enhancement {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv8{\c&H567577&\bord0},\NSense Magic {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv9{\c&H567577&\bord0}, Mana Manipulation {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv10{\c&H567577&\bord0},\NSpell Control {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv8{\c&H567577&\bord0}, Light Magic {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv8{\c&H567577&\bord0}, Fire Magic {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv8{\c&H567577&\bord0},\NWater Magic {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv8{\c&H567577&\bord0}, Wind Magic {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv8{\c&H567577&\bord0}, Earth Magic {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv9{\c&H567577&\bord0},\NIce Magic {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv8{\c&H567577&\bord0}, Lightning Magic, {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv9{\c&H567577&\bord0},\NSpace-Time Magic {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv8{\c&H567577&\bord0}, Enchanting {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv9{\c&H567577&\bord0},\NAlchemy {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv10{\c&H567577&\bord0}, Blacksmithing {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv10{\c&H567577&\bord0},\NWoodworking {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv8{\c&H567577&\bord0}, Carpentry {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv7{\c&H567577&\bord0}, Gathering {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv7{\c&H567577&\bord0},\NLogging {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv5{\c&H567577&\bord0}, Butchering {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv6{\c&H567577&\bord0}, Mining {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv4{\c&H567577&\bord0},\NMetalworking {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv8{\c&H567577&\bord0}, Sewing {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv7{\c&H567577&\bord0}, Cooking {\c&H8BE2E1&\3c&H215A61&\bord0.75}Lv5
+Dialogue: 0,0:22:01.19,0:22:04.99,Default,Takumi,0,0,0,,Man, making things is just the best!
+Dialogue: 0,0:22:04.99,0:22:06.37,Default,Máni,0,0,0,,Mr. Takumi!
+Dialogue: 0,0:22:06.37,0:22:09.16,Default,Maria,0,0,0,,Lunch is ready!
+Dialogue: 0,0:22:09.16,0:22:10.66,Default,Takumi,0,0,0,,Coming!
+

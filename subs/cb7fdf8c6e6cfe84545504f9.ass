@@ -1,0 +1,332 @@
+[Script Info]
+Title: Crunchyroll
+Original Script: greeinc  [http://www.crunchyroll.com/user/greeinc]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+LayoutResX: 640
+LayoutResY: 360
+YCbCr Matrix: TV.709
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,20,20,18,0
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,18,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.15,0:00:04.62,Default,NOEL,0,0,0,,{\i1}Okay, what now?
+Dialogue: 0,0:00:05.26,0:00:10.92,Default,NOEL,0,0,0,,{\i1}He's involved with the d'Alemberts, \Nbut he's running from them.
+Dialogue: 0,0:00:11.34,0:00:14.42,Default,NOEL,0,0,0,,{\i1}I wouldn't be crossing them\Neven if I went ahead and offed this guy.
+Dialogue: 0,0:00:15.38,0:00:19.10,Default,NOEL,0,0,0,,{\i1}And once this guy's out of the picture...
+Dialogue: 0,0:00:22.93,0:00:25.77,Default,NOEL,0,0,0,,{\i1}He'll be mine.
+Dialogue: 0,0:00:32.55,0:00:36.49,Default,NOEL,0,0,0,,You have ten seconds to \Nget out of my sight. If you don't,
+Dialogue: 0,0:00:37.16,0:00:38.24,Default,NOEL,0,0,0,,you're dead.
+Dialogue: 0,0:00:38.67,0:00:42.20,Default,NOEL,0,0,0,,Ten. Nine. Eight. Seven.
+Dialogue: 0,0:00:39.44,0:00:42.20,Default,MIGUEL,0,0,0,,{\an8}E-Eek!
+Dialogue: 0,0:00:42.20,0:00:43.54,Default,NOEL,0,0,0,,Six.
+Dialogue: 0,0:00:42.20,0:00:46.86,Default,MIGUEL,0,0,0,,{\an8}Koga, get your ass up! We're outta here!
+Dialogue: 0,0:00:46.86,0:00:48.33,Default,NOEL,0,0,0,,{\i1}What a fool.
+Dialogue: 0,0:00:49.20,0:00:55.30,Default,NOEL,0,0,0,,{\i1}With your talents, you could easily \Nkill your oppressor and be free.
+Dialogue: 0,0:00:56.80,0:00:59.84,Default,NOEL,0,0,0,,{\i1}It's not a half-dead cur I want...
+Dialogue: 0,0:01:00.34,0:01:01.97,Default,NOEL,0,0,0,,{\i1}It's a fierce wolf.
+Dialogue: 0,0:01:03.08,0:01:05.38,Default,NOEL,0,0,0,,You disappoint me.
+Dialogue: 0,0:02:37.65,0:02:38.78,Default,LYCIA,0,0,0,,Yoo-hoo!
+Dialogue: 0,0:02:38.78,0:02:40.49,Default,LYCIA,0,0,0,,Over here!
+Dialogue: 0,0:02:40.49,0:02:43.24,Default,NOEL,0,0,0,,Lycia? What are you doing here?
+Dialogue: 0,0:02:43.99,0:02:46.15,Default,LYCIA,0,0,0,,Thanks for lunch, Noel!
+Dialogue: 0,0:02:46.15,0:02:48.16,Default,NOEL,0,0,0,,Who said I was paying?
+Dialogue: 0,0:02:48.16,0:02:50.53,Default,LYCIA,0,0,0,,What? Don't be a cheapskate.
+Dialogue: 0,0:02:50.53,0:02:54.64,Default,LYCIA,0,0,0,,You run off in the middle of \Nyour date and you don't even apologize?
+Dialogue: 0,0:02:54.64,0:02:56.62,Default,ALMA,0,0,0,,You took way too long, Noel.
+Dialogue: 0,0:02:57.30,0:03:01.89,Default,ALMA,0,0,0,,If Lycia hadn't showed up, \NI would've had to eat all by my lonesome.
+Dialogue: 0,0:03:03.32,0:03:05.84,Default,NOEL,0,0,0,,Fine. Lunch is on me.
+Dialogue: 0,0:03:05.84,0:03:07.84,Default,NOEL,0,0,0,,But it's not happening again.
+Dialogue: 0,0:03:07.84,0:03:09.43,Default,LYCIA,0,0,0,,Yay!
+Dialogue: 0,0:03:10.87,0:03:12.44,Default,LYCIA,0,0,0,,By the way, Noel...
+Dialogue: 0,0:03:12.44,0:03:15.39,Default,LYCIA,0,0,0,,Find any promising new recruits?
+Dialogue: 0,0:03:15.39,0:03:16.14,Default,NOEL,0,0,0,,Huh?
+Dialogue: 0,0:03:16.14,0:03:21.15,Default,LYCIA,0,0,0,,You were taking so long, \Nwe thought you were out headhunting.
+Dialogue: 0,0:03:21.57,0:03:22.80,Default,ALMA,0,0,0,,Well?
+Dialogue: 0,0:03:28.53,0:03:30.15,Default,NOEL,0,0,0,,Nope. Not at all.
+Dialogue: 0,0:03:30.15,0:03:33.49,Default,NOEL,0,0,0,,I can't seem to find anyone\N I'd want on our team.
+Dialogue: 0,0:03:34.03,0:03:36.74,Default,NOEL,0,0,0,,Besides, I stepped away for something else.
+Dialogue: 0,0:03:36.74,0:03:38.34,Default,LYCIA,0,0,0,,And what was that?
+Dialogue: 0,0:03:39.52,0:03:44.05,Default,NOEL,0,0,0,,Do you know about the nasty drug \Ndoing the rounds lately?
+Dialogue: 0,0:03:44.05,0:03:46.62,Default,LYCIA,0,0,0,,Yeah, I think I've heard rumors.
+Dialogue: 0,0:03:46.62,0:03:48.29,Default,LYCIA,0,0,0,,What about it?
+Dialogue: 0,0:03:48.29,0:03:52.00,Default,NOEL,0,0,0,,Apparently it gives a great high \Nbut also makes you go berserk.
+Dialogue: 0,0:03:52.50,0:03:55.44,Default,LYCIA,0,0,0,,What? That sounds pretty bad...
+Dialogue: 0,0:03:55.44,0:03:59.15,Default,NOEL,0,0,0,,Yeah, and the people pushing it\Nare going unchecked.
+Dialogue: 0,0:03:59.15,0:04:02.32,Default,NOEL,0,0,0,,Be careful out there,\Nand tell Wolf to do the same.
+Dialogue: 0,0:04:04.00,0:04:05.15,Default,NOEL,0,0,0,,What?
+Dialogue: 0,0:04:05.15,0:04:10.48,Default,LYCIA,0,0,0,,It's just... kinda unusual\N for you to be worrying about us.
+Dialogue: 0,0:04:11.18,0:04:12.69,Default,NOEL,0,0,0,,I'm not.
+Dialogue: 0,0:04:12.69,0:04:15.63,Default,NOEL,0,0,0,,I'm only sharing intel as a colleague.
+Dialogue: 0,0:04:15.63,0:04:17.79,Default,LYCIA,0,0,0,,Okay, if you say so.
+Dialogue: 0,0:04:18.08,0:04:21.01,Default,LYCIA,0,0,0,,I should get going.\NIt's almost time for work.
+Dialogue: 0,0:04:21.01,0:04:22.92,Default,LYCIA,0,0,0,,Thanks for the meal, Noel.
+Dialogue: 0,0:04:22.92,0:04:23.80,Default,NOEL,0,0,0,,Sure.
+Dialogue: 0,0:04:23.80,0:04:25.95,Default,LYCIA,0,0,0,,Let's grab tea again, Alma!
+Dialogue: 0,0:04:25.95,0:04:28.66,Default,LYCIA,0,0,0,,I know a cafe that has the {\i1}tastiest{\i0} desserts!
+Dialogue: 0,0:04:28.66,0:04:30.61,Default,LYCIA,0,0,0,,I'll take you there sometime.
+Dialogue: 0,0:04:31.19,0:04:32.16,Default,ALMA,0,0,0,,You sure?
+Dialogue: 0,0:04:32.16,0:04:34.00,Default,LYCIA,0,0,0,,Yeah, let's hang!
+Dialogue: 0,0:04:34.00,0:04:38.02,Default,LYCIA,0,0,0,,Not as colleagues, but as friends.
+Dialogue: 0,0:04:38.97,0:04:40.19,Default,ALMA,0,0,0,,Friends...
+Dialogue: 0,0:04:40.19,0:04:41.95,Default,LYCIA,0,0,0,,Er, is that too much?
+Dialogue: 0,0:04:42.86,0:04:45.61,Default,ALMA,0,0,0,,Not at all! We're BFFs now!
+Dialogue: 0,0:04:45.99,0:04:48.56,Default,LYCIA,0,0,0,,Whoa, BFFs! I like that!
+Dialogue: 0,0:04:48.56,0:04:49.45,Default,LYCIA,0,0,0,,How about you, Noel?
+Dialogue: 0,0:04:49.45,0:04:51.66,Default,NOEL,0,0,0,,Go on already. You'll be late.
+Dialogue: 0,0:04:55.93,0:05:00.43,Default,NOEL,0,0,0,,{\i1}If Lycia's heard of it, \Neven only in passing,
+Dialogue: 0,0:05:00.43,0:05:05.63,Default,NOEL,0,0,0,,{\i1}maybe they've started distributing\Noutside of Gambino territory too.
+Dialogue: 0,0:05:06.20,0:05:08.60,Default,NOEL,0,0,0,,{\i1}I hope this doesn't spell trouble.
+Dialogue: 0,0:05:10.12,0:05:13.18,Default,MIGUEL,0,0,0,,{\i1}Oh boy, this is bad.
+Dialogue: 0,0:05:13.18,0:05:15.16,Default,ALBERT,0,0,0,,Not a smart move, Miguel.
+Dialogue: 0,0:05:15.16,0:05:18.07,Default,ALBERT,0,0,0,,Why'd you think you could \Nmake off with family money?
+Dialogue: 0,0:05:18.07,0:05:20.31,Default,ALBERT,0,0,0,,Should've known that wouldn't fly.
+Dialogue: 0,0:05:20.68,0:05:24.53,Default,ALBERT,0,0,0,,Did you honestly believe\N you could escape if you fled to Etrai?
+Dialogue: 0,0:05:25.09,0:05:27.32,Default,ALBERT,0,0,0,,The d'Alemberts put out this wanted poster.
+Dialogue: 0,0:05:27.32,0:05:32.53,Default,ALBERT,0,0,0,,They asked Don Luciano to turn you in\Nthe instant someone found you.
+Dialogue: 0,0:05:32.53,0:05:34.29,Default,MIGUEL,0,0,0,,{\i1}Of all the people to get caught by...
+Dialogue: 0,0:05:34.66,0:05:39.39,Default,MIGUEL,0,0,0,,{\i1}It just had to be Albert Gambino,
+Dialogue: 0,0:05:39.39,0:05:46.13,Default,MIGUEL,0,0,0,,{\i1}the guy they call the ultimate wacko, \Na real scumbag, and a walking disaster.
+Dialogue: 0,0:05:46.13,0:05:52.77,Default,ALBERT,0,0,0,,Now, we Gambinos have successfully\Napprehended you, you little traitor...
+Dialogue: 0,0:05:52.77,0:05:58.14,Default,ALBERT,0,0,0,,But, frankly, I don't see the fun \Nin just handing you over.
+Dialogue: 0,0:05:58.91,0:06:00.73,Default,MIGUEL,0,0,0,,How do you mean?
+Dialogue: 0,0:06:01.06,0:06:08.61,Default,ALBERT,0,0,0,,I mean, why should I do a puny peasant \Ngang like the d'Alemberts any favors?
+Dialogue: 0,0:06:08.90,0:06:11.62,Default,MIGUEL,0,0,0,,Y-You're absolutely right!
+Dialogue: 0,0:06:11.94,0:06:16.27,Default,MIGUEL,0,0,0,,People call you the rising star \Nof the illustrious Luciano family!
+Dialogue: 0,0:06:16.27,0:06:21.22,Default,MIGUEL,0,0,0,,You should never have to take orders\N from the d'Alemberts! Ever!
+Dialogue: 0,0:06:21.22,0:06:24.00,Default,ALBERT,0,0,0,,You know what's up, halfling!
+Dialogue: 0,0:06:24.00,0:06:26.59,Default,ALBERT,0,0,0,,You were wasted on the d'Alemberts.
+Dialogue: 0,0:06:26.59,0:06:30.69,Default,MIGUEL,0,0,0,,Y-You mean it? \NIn that case, I'd be honored to—
+Dialogue: 0,0:06:30.69,0:06:32.27,Default,ALBERT,0,0,0,,So how about this?
+Dialogue: 0,0:06:33.12,0:06:37.10,Default,ALBERT,0,0,0,,We'll return you and your slave\N as stuffed toys!
+Dialogue: 0,0:06:37.10,0:06:41.06,Default,MIGUEL,0,0,0,,Huh? Stuffed... toys?
+Dialogue: 0,0:06:41.06,0:06:43.62,Default,ALBERT,0,0,0,,Yep, stuffed toys.
+Dialogue: 0,0:06:43.62,0:06:45.26,Default,ALBERT,0,0,0,,We'll skin you alive,
+Dialogue: 0,0:06:45.26,0:06:50.18,Default,ALBERT,0,0,0,,process your innards into ham and sausages,\Nand send the lot to the d'Alemberts.
+Dialogue: 0,0:06:50.18,0:06:53.92,Default,ALBERT,0,0,0,,They'll be so surprised! What fun!
+Dialogue: 0,0:06:53.92,0:06:57.54,Default,ALBERT,0,0,0,,Isn't that a wonderful idea, Miguel?
+Dialogue: 0,0:06:57.54,0:07:00.06,Default,MIGUEL,0,0,0,,Hang on, hang on, hang on!\NWhere'd that come from?!
+Dialogue: 0,0:07:00.06,0:07:02.04,Default,MIGUEL,0,0,0,,Talk about a brutal joke—
+Dialogue: 0,0:07:02.04,0:07:03.79,Default,ALBERT,0,0,0,,Oh, I'm not joking.
+Dialogue: 0,0:07:04.31,0:07:06.04,Default,ALBERT,0,0,0,,I'm dead serious!
+Dialogue: 0,0:07:06.38,0:07:10.19,Default,ALBERT,0,0,0,,Okay, Laios, make the preparations.
+Dialogue: 0,0:07:10.19,0:07:11.13,Default,LAIOS,0,0,0,,Understood.
+Dialogue: 0,0:07:11.13,0:07:13.06,Default,MIGUEL,0,0,0,,N-No way!
+Dialogue: 0,0:07:13.06,0:07:17.10,Default,KOGA,0,0,0,,{\i1}Skinned alive and stuffed, eh?
+Dialogue: 0,0:07:17.80,0:07:20.60,Default,KOGA,0,0,0,,{\i1}Came all this way from home\N just to die like that.
+Dialogue: 0,0:07:21.09,0:07:23.90,Default,KOGA,0,0,0,,{\i1}But, ah well, at least now...
+Dialogue: 0,0:07:27.02,0:07:28.57,Default,KOGA,0,0,0,,{\i1}it'll all be over.
+Dialogue: 0,0:07:31.97,0:07:35.99,Default,HENCHMAN,0,0,0,,Boss, I've brought an overdue debtor.
+Dialogue: 0,0:07:35.99,0:07:37.95,Default,HENCHMAN,0,0,0,,The mayor of Mintz Village.
+Dialogue: 0,0:07:43.80,0:07:44.92,Default,ALBERT,0,0,0,,I see.
+Dialogue: 0,0:07:45.28,0:07:48.53,Default,ALBERT,0,0,0,,So you had the money ready,
+Dialogue: 0,0:07:48.53,0:07:53.62,Default,ALBERT,0,0,0,,but then this Seeker name Noel Stollen \Ntook everything you had?
+Dialogue: 0,0:07:53.62,0:07:57.68,Default,MAYOR,0,0,0,,That's right! I resisted with all my might!
+Dialogue: 0,0:07:57.99,0:08:02.96,Default,MAYOR,0,0,0,,But he had my wife and daughter hostage, \Nthen gouged out my right eye!
+Dialogue: 0,0:08:02.96,0:08:05.65,Default,MAYOR,0,0,0,,I had no choice but to fork over the money!
+Dialogue: 0,0:08:06.51,0:08:07.86,Default,ALBERT,0,0,0,,Oh?
+Dialogue: 0,0:08:07.86,0:08:12.24,Default,MAYOR,0,0,0,,And that's not all! Noel Stollen also said...
+Dialogue: 0,0:08:12.53,0:08:17.57,Default,MAYOR,0,0,0,,"You're better off throwing this money away\Nthan giving it to the weak-ass Gambino family,
+Dialogue: 0,0:08:17.57,0:08:19.50,Default,MAYOR,0,0,0,,so I'll take it off your hands!"
+Dialogue: 0,0:08:20.08,0:08:22.74,Default,ALBERT,0,0,0,,A weak-ass family, are we?
+Dialogue: 0,0:08:23.36,0:08:28.04,Default,ALBERT,0,0,0,,Wow, that's harsh. \NWe're doing our best over here.
+Dialogue: 0,0:08:28.04,0:08:32.03,Default,MAYOR,0,0,0,,He mocked and disparaged \Nthe great Gambino family!
+Dialogue: 0,0:08:32.03,0:08:38.90,Default,MAYOR,0,0,0,,You must visit justice upon that corrupt \NSeeker and defend your family's honor!
+Dialogue: 0,0:08:38.90,0:08:40.26,Default,ALBERT,0,0,0,,Okay, okay.
+Dialogue: 0,0:08:40.70,0:08:45.97,Default,ALBERT,0,0,0,,I'll "visit justice" upon\N this Seeker, Noel Stollen.
+Dialogue: 0,0:08:45.97,0:08:47.71,Default,ALBERT,0,0,0,,And I'll wait for your payment.
+Dialogue: 0,0:08:47.71,0:08:50.69,Default,MAYOR,0,0,0,,Th-Thank you! Thank you so much!
+Dialogue: 0,0:08:50.69,0:08:55.00,Default,ALBERT,0,0,0,,Okay, now that that's settled,\Nit's time for you to make things right.
+Dialogue: 0,0:08:55.00,0:08:55.82,Default,MAYOR,0,0,0,,Huh?
+Dialogue: 0,0:08:55.82,0:09:01.19,Default,ALBERT,0,0,0,,Whatever your reasons, \Nyou went back on your word to us.
+Dialogue: 0,0:09:01.19,0:09:04.55,Default,ALBERT,0,0,0,,So you gotta make things right.
+Dialogue: 0,0:09:04.55,0:09:07.31,Default,MAYOR,0,0,0,,M-M-Maybe so, but how? I don't...
+Dialogue: 0,0:09:07.31,0:09:11.09,Default,ALBERT,0,0,0,,You don't have any money? Then let's see...
+Dialogue: 0,0:09:12.23,0:09:15.08,Default,ALBERT,0,0,0,,I'll have your right arm.
+Dialogue: 0,0:09:15.08,0:09:19.57,Default,ALBERT,0,0,0,,The Seeker took your right eye, \Nand I'll take your right arm!
+Dialogue: 0,0:09:24.57,0:09:26.82,Default,ALBERT,0,0,0,,Hey, you there.
+Dialogue: 0,0:09:27.31,0:09:30.43,Default,ALBERT,0,0,0,,You're a Longswordsman, aren't you?
+Dialogue: 0,0:09:30.43,0:09:35.28,Default,ALBERT,0,0,0,,A combat class that can cut cleaner \Nthan even a Swordsman, yeah?
+Dialogue: 0,0:09:37.99,0:09:43.94,Default,ALBERT,0,0,0,,In that case, lop off his right arm \Nwith that stick he's got.
+Dialogue: 0,0:09:47.62,0:09:50.03,Default,MIGUEL,0,0,0,,What're you sittin' around for, Koga?!
+Dialogue: 0,0:09:50.03,0:09:53.28,Default,MIGUEL,0,0,0,,Don Albert gave you an order! Get to it!
+Dialogue: 0,0:09:54.85,0:09:56.37,Default,ALBERT,0,0,0,,Oh, give me a sec.
+Dialogue: 0,0:10:05.88,0:10:10.26,Default,ALBERT,0,0,0,,Yeah, that's great! That's the stuff!
+Dialogue: 0,0:10:10.26,0:10:13.65,Default,ALBERT,0,0,0,,I've gotta get some in me\Nbefore I enjoy some violence!
+Dialogue: 0,0:10:13.65,0:10:16.54,Default,ALBERT,0,0,0,,Man, it's incredible!
+Dialogue: 0,0:10:16.54,0:10:18.95,Default,ALBERT,0,0,0,,Okay, I'm ready. Cut his arm off!
+Dialogue: 0,0:10:21.15,0:10:23.66,Default,MAYOR,0,0,0,,N-No way you can do it with that stick.
+Dialogue: 0,0:10:37.82,0:10:40.93,Default,MAYOR,0,0,0,,Gah! M-My arm...
+Dialogue: 0,0:10:41.65,0:10:43.43,Default,MAYOR,0,0,0,,{\an8}My arm!
+Dialogue: 0,0:10:42.70,0:10:45.39,Default,ALBERT,0,0,0,,Whoa, way to go! I like you!
+Dialogue: 0,0:10:45.39,0:10:48.67,Default,MIGUEL,0,0,0,,You've got a keen eye, Don Albert!
+Dialogue: 0,0:10:48.67,0:10:52.14,Default,MIGUEL,0,0,0,,From the Far Eastern island nation\N of the Land of Vajra,
+Dialogue: 0,0:10:52.14,0:10:55.57,Default,MIGUEL,0,0,0,,he's a swordfighter I lovingly\Ndeveloped with all my expertise!
+Dialogue: 0,0:10:55.57,0:10:59.32,Default,MIGUEL,0,0,0,,He was the undefeated champion \Nof my fighting ring, even!
+Dialogue: 0,0:10:59.69,0:11:03.32,Default,MIGUEL,0,0,0,,If you like, I could offer him to you...
+Dialogue: 0,0:11:03.32,0:11:08.01,Default,ALBERT,0,0,0,,Okay, it's decided! \NStarting today, you're {\i1}my{\i0} slave!
+Dialogue: 0,0:11:15.95,0:11:21.13,Default,KOGA,0,0,0,,{\i1}From the moment I was born, \NI've been unwanted by all.
+Dialogue: 0,0:11:22.13,0:11:26.65,Default,KOGA,0,0,0,,{\i1}My father was a successful merchant, \Nand my mother a beautiful woman.
+Dialogue: 0,0:11:27.25,0:11:28.85,Default,KOGA,0,0,0,,{\i1}Living a life of luxury,
+Dialogue: 0,0:11:29.30,0:11:33.44,Default,KOGA,0,0,0,,{\i1}the happy couple only wanted for one thing...
+Dialogue: 0,0:11:34.71,0:11:37.55,Flashback,KOGAMOM,0,0,0,,Please bless us with a child.
+Dialogue: 0,0:11:37.55,0:11:40.53,Flashback,KOGADAD,0,0,0,,An heir to the Tsukishima name.
+Dialogue: 0,0:11:41.53,0:11:43.42,Flashback,KOGAMOM,0,0,0,,No!
+Dialogue: 0,0:11:44.07,0:11:45.26,Flashback,KOGADAD,0,0,0,,Honey!
+Dialogue: 0,0:11:56.57,0:11:57.88,Flashback,KOGADAD,0,0,0,,Honey! Are you hurt?!
+Dialogue: 0,0:12:01.28,0:12:03.14,Flashback,KOGAMOM,0,0,0,,I'm so sorry, dear...
+Dialogue: 0,0:12:03.79,0:12:06.27,Flashback,KOGAMOM,0,0,0,,I'm sorry... I'm sorry...
+Dialogue: 0,0:12:08.72,0:12:13.46,Default,KOGA,0,0,0,,{\i1}After that, my mother's mental\N state deteriorated, and...
+Dialogue: 0,0:12:16.27,0:12:19.20,Flashback,MIDWIFE,0,0,0,,Congratulations, sir!
+Dialogue: 0,0:12:19.20,0:12:20.85,Flashback,MIDWIFE,0,0,0,,The Tsukishima family has its heir,
+Dialogue: 0,0:12:20.85,0:12:22.69,Flashback,MIDWIFE,0,0,0,,a healthy young boy.
+Dialogue: 0,0:12:28.37,0:12:30.14,Flashback,KOGAMOM,0,0,0,,There, there.
+Dialogue: 0,0:12:30.62,0:12:31.83,Flashback,KOGAMOM,0,0,0,,Dear.
+Dialogue: 0,0:12:32.33,0:12:35.17,Flashback,KOGAMOM,0,0,0,,Look, Koga, it's your father.
+Dialogue: 0,0:12:37.28,0:12:38.96,Flashback,KOGADAD,0,0,0,,Am I really?
+Dialogue: 0,0:12:40.31,0:12:42.90,Flashback,KOGADAD,0,0,0,,Is that thing really my son?
+Dialogue: 0,0:13:06.36,0:13:10.00,Default,KOGA,0,0,0,,{\i1}That night, my mother took her own life.
+Dialogue: 0,0:13:11.24,0:13:12.62,Default,KOGA,0,0,0,,{\i1}And ever after...
+Dialogue: 0,0:13:20.42,0:13:21.38,Flashback,Y. KOGA,0,0,0,,Father!
+Dialogue: 0,0:13:21.38,0:13:23.09,Flashback,Y. KOGA,0,0,0,,I've brought your sake!
+Dialogue: 0,0:13:25.26,0:13:27.97,Flashback,KOGADAD,0,0,0,,Don't call me that! You...
+Dialogue: 0,0:13:27.97,0:13:30.22,Flashback,KOGADAD,0,0,0,,You filthy plague!
+Dialogue: 0,0:13:33.17,0:13:37.67,Flashback,SERVANT1,0,0,0,,The lady of the house left \Nsuch a loathsome parting gift...
+Dialogue: 0,0:13:37.67,0:13:41.82,Flashback,SERVANT2,0,0,0,,The least she could've done \Nwas take the lad with her.
+Dialogue: 0,0:13:42.66,0:13:45.80,Default,KOGA,0,0,0,,{\i1}A cursed child nobody wanted.
+Dialogue: 0,0:13:48.64,0:13:50.57,Default,KOGA,0,0,0,,{\i1}That's what I was.
+Dialogue: 0,0:13:51.99,0:13:55.00,Default,Sign,0,0,0,,{\an3\fs20\fnTimes New Roman\shad0\bord0\c&H7C7F7D&\b1\pos(576.308,271.993)}The Price{\b0} of{\b1} Honor
+Dialogue: 0,0:14:00.61,0:14:04.14,Default,KOGA,0,0,0,,{\i1}I woke up one morning \Non a boat for some reason.
+Dialogue: 0,0:14:08.08,0:14:12.94,Default,KOGA,0,0,0,,{\i1}It didn't take me long to realize \Nthat I'd been sold into slavery.
+Dialogue: 0,0:14:17.74,0:14:20.09,Flashback,MIGUEL,0,0,0,,Chin up, boy!
+Dialogue: 0,0:14:22.67,0:14:24.27,Flashback,MIGUEL,0,0,0,,I'm Miguel.
+Dialogue: 0,0:14:24.53,0:14:27.45,Flashback,MIGUEL,0,0,0,,As of today, I'm your master.
+Dialogue: 0,0:14:38.08,0:14:38.83,Flashback,MIGUEL,0,0,0,,Koga!
+Dialogue: 0,0:14:41.51,0:14:45.13,Flashback,MIGUEL,0,0,0,,Well done! You did great, my boy!
+Dialogue: 0,0:14:45.89,0:14:47.88,Flashback,KOGA,0,0,0,,A-Are you praising me?
+Dialogue: 0,0:14:48.18,0:14:51.89,Flashback,MIGUEL,0,0,0,,Duh, of course! After all, you won!
+Dialogue: 0,0:14:54.21,0:14:57.57,Default,KOGA,0,0,0,,{\i1}That was the first time \NI'd ever been praised in all my life...
+Dialogue: 0,0:14:58.30,0:15:00.02,Default,KOGA,0,0,0,,{\i1}The first time anyone acknowledged me.
+Dialogue: 0,0:15:01.63,0:15:03.32,Default,KOGA,0,0,0,,{\i1}"All I need to do is win."
+Dialogue: 0,0:15:03.90,0:15:07.42,Flashback,MIGUEL,0,0,0,,A winning streak! Talk about \Na stroke of good fortune!
+Dialogue: 0,0:15:07.42,0:15:11.79,Flashback,MIGUEL,0,0,0,,Koga, you may well be my golden goose!
+Dialogue: 0,0:15:13.44,0:15:16.62,Flashback,Y. KOGA,0,0,0,,A slave can never be more than that, huh?
+Dialogue: 0,0:15:19.98,0:15:21.55,Default,LAIOS,0,0,0,,Are you ready?
+Dialogue: 0,0:15:23.28,0:15:24.20,Default,KOGA,0,0,0,,Aye.
+Dialogue: 0,0:15:30.69,0:15:34.26,Default,NOEL,0,0,0,,Why'd you call me here out of the blue, Loki?
+Dialogue: 0,0:15:34.72,0:15:39.86,Default,LOKI,0,0,0,,You always pay well, boss, \Nso I figured I'd do you a favor.
+Dialogue: 0,0:15:40.63,0:15:44.60,Default,LOKI,0,0,0,,The Gambino family is after your life.
+Dialogue: 0,0:15:46.98,0:15:52.21,Default,NOEL,0,0,0,,So they believed the mayor of Mintz Village \Nand now they're coming for me?
+Dialogue: 0,0:15:52.21,0:15:55.04,Default,NOEL,0,0,0,,Ridiculous. First the drug stuff, now this.
+Dialogue: 0,0:15:55.04,0:15:57.03,Default,NOEL,0,0,0,,They must be insane.
+Dialogue: 0,0:15:57.48,0:16:02.50,Default,LOKI,0,0,0,,Right? Listen, their boss, \NAlbert Gambino, is a genuine lunatic.
+Dialogue: 0,0:16:02.50,0:16:04.18,Default,LOKI,0,0,0,,Don't bother trying to figure him out.
+Dialogue: 0,0:16:04.50,0:16:09.70,Default,NOEL,0,0,0,,I hear the last boss was a fine man. \NWhy pick this guy as his successor?
+Dialogue: 0,0:16:09.70,0:16:12.59,Default,LOKI,0,0,0,,Probably because he only had the one son.
+Dialogue: 0,0:16:12.59,0:16:15.97,Default,LOKI,0,0,0,,What's more, Albert was a bastard.
+Dialogue: 0,0:16:16.43,0:16:19.29,Default,LOKI,0,0,0,,The boss took him in as an adult.
+Dialogue: 0,0:16:19.83,0:16:21.88,Default,NOEL,0,0,0,,Makes sense.
+Dialogue: 0,0:16:21.88,0:16:23.35,Default,NOEL,0,0,0,,Wait, does that mean...
+Dialogue: 0,0:16:27.05,0:16:28.27,Default,NOEL,0,0,0,,{\i1}That aura...
+Dialogue: 0,0:16:28.63,0:16:31.23,Default,NOEL,0,0,0,,{\i1}Someone armed is approaching.
+Dialogue: 0,0:16:31.71,0:16:34.71,Default,NOEL,0,0,0,,Loki... did you sell me out?
+Dialogue: 0,0:16:37.32,0:16:39.16,Default,LOKI,0,0,0,,Sorry, boss.
+Dialogue: 0,0:16:39.16,0:16:43.27,Default,NOEL,0,0,0,,It's not very professional \Nfor a broker to entrap a customer.
+Dialogue: 0,0:16:43.27,0:16:49.60,Default,LOKI,0,0,0,,I get that, but I value my life. \NPlus, I got paid handsomely.
+Dialogue: 0,0:16:49.92,0:16:54.15,Default,LOKI,0,0,0,,I'll use the money to start over\N in another country.
+Dialogue: 0,0:16:54.15,0:16:59.14,Default,NOEL,0,0,0,,I see. But your plan fails \Nto account for one thing.
+Dialogue: 0,0:17:01.15,0:17:05.19,Default,NOEL,0,0,0,,There's no reason for me not to kill you.
+Dialogue: 0,0:17:05.65,0:17:07.19,Default,NOEL,0,0,0,,It's too bad.
+Dialogue: 0,0:17:07.19,0:17:09.46,Default,NOEL,0,0,0,,I didn't dislike you.
+Dialogue: 0,0:17:10.71,0:17:11.73,Default,LOKI,0,0,0,,Fancy that.
+Dialogue: 0,0:17:12.10,0:17:13.09,Default,LOKI,0,0,0,,The feeling's mutual.
+Dialogue: 0,0:17:14.05,0:17:16.91,Default,NOEL,0,0,0,,What happened to valuing your life?
+Dialogue: 0,0:17:16.91,0:17:19.71,Default,LOKI,0,0,0,,I do, but it hit me just now.
+Dialogue: 0,0:17:20.16,0:17:21.95,Default,LOKI,0,0,0,,I didn't just sell you out...
+Dialogue: 0,0:17:22.90,0:17:25.49,Default,LOKI,0,0,0,,I sold my pride and honor\N as an information broker.
+Dialogue: 0,0:17:36.43,0:17:39.72,Default,NOEL,0,0,0,,Get lost. I'll overlook what happened here.
+Dialogue: 0,0:17:40.97,0:17:43.93,Default,NOEL,0,0,0,,Oh, and you don't have to leave the capital.
+Dialogue: 0,0:17:44.52,0:17:47.34,Default,NOEL,0,0,0,,Because I'm going to crush the Gambino family.
+Dialogue: 0,0:17:48.27,0:17:51.27,Default,NOEL,0,0,0,,You can reclaim your pride here at home.
+Dialogue: 0,0:17:58.94,0:18:01.55,Default,LOKI,0,0,0,,Boss, you're crazy, man.
+Dialogue: 0,0:18:01.55,0:18:02.78,Default,NOEL,0,0,0,,Beat it already.
+Dialogue: 0,0:18:02.78,0:18:04.43,Default,NOEL,0,0,0,,You're in the way of the fight.
+Dialogue: 0,0:18:04.98,0:18:06.37,Default,LOKI,0,0,0,,I owe you one.
+Dialogue: 0,0:18:09.10,0:18:10.67,Default,NOEL,0,0,0,,{\i1}This battle stimulant potion...
+Dialogue: 0,0:18:11.14,0:18:13.09,Default,NOEL,0,0,0,,{\i1}It'll last for ten minutes.
+Dialogue: 0,0:18:13.09,0:18:16.20,Default,NOEL,0,0,0,,{\i1}The aftereffects suck,\Nbut it boosts my prowess big-time.
+Dialogue: 0,0:18:19.31,0:18:20.34,Default,NOEL,0,0,0,,{\i1}They're here.
+Dialogue: 0,0:18:25.01,0:18:27.73,Default,KOGA,0,0,0,,You're Noel Stollen?
+Dialogue: 0,0:18:28.61,0:18:32.19,Default,NOEL,0,0,0,,Yeah, I'm the Seeker you're after.
+Dialogue: 0,0:18:32.68,0:18:35.95,Default,NOEL,0,0,0,,Didn't expect you to be the Gambinos' hitman.
+Dialogue: 0,0:18:35.95,0:18:38.55,Default,NOEL,0,0,0,,Congrats. You've moved up in life.
+Dialogue: 0,0:18:38.55,0:18:41.66,Default,NOEL,0,0,0,,You've jumped ship to a better owner.
+Dialogue: 0,0:18:41.66,0:18:43.73,Default,KOGA,0,0,0,,None of yer business!
+Dialogue: 0,0:18:44.14,0:18:45.16,Default,NOEL,0,0,0,,Whatever.
+Dialogue: 0,0:18:45.68,0:18:47.94,Default,NOEL,0,0,0,,There'll be no interruptions this time.
+Dialogue: 0,0:18:47.94,0:18:50.87,Default,NOEL,0,0,0,,Let's pick up where we left off.
+Dialogue: 0,0:18:52.78,0:18:54.33,Default,NOEL,0,0,0,,Why won't you draw your sword?
+Dialogue: 0,0:18:55.44,0:18:58.67,Default,KOGA,0,0,0,,To tell the truth, I don't wanna fight ya.
+Dialogue: 0,0:18:59.99,0:19:02.72,Default,KOGA,0,0,0,,I owe you for that silver coin.
+Dialogue: 0,0:19:10.30,0:19:12.72,Default,NOEL,0,0,0,,So you'll let me go?
+Dialogue: 0,0:19:12.72,0:19:14.98,Default,NOEL,0,0,0,,Big talk for a mafia lapdog.
+Dialogue: 0,0:19:15.40,0:19:19.25,Default,KOGA,0,0,0,,True, I can't defy the don's orders...
+Dialogue: 0,0:19:19.25,0:19:21.95,Default,KOGA,0,0,0,,But I still have my pride and honor.
+Dialogue: 0,0:19:24.03,0:19:28.62,Default,KOGA,0,0,0,,The name's Koga Tsukishima!\NI'm a C-rank Longswordsman!
+Dialogue: 0,0:19:28.62,0:19:32.30,Default,KOGA,0,0,0,,I specialize in slash attacks! \NRemember that!
+Dialogue: 0,0:19:34.01,0:19:36.19,Default,NOEL,0,0,0,,{\i1}Did he just reveal his hand?
+Dialogue: 0,0:19:36.19,0:19:39.04,Default,NOEL,0,0,0,,{\i1}All to make this a fair fight?
+Dialogue: 0,0:19:39.58,0:19:41.28,Default,NOEL,0,0,0,,{\i1}Is this guy stupid?
+Dialogue: 0,0:19:42.18,0:19:43.37,Default,NOEL,0,0,0,,{\i1}Still...
+Dialogue: 0,0:19:44.21,0:19:47.72,Default,NOEL,0,0,0,,When someone introduces themselves, \Nit's only polite to return the favor.
+Dialogue: 0,0:19:48.00,0:19:50.31,Default,NOEL,0,0,0,,I'm Noel Stollen, Talker!
+Dialogue: 0,0:19:50.83,0:19:54.06,Default,NOEL,0,0,0,,I can use skills without \Nexpending my mana reserves!
+Dialogue: 0,0:19:54.75,0:19:59.98,Default,NOEL,0,0,0,,Also, I've inherited the will \Nand techniques of the great Overdeath!
+Dialogue: 0,0:20:00.51,0:20:01.88,Default,NOEL,0,0,0,,Now!
+Dialogue: 0,0:20:01.88,0:20:02.81,Default,KOGA,0,0,0,,It's on!
+Dialogue: 0,0:20:09.25,0:20:12.66,Default,NOEL,0,0,0,,{\i1}His speed and skill have \Nimproved by leaps and bounds.
+Dialogue: 0,0:20:13.00,0:20:15.71,Default,NOEL,0,0,0,,{\i1}So {\i0}this{\i1} is what he can do at full strength...
+Dialogue: 0,0:20:15.71,0:20:17.42,Default,NOEL,0,0,0,,Flame Bullet!
+Dialogue: 0,0:20:19.50,0:20:21.05,Default,KOGA,0,0,0,,Wh-What the?!
+Dialogue: 0,0:20:22.28,0:20:24.67,Default,NOEL,0,0,0,,{\i1}I don't know what Longswordsmen \Nare resistant to,
+Dialogue: 0,0:20:24.67,0:20:28.26,Default,NOEL,0,0,0,,{\i1}but any armed frontline class \Nshould be vulnerable to fire.
+Dialogue: 0,0:20:28.66,0:20:32.39,Default,NOEL,0,0,0,,{\i1}This might not kill him, \Nbut it'll still hurt him bad.
+Dialogue: 0,0:20:33.04,0:20:34.27,Default,NOEL,0,0,0,,{\i1}Victory is mine.
+Dialogue: 0,0:20:37.33,0:20:40.20,Default,NOEL,0,0,0,,{\i1}The fire from magic bullets \Ncan't be put out with a slash!
+Dialogue: 0,0:20:40.64,0:20:46.03,Default,NOEL,0,0,0,,{\i1}Did he cut the air itself to create a vacuum?!
+Dialogue: 0,0:20:59.96,0:21:04.17,Default,KOGA,0,0,0,,H-Hey! No aiming for the family jewels!
+Dialogue: 0,0:21:04.17,0:21:06.55,Default,KOGA,0,0,0,,Stop fightin' like a cheat!
+Dialogue: 0,0:21:06.55,0:21:09.60,Default,NOEL,0,0,0,,A cheat? Are you daft?
+Dialogue: 0,0:21:09.60,0:21:11.31,Default,NOEL,0,0,0,,We're dueling for our lives here.
+Dialogue: 0,0:21:11.72,0:21:14.88,Default,NOEL,0,0,0,,Eye rakes, low blows, biting...
+Dialogue: 0,0:21:15.31,0:21:16.84,Default,NOEL,0,0,0,,Anything goes!
+Dialogue: 0,0:21:17.82,0:21:19.27,Default,KOGA,0,0,0,,A flash?!
+Dialogue: 0,0:21:19.27,0:21:20.23,Default,NOEL,0,0,0,,Gotcha!
+Dialogue: 0,0:21:21.87,0:21:22.65,Default,KOGA,0,0,0,,Dance...
+Dialogue: 0,0:21:22.65,0:21:24.75,Default,KOGA,0,0,0,,Secret Blade: Tsubame Gaeshi!
+Dialogue: 0,0:21:34.27,0:21:38.58,Default,NOEL,0,0,0,,{\i1}He can freeze his slashes in the air \Nand release them when he wants?
+Dialogue: 0,0:21:38.58,0:21:41.79,Default,NOEL,0,0,0,,{\i1}Is that what he meant\Nabout specializing in slash attacks?!
+Dialogue: 0,0:21:43.67,0:21:44.63,Default,KOGA,0,0,0,,There!
+Dialogue: 0,0:21:48.34,0:21:49.30,Default,NOEL,0,0,0,,{\i1}Crap!
+Dialogue: 0,0:21:49.30,0:21:50.64,Default,KOGA,0,0,0,,I ain't done!
+Dialogue: 0,0:21:50.64,0:21:52.10,Default,NOEL,0,0,0,,Halt!
+Dialogue: 0,0:21:52.10,0:21:52.45,Default,Sign,0,0,0,,{\an8\fnImpact\fs48\fay-.1\shad0\blur3\c&HD1FFFB&\3c&H46E0F2&\pos(316.667,299.333)}STUN HOWL
+Dialogue: 0,0:21:55.65,0:21:56.68,Default,NOEL,0,0,0,,{\i1}This guy...
+Dialogue: 0,0:21:58.99,0:22:03.40,Default,NOEL,0,0,0,,{\i1}Stun Howl doesn't work on him!
+Dialogue: 0,0:23:35.03,0:23:40.04,Default,Sign,0,0,0,,{\an3\fs20\fnTimes New Roman\shad0\bord0\c&H7C7F7D&\b1\pos(564.308,279.993)}World {\b0}Without {\b1}Honor{\b0} or {\b1}Humanity
+

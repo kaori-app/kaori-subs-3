@@ -1,0 +1,334 @@
+[Script Info]
+Title: Crunchyroll
+Original Script: greeinc  [http://www.crunchyroll.com/user/greeinc]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+LayoutResX: 640
+LayoutResY: 360
+YCbCr Matrix: TV.709
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,20,20,18,0
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,18,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.91,0:00:03.96,Default,HAROLD,0,0,0,,I will now explain the rules.
+Dialogue: 0,0:00:04.87,0:00:10.25,Default,HAROLD,0,0,0,,The winner must defeat the dantalion, \Na beast with an abyssal depth rating of 8.
+Dialogue: 0,0:00:10.92,0:00:13.72,Default,HAROLD,0,0,0,,Are you familiar with dantalions?
+Dialogue: 0,0:00:13.72,0:00:16.18,Default,NOEL,0,0,0,,They can read people's minds.
+Dialogue: 0,0:00:16.68,0:00:18.43,Default,NOEL,0,0,0,,They basically look like big monkeys,
+Dialogue: 0,0:00:18.43,0:00:21.72,Default,NOEL,0,0,0,,and they read minds \Nwith the third eye on their foreheads.
+Dialogue: 0,0:00:22.14,0:00:24.64,Default,NOEL,0,0,0,,They have crafty, cruel personalities.
+Dialogue: 0,0:00:24.94,0:00:31.23,Default,NOEL,0,0,0,,Seekers who've failed to defeat them\Nin the past have been tortured to death.
+Dialogue: 0,0:00:31.61,0:00:34.57,Default,HAROLD,0,0,0,,That's enough.\NThank you for your description.
+Dialogue: 0,0:00:35.01,0:00:40.62,Default,HAROLD,0,0,0,,The Winged Knights and Blue Beyond \Nwill compete to slay one such beast.
+Dialogue: 0,0:00:40.62,0:00:45.71,Default,HAROLD,0,0,0,,Whoever successfully fells it first\N will be the victor.
+Dialogue: 0,0:00:45.71,0:00:51.34,Default,NOEL,0,0,0,,So it's cool if we take out the other party\Nbefore we go for the dantalion?
+Dialogue: 0,0:00:51.63,0:00:55.80,Default,KEIM,0,0,0,,As a principle, we don't kill people. \NThat has never changed.
+Dialogue: 0,0:00:55.80,0:00:58.30,Default,LEON,0,0,0,,It's part of our core creed as a group.
+Dialogue: 0,0:00:58.30,0:01:00.26,Default,HAROLD,0,0,0,,Rest assured.
+Dialogue: 0,0:01:00.26,0:01:04.77,Default,HAROLD,0,0,0,,While we permit interference, \Nmurder is against the rules.
+Dialogue: 0,0:01:05.06,0:01:09.36,Default,HAROLD,0,0,0,,Once an opponent is down, \Nany further attacks are forbidden.
+Dialogue: 0,0:01:09.36,0:01:13.03,Default,HAROLD,0,0,0,,If you choose to use restraints, \Ndo so where there are no beasts nearby.
+Dialogue: 0,0:01:13.03,0:01:15.53,Default,HAROLD,0,0,0,,Those are the rules.
+Dialogue: 0,0:01:15.82,0:01:20.28,Default,HAROLD,0,0,0,,Furthermore, I'll be using my skills\Nto monitor the Abyss during the test.
+Dialogue: 0,0:01:20.28,0:01:22.37,Default,HAROLD,0,0,0,,There will be no room for cheating.
+Dialogue: 0,0:01:22.37,0:01:24.29,Default,LEON,0,0,0,,No objections here.
+Dialogue: 0,0:01:24.70,0:01:30.33,Default,NOEL,0,0,0,,I want more clarification on the rules \Ngoverning interference {\i1}before{\i0} the test.
+Dialogue: 0,0:01:30.33,0:01:31.59,Default,HAROLD,0,0,0,,How do you mean?
+Dialogue: 0,0:01:31.59,0:01:36.47,Default,NOEL,0,0,0,,The other day, their elf nearly attacked me.
+Dialogue: 0,0:01:36.47,0:01:38.55,Default,NOEL,0,0,0,,I'm quite concerned for my safety.
+Dialogue: 0,0:01:38.97,0:01:41.14,Default,NOEL,0,0,0,,They might even set up an ambush.
+Dialogue: 0,0:01:41.14,0:01:45.06,Default,LEON,0,0,0,,Noel, we're very sorry about that night.
+Dialogue: 0,0:01:45.56,0:01:46.68,Default,LEON,0,0,0,,Please accept our apologies.
+Dialogue: 0,0:01:47.01,0:01:49.52,Default,NOEL,0,0,0,,You think I buy that?
+Dialogue: 0,0:01:50.77,0:01:52.65,Default,NOEL,0,0,0,,My request is simple.
+Dialogue: 0,0:01:53.02,0:01:56.61,Default,NOEL,0,0,0,,Instead of just forbidding \Nany interference before the test,
+Dialogue: 0,0:01:56.61,0:02:02.37,Default,NOEL,0,0,0,,make it, "All members must be present \Nand in tip-top shape on the day of the test."
+Dialogue: 0,0:02:03.58,0:02:07.08,Default,HAROLD,0,0,0,,Very well. We can add that to the rules.
+Dialogue: 0,0:02:07.75,0:02:12.84,Default,HAROLD,0,0,0,,Lastly, this test is a special case. \NIt will not happen again.
+Dialogue: 0,0:02:12.84,0:02:17.09,Default,HAROLD,0,0,0,,Therefore, we would like for you \Nto stake everything on this.
+Dialogue: 0,0:02:17.38,0:02:21.80,Default,HAROLD,0,0,0,,Whichever party loses the test will disband.
+Dialogue: 0,0:02:23.97,0:02:28.81,Default,HAROLD,0,0,0,,You will further be barred \Nfrom partying up again in the future.
+Dialogue: 0,0:02:29.27,0:02:32.94,Default,HAROLD,0,0,0,,Violate this, and your Seeker \Nqualifications will be revoked.
+Dialogue: 0,0:02:33.40,0:02:37.15,Default,HAROLD,0,0,0,,If you consent, please sign this pledge.
+Dialogue: 0,0:02:44.82,0:02:47.29,Default,HAROLD,0,0,0,,All right, both parties have now agreed.
+Dialogue: 0,0:02:47.29,0:02:50.04,Default,HAROLD,0,0,0,,The test will take place at noon \Nthree days from now.
+Dialogue: 0,0:02:50.50,0:02:56.00,Default,LEON,0,0,0,,Noel, this may sound arrogant, but we \Nhave you handily beat in terms of ability.
+Dialogue: 0,0:02:56.55,0:03:00.30,Default,LEON,0,0,0,,But it seems you have skills \Nthat defy conventional wisdom.
+Dialogue: 0,0:03:00.97,0:03:04.64,Default,LEON,0,0,0,,So we won't be holding back.\NWe'll fight with all we've got.
+Dialogue: 0,0:03:06.38,0:03:08.72,Default,NOEL,0,0,0,,Let me give you a useful piece of information.
+Dialogue: 0,0:03:09.98,0:03:14.44,Default,NOEL,0,0,0,,I recently ranked up and gained new powers.
+Dialogue: 0,0:03:15.23,0:03:19.40,Default,NOEL,0,0,0,,As a Strategist, I can practically see \Nthe future using my speedy calculations.
+Dialogue: 0,0:03:19.74,0:03:21.40,Default,LEON,0,0,0,,What of it?
+Dialogue: 0,0:03:21.40,0:03:22.86,Default,NOEL,0,0,0,,I see it now.
+Dialogue: 0,0:03:22.86,0:03:28.12,Default,NOEL,0,0,0,,After losing, you'll pathetically \Ncome crying to me.
+Dialogue: 0,0:03:30.16,0:03:33.29,Default,LEON,0,0,0,,We're looking forward to this, Blue Beyond.
+Dialogue: 0,0:05:05.97,0:05:09.68,Default,HAROLD,0,0,0,,Winged Knights and Blue Beyond...
+Dialogue: 0,0:05:10.01,0:05:13.89,Default,HAROLD,0,0,0,,I'm glad to see that you are \Nall here in one piece.
+Dialogue: 0,0:05:14.27,0:05:21.57,Default,HAROLD,0,0,0,,Both parties will venture into the Abyss \Nand defeat the dantalion at its core.
+Dialogue: 0,0:05:25.32,0:05:27.70,Default,HAROLD,0,0,0,,Now then, let the test begin!
+Dialogue: 0,0:05:37.37,0:05:38.70,Default,LEON,0,0,0,,Noel?
+Dialogue: 0,0:05:39.38,0:05:42.17,Default,LEON,0,0,0,,What exactly are you doing?
+Dialogue: 0,0:05:42.17,0:05:44.71,Default,NOEL,0,0,0,,Eating lunch, as you can see.
+Dialogue: 0,0:05:45.09,0:05:48.18,Default,LEON,0,0,0,,That makes no sense. This is a competition.
+Dialogue: 0,0:05:48.18,0:05:50.43,Default,LEON,0,0,0,,You don't have time to be eating.
+Dialogue: 0,0:05:50.43,0:05:56.23,Default,NOEL,0,0,0,,Haven't you heard "you can't fight on an \Nempty stomach" or "haste makes waste?"
+Dialogue: 0,0:05:56.23,0:05:57.02,Default,LEON,0,0,0,,Wha...
+Dialogue: 0,0:05:57.02,0:05:58.85,Default,LEON,0,0,0,,Y-You're such a...
+Dialogue: 0,0:05:58.85,0:06:02.82,Default,NOEL,0,0,0,,Since you're better and more experienced \Nthan us, you can make the first move.
+Dialogue: 0,0:06:02.82,0:06:04.27,Default,NOEL,0,0,0,,Go right on ahead.
+Dialogue: 0,0:06:05.03,0:06:06.44,Default,LEON,0,0,0,,Enough of your nonsense—
+Dialogue: 0,0:06:06.44,0:06:08.32,Default,KEIM,0,0,0,,Ignore him, Leon.
+Dialogue: 0,0:06:09.07,0:06:14.03,Default,KEIM,0,0,0,,We're being forced to compete against \Na rookie party. That's how things stand.
+Dialogue: 0,0:06:14.91,0:06:17.41,Default,KEIM,0,0,0,,We're the ones running out of time here.
+Dialogue: 0,0:06:18.41,0:06:19.42,Default,LEON,0,0,0,,You're right.
+Dialogue: 0,0:06:20.04,0:06:22.67,Default,LEON,0,0,0,,Noel, I'm disappointed in you.
+Dialogue: 0,0:06:30.76,0:06:33.35,Default,OPHELIA,0,0,0,,The vanguard will arrive in about five minutes.
+Dialogue: 0,0:06:33.60,0:06:35.93,Default,LEON,0,0,0,,All right, we'll fight them in this clearing.
+Dialogue: 0,0:06:35.93,0:06:38.10,Default,LEON,0,0,0,,Everyone prepare for battle.
+Dialogue: 0,0:06:38.10,0:06:40.27,Default,VACLAV,0,0,0,,Can I say something first?
+Dialogue: 0,0:06:40.73,0:06:47.10,Default,VACLAV,0,0,0,,I know this isn't the best time, but I need \Nto tell you before things get busy.
+Dialogue: 0,0:06:47.51,0:06:51.20,Default,VACLAV,0,0,0,,Noel Stollen came to see me the other day.
+Dialogue: 0,0:06:52.41,0:06:59.12,Default,VACLAV,0,0,0,,He spouted one miserable lie after another \Nand asked me to betray the Winged Knights.
+Dialogue: 0,0:06:59.12,0:07:00.29,Default,LEON,0,0,0,,What?
+Dialogue: 0,0:07:00.58,0:07:07.75,Default,VACLAV,0,0,0,,Naturally, I said no. But he may have \Napproached other members, too.
+Dialogue: 0,0:07:08.01,0:07:09.92,Default,OPHELIA,0,0,0,,He came to see me as well.
+Dialogue: 0,0:07:10.63,0:07:15.14,Default,OPHELIA,0,0,0,,O-Obviously, I turned him down! \NI mean, I could never betray you guys.
+Dialogue: 0,0:07:15.14,0:07:17.97,Default,KEIM,0,0,0,,Same here, actually.
+Dialogue: 0,0:07:18.97,0:07:20.06,Default,LEON,0,0,0,,You mean...
+Dialogue: 0,0:07:20.06,0:07:24.31,Default,LEON,0,0,0,,He tried to turn everyone except me?
+Dialogue: 0,0:07:24.31,0:07:28.40,Default,KEIM,0,0,0,,It's so stupid. We would \Nnever turn against our own.
+Dialogue: 0,0:07:28.40,0:07:34.41,Default,VACLAV,0,0,0,,He wasn't even making any sense. \NSaid that I would be free if I betrayed you.
+Dialogue: 0,0:07:34.41,0:07:39.50,Default,OPHELIA,0,0,0,,Right? It was so ridiculous, \Nit wasn't even funny.
+Dialogue: 0,0:07:40.16,0:07:45.92,Default,KEIM,0,0,0,,Forget about it. I bet he was trying \Nto distract us by making us suspicious.
+Dialogue: 0,0:07:45.92,0:07:48.96,Default,OPHELIA,0,0,0,,What a dirty way to operate.
+Dialogue: 0,0:07:48.96,0:07:51.63,Default,VACLAV,0,0,0,,I'm glad we could clear the air right now.
+Dialogue: 0,0:07:51.63,0:07:54.84,Default,KEIM,0,0,0,,Yeah. We'd never betray the Winged Knights...
+Dialogue: 0,0:07:54.84,0:07:57.93,Default,KEIM,0,0,0,,No, we'd never betray you, Leon.
+Dialogue: 0,0:07:59.39,0:08:00.60,Default,LEON,0,0,0,,I know that.
+Dialogue: 0,0:08:02.31,0:08:05.48,Default,OPHELIA,0,0,0,,The vanguard has picked up \Nthe pace. They'll be here soon.
+Dialogue: 0,0:08:07.52,0:08:09.27,Default,LEON,0,0,0,,Holy Shield!
+Dialogue: 0,0:08:16.49,0:08:19.45,Flashback,HAROLD,0,0,0,,Let me first say that was impressive.
+Dialogue: 0,0:08:19.45,0:08:20.54,Flashback,HAROLD,0,0,0,,However...
+Dialogue: 0,0:08:20.93,0:08:24.50,Flashback,HAROLD,0,0,0,,You went too far in sending\N these forged letters.
+Dialogue: 0,0:08:24.50,0:08:27.46,Flashback,NOEL,0,0,0,,Hey, you agreed to my plan.
+Dialogue: 0,0:08:27.75,0:08:32.42,Flashback,HAROLD,0,0,0,,I don't believe I agreed \Nto misappropriating the guild's name.
+Dialogue: 0,0:08:32.42,0:08:35.00,Flashback,NOEL,0,0,0,,What are you going to do, disqualify me?
+Dialogue: 0,0:08:36.26,0:08:39.76,Flashback,HAROLD,0,0,0,,What a rebellious boy you are.
+Dialogue: 0,0:08:39.76,0:08:40.89,Flashback,NOEL,0,0,0,,Gee, thanks.
+Dialogue: 0,0:08:42.32,0:08:43.81,Flashback,HAROLD,0,0,0,,Can you win?
+Dialogue: 0,0:08:43.81,0:08:49.40,Flashback,NOEL,0,0,0,,I will. This is the way Overdeath \Ntaught me to fight.
+Dialogue: 0,0:08:50.65,0:08:52.61,Default,KOGA,0,0,0,,Are ya sure about this?
+Dialogue: 0,0:08:53.01,0:08:57.32,Default,KOGA,0,0,0,,What if the Winged Knights defeat \Nthe dantalion while we're sittin' here?
+Dialogue: 0,0:08:57.74,0:09:00.83,Default,NOEL,0,0,0,,I told you, it's all part of the plan.
+Dialogue: 0,0:09:00.83,0:09:04.08,Default,NOEL,0,0,0,,Those guys are strong. \NThat's exactly why we need to be patient.
+Dialogue: 0,0:09:04.08,0:09:05.58,Default,ALMA,0,0,0,,What do you mean?
+Dialogue: 0,0:09:05.58,0:09:10.67,Default,NOEL,0,0,0,,Even among the Winged Knights, \NLeon is an excellent leader.
+Dialogue: 0,0:09:11.46,0:09:15.42,Default,NOEL,0,0,0,,He's not just strong. He has exceptional\N decision-making ability.
+Dialogue: 0,0:09:15.72,0:09:19.39,Default,NOEL,0,0,0,,What's more, he has a \Nunique skill called Angel Wings.
+Dialogue: 0,0:09:19.39,0:09:22.06,Default,NOEL,0,0,0,,He was born with an accelerated mana flow.
+Dialogue: 0,0:09:22.06,0:09:25.14,Default,NOEL,0,0,0,,He can activate skills\N at the speed of thought.
+Dialogue: 0,0:09:25.73,0:09:29.52,Default,NOEL,0,0,0,,It's a special gift bestowed \Nupon him by the heavens.
+Dialogue: 0,0:09:30.69,0:09:35.40,Default,NOEL,0,0,0,,However... there are times\N excellence can be a burden,
+Dialogue: 0,0:09:35.90,0:09:37.90,Default,NOEL,0,0,0,,especially given his personality.
+Dialogue: 0,0:09:37.90,0:09:39.24,Default,ALMA,0,0,0,,How come?
+Dialogue: 0,0:09:39.24,0:09:42.99,Default,NOEL,0,0,0,,Because he's obsessed with certain victory\N and the right way to do things.
+Dialogue: 0,0:09:42.99,0:09:45.00,Default,KOGA,0,0,0,,But what's wrong with that?
+Dialogue: 0,0:09:45.58,0:09:49.12,Default,NOEL,0,0,0,,The Winged Knights \Nwill demonstrate soon enough.
+Dialogue: 0,0:09:49.71,0:09:53.63,Default,NOEL,0,0,0,,Believe me, we will win. \NThere's no question about that.
+Dialogue: 0,0:09:57.72,0:09:59.51,Default,NOEL,0,0,0,,I've planted the seeds.
+Dialogue: 0,0:09:59.51,0:10:04.97,Default,NOEL,0,0,0,,I told everyone except Leon\N what's bound to happen.
+Dialogue: 0,0:10:05.85,0:10:08.69,Default,NOEL,0,0,0,,The Winged Knights will fall apart...
+Dialogue: 0,0:10:08.69,0:10:10.90,Default,NOEL,0,0,0,,because Leon is going to betray them.
+Dialogue: 0,0:10:12.02,0:10:15.03,Default,Sign,0,0,0,,{\an3\fs20\fnTimes New Roman\shad0\bord0\c&H7C7F7D&\b0\pos(572.249,235)}The {\b1}Price {\b0}of {\b1}Being Right
+Dialogue: 0,0:10:19.92,0:10:22.20,Flashback,KEIM,0,0,0,,What are you doing here?
+Dialogue: 0,0:10:22.20,0:10:27.20,Flashback,NOEL,0,0,0,,Don't bother threatening me. \NYou remember the rules, don't you?
+Dialogue: 0,0:10:27.20,0:10:30.29,Flashback,KEIM,0,0,0,,You don't think this is interference?
+Dialogue: 0,0:10:30.29,0:10:37.10,Flashback,NOEL,0,0,0,,Of course not. The rule was that all members \Nwould be present and in tip-top shape.
+Dialogue: 0,0:10:37.10,0:10:40.52,Flashback,NOEL,0,0,0,,Just approaching you in private \Ndoesn't violate that.
+Dialogue: 0,0:10:40.52,0:10:43.43,Flashback,NOEL,0,0,0,,So no trying to chase me off \Nwith violence, okay?
+Dialogue: 0,0:10:44.27,0:10:47.14,Flashback,KEIM,0,0,0,,Wait, is this why you requested that rule?
+Dialogue: 0,0:10:48.33,0:10:51.90,Flashback,NOEL,0,0,0,,Keim, betray the Winged Knights.
+Dialogue: 0,0:10:57.80,0:11:00.49,Flashback,KEIM,0,0,0,,Are you trying to make me \Nlaugh myself to death?
+Dialogue: 0,0:11:00.49,0:11:02.03,Flashback,NOEL,0,0,0,,I'm being serious.
+Dialogue: 0,0:11:02.03,0:11:04.83,Flashback,KEIM,0,0,0,,So, what do I get in return?
+Dialogue: 0,0:11:04.83,0:11:08.00,Flashback,KEIM,0,0,0,,Money? Power? Or is it women?
+Dialogue: 0,0:11:08.00,0:11:10.66,Flashback,NOEL,0,0,0,,Freedom. I'll set you free.
+Dialogue: 0,0:11:12.04,0:11:13.13,Flashback,KEIM,0,0,0,,Freedom?
+Dialogue: 0,0:11:13.13,0:11:16.96,Flashback,NOEL,0,0,0,,It can't be easy trying to keep up\N with someone so talented.
+Dialogue: 0,0:11:20.01,0:11:24.93,Flashback,NOEL,0,0,0,,Leon is a special Seeker. \NIncredibly special, even.
+Dialogue: 0,0:11:25.34,0:11:28.72,Flashback,NOEL,0,0,0,,As his lifelong friend, \Nyou know that better than anyone.
+Dialogue: 0,0:11:29.35,0:11:31.73,Flashback,NOEL,0,0,0,,The Winged Knights are lopsided.
+Dialogue: 0,0:11:31.73,0:11:37.19,Flashback,NOEL,0,0,0,,Even if you guys form a clan, \Nthe rest of you won't be able to keep up.
+Dialogue: 0,0:11:37.82,0:11:41.62,Flashback,NOEL,0,0,0,,No amount of hard work and effort \Ncan trump Leon's talent.
+Dialogue: 0,0:11:41.62,0:11:44.61,Flashback,NOEL,0,0,0,,All that awaits you is despair \Nat your own limitations.
+Dialogue: 0,0:11:45.19,0:11:46.16,Flashback,NOEL,0,0,0,,Keim...
+Dialogue: 0,0:11:46.45,0:11:49.66,Flashback,NOEL,0,0,0,,It's time to be free. This is your chance.
+Dialogue: 0,0:11:55.86,0:11:59.62,Flashback,KEIM,0,0,0,,You're right. We are lopsided.
+Dialogue: 0,0:12:00.12,0:12:05.93,Flashback,KEIM,0,0,0,,Still, I want to support him. \NThat's my job as his sworn brother.
+Dialogue: 0,0:12:05.93,0:12:08.51,Flashback,NOEL,0,0,0,,Are you really okay with that?
+Dialogue: 0,0:12:08.51,0:12:10.89,Flashback,KEIM,0,0,0,,I'm not looking for freedom.
+Dialogue: 0,0:12:11.81,0:12:16.15,Flashback,NOEL,0,0,0,,If you don't betray him, \NLeon will betray you first, you know?
+Dialogue: 0,0:12:28.12,0:12:29.91,Default,LEON,0,0,0,,Keim, get Vaclav!
+Dialogue: 0,0:12:29.91,0:12:30.83,Default,KAIM,0,0,0,,Got it!
+Dialogue: 0,0:12:30.83,0:12:32.12,Default,VACLAV,0,0,0,,Th-Thank you.
+Dialogue: 0,0:12:32.12,0:12:33.41,Default,LEON,0,0,0,,Ophelia, provide cover!
+Dialogue: 0,0:12:33.41,0:12:34.29,Default,OPHELIA,0,0,0,,Roger!
+Dialogue: 0,0:12:34.29,0:12:39.96,Default,DANTALION,0,0,0,,Toys! Toys! Lots of toys to play with!
+Dialogue: 0,0:12:40.50,0:12:44.17,Default,LEON,0,0,0,,{\i1}It's been an hour since\N we engaged the dantalion.
+Dialogue: 0,0:12:44.17,0:12:48.39,Default,LEON,0,0,0,,{\i1}We've taken out its kin, but we're \Nclearly at a disadvantage here.
+Dialogue: 0,0:12:49.64,0:12:53.14,Default,VACLAV,0,0,0,,Fire Element Causation: Phlogiston!
+Dialogue: 0,0:12:55.77,0:12:56.73,Default,VACLAV,0,0,0,,It read my attack?
+Dialogue: 0,0:12:57.69,0:12:58.44,Default,DANTALION,0,0,0,,Useless.
+Dialogue: 0,0:12:59.82,0:13:03.53,Default,LEON,0,0,0,,{\i1}A cursed monkey that can read minds... \NSurprise attacks won't work.
+Dialogue: 0,0:13:03.53,0:13:06.28,Default,LEON,0,0,0,,{\i1}But with my Angel Wings...
+Dialogue: 0,0:13:09.41,0:13:10.70,Default,LEON,0,0,0,,Divine Impact!
+Dialogue: 0,0:13:13.79,0:13:14.96,Default,LEON,0,0,0,,One more!
+Dialogue: 0,0:13:17.67,0:13:19.79,Default,LEON,0,0,0,,Everyone dodge!
+Dialogue: 0,0:13:25.59,0:13:28.71,Default,KOGA,0,0,0,,Noel, we're still not movin' out?
+Dialogue: 0,0:13:28.71,0:13:32.93,Default,NOEL,0,0,0,,Be patient until they do \Nall they can and learn their limits.
+Dialogue: 0,0:13:32.93,0:13:34.72,Default,NOEL,0,0,0,,That'll be our cue.
+Dialogue: 0,0:13:45.89,0:13:47.03,Default,LEON,0,0,0,,Ophelia!
+Dialogue: 0,0:13:48.03,0:13:52.66,Default,DANTALION,0,0,0,,Break my toys... little by little...
+Dialogue: 0,0:13:52.66,0:13:53.99,Default,DANTALION,0,0,0,,Fun!
+Dialogue: 0,0:13:53.99,0:13:55.70,Default,LEON,0,0,0,,Everyone retreat!
+Dialogue: 0,0:13:55.70,0:13:57.79,Default,LEON,0,0,0,,I'll hold it off!
+Dialogue: 0,0:13:57.79,0:13:59.11,Default,LEON,0,0,0,,Holy Shield!
+Dialogue: 0,0:13:59.11,0:14:00.38,Default,LEON,0,0,0,,Iron Will!
+Dialogue: 0,0:14:02.46,0:14:08.01,Default,DANTALION,0,0,0,,Toys strong. But only you really strong.
+Dialogue: 0,0:14:08.34,0:14:12.22,Default,DANTALION,0,0,0,,I see fear. Anxiety.
+Dialogue: 0,0:14:13.85,0:14:17.06,Default,LEON,0,0,0,,Such cheap provocation. \NYou're just a chimp after all.
+Dialogue: 0,0:14:17.06,0:14:19.39,Default,DANTALION,0,0,0,,Useless act strong!
+Dialogue: 0,0:14:19.39,0:14:23.40,Default,DANTALION,0,0,0,,I read your mind. You know you can't win.
+Dialogue: 0,0:14:23.40,0:14:25.90,Default,LEON,0,0,0,,No, we can't win right now!
+Dialogue: 0,0:14:25.90,0:14:28.86,Default,LEON,0,0,0,,But Seekers never give up!
+Dialogue: 0,0:14:29.40,0:14:32.07,Default,LEON,0,0,0,,We may lose the battle, but we'll win the war!
+Dialogue: 0,0:14:32.07,0:14:33.58,Default,LEON,0,0,0,,Invincible!
+Dialogue: 0,0:14:37.20,0:14:38.20,Default,NOEL,0,0,0,,Ooh.
+Dialogue: 0,0:14:40.32,0:14:43.14,Default,DANTALION,0,0,0,,Hey! Where you?
+Dialogue: 0,0:14:43.14,0:14:45.21,Default,DANTALION,0,0,0,,Hey! Hey!
+Dialogue: 0,0:14:48.06,0:14:49.15,Default,LEON,0,0,0,,Can you move it?
+Dialogue: 0,0:14:50.45,0:14:54.02,Default,OPHELIA,0,0,0,,I feel it, but I don't think I can use my bow.
+Dialogue: 0,0:14:54.02,0:14:55.51,Default,OPHELIA,0,0,0,,I'm so sorry, Leon.
+Dialogue: 0,0:14:55.51,0:14:58.68,Default,LEON,0,0,0,,Don't worry about it. We haven't lost yet.
+Dialogue: 0,0:15:00.81,0:15:01.98,Default,LEON,0,0,0,,Hey, guys...
+Dialogue: 0,0:15:01.98,0:15:04.94,Default,KEIM,0,0,0,,Listen up. I have a plan.
+Dialogue: 0,0:15:05.44,0:15:08.61,Default,KEIM,0,0,0,,I'll be the decoy and draw him out.
+Dialogue: 0,0:15:09.11,0:15:13.57,Default,KEIM,0,0,0,,When I do, use Seraphim Blade, \Nthe Knight class's ultimate skill.
+Dialogue: 0,0:15:14.91,0:15:17.16,Default,LEON,0,0,0,,No, that's too dangerous!
+Dialogue: 0,0:15:17.16,0:15:20.66,Default,KEIM,0,0,0,,Because it will use up all your mana?
+Dialogue: 0,0:15:20.66,0:15:24.13,Default,LEON,0,0,0,,No, the problem is its area of effect!
+Dialogue: 0,0:15:24.13,0:15:25.42,Default,LEON,0,0,0,,I'd hit you guys!
+Dialogue: 0,0:15:25.96,0:15:28.17,Default,KEIM,0,0,0,,That's why we need a decoy.
+Dialogue: 0,0:15:28.17,0:15:33.21,Default,KEIM,0,0,0,,Vaclav's barrier is concealing us \Nfrom any and all beasts,
+Dialogue: 0,0:15:33.63,0:15:38.89,Default,KEIM,0,0,0,,but any strong attack skill would collapse it.
+Dialogue: 0,0:15:38.89,0:15:40.39,Default,KEIM,0,0,0,,So sneak attacks are out.
+Dialogue: 0,0:15:40.70,0:15:41.89,Default,LEON,0,0,0,,But that doesn't mean...
+Dialogue: 0,0:15:41.89,0:15:44.44,Default,KEIM,0,0,0,,Think back to that battle, Leon.
+Dialogue: 0,0:15:44.44,0:15:47.94,Default,KEIM,0,0,0,,When we defeated that ajatar \Nand made a name for ourselves.
+Dialogue: 0,0:15:56.83,0:15:59.74,Default,DANTALION,0,0,0,,Hey! Hey!
+Dialogue: 0,0:15:59.74,0:16:03.96,Default,KEIM,0,0,0,,I'll lure him as far away as possible.
+Dialogue: 0,0:16:03.96,0:16:07.21,Default,KEIM,0,0,0,,Relax. This isn't a suicide\N mission or anything.
+Dialogue: 0,0:16:07.21,0:16:09.88,Default,KEIM,0,0,0,,I'll avoid the blast like I did back then.
+Dialogue: 0,0:16:09.88,0:16:12.17,Default,KEIM,0,0,0,,Trust me, Leon.
+Dialogue: 0,0:16:18.14,0:16:19.18,Default,LEON,0,0,0,,No.
+Dialogue: 0,0:16:19.54,0:16:21.52,Default,LEON,0,0,0,,This is different from last time.
+Dialogue: 0,0:16:22.02,0:16:23.82,Default,LEON,0,0,0,,The dantalion can read minds.
+Dialogue: 0,0:16:24.30,0:16:26.48,Default,LEON,0,0,0,,It'll realize instantly that you're a decoy.
+Dialogue: 0,0:16:26.48,0:16:29.94,Default,KEIM,0,0,0,,Then what do we do?! If we retreat, we lose.
+Dialogue: 0,0:16:29.94,0:16:33.78,Default,KEIM,0,0,0,,The Winged Knights will have to disbanded, \Nand we'll be forced apart.
+Dialogue: 0,0:16:34.57,0:16:35.86,Default,LEON,0,0,0,,There's another way.
+Dialogue: 0,0:16:36.74,0:16:38.78,Default,LEON,0,0,0,,There's one more possibility.
+Dialogue: 0,0:16:39.83,0:16:41.70,Default,LEON,0,0,0,,We join forces with Blue Beyond.
+Dialogue: 0,0:16:43.91,0:16:47.38,Default,LEON,0,0,0,,If we work with them, \Nwe can defeat the dantalion.
+Dialogue: 0,0:16:47.96,0:16:50.17,Default,LEON,0,0,0,,That way, we won't have to sacrifice anybody.
+Dialogue: 0,0:16:50.17,0:16:53.01,Default,OPHELIA,0,0,0,,W-Wait! Then what about the test?!
+Dialogue: 0,0:16:53.97,0:16:56.76,Default,LEON,0,0,0,,Let's just forget about the test.
+Dialogue: 0,0:16:57.53,0:16:59.97,Default,LEON,0,0,0,,If we band together to take out the beast,
+Dialogue: 0,0:17:00.60,0:17:05.35,Default,LEON,0,0,0,,we might not be approved as a clan, \Nbut we should be able to avoid disbandment.
+Dialogue: 0,0:17:08.12,0:17:12.86,Flashback,NOEL,0,0,0,,{\i1}If you don't betray him, \NLeon will betray you first, you know?
+Dialogue: 0,0:17:12.86,0:17:16.11,Default,OPHELIA,0,0,0,,No way... It's just like he said.
+Dialogue: 0,0:17:16.11,0:17:19.45,Default,VACLAV,0,0,0,,So this is what he meant.
+Dialogue: 0,0:17:19.91,0:17:20.58,Default,LEON,0,0,0,,What are you—
+Dialogue: 0,0:17:20.91,0:17:25.58,Default,KEIM,0,0,0,,Are you serious, Leon?! \NBlue Beyond is our enemy!
+Dialogue: 0,0:17:25.58,0:17:27.96,Default,KEIM,0,0,0,,We have to beat them! And you're saying...
+Dialogue: 0,0:17:27.96,0:17:29.29,Default,LEON,0,0,0,,What else can we do?!
+Dialogue: 0,0:17:29.66,0:17:33.14,Default,LEON,0,0,0,,I have to protect you all as leader! \NI can't sacrifice anyone!
+Dialogue: 0,0:17:33.14,0:17:35.51,Default,LEON,0,0,0,,It's the right call!
+Dialogue: 0,0:17:35.51,0:17:37.55,Default,KEIM,0,0,0,,You're always like this!
+Dialogue: 0,0:17:37.55,0:17:40.35,Default,KEIM,0,0,0,,Being {\i1}right{\i0}? Who cares about that right now?!
+Dialogue: 0,0:17:42.00,0:17:44.08,Default,LEON,0,0,0,,Calm down, Keim.
+Dialogue: 0,0:17:44.08,0:17:46.20,Default,LEON,0,0,0,,What's gotten into you? This isn't like you—
+Dialogue: 0,0:17:46.20,0:17:50.31,Default,KEIM,0,0,0,,I am calm! I'm thinking \Nabout us and our future!
+Dialogue: 0,0:17:50.90,0:17:52.27,Default,KEIM,0,0,0,,But you...
+Dialogue: 0,0:17:52.27,0:17:56.49,Default,KEIM,0,0,0,,You're saying you trust our enemy, \NNoel Stollen, over me?!
+Dialogue: 0,0:17:59.91,0:18:04.16,Default,LEON,0,0,0,,That's right. I do trust \NNoel over you right now.
+Dialogue: 0,0:18:06.12,0:18:07.29,Default,KEIM,0,0,0,,I see...
+Dialogue: 0,0:18:07.99,0:18:10.75,Default,KEIM,0,0,0,,So that's your answer.
+Dialogue: 0,0:18:17.01,0:18:19.22,Default,KEIM,0,0,0,,That bastard was right.
+Dialogue: 0,0:18:20.34,0:18:23.51,Default,KEIM,0,0,0,,You really were the traitor.
+Dialogue: 0,0:18:25.74,0:18:29.10,Default,KEIM,0,0,0,,Don't worry. I avoided your vitals.
+Dialogue: 0,0:18:33.19,0:18:35.42,Default,LEON,0,0,0,,Keim...
+Dialogue: 0,0:18:35.42,0:18:39.07,Default,KEIM,0,0,0,,I've always been jealous of you, Leon.
+Dialogue: 0,0:18:39.74,0:18:42.91,Default,KEIM,0,0,0,,I hated that you were blessed \Nwith talent and I wasn't.
+Dialogue: 0,0:18:44.03,0:18:47.83,Default,KEIM,0,0,0,,But you're my friend. \NYou're like my little brother.
+Dialogue: 0,0:18:48.54,0:18:52.42,Default,KEIM,0,0,0,,And I thought you trusted me, \Nso I always stuck by you.
+Dialogue: 0,0:18:53.08,0:18:59.01,Default,KEIM,0,0,0,,I wasn't even afraid to give my life for you.
+Dialogue: 0,0:19:00.68,0:19:04.10,Default,KEIM,0,0,0,,But no more. I can't do it anymore.
+Dialogue: 0,0:19:04.81,0:19:08.47,Default,KEIM,0,0,0,,I... want to be free.
+Dialogue: 0,0:19:10.31,0:19:12.02,Default,DANTALION,0,0,0,,Found you!
+Dialogue: 0,0:19:15.44,0:19:20.49,Default,NOEL,0,0,0,,Good work clearing the way \Nfor us, Winged Knights.
+Dialogue: 0,0:19:21.95,0:19:27.66,Default,DANTALION,0,0,0,,Toys, toys! New toys!
+Dialogue: 0,0:19:27.66,0:19:32.21,Default,NOEL,0,0,0,,Nice to meet you, dantalion. \NMy name is Noel Stollen.
+Dialogue: 0,0:19:32.21,0:19:36.04,Default,DANTALION,0,0,0,,Noel! Noel! My toy!
+Dialogue: 0,0:19:36.04,0:19:40.05,Default,NOEL,0,0,0,,Sorry, but I'm not here to be your plaything.
+Dialogue: 0,0:19:40.42,0:19:43.43,Default,NOEL,0,0,0,,We're fighting to the death,\N you stupid chimp!
+Dialogue: 0,0:19:46.68,0:19:48.14,Default,NOEL,0,0,0,,Do it, Koga!
+Dialogue: 0,0:19:47.01,0:19:47.76,Default,SIGN,0,0,0,,{\an8\fad(600,340)\shad0\fs20\an8\fnTimes New Roman\b1\fs36\c&H39507B&\3c&H9AF9F5&\pos(172,27.143)}BATTLE VOICE
+Dialogue: 0,0:19:48.14,0:19:49.18,Default,KOGA,0,0,0,,Aye!
+Dialogue: 0,0:19:54.02,0:19:56.36,Default,DANTALION,0,0,0,,You guys... How?
+Dialogue: 0,0:19:56.73,0:19:58.57,Default,NOEL,0,0,0,,Just like we practiced.
+Dialogue: 0,0:19:58.57,0:20:00.36,Default,KOGA,0,0,0,,Calm and Serene.
+Dialogue: 0,0:20:03.66,0:20:04.86,Default,DANTALION,0,0,0,,{\i1}How?
+Dialogue: 0,0:20:04.86,0:20:09.41,Default,DANTALION,0,0,0,,{\i1}Same time as think, attack comes!
+Dialogue: 0,0:20:09.83,0:20:15.83,Default,NOEL,0,0,0,,{\i1}Only Leon can use Angel Wings, a unique \Nability that activates skills instantly.
+Dialogue: 0,0:20:16.60,0:20:23.13,Default,NOEL,0,0,0,,{\i1}But we trained using Link so that \NKoga could attack with a blank mind.
+Dialogue: 0,0:20:18.17,0:20:23.13,Default,SIGN,0,0,0,,{\i1}{\fad(609,0)\blur1\an8\fnCourier New\fs48\b1\shad0\c&HDFFF95&\3c&HE9F4EA&}MIND\h\h\hLINK
+Dialogue: 0,0:20:25.43,0:20:27.01,Default,NOEL,0,0,0,,Garmr Bullet!
+Dialogue: 0,0:20:31.14,0:20:33.64,Default,NOEL,0,0,0,,Now {\i1}that's{\i0} a ten million fil bullet!
+Dialogue: 0,0:20:34.20,0:20:36.94,Default,DANTALION,0,0,0,,You... How?
+Dialogue: 0,0:20:36.94,0:20:42.36,Default,DANTALION,0,0,0,,You think... but I can't read?
+Dialogue: 0,0:20:42.81,0:20:48.94,Default,NOEL,0,0,0,,{\i1}Strategist's cognitive speed far\N outstrips a dantalion's capabilities.
+Dialogue: 0,0:20:48.94,0:20:52.95,Default,NOEL,0,0,0,,{\i1}I can think so fast that it \Ncan't understand my thoughts.
+Dialogue: 0,0:20:53.33,0:20:57.29,Default,NOEL,0,0,0,,Turns out you're my toy, huh?
+Dialogue: 0,0:20:57.29,0:20:59.88,Default,DANTALION,0,0,0,,Kill! Kill! Kill!
+Dialogue: 0,0:20:59.88,0:21:02.26,Default,DANTALION,0,0,0,,Kill you!
+Dialogue: 0,0:21:02.63,0:21:03.55,Default,NOEL,0,0,0,,Koga!
+Dialogue: 0,0:21:03.55,0:21:05.22,Default,KOGA,0,0,0,,Crazy Cherry Blossoms!
+Dialogue: 0,0:21:06.76,0:21:08.18,Default,NOEL,0,0,0,,Saw that coming.
+Dialogue: 0,0:21:13.43,0:21:16.73,Default,DANTALION,0,0,0,,{\i1}Many thoughts... Head hurt!
+Dialogue: 0,0:21:16.73,0:21:21.16,Default,NOEL,0,0,0,,I switched my high-speed thinking \Nto high-speed parallel thoughts.
+Dialogue: 0,0:21:21.16,0:21:25.40,Default,NOEL,0,0,0,,For you, that must be like a massive crowd \Nall screaming into you ears.
+Dialogue: 0,0:21:31.28,0:21:34.75,Default,DANTALION,0,0,0,,You pay...
+Dialogue: 0,0:21:34.75,0:21:37.50,Default,DANTALION,0,0,0,,You pay!
+Dialogue: 0,0:21:40.17,0:21:44.76,Default,DANTALION,0,0,0,,N-Now head no hurt!
+Dialogue: 0,0:21:47.22,0:21:49.20,Default,DANTALION,0,0,0,,Die!
+Dialogue: 0,0:21:49.20,0:21:51.80,Default,NOEL,0,0,0,,Your orders: strike it dead, Alma!
+Dialogue: 0,0:21:51.80,0:21:52.89,Default,ALMA,0,0,0,,On it.
+Dialogue: 0,0:21:54.60,0:21:56.81,Default,ALMA,0,0,0,,Accel: Duodecuple!
+Dialogue: 0,0:23:35.03,0:23:40.04,Default,Sign,0,0,0,,{\an3\fs20\fnTimes New Roman\shad0\bord0\c&H7C7F7D&\b0\pos(570,260)}The {\b1}Snake {\b0}Has {\b1}Wings
+

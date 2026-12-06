@@ -1,0 +1,344 @@
+[Script Info]
+Title: Crunchyroll
+Original Script: greeinc  [http://www.crunchyroll.com/user/greeinc]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+LayoutResX: 640
+LayoutResY: 360
+YCbCr Matrix: TV.709
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,20,20,18,0
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,18,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.02,0:00:05.19,Default,LAIOS,0,0,0,,Fight him in single combat.
+Dialogue: 0,0:00:05.19,0:00:08.88,Default,LAIOS,0,0,0,,Win the duel, and we'll officially \Nrecognize you as our boss.
+Dialogue: 0,0:00:08.88,0:00:11.46,Default,ALBERT,0,0,0,,A-A duel?
+Dialogue: 0,0:00:11.46,0:00:12.87,Default,ALBERT,0,0,0,,Don't be ridiculous!
+Dialogue: 0,0:00:12.87,0:00:16.13,Default,ALBERT,0,0,0,,You want me to fight that asshole?!
+Dialogue: 0,0:00:16.13,0:00:19.15,Default,LAOIS,0,0,0,,You don't need to fight yourself.
+Dialogue: 0,0:00:19.15,0:00:21.81,Default,LAOIS,0,0,0,,You can choose someone to represent you.
+Dialogue: 0,0:00:22.36,0:00:24.77,Default,LAOIS,0,0,0,,You may select any one of us.
+Dialogue: 0,0:00:25.15,0:00:29.44,Default,ALBERT,0,0,0,,Why should I?! I'm Albert Gambino!
+Dialogue: 0,0:00:29.44,0:00:32.68,Default,ALBERT,0,0,0,,I don't have to listen to anything you say!
+Dialogue: 0,0:00:33.15,0:00:35.20,Default,FINOCCHIO,0,0,0,,Pathetic.
+Dialogue: 0,0:00:35.20,0:00:37.62,Default,FINOCCHIO,0,0,0,,Accept your fate already.
+Dialogue: 0,0:00:37.97,0:00:41.58,Default,FINOCCHIO,0,0,0,,You're embarrassing me as part of the family.
+Dialogue: 0,0:00:41.90,0:00:44.54,Default,ALBERT,0,0,0,,Finocchio Barzini?
+Dialogue: 0,0:00:44.87,0:00:46.86,Default,FINOCCHIO,0,0,0,,Wow, where is the respect?
+Dialogue: 0,0:00:46.86,0:00:50.50,Default,FINOCCHIO,0,0,0,,Kindly address me as\N {\i1}Miss{\i0} Finocchio, won't you?
+Dialogue: 0,0:00:50.50,0:00:52.50,Default,ALBERT,0,0,0,,Wh-Why are you here?
+Dialogue: 0,0:00:52.50,0:00:54.01,Default,FINOCCHIO,0,0,0,,Why, you ask?
+Dialogue: 0,0:00:55.17,0:00:59.76,Default,FINOCCHIO,0,0,0,,To serve as witness for the duel, of course.
+Dialogue: 0,0:01:00.03,0:01:01.81,Default,ALBERT,0,0,0,,A witness?
+Dialogue: 0,0:01:01.81,0:01:04.80,Default,NOEL,0,0,0,,{\i1}Of course, I'm the one \Nwho called Finocchio here.
+Dialogue: 0,0:01:05.45,0:01:11.43,Default,NOEL,0,0,0,,{\i1}He's been itching to take Gambino out for \Ntarnishing the family name peddling that drug.
+Dialogue: 0,0:01:11.43,0:01:13.44,Default,NOEL,0,0,0,,{\i1}So this is just what the doctor ordered.
+Dialogue: 0,0:01:14.03,0:01:20.45,Default,NOEL,0,0,0,,{\i1}If I sink Albert in this duel, \NI get a 50 million fil payout from Finocchio.
+Dialogue: 0,0:01:20.70,0:01:23.17,Default,ALBERT,0,0,0,,I-I see! I get it now!
+Dialogue: 0,0:01:23.17,0:01:26.10,Default,ALBERT,0,0,0,,You're the one behind this, you mad clown!
+Dialogue: 0,0:01:26.10,0:01:30.66,Default,FINOCCHIO,0,0,0,,Don't get the wrong idea, silly.\NI haven't lifted a finger.
+Dialogue: 0,0:01:30.66,0:01:33.51,Default,FINOCCHIO,0,0,0,,It was Noel here who ensnared you.
+Dialogue: 0,0:01:33.51,0:01:35.82,Default,ALBERT,0,0,0,,Yeah, right! I don't believe it!
+Dialogue: 0,0:01:35.82,0:01:37.82,Default,FINOCCHIO,0,0,0,,Suit yourself.
+Dialogue: 0,0:01:37.82,0:01:41.97,Default,FINOCCHIO,0,0,0,,But make it quick\N and pick your proxy already.
+Dialogue: 0,0:01:41.97,0:01:44.52,Default,FINOCCHIO,0,0,0,,I have a tight schedule.
+Dialogue: 0,0:01:44.90,0:01:49.19,Default,ALBERT,0,0,0,,I'm not agreeing to a duel! \NYou can't just decide—
+Dialogue: 0,0:01:49.19,0:01:53.55,Default,FINOCCHIO,0,0,0,,We're well beyond such blithering, \Nyou piece of shit!
+Dialogue: 0,0:01:53.55,0:01:57.44,Default,FINOCCHIO,0,0,0,,If you're part of this family, \Nhurry up and buck up!
+Dialogue: 0,0:01:57.44,0:02:03.66,Default,FINOCCHIO,0,0,0,,Or are you prepared for the consequences \Nif you keep disgracing yourself?!
+Dialogue: 0,0:02:04.29,0:02:09.67,Default,ALBERT,0,0,0,,F-Fine. But if my representative wins...
+Dialogue: 0,0:02:09.67,0:02:14.54,Default,FINOCCHIO,0,0,0,,That's right! I'll acknowledge you \Nas the boss of the Gambinos.
+Dialogue: 0,0:02:14.54,0:02:20.28,Default,FINOCCHIO,0,0,0,,And not only that, but I'll even ask the don \Nto overlook the whole Seeker tavern mess.
+Dialogue: 0,0:02:22.09,0:02:24.60,Default,FINOCCHIO,0,0,0,,So, who will it be?
+Dialogue: 0,0:02:28.87,0:02:30.48,Default,ALBERT,0,0,0,,Koga! You do it!
+Dialogue: 0,0:02:30.48,0:02:32.31,Default,ALBERT,0,0,0,,You will fight for me!
+Dialogue: 0,0:02:32.72,0:02:35.99,Default,ALMA,0,0,0,,He went for that guy, just like you said.
+Dialogue: 0,0:02:35.99,0:02:40.08,Default,NOEL,0,0,0,,Yeah, Koga's bound to him \Nby an oath of subordination.
+Dialogue: 0,0:02:40.08,0:02:43.53,Default,NOEL,0,0,0,,He can't betray him, unlike the others.
+Dialogue: 0,0:02:43.53,0:02:45.90,Default,ALMA,0,0,0,,Now I get to kill him...
+Dialogue: 0,0:02:46.54,0:02:49.14,Default,NOEL,0,0,0,,Sorry. I'll take care of him.
+Dialogue: 0,0:02:49.14,0:02:51.16,Default,ALMA,0,0,0,,Huh?! What are you saying?!
+Dialogue: 0,0:02:51.16,0:02:52.12,Default,ALMA,0,0,0,,You can't beat him!
+Dialogue: 0,0:02:52.12,0:02:56.59,Default,NOEL,0,0,0,,If that's what you think, \Nyou've got a long way to go.
+Dialogue: 0,0:03:00.51,0:03:02.99,Default,NOEL,0,0,0,,Just sit tight and wait.
+Dialogue: 0,0:04:40.67,0:04:43.25,Default,NOEL,0,0,0,,Third time's the charm, huh?
+Dialogue: 0,0:04:44.70,0:04:47.07,Default,KOGA,0,0,0,,{\i1}Yeah, it's that look in yer eyes.
+Dialogue: 0,0:04:47.76,0:04:51.64,Default,KOGA,0,0,0,,{\i1}You think you've won \Neven before the battle's begun.
+Dialogue: 0,0:04:52.31,0:04:56.68,Default,KOGA,0,0,0,,{\i1}You believe yer stronger, \Nand no one can tell you otherwise.
+Dialogue: 0,0:04:57.58,0:04:58.96,Default,KOGA,0,0,0,,{\i1}That's why I...
+Dialogue: 0,0:04:59.22,0:05:05.48,Default,NOEL,0,0,0,,Well, you sure look ready. But there's \Nnothing in this for you even if you win.
+Dialogue: 0,0:05:05.48,0:05:06.80,Default,KOGA,0,0,0,,Don't care.
+Dialogue: 0,0:05:07.14,0:05:10.18,Default,KOGA,0,0,0,,I'm just glad I get to fight ya.
+Dialogue: 0,0:05:11.18,0:05:12.68,Default,NOEL,0,0,0,,High hopes for me.
+Dialogue: 0,0:05:13.02,0:05:18.90,Default,KOGA,0,0,0,,If yer rarin' for a rematch... \Nyou've got somethin' up yer sleeve, doncha?
+Dialogue: 0,0:05:19.35,0:05:21.90,Default,KOGA,0,0,0,,I may be dumb, but even I can tell.
+Dialogue: 0,0:05:21.90,0:05:23.44,Default,KOGA,0,0,0,,And I can't wait to see it.
+Dialogue: 0,0:05:24.68,0:05:27.48,Default,NOEL,0,0,0,,You won't be calling me a coward anymore.
+Dialogue: 0,0:05:27.48,0:05:30.16,Default,NOEL,0,0,0,,Better come at me ready to kill, too!
+Dialogue: 0,0:05:30.16,0:05:33.47,Default,KOGA,0,0,0,,Yeah, third time's the charm.
+Dialogue: 0,0:05:36.87,0:05:39.25,Default,FINOCCHIO,0,0,0,,Ready? Let's have a nice, clean fight!
+Dialogue: 0,0:05:41.54,0:05:42.63,Default,NOEL,0,0,0,,Ice Bullet!
+Dialogue: 0,0:05:42.63,0:05:44.09,Default,KOGA,0,0,0,,Crazy Cherry Blossoms!
+Dialogue: 0,0:05:46.63,0:05:50.82,Default,FINOCCHIO,0,0,0,,Aw, I can't see anything like this.
+Dialogue: 0,0:05:50.82,0:05:51.97,Default,FINOCCHIO,0,0,0,,Also, that's cold!
+Dialogue: 0,0:05:54.18,0:05:58.22,Default,HENCHMAN1,0,0,0,,Chief, are you really sure about this?
+Dialogue: 0,0:05:58.22,0:06:01.15,Default,LAOIS,0,0,0,,Yeah, I trust him.
+Dialogue: 0,0:06:01.15,0:06:03.81,Default,ALBERT,0,0,0,,{\i1}Heh, it's all good.
+Dialogue: 0,0:06:03.81,0:06:06.08,Default,ALBERT,0,0,0,,{\i1}He's acting tough, but he's just a Talker.
+Dialogue: 0,0:06:06.08,0:06:08.64,Default,ALBERT,0,0,0,,{\i1}The weakest class. He has no chance.
+Dialogue: 0,0:06:22.92,0:06:26.00,Default,NOEL,0,0,0,,{\i1}That stance! That's Iai Flash.
+Dialogue: 0,0:06:26.00,0:06:30.38,Default,NOEL,0,0,0,,{\i1}It increases his attack power\Nseveralfold upon drawing his sword.
+Dialogue: 0,0:06:30.38,0:06:33.49,Default,NOEL,0,0,0,,{\i1}If I get too close, \Nhe'll cut me right in half.
+Dialogue: 0,0:06:34.51,0:06:36.81,Default,NOEL,0,0,0,,{\i1}But there's nothing to fear.
+Dialogue: 0,0:06:37.35,0:06:40.22,Default,NOEL,0,0,0,,{\i1}I've already planted the seeds.
+Dialogue: 0,0:06:40.22,0:06:43.55,Default,NOEL,0,0,0,,{\i1}By Koga's own words, no less.
+Dialogue: 0,0:06:44.39,0:06:46.65,Flashback,KOGA,0,0,0,,{\i1}You've got somethin' up yer sleeve, doncha?
+Dialogue: 0,0:06:49.57,0:06:53.62,Default,NOEL,0,0,0,,It's out of ammo. Let's finish this now.
+Dialogue: 0,0:06:53.62,0:06:56.92,Default,NOEL,0,0,0,,But first, I have a sweet tip for you.
+Dialogue: 0,0:06:56.92,0:06:58.54,Default,KOGA,0,0,0,,What? Tell me.
+Dialogue: 0,0:07:00.75,0:07:05.25,Default,NOEL,0,0,0,,You can use orange peels \Nto scrub out stubborn grease stains.
+Dialogue: 0,0:07:06.88,0:07:09.01,Default,KOGA,0,0,0,,Huh?! What's that supposed to—
+Dialogue: 0,0:07:09.01,0:07:10.22,Default,NOEL,0,0,0,,{\i1}Gotcha!
+Dialogue: 0,0:07:10.71,0:07:12.24,Default,NOEL,0,0,0,,{\i1}He thinks I'm up to something...
+Dialogue: 0,0:07:12.68,0:07:16.43,Default,NOEL,0,0,0,,{\i1}That wariness will slow his reaction.
+Dialogue: 0,0:07:20.23,0:07:22.98,Default,NOEL,0,0,0,,{\i1}You can have my right arm!
+Dialogue: 0,0:07:23.44,0:07:27.44,Default,KOGA,0,0,0,,{\i1}He clenched his muscles \Nto grab my sword? Is he mad?!
+Dialogue: 0,0:07:33.32,0:07:35.78,Default,KOGA,0,0,0,,Don't you look down on me!
+Dialogue: 0,0:07:39.19,0:07:41.46,Default,KOGA,0,0,0,,{\i1}What did I just...
+Dialogue: 0,0:07:45.16,0:07:49.34,Default,NOEL,0,0,0,,I never said {\i1}I{\i0} was out of ammo. Just my gun.
+Dialogue: 0,0:07:50.80,0:07:57.51,Default,KOGA,0,0,0,,{\i1}You put yer plan in action \Nthe moment the battle began?
+Dialogue: 0,0:07:58.37,0:07:59.88,Default,KOGA,0,0,0,,{\i1}This guy...
+Dialogue: 0,0:08:00.26,0:08:01.23,Default,NOEL,0,0,0,,Roaring Thunder.
+Dialogue: 0,0:08:08.73,0:08:09.98,Default,KOGA,0,0,0,,{\i1}He's strong.
+Dialogue: 0,0:08:12.79,0:08:16.56,Default,KOGA,0,0,0,,{\i1}Ever since I was a kid, \NI've been afraid of fighting back.
+Dialogue: 0,0:08:16.56,0:08:18.91,Default,KOGA,0,0,0,,{\i1}I was a plague. Nobody wanted me.
+Dialogue: 0,0:08:20.00,0:08:24.09,Default,KOGA,0,0,0,,{\i1}Nobody expected anything from me, \Nand I couldn't expect anything from them.
+Dialogue: 0,0:08:24.77,0:08:28.25,Default,KOGA,0,0,0,,{\i1}I was a loser from the moment I was born.
+Dialogue: 0,0:08:29.28,0:08:33.22,Default,KOGA,0,0,0,,{\i1}After becoming a gladiator, \NI had to fight just to stay alive.
+Dialogue: 0,0:08:33.63,0:08:38.35,Default,KOGA,0,0,0,,{\i1}Funnily enough, those battles \Nto the death made me stronger.
+Dialogue: 0,0:08:38.89,0:08:44.18,Default,KOGA,0,0,0,,{\i1}Yet no matter how skilled I got, \NI was still weak deep down.
+Dialogue: 0,0:08:45.17,0:08:48.77,Default,KOGA,0,0,0,,{\i1}And because I was so weak, \NI could only ever do as I was told...
+Dialogue: 0,0:08:49.28,0:08:52.00,Default,FINOCCHIO,0,0,0,,Our winner is Noel Stollen!
+Dialogue: 0,0:08:55.76,0:08:58.54,Default,KOGA,0,0,0,,{\i1}But Noel, you're different.
+Dialogue: 0,0:09:00.01,0:09:05.29,Default,KOGA,0,0,0,,{\i1}Yer a Talker, the weakest class, \Nbut yer always so tough.
+Dialogue: 0,0:09:06.25,0:09:07.87,Default,KOGA,0,0,0,,{\i1}Yer eyes show total faith in yerself.
+Dialogue: 0,0:09:08.38,0:09:11.85,Default,KOGA,0,0,0,,{\i1}What did ya have to sacrifice for that?
+Dialogue: 0,0:09:12.54,0:09:17.05,Default,KOGA,0,0,0,,{\i1}Tell me, Noel. If I were more like you...
+Dialogue: 0,0:09:17.75,0:09:20.29,Default,KOGA,0,0,0,,{\i1}Could I have fought for my own freedom?
+Dialogue: 0,0:09:21.05,0:09:23.56,Default,KOGA,0,0,0,,{\i1}Could I have stood up to my father?
+Dialogue: 0,0:09:24.56,0:09:28.42,Default,KOGA,0,0,0,,{\i1}Could I have screamed for love?
+Dialogue: 0,0:09:29.36,0:09:30.91,Default,KOGA,0,0,0,,{\i1}I finally get it.
+Dialogue: 0,0:09:32.16,0:09:38.61,Default,KOGA,0,0,0,,{\i1}Noel, I've always wanted \Nto be strong the way you are.
+Dialogue: 0,0:09:40.77,0:09:43.20,Default,FINOCCHIO,0,0,0,,Well, that's that.
+Dialogue: 0,0:09:43.47,0:09:47.01,Default,NOEL,0,0,0,,I did my job. Do whatever you want from here.
+Dialogue: 0,0:09:47.01,0:09:48.92,Default,LAOIS,0,0,0,,That was a fine battle.
+Dialogue: 0,0:09:49.28,0:09:52.04,Default,LAOIS,0,0,0,,You are a man among men.
+Dialogue: 0,0:09:52.04,0:09:53.76,Default,NOEL,0,0,0,,Gee, thanks.
+Dialogue: 0,0:09:53.76,0:09:55.36,Default,LAOIS,0,0,0,,I owe you one.
+Dialogue: 0,0:09:55.36,0:09:58.10,Default,LAOIS,0,0,0,,If you're ever in trouble, come see me.
+Dialogue: 0,0:09:56.92,0:10:01.89,Default,NOEL,0,0,0,,{\an8}Yeah, no. I don't need your family's help.
+Dialogue: 0,0:10:02.79,0:10:04.56,Default,LAOIS,0,0,0,,Noel Stollen...
+Dialogue: 0,0:10:07.12,0:10:08.31,Default,LAOIS,0,0,0,,I get it now.
+Dialogue: 0,0:10:08.93,0:10:12.80,Default,LAOIS,0,0,0,,I can see why you're so taken by him, Koga.
+Dialogue: 0,0:10:18.15,0:10:20.23,Default,ALMA,0,0,0,,Noel, you are seriously an idiot.
+Dialogue: 0,0:10:20.23,0:10:21.89,Default,NOEL,0,0,0,,Ow, ow, ow! Ouch!
+Dialogue: 0,0:10:21.89,0:10:26.84,Default,ALMA,0,0,0,,Roaring Thunder, a strong kick to the chest \Nto cause a cardiac concussion...
+Dialogue: 0,0:10:27.71,0:10:30.19,Default,ALMA,0,0,0,,That was way too risky against a frontliner!
+Dialogue: 0,0:10:30.19,0:10:32.17,Default,NOEL,0,0,0,,Whatever. I won.
+Dialogue: 0,0:10:32.45,0:10:34.43,Default,ALMA,0,0,0,,That's not the issue.
+Dialogue: 0,0:10:34.43,0:10:38.42,Default,ALMA,0,0,0,,I'm your partner. And fighting's {\i1}my{\i0} job.
+Dialogue: 0,0:10:38.42,0:10:40.63,Default,ALMA,0,0,0,,You're supposed to be the commander.
+Dialogue: 0,0:10:41.12,0:10:43.37,Default,ALMA,0,0,0,,Quit stealing my job from me.
+Dialogue: 0,0:10:45.10,0:10:48.10,Default,NOEL,0,0,0,,My bad. It won't happen again.
+Dialogue: 0,0:10:48.10,0:10:50.62,Default,ALMA,0,0,0,,Really? Do you promise?
+Dialogue: 0,0:10:50.62,0:10:53.06,Default,NOEL,0,0,0,,I promise. I swear on my grandfather.
+Dialogue: 0,0:10:55.68,0:10:58.36,Default,ALMA,0,0,0,,From now on, you better rely on your big sis!
+Dialogue: 0,0:10:58.36,0:11:01.68,Default,NOEL,0,0,0,,Again, you're not my sis...
+Dialogue: 0,0:11:01.68,0:11:02.78,Default,NOEL,0,0,0,,Oh, whatever.
+Dialogue: 0,0:11:04.22,0:11:07.11,Default,NOEL,0,0,0,,{\i1}With this, Gambino's done for.
+Dialogue: 0,0:11:07.11,0:11:09.45,Default,NOEL,0,0,0,,{\i1}It'll be the last of his crazy drug, too.
+Dialogue: 0,0:11:09.94,0:11:13.21,Default,NOEL,0,0,0,,{\i1}And... perhaps she'll rest easier.
+Dialogue: 0,0:11:15.83,0:11:17.24,Default,FINOCCHIO,0,0,0,,Great work earlier!
+Dialogue: 0,0:11:17.24,0:11:19.88,Default,FINOCCHIO,0,0,0,,I want to talk to you about \Nsomething. Is now good?
+Dialogue: 0,0:11:19.88,0:11:22.58,Default,NOEL,0,0,0,,If this is about the pay, we had a deal.
+Dialogue: 0,0:11:22.58,0:11:23.76,Default,NOEL,0,0,0,,No discounts.
+Dialogue: 0,0:11:23.76,0:11:27.59,Default,FINOCCHIO,0,0,0,,Oh, I would never be such a miser!
+Dialogue: 0,0:11:27.59,0:11:31.81,Default,FINOCCHIO,0,0,0,,I got rid of a rival with zero personal risk.\NI'm happy with our deal.
+Dialogue: 0,0:11:31.81,0:11:33.99,Default,FINOCCHIO,0,0,0,,Now, I'd prefer we talk alone.
+Dialogue: 0,0:11:33.99,0:11:35.98,Default,FINOCCHIO,0,0,0,,Give us some space, would you, missy?
+Dialogue: 0,0:11:40.25,0:11:42.28,Default,NOEL,0,0,0,,So, what is it?
+Dialogue: 0,0:11:42.28,0:11:46.63,Default,FINOCCHIO,0,0,0,,I hate beating around the bush, \Nso I'll just say it.
+Dialogue: 0,0:11:46.63,0:11:50.04,Default,FINOCCHIO,0,0,0,,Join our family, Noel.
+Dialogue: 0,0:11:50.45,0:11:52.06,Default,FINOCCHIO,0,0,0,,I'll be good to you.
+Dialogue: 0,0:11:52.06,0:11:55.07,Default,FINOCCHIO,0,0,0,,You could even lead the Gambinos.
+Dialogue: 0,0:11:55.50,0:11:57.07,Default,NOEL,0,0,0,,Me? An underboss?
+Dialogue: 0,0:11:57.07,0:12:00.38,Default,NOEL,0,0,0,,Are you serious? I'm only sixteen.
+Dialogue: 0,0:12:00.38,0:12:02.72,Default,FINOCCHIO,0,0,0,,Age is irrelevant.
+Dialogue: 0,0:12:02.72,0:12:06.69,Default,FINOCCHIO,0,0,0,,What matters is that you have the balls. \NThe same is true for Seekers, right?
+Dialogue: 0,0:12:06.69,0:12:10.55,Default,NOEL,0,0,0,,I guess. But I've already turned\Nyou down once before.
+Dialogue: 0,0:12:10.55,0:12:13.39,Default,NOEL,0,0,0,,I'm not about to serve anyone.
+Dialogue: 0,0:12:13.39,0:12:14.90,Default,FINOCCHIO,0,0,0,,No matter what?
+Dialogue: 0,0:12:14.90,0:12:16.86,Default,NOEL,0,0,0,,No matter what.
+Dialogue: 0,0:12:18.11,0:12:20.27,Default,FINOCCHIO,0,0,0,,I see. That's a shame.
+Dialogue: 0,0:12:21.14,0:12:24.61,Default,FINOCCHIO,0,0,0,,Say, Noel, do you know what class I am?
+Dialogue: 0,0:12:26.62,0:12:31.10,Default,FINOCCHIO,0,0,0,,I'm a Scout specialty. An A-rank Punisher.
+Dialogue: 0,0:12:31.10,0:12:36.23,Default,FINOCCHIO,0,0,0,,I'm not great at direct combat, \Nbut I've mastered various special skills.
+Dialogue: 0,0:12:36.93,0:12:39.38,Default,FINOCCHIO,0,0,0,,Can you guess what this is?
+Dialogue: 0,0:12:42.33,0:12:43.55,Default,FINOCCHIO,0,0,0,,The answer is...
+Dialogue: 0,0:12:44.87,0:12:47.45,Default,FINOCCHIO,0,0,0,,It's your heart.
+Dialogue: 0,0:12:47.97,0:12:50.97,Default,SIGN,0,0,0,,{\an3\fs20\fnTimes New Roman\shad0\bord0\c&H7C7F7D&\b0\pos(564.308,279.993)}The {\b1}Makings {\b0}of a {\b1}Champion
+Dialogue: 0,0:12:55.21,0:12:57.33,Default,NOEL,0,0,0,,I've got no heartbeat...
+Dialogue: 0,0:12:58.75,0:12:59.94,Default,FINOCCHIO,0,0,0,,Surprised?
+Dialogue: 0,0:13:00.64,0:13:03.28,Default,NOEL,0,0,0,,What have you done to me?
+Dialogue: 0,0:13:03.28,0:13:06.27,Default,FINOCCHIO,0,0,0,,This is the Judgment skill.
+Dialogue: 0,0:13:06.27,0:13:10.91,Default,FINOCCHIO,0,0,0,,I can initiate it after you\N twice refuse a request from me.
+Dialogue: 0,0:13:10.91,0:13:16.13,Default,FINOCCHIO,0,0,0,,It allows me to pluck your heart\N from your chest against your will.
+Dialogue: 0,0:13:17.00,0:13:22.06,Default,NOEL,0,0,0,,An instakill just for human targets...\NAnd yet I'm still alive.
+Dialogue: 0,0:13:22.06,0:13:25.92,Default,FINOCCHIO,0,0,0,,That's because this is still \Nspatially linked to you.
+Dialogue: 0,0:13:25.92,0:13:30.51,Default,FINOCCHIO,0,0,0,,But if I stray more than five meters from you,\Nor I decide to crush this,
+Dialogue: 0,0:13:30.51,0:13:31.72,Default,FINOCCHIO,0,0,0,,you will die.
+Dialogue: 0,0:13:34.98,0:13:38.99,Default,FINOCCHIO,0,0,0,,Noel, you're a teensy bit too talented... No.
+Dialogue: 0,0:13:38.99,0:13:42.26,Default,FINOCCHIO,0,0,0,,You're so far beyond talented,\N it's ridiculous.
+Dialogue: 0,0:13:42.77,0:13:46.90,Default,FINOCCHIO,0,0,0,,You will visit disaster \Nupon the Luciano family one day.
+Dialogue: 0,0:13:47.58,0:13:49.76,Default,FINOCCHIO,0,0,0,,I'm sure of it.
+Dialogue: 0,0:13:50.24,0:13:54.66,Default,NOEL,0,0,0,,So you wanna get rid of me before then?
+Dialogue: 0,0:13:54.66,0:13:58.59,Default,FINOCCHIO,0,0,0,,It's too bad, but you're \Non track to be piggy feed.
+Dialogue: 0,0:13:58.59,0:14:00.66,Default,FINOCCHIO,0,0,0,,But I'm no devil.
+Dialogue: 0,0:14:00.66,0:14:02.80,Default,FINOCCHIO,0,0,0,,I'll give you one more chance.
+Dialogue: 0,0:14:03.78,0:14:06.64,Default,FINOCCHIO,0,0,0,,Become a Luciano brother.
+Dialogue: 0,0:14:08.70,0:14:11.31,Default,NOEL,0,0,0,,Hmph. Not on your life.
+Dialogue: 0,0:14:12.72,0:14:15.44,Default,FINOCCHIO,0,0,0,,Do you think you can take your heart back?
+Dialogue: 0,0:14:15.44,0:14:18.29,Default,FINOCCHIO,0,0,0,,I'll have you know that's futile.
+Dialogue: 0,0:14:18.79,0:14:23.62,Default,FINOCCHIO,0,0,0,,Your heart won't return to your chest \Nunless I dispel the skill.
+Dialogue: 0,0:14:24.16,0:14:27.71,Default,NOEL,0,0,0,,Finocchio Barzini, you are correct.
+Dialogue: 0,0:14:28.55,0:14:31.95,Default,NOEL,0,0,0,,I will be the greatest Seeker \Nof them all someday.
+Dialogue: 0,0:14:31.95,0:14:36.57,Default,NOEL,0,0,0,,Not even the Luciano family \Nwill be able to touch me.
+Dialogue: 0,0:14:37.05,0:14:39.50,Default,NOEL,0,0,0,,Now really is the time to kill me.
+Dialogue: 0,0:14:39.50,0:14:41.00,Default,FINOCCHIO,0,0,0,,H-Hold it right there.
+Dialogue: 0,0:14:41.00,0:14:43.75,Default,FINOCCHIO,0,0,0,,If I drop your heart, you die. \NDo you understand that?
+Dialogue: 0,0:14:43.75,0:14:47.26,Default,NOEL,0,0,0,,You're gonna kill me, right? Go ahead.
+Dialogue: 0,0:14:47.26,0:14:50.85,Default,NOEL,0,0,0,,But don't forget. The second you do,
+Dialogue: 0,0:14:50.85,0:14:56.97,Default,NOEL,0,0,0,,you lose all dignity you have as the boss \Nof the Barzinis, subfamily to the Lucianos.
+Dialogue: 0,0:14:57.74,0:15:01.99,Default,NOEL,0,0,0,,Kill the dangerous ones while they're weak.
+Dialogue: 0,0:15:01.99,0:15:05.44,Default,NOEL,0,0,0,,That's the smart thing to do \Nin a dog-eat-dog world.
+Dialogue: 0,0:15:05.87,0:15:07.28,Default,NOEL,0,0,0,,However...
+Dialogue: 0,0:15:08.23,0:15:12.29,Default,NOEL,0,0,0,,It's not the manly thing to do, is it?
+Dialogue: 0,0:15:12.29,0:15:15.95,Default,NOEL,0,0,0,,Because it means you're scared.
+Dialogue: 0,0:15:15.95,0:15:19.02,Default,NOEL,0,0,0,,You may have my heart, \Nbut do you have any balls?
+Dialogue: 0,0:15:19.02,0:15:21.80,Default,NOEL,0,0,0,,Answer me, Finocchio.
+Dialogue: 0,0:15:22.86,0:15:25.38,Default,NOEL,0,0,0,,I am my own king.
+Dialogue: 0,0:15:25.74,0:15:28.13,Default,NOEL,0,0,0,,No one will ever control me!
+Dialogue: 0,0:15:33.84,0:15:36.10,Default,FINOCCHIO,0,0,0,,{\i1}S-Scared? Who, me?
+Dialogue: 0,0:15:42.47,0:15:45.04,Default,FINOCCHIO,0,0,0,,Oh, you look so frightening, my Noel!
+Dialogue: 0,0:15:45.04,0:15:46.58,Default,FINOCCHIO,0,0,0,,I was only kidding!
+Dialogue: 0,0:15:46.58,0:15:48.90,Default,FINOCCHIO,0,0,0,,You know I would never kill you.
+Dialogue: 0,0:15:51.07,0:15:53.90,Default,FINOCCHIO,0,0,0,,Sorry for the nasty little surprise.
+Dialogue: 0,0:15:53.90,0:15:57.14,Default,FINOCCHIO,0,0,0,,I'll be going now. Bye-bye!
+Dialogue: 0,0:15:59.54,0:16:03.00,Default,FINOCCHIO,0,0,0,,Words once spoken cannot be \Ntaken back, you stupid punk.
+Dialogue: 0,0:16:03.40,0:16:09.80,Default,FINOCCHIO,0,0,0,,After that little display, \Nyou had best make it to the top for real.
+Dialogue: 0,0:16:10.54,0:16:14.30,Default,NOEL,0,0,0,,Of course. You just shut up and watch.
+Dialogue: 0,0:16:21.68,0:16:23.97,Default,FINOCCHIO,0,0,0,,Dearie me, how scary.
+Dialogue: 0,0:16:33.34,0:16:35.57,Default,ALBERT,0,0,0,,F-Finocchio! Spare me!
+Dialogue: 0,0:16:35.57,0:16:38.28,Default,ALBERT,0,0,0,,Please! I don't wanna die!
+Dialogue: 0,0:16:38.28,0:16:43.29,Default,FINOCCHIO,0,0,0,,I just saw a man hold his head high, \Neven in the face of death.
+Dialogue: 0,0:16:43.29,0:16:45.34,Default,ALBERT,0,0,0,,I beg you, please!
+Dialogue: 0,0:16:45.34,0:16:47.54,Default,ALBERT,0,0,0,,I'll do anything if you let me live!
+Dialogue: 0,0:16:47.95,0:16:50.75,Default,FINOCCHIO,0,0,0,,But this one has no pride whatsoever.
+Dialogue: 0,0:16:51.07,0:16:51.84,Default,ALBERT,0,0,0,,Huh?
+Dialogue: 0,0:16:52.97,0:16:55.06,Default,FINOCCHIO,0,0,0,,Sure. I'll have mercy.
+Dialogue: 0,0:16:55.06,0:16:56.72,Default,ALBERT,0,0,0,,Y-You mean it?!
+Dialogue: 0,0:16:57.17,0:17:00.47,Default,FINOCCHIO,0,0,0,,Yes. You can live in my pig sty.
+Dialogue: 0,0:17:00.47,0:17:02.64,Default,ALBERT,0,0,0,,P-Pig sty?
+Dialogue: 0,0:17:02.64,0:17:07.01,Default,FINOCCHIO,0,0,0,,I'll cut off your hands and feet \Nso you walk just like a pig.
+Dialogue: 0,0:17:07.01,0:17:13.04,Default,FINOCCHIO,0,0,0,,They'll eat anything, so you'd better get\N on their good side and play nice.
+Dialogue: 0,0:17:16.57,0:17:22.86,Default,FINOCCHIO,0,0,0,,I hope my sows like their new partner.
+Dialogue: 0,0:17:23.20,0:17:25.19,Default,ALBERT,0,0,0,,Wait, no!
+Dialogue: 0,0:17:25.19,0:17:28.62,Default,ALBERT,0,0,0,,Stop!
+Dialogue: 0,0:17:34.42,0:17:39.34,Default,NOEL,0,0,0,,Okay, so I'm officially your owner now.
+Dialogue: 0,0:17:42.15,0:17:44.35,Default,NOEL,0,0,0,,But I have no need of a slave.
+Dialogue: 0,0:17:44.66,0:17:49.35,Default,KOGA,0,0,0,,Why not? As long as ya have those,\Nmy power is yours.
+Dialogue: 0,0:17:49.35,0:17:52.68,Default,NOEL,0,0,0,,Don't get cocky because you're kinda strong.
+Dialogue: 0,0:17:52.68,0:17:56.56,Default,NOEL,0,0,0,,In Seeker terms, you're still \Nway down the ladder.
+Dialogue: 0,0:17:56.56,0:17:59.69,Default,KOGA,0,0,0,,Then what exactly do ya want?
+Dialogue: 0,0:18:02.28,0:18:07.21,Default,NOEL,0,0,0,,I only have one desire...\NTo stand atop all Seekers.
+Dialogue: 0,0:18:07.64,0:18:13.32,Default,NOEL,0,0,0,,And to that end, I don't need \Na weak little puppy for a pet.
+Dialogue: 0,0:18:13.32,0:18:15.00,Default,NOEL,0,0,0,,I need a fierce wolf.
+Dialogue: 0,0:18:18.31,0:18:21.57,Default,NOEL,0,0,0,,Do what you want. You're free.
+Dialogue: 0,0:18:22.25,0:18:23.51,Default,KOGA,0,0,0,,Free...
+Dialogue: 0,0:18:23.91,0:18:27.50,Default,NOEL,0,0,0,,Now, I ask you as a free man...\NWhat is your desire?
+Dialogue: 0,0:18:28.32,0:18:33.56,Default,KOGA,0,0,0,,My whole life, I've been used by others.
+Dialogue: 0,0:18:33.56,0:18:38.95,Default,KOGA,0,0,0,,Ya say I'm free, but I dunno \Nwhat to do with this freedom.
+Dialogue: 0,0:18:38.95,0:18:42.05,Default,KOGA,0,0,0,,However, I do know one thing!
+Dialogue: 0,0:18:43.84,0:18:47.96,Default,KOGA,0,0,0,,Noel, I wanna be there to watch ya \Nmake your dreams come true!
+Dialogue: 0,0:18:47.96,0:18:52.25,Default,KOGA,0,0,0,,If ya need a fierce wolf, \Nthen that's what I gotta be!
+Dialogue: 0,0:18:52.77,0:18:57.84,Default,KOGA,0,0,0,,So, please, lemme join ya guys!
+Dialogue: 0,0:19:02.54,0:19:03.97,Default,NOEL,0,0,0,,Understood.
+Dialogue: 0,0:19:06.01,0:19:08.93,Default,NOEL,0,0,0,,Longswordsman Koga Tsukishima...
+Dialogue: 0,0:19:08.93,0:19:11.27,Default,NOEL,0,0,0,,Welcome to Blue Beyond.
+Dialogue: 0,0:19:16.88,0:19:17.73,Default,NOEL,0,0,0,,Your orders!
+Dialogue: 0,0:19:24.57,0:19:25.37,Default,SIGN,0,0,0,,{\fad(190,110)\an8\fnArial Black\fs48\shad0\bord1\3c&HCDFFBA&\c&H5EB762&\t(570,570,\c&HFDFFFD&)}TACTICIAN
+Dialogue: 0,0:19:25.49,0:19:26.24,Default,SIGN,0,0,0,,Alma!
+Dialogue: 0,0:19:26.51,0:19:27.74,Default,SIGN,0,0,0,,Kill the goblin mages!
+Dialogue: 0,0:19:28.81,0:19:29.75,Default,ALMA,0,0,0,,Roger!
+Dialogue: 0,0:19:32.21,0:19:34.51,Default,NOEL,0,0,0,,Koga, charge into enemy lines!
+Dialogue: 0,0:19:34.51,0:19:36.21,Default,NOEL,0,0,0,,Alma and I will clear the way for you!
+Dialogue: 0,0:19:36.21,0:19:37.17,Default,KOGA,0,0,0,,Aye!
+Dialogue: 0,0:19:39.28,0:19:40.76,Default,NOEL,0,0,0,,Use Armor Piercing!
+Dialogue: 0,0:19:47.68,0:19:49.18,Default,NOEL,0,0,0,,Halt!
+Dialogue: 0,0:19:48.51,0:19:49.77,Default,SIGN,0,0,0,,{\an8\fnImpact\fs48\fay-.1\shad0\blur3\c&HEDFFFF&\3c&H93C9D4&}STUN HOWL
+Dialogue: 0,0:19:49.77,0:19:50.52,Default,NOEL,0,0,0,,Duck!
+Dialogue: 0,0:19:52.42,0:19:54.15,Default,NOEL,0,0,0,,Thunder Bullet!
+Dialogue: 0,0:19:55.61,0:19:57.99,Default,NOEL,0,0,0,,Koga, take out the general!
+Dialogue: 0,0:19:57.99,0:19:58.82,Default,KOGA,0,0,0,,On it!
+Dialogue: 0,0:20:02.47,0:20:05.87,Default,KOGA,0,0,0,,{\i1}I'm gonna be a fierce wolf!
+Dialogue: 0,0:20:08.53,0:20:11.50,Default,KOGA,0,0,0,,What d'ya think yer doing?!
+Dialogue: 0,0:20:11.50,0:20:15.44,Default,KOGA,0,0,0,,The general's head was supposed to be mine!
+Dialogue: 0,0:20:15.44,0:20:19.30,Default,ALMA,0,0,0,,You were wasting time lopping its arm off, \Nso I gave you a hand.
+Dialogue: 0,0:20:19.30,0:20:20.83,Default,KOGA,0,0,0,,Say what?
+Dialogue: 0,0:20:21.70,0:20:24.42,Default,ALMA,0,0,0,,Got a problem? I'll kill you.
+Dialogue: 0,0:20:25.13,0:20:27.16,Default,NOEL,0,0,0,,Enough, you two.
+Dialogue: 0,0:20:27.16,0:20:30.89,Default,NOEL,0,0,0,,Alma, no more acting out in battle.
+Dialogue: 0,0:20:31.45,0:20:32.27,Default,ALMA,0,0,0,,Okay.
+Dialogue: 0,0:20:33.04,0:20:34.87,Default,NOEL,0,0,0,,You too, Koga.
+Dialogue: 0,0:20:34.87,0:20:38.86,Default,NOEL,0,0,0,,The spoils belong to the whole party, \Nnot any individual member.
+Dialogue: 0,0:20:38.86,0:20:40.30,Default,NOEL,0,0,0,,Quit going for glory.
+Dialogue: 0,0:20:40.30,0:20:41.47,Default,KOGA,0,0,0,,Gotcha.
+Dialogue: 0,0:20:43.93,0:20:46.16,Default,NOEL,0,0,0,,Either way, good job.
+Dialogue: 0,0:20:46.16,0:20:48.44,Default,NOEL,0,0,0,,That was a fine debut.
+Dialogue: 0,0:20:50.16,0:20:52.84,Default,NOEL,0,0,0,,After that battle, I'm more sure than ever.
+Dialogue: 0,0:20:53.59,0:20:57.85,Default,NOEL,0,0,0,,We're plenty strong to be founding a clan.
+Dialogue: 0,0:20:57.85,0:21:02.13,Default,NOEL,0,0,0,,I'll submit an application to the government\Nas soon as we return to Etrai.
+Dialogue: 0,0:21:03.48,0:21:06.16,Default,KOGA,0,0,0,,Is a clan a bigger deal than a party?
+Dialogue: 0,0:21:06.16,0:21:10.11,Default,NOEL,0,0,0,,Yeah. Clans are state-recognized \NSeeker organizations.
+Dialogue: 0,0:21:10.11,0:21:14.71,Default,NOEL,0,0,0,,Once we become one, we can accept \NAbyss jobs directly from the government.
+Dialogue: 0,0:21:14.71,0:21:18.30,Default,ALMA,0,0,0,,We won't have to work \Nfor other clans like we did today?
+Dialogue: 0,0:21:18.30,0:21:21.03,Default,NOEL,0,0,0,,Exactly. And we won't have \Nto pay any commission,
+Dialogue: 0,0:21:21.03,0:21:23.77,Default,NOEL,0,0,0,,so the whole reward will be ours.
+Dialogue: 0,0:21:25.08,0:21:28.83,Default,NOEL,0,0,0,,If our application is approved, \Nwe'll no longer be a party.
+Dialogue: 0,0:21:28.83,0:21:30.05,Default,NOEL,0,0,0,,We'll be a clan.
+Dialogue: 0,0:21:30.62,0:21:33.08,Default,KOGA,0,0,0,,Noel, what is that?
+Dialogue: 0,0:21:36.53,0:21:38.80,Default,ALMA,0,0,0,,The symbol that shows he can rank up!
+Dialogue: 0,0:21:38.80,0:21:41.30,Default,ALMA,0,0,0,,Too bad it didn't appear on your bum.
+Dialogue: 0,0:21:42.56,0:21:44.56,Default,NOEL,0,0,0,,{\i1}I can move up to B rank.
+Dialogue: 0,0:21:45.26,0:21:48.59,Default,NOEL,0,0,0,,{\i1}I'm one step closer to my goal.
+Dialogue: 0,0:21:49.98,0:21:51.24,Default,NOEL,0,0,0,,{\i1}It all starts here.
+Dialogue: 0,0:21:51.80,0:21:55.77,Default,NOEL,0,0,0,,{\i1}I'm going to control the strongest talent,
+Dialogue: 0,0:21:56.06,0:21:58.53,Default,NOEL,0,0,0,,{\i1}create the strongest clan,
+Dialogue: 0,0:21:59.71,0:22:03.44,Default,NOEL,0,0,0,,{\i1}and reach the top of the seven-star regalia!
+Dialogue: 0,0:23:34.99,0:23:40.00,Default,Sign,0,0,0,,{\an1\fs20\fnTimes New Roman\shad0\bord0\c&H7C7F7D&\b0\pos(420.976,240.809)}The {\b1}Snake Sharpens\N\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h{\b0}Its{\b1} Fangs
+

@@ -1,0 +1,383 @@
+[Script Info]
+Title: Crunchyroll
+Original Script: greeinc  [http://www.crunchyroll.com/user/greeinc]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+LayoutResX: 640
+LayoutResY: 360
+YCbCr Matrix: TV.709
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,20,20,18,0
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,18,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:07.59,0:00:10.38,Flashback,NOEL,0,0,0,,Bribe the owner of this place.
+Dialogue: 0,0:00:10.38,0:00:12.59,Flashback,NOEL,0,0,0,,It'll make future deals easier.
+Dialogue: 0,0:00:12.59,0:00:13.30,Flashback,MAID,0,0,0,,Right.
+Dialogue: 0,0:00:17.93,0:00:20.18,Flashback,HAROLD,0,0,0,,It's a pleasure to meet you.
+Dialogue: 0,0:00:20.18,0:00:22.39,Flashback,HAROLD,0,0,0,,I'm an inspector with the Seekers guild.
+Dialogue: 0,0:00:22.39,0:00:24.89,Flashback,HAROLD,0,0,0,,My name is Harold Jenkins.
+Dialogue: 0,0:00:25.31,0:00:28.02,Flashback,HAROLD,0,0,0,,I hope to be of some assistance.
+Dialogue: 0,0:00:29.23,0:00:32.23,Flashback,HAROLD,0,0,0,,Ah, this is exquisite.
+Dialogue: 0,0:00:32.23,0:00:35.11,Flashback,HAROLD,0,0,0,,It seems your winery is coming along well.
+Dialogue: 0,0:00:35.11,0:00:38.70,Flashback,NOEL,0,0,0,,It helps make ends meet.
+Dialogue: 0,0:00:38.70,0:00:41.83,Flashback,NOEL,0,0,0,,I owe it all to the inheritance \Nmy grandfather left me and to my staff.
+Dialogue: 0,0:00:42.24,0:00:43.79,Flashback,HAROLD,0,0,0,,You're too modest.
+Dialogue: 0,0:00:43.79,0:00:49.54,Flashback,HAROLD,0,0,0,,It appears you have a talent for managing \Npeople and running a business.
+Dialogue: 0,0:00:49.84,0:00:51.80,Flashback,NOEL,0,0,0,,I'm not doing anything special.
+Dialogue: 0,0:00:51.80,0:00:55.76,Flashback,NOEL,0,0,0,,Soon, I'll step down and leave\N things in their hands.
+Dialogue: 0,0:00:56.59,0:01:00.97,Flashback,NOEL,0,0,0,,Anyway, what brings a guild inspector here?
+Dialogue: 0,0:01:02.22,0:01:06.60,Flashback,NOEL,0,0,0,,I've already given up all the information \NI have on my hometown's tragedy.
+Dialogue: 0,0:01:09.73,0:01:13.03,Flashback,HAROLD,0,0,0,,This image was taken just the other day.
+Dialogue: 0,0:01:13.03,0:01:17.99,Flashback,HAROLD,0,0,0,,It is likely the same lord \Nthat destroyed your hometown.
+Dialogue: 0,0:01:18.86,0:01:20.45,Flashback,NOEL,0,0,0,,That's the one?
+Dialogue: 0,0:01:20.45,0:01:23.16,Flashback,HAROLD,0,0,0,,You don't seem very surprised.
+Dialogue: 0,0:01:23.49,0:01:27.25,Flashback,NOEL,0,0,0,,Well, I had an inkling it was still alive.
+Dialogue: 0,0:01:27.96,0:01:31.71,Flashback,NOEL,0,0,0,,Two things were conspicuously \Nmissing that day.
+Dialogue: 0,0:01:32.21,0:01:33.71,Flashback,NOEL,0,0,0,,The lord's dead body
+Dialogue: 0,0:01:34.00,0:01:35.51,Flashback,NOEL,0,0,0,,and my grandfather's battle axe.
+Dialogue: 0,0:01:36.17,0:01:37.47,Flashback,NOEL,0,0,0,,Have you defeated this lord?
+Dialogue: 0,0:01:37.97,0:01:41.22,Flashback,HAROLD,0,0,0,,A major clan, Night Rage, tried to subdue it,
+Dialogue: 0,0:01:41.51,0:01:43.22,Flashback,HAROLD,0,0,0,,but they were obliterated.
+Dialogue: 0,0:01:43.56,0:01:49.19,Flashback,HAROLD,0,0,0,,We sent in Supreme Dragon after that, \Nbut the lord had already left for the Void.
+Dialogue: 0,0:01:49.48,0:01:50.69,Flashback,NOEL,0,0,0,,It {\i1}left{\i0}?
+Dialogue: 0,0:01:51.02,0:01:57.03,Flashback,HAROLD,0,0,0,,They say beasts are driven to invade \Nthis world by an irresistible instinct.
+Dialogue: 0,0:01:57.03,0:02:02.87,Flashback,HAROLD,0,0,0,,And yet this one appears to be acting\N freely of its own accord.
+Dialogue: 0,0:02:02.87,0:02:06.37,Flashback,HAROLD,0,0,0,,This is the lord that defeated \Nthe great Overdeath.
+Dialogue: 0,0:02:06.37,0:02:11.46,Flashback,HAROLD,0,0,0,,Its experience from appearing twice \Nmay help it reach a depth of 13...
+Dialogue: 0,0:02:11.46,0:02:14.92,Flashback,HAROLD,0,0,0,,There's now a possibility \Nit will become a new Valiant.
+Dialogue: 0,0:02:15.34,0:02:21.64,Flashback,NOEL,0,0,0,,Valiants are a group of ten powerful lords \Nwith abyssal depth ratings of 13.
+Dialogue: 0,0:02:21.64,0:02:27.14,Flashback,NOEL,0,0,0,,Each of these ten dark lords wields power \Nenough to destroy the entire world.
+Dialogue: 0,0:02:27.14,0:02:32.44,Flashback,HAROLD,0,0,0,,The last time one manifested \Nin this world was forty years ago.
+Dialogue: 0,0:02:32.44,0:02:38.19,Flashback,HAROLD,0,0,0,,Cocytus the Silverfish wiped out\N three nations upon emerging, but...
+Dialogue: 0,0:02:38.19,0:02:42.16,Flashback,NOEL,0,0,0,,The Bloodsword Federation, \Nmy grandpa's clan, defeated it.
+Dialogue: 0,0:02:42.45,0:02:45.37,Flashback,HAROLD,0,0,0,,And it was the first time in human history.
+Dialogue: 0,0:02:45.37,0:02:49.71,Flashback,HAROLD,0,0,0,,Before then, it was all we could do \Nto drive a Valiant back into the Void,
+Dialogue: 0,0:02:49.71,0:02:52.37,Flashback,HAROLD,0,0,0,,and yet we were victorious.
+Dialogue: 0,0:02:52.37,0:02:53.67,Flashback,HAROLD,0,0,0,,However...
+Dialogue: 0,0:02:54.04,0:02:57.67,Flashback,NOEL,0,0,0,,This lord may pose a new threat to humanity.
+Dialogue: 0,0:02:58.21,0:02:59.88,Flashback,NOEL,0,0,0,,Is that what you're saying?
+Dialogue: 0,0:02:59.88,0:03:01.55,Flashback,HAROLD,0,0,0,,Unfortunately.
+Dialogue: 0,0:03:03.93,0:03:05.18,Flashback,NOEL,0,0,0,,How amusing.
+Dialogue: 0,0:03:07.06,0:03:08.39,Flashback,HAROLD,0,0,0,,You resemble him.
+Dialogue: 0,0:03:09.48,0:03:14.10,Flashback,HAROLD,0,0,0,,Your eyes resemble Brandon's—\Nyour grandfather's.
+Dialogue: 0,0:03:14.40,0:03:18.28,Flashback,HAROLD,0,0,0,,I was in charge of the\N Bloodsword Federation, his clan.
+Dialogue: 0,0:03:18.28,0:03:21.07,Flashback,HAROLD,0,0,0,,He and I were close.
+Dialogue: 0,0:03:21.07,0:03:24.82,Flashback,HAROLD,0,0,0,,I wanted to come see\N how his grandson was doing,
+Dialogue: 0,0:03:25.20,0:03:27.83,Flashback,HAROLD,0,0,0,,but it seems my concern was misplaced.
+Dialogue: 0,0:03:28.62,0:03:31.16,Flashback,HAROLD,0,0,0,,You will be fifteen next year,
+Dialogue: 0,0:03:31.54,0:03:34.50,Flashback,HAROLD,0,0,0,,which will make you eligible \Nto take the Seeker exam.
+Dialogue: 0,0:03:37.09,0:03:39.00,Flashback,HAROLD,0,0,0,,I'll be on my way now.
+Dialogue: 0,0:03:42.17,0:03:43.43,Flashback,NOEL,0,0,0,,Remember this.
+Dialogue: 0,0:03:45.09,0:03:48.10,Flashback,NOEL,0,0,0,,We will meet again someday, so...
+Dialogue: 0,0:03:48.10,0:03:50.85,Flashback,NOEL,0,0,0,,Remember my face. I'm going\Nto be the strongest Seeker ever.
+Dialogue: 0,0:05:31.58,0:05:34.50,Default,KOGA,0,0,0,,H-Hey, you sure we'll be all right?
+Dialogue: 0,0:05:34.50,0:05:37.08,Default,NOEL,0,0,0,,Yeah. They're not going\Nto ask anything difficult.
+Dialogue: 0,0:05:37.08,0:05:38.83,Default,NOEL,0,0,0,,Just answer normally, and you'll be fine.
+Dialogue: 0,0:05:38.83,0:05:44.51,Default,KOGA,0,0,0,,But what if something I say \Nrubs the inspector the wrong way
+Dialogue: 0,0:05:44.51,0:05:47.09,Default,KOGA,0,0,0,,and our clan application gets rejected?
+Dialogue: 0,0:05:47.09,0:05:47.67,Default,NOEL,0,0,0,,Won't happen!
+Dialogue: 0,0:05:47.67,0:05:53.43,Default,ALMA,0,0,0,,Huh? But {\i1}I{\i0} heard that offending the inspector\Nwill get you rejected on the spot.
+Dialogue: 0,0:05:53.43,0:05:55.77,Default,KOGA,0,0,0,,C-Crap! What do I do?!
+Dialogue: 0,0:05:55.77,0:05:58.19,Default,KOGA,0,0,0,,If I mess up, Noel's dream is up in smoke!
+Dialogue: 0,0:05:58.19,0:06:00.06,Default,ALMA,0,0,0,,Take responsibility by taking your own life.
+Dialogue: 0,0:06:00.06,0:06:02.61,Default,ALMA,0,0,0,,We didn't work together long, \Nbut thanks for the memories.
+Dialogue: 0,0:06:02.61,0:06:04.94,Default,ALMA,0,0,0,,You can leave the rest to me and drop dead.
+Dialogue: 0,0:06:04.94,0:06:07.32,Default,NOEL,0,0,0,,Come on, you two...
+Dialogue: 0,0:06:11.07,0:06:11.95,Default,HAROLD,0,0,0,,Oh?
+Dialogue: 0,0:06:11.95,0:06:14.20,Default,HAROLD,0,0,0,,What seems to be the matter?
+Dialogue: 0,0:06:14.79,0:06:17.70,Default,HAROLD,0,0,0,,No need to be so wary.
+Dialogue: 0,0:06:18.00,0:06:20.33,Default,HAROLD,0,0,0,,It's been too long, Noel.
+Dialogue: 0,0:06:26.55,0:06:28.76,Default,HAROLD,0,0,0,,A clan house to serve as your base,
+Dialogue: 0,0:06:28.76,0:06:30.68,Default,HAROLD,0,0,0,,plus the 20 million fil collateral...
+Dialogue: 0,0:06:30.68,0:06:33.14,Default,HAROLD,0,0,0,,Everything seems to be in order.
+Dialogue: 0,0:06:33.14,0:06:37.98,Default,HAROLD,0,0,0,,You're still lacking in accomplishments, \Nbut I take no issue with your abilities.
+Dialogue: 0,0:06:38.27,0:06:42.94,Default,NOEL,0,0,0,,I'll be moving up to B rank \Nonce my application goes through.
+Dialogue: 0,0:06:43.27,0:06:45.61,Default,ALMA,0,0,0,,I'm ready to rank up to B, too.
+Dialogue: 0,0:06:45.61,0:06:47.90,Default,ALMA,0,0,0,,Koga's the only one stuck at C.
+Dialogue: 0,0:06:49.15,0:06:50.95,Default,HAROLD,0,0,0,,Very good.
+Dialogue: 0,0:06:50.95,0:06:55.78,Default,HAROLD,0,0,0,,The clan name on your application \Nisn't Blue Beyond. Is this correct?
+Dialogue: 0,0:06:56.15,0:06:59.87,Default,NOEL,0,0,0,,I plan to start using that one\Nonce we become a clan.
+Dialogue: 0,0:06:59.87,0:07:03.83,Default,HAROLD,0,0,0,,Understood. That concludes my interview.
+Dialogue: 0,0:07:03.83,0:07:06.50,Default,KOGA,0,0,0,,Huh? Already?
+Dialogue: 0,0:07:06.50,0:07:07.34,Default,HAROLD,0,0,0,,Yes.
+Dialogue: 0,0:07:07.34,0:07:10.84,Default,HAROLD,0,0,0,,I'm rejecting your application\N to start a clan.
+Dialogue: 0,0:07:13.64,0:07:15.55,Default,SEEKER1,0,0,0,,I-I don't believe it...
+Dialogue: 0,0:07:16.26,0:07:20.52,Default,SEEKER1,0,0,0,,How did he kill a lord with \Na depth rating of 12 all by himself?
+Dialogue: 0,0:07:20.89,0:07:24.48,Default,SEEKER2,0,0,0,,Probably just another day for him.
+Dialogue: 0,0:07:25.02,0:07:28.82,Default,SEEKER2,0,0,0,,After all, that's the submaster of\Nthe one-star regalia clan, Supreme Dragon,
+Dialogue: 0,0:07:28.82,0:07:31.70,Default,SEEKER2,0,0,0,,who many consider to be \Nthe strongest man in the empire...
+Dialogue: 0,0:07:32.07,0:07:35.66,Default,SEEKER2,0,0,0,,The Innocent Blade, Zeke Feinstein.
+Dialogue: 0,0:07:37.70,0:07:39.75,Default,HAROLD,0,0,0,,I'll be frank with you.
+Dialogue: 0,0:07:39.75,0:07:43.33,Default,HAROLD,0,0,0,,We're looking for even stronger Seekers now.
+Dialogue: 0,0:07:43.33,0:07:47.63,Default,HAROLD,0,0,0,,Simply meeting the clan requirements \Nisn't enough to get approved.
+Dialogue: 0,0:07:47.63,0:07:49.97,Default,HAROLD,0,0,0,,Things have changed.
+Dialogue: 0,0:07:49.97,0:07:51.34,Default,KOGA,0,0,0,,Hey, that's unfair!
+Dialogue: 0,0:07:51.64,0:07:52.84,Default,NOEL,0,0,0,,How have things changed?
+Dialogue: 0,0:07:53.80,0:07:57.05,Default,HAROLD,0,0,0,,What I'm about to say is off the record.
+Dialogue: 0,0:07:57.39,0:08:02.27,Default,HAROLD,0,0,0,,A colossal amount of mana has been \Ndetected west of the empire.
+Dialogue: 0,0:08:02.27,0:08:07.36,Default,HAROLD,0,0,0,,The mana river flowing underground \Nis close to reaching critical currents,
+Dialogue: 0,0:08:07.36,0:08:10.28,Default,HAROLD,0,0,0,,and it's only a matter of time \Nbefore it erupts.
+Dialogue: 0,0:08:10.78,0:08:11.99,Default,NOEL,0,0,0,,How long do we have?
+Dialogue: 0,0:08:12.40,0:08:14.20,Default,HAROLD,0,0,0,,A year.
+Dialogue: 0,0:08:14.20,0:08:19.54,Default,HAROLD,0,0,0,,When that mana explosion goes off, \Nit will generate a supermassive Abyss.
+Dialogue: 0,0:08:19.95,0:08:21.12,Default,HAROLD,0,0,0,,In other words...
+Dialogue: 0,0:08:21.12,0:08:26.21,Default,HAROLD,0,0,0,,A beast lord with an abyssal depth rating \Nof 13, a Valiant, will manifest.
+Dialogue: 0,0:08:27.67,0:08:30.30,Default,KOGA,0,0,0,,C-Can't you stop it?
+Dialogue: 0,0:08:30.30,0:08:35.05,Default,HAROLD,0,0,0,,The underground channels are \Nnot unlike our blood vessels.
+Dialogue: 0,0:08:35.05,0:08:38.26,Default,HAROLD,0,0,0,,Disrupt the flow, and you'd\N see tremors and ruptures...
+Dialogue: 0,0:08:38.60,0:08:41.56,Default,HAROLD,0,0,0,,The land would no longer \Nbe able to support human life.
+Dialogue: 0,0:08:42.56,0:08:43.73,Default,ALMA,0,0,0,,Can you win?
+Dialogue: 0,0:08:44.14,0:08:48.48,Default,HAROLD,0,0,0,,We defeated Cocytus the Silverfish last time.
+Dialogue: 0,0:08:48.48,0:08:52.23,Default,HAROLD,0,0,0,,That is why the empire\Nprospers as it does now.
+Dialogue: 0,0:08:52.23,0:08:55.20,Default,HAROLD,0,0,0,,We must go all out in this battle.
+Dialogue: 0,0:08:55.20,0:08:59.53,Default,HAROLD,0,0,0,,The best Seekers in the empire, the regalia, \Nwill have to take part as well.
+Dialogue: 0,0:08:59.99,0:09:02.08,Default,HAROLD,0,0,0,,The first-tier Supreme Dragon,
+Dialogue: 0,0:09:02.08,0:09:05.00,Default,HAROLD,0,0,0,,the second-tier Kahn\Nand Cave of the Universe,
+Dialogue: 0,0:09:05.00,0:09:10.96,Default,HAROLD,0,0,0,,and the third-tier Blade Flash, Goat Dinner, \NPandemonium, and Lorelai...
+Dialogue: 0,0:09:10.96,0:09:15.01,Default,HAROLD,0,0,0,,Each of these clans \Nis worthy of their regalia title.
+Dialogue: 0,0:09:15.01,0:09:19.64,Default,HAROLD,0,0,0,,However, and I say this as someone \Nwho has seen a Valiant in the flesh,
+Dialogue: 0,0:09:19.64,0:09:22.35,Default,HAROLD,0,0,0,,there is no guarantee of our victory.
+Dialogue: 0,0:09:22.35,0:09:25.64,Default,HAROLD,0,0,0,,Thus we're looking for clans \Nthat will be of immediate help.
+Dialogue: 0,0:09:25.98,0:09:30.36,Default,HAROLD,0,0,0,,We don't have the time or luxury \Nto develop greenhorns such as yourselves.
+Dialogue: 0,0:09:31.02,0:09:32.32,Default,HAROLD,0,0,0,,Please leave.
+Dialogue: 0,0:09:33.15,0:09:34.32,Default,NOEL,0,0,0,,Got it.
+Dialogue: 0,0:09:34.32,0:09:35.40,Default,KOGA,0,0,0,,A-Are you sure?
+Dialogue: 0,0:09:35.78,0:09:37.61,Default,NOEL,0,0,0,,He makes a solid point.
+Dialogue: 0,0:09:37.61,0:09:40.66,Default,NOEL,0,0,0,,We don't meet the standards \Nthey're looking for.
+Dialogue: 0,0:09:41.07,0:09:42.62,Default,NOEL,0,0,0,,Not yet, at least.
+Dialogue: 0,0:09:45.00,0:09:45.79,Default,NOEL,0,0,0,,Let's go.
+Dialogue: 0,0:09:45.79,0:09:47.91,Default,KOGA,0,0,0,,W-Wait, Noel!
+Dialogue: 0,0:09:50.63,0:09:57.01,Default,HAROLD,0,0,0,,Good grief. Who did he get that \Nsore-loser temperament from?
+Dialogue: 0,0:09:58.09,0:10:01.80,Default,BRANDON,0,0,0,,{\i1}Who else but me? He's my grandson.\NMy pride and joy.
+Dialogue: 0,0:10:02.22,0:10:05.27,Default,HAROLD,0,0,0,,Yes, of that I have no doubt.
+Dialogue: 0,0:10:05.68,0:10:07.48,Default,HAROLD,0,0,0,,Noel Stollen...
+Dialogue: 0,0:10:07.48,0:10:09.56,Default,HAROLD,0,0,0,,I have high hopes for the boy.
+Dialogue: 0,0:10:12.40,0:10:15.44,Default,KOGA,0,0,0,,Noel! Why'd you back down \Non the clan application?!
+Dialogue: 0,0:10:15.44,0:10:17.08,Default,KOGA,0,0,0,,You giving up on your dream?!
+Dialogue: 0,0:10:17.94,0:10:21.03,Default,NOEL,0,0,0,,Giving up? Don't be foolish.
+Dialogue: 0,0:10:21.99,0:10:26.75,Default,NOEL,0,0,0,,This is an incredible chance for us \Nto shoot right up the ladder.
+Dialogue: 0,0:10:29.04,0:10:34.17,Default,NOEL,0,0,0,,Listen, there's no arguing that a Valiant\N manifesting spells peril for humanity.
+Dialogue: 0,0:10:34.54,0:10:37.17,Default,NOEL,0,0,0,,But it's also a great opportunity for us.
+Dialogue: 0,0:10:37.66,0:10:44.60,Default,NOEL,0,0,0,,Defeating Cocytus the Silverfish rapidly \Nadvanced the empire's living standards.
+Dialogue: 0,0:10:45.22,0:10:50.23,Default,NOEL,0,0,0,,Its heart was synthesized into a device \Nthat generated endless drinking water,
+Dialogue: 0,0:10:50.23,0:10:52.27,Default,NOEL,0,0,0,,which was a boon to all the empire.
+Dialogue: 0,0:10:53.06,0:10:58.15,Default,NOEL,0,0,0,,Hunting powerful beasts furthers\Nour magi-engineering civilization.
+Dialogue: 0,0:10:58.65,0:11:02.11,Default,NOEL,0,0,0,,That's why Seekers are hailed as heroes here.
+Dialogue: 0,0:11:02.43,0:11:06.28,Default,NOEL,0,0,0,,We turn never-seen-before catastrophes\Ninto divine blessings.
+Dialogue: 0,0:11:06.28,0:11:07.83,Default,NOEL,0,0,0,,That's what Seekers do.
+Dialogue: 0,0:11:08.08,0:11:09.45,Default,ALMAKOGA,0,0,0,,I see...
+Dialogue: 0,0:11:10.16,0:11:12.67,Default,NOEL,0,0,0,,We need to join the regalia\N as soon as possible.
+Dialogue: 0,0:11:13.03,0:11:16.25,Default,KOGA,0,0,0,,Wait, we aren't even a clan yet!
+Dialogue: 0,0:11:16.25,0:11:18.26,Default,KOGA,0,0,0,,We'll never make it in time.
+Dialogue: 0,0:11:19.88,0:11:23.64,Default,ALMA,0,0,0,,You {\i1}did{\i0} say that we'd be \Npart of the regalia within a year.
+Dialogue: 0,0:11:23.64,0:11:25.14,Default,NOEL,0,0,0,,Make it half a year.
+Dialogue: 0,0:11:25.89,0:11:26.85,Default,ALMAKOGA,0,0,0,,H—
+Dialogue: 0,0:11:26.85,0:11:28.85,Default,ALMAKOGA,0,0,0,,Half a year?!
+Dialogue: 0,0:11:28.85,0:11:31.85,Default,NOEL,0,0,0,,Yeah. We'll make the regalia in six months.
+Dialogue: 0,0:11:32.13,0:11:37.07,Default,NOEL,0,0,0,,Over the next few, we'll produce \Nresults and improve our standing.
+Dialogue: 0,0:11:37.82,0:11:42.45,Default,NOEL,0,0,0,,In the best-case scenario, we're assigned \Nto supreme command in the Valiant battle.
+Dialogue: 0,0:11:43.16,0:11:45.37,Default,NOEL,0,0,0,,And if we have a good showing,
+Dialogue: 0,0:11:45.37,0:11:50.70,Default,NOEL,0,0,0,,we'll definitely go down in history \Nas the strongest Seekers.
+Dialogue: 0,0:11:51.71,0:11:54.00,Default,NOEL,0,0,0,,We're an invincible swordsman\N from the Far East,
+Dialogue: 0,0:11:54.54,0:11:56.38,Default,NOEL,0,0,0,,the granddaughter of a legendary assassin,
+Dialogue: 0,0:11:56.84,0:11:59.76,Default,NOEL,0,0,0,,and the grandson of Overdeath.
+Dialogue: 0,0:12:00.43,0:12:02.42,Default,NOEL,0,0,0,,But that still isn't enough.
+Dialogue: 0,0:12:02.42,0:12:04.59,Default,NOEL,0,0,0,,We don't have time to dilly-dally.
+Dialogue: 0,0:12:04.59,0:12:07.01,Default,NOEL,0,0,0,,{\i1}If we want to make the regalia quickly,
+Dialogue: 0,0:12:07.01,0:12:11.34,Default,NOEL,0,0,0,,{\i1}we'll need to make a name for ourselves \Nbefore we even become a clan.
+Dialogue: 0,0:12:11.34,0:12:13.73,Default,GUY,0,0,0,,Extra, extra!
+Dialogue: 0,0:12:13.73,0:12:16.44,Default,GUY,0,0,0,,Zeke of Supreme Dragon has done it again!
+Dialogue: 0,0:12:16.44,0:12:20.11,Default,GUY,0,0,0,,He took out a lord with \Nan abyssal depth rating of 12!
+Dialogue: 0,0:12:20.65,0:12:23.32,Default,NOEL,0,0,0,,What we need is a story.
+Dialogue: 0,0:12:23.32,0:12:29.08,Default,NOEL,0,0,0,,We need to instigate an event\N that will grab the attention of the masses.
+Dialogue: 0,0:12:32.00,0:12:33.46,Default,NOEL,0,0,0,,Rest assured.
+Dialogue: 0,0:12:34.25,0:12:36.63,Default,NOEL,0,0,0,,I'll come up with a plan.
+Dialogue: 0,0:12:38.04,0:12:41.05,Default,SIGN,0,0,0,,{\an1\fs20\fnTimes New Roman\shad0\bord0\c&H7C7F7D&\b0\pos(420.976,240.809)}The {\b1}Snake Sharpens\N\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h{\b0}Its{\b1} Fangs
+Dialogue: 0,0:12:41.76,0:12:45.43,Default,GNOME,0,0,0,,Mr. Noel, for your new\N Talker specialization...
+Dialogue: 0,0:12:45.43,0:12:47.89,Default,GNOME,0,0,0,,you've chosen Strategist, correct?
+Dialogue: 0,0:12:47.89,0:12:49.55,Default,NOEL,0,0,0,,Yes, please.
+Dialogue: 0,0:12:49.55,0:12:53.14,Default,GNOME,0,0,0,,I will now commence \Nthe rank advancement ritual.
+Dialogue: 0,0:12:53.60,0:12:57.19,Default,GNOME,0,0,0,,I stand here that I may open\Nnew paths for you.
+Dialogue: 0,0:12:57.19,0:13:00.27,Default,GNOME,0,0,0,,You, who seeks greater power,
+Dialogue: 0,0:13:00.77,0:13:04.28,Default,GNOME,0,0,0,,must turn your eyes to the ocean within.
+Dialogue: 0,0:13:04.28,0:13:07.91,Default,GNOME,0,0,0,,It will be the light of wisdom \Nthat illuminates the water's surface.
+Dialogue: 0,0:13:07.91,0:13:11.41,Default,GNOME,0,0,0,,That light shall become \Na door leading to our world.
+Dialogue: 0,0:13:12.49,0:13:15.56,Default,GNOME,0,0,0,,And I open this new door for you!
+Dialogue: 0,0:13:17.75,0:13:21.75,Default,NOEL,0,0,0,,{\i1}Strategist is a B-rank Talker specialization.
+Dialogue: 0,0:13:21.75,0:13:25.01,Default,NOEL,0,0,0,,{\i1}Its main draw is its incredible\Naugmentation of cognitive speed.
+Dialogue: 0,0:13:25.01,0:13:27.51,Default,NOEL,0,0,0,,{\i1}I'll be able to analyze battles in real time
+Dialogue: 0,0:13:27.51,0:13:31.51,Default,NOEL,0,0,0,,{\i1}and instantly predict what will happen \Nwith near-perfect accuracy.
+Dialogue: 0,0:13:33.72,0:13:35.93,Default,GIRLS,0,0,0,,You're so dreamy, Sir Zeke!
+Dialogue: 0,0:13:35.93,0:13:38.94,Default,LADYB,0,0,0,,Care to get dinner with me? My treat.
+Dialogue: 0,0:13:39.48,0:13:41.52,Default,NOEL,0,0,0,,Zeke Feinstein.
+Dialogue: 0,0:13:41.52,0:13:44.23,Default,ZEKE,0,0,0,,Oh? Would you happen to be...
+Dialogue: 0,0:13:44.23,0:13:45.69,Default,NOEL,0,0,0,,Well, well.
+Dialogue: 0,0:13:46.07,0:13:50.82,Default,NOEL,0,0,0,,If it isn't Zeke, submaster of Supreme \NDragon, the empire's strongest clan.
+Dialogue: 0,0:13:51.41,0:13:53.03,Default,NOEL,0,0,0,,It's an honor to meet you.
+Dialogue: 0,0:13:53.03,0:13:58.29,Default,ZEKE,0,0,0,,I've heard lots about you \Nas well, Noel Stollen.
+Dialogue: 0,0:13:58.54,0:14:03.42,Default,NOEL,0,0,0,,{\i1}There are only three \NEX-rank Seekers in the capital.
+Dialogue: 0,0:14:03.42,0:14:07.92,Default,NOEL,0,0,0,,{\i1}The master of Pandemonium, \NLeo Edin, also known as Kingslayer.
+Dialogue: 0,0:14:08.51,0:14:13.10,Default,NOEL,0,0,0,,{\i1}The master of Supreme Dragon, Victor \NKrauser, also known as the Beginning One.
+Dialogue: 0,0:14:13.56,0:14:15.72,Default,NOEL,0,0,0,,{\i1}And, of course, the third...
+Dialogue: 0,0:14:15.72,0:14:20.80,Default,NOEL,0,0,0,,{\i1}is this guy, Zeke Feinstein, \Nalso known as the Innocent Blade.
+Dialogue: 0,0:14:20.80,0:14:25.23,Default,ZEKE,0,0,0,,They say you're the grandson \Nof the legendary Overdeath.
+Dialogue: 0,0:14:25.23,0:14:28.99,Default,NOEL,0,0,0,,I am, yes, though I'm not very much like him.
+Dialogue: 0,0:14:28.99,0:14:34.83,Default,ZEKE,0,0,0,,Really? Because rumor has it that you\N fought off the Gambino family.
+Dialogue: 0,0:14:35.11,0:14:37.04,Default,NOEL,0,0,0,,No way! Have you mistaken me for someone else?
+Dialogue: 0,0:14:37.50,0:14:43.92,Default,ZEKE,0,0,0,,Then was it also a coincidence that \Nthey got a new boss soon after?
+Dialogue: 0,0:14:44.59,0:14:48.38,Default,ZEKE,0,0,0,,I'm very curious as to \Nwhat sort of trick you used.
+Dialogue: 0,0:14:49.76,0:14:50.97,Default,NOEL,0,0,0,,What a surprise.
+Dialogue: 0,0:14:51.38,0:14:51.97,Default,ZEKE,0,0,0,,Hmm?
+Dialogue: 0,0:14:52.47,0:14:57.47,Default,NOEL,0,0,0,,The great submaster of Supreme Dragon\N being so roundabout?
+Dialogue: 0,0:14:57.77,0:15:01.31,Default,NOEL,0,0,0,,And all to recruit \Na no-name Seeker like myself?
+Dialogue: 0,0:15:01.31,0:15:05.19,Default,ZEKE,0,0,0,,Oh, you figured me out? \NThen I'll cut right to the chase.
+Dialogue: 0,0:15:05.86,0:15:09.78,Default,ZEKE,0,0,0,,Join Supreme Dragon. \NIt's a good deal for you—
+Dialogue: 0,0:15:09.78,0:15:10.74,Default,NOEL,0,0,0,,I refuse.
+Dialogue: 0,0:15:11.40,0:15:14.62,Default,NOEL,0,0,0,,I don't intend to work under anyone.
+Dialogue: 0,0:15:16.87,0:15:22.92,Default,ZEKE,0,0,0,,Is that so? But my policy is never to hold \Nback when it comes to getting what I want.
+Dialogue: 0,0:15:23.58,0:15:25.38,Default,NOEL,0,0,0,,So brute force it is?
+Dialogue: 0,0:15:25.38,0:15:27.00,Default,ZEKE,0,0,0,,If that's what you wish.
+Dialogue: 0,0:15:27.00,0:15:29.71,Default,NOEL,0,0,0,,Then let me see this great power of yours.
+Dialogue: 0,0:15:31.22,0:15:37.39,Default,NOEL,0,0,0,,If I'm going to work under someone,\Nthey have to meet my definition of strong.
+Dialogue: 0,0:15:37.39,0:15:40.85,Default,NOEL,0,0,0,,There are three EX-rank Seekers in Etrai.
+Dialogue: 0,0:15:40.85,0:15:43.90,Default,NOEL,0,0,0,,Victor is aging, which leaves two...
+Dialogue: 0,0:15:44.23,0:15:45.86,Default,NOEL,0,0,0,,You and Leo.
+Dialogue: 0,0:15:46.19,0:15:48.11,Default,NOEL,0,0,0,,Which of you is stronger?
+Dialogue: 0,0:15:49.57,0:15:55.32,Default,ZEKE,0,0,0,,You're saying your condition is that \NI prove myself stronger than Leo?
+Dialogue: 0,0:15:55.32,0:16:01.00,Default,NOEL,0,0,0,,If you want to order me around, I want\N to see that you're the strongest of all.
+Dialogue: 0,0:16:01.00,0:16:02.25,Default,ZEKE,0,0,0,,{\i1}This guy...
+Dialogue: 0,0:16:02.66,0:16:06.63,Default,ZEKE,0,0,0,,{\i1}If Leo and I clash, one of us is sure to die.
+Dialogue: 0,0:16:06.63,0:16:09.25,Default,ZEKE,0,0,0,,{\i1}Which is why we can't fight,\Nand he knows that!
+Dialogue: 0,0:16:11.01,0:16:15.39,Default,ZEKE,0,0,0,,I see. You're a pretty nasty fellow.
+Dialogue: 0,0:16:15.39,0:16:17.47,Default,NOEL,0,0,0,,I'll take that as a compliment.
+Dialogue: 0,0:16:17.47,0:16:20.39,Default,NOEL,0,0,0,,Come see me again\N once you make good on my terms.
+Dialogue: 0,0:16:21.47,0:16:22.68,Default,SEEKER3,0,0,0,,Hey, check it out.
+Dialogue: 0,0:16:22.68,0:16:25.73,Default,SEEKER3,0,0,0,,That's Zeke, the second best Seeker in Etrai.
+Dialogue: 0,0:16:25.73,0:16:26.40,Default,SEEKER4,0,0,0,,Wow.
+Dialogue: 0,0:16:27.36,0:16:31.07,Default,SEEKER3,0,0,0,,He took out a depth 12 lord by himself \Njust the other day.
+Dialogue: 0,0:16:31.07,0:16:33.45,Default,ZEKE,0,0,0,,Did you just say something?
+Dialogue: 0,0:16:33.45,0:16:35.61,Default,SEKKER,0,0,0,,Huh? E-Er, yeah.
+Dialogue: 0,0:16:35.99,0:16:40.12,Default,ZEKE,0,0,0,,You said I was second best, right?\NWhy is that?
+Dialogue: 0,0:16:40.12,0:16:41.78,Default,SEEKER3,0,0,0,,Well, there's Leo...
+Dialogue: 0,0:16:41.78,0:16:44.83,Default,ZEKE,0,0,0,,I've never fought Leo personally.
+Dialogue: 0,0:16:44.83,0:16:47.33,Default,ZEKE,0,0,0,,How could you possibly know I'm weaker?
+Dialogue: 0,0:16:47.83,0:16:53.17,Default,SEEKER3,0,0,0,,W-Well, everyone says \NLeo has soloed more lords...
+Dialogue: 0,0:16:57.59,0:16:59.14,Default,NOEL,0,0,0,,"Second best."
+Dialogue: 0,0:16:59.47,0:17:02.85,Default,NOEL,0,0,0,,I see. So that's a sore spot for him.
+Dialogue: 0,0:17:03.27,0:17:07.56,Default,NOEL,0,0,0,,We need to form our clan before this \Nbecomes a troublesome mess.
+Dialogue: 0,0:17:13.49,0:17:14.94,Default,ALMA,0,0,0,,Quick Attack!
+Dialogue: 0,0:17:15.28,0:17:16.20,Default,ALMA,0,0,0,,She's gone?
+Dialogue: 0,0:17:20.41,0:17:21.16,Default,LYCIA,0,0,0,,There.
+Dialogue: 0,0:17:21.41,0:17:22.87,Default,LYCIA,0,0,0,,I win again.
+Dialogue: 0,0:17:27.67,0:17:30.46,Default,LYCIA,0,0,0,,Yeah, you're not suited to the rear line.
+Dialogue: 0,0:17:30.46,0:17:32.80,Default,ALMA,0,0,0,,Are my attacks too one-note?
+Dialogue: 0,0:17:32.80,0:17:35.55,Default,LYCIA,0,0,0,,Hmm... I'd say you get a little too heated.
+Dialogue: 0,0:17:35.55,0:17:38.72,Default,LYCIA,0,0,0,,You didn't notice that I snuck \Ninto your blind spot just now.
+Dialogue: 0,0:17:39.68,0:17:43.81,Default,LYCIA,0,0,0,,The rear's job is to \Ntake stock and execute strategy.
+Dialogue: 0,0:17:43.81,0:17:47.06,Default,LYCIA,0,0,0,,You need a bird's-eye view and a cool head.
+Dialogue: 0,0:17:47.06,0:17:48.69,Default,LYCIA,0,0,0,,Think Noel. He's a good example.
+Dialogue: 0,0:17:49.10,0:17:51.90,Default,ALMA,0,0,0,,Maybe Assassin really is \Nthe specialization for me.
+Dialogue: 0,0:17:51.90,0:17:53.50,Default,LYCIA,0,0,0,,I think so, too.
+Dialogue: 0,0:17:53.50,0:17:55.94,Default,LYCIA,0,0,0,,I mean, yeah, party balance is important,
+Dialogue: 0,0:17:55.94,0:17:58.32,Default,LYCIA,0,0,0,,but I'm sure Noel will work things out.
+Dialogue: 0,0:17:58.77,0:18:01.49,Default,OPHELIA,0,0,0,,Hey, Lycia!
+Dialogue: 0,0:18:01.49,0:18:02.91,Default,LYCIA,0,0,0,,Ophelia!
+Dialogue: 0,0:18:02.91,0:18:07.04,Default,OPHELIA,0,0,0,,It's been ages! Fancy running into you here.
+Dialogue: 0,0:18:07.04,0:18:08.12,Default,OPHELIA,0,0,0,,Combat training?
+Dialogue: 0,0:18:08.12,0:18:11.21,Default,LYCIA,0,0,0,,Yeah. Are you guys returning from a job?
+Dialogue: 0,0:18:11.21,0:18:12.67,Default,OPHELIA,0,0,0,,Yep, that's right.
+Dialogue: 0,0:18:12.67,0:18:15.09,Default,OPHELIA,0,0,0,,And is this... a new party member?
+Dialogue: 0,0:18:15.09,0:18:16.55,Default,ALMA,0,0,0,,No, I'm—
+Dialogue: 0,0:18:16.55,0:18:19.51,Default,LYCIA,0,0,0,,Oh, she's a friend of mine! My BFF!
+Dialogue: 0,0:18:19.51,0:18:22.64,Default,LYCIA,0,0,0,,Her name is Alma. \NShe only just became a Seeker,
+Dialogue: 0,0:18:22.64,0:18:25.01,Default,LYCIA,0,0,0,,so I'm showing her the ropes and stuff.
+Dialogue: 0,0:18:25.01,0:18:27.56,Default,OPHELIA,0,0,0,,Wow, it's your turn to be the mentor, huh?
+Dialogue: 0,0:18:27.85,0:18:30.85,Default,LYCIA,0,0,0,,This is Ophelia. She's with the Winged Knights.
+Dialogue: 0,0:18:30.85,0:18:34.40,Default,LYCIA,0,0,0,,We're from the same village, \Nand she's an Archer like me.
+Dialogue: 0,0:18:34.40,0:18:35.48,Default,OPHELIA,0,0,0,,Nice to meet you.
+Dialogue: 0,0:18:36.19,0:18:37.49,Default,ALMA,0,0,0,,Likewise.
+Dialogue: 0,0:18:37.86,0:18:39.95,Default,OPHELIA,0,0,0,,We're a party of four.
+Dialogue: 0,0:18:40.82,0:18:44.03,Default,OPHELIA,0,0,0,,This scary-looking Lancer is Keim.
+Dialogue: 0,0:18:44.03,0:18:46.29,Default,KEIM,0,0,0,,Did you have to add "scary-looking"?
+Dialogue: 0,0:18:46.58,0:18:49.71,Default,OPHELIA,0,0,0,,This furry fellow is Vaclav, a Summoner.
+Dialogue: 0,0:18:49.71,0:18:50.87,Default,VACLAV,0,0,0,,Mm.
+Dialogue: 0,0:18:50.87,0:18:54.38,Default,OPHELIA,0,0,0,,And here we have the \NWinged Knights' trusty leader...
+Dialogue: 0,0:18:54.38,0:18:56.34,Default,LEON,0,0,0,,Leon Fredric.
+Dialogue: 0,0:18:56.63,0:18:59.26,Default,LEON,0,0,0,,Don't believe her. They're the trusty ones.
+Dialogue: 0,0:18:59.26,0:19:02.01,Default,LEON,0,0,0,,I'm a leader in name only.
+Dialogue: 0,0:19:02.34,0:19:05.43,Default,OPHELIA,0,0,0,,Feel free to talk to us \Nif you ever need anything.
+Dialogue: 0,0:19:05.43,0:19:08.73,Default,OPHELIA,0,0,0,,Since you're Lycia's BFF, I'd be \Nhappy to help. I'm rooting for you!
+Dialogue: 0,0:19:09.06,0:19:10.81,Default,ALMA,0,0,0,,You're too nice.
+Dialogue: 0,0:19:10.81,0:19:13.40,Default,OPHELIA,0,0,0,,We Seekers need to look out for one another.
+Dialogue: 0,0:19:13.40,0:19:16.94,Default,OPHELIA,0,0,0,,Especially with the weirdos\N running amok lately.
+Dialogue: 0,0:19:16.94,0:19:18.36,Default,LYCIA,0,0,0,,Uh, Ophelia...
+Dialogue: 0,0:19:18.36,0:19:21.82,Default,OPHELIA,0,0,0,,Like Noel Stollen. Watch out for that guy.
+Dialogue: 0,0:19:21.82,0:19:24.66,Default,OPHELIA,0,0,0,,He leads a party called Blue Beyond.
+Dialogue: 0,0:19:24.91,0:19:28.54,Default,OPHELIA,0,0,0,,They say he sold his teammates into slavery\N and has ties with the mafia.
+Dialogue: 0,0:19:28.54,0:19:31.62,Default,OPHELIA,0,0,0,,There's no end of shady rumors about him.
+Dialogue: 0,0:19:31.96,0:19:33.58,Default,ALMA,0,0,0,,Wow, that's awful.
+Dialogue: 0,0:19:33.58,0:19:34.33,Default,OPHELIA,0,0,0,,Isn't it?
+Dialogue: 0,0:19:34.63,0:19:37.17,Default,OPHELIA,0,0,0,,Apparently, he has new teammates now,
+Dialogue: 0,0:19:37.17,0:19:39.25,Default,OPHELIA,0,0,0,,but I bet they're awful too.
+Dialogue: 0,0:19:39.25,0:19:40.19,Default,LEON,0,0,0,,Ophelia.
+Dialogue: 0,0:19:41.01,0:19:43.97,Default,LEON,0,0,0,,You shouldn't judge people based on gossip.
+Dialogue: 0,0:19:43.97,0:19:47.64,Default,LEON,0,0,0,,Stop telling the newbie things \Nthat may or may not be true.
+Dialogue: 0,0:19:48.18,0:19:49.22,Default,OPHELIA,0,0,0,,But...
+Dialogue: 0,0:19:49.22,0:19:52.56,Default,LEON,0,0,0,,I don't like badmouthing folks we don't know.
+Dialogue: 0,0:19:53.14,0:19:53.98,Default,OPHELIA,0,0,0,,Sorry.
+Dialogue: 0,0:19:54.40,0:19:56.61,Default,KEIM,0,0,0,,We should get going, Leon.
+Dialogue: 0,0:19:56.61,0:19:59.36,Default,KEIM,0,0,0,,Let's grab a bite at Rockbird Beak.
+Dialogue: 0,0:19:59.94,0:20:01.24,Default,LEON,0,0,0,,See you around.
+Dialogue: 0,0:20:03.86,0:20:06.95,Default,LYCIA,0,0,0,,Sorry about that, Alma. \NShe's really a nice person.
+Dialogue: 0,0:20:07.28,0:20:09.70,Default,ALMA,0,0,0,,It's fine. Most of it's true anyway.
+Dialogue: 0,0:20:14.00,0:20:15.42,Default,LOKI,0,0,0,,So, boss,
+Dialogue: 0,0:20:15.83,0:20:17.88,Default,LOKI,0,0,0,,what are you plotting this time?
+Dialogue: 0,0:20:17.88,0:20:20.84,Default,LOKI,0,0,0,,A list of B-rank parties?
+Dialogue: 0,0:20:21.26,0:20:24.72,Default,LOKI,0,0,0,,Surely you can't want that\N for any good reason.
+Dialogue: 0,0:20:25.33,0:20:30.72,Default,NOEL,0,0,0,,This one is a cut above, \Nboth in track record and reputation.
+Dialogue: 0,0:20:30.72,0:20:34.56,Default,LOKI,0,0,0,,Hmm? Yeah, I don't understand \Nwhy they haven't formed a clan yet.
+Dialogue: 0,0:20:34.56,0:20:37.23,Default,LOKI,0,0,0,,Though, apparently, \Ntheir motto is "slow and steady."
+Dialogue: 0,0:20:37.61,0:20:40.19,Default,NOEL,0,0,0,,This business is full of ruffians.
+Dialogue: 0,0:20:40.19,0:20:43.36,Default,NOEL,0,0,0,,I guess a prim and proper \Ngoody two-shoes would stick out.
+Dialogue: 0,0:20:43.36,0:20:47.49,Default,LOKI,0,0,0,,When it comes down to it, \Nthe masses love their righteous heroes.
+Dialogue: 0,0:20:48.49,0:20:51.70,Default,LOKI,0,0,0,,He's basically a knight \Nin shining armor, don't you think?
+Dialogue: 0,0:20:52.08,0:20:54.83,Default,LOKI,0,0,0,,And not just in appearance. \NHas the strength to back it up, too.
+Dialogue: 0,0:20:55.26,0:20:58.08,Default,LOKI,0,0,0,,He's probably the best \NB-rank Seeker out there.
+Dialogue: 0,0:20:58.08,0:20:59.92,Default,NOEL,0,0,0,,"The best," huh?
+Dialogue: 0,0:21:00.21,0:21:03.92,Default,LOKI,0,0,0,,Oh, right. You made B rank too, didn't you?
+Dialogue: 0,0:21:03.92,0:21:05.43,Default,LOKI,0,0,0,,That's awesome. Congrats.
+Dialogue: 0,0:21:05.93,0:21:08.14,Default,NOEL,0,0,0,,Quit it with the obvious flattery.
+Dialogue: 0,0:21:08.47,0:21:10.35,Default,NOEL,0,0,0,,Okay, I've decided.
+Dialogue: 0,0:21:10.35,0:21:12.31,Default,ALL,0,0,0,,Cheers!
+Dialogue: 0,0:21:12.31,0:21:15.35,Default,OPHELIA,0,0,0,,Leon, you stole the show on this mission again.
+Dialogue: 0,0:21:15.35,0:21:17.94,Default,VACLAV,0,0,0,,That was one splendid blow.
+Dialogue: 0,0:21:17.94,0:21:20.15,Default,LEON,0,0,0,,I couldn't have done it without you all.
+Dialogue: 0,0:21:20.61,0:21:23.82,Default,LEON,0,0,0,,It never would've gone\N so smoothly if I were solo.
+Dialogue: 0,0:21:23.82,0:21:25.78,Default,LEON,0,0,0,,Keim, your backup was a huge help.
+Dialogue: 0,0:21:26.03,0:21:28.70,Default,KEIM,0,0,0,,Nah, that was all you, Leon.
+Dialogue: 0,0:21:28.70,0:21:32.87,Default,OPHELIA,0,0,0,,By the way, Leon, during that last job...
+Dialogue: 0,0:21:32.87,0:21:35.50,Default,NOEL,0,0,0,,{\i1}Everyone has a sore spot. A weakness.
+Dialogue: 0,0:21:36.29,0:21:41.54,Default,NOEL,0,0,0,,{\i1}Even Zeke Feinstein, one of the strongest \Nin the empire, is no exception.
+Dialogue: 0,0:21:42.09,0:21:45.97,Default,NOEL,0,0,0,,{\i1}When you attack his sore spot, \Nhis smile vanishes and his act crumbles.
+Dialogue: 0,0:21:46.93,0:21:48.18,Default,LOKI,0,0,0,,Boss...
+Dialogue: 0,0:21:48.47,0:21:50.97,Default,LOKI,0,0,0,,You've got one evil look on your face.
+Dialogue: 0,0:21:50.97,0:21:55.27,Default,NOEL,0,0,0,,Well, I'm not like this goody two-shoes here.
+Dialogue: 0,0:21:55.73,0:21:57.87,Default,NOEL,0,0,0,,I will leave no stone unturned.
+Dialogue: 0,0:21:57.87,0:22:02.23,Default,NOEL,0,0,0,,I'll drag myself to the very top, \Nand I'll do it my way.
+Dialogue: 0,0:23:35.03,0:23:40.04,Default,SIGN,0,0,0,,{\an3\fs20\fnTimes New Roman\shad0\bord0\c&H7C7F7D&\b0\pos(572.249,211.718)}The {\b1}Haves {\b0}and the {\b1}Have-Nots
+

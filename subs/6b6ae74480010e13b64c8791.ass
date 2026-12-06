@@ -1,0 +1,391 @@
+[Script Info]
+Title: English (US)
+Original Script: Kitsune-HentaiBot [http://www.crunchyroll.com/user/HentaiBot]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+Timer: 0.0000
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,60,60,18,1
+Style: Flashback,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00013E12,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,60,60,18,1
+Style: sign_generic,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,2,10,10,10,1
+Style: sign_stat_screen_header_dark,Arial,24,&H00CCFBF9,&H000000FF,&H00386472,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,10,10,10,1
+Style: sign_stat_screen_stat_name,Arial,24,&H00215A61,&H000000FF,&H00DDF4F7,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,10,10,10,1
+Style: sign_stat_screen_stat_tag,Arial,18,&H008AF4F6,&H000000FF,&H00335967,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,10,10,10,1
+Style: location_text,Arial,22,&H00FCFDFB,&H000000FF,&H0026261F,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.50,0:00:06.51,location_text,Sign,0,0,0,,{\blur1\pos(320,304)\fade(400,400)}Near Bolton, Deserted Pioneer Town, One Year Ago
+Dialogue: 0,0:00:11.47,0:00:14.35,Flashback,Woman,0,0,0,,Máni! We're leaving!
+Dialogue: 0,0:00:15.68,0:00:16.60,Flashback,Máni,0,0,0,,Yes.
+Dialogue: 0,0:00:17.48,0:00:19.94,Flashback,Man,0,0,0,,Suddenly telling us all \Nto abandon the village...
+Dialogue: 0,0:00:20.35,0:00:22.94,Flashback,Man,0,0,0,,It's not like we have anywhere else to go.
+Dialogue: 0,0:00:23.27,0:00:26.48,Flashback,Woman,0,0,0,,Those nobles doing whatever they pleased
+Dialogue: 0,0:00:26.48,0:00:29.24,Flashback,Woman,0,0,0,,is why the village's economy \Ntanked in the first place.
+Dialogue: 0,0:00:29.24,0:00:31.95,Flashback,Woman,0,0,0,,And once things were well beyond saving,
+Dialogue: 0,0:00:31.95,0:00:36.70,Flashback,Woman,0,0,0,,they just gave up on the village and \Nfled to the neighboring country.
+Dialogue: 0,0:00:36.70,0:00:40.33,Flashback,Man,0,0,0,,I'm never trusting nobles \Never again after this.
+Dialogue: 0,0:00:40.33,0:00:43.42,Flashback,Woman,0,0,0,,They just forced all the hardships onto us.
+Dialogue: 0,0:00:43.75,0:00:48.13,Flashback,Woman,0,0,0,,Even your own husband worked \Nhimself until he fell ill,
+Dialogue: 0,0:00:48.13,0:00:53.84,Flashback,Woman,0,0,0,,and they wouldn't give him proper treatment. \NThose stupid nobles practically killed him.
+Dialogue: 0,0:00:55.89,0:01:01.06,Flashback,Máni,0,0,0,,{\i1}What was I even born for?
+Dialogue: 1,0:02:33.53,0:02:38.53,sign_generic,EpTitle,0,0,0,,{\an1\c&H5B02E2&\3c&HF2D7F8&\b1\bord1\fs22\pos(34,340)\fade(400,400)}Episode 10\NTakumi Takes on Pioneering!
+Dialogue: 0,0:02:33.53,0:02:38.53,sign_generic,EpTitle,0,0,0,,{\an1\c&H5B02E2&\3c&H997168&\b1\shad00.25\bord2\fs22\pos(34,340)\fade(400,400)}Episode 10\NTakumi Takes on Pioneering!
+Dialogue: 0,0:02:34.15,0:02:36.49,Default,Selvus,0,0,0,,{\an8}Over 1,000 citizens\Ndriven out of their village
+Dialogue: 0,0:02:36.49,0:02:43.00,Default,Selvus,0,0,0,,{\an8}have been graciously accepted\Nby Count Rockford.
+Dialogue: 0,0:02:39.53,0:02:42.54,location_text,Sign,0,0,0,,{\blur1\pos(320,304)\fade(400,400)}One Year After Abandoning the Village
+Dialogue: 0,0:02:43.54,0:02:46.54,Default,Dorn,0,0,0,,Those irredeemable nobles,
+Dialogue: 0,0:02:46.54,0:02:48.38,Default,Dorn,0,0,0,,abandoning their people like that.
+Dialogue: 0,0:02:48.96,0:02:50.92,Default,Godwin,0,0,0,,It's no use getting angry now.
+Dialogue: 0,0:02:51.25,0:02:54.88,Default,Godwin,0,0,0,,We can't abandon those \Nwho have lost their homes.
+Dialogue: 0,0:02:55.34,0:02:57.84,Default,Selvus,0,0,0,,It's been a year since he \Naccepted the refugees.
+Dialogue: 0,0:02:58.22,0:02:59.97,Default,Selvus,0,0,0,,Count Rockford has sent us a missive
+Dialogue: 0,0:02:59.97,0:03:04.35,Default,Selvus,0,0,0,,requesting that we secure \Na new home for the refugees.
+Dialogue: 0,0:03:04.64,0:03:09.44,Default,Godwin,0,0,0,,With over 1,000 of them, \Nwe'll need a fair amount of land.
+Dialogue: 0,0:03:09.44,0:03:10.82,Default,Godwin,0,0,0,,But that means...
+Dialogue: 0,0:03:11.82,0:03:13.78,Default,Selvus,0,0,0,,This place is the only option.
+Dialogue: 0,0:03:14.15,0:03:16.49,Default,Godwin,0,0,0,,Yes. Though that's...
+Dialogue: 0,0:03:16.82,0:03:19.87,Default,Selvus,0,0,0,,a land where monsters run rampant.
+Dialogue: 0,0:03:19.87,0:03:22.45,Default,Selvus,0,0,0,,It won't be easy to develop.
+Dialogue: 0,0:03:22.83,0:03:23.87,Default,Godwin,0,0,0,,There's no choice.
+Dialogue: 0,0:03:23.87,0:03:28.42,Default,Godwin,0,0,0,,{\i1}He's{\i0} the only one capable of \Novercoming this dilemma.
+Dialogue: 0,0:03:29.00,0:03:32.13,Default,Takumi,0,0,0,,I think we should try challenging a dungeon!
+Dialogue: 0,0:03:38.05,0:03:41.76,Default,Takumi,0,0,0,,{\i1}I've been wanting to try challenging \Na dungeon for a while.
+Dialogue: 0,0:03:42.43,0:03:44.56,Default,Takumi,0,0,0,,{\i1}So out of the many dungeons available,
+Dialogue: 0,0:03:44.56,0:03:47.98,Default,Takumi,0,0,0,,{\i1}we set foot into the A-Rank Dungeon \Nlisted as the second most difficult:
+Dialogue: 0,0:03:47.98,0:03:50.40,Default,Takumi,0,0,0,,{\i1}the Forest of the Beast King.
+Dialogue: 0,0:03:51.19,0:03:55.19,Default,Takumi,0,0,0,,{\i1}It was a mysterious space with vast skies \Nand woods, despite being underground.
+Dialogue: 0,0:03:56.36,0:03:58.65,Default,Takumi,0,0,0,,{\i1}The monsters that appeared in the dungeon
+Dialogue: 0,0:03:58.65,0:04:01.95,Default,Takumi,0,0,0,,{\i1}were overwhelmingly stronger than those \Noutside, and there were a lot of them.
+Dialogue: 0,0:04:03.41,0:04:06.33,Default,Takumi,0,0,0,,{\i1}However, even with the\N trees hindering visibility,
+Dialogue: 0,0:04:06.33,0:04:09.37,Default,Takumi,0,0,0,,{\i1}Maple detected the monsters \Nwell before they could approach.
+Dialogue: 0,0:04:12.00,0:04:15.88,Default,Takumi,0,0,0,,{\i1}Since we had Titan to take \Nall of the monsters' attacks,
+Dialogue: 0,0:04:17.21,0:04:20.59,Default,Takumi,0,0,0,,{\i1}we were able to defeat the bosses \Nof each floor one after another,
+Dialogue: 0,0:04:21.34,0:04:24.31,Default,Takumi,0,0,0,,{\i1}and obtain the treasures and items \Nthat lay within the treasure chests.
+Dialogue: 0,0:04:26.64,0:04:30.85,Default,Takumi,0,0,0,,{\i1}After a whole day,\N we reached the last floor.
+Dialogue: 0,0:04:31.48,0:04:36.32,Default,Maria,0,0,0,,So, this path leads to the last boss, right?
+Dialogue: 0,0:04:36.69,0:04:38.53,Default,Maple,0,0,0,,I'm excited!
+Dialogue: 0,0:04:38.53,0:04:40.15,Default,Maple,0,0,0,,Come on out, last boss!
+Dialogue: 0,0:04:40.15,0:04:43.32,Default,Sofia,0,0,0,,We managed to make it this far \Nwithout taking any major damage.
+Dialogue: 0,0:04:43.32,0:04:44.07,Default,Takumi,0,0,0,,Yeah.
+Dialogue: 0,0:04:44.07,0:04:46.12,Default,Takumi,0,0,0,,It was easy since there \Nweren't any real traps.
+Dialogue: 0,0:04:48.08,0:04:48.75,Default,Takumi,0,0,0,,Huh?
+Dialogue: 0,0:04:48.75,0:04:50.04,Default,Maria,0,0,0,,A click?
+Dialogue: 0,0:04:50.04,0:04:51.87,Default,Reyva,0,0,0,,Don't tell me...
+Dialogue: 0,0:04:53.71,0:04:55.42,Default,Both,0,0,0,,No way!
+Dialogue: 0,0:04:55.42,0:04:57.96,Default,Takumi,0,0,0,,Everyone, retreat!
+Dialogue: 0,0:04:57.96,0:04:59.47,Default,Maple,0,0,0,,What a huge ball!
+Dialogue: 0,0:04:59.47,0:05:02.01,Default,Sofia,0,0,0,,You think this is some kind \Nof carnival, don't you?
+Dialogue: 0,0:05:02.01,0:05:05.14,Default,Takumi,0,0,0,,It's life or death for me!
+Dialogue: 0,0:05:07.39,0:05:11.39,Default,Maple,0,0,0,,Hey, wouldn't Titan have been \Nable to break that iron ball?
+Dialogue: 0,0:05:11.77,0:05:15.27,Default,Takumi,0,0,0,,Since I shouted \N"Everyone, retreat!" right away,
+Dialogue: 0,0:05:15.27,0:05:17.86,Default,Takumi,0,0,0,,Titan followed that command to the letter.
+Dialogue: 0,0:05:18.15,0:05:20.90,Default,Titan,0,0,0,,{\i1}Master's orders are absolute!
+Dialogue: 0,0:05:20.90,0:05:23.24,Default,Reyva,0,0,0,,It's an exemplary pet.
+Dialogue: 0,0:05:25.12,0:05:27.95,Default,Sofia,0,0,0,,We'll just have to advance \Ndown this passage.
+Dialogue: 0,0:05:36.38,0:05:39.55,Default,Takumi,0,0,0,,Do you think we've been... lured here?
+Dialogue: 0,0:05:40.05,0:05:41.80,Default,Maple,0,0,0,,Master. It's here.
+Dialogue: 0,0:05:41.80,0:05:42.22,Default,Takumi,0,0,0,,Huh?
+Dialogue: 0,0:05:43.30,0:05:44.18,Default,Sofia,0,0,0,,Here it comes!
+Dialogue: 0,0:05:49.60,0:05:51.02,Default,Takumi,0,0,0,,{\i1}The last boss?!
+Dialogue: 0,0:05:53.85,0:05:55.40,Default,Reyva,0,0,0,,It's huge!
+Dialogue: 0,0:05:55.40,0:05:56.77,Default,Sofia,0,0,0,,An Earth Dragon.
+Dialogue: 0,0:05:56.77,0:05:58.19,Default,Sofia,0,0,0,,It's S-Rank.
+Dialogue: 0,0:05:58.73,0:06:02.49,Default,Takumi,0,0,0,,I should have brought Great Titan with us.
+Dialogue: 0,0:06:02.49,0:06:04.95,Default,Titan,0,0,0,,{\i1}Master, it's not a problem.
+Dialogue: 0,0:06:05.28,0:06:06.91,Default,Takumi,0,0,0,,Fan out!
+Dialogue: 0,0:06:08.91,0:06:12.41,Default,Maria,0,0,0,,We won't get a chance\N to attack at this rate!
+Dialogue: 0,0:06:12.41,0:06:14.16,Default,Takumi,0,0,0,,Maple! Titan!
+Dialogue: 0,0:06:14.16,0:06:15.88,Default,Takumi,0,0,0,,Stop its tail from moving!
+Dialogue: 0,0:06:15.88,0:06:16.83,Default,Takumi,0,0,0,,Even a second will do!
+Dialogue: 0,0:06:17.08,0:06:18.67,Default,Titan,0,0,0,,{\i1}Roger!
+Dialogue: 0,0:06:28.26,0:06:29.76,Default,Takumi,0,0,0,,Wind Cutter!
+Dialogue: 0,0:06:31.10,0:06:32.98,Default,Reyva,0,0,0,,Foxfire Barrage!
+Dialogue: 0,0:06:33.56,0:06:35.27,Default,Maria,0,0,0,,Fire Lance!
+Dialogue: 0,0:06:37.98,0:06:38.98,Default,Takumi,0,0,0,,Titan!
+Dialogue: 0,0:06:38.98,0:06:40.44,Default,Takumi,0,0,0,,Light of Judgment!
+Dialogue: 0,0:06:40.69,0:06:42.36,Default,Titan,0,0,0,,{\i1}Light of Judgment.
+Dialogue: 0,0:06:46.11,0:06:47.78,Default,Reyva,0,0,0,,We did it!
+Dialogue: 0,0:06:47.78,0:06:48.78,Default,Sofia,0,0,0,,Not yet!
+Dialogue: 0,0:06:52.95,0:06:54.71,Default,Titan,0,0,0,,{\i1}Master!
+Dialogue: 0,0:06:55.25,0:06:56.71,Default,Maple,0,0,0,,Titan!
+Dialogue: 0,0:06:57.04,0:07:01.13,Default,Sofia,0,0,0,,Mr. Takumi, its weak point is its flank!
+Dialogue: 0,0:07:01.13,0:07:02.09,Default,Takumi,0,0,0,,Got it!
+Dialogue: 0,0:07:02.09,0:07:03.13,Default,Takumi,0,0,0,,Camellia!
+Dialogue: 0,0:07:06.05,0:07:07.47,Default,Takumi,0,0,0,,Here we go!
+Dialogue: 0,0:07:23.61,0:07:25.82,Default,Takumi,0,0,0,,We... did it?
+Dialogue: 0,0:07:25.82,0:07:28.07,Default,Sofia,0,0,0,,We did it, Mr. Takumi.
+Dialogue: 0,0:07:29.95,0:07:31.58,Default,Titan,0,0,0,,{\i1}Good work.
+Dialogue: 0,0:07:31.58,0:07:33.74,Default,Maria,0,0,0,,We got the treasure chest!
+Dialogue: 0,0:07:33.74,0:07:35.91,Default,Reyva,0,0,0,,We conquered the dungeon!
+Dialogue: 0,0:07:35.91,0:07:37.92,Default,Maple,0,0,0,,Huh? Over already?
+Dialogue: 1,0:07:43.25,0:07:45.34,sign_stat_screen_header_dark,Sign,0,0,0,,{\fs20\pos(78.4,45.2)}Name
+Dialogue: 1,0:07:43.25,0:07:45.34,sign_stat_screen_header_dark,Sign,0,0,0,,{\fs20\pos(79.2,97.2)}Race
+Dialogue: 0,0:07:43.25,0:07:45.34,sign_stat_screen_stat_name,Sign,0,0,0,,{\fs18\bord1.5\pos(183.2,129.2)}Dragon Horse
+Dialogue: 0,0:07:43.25,0:07:45.34,sign_stat_screen_stat_name,Sign,0,0,0,,{\fs18\bord1.5\pos(209.6,59.6)}Camellia
+Dialogue: 0,0:07:43.25,0:07:45.34,sign_stat_screen_stat_tag,Sign,0,0,0,,{\fs15\pos(192,93.2)}Takumi Iruma's Pet
+Dialogue: 0,0:07:45.67,0:07:48.43,Default,Takumi,0,0,0,,Oh, Camellia's evolved into a Dragon Horse.
+Dialogue: 0,0:07:51.85,0:07:53.68,Default,Takumi,0,0,0,,Hm, look at this.
+Dialogue: 0,0:07:53.68,0:07:56.39,Default,Takumi,0,0,0,,I might be able to make \Nsomething from this dragon part!
+Dialogue: 0,0:07:56.39,0:08:00.44,Default,Sofia,0,0,0,,Mr. Takumi, you really \Nare a producer at heart.
+Dialogue: 0,0:08:00.44,0:08:01.23,Default,Takumi,0,0,0,,Huh?
+Dialogue: 0,0:08:02.31,0:08:03.82,Default,Takumi,0,0,0,,Yeah...
+Dialogue: 0,0:08:04.94,0:08:07.53,Default,Takumi,0,0,0,,{\i1}Shortly after we returned \Nhome from the dungeon,
+Dialogue: 0,0:08:07.53,0:08:10.82,Default,Takumi,0,0,0,,{\i1}I was summoned by Marquis Godwin.
+Dialogue: 0,0:08:11.12,0:08:16.62,Default,Godwin,0,0,0,,Mr. Iruma, are you aware of the undeveloped \Nland in the southern region of my domain?
+Dialogue: 0,0:08:16.62,0:08:17.79,Default,Takumi,0,0,0,,Yes.
+Dialogue: 0,0:08:17.79,0:08:21.17,Default,Takumi,0,0,0,,Not only is it an uninhabited wilderness,\N but I hear there are so many monsters
+Dialogue: 0,0:08:21.17,0:08:24.29,Default,Takumi,0,0,0,,that even our neighboring \Nnations completely ignore it.
+Dialogue: 0,0:08:25.05,0:08:28.47,Default,Selvus,0,0,0,,It was previously invaded \Nby the Kingdom of Triaria,
+Dialogue: 0,0:08:28.47,0:08:32.89,Default,Selvus,0,0,0,,but their invasion failed, and it's said \Nthat failure led to their decline.
+Dialogue: 0,0:08:32.89,0:08:36.02,Default,Takumi,0,0,0,,But they also say that region
+Dialogue: 0,0:08:36.02,0:08:40.77,Default,Takumi,0,0,0,,is full of untapped adamantite \Nand mythril ore veins, right?
+Dialogue: 0,0:08:41.27,0:08:43.44,Default,Godwin,0,0,0,,Does that mean you're interested?
+Dialogue: 0,0:08:43.73,0:08:46.40,Default,Takumi,0,0,0,,Well, not significantly—
+Dialogue: 0,0:08:45.52,0:08:47.94,Default,Godwin,0,0,0,,{\an8}There's something I'd like to \Ndiscuss with you, Mr. Iruma.
+Dialogue: 0,0:08:48.36,0:08:49.40,Default,Takumi,0,0,0,,Discuss?
+Dialogue: 0,0:08:49.40,0:08:53.57,Default,Godwin,0,0,0,,Would you be willing to build a \Npioneer village in that land?
+Dialogue: 0,0:08:53.91,0:08:54.83,Default,Takumi,0,0,0,,Huh?
+Dialogue: 0,0:08:57.45,0:08:59.00,Default,Takumi,0,0,0,,Why me?
+Dialogue: 0,0:08:59.00,0:09:02.46,Default,Godwin,0,0,0,,Mr. Iruma, I've heard about Bord Village.
+Dialogue: 0,0:09:02.75,0:09:06.63,Default,Godwin,0,0,0,,They tell me that you managed to create a \Nsturdy wall around the village in a short time.
+Dialogue: 0,0:09:06.63,0:09:07.71,Default,Takumi,0,0,0,,Oh...
+Dialogue: 0,0:09:07.71,0:09:11.88,Default,Godwin,0,0,0,,So I'm asking this of you, \Nbecause I think you can do it.
+Dialogue: 0,0:09:11.88,0:09:16.72,Default,Selvus,0,0,0,,Roughly 100 kilometers south of Bolton, \Nthere's a river and a spring.
+Dialogue: 0,0:09:16.72,0:09:20.18,Default,Selvus,0,0,0,,I think it would be best to start building \Nthe village around that water source.
+Dialogue: 0,0:09:20.43,0:09:23.27,Default,Selvus,0,0,0,,It's some distance away from \Nthe monsters' habitat as well.
+Dialogue: 0,0:09:23.27,0:09:24.15,Default,Sofia,0,0,0,,Please hold on.
+Dialogue: 0,0:09:24.73,0:09:28.40,Default,Sofia,0,0,0,,Lord, you're already aware of the situation \Ncurrently surrounding Mr. Takumi—
+Dialogue: 0,0:09:28.40,0:09:33.86,Default,Godwin,0,0,0,,It does pain me to ask this of\NMr. Iruma when he's under threat.
+Dialogue: 0,0:09:33.86,0:09:38.37,Default,Sofia,0,0,0,,So you're saying that you're making \Nthis request in spite of that?
+Dialogue: 0,0:09:38.79,0:09:39.75,Default,Takumi,0,0,0,,Sofia.
+Dialogue: 0,0:09:40.33,0:09:41.71,Default,Sofia,0,0,0,,Please pardon me.
+Dialogue: 0,0:09:42.21,0:09:44.25,Default,Takumi,0,0,0,,You have a reason, don't you?
+Dialogue: 0,0:09:44.25,0:09:46.59,Default,Takumi,0,0,0,,A reason you need it developed quickly.
+Dialogue: 0,0:09:46.59,0:09:47.25,Default,Godwin,0,0,0,,Yes.
+Dialogue: 0,0:09:47.67,0:09:51.05,Default,Godwin,0,0,0,,There was a pioneer village that \Nwas deserted over a year ago.
+Dialogue: 0,0:09:51.76,0:09:56.26,Default,Godwin,0,0,0,,Development was halted due \Ninterference by corrupt nobles,
+Dialogue: 0,0:09:56.26,0:09:59.77,Default,Godwin,0,0,0,,but the villagers lost their \Nhomes and became refugees.
+Dialogue: 0,0:09:59.77,0:10:02.98,Default,Godwin,0,0,0,,We've been caring for them \Nin Bolton and Rockford.
+Dialogue: 0,0:10:03.39,0:10:04.39,Default,Takumi,0,0,0,,Refugees?
+Dialogue: 0,0:10:04.39,0:10:08.19,Default,Godwin,0,0,0,,I want to build a home for \Nthem as quickly as possible.
+Dialogue: 0,0:10:08.19,0:10:10.90,Default,Godwin,0,0,0,,That's one of my reasons.
+Dialogue: 0,0:10:11.24,0:10:12.82,Default,Sofia,0,0,0,,There are other reasons?
+Dialogue: 0,0:10:13.28,0:10:15.99,Default,Takumi,0,0,0,,Very well. I accept.
+Dialogue: 0,0:10:15.99,0:10:17.62,Default,Sofia,0,0,0,,Mr. Takumi!
+Dialogue: 0,0:10:17.95,0:10:22.58,Default,Takumi,0,0,0,,I can't just ignore people \Nwho have lost their homes.
+Dialogue: 0,0:10:23.29,0:10:25.08,Default,Godwin,0,0,0,,You'll accept, then?
+Dialogue: 0,0:10:25.08,0:10:26.29,Default,Godwin,0,0,0,,I'm grateful!
+Dialogue: 0,0:10:26.29,0:10:28.09,Default,Takumi,0,0,0,,Well, you know...
+Dialogue: 0,0:10:28.71,0:10:31.96,Default,Takumi,0,0,0,,When I found myself without \Na home one year ago,
+Dialogue: 0,0:10:32.51,0:10:35.80,Default,Takumi,0,0,0,,there were people who welcomed me \Ninto their community with open arms.
+Dialogue: 0,0:10:37.43,0:10:39.81,Default,Takumi,0,0,0,,So I want to repay the favor.
+Dialogue: 0,0:10:42.47,0:10:45.39,Default,Takumi,0,0,0,,{\i1}I turned down the offer to have \Nan escort of knights protect us,
+Dialogue: 0,0:10:45.39,0:10:49.06,Default,Takumi,0,0,0,,{\i1}and the Wings of Nolyn set out \Nfor the frontier on our own.
+Dialogue: 0,0:10:49.73,0:10:53.11,Default,Takumi,0,0,0,,{\i1}Sofia and the others agreed it \Nwould make things easier that way.
+Dialogue: 0,0:10:54.07,0:10:58.03,Default,Takumi,0,0,0,,{\i1}Water was abundant and the environment \Nwas favorable in the frontier.
+Dialogue: 0,0:10:59.12,0:11:02.29,Default,Takumi,0,0,0,,{\i1}We created ramparts with earth magic,
+Dialogue: 0,0:11:03.91,0:11:06.37,Default,Takumi,0,0,0,,{\i1}dug deep moats along the outer perimeter,
+Dialogue: 0,0:11:08.08,0:11:10.04,Default,Takumi,0,0,0,,{\i1}and constructed a strong fortress.
+Dialogue: 0,0:11:17.22,0:11:19.34,Default,Takumi,0,0,0,,{\i1}The tasks of developing roads inside,
+Dialogue: 0,0:11:20.64,0:11:22.10,Default,Takumi,0,0,0,,{\i1}building the aqueducts,
+Dialogue: 0,0:11:23.10,0:11:24.93,Default,Takumi,0,0,0,,{\i1}logging groves,
+Dialogue: 0,0:11:27.19,0:11:29.27,Default,Takumi,0,0,0,,{\i1}and exterminating monsters
+Dialogue: 0,0:11:29.61,0:11:33.07,Default,Takumi,0,0,0,,{\i1}were divvied up between us, letting us \Nmake good progress with development.
+Dialogue: 0,0:11:35.86,0:11:37.86,Default,Sofia,0,0,0,,It has become quite well-developed.
+Dialogue: 0,0:11:37.86,0:11:38.70,Default,Takumi,0,0,0,,Yeah.
+Dialogue: 0,0:11:39.07,0:11:45.83,Default,Takumi,0,0,0,,Sofia, I'm sorry, but could you go to Bolton \Nand request the transfer of the pioneers?
+Dialogue: 0,0:11:45.83,0:11:47.16,Default,Sofia,0,0,0,,Very well.
+Dialogue: 0,0:11:50.79,0:11:51.59,Default,Godwin,0,0,0,,What?!
+Dialogue: 0,0:11:51.96,0:11:56.80,Default,Godwin,0,0,0,,He's ready to receive the citizens \Nafter just ten days of development?
+Dialogue: 0,0:11:57.09,0:11:57.97,Default,Sofia,0,0,0,,Yes.
+Dialogue: 0,0:11:57.97,0:12:03.39,Default,Sofia,0,0,0,,Mr. Takumi said they should be able to \Nlive their daily lives without issue.
+Dialogue: 0,0:12:05.14,0:12:08.23,Default,Man,0,0,0,,I heard we're going to the \Nsouthern frontier this time.
+Dialogue: 0,0:12:08.48,0:12:12.44,Default,Woman,0,0,0,,That's supposed to be the \Nundeveloped land full of monsters.
+Dialogue: 0,0:12:12.44,0:12:16.69,Default,Man,0,0,0,,Reckon that means they're \Nsending us to settle land
+Dialogue: 0,0:12:16.69,0:12:18.90,Default,Man,0,0,0,,near monsters to get rid of us.
+Dialogue: 0,0:12:19.15,0:12:23.37,Default,Woman,0,0,0,,I've heard the village's operations are going\N to be run a man dispatched from Bolton.
+Dialogue: 0,0:12:23.37,0:12:28.37,Default,Man,0,0,0,,Probably just another noble who \Nsees us all as disposable pawns.
+Dialogue: 0,0:12:28.37,0:12:30.87,Default,Woman,0,0,0,,We're going back to that awful life.
+Dialogue: 0,0:12:32.50,0:12:36.34,Default,Woman,0,0,0,,I guess a peaceful life is \Njust too much for us to ask.
+Dialogue: 0,0:12:43.18,0:12:46.22,Default,Man,0,0,0,,Hey! Those are ramparts, aren't they?
+Dialogue: 0,0:12:50.64,0:12:54.90,Default,Takumi,0,0,0,,Welcome! You all must be\N worn out from your long trip.
+Dialogue: 0,0:12:55.48,0:13:00.03,Default,Takumi,0,0,0,,I was just working on preparing \Nthe land over there for farming.
+Dialogue: 0,0:13:00.03,0:13:03.49,Default,Dorn,0,0,0,,Wh-What is the meaning of this, Mr. Iruma?!
+Dialogue: 0,0:13:03.49,0:13:07.83,Default,Takumi,0,0,0,,Uh, I surrounded the village with ramparts \Nto protect against monster attacks,
+Dialogue: 0,0:13:07.83,0:13:09.91,Default,Takumi,0,0,0,,then I dug a moat around it.
+Dialogue: 0,0:13:10.37,0:13:14.17,Default,Takumi,0,0,0,,It should be safe unless we're \Nattacked by a dragon or something.
+Dialogue: 0,0:13:14.54,0:13:16.55,Default,Dorn,0,0,0,,That's not what I mean.
+Dialogue: 0,0:13:16.55,0:13:19.01,Default,Takumi,0,0,0,,Oh, you mean that fort?
+Dialogue: 0,0:13:19.01,0:13:21.84,Default,Takumi,0,0,0,,I built it for those in charge of governing.
+Dialogue: 0,0:13:22.47,0:13:25.22,Default,Takumi,0,0,0,,There are homes for everyone \Nmoving here to live in,
+Dialogue: 0,0:13:25.22,0:13:27.85,Default,Takumi,0,0,0,,and there's a barracks \Nfor the knights as well.
+Dialogue: 0,0:13:27.85,0:13:31.81,Default,Takumi,0,0,0,,The sewage is handled with a\N septic tank and magical devices.
+Dialogue: 0,0:13:32.44,0:13:34.44,Default,Dorn,0,0,0,,I'm grateful for your attention to detail.
+Dialogue: 0,0:13:34.44,0:13:36.11,Default,Dorn,0,0,0,,Wait, no!
+Dialogue: 0,0:13:36.11,0:13:37.77,Default,Dorn,0,0,0,,How did you build this\Nin such a short time?!
+Dialogue: 0,0:13:38.03,0:13:39.94,Default,Dorn,0,0,0,,I mean, this isn't even a village anymore!
+Dialogue: 0,0:13:39.94,0:13:41.90,Default,Dorn,0,0,0,,You've erected an entire fortress!
+Dialogue: 0,0:13:41.90,0:13:44.41,Default,Takumi,0,0,0,,No way. It's far from finished.
+Dialogue: 0,0:13:44.41,0:13:46.03,Default,Dorn,0,0,0,,No, this is definitely absurd!
+Dialogue: 0,0:13:46.03,0:13:47.78,Default,Dorn,0,0,0,,Is this some kind of magic?!
+Dialogue: 0,0:13:47.78,0:13:50.25,Default,Takumi,0,0,0,,Oh, yes. I did use magic.
+Dialogue: 0,0:13:50.50,0:13:54.33,Default,Woman,0,0,0,,We really get to live here?
+Dialogue: 0,0:13:54.33,0:13:56.04,Default,Man,0,0,0,,This is incredible!
+Dialogue: 0,0:13:56.88,0:13:58.59,Default,Sofia,0,0,0,,Are you all alone?
+Dialogue: 0,0:14:01.84,0:14:02.80,Default,Máni,0,0,0,,Yes.
+Dialogue: 0,0:14:02.80,0:14:05.39,Default,Máni,0,0,0,,My husband passed away in our old village.
+Dialogue: 0,0:14:05.39,0:14:10.10,Default,Sofia,0,0,0,,I imagine it might be difficult \Nto tend a farm all by yourself.
+Dialogue: 0,0:14:10.10,0:14:11.64,Default,Máni,0,0,0,,No, not particularly.
+Dialogue: 0,0:14:12.43,0:14:14.81,Default,Sofia,0,0,0,,Do you have any interest \Nin doing different work?
+Dialogue: 0,0:14:17.06,0:14:19.98,Default,Sofia,0,0,0,,I'll try consulting with my master.
+Dialogue: 0,0:14:19.98,0:14:21.49,Default,Máni,0,0,0,,Your master?
+Dialogue: 0,0:14:21.49,0:14:22.49,Default,Máni,0,0,0,,Who is he?
+Dialogue: 0,0:14:22.90,0:14:25.70,Default,Sofia,0,0,0,,The man who built this village.
+Dialogue: 0,0:14:25.70,0:14:28.83,Default,Sofia,0,0,0,,Right now, everyone's so \Nbusy developing the land,
+Dialogue: 0,0:14:28.83,0:14:34.08,Default,Sofia,0,0,0,,so I was thinking my master might need \Nsomeone to help take care of him.
+Dialogue: 0,0:14:35.00,0:14:37.83,Default,Máni,0,0,0,,Take care of... him?
+Dialogue: 0,0:14:37.83,0:14:39.88,Default,Sofia,0,0,0,,Can you cook?
+Dialogue: 0,0:14:39.88,0:14:42.30,Default,Máni,0,0,0,,Yes, I can.
+Dialogue: 0,0:14:42.30,0:14:43.92,Default,Sofia,0,0,0,,Then there shouldn't be a problem.
+Dialogue: 0,0:14:45.68,0:14:49.35,Default,Sofia,0,0,0,,Why don't you try meeting with my master?
+Dialogue: 0,0:14:49.97,0:14:51.56,Default,Sofia,0,0,0,,I'll come collect you later.
+Dialogue: 0,0:14:56.48,0:14:58.94,Default,Takumi,0,0,0,,I heard the story from Sofia.
+Dialogue: 0,0:14:59.56,0:15:01.57,Default,Takumi,0,0,0,,Your name is Máni, right?
+Dialogue: 0,0:15:02.03,0:15:02.94,Default,Máni,0,0,0,,Yes.
+Dialogue: 0,0:15:03.53,0:15:05.45,Default,Takumi,0,0,0,,As long as you're okay with it,
+Dialogue: 0,0:15:05.45,0:15:08.74,Default,Takumi,0,0,0,,then I'd love to ask for you \Nto help take care of us.
+Dialogue: 0,0:15:08.99,0:15:12.24,Default,Takumi,0,0,0,,I'll pay you whatever wage \Nwe negotiate later as well.
+Dialogue: 0,0:15:13.54,0:15:16.67,Flashback,Man,0,0,0,,I'm never trusting nobles \Never again after this.
+Dialogue: 0,0:15:16.67,0:15:21.17,Flashback,Woman,0,0,0,,Even your own husband worked \Nhimself until he fell ill...
+Dialogue: 0,0:15:22.00,0:15:23.67,Default,Máni,0,0,0,,My apologies.
+Dialogue: 0,0:15:23.67,0:15:25.76,Default,Máni,0,0,0,,I'm afraid I can't accept.
+Dialogue: 0,0:15:25.76,0:15:27.63,Default,Maria,0,0,0,,Wh-Why not?!
+Dialogue: 0,0:15:27.93,0:15:31.85,Default,Máni,0,0,0,,I'm sorry. I... I...
+Dialogue: 0,0:15:31.85,0:15:37.52,Default,Máni,0,0,0,,Will we have to face despair once \Nmore now that we're in this village?
+Dialogue: 0,0:15:38.10,0:15:40.77,Default,Máni,0,0,0,,What did we even come here for?
+Dialogue: 0,0:15:40.77,0:15:41.90,Default,Máni,0,0,0,,I...
+Dialogue: 0,0:15:42.27,0:15:44.78,Default,Máni,0,0,0,,I just can't trust you.
+Dialogue: 0,0:15:45.11,0:15:47.07,Default,Maria,0,0,0,,Mr. Takumi's not like that.
+Dialogue: 0,0:15:47.07,0:15:48.49,Default,Takumi,0,0,0,,Maria, it's okay.
+Dialogue: 0,0:15:48.91,0:15:52.70,Default,Takumi,0,0,0,,Then let's just shelve this offer for now.
+Dialogue: 0,0:15:58.21,0:16:00.38,Default,Máni,0,0,0,,{\i1}After saying something like that to him...
+Dialogue: 0,0:16:00.38,0:16:02.09,Default,Máni,0,0,0,,{\i1}I can't stay here anymore.
+Dialogue: 0,0:16:02.38,0:16:05.09,Default,Máni,0,0,0,,{\i1}I'm sure he has eyes on me.
+Dialogue: 0,0:16:05.09,0:16:06.55,Default,Máni,0,0,0,,{\i1}I can't stay here.
+Dialogue: 0,0:16:07.01,0:16:11.76,Default,Máni,0,0,0,,{\i1}I know there's no guarantee that \Nhe'll be like the previous nobles...
+Dialogue: 0,0:16:12.55,0:16:14.76,Default,Máni,0,0,0,,{\i1}So why did I say such a thing?
+Dialogue: 0,0:16:14.76,0:16:16.06,Default,Máni,0,0,0,,{\i1}A sense of righteousness?
+Dialogue: 0,0:16:16.77,0:16:17.52,Default,Máni,0,0,0,,{\i1}No.
+Dialogue: 0,0:16:18.10,0:16:19.52,Default,Máni,0,0,0,,{\i1}I was lashing out.
+Dialogue: 0,0:16:19.94,0:16:24.48,Default,Máni,0,0,0,,{\i1}I was just venting my own frustration \Nat being unable to do anything.
+Dialogue: 0,0:16:43.04,0:16:44.21,Default,Maple,0,0,0,,Master!
+Dialogue: 0,0:16:44.21,0:16:46.88,Default,Maple,0,0,0,,Monsters are here! Lots of 'em!
+Dialogue: 0,0:16:47.42,0:16:49.09,Default,Woman,0,0,0,,Monsters are here?!
+Dialogue: 0,0:16:49.09,0:16:52.01,Default,Man,0,0,0,,Yeah, the knights are \Nin an uproar right now!
+Dialogue: 0,0:16:52.01,0:16:53.76,Default,Man,0,0,0,,See what I said!
+Dialogue: 0,0:16:53.76,0:16:56.64,Default,Man,0,0,0,,I'm sure they're going to send \Nus out to dispatch the monsters!
+Dialogue: 0,0:16:57.18,0:16:58.60,Default,Man,0,0,0,,What's {\i1}that?!{\i0}
+Dialogue: 0,0:16:58.60,0:16:59.64,Default,Man,0,0,0,,A monster?!
+Dialogue: 0,0:16:59.64,0:17:00.64,Default,Woman,0,0,0,,It's a golem!
+Dialogue: 0,0:17:01.52,0:17:02.60,Default,Dorn,0,0,0,,Mr. Iruma!
+Dialogue: 0,0:17:02.81,0:17:06.23,Default,Takumi,0,0,0,,Raise all the drawbridges \Nand seal off the village.
+Dialogue: 0,0:17:06.23,0:17:10.03,Default,Takumi,0,0,0,,Dorn, please have your knights \Nsecure the safety of the villagers.
+Dialogue: 0,0:17:10.03,0:17:10.82,Default,Dorn,0,0,0,,But!
+Dialogue: 0,0:17:11.15,0:17:14.91,Default,Takumi,0,0,0,,There aren't any monsters who \Ncan get over these ramparts.
+Dialogue: 0,0:17:15.41,0:17:17.37,Default,Takumi,0,0,0,,We'll handle the monsters outside.
+Dialogue: 0,0:17:26.80,0:17:29.88,Default,Woman,0,0,0,,I haven't been able to find Máni anywhere!
+Dialogue: 0,0:17:30.09,0:17:34.59,Default,Man,0,0,0,,Now that you mention it, I saw her \Nhead past the south drawbridge.
+Dialogue: 0,0:17:34.80,0:17:36.93,Default,Woman,0,0,0,,Is she outside the ramparts?!
+Dialogue: 0,0:17:36.93,0:17:38.06,Default,Dorn,0,0,0,,Mr. Iruma!
+Dialogue: 0,0:17:38.89,0:17:44.52,Default,Takumi,0,0,0,,We won't let them harm even a \Nsingle one of the villagers!
+Dialogue: 0,0:17:55.28,0:17:58.49,Default,Máni,0,0,0,,{\i1}What was I...
+Dialogue: 0,0:17:58.99,0:18:01.20,Default,Máni,0,0,0,,{\i1}Oh. I see.
+Dialogue: 0,0:18:01.66,0:18:06.29,Default,Máni,0,0,0,,{\i1}So I was born to die here.
+Dialogue: 0,0:18:06.29,0:18:07.67,Default,Máni,0,0,0,,{\i1}That's all.
+Dialogue: 0,0:18:10.80,0:18:12.34,Default,Takumi,0,0,0,,You're safe now.
+Dialogue: 0,0:18:15.55,0:18:17.76,Default,Máni,0,0,0,,There are a lot more coming!
+Dialogue: 0,0:18:18.14,0:18:20.97,Default,Takumi,0,0,0,,I don't think they're going to be a problem.
+Dialogue: 0,0:18:21.22,0:18:21.93,Default,Máni,0,0,0,,Huh?
+Dialogue: 0,0:18:22.35,0:18:23.44,Default,Sofia,0,0,0,,Mr. Takumi!
+Dialogue: 0,0:18:24.19,0:18:26.40,Default,Sofia,0,0,0,,I've exterminated all the monsters!
+Dialogue: 0,0:18:26.40,0:18:28.40,Default,Maria,0,0,0,,They were no problem at all!
+Dialogue: 0,0:18:28.40,0:18:29.90,Default,Reyva,0,0,0,,Indeed!
+Dialogue: 0,0:18:29.90,0:18:32.86,Default,Maple,0,0,0,,They were hardly worth fighting!
+Dialogue: 0,0:18:32.86,0:18:34.49,Default,Titan,0,0,0,,{\i1}Good work.
+Dialogue: 0,0:18:35.16,0:18:36.16,Default,Takumi,0,0,0,,See?
+Dialogue: 0,0:18:36.16,0:18:38.12,Default,Takumi,0,0,0,,Because we're the best party.
+Dialogue: 0,0:18:39.33,0:18:40.83,Default,Máni,0,0,0,,You're hurt!
+Dialogue: 0,0:18:40.83,0:18:44.87,Default,Takumi,0,0,0,,Yeah, that Bush Wolf \Ngrazed me with its claws.
+Dialogue: 0,0:18:44.87,0:18:46.04,Default,Takumi,0,0,0,,I'm fine.
+Dialogue: 0,0:18:48.38,0:18:49.42,Default,Takumi,0,0,0,,Thank you.
+Dialogue: 0,0:18:51.13,0:18:53.55,Default,Máni,0,0,0,,You got hurt for me.
+Dialogue: 0,0:18:53.55,0:18:54.42,Default,Máni,0,0,0,,I'm sorry—
+Dialogue: 0,0:18:54.42,0:18:56.72,Default,Takumi,0,0,0,,I'm just glad that you weren't injured.
+Dialogue: 0,0:18:57.39,0:19:01.18,Default,Takumi,0,0,0,,I won't let anyone hurt the \Nvillagers living here.
+Dialogue: 0,0:19:01.60,0:19:04.10,Default,Takumi,0,0,0,,I want you all to live peaceful lives.
+Dialogue: 0,0:19:04.39,0:19:05.56,Default,Máni,0,0,0,,{\i1}No.
+Dialogue: 0,0:19:05.98,0:19:07.27,Default,Máni,0,0,0,,{\i1}This man...
+Dialogue: 0,0:19:07.77,0:19:11.86,Default,Máni,0,0,0,,{\i1}He isn't anything like any of \Nthe nobles I've known so far.
+Dialogue: 0,0:19:12.48,0:19:15.70,Default,Máni,0,0,0,,{\i1}He's generous and kind.
+Dialogue: 0,0:19:16.36,0:19:17.36,Default,Máni,0,0,0,,Um...
+Dialogue: 0,0:19:17.36,0:19:18.07,Default,Takumi,0,0,0,,Yes?
+Dialogue: 0,0:19:18.62,0:19:20.16,Default,Máni,0,0,0,,I know it's a bit late,
+Dialogue: 0,0:19:20.66,0:19:25.79,Default,Máni,0,0,0,,but is that offer to be \Nyour maid still valid?
+Dialogue: 0,0:19:26.79,0:19:27.83,Default,Takumi,0,0,0,,Of course.
+Dialogue: 0,0:19:32.13,0:19:34.21,Default,Maria,0,0,0,,You're hired.
+Dialogue: 0,0:19:34.21,0:19:36.17,Default,Reyva,0,0,0,,We're happy to have you!
+Dialogue: 0,0:19:36.17,0:19:38.18,Default,Maple,0,0,0,,Welcome! To the Wings of Nolyn!
+Dialogue: 0,0:19:42.01,0:19:43.97,Default,Máni,0,0,0,,Thank you for having me!
+Dialogue: 0,0:19:44.89,0:19:46.23,Default,Godwin,0,0,0,,I see.
+Dialogue: 0,0:19:46.23,0:19:48.23,Default,Godwin,0,0,0,,Mr. Iruma does good work.
+Dialogue: 0,0:19:48.23,0:19:49.02,Default,Dorn,0,0,0,,Yes.
+Dialogue: 0,0:19:49.02,0:19:51.90,Default,Godwin,0,0,0,,So? What's your opinion on that village—
+Dialogue: 0,0:19:51.90,0:19:52.86,Default,Godwin,0,0,0,,no, town?
+Dialogue: 0,0:19:53.40,0:19:55.36,Default,Godwin,0,0,0,,Can it serve as a wedge?
+Dialogue: 0,0:19:56.28,0:19:59.28,location_text,Sign,0,0,0,,{\blur1\pos(320,304)}Holy Empire of Sidonia
+Dialogue: 0,0:19:56.28,0:19:59.28,Default,Musudan,0,0,0,,{\an8}The missive from the \NKingdom of Triaria reads:
+Dialogue: 0,0:19:59.57,0:20:01.91,Default,Musudan,0,0,0,,{\an8}"All of a sudden, a fortress \Ntown with a sturdy castle"
+Dialogue: 0,0:20:01.91,0:20:05.25,Default,Musudan,0,0,0,,{\an8}"has been erected in the undeveloped \Nlands near the Kingdom of Barcula."
+Dialogue: 0,0:20:05.25,0:20:07.87,Default,Walbarr,0,0,0,,A whole fortress all of a sudden?
+Dialogue: 0,0:20:07.87,0:20:11.79,Default,Musudan,0,0,0,,They report the knights stationed \Nthere were dispatched from Bolton.
+Dialogue: 0,0:20:11.79,0:20:13.42,Default,Walbarr,0,0,0,,From Bolton?
+Dialogue: 0,0:20:13.42,0:20:17.59,Default,Homer,0,0,0,,Perhaps that alchemist is involved.
+Dialogue: 0,0:20:17.59,0:20:19.05,Default,Walbarr,0,0,0,,Quite possible.
+Dialogue: 0,0:20:19.05,0:20:23.60,Default,Homer,0,0,0,,One could also view this as a \Nroundabout check on our empire.
+Dialogue: 0,0:20:24.01,0:20:25.68,Default,Walbarr,0,0,0,,Those loathsome...
+Dialogue: 0,0:20:26.22,0:20:29.64,Default,Elizabeth,0,0,0,,We won't let the Kingdom of Barcula \Nhave their way forever.
+Dialogue: 0,0:20:30.27,0:20:34.65,Default,Elizabeth,0,0,0,,The one to dominate this continent \Nshall be our Holy Empire of Sidonia.
+Dialogue: 0,0:20:34.65,0:20:37.61,Default,Walbarr,0,0,0,,Elizabeth, then you mean...
+Dialogue: 0,0:20:37.82,0:20:40.57,Default,Elizabeth,0,0,0,,Please rejoice, Father.
+Dialogue: 0,0:20:41.36,0:20:43.24,Default,Elizabeth,0,0,0,,The time is ripe.
+Dialogue: 0,0:20:44.83,0:20:47.50,Default,Takumi,0,0,0,,We'll be using this road for trade,
+Dialogue: 0,0:20:47.50,0:20:50.42,Default,Takumi,0,0,0,,so maybe I should widen it a bit more.
+Dialogue: 0,0:20:51.04,0:20:53.96,Default,Máni,0,0,0,,Mr. Takumi! Everyone!
+Dialogue: 0,0:20:54.34,0:20:56.63,Default,Máni,0,0,0,,I've brought your lunches.
+Dialogue: 0,0:20:57.51,0:21:00.01,Default,Máni,0,0,0,,I made a lot!
+Dialogue: 0,0:21:02.30,0:21:04.35,Default,Maple,0,0,0,,I'm starving!
+Dialogue: 0,0:21:24.32,0:21:29.00,Default,Maple,0,0,0,,Master! I felt some unpleasant mana!
+Dialogue: 0,0:21:29.54,0:21:32.75,Default,Sofia,0,0,0,,I have a bad feeling about this.
+Dialogue: 0,0:21:33.12,0:21:34.46,Default,Takumi,0,0,0,,One year.
+Dialogue: 0,0:21:34.46,0:21:35.25,Default,Sofia,0,0,0,,Huh?
+Dialogue: 0,0:21:37.92,0:21:39.59,Flashback,Nolyn,0,0,0,,The truth is...
+Dialogue: 0,0:21:39.59,0:21:43.26,Flashback,Nolyn,0,0,0,,I messed with time when \NI sent you on your way.
+Dialogue: 0,0:21:43.26,0:21:46.43,Flashback,Nolyn,0,0,0,,I sent you to one year before\N the summoning of the heroes.
+Dialogue: 0,0:21:47.26,0:21:50.52,Default,Takumi,0,0,0,,It's been exactly a year \Nsince I arrived.
+Dialogue: 0,0:21:50.98,0:21:53.06,Default,Takumi,0,0,0,,So they're finally here.
+

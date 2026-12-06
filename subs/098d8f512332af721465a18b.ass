@@ -1,0 +1,378 @@
+[Script Info]
+Title: Crunchyroll
+Original Script: greeinc  [http://www.crunchyroll.com/user/greeinc]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+LayoutResX: 640
+LayoutResY: 360
+YCbCr Matrix: TV.709
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,20,20,18,0
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,18,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:21.72,0:00:24.73,Default,GUARD,0,0,0,,Number 113, Hugo Coppélia.
+Dialogue: 0,0:00:24.73,0:00:27.07,Default,GUARD,0,0,0,,Out. You have a visitor.
+Dialogue: 0,0:00:31.23,0:00:34.82,Default,HUGO,0,0,0,,You again, Noel Stollen?
+Dialogue: 0,0:00:35.22,0:00:38.24,Default,NOEL,0,0,0,,Have you lost even more weight, Hugo?
+Dialogue: 0,0:00:38.24,0:00:40.45,Default,NOEL,0,0,0,,You're starving to death.
+Dialogue: 0,0:00:40.45,0:00:41.91,Default,HUGO,0,0,0,,None of your concern.
+Dialogue: 0,0:00:42.29,0:00:44.00,Default,NOEL,0,0,0,,Oh, but it is.
+Dialogue: 0,0:00:44.00,0:00:46.25,Default,NOEL,0,0,0,,I can't have you dying on me.
+Dialogue: 0,0:00:46.50,0:00:50.34,Default,HUGO,0,0,0,,Because you're going to free me\Nand recruit me into your party?
+Dialogue: 0,0:00:50.34,0:00:51.34,Default,NOEL,0,0,0,,Exactly.
+Dialogue: 0,0:00:53.25,0:00:56.34,Default,NOEL,0,0,0,,{\i1}Hugo Coppélia the Puppeteer...
+Dialogue: 0,0:00:56.34,0:01:01.51,Default,NOEL,0,0,0,,{\i1}This man, who now awaits execution \Nfor the murders that shrouded Etrai in fear,
+Dialogue: 0,0:01:01.51,0:01:04.31,Default,NOEL,0,0,0,,{\i1}was once considered a Seeker prodigy.
+Dialogue: 0,0:01:05.10,0:01:09.40,Default,NOEL,0,0,0,,{\i1}Normally, combat and crafting \Nclasses totally diverge,
+Dialogue: 0,0:01:09.40,0:01:14.03,Default,NOEL,0,0,0,,{\i1}but Puppeteer is a unique case \Nthat combines the two.
+Dialogue: 0,0:01:14.51,0:01:20.53,Default,NOEL,0,0,0,,{\i1}It can control various puppets, adaptable\N to any battle situation imaginable.
+Dialogue: 0,0:01:21.28,0:01:24.75,Default,NOEL,0,0,0,,{\i1}With his calm, rational personality \Nand keen intellect on top of that,
+Dialogue: 0,0:01:25.29,0:01:30.38,Default,NOEL,0,0,0,,{\i1}Hugo claimed many a victory\Nas an independent Seeker.
+Dialogue: 0,0:01:32.71,0:01:34.21,Default,NOEL,0,0,0,,{\i1}However, because of that,
+Dialogue: 0,0:01:34.21,0:01:37.88,Default,NOEL,0,0,0,,{\i1}he was something of a lone wolf. \NNever joined any parties.
+Dialogue: 0,0:01:38.63,0:01:42.43,Default,NOEL,0,0,0,,{\i1}Then he suddenly retired as a Seeker \Nat the peak of his game.
+Dialogue: 0,0:01:43.68,0:01:49.69,Default,NOEL,0,0,0,,{\i1}He took up puppet making and found plenty\Nof success in his new line of work too.
+Dialogue: 0,0:01:50.86,0:01:54.61,Default,NOEL,0,0,0,,{\i1}But that's when the incident occurred\Nthat changed his life forever.
+Dialogue: 0,0:01:55.11,0:01:58.90,Default,HUGO,0,0,0,,As I keep saying, you're wasting your time.
+Dialogue: 0,0:01:58.90,0:02:00.41,Default,HUGO,0,0,0,,I'm going to be executed.
+Dialogue: 0,0:02:00.41,0:02:03.78,Default,NOEL,0,0,0,,There are plenty of ways to avoid that.
+Dialogue: 0,0:02:05.16,0:02:08.29,Default,NOEL,0,0,0,,You don't seem convinced. In that case...
+Dialogue: 0,0:02:10.08,0:02:12.25,Default,GUARD,0,0,0,,I apologize for the wait, Sir Noel!
+Dialogue: 0,0:02:12.25,0:02:14.84,Default,NOEL,0,0,0,,Thank you. You may leave now.
+Dialogue: 0,0:02:14.84,0:02:17.38,Default,GUARD,0,0,0,,Sir! Please call for me \Nif you need anything else!
+Dialogue: 0,0:02:19.93,0:02:21.59,Default,NOEL,0,0,0,,This is some good tea.
+Dialogue: 0,0:02:21.59,0:02:24.43,Default,HUGO,0,0,0,,You paid off the guard?
+Dialogue: 0,0:02:24.43,0:02:27.93,Default,NOEL,0,0,0,,Oh, I just have some dirt on him. That's all.
+Dialogue: 0,0:02:27.93,0:02:30.19,Default,HUGO,0,0,0,,Blackmail, then?
+Dialogue: 0,0:02:30.19,0:02:32.40,Default,NOEL,0,0,0,,Feel free to think what you like.
+Dialogue: 0,0:02:32.40,0:02:37.53,Default,NOEL,0,0,0,,I'll just say that every guard \Nin this prison is at my beck and call.
+Dialogue: 0,0:02:38.74,0:02:40.15,Default,NOEL,0,0,0,,I'm serious.
+Dialogue: 0,0:02:40.65,0:02:43.99,Default,NOEL,0,0,0,,Preparations to free you are nearly complete.
+Dialogue: 0,0:02:45.83,0:02:48.45,Default,NOEL,0,0,0,,What? Are you not happy?
+Dialogue: 0,0:02:49.37,0:02:54.08,Default,HUGO,0,0,0,,Let's say I do get out. \NThat would make me happy indeed.
+Dialogue: 0,0:02:54.59,0:02:57.17,Default,HUGO,0,0,0,,But I won't join you.
+Dialogue: 0,0:02:57.17,0:02:58.09,Default,NOEL,0,0,0,,Why is that?
+Dialogue: 0,0:02:59.22,0:03:02.30,Default,HUGO,0,0,0,,I've always despised Seekers.
+Dialogue: 0,0:03:02.84,0:03:07.85,Default,HUGO,0,0,0,,They're violent and overconfident \Nin their abilities. Fools, all of them.
+Dialogue: 0,0:03:07.85,0:03:09.89,Default,NOEL,0,0,0,,So you think I'm the same?
+Dialogue: 0,0:03:10.27,0:03:13.27,Default,HUGO,0,0,0,,No. You're special in a bad way.
+Dialogue: 0,0:03:13.27,0:03:15.90,Default,HUGO,0,0,0,,You seem more like a snake than a person.
+Dialogue: 0,0:03:16.40,0:03:18.28,Default,HUGO,0,0,0,,You're cold and merciless,
+Dialogue: 0,0:03:18.28,0:03:21.65,Default,HUGO,0,0,0,,and you play with your prey \Nbefore swallowing it whole.
+Dialogue: 0,0:03:21.65,0:03:24.37,Default,NOEL,0,0,0,,I've heard that before.
+Dialogue: 0,0:03:24.87,0:03:26.74,Default,NOEL,0,0,0,,I don't mind it as a compliment.
+Dialogue: 0,0:03:27.24,0:03:30.33,Default,NOEL,0,0,0,,Thanks to that, I had no trouble\N coming up with a clan name.
+Dialogue: 0,0:03:30.33,0:03:32.37,Default,HUGO,0,0,0,,I didn't mean it as a compliment, though.
+Dialogue: 0,0:03:33.54,0:03:34.42,Default,NOEL,0,0,0,,I'll be back.
+Dialogue: 0,0:03:34.78,0:03:37.17,Default,NOEL,0,0,0,,I'm as persistent as a snake, you see.
+Dialogue: 0,0:03:39.55,0:03:41.22,Default,NOEL,0,0,0,,Hugo Coppélia...
+Dialogue: 0,0:03:42.09,0:03:45.84,Default,NOEL,0,0,0,,You will join me, and that's a fact.
+Dialogue: 0,0:03:52.23,0:03:55.10,Default,HUGO,0,0,0,,Me, a Seeker again?
+Dialogue: 0,0:05:27.91,0:05:29.78,Default,NOEL,0,0,0,,As of today, we go to a new bar.
+Dialogue: 0,0:05:30.45,0:05:34.50,Default,ALMA,0,0,0,,The Rockbird Beak? Does it have good food?
+Dialogue: 0,0:05:34.50,0:05:39.63,Default,KOGA,0,0,0,,W-Wait a sec! Ain't this the bar \Nwhere the best B-rankers gather?
+Dialogue: 0,0:05:39.63,0:05:41.13,Default,KOGA,0,0,0,,N-Noel!
+Dialogue: 0,0:05:50.84,0:05:53.10,Default,EDGAR,0,0,0,,Never seen you before, girlie.
+Dialogue: 0,0:05:53.43,0:05:56.56,Default,NOEL,0,0,0,,I'm no girlie. I'm a man.
+Dialogue: 0,0:05:56.93,0:06:02.19,Default,EDGAR,0,0,0,,Ha, no way. Not without so much as\Na single scratch on your face, you're not.
+Dialogue: 0,0:06:02.19,0:06:05.03,Default,NOEL,0,0,0,,So that messed-up mug makes you a man?
+Dialogue: 0,0:06:05.03,0:06:08.40,Default,NOEL,0,0,0,,You must've wanted to be one real bad, huh...
+Dialogue: 0,0:06:08.40,0:06:09.57,Default,NOEL,0,0,0,,girlie?
+Dialogue: 0,0:06:09.57,0:06:11.41,Default,EDGAR,0,0,0,,Huh?! The hell you'd just say to me?!
+Dialogue: 0,0:06:11.87,0:06:15.70,Default,NOEL,0,0,0,,You'd take us all by your lonesome, Edgar?
+Dialogue: 0,0:06:15.70,0:06:18.66,Default,NOEL,0,0,0,,No wonder you're the vanguard for War Eagle.
+Dialogue: 0,0:06:19.50,0:06:24.34,Default,EDGAR,0,0,0,,What, you think you got me beat 'cause \Nyou know me and had prep time?
+Dialogue: 0,0:06:24.34,0:06:26.13,Default,NOEL,0,0,0,,Bruno if it's a boy.
+Dialogue: 0,0:06:26.51,0:06:28.26,Default,NOEL,0,0,0,,Kachua if it's a girl.
+Dialogue: 0,0:06:29.84,0:06:34.43,Default,NOEL,0,0,0,,I hear you're gonna be a dad soon. Congrats.
+Dialogue: 0,0:06:34.43,0:06:36.18,Default,EDGAR,0,0,0,,How do you know that...?
+Dialogue: 0,0:06:36.18,0:06:38.14,Default,NOEL,0,0,0,,Trade secret.
+Dialogue: 0,0:06:38.73,0:06:41.15,Default,NOEL,0,0,0,,Anyway, if you wanna fight me,
+Dialogue: 0,0:06:41.15,0:06:44.23,Default,NOEL,0,0,0,,you'll be putting {\i1}everything{\i0} on the line.
+Dialogue: 0,0:06:44.23,0:06:46.86,Default,NOEL,0,0,0,,I hope you're prepared for that.
+Dialogue: 0,0:06:50.36,0:06:52.49,Default,NOEL,0,0,0,,Thanks for the warm welcome, Edgar!
+Dialogue: 0,0:06:52.87,0:06:57.58,Default,NOEL,0,0,0,,I'm Noel Stollen, a Talker \Nand the leader of Blue Beyond.
+Dialogue: 0,0:06:58.20,0:07:00.37,Default,NOEL,0,0,0,,A pleasure to meet you all.
+Dialogue: 0,0:07:02.12,0:07:03.79,Default,ALMA,0,0,0,,Mm, yummy!
+Dialogue: 0,0:07:03.79,0:07:05.75,Default,KOGA,0,0,0,,They have booze from my homeland, too!
+Dialogue: 0,0:07:06.04,0:07:08.09,Default,NOEL,0,0,0,,Don't get too excited.
+Dialogue: 0,0:07:08.59,0:07:12.97,Default,NOEL,0,0,0,,We didn't come here just to wine and dine.
+Dialogue: 0,0:07:13.34,0:07:15.47,Default,NOEL,0,0,0,,{\i1}Our real aim is...
+Dialogue: 0,0:07:16.56,0:07:20.06,Default,NOEL,0,0,0,,{\i1}How lucky. Jackpot on the very first try.
+Dialogue: 0,0:07:21.52,0:07:22.81,Default,OPHELIA,0,0,0,,What a surprise.
+Dialogue: 0,0:07:22.81,0:07:26.06,Default,OPHELIA,0,0,0,,I thought you were a rookie, Alma.
+Dialogue: 0,0:07:26.06,0:07:27.27,Default,NOEL,0,0,0,,{\i1}Do you know her?
+Dialogue: 0,0:07:27.57,0:07:29.49,Default,ALMA,0,0,0,,{\i1}Lycia's the one who knows her.
+Dialogue: 0,0:07:29.49,0:07:31.24,Default,ALMA,0,0,0,,{\i1}I've only met her once.
+Dialogue: 0,0:07:31.65,0:07:33.28,Default,ALMA,0,0,0,,{\i1}But be careful.
+Dialogue: 0,0:07:33.28,0:07:36.20,Default,ALMA,0,0,0,,{\i1}This elf doesn't think too kindly of you.
+Dialogue: 0,0:07:36.45,0:07:37.95,Default,NOEL,0,0,0,,{\i1}That's perfect.
+Dialogue: 0,0:07:37.95,0:07:38.74,Default,ALMA,0,0,0,,{\i1}Huh?
+Dialogue: 0,0:07:38.74,0:07:40.87,Default,NOEL,0,0,0,,{\i1}Let's have a fight, then.
+Dialogue: 0,0:07:42.46,0:07:46.50,Default,ALMA,0,0,0,,{\i1}This may be your worst quality, \Nbut I don't hate it.
+Dialogue: 0,0:07:47.17,0:07:48.63,Default,ALMA,0,0,0,,Hello, Ophelia.
+Dialogue: 0,0:07:49.00,0:07:51.55,Default,OPHELIA,0,0,0,,And who might those two be?
+Dialogue: 0,0:07:51.55,0:07:52.88,Default,ALMA,0,0,0,,My party.
+Dialogue: 0,0:07:53.84,0:07:56.85,Default,NOEL,0,0,0,,I'm Noel Stollen of Blue Beyond.
+Dialogue: 0,0:07:56.85,0:07:58.26,Default,OPHELIA,0,0,0,,Say what?
+Dialogue: 0,0:07:59.26,0:08:03.31,Default,NOEL,0,0,0,,My, that's a scary look. Do you \Nhave something to say to me?
+Dialogue: 0,0:08:03.69,0:08:07.77,Default,OPHELIA,0,0,0,,That's rich from the guy\N who sold his friends into slavery.
+Dialogue: 0,0:08:07.77,0:08:12.65,Default,NOEL,0,0,0,,Oh, that? I got a handsome fortune\Nfrom the mafia for them.
+Dialogue: 0,0:08:13.36,0:08:16.91,Default,NOEL,0,0,0,,They say friends are priceless, after all.
+Dialogue: 0,0:08:16.91,0:08:18.58,Default,OPHELIA,0,0,0,,How could you?!
+Dialogue: 0,0:08:19.24,0:08:22.08,Default,KOGA,0,0,0,,Don't get violent now, Miss Elf.
+Dialogue: 0,0:08:22.58,0:08:26.38,Default,KOGA,0,0,0,,Like it or not, Noel 'ere's my boss.
+Dialogue: 0,0:08:26.38,0:08:29.46,Default,KOGA,0,0,0,,I'd think twice before layin' a hand on him.
+Dialogue: 0,0:08:30.13,0:08:32.21,Default,OPHELIA,0,0,0,,You're a very loyal dog.
+Dialogue: 0,0:08:32.21,0:08:34.93,Default,OPHELIA,0,0,0,,Too loyal for a leader who'd \Nhappily put you on the market.
+Dialogue: 0,0:08:35.51,0:08:40.14,Default,KOGA,0,0,0,,Say whatever ya want about me. But...
+Dialogue: 0,0:08:40.86,0:08:43.85,Default,KOGA,0,0,0,,Best choose yer words carefully.
+Dialogue: 0,0:08:44.18,0:08:46.90,Default,KOGA,0,0,0,,Don't make me draw my sword.
+Dialogue: 0,0:08:48.69,0:08:50.73,Default,LEON,0,0,0,,What's the matter, Ophelia?
+Dialogue: 0,0:08:51.04,0:08:55.40,Default,NOEL,0,0,0,,Your friend here suddenly tried to grab me.
+Dialogue: 0,0:08:56.07,0:08:57.32,Default,LEON,0,0,0,,Is that true?
+Dialogue: 0,0:08:57.86,0:08:58.87,Default,OPHELIA,0,0,0,,I'm sorry.
+Dialogue: 0,0:08:59.83,0:09:00.58,Default,LEON,0,0,0,,I see.
+Dialogue: 0,0:09:03.75,0:09:06.79,Default,LEON,0,0,0,,I apologize for my companion's behavior.
+Dialogue: 0,0:09:07.25,0:09:08.25,Default,LEON,0,0,0,,I'm sorry.
+Dialogue: 0,0:09:08.25,0:09:10.46,Default,NOEL,0,0,0,,It's no big deal.
+Dialogue: 0,0:09:10.46,0:09:13.46,Default,NOEL,0,0,0,,But discipline her so it doesn't happen again.
+Dialogue: 0,0:09:13.92,0:09:17.01,Default,NOEL,0,0,0,,Even dogs can be taught not to attack people.
+Dialogue: 0,0:09:17.01,0:09:19.15,Default,NOEL,0,0,0,,Your friend's dumber than a mutt.
+Dialogue: 0,0:09:20.68,0:09:22.10,Default,LEON,0,0,0,,Dumber than a mutt?
+Dialogue: 0,0:09:22.68,0:09:25.35,Default,LEON,0,0,0,,I'd ask you to take that back.
+Dialogue: 0,0:09:25.64,0:09:27.52,Default,NOEL,0,0,0,,What, you snapping back?
+Dialogue: 0,0:09:27.52,0:09:32.57,Default,LEON,0,0,0,,We are sorry for what happened,\Nbut it's no reason to insult her like that.
+Dialogue: 0,0:09:32.82,0:09:36.53,Default,NOEL,0,0,0,,So, basically, you're trying to say\N we're both in the wrong?
+Dialogue: 0,0:09:37.03,0:09:38.57,Default,NOEL,0,0,0,,You're quite the schemer.
+Dialogue: 0,0:09:39.82,0:09:42.45,Default,OPHELIA,0,0,0,,Leon, trying to have a mature \Nconversation is pointless.
+Dialogue: 0,0:09:42.45,0:09:45.25,Default,OPHELIA,0,0,0,,This is the notorious Noel Stollen!
+Dialogue: 0,0:09:46.46,0:09:47.58,Default,LEON,0,0,0,,So it's you...
+Dialogue: 0,0:09:48.04,0:09:50.83,Default,OPHELIA,0,0,0,,Apparently, all the rumors are true.
+Dialogue: 0,0:09:51.34,0:09:53.63,Default,OPHELIA,0,0,0,,I just couldn't stand it...
+Dialogue: 0,0:09:54.05,0:09:57.42,Default,NOEL,0,0,0,,Oh, so you love your gossip \Nlike teenage girls?
+Dialogue: 0,0:09:57.42,0:10:00.64,Default,NOEL,0,0,0,,Do you all play house as a side gig too?
+Dialogue: 0,0:10:01.05,0:10:03.31,Default,NOEL,0,0,0,,Or maybe you go for dolls.
+Dialogue: 0,0:10:04.72,0:10:07.06,Default,LEON,0,0,0,,You're insufferable.
+Dialogue: 0,0:10:07.06,0:10:10.85,Default,LEON,0,0,0,,If you don't value your companions, \Nyou're not qualified to be a Seeker.
+Dialogue: 0,0:10:10.85,0:10:13.86,Default,NOEL,0,0,0,,Actually, I got my qualifications a while ago.
+Dialogue: 0,0:10:14.52,0:10:18.06,Default,NOEL,0,0,0,,Or are you saying I need your permission now?
+Dialogue: 0,0:10:18.06,0:10:24.08,Default,NOEL,0,0,0,,Do the prim and proper Winged Knights\Nhold sway with the Seeker guild?
+Dialogue: 0,0:10:24.53,0:10:28.83,Default,LEON,0,0,0,,Go ahead and live your life\N insulting others like that.
+Dialogue: 0,0:10:28.83,0:10:31.25,Default,LEON,0,0,0,,It'll come back to bite you one day.
+Dialogue: 0,0:10:31.25,0:10:34.80,Default,NOEL,0,0,0,,Oh, now you're some kind of god?
+Dialogue: 0,0:10:35.13,0:10:39.48,Default,NOEL,0,0,0,,How high and mighty. You think\N you're all that's right in the world?
+Dialogue: 0,0:10:39.48,0:10:42.14,Default,NOEL,0,0,0,,That's going to come back to bite {\i1}you{\i0}.
+Dialogue: 0,0:10:44.35,0:10:45.18,Default,OPHELIA,0,0,0,,Leon!
+Dialogue: 0,0:10:56.86,0:10:58.99,Default,ALMA,0,0,0,,No denying you're the bad guy now.
+Dialogue: 0,0:10:58.99,0:11:01.91,Default,KOGA,0,0,0,,Don't ya think ya went a li'l too far?
+Dialogue: 0,0:11:01.91,0:11:04.99,Default,KOGA,0,0,0,,Ya didn't have to provoke the guy \Nlike that after he apologized.
+Dialogue: 0,0:11:04.99,0:11:07.87,Default,NOEL,0,0,0,,It's fine. This is all part of my plan.
+Dialogue: 0,0:11:08.84,0:11:10.41,Default,NOEL,0,0,0,,Lean in for a second.
+Dialogue: 0,0:11:12.87,0:11:13.88,Default,KOGA,0,0,0,,That's wicked!
+Dialogue: 0,0:11:12.87,0:11:13.88,Default,ALMA,0,0,0,,{\an8}How wicked!
+Dialogue: 0,0:11:14.84,0:11:17.50,Default,NOEL,0,0,0,,Take these words to heart.
+Dialogue: 0,0:11:17.50,0:11:20.09,Default,NOEL,0,0,0,,In the Seeker world, it's eat or be eaten.
+Dialogue: 0,0:11:20.72,0:11:23.80,Default,NOEL,0,0,0,,But it's not the weak who get devoured...
+Dialogue: 0,0:11:23.80,0:11:27.71,Default,NOEL,0,0,0,,It's always the arrogant ones.
+Dialogue: 0,0:11:28.43,0:11:32.52,Default,NOEL,0,0,0,,Turning your back on an enemy \Nis the height of folly.
+Dialogue: 0,0:11:32.52,0:11:34.69,Default,NOEL,0,0,0,,You're practically begging them to kill you.
+Dialogue: 0,0:11:35.19,0:11:40.32,Default,NOEL,0,0,0,,Those guys are going to be \Na stepping stone for us.
+Dialogue: 0,0:11:41.61,0:11:44.87,Default,MARION,0,0,0,,Hey, Gramps, who would you recommend?
+Dialogue: 0,0:11:44.87,0:11:46.12,Default,HAROLD,0,0,0,,Marion.
+Dialogue: 0,0:11:46.12,0:11:48.83,Default,HAROLD,0,0,0,,Learn to be respectful already, won't you?
+Dialogue: 0,0:11:49.24,0:11:53.92,Default,HAROLD,0,0,0,,We are at work, and I am your superior.
+Dialogue: 0,0:11:53.92,0:11:55.67,Default,MARION,0,0,0,,Oh, shut it.
+Dialogue: 0,0:11:55.67,0:11:57.84,Default,MARION,0,0,0,,So, what do you say?
+Dialogue: 0,0:11:57.84,0:12:02.42,Default,MARION,0,0,0,,Who do you think is right for the job of \Ncommanding our forces against the Valiant?
+Dialogue: 0,0:12:02.92,0:12:06.22,Default,HAROLD,0,0,0,,Let me ask you, Marion. \NWho do you think is fit?
+Dialogue: 0,0:12:06.72,0:12:09.01,Default,MARION,0,0,0,,It's gotta be Leo Edin.
+Dialogue: 0,0:12:09.39,0:12:13.73,Default,MARION,0,0,0,,And I'm not just saying that because\N I'm in charge of Pandemonium either.
+Dialogue: 0,0:12:13.73,0:12:19.27,Default,MARION,0,0,0,,Leo's stuck-up and lazy, \Nbut he's crazy powerful.
+Dialogue: 0,0:12:19.27,0:12:21.94,Default,MARION,0,0,0,,I really think he might be \Nthe strongest of all time.
+Dialogue: 0,0:12:22.24,0:12:23.45,Default,HAROLD,0,0,0,,I see.
+Dialogue: 0,0:12:23.45,0:12:26.57,Default,MARION,0,0,0,,What? Are you in Supreme Dragon's corner?
+Dialogue: 0,0:12:26.95,0:12:30.33,Default,MARION,0,0,0,,I mean, I get it. \NZeke Feinstein is tough and all...
+Dialogue: 0,0:12:30.99,0:12:34.04,Default,HAROLD,0,0,0,,My recommendation would be Noel Stollen.
+Dialogue: 0,0:12:34.41,0:12:35.17,Default,MARION,0,0,0,,Huh?
+Dialogue: 0,0:12:37.08,0:12:38.42,Default,MARION,0,0,0,,Get out!
+Dialogue: 0,0:12:38.42,0:12:42.17,Default,MARION,0,0,0,,Wait, didn't you reject his \Nclan application? What's all this now?
+Dialogue: 0,0:12:42.17,0:12:44.01,Default,HAROLD,0,0,0,,How about a wager, then?
+Dialogue: 0,0:12:44.38,0:12:45.05,Default,MARION,0,0,0,,Huh?
+Dialogue: 0,0:12:45.51,0:12:49.81,Default,HAROLD,0,0,0,,Leo or Noel? Who will be the supreme commander?
+Dialogue: 0,0:12:49.81,0:12:55.89,Default,HAROLD,0,0,0,,Should you win, I'll relinquish my position \Nas head of the Jenkins household to you.
+Dialogue: 0,0:12:55.89,0:12:57.77,Default,HAROLD,0,0,0,,But should you lose...
+Dialogue: 0,0:12:57.77,0:13:00.77,Default,MARION,0,0,0,,You wanna send me to charm school?
+Dialogue: 0,0:13:00.77,0:13:03.15,Default,HAROLD,0,0,0,,Yes, that will do just fine.
+Dialogue: 0,0:13:03.15,0:13:08.37,Default,HAROLD,0,0,0,,If you want to be a top inspector, \Nyou'll need both intellect and etiquette.
+Dialogue: 0,0:13:10.03,0:13:12.56,Default,HAROLD,0,0,0,,Well? If you're so afraid of losing...
+Dialogue: 0,0:13:12.56,0:13:14.12,Default,MARION,0,0,0,,D-Don't be stupid!
+Dialogue: 0,0:13:14.58,0:13:17.50,Default,MARION,0,0,0,,You're on. I'll take you up on that bet.
+Dialogue: 0,0:13:20.21,0:13:23.51,Default,HAROLD,0,0,0,,Don't let me down now...
+Dialogue: 0,0:13:23.96,0:13:25.67,Default,HAROLD,0,0,0,,Noel Stollen.
+Dialogue: 0,0:13:28.01,0:13:31.01,Default,SIGN,0,0,0,,{\an3\fs20\fnTimes New Roman\shad0\bord0\c&H7C7F7D&\b0\pos(572.249,211.718)}The {\b1}Haves {\b0}and the {\b1}Have-Nots
+Dialogue: 0,0:13:34.28,0:13:36.18,Default,YOUNGSTERA,0,0,0,,We're keeping this party going!
+Dialogue: 0,0:13:36.18,0:13:38.41,Default,YOUNGSTERB,0,0,0,,Our future is bright!
+Dialogue: 0,0:13:38.87,0:13:39.97,Default,YOUNGSTERA,0,0,0,,You said it!
+Dialogue: 0,0:13:39.97,0:13:40.86,Default,KEIM,0,0,0,,Sheesh.
+Dialogue: 0,0:13:41.73,0:13:43.57,Default,KEIM,0,0,0,,What a handful.
+Dialogue: 0,0:13:44.15,0:13:46.07,Flashback,KID1,0,0,0,,You goody two-shoes!
+Dialogue: 0,0:13:46.07,0:13:48.78,Flashback,KID1,0,0,0,,This only happened because you ratted us out!
+Dialogue: 0,0:13:49.16,0:13:53.62,Flashback,Y. LEON,0,0,0,,But it's wrong to take things \Nfrom the market. That's stealing.
+Dialogue: 0,0:13:53.62,0:13:54.84,Flashback,KID1,0,0,0,,Shut up!
+Dialogue: 0,0:13:54.84,0:13:57.00,Flashback,KID2,0,0,0,,A little bit never hurt anybody!
+Dialogue: 0,0:13:57.00,0:13:58.85,Flashback,KID3,0,0,0,,You're really pissing us off!
+Dialogue: 0,0:13:58.85,0:14:01.68,Flashback,Y. LEON,0,0,0,,But you shouldn't do things \Nthat are clearly wrong.
+Dialogue: 0,0:14:01.68,0:14:02.48,Flashback,KID2,0,0,0,,Wha?
+Dialogue: 0,0:14:02.48,0:14:04.55,Flashback,KID2,0,0,0,,You think you're god or something?
+Dialogue: 0,0:14:05.30,0:14:06.21,Flashback,Y. KEIM,0,0,0,,Hey!
+Dialogue: 0,0:14:06.55,0:14:07.97,Flashback,Y. KEIM,0,0,0,,What are you guys doing?!
+Dialogue: 0,0:14:08.59,0:14:10.05,Flashback,KID3,0,0,0,,Yikes, it's Keim.
+Dialogue: 0,0:14:10.05,0:14:10.76,Flashback,KID1,0,0,0,,Run away!
+Dialogue: 0,0:14:12.51,0:14:15.31,Flashback,Y. KEIM,0,0,0,,What? Getting picked on again, Leon?
+Dialogue: 0,0:14:16.56,0:14:18.48,Flashback,Y. KEIM,0,0,0,,You gotta fight back, man.
+Dialogue: 0,0:14:18.48,0:14:19.69,Flashback,Y. LEON,0,0,0,,I can't.
+Dialogue: 0,0:14:19.69,0:14:21.90,Flashback,Y. KEIM,0,0,0,,Didn't you get appraised the other day?
+Dialogue: 0,0:14:21.90,0:14:24.23,Flashback,Y. KEIM,0,0,0,,You have a combat class.
+Dialogue: 0,0:14:24.23,0:14:26.44,Flashback,Y. KEIM,0,0,0,,You could easily blow those idiots away.
+Dialogue: 0,0:14:26.44,0:14:29.99,Flashback,Y. LEON,0,0,0,,Fighting violence with violence isn't the way.
+Dialogue: 0,0:14:29.99,0:14:31.45,Flashback,Y. LEON,0,0,0,,It's not the right thing to do.
+Dialogue: 0,0:14:31.74,0:14:35.41,Flashback,Y. KEIM,0,0,0,,Come on now. It's not about right or wrong...
+Dialogue: 0,0:14:39.87,0:14:43.34,Flashback,Y. KEIM,0,0,0,,Sheesh, you're always like this.
+Dialogue: 0,0:14:44.88,0:14:48.26,Flashback,Y. KEIM,0,0,0,,Say, Leon, we should become Seekers.
+Dialogue: 0,0:14:48.26,0:14:48.97,Flashback,Y. LEON,0,0,0,,Huh?
+Dialogue: 0,0:14:49.76,0:14:52.94,Flashback,Y. KEIM,0,0,0,,No point squandering our lives\N in the countryside.
+Dialogue: 0,0:14:52.94,0:14:55.31,Flashback,Y. KEIM,0,0,0,,I wanna see a much bigger world.
+Dialogue: 0,0:14:55.76,0:15:00.02,Flashback,Y. KEIM,0,0,0,,I'm sure we can become \Nthe strongest Seekers alive.
+Dialogue: 0,0:15:00.64,0:15:04.90,Flashback,Y. LEON,0,0,0,,I can't do it. I'm not strong like you.
+Dialogue: 0,0:15:05.23,0:15:07.82,Flashback,Y. KEIM,0,0,0,,No, you're definitely strong, Leon.
+Dialogue: 0,0:15:09.44,0:15:12.41,Flashback,Y. KEIM,0,0,0,,You're a Swordsman, and I'm a Lancer.
+Dialogue: 0,0:15:12.41,0:15:14.16,Flashback,Y. KEIM,0,0,0,,We're not like the others.
+Dialogue: 0,0:15:14.66,0:15:16.58,Flashback,Y. KEIM,0,0,0,,We've got what it takes.
+Dialogue: 0,0:15:16.99,0:15:18.04,Flashback,Y. LEON,0,0,0,,But...
+Dialogue: 0,0:15:18.04,0:15:19.79,Flashback,Y. KEIM,0,0,0,,We'll become Seekers!
+Dialogue: 0,0:15:20.12,0:15:23.00,Flashback,Y. KEIM,0,0,0,,We'll grow up to be super cool \Nand always do the right thing!
+Dialogue: 0,0:15:24.29,0:15:26.46,Flashback,Y. LEON,0,0,0,,The right thing?
+Dialogue: 0,0:15:26.46,0:15:30.09,Flashback,Y. KEIM,0,0,0,,Yeah. We'll get rid of the beasts \Nand protect everybody.
+Dialogue: 0,0:15:30.09,0:15:32.43,Flashback,Y. KEIM,0,0,0,,Is there anything more "right" than that?
+Dialogue: 0,0:15:35.80,0:15:37.35,Default,KEIM,0,0,0,,{\i1}Every since we were kids,
+Dialogue: 0,0:15:37.35,0:15:39.98,Default,KEIM,0,0,0,,{\i1}I've never been able to leave him alone.
+Dialogue: 0,0:15:41.10,0:15:43.85,Default,KEIM,0,0,0,,{\i1}Maybe because he has something I don't.
+Dialogue: 0,0:15:43.85,0:15:46.94,Default,KEIM,0,0,0,,{\i1}Nah, I didn't put that much thought \Ninto it back then.
+Dialogue: 0,0:15:47.82,0:15:50.49,Default,KEIM,0,0,0,,{\i1}I just wanted to be somebody.
+Dialogue: 0,0:15:54.20,0:15:55.41,Flashback,KEIM,0,0,0,,Now, Leon!
+Dialogue: 0,0:15:55.62,0:15:57.58,Flashback,KEIM,0,0,0,,Activate Seraphim Blade!
+Dialogue: 0,0:15:57.58,0:16:00.25,Flashback,LEON,0,0,0,,No! At this range, I'll hit you too!
+Dialogue: 0,0:16:00.25,0:16:02.46,Flashback,KEIM,0,0,0,,I'll dodge the moment you fire it off!
+Dialogue: 0,0:16:02.46,0:16:04.04,Flashback,KEIM,0,0,0,,There's no other way to win!
+Dialogue: 0,0:16:06.36,0:16:09.55,Flashback,KEIM,0,0,0,,I can do this! Believe in me, Leon!
+Dialogue: 0,0:16:17.80,0:16:20.06,Flashback,LEON,0,0,0,,Seraphim Blade!
+Dialogue: 0,0:16:26.36,0:16:27.90,Flashback,OPHELIA,0,0,0,,W-We won...
+Dialogue: 0,0:16:28.36,0:16:30.19,Flashback,OPHELIA,0,0,0,,We won!
+Dialogue: 0,0:16:30.48,0:16:34.07,Flashback,VACLAV,0,0,0,,We downed an ajatar, a forest drake\N with an abyssal depth rating of 7.
+Dialogue: 0,0:16:34.07,0:16:36.82,Flashback,VACLAV,0,0,0,,Look how far we've come.
+Dialogue: 0,0:16:38.87,0:16:41.54,Flashback,LEON,0,0,0,,Keim! Are you okay?! Are you unharmed?!
+Dialogue: 0,0:16:43.66,0:16:45.46,Flashback,KEIM,0,0,0,,You should see the look on your face.
+Dialogue: 0,0:16:46.29,0:16:48.54,Flashback,KEIM,0,0,0,,We won, you know?
+Dialogue: 0,0:16:48.54,0:16:51.80,Flashback,KEIM,0,0,0,,This will increase Twilight Glint's cred.
+Dialogue: 0,0:16:51.80,0:16:52.76,Flashback,LEON,0,0,0,,Yeah.
+Dialogue: 0,0:16:53.17,0:16:58.26,Default,KEIM,0,0,0,,{\i1}Twilight Glint... That was the party name \Nthe four of us decided on.
+Dialogue: 0,0:16:59.14,0:17:01.56,Default,KEIM,0,0,0,,{\i1}But the name never stuck.
+Dialogue: 0,0:17:02.81,0:17:06.94,Default,KEIM,0,0,0,,{\i1}At some point, \NLeon's moniker of Celestial Wings
+Dialogue: 0,0:17:06.94,0:17:10.02,Default,KEIM,0,0,0,,{\i1}morphed into us becoming the Winged Knights.
+Dialogue: 0,0:17:11.11,0:17:13.19,Default,KEIM,0,0,0,,{\i1}It was Leon who had "what it takes."
+Dialogue: 0,0:17:13.71,0:17:17.03,Default,KEIM,0,0,0,,{\i1}And he'll probably be the one \Nto be somebody, too.
+Dialogue: 0,0:17:21.08,0:17:24.04,Default,KEIM,0,0,0,,So, why did you get so worked up?
+Dialogue: 0,0:17:24.35,0:17:28.17,Default,LEON,0,0,0,,I wonder. I don't even know myself.
+Dialogue: 0,0:17:28.88,0:17:30.63,Default,KEIM,0,0,0,,You think it was envy?
+Dialogue: 0,0:17:30.63,0:17:31.67,Default,LEON,0,0,0,,Envy?
+Dialogue: 0,0:17:32.09,0:17:38.43,Default,KEIM,0,0,0,,Yeah. A kid who only just became a Seeker \Nsuddenly shows up at the Rockbird Beak.
+Dialogue: 0,0:17:38.79,0:17:40.97,Default,KEIM,0,0,0,,Plus, he was acting like a bigshot.
+Dialogue: 0,0:17:43.10,0:17:46.52,Default,KEIM,0,0,0,,How many years did it take us \Nto get into that pub?
+Dialogue: 0,0:17:46.92,0:17:49.15,Default,KEIM,0,0,0,,We'd be crazy not to envy those guys.
+Dialogue: 0,0:17:49.90,0:17:52.36,Default,KEIM,0,0,0,,It explains why Ophelia \Ncouldn't control herself, too.
+Dialogue: 0,0:17:53.03,0:17:55.86,Default,LEON,0,0,0,,I see. So it was envy.
+Dialogue: 0,0:17:56.49,0:18:01.03,Default,LEON,0,0,0,,Wow, I can't believe I didn't even \Nrealize my own feelings.
+Dialogue: 0,0:18:02.74,0:18:05.29,Default,LEON,0,0,0,,Yeah, he really is something.
+Dialogue: 0,0:18:05.66,0:18:10.13,Default,LEON,0,0,0,,I don't agree with his methods, \Nbut his efforts are deserving of respect.
+Dialogue: 0,0:18:12.31,0:18:13.59,Default,KEIM,0,0,0,,Listen, Leon.
+Dialogue: 0,0:18:13.59,0:18:15.96,Default,KEIM,0,0,0,,I get that shooting straight has its charms,
+Dialogue: 0,0:18:15.96,0:18:19.59,Default,KEIM,0,0,0,,but I don't think we should just \Nkick back and let them overtake us.
+Dialogue: 0,0:18:20.61,0:18:23.18,Default,KEIM,0,0,0,,The Seeker guild sent this the other day.
+Dialogue: 0,0:18:23.60,0:18:28.48,Default,KEIM,0,0,0,,They want parties with proven track records \Nto hurry up and form clans.
+Dialogue: 0,0:18:28.48,0:18:31.40,Default,KEIM,0,0,0,,Ophelia and Vaclav received\N similar letters as well.
+Dialogue: 0,0:18:31.40,0:18:35.48,Default,LEON,0,0,0,,Oh yeah? I got one too, actually.
+Dialogue: 0,0:18:36.28,0:18:40.32,Default,LEON,0,0,0,,I called you all to the pub today \Nbecause I wanted to discuss it.
+Dialogue: 0,0:18:41.66,0:18:43.87,Default,LEON,0,0,0,,But you saw what happened...
+Dialogue: 0,0:18:45.33,0:18:49.71,Default,KEIM,0,0,0,,Oh, they both already said they'd \Ngo along with what you decide.
+Dialogue: 0,0:18:49.71,0:18:51.08,Default,KEIM,0,0,0,,Same goes for me, of course.
+Dialogue: 0,0:18:51.33,0:18:55.59,Default,LEON,0,0,0,,Huh? You already discussed \Nall that without me, your leader?
+Dialogue: 0,0:18:55.59,0:18:57.17,Default,KEIM,0,0,0,,Makes things easier, right?
+Dialogue: 0,0:18:58.97,0:19:01.47,Default,LEON,0,0,0,,I know I'm leader in name only, but still...
+Dialogue: 0,0:19:01.47,0:19:03.14,Default,KEIM,0,0,0,,Don't start sulking!
+Dialogue: 0,0:19:03.14,0:19:06.22,Default,KEIM,0,0,0,,You being our leader is important to us.
+Dialogue: 0,0:19:06.93,0:19:08.31,Default,KEIM,0,0,0,,Here's to our future.
+Dialogue: 0,0:19:09.10,0:19:10.64,Default,LEON,0,0,0,,To our clan.
+Dialogue: 0,0:19:14.48,0:19:16.32,Default,LEON,0,0,0,,You're rejecting our application?
+Dialogue: 0,0:19:16.86,0:19:17.78,Default,LEON,0,0,0,,But why?
+Dialogue: 0,0:19:18.28,0:19:20.65,Default,LEON,0,0,0,,Our documents should all be in order.
+Dialogue: 0,0:19:20.65,0:19:22.28,Default,LEON,0,0,0,,We meet all the clan requirements.
+Dialogue: 0,0:19:22.28,0:19:25.45,Default,HAROLD,0,0,0,,Indeed, I don't see a single problem there.
+Dialogue: 0,0:19:25.45,0:19:29.87,Default,HAROLD,0,0,0,,If these were normal times, the guild \Nwould welcome you with open arms.
+Dialogue: 0,0:19:29.87,0:19:31.21,Default,LEON,0,0,0,,Then why?
+Dialogue: 0,0:19:34.00,0:19:37.80,Default,LEON,0,0,0,,A Valiant is going to manifest? \NIn a year's time, no less?
+Dialogue: 0,0:19:37.80,0:19:42.72,Default,HAROLD,0,0,0,,Accordingly, we're only looking \Nfor immediate assets right now.
+Dialogue: 0,0:19:43.01,0:19:45.09,Default,KEIM,0,0,0,,And that's what we are!
+Dialogue: 0,0:19:45.09,0:19:48.35,Default,KEIM,0,0,0,,We've successfully taken out an ajatar before.
+Dialogue: 0,0:19:48.72,0:19:50.77,Default,KEIM,0,0,0,,As drakeslayers, we have the reputation—
+Dialogue: 0,0:19:50.77,0:19:54.94,Default,HAROLD,0,0,0,,So why exactly did you not apply back then?
+Dialogue: 0,0:19:56.11,0:19:58.69,Default,HAROLD,0,0,0,,Your overcautious nature \Nis the biggest problem.
+Dialogue: 0,0:19:58.69,0:20:04.03,Default,HAROLD,0,0,0,,You lack the hunger and drive \Nto perpetually aim higher.
+Dialogue: 0,0:20:04.41,0:20:05.68,Default,LEON,0,0,0,,No way...
+Dialogue: 0,0:20:06.62,0:20:09.33,Default,KEIM,0,0,0,,Then what was this letter all about?!
+Dialogue: 0,0:20:09.33,0:20:14.71,Default,HAROLD,0,0,0,,I don't believe we sent out any such\N letters. Perhaps it was a prank.
+Dialogue: 0,0:20:16.38,0:20:20.88,Default,KEIM,0,0,0,,A prank? Who would do that... and why?
+Dialogue: 0,0:20:20.88,0:20:23.47,Default,HAROLD,0,0,0,,Either way, this interview is over.
+Dialogue: 0,0:20:23.47,0:20:25.97,Default,HAROLD,0,0,0,,Thank you for taking the time \Nto visit us today.
+Dialogue: 0,0:20:25.97,0:20:29.60,Default,LEON,0,0,0,,Wait! Please give us one more chance!
+Dialogue: 0,0:20:29.60,0:20:31.10,Default,LEON,0,0,0,,I beg you!
+Dialogue: 0,0:20:33.23,0:20:36.35,Default,HAROLD,0,0,0,,Fine. I'll give you a chance.
+Dialogue: 0,0:20:36.65,0:20:37.81,Default,LEON,0,0,0,,Really?!
+Dialogue: 0,0:20:38.27,0:20:42.28,Default,HAROLD,0,0,0,,Indeed. In return, you'll take a test for me.
+Dialogue: 0,0:20:42.78,0:20:43.70,Default,LEON,0,0,0,,A test?
+Dialogue: 0,0:20:44.11,0:20:47.66,Default,HAROLD,0,0,0,,You'll vanquish a beast \Ndesignated by the guild.
+Dialogue: 0,0:20:47.66,0:20:51.04,Default,HAROLD,0,0,0,,If you succeed, I'll approve \Nyour clan application.
+Dialogue: 0,0:20:51.69,0:20:53.50,Default,LEON,0,0,0,,And what beast will that be?
+Dialogue: 0,0:20:54.37,0:20:58.63,Default,HAROLD,0,0,0,,Dantalion of the Cursed Eyes, \Nwith an abyssal depth rating of 8.
+Dialogue: 0,0:20:59.46,0:21:04.26,Default,HAROLD,0,0,0,,It will be even stronger than \Nthe ajatar you defeated.
+Dialogue: 0,0:21:06.34,0:21:07.68,Default,KEIM,0,0,0,,Don't waver, Leon.
+Dialogue: 0,0:21:07.68,0:21:11.31,Default,KEIM,0,0,0,,As long as we stay Seekers, \Nwe'd have to fight it someday.
+Dialogue: 0,0:21:11.31,0:21:13.77,Default,KEIM,0,0,0,,It just happens to be here and now.
+Dialogue: 0,0:21:14.35,0:21:16.39,Default,LEON,0,0,0,,Yeah, you're right.
+Dialogue: 0,0:21:16.85,0:21:20.57,Default,LEON,0,0,0,,Understood. We accept your test.
+Dialogue: 0,0:21:20.57,0:21:22.11,Default,HAROLD,0,0,0,,Excellent.
+Dialogue: 0,0:21:22.57,0:21:25.86,Default,HAROLD,0,0,0,,However, you'll be competing \Nagainst another party in this test.
+Dialogue: 0,0:21:26.32,0:21:30.58,Default,HAROLD,0,0,0,,I similarly rejected their\N clan application a few days ago.
+Dialogue: 0,0:21:30.87,0:21:34.54,Default,HAROLD,0,0,0,,They also begged me for a chance.
+Dialogue: 0,0:21:34.99,0:21:42.13,Default,HAROLD,0,0,0,,We've decided that whichever of your parties\Ncompletes the test will be made a clan.
+Dialogue: 0,0:21:42.54,0:21:44.63,Default,HAROLD,0,0,0,,Please, show yourselves in.
+Dialogue: 0,0:21:49.55,0:21:52.64,Default,NOEL,0,0,0,,Oh, fancy running into you here.
+Dialogue: 0,0:21:53.36,0:21:56.60,Default,NOEL,0,0,0,,What a twist of fate, Winged Knights.
+Dialogue: 0,0:21:57.12,0:21:59.19,Default,LEON,0,0,0,,Noel Stollen?
+Dialogue: 0,0:23:34.99,0:23:40.00,Default,SIGN,0,0,0,,{\an3\fs20\fnTimes New Roman\shad0\bord0\c&H7C7F7D&\b0\pos(572.249,235)}The {\b1}Price {\b0}of {\b1}Being Right
+

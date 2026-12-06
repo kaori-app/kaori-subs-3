@@ -1,0 +1,356 @@
+[Script Info]
+Title: Crunchyroll
+Original Script: greeinc  [http://www.crunchyroll.com/user/greeinc]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+LayoutResX: 640
+LayoutResY: 360
+YCbCr Matrix: TV.709
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,20,20,18,0
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,18,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.85,0:00:01.83,Default,KOGA,0,0,0,,I ain't done!
+Dialogue: 0,0:00:01.83,0:00:03.29,Default,NOEL,0,0,0,,Halt!
+Dialogue: 0,0:00:03.29,0:00:03.64,Default,Sign,0,0,0,,{\an8\fnImpact\fs48\fay-.1\shad0\blur3\c&HD1FFFB&\3c&H46E0F2&\pos(316.667,299.333)}STUN HOWL
+Dialogue: 0,0:00:06.96,0:00:07.92,Default,NOEL,0,0,0,,{\i1}This guy...
+Dialogue: 0,0:00:10.14,0:00:14.59,Default,NOEL,0,0,0,,{\i1}Stun Howl doesn't work on him!
+Dialogue: 0,0:00:20.35,0:00:22.06,Default,KOGA,0,0,0,,I win.
+Dialogue: 0,0:00:23.33,0:00:27.21,Default,KOGA,0,0,0,,You're incredible, Noel Stollen.
+Dialogue: 0,0:00:27.94,0:00:30.52,Default,KOGA,0,0,0,,The best I've ever faced.
+Dialogue: 0,0:00:33.34,0:00:35.58,Default,NOEL,0,0,0,,Why won't you finish me?
+Dialogue: 0,0:00:38.45,0:00:41.79,Default,NOEL,0,0,0,,Didn't Gambino order you to assassinate me?
+Dialogue: 0,0:00:41.79,0:00:45.68,Default,KOGA,0,0,0,,I-It ain't like I forgot! I just...
+Dialogue: 0,0:00:48.13,0:00:50.59,Default,KOGA,0,0,0,,Wh-What're you playin' at?! Let go!
+Dialogue: 0,0:00:50.59,0:00:52.80,Default,NOEL,0,0,0,,Quit being a big baby!
+Dialogue: 0,0:00:52.80,0:00:54.99,Default,NOEL,0,0,0,,Don't take pity on your foes!
+Dialogue: 0,0:00:54.99,0:00:59.48,Default,NOEL,0,0,0,,If you let me escape, \NAlbert Gambino will have your head instead!
+Dialogue: 0,0:00:59.48,0:01:00.94,Default,KOGA,0,0,0,,W-Well...
+Dialogue: 0,0:01:01.26,0:01:06.75,Default,NOEL,0,0,0,,Nothing in this world means more\N than your own life!
+Dialogue: 0,0:01:06.75,0:01:11.15,Default,NOEL,0,0,0,,Stop trying to throw yours away\N for your enemy!
+Dialogue: 0,0:01:12.36,0:01:15.16,Default,KOGA,0,0,0,,{\i1}What is this guy talking about?
+Dialogue: 0,0:01:16.15,0:01:19.82,Default,KOGA,0,0,0,,{\i1}He's offering up his life so I can live?
+Dialogue: 0,0:01:20.88,0:01:23.60,Default,KOGA,0,0,0,,{\i1}But I'm just a slave.
+Dialogue: 0,0:01:23.60,0:01:24.99,Default,KOGA,0,0,0,,Why would...
+Dialogue: 0,0:01:25.96,0:01:27.08,Default,NOEL,0,0,0,,Time's up.
+Dialogue: 0,0:01:29.99,0:01:32.00,Default,KOGA,0,0,0,,The hell are you?!
+Dialogue: 0,0:01:33.95,0:01:40.32,Default,ALMA,0,0,0,,I'm Alma, the only one allowed \Nto pin Noel to the ground.
+Dialogue: 0,0:03:14.27,0:03:15.40,Default,NOEL,0,0,0,,Finally.
+Dialogue: 0,0:03:16.94,0:03:18.96,Default,NOEL,0,0,0,,{\i1}The potion's wearing off.
+Dialogue: 0,0:03:19.55,0:03:20.99,Default,NOEL,0,0,0,,{\i1}Good thing...
+Dialogue: 0,0:03:29.47,0:03:32.79,Default,NOEL,0,0,0,,{\i1}Good thing I called for help using Link.
+Dialogue: 0,0:03:33.58,0:03:35.79,Default,ALMA,0,0,0,,So, want me to take that guy out?
+Dialogue: 0,0:03:36.87,0:03:37.80,Default,NOEL,0,0,0,,Kill him.
+Dialogue: 0,0:03:37.80,0:03:38.80,Default,ALMA,0,0,0,,Okay!
+Dialogue: 0,0:03:41.17,0:03:43.38,Default,KOGA,0,0,0,,Stop this. I don't wanna cut a lass down.
+Dialogue: 0,0:03:43.70,0:03:46.62,Default,ALMA,0,0,0,,That's funny! I'm stronger than you, you know?
+Dialogue: 0,0:03:46.62,0:03:49.34,Default,KOGA,0,0,0,,You got it the wrong way round!\NYou had the element of surprise
+Dialogue: 0,0:03:49.34,0:03:51.65,Default,KOGA,0,0,0,,but still couldn't finish me!\N Just think about it!
+Dialogue: 0,0:03:51.65,0:03:52.52,Default,ALMA,0,0,0,,What?
+Dialogue: 0,0:03:53.44,0:03:56.61,Default,KOGA,0,0,0,,I'm leagues above ya!
+Dialogue: 0,0:03:58.25,0:04:00.61,Default,ALMA,0,0,0,,You're cocky.
+Dialogue: 0,0:04:00.61,0:04:02.78,Default,ALMA,0,0,0,,Better not be hoping for an easy death.
+Dialogue: 0,0:04:03.44,0:04:04.49,Default,ALMA,0,0,0,,Accel:
+Dialogue: 0,0:04:04.85,0:04:06.20,Default,ALMA,0,0,0,,Quintuple!
+Dialogue: 0,0:04:06.50,0:04:08.38,Default,KOGA,0,0,0,,{\i1}What incredible speed.
+Dialogue: 0,0:04:08.38,0:04:10.29,Default,KOGA,0,0,0,,{\i1}Is she kicking the air to move?
+Dialogue: 0,0:04:13.37,0:04:14.71,Default,KOGA,0,0,0,,Crazy Cherry Blossoms!
+Dialogue: 0,0:04:19.63,0:04:22.05,Default,NOEL,0,0,0,,{\i1}He even had that up his sleeve?
+Dialogue: 0,0:04:22.76,0:04:24.05,Default,KOGA,0,0,0,,Calm and Serene.
+Dialogue: 0,0:04:27.80,0:04:28.68,Default,ALMA,0,0,0,,What the heck?!
+Dialogue: 0,0:04:29.37,0:04:31.12,Default,NOEL,0,0,0,,{\i1}Calm and Serene...
+Dialogue: 0,0:04:31.12,0:04:34.60,Default,NOEL,0,0,0,,{\i1}A skill that heightens your other senses \Nwhen you close your eyes.
+Dialogue: 0,0:04:35.94,0:04:38.44,Default,NOEL,0,0,0,,{\i1}No wonder my flash grenade didn't work.
+Dialogue: 0,0:04:42.35,0:04:44.27,Default,NOEL,0,0,0,,{\i1}I thought I understood...
+Dialogue: 0,0:04:44.96,0:04:46.73,Default,NOEL,0,0,0,,{\i1}There's always someone better.
+Dialogue: 0,0:04:47.32,0:04:52.21,Default,NOEL,0,0,0,,{\i1}And as a Talker, there are heights \NI'll never be able to reach.
+Dialogue: 0,0:04:53.98,0:04:58.19,Default,NOEL,0,0,0,,I'm sure of it now. I was right all along.
+Dialogue: 0,0:04:59.83,0:05:05.01,Default,NOEL,0,0,0,,I won't waver or whine anymore. \NThere's only one path for me.
+Dialogue: 0,0:05:05.92,0:05:08.19,Default,NOEL,0,0,0,,I will control the strongest
+Dialogue: 0,0:05:09.46,0:05:11.08,Default,NOEL,0,0,0,,to {\i1}be{\i0} the strongest.
+Dialogue: 0,0:05:15.16,0:05:17.74,Default,ALMA,0,0,0,,Okay, I admit it. You're tough.
+Dialogue: 0,0:05:17.74,0:05:21.02,Default,ALMA,0,0,0,,So I'm going to make sure I kill you.
+Dialogue: 0,0:05:21.38,0:05:23.03,Default,ALMA,0,0,0,,Blood Poison!
+Dialogue: 0,0:05:23.03,0:05:26.78,Default,KOGA,0,0,0,,Then I'll stop taking you for some lass.
+Dialogue: 0,0:05:27.53,0:05:29.24,Default,KOGA,0,0,0,,Iai Flash!
+Dialogue: 0,0:05:29.24,0:05:30.92,Default,KOGA,0,0,0,,This's my surefire kill skill.
+Dialogue: 0,0:05:31.72,0:05:32.28,Default,KOGA,0,0,0,,Let's go!
+Dialogue: 0,0:05:35.52,0:05:37.56,Default,NOEL,0,0,0,,That's enough! We're retreating!
+Dialogue: 0,0:05:37.56,0:05:38.61,Default,ALMA,0,0,0,,The fight's not over!
+Dialogue: 0,0:05:38.61,0:05:40.92,Default,NOEL,0,0,0,,Quiet! This is an order!
+Dialogue: 0,0:05:42.52,0:05:43.82,Default,NOEL,0,0,0,,You scram too.
+Dialogue: 0,0:05:43.82,0:05:45.92,Default,NOEL,0,0,0,,That signal flare will bring the MP here.
+Dialogue: 0,0:05:46.39,0:05:48.99,Default,NOEL,0,0,0,,If you fail your mission and get arrested,
+Dialogue: 0,0:05:48.99,0:05:50.93,Default,NOEL,0,0,0,,Albert's sure to fly off the handle.
+Dialogue: 0,0:05:52.54,0:05:56.14,Default,KOGA,0,0,0,,I don't like followin' yer orders, \Nbut you're right.
+Dialogue: 0,0:05:58.77,0:06:01.40,Default,NOEL,0,0,0,,Hold on. I have a message for your boss.
+Dialogue: 0,0:06:05.86,0:06:08.07,Default,ALBERT,0,0,0,,Surprise!
+Dialogue: 0,0:06:08.07,0:06:09.95,Default,ALBERT,0,0,0,,Well? Do you like it?
+Dialogue: 0,0:06:09.95,0:06:12.43,Default,ALBERT,0,0,0,,A little present from me.
+Dialogue: 0,0:06:13.31,0:06:19.14,Default,ALBERT,0,0,0,,Relax. Miguel already took\N responsibility for your screw-up.
+Dialogue: 0,0:06:19.14,0:06:21.13,Default,ALBERT,0,0,0,,I'm just so magnanimous, aren't I?
+Dialogue: 0,0:06:21.54,0:06:25.18,Default,ALBERT,0,0,0,,Oh, but don't think it'll happen again.
+Dialogue: 0,0:06:25.18,0:06:28.59,Default,ALBERT,0,0,0,,There's nobody left to take the fall for you.
+Dialogue: 0,0:06:29.21,0:06:31.14,Default,KOGA,0,0,0,,I'll get the job done.
+Dialogue: 0,0:06:31.14,0:06:34.69,Default,ALBERT,0,0,0,,I knew you'd come around! You're a smart one!
+Dialogue: 0,0:06:34.69,0:06:36.24,Default,ALBERT,0,0,0,,You may go now.
+Dialogue: 0,0:06:36.24,0:06:37.22,Default,KOGA,0,0,0,,Sir...
+Dialogue: 0,0:06:41.07,0:06:43.75,Default,KOGA,0,0,0,,Oh, I nearly forgot.
+Dialogue: 0,0:06:43.75,0:06:46.21,Default,KOGA,0,0,0,,A message from Noel Stollen to you.
+Dialogue: 0,0:06:46.21,0:06:47.28,Default,ALBERT,0,0,0,,What message?
+Dialogue: 0,0:06:48.68,0:06:51.73,Default,KOGA,0,0,0,,{\an8}"My motto is to repay friend \Nand foe alike a thousandfold."
+Dialogue: 0,0:06:48.68,0:06:51.73,Flashback,NOEL,0,0,0,,My motto is to repay friend\N and foe alike a thousandfold.
+Dialogue: 0,0:06:51.73,0:06:55.76,Flashback,NOEL,0,0,0,,I'm going to take out the Gambino family.
+Dialogue: 0,0:06:56.20,0:07:02.16,Flashback,NOEL,0,0,0,,If you don't want that, quit being a coward \Nand come for my head yourself.
+Dialogue: 0,0:07:07.48,0:07:12.96,Default,ALBERT,0,0,0,,Did he really say that? \NOr are you lying like the mayor of Mintz?
+Dialogue: 0,0:07:14.04,0:07:15.26,Default,KOGA,0,0,0,,He did.
+Dialogue: 0,0:07:17.20,0:07:20.43,Default,ALBERT,0,0,0,,Ah, I see.
+Dialogue: 0,0:07:21.14,0:07:22.93,Default,ALBERT,0,0,0,,I'm gonna kill him!
+Dialogue: 0,0:07:22.93,0:07:25.76,Default,ALBERT,0,0,0,,Laios, gather our men right now!
+Dialogue: 0,0:07:25.76,0:07:28.53,Default,ALBERT,0,0,0,,We'll find him and tear him limb from limb!
+Dialogue: 0,0:07:34.54,0:07:36.99,Default,LAIOS,0,0,0,,Well, that was entirely unnecessary.
+Dialogue: 0,0:07:37.42,0:07:39.60,Default,KOGA,0,0,0,,I'm sorry. I just...
+Dialogue: 0,0:07:40.11,0:07:42.47,Default,LAIOS,0,0,0,,Payback for Miguel?
+Dialogue: 0,0:07:42.47,0:07:44.50,Default,KOGA,0,0,0,,N-No, that's not the reason.
+Dialogue: 0,0:07:44.80,0:07:48.35,Default,KOGA,0,0,0,,He wasn't a good master to me.
+Dialogue: 0,0:07:48.35,0:07:49.56,Default,LAIOS,0,0,0,,Then why?
+Dialogue: 0,0:07:50.27,0:07:54.51,Default,KOGA,0,0,0,,That Noel Stollen guy is amazing.
+Dialogue: 0,0:07:56.52,0:07:58.72,Default,KOGA,0,0,0,,He's so strong.
+Dialogue: 0,0:07:59.47,0:08:04.16,Default,KOGA,0,0,0,,He went toe-to-toe with me \Ndespite being a Talker, the weakest class.
+Dialogue: 0,0:08:04.81,0:08:08.98,Default,KOGA,0,0,0,,He had to have busted ass to get that good.
+Dialogue: 0,0:08:10.51,0:08:16.70,Default,KOGA,0,0,0,,Still, that'll only take 'im so far. He'll \Nnever be a match for frontliners like me.
+Dialogue: 0,0:08:16.99,0:08:18.06,Default,LAIOS,0,0,0,,Yeah, I'd bet.
+Dialogue: 0,0:08:18.06,0:08:21.16,Default,KOGA,0,0,0,,But still, his eyes...
+Dialogue: 0,0:08:21.68,0:08:23.32,Default,KOGA,0,0,0,,There was a glint in them!
+Dialogue: 0,0:08:23.32,0:08:26.38,Default,KOGA,0,0,0,,Like he refused to lose to anyone!
+Dialogue: 0,0:08:26.67,0:08:30.46,Default,KOGA,0,0,0,,He had absolute faith in his victory!\NA fire burning within him!
+Dialogue: 0,0:08:30.87,0:08:31.92,Default,KOGA,0,0,0,,That's why...
+Dialogue: 0,0:08:32.37,0:08:33.34,Default,LAIOS,0,0,0,,So...
+Dialogue: 0,0:08:33.70,0:08:35.26,Default,LAIOS,0,0,0,,you're under his spell?
+Dialogue: 0,0:08:36.11,0:08:37.34,Default,KOGA,0,0,0,,No, no, no!
+Dialogue: 0,0:08:37.34,0:08:39.76,Default,KOGA,0,0,0,,I don't swing that way!
+Dialogue: 0,0:08:40.73,0:08:42.90,Default,LAIOS,0,0,0,,Not what I meant.
+Dialogue: 0,0:08:44.15,0:08:48.52,Default,LAIOS,0,0,0,,You're captivated by his character and \Nwould follow him to the ends of the earth.
+Dialogue: 0,0:08:48.52,0:08:52.40,Default,LAIOS,0,0,0,,That's what it means to be\N truly taken with another man.
+Dialogue: 0,0:08:53.73,0:08:55.29,Default,LAIOS,0,0,0,,You'll understand someday.
+Dialogue: 0,0:08:58.43,0:09:00.96,Default,KOGA,0,0,0,,Did that happen to you, Laios?
+Dialogue: 0,0:09:03.98,0:09:05.02,Default,LAIOS,0,0,0,,It did.
+Dialogue: 0,0:09:06.24,0:09:07.98,Default,LAIOS,0,0,0,,A long time ago.
+Dialogue: 0,0:09:15.89,0:09:18.43,Default,ALBERT,0,0,0,,So you're Noel Stollen, huh?
+Dialogue: 0,0:09:18.84,0:09:21.14,Default,ALBERT,0,0,0,,You look like a girl.
+Dialogue: 0,0:09:22.76,0:09:25.31,Default,ALMA,0,0,0,,One A-ranker. The rest are B.
+Dialogue: 0,0:09:25.87,0:09:28.25,Default,ALMA,0,0,0,,There are more outside, all armed.
+Dialogue: 0,0:09:31.16,0:09:35.28,Default,ALBERT,0,0,0,,Ugh, gross! This wine is terrible!
+Dialogue: 0,0:09:35.60,0:09:37.15,Default,ALBERT,0,0,0,,If you're guzzling this garbage,
+Dialogue: 0,0:09:37.15,0:09:39.66,Default,ALBERT,0,0,0,,you Seekers must be really\N hard up for money, huh?
+Dialogue: 0,0:09:40.94,0:09:45.08,Default,NOEL,0,0,0,,You'd drink someone else's wine uninvited?
+Dialogue: 0,0:09:45.81,0:09:50.96,Default,NOEL,0,0,0,,Have you no manners, Albert? \NYou'll ruin the Gambinos' rep.
+Dialogue: 0,0:09:51.89,0:09:56.72,Default,NOEL,0,0,0,,Wait, my bad. You didn't join up\Nuntil you were a grown man, right?
+Dialogue: 0,0:09:57.57,0:10:02.47,Default,NOEL,0,0,0,,I guess even your great predecessor \Ncouldn't tame a feral dog.
+Dialogue: 0,0:10:02.47,0:10:04.47,Default,ALBERT,0,0,0,,Say that again!
+Dialogue: 0,0:10:04.79,0:10:08.47,Default,NOEL,0,0,0,,Get your filthy mug out of my face. \NYou're going to ruin my meal.
+Dialogue: 0,0:10:08.47,0:10:09.81,Default,ALBERT,0,0,0,,You shithead!
+Dialogue: 0,0:10:10.40,0:10:17.82,Default,ALBERT,0,0,0,,Maybe I should cut your tongue out \Nso you can never taste anything again.
+Dialogue: 0,0:10:18.31,0:10:24.58,Default,NOEL,0,0,0,,Listen, I know you only bark like that \Nwhen you've got your friends with you.
+Dialogue: 0,0:10:25.31,0:10:26.33,Default,ALBERT,0,0,0,,You...
+Dialogue: 0,0:10:26.69,0:10:28.29,Default,ALBERT,0,0,0,,You little punk!
+Dialogue: 0,0:10:28.29,0:10:35.05,Default,LOGAN,0,0,0,,Mr. Gambino, you're gonna have to stop\N the shenanigans in this establishment.
+Dialogue: 0,0:10:35.34,0:10:37.01,Default,ALBERT,0,0,0,,And who are you?!
+Dialogue: 0,0:10:37.69,0:10:41.28,Default,LOGAN,0,0,0,,I don't know what went down \Nbetween you and Noel.
+Dialogue: 0,0:10:41.28,0:10:44.47,Default,LOGAN,0,0,0,,But you can't fight in here.
+Dialogue: 0,0:10:45.00,0:10:48.02,Default,LOGAN,0,0,0,,This is a Seeker tavern.
+Dialogue: 0,0:10:48.02,0:10:51.42,Default,LOGAN,0,0,0,,We don't let outsiders run amok in here.
+Dialogue: 0,0:10:51.42,0:10:54.98,Default,LOGAN,0,0,0,,We Seekers have a reputation to uphold.
+Dialogue: 0,0:10:54.98,0:10:58.69,Default,ALBERT,0,0,0,,D-Do you know who I am?!
+Dialogue: 0,0:10:59.06,0:11:00.76,Default,LOGAN,0,0,0,,Oh, we know.
+Dialogue: 0,0:11:00.76,0:11:04.57,Default,LOGAN,0,0,0,,But we don't care when it comes\N to defending our honor.
+Dialogue: 0,0:11:04.99,0:11:08.33,Default,ALBERT,0,0,0,,Boys, slaughter all these idiots!
+Dialogue: 0,0:11:09.68,0:11:15.12,Default,LAIOS,0,0,0,,Boss, we could wipe them out \Nin an instant, no problem.
+Dialogue: 0,0:11:15.12,0:11:18.34,Default,LAIOS,0,0,0,,But how would you explain that\N to Don Luciano?
+Dialogue: 0,0:11:18.34,0:11:19.58,Default,ALBERT,0,0,0,,Huh?
+Dialogue: 0,0:11:21.05,0:11:24.60,Default,LAIOS,0,0,0,,We're already on thin ice \Ndue to the drug issue.
+Dialogue: 0,0:11:24.60,0:11:30.35,Default,LAIOS,0,0,0,,Killing this many Seekers in public \Nwould draw the crown's ire.
+Dialogue: 0,0:11:30.70,0:11:33.58,Default,LAIOS,0,0,0,,It'd be the end of us, no doubt.
+Dialogue: 0,0:11:33.58,0:11:35.44,Default,ALBERT,0,0,0,,W-Well...
+Dialogue: 0,0:11:36.78,0:11:40.53,Default,LAIOS,0,0,0,,But if you insist, just give the word again.
+Dialogue: 0,0:11:41.00,0:11:46.14,Default,LAIOS,0,0,0,,Your orders are absolute, boss. \NWe're loyal to the death.
+Dialogue: 0,0:11:46.49,0:11:48.30,Default,ALBERT,0,0,0,,Ugh, but...
+Dialogue: 0,0:11:49.66,0:11:52.46,Default,NOEL,0,0,0,,You're pathetic, Albert Gambino!
+Dialogue: 0,0:11:52.46,0:11:57.01,Default,NOEL,0,0,0,,You're all bark and can't go\N against your don or the crown.
+Dialogue: 0,0:11:57.01,0:12:00.21,Default,NOEL,0,0,0,,You're really just a cowardly stooge.
+Dialogue: 0,0:12:00.95,0:12:04.35,Default,NOEL,0,0,0,,A leader with neither brains nor charisma.
+Dialogue: 0,0:12:04.35,0:12:06.39,Default,NOEL,0,0,0,,A mad dog? Don't make me laugh.
+Dialogue: 0,0:12:06.39,0:12:09.47,Default,NOEL,0,0,0,,You're no better than a cur on the street.
+Dialogue: 0,0:12:11.75,0:12:16.10,Default,NOEL,0,0,0,,Better not get so angry. \NIt'll get your blood pumping.
+Dialogue: 0,0:12:16.59,0:12:18.98,Default,NOEL,0,0,0,,Wouldn't want that, \Ngiven the wine you just drank.
+Dialogue: 0,0:12:19.37,0:12:20.73,Default,NOEL,0,0,0,,It was poisoned.
+Dialogue: 0,0:12:21.28,0:12:23.74,Default,ALBERT,0,0,0,,P-P-Poisoned?!
+Dialogue: 0,0:12:23.74,0:12:27.58,Default,NOEL,0,0,0,,Yeah. I spiked it as soon as you showed up.
+Dialogue: 0,0:12:28.22,0:12:30.74,Default,NOEL,0,0,0,,That's why it tasted so bad to you.
+Dialogue: 0,0:12:31.43,0:12:33.89,Default,ALBERT,0,0,0,,No, there's no way!
+Dialogue: 0,0:12:35.34,0:12:36.86,Default,ALBERT,0,0,0,,W-Wait...
+Dialogue: 0,0:12:37.75,0:12:42.13,Default,ALBERT,0,0,0,,H-How'd you know I would drink it? \NThere was no guarantee!
+Dialogue: 0,0:12:42.13,0:12:44.20,Default,NOEL,0,0,0,,No, there wasn't.
+Dialogue: 0,0:12:44.20,0:12:48.35,Default,NOEL,0,0,0,,If you didn't, no big deal. \NBut if you did, victory's mine.
+Dialogue: 0,0:12:49.13,0:12:51.12,Default,NOEL,0,0,0,,Not a bad bet, right?
+Dialogue: 0,0:12:54.93,0:12:56.78,Default,NOEL,0,0,0,,Throwing up won't do any good.
+Dialogue: 0,0:12:56.78,0:12:59.44,Default,NOEL,0,0,0,,It's already entered your bloodstream.
+Dialogue: 0,0:12:59.91,0:13:02.29,Default,NOEL,0,0,0,,You're a dead man.
+Dialogue: 0,0:13:03.86,0:13:08.52,Default,ALBERT,0,0,0,,G-Get a doctor! \NTake me to a doctor this instant!
+Dialogue: 0,0:13:15.97,0:13:18.96,Default,LAIOS,0,0,0,,You're quite the smooth talker, Noel Stollen.
+Dialogue: 0,0:13:19.39,0:13:20.78,Default,NOEL,0,0,0,,What do you mean?
+Dialogue: 0,0:13:25.33,0:13:26.71,Default,LAIOS,0,0,0,,This is good wine.
+Dialogue: 0,0:13:26.71,0:13:28.75,Default,LAIOS,0,0,0,,You lied about poisoning it, didn't you?
+Dialogue: 0,0:13:31.39,0:13:33.81,Default,LAIOS,0,0,0,,Yeah, there's determination in your eyes.
+Dialogue: 0,0:13:34.22,0:13:36.03,Default,LAIOS,0,0,0,,Koga was right about you.
+Dialogue: 0,0:13:37.83,0:13:39.55,Default,LAIOS,0,0,0,,Here. For the wine.
+Dialogue: 0,0:13:39.55,0:13:43.54,Default,LAIOS,0,0,0,,I'll let you off just this once\Nif you leave Etrai immediately.
+Dialogue: 0,0:13:44.42,0:13:45.89,Default,NOEL,0,0,0,,What if I say no?
+Dialogue: 0,0:13:46.72,0:13:48.91,Default,LAIOS,0,0,0,,I'll kill you right here.
+Dialogue: 0,0:13:51.74,0:13:52.91,Default,NOEL,0,0,0,,Fine.
+Dialogue: 0,0:13:54.14,0:13:56.12,Default,NOEL,0,0,0,,We'll leave the capital.
+Dialogue: 0,0:13:56.59,0:13:58.44,Default,NOEL,0,0,0,,You have a deal.
+Dialogue: 0,0:13:58.44,0:13:59.72,Default,LAIOS,0,0,0,,A wise decision.
+Dialogue: 0,0:14:03.75,0:14:05.51,Default,LOGAN,0,0,0,,Are you really leaving?
+Dialogue: 0,0:14:05.80,0:14:09.32,Default,NOEL,0,0,0,,Yeah. My career as a Seeker is over.
+Dialogue: 0,0:14:09.32,0:14:10.47,Default,NOEL,0,0,0,,Such a shame.
+Dialogue: 0,0:14:10.91,0:14:14.14,Default,LOGAN,0,0,0,,Tch. Like this is your style.
+Dialogue: 0,0:14:21.42,0:14:22.67,Default,ALMA,0,0,0,,Wow!
+Dialogue: 0,0:14:22.67,0:14:25.65,Default,ALMA,0,0,0,,Everything went exactly as you said it would!
+Dialogue: 0,0:14:25.65,0:14:29.07,Default,NOEL,0,0,0,,It's too early to celebrate. \NThis is where things get real.
+Dialogue: 0,0:14:29.38,0:14:32.21,Default,ALMA,0,0,0,,We're coming back in one week's time, right?
+Dialogue: 0,0:14:32.21,0:14:33.53,Default,NOEL,0,0,0,,That's the plan.
+Dialogue: 0,0:14:34.84,0:14:37.00,Default,NOEL,0,0,0,,There's something I want to investigate.
+Dialogue: 0,0:14:37.00,0:14:39.31,Default,ALMA,0,0,0,,I'll be training in the mountains.
+Dialogue: 0,0:14:39.31,0:14:42.56,Default,ALMA,0,0,0,,I'm gonna kill that swordsman \Nfor sure next time.
+Dialogue: 0,0:14:43.63,0:14:44.98,Default,NOEL,0,0,0,,Got it.
+Dialogue: 0,0:14:46.89,0:14:48.96,Default,NOEL,0,0,0,,See you in a week, then.
+Dialogue: 0,0:14:49.51,0:14:51.79,Default,ALMA,0,0,0,,Yeah. See you next week.
+Dialogue: 0,0:14:53.59,0:14:55.57,Default,NOEL,0,0,0,,The Gambino family...
+Dialogue: 0,0:14:57.90,0:15:00.21,Default,NOEL,0,0,0,,I'm going to swallow you whole.
+Dialogue: 0,0:15:00.94,0:15:03.94,Default,Sign,0,0,0,,{\an3\fs20\fnTimes New Roman\shad0\bord0\c&H7C7F7D&\b1\pos(564.308,279.993)}World {\b0}Without {\b1}Honor{\b0} or {\b1}Humanity
+Dialogue: 0,0:15:06.11,0:15:10.45,Default,ALBERT,0,0,0,,I can't believe you came back a week later.
+Dialogue: 0,0:15:13.50,0:15:17.70,Default,ALBERT,0,0,0,,What dumbasses!\NYou should've just stayed away!
+Dialogue: 0,0:15:18.45,0:15:23.54,Default,NOEL,0,0,0,,Talk about a crass laugh. \NYou really were raised poorly.
+Dialogue: 0,0:15:23.54,0:15:29.42,Default,ALBERT,0,0,0,,Your shit-talking is just music\N to my ears right now.
+Dialogue: 0,0:15:29.80,0:15:33.93,Default,ALBERT,0,0,0,,Break his arms and legs!\NDon't kill him too quickly!
+Dialogue: 0,0:15:35.63,0:15:40.68,Default,ALBERT,0,0,0,,The night is long, and I plan \Nto enjoy every minute of it.
+Dialogue: 0,0:15:43.69,0:15:46.90,Default,ALBERT,0,0,0,,Hey! Did you not hear me? Get to it!
+Dialogue: 0,0:15:51.39,0:15:53.18,Default,ALBERT,0,0,0,,Wh-What's wrong?
+Dialogue: 0,0:15:53.18,0:15:55.02,Default,ALBERT,0,0,0,,Why aren't you doing what I say?!
+Dialogue: 0,0:15:55.02,0:15:57.01,Default,ALBERT,0,0,0,,Explain yourself, Laios!
+Dialogue: 0,0:15:59.19,0:16:02.54,Default,ALBERT,0,0,0,,Wh-What is this? \NWhat the hell is going on here?
+Dialogue: 0,0:16:04.13,0:16:07.59,Default,NOEL,0,0,0,,A wonderful clown show, Albert Gambino.
+Dialogue: 0,0:16:07.59,0:16:10.27,Default,NOEL,0,0,0,,No wonder your men \Ndon't want to follow your orders.
+Dialogue: 0,0:16:10.27,0:16:13.05,Default,NOEL,0,0,0,,You've lost any right \Nto call yourself their boss.
+Dialogue: 0,0:16:13.42,0:16:14.21,Default,ALBERT,0,0,0,,Huh?
+Dialogue: 0,0:16:14.93,0:16:17.96,Default,NOEL,0,0,0,,All of your own folly.
+Dialogue: 0,0:16:20.39,0:16:24.19,Flashback,HENCHMAN1,0,0,0,,I can't take this anymore, chief!
+Dialogue: 0,0:16:24.74,0:16:29.07,Flashback,HENCHMAN1,0,0,0,,How long do we have to obey \Nthat crazy boss of ours?!
+Dialogue: 0,0:16:32.04,0:16:36.32,Flashback,HENCHMAN1,0,0,0,,The kid we offed today was clutching this...
+Dialogue: 0,0:16:36.32,0:16:38.32,Flashback,HENCHMAN1,0,0,0,,Like it meant the world to her.
+Dialogue: 0,0:16:39.56,0:16:43.12,Flashback,HENCHMAN1,0,0,0,,She was still so young, \Nbut we turned her into that monstrosity.
+Dialogue: 0,0:16:43.83,0:16:46.71,Flashback,HENCHMAN1,0,0,0,,Nobody with a heart could do that!
+Dialogue: 0,0:16:46.71,0:16:48.46,Flashback,HENCHMAN2,0,0,0,,We beg you, chief!
+Dialogue: 0,0:16:48.46,0:16:52.55,Flashback,HENCHMAN2,0,0,0,,We got into this business because \Nwe respected the former boss as a man!
+Dialogue: 0,0:16:52.55,0:16:54.72,Flashback,HENCHMAN2,0,0,0,,We're not here to bully the weak!
+Dialogue: 0,0:16:54.72,0:16:56.72,Flashback,HENCHMAN4,0,0,0,,Isn't there something we can do?!
+Dialogue: 0,0:16:56.72,0:16:58.29,Flashback,HENCHMAN3,0,0,0,,Chief!
+Dialogue: 0,0:16:59.02,0:17:00.47,Flashback,NOEL,0,0,0,,What do we have here?
+Dialogue: 0,0:17:00.84,0:17:02.81,Flashback,NOEL,0,0,0,,A falling out? Not a good look.
+Dialogue: 0,0:17:11.72,0:17:14.40,Flashback,LAIOS,0,0,0,,Didn't you leave Etrai?
+Dialogue: 0,0:17:14.79,0:17:18.53,Flashback,NOEL,0,0,0,,I did, as promised, but only for a week.
+Dialogue: 0,0:17:18.53,0:17:20.62,Flashback,NOEL,0,0,0,,It was a nice little vacation.
+Dialogue: 0,0:17:21.34,0:17:25.21,Flashback,LAIOS,0,0,0,,I hope you realize what you're walking into.
+Dialogue: 0,0:17:25.55,0:17:29.15,Flashback,NOEL,0,0,0,,Yeah, but I'm not here to fight.
+Dialogue: 0,0:17:29.64,0:17:34.17,Flashback,NOEL,0,0,0,,I just came to deliver \Na souvenir from my travels.
+Dialogue: 0,0:17:35.52,0:17:36.46,Flashback,LAIOS,0,0,0,,What is this?
+Dialogue: 0,0:17:37.52,0:17:41.62,Flashback,LOKI,0,0,0,,Here's what you asked for. \NAlbert's birth certificate.
+Dialogue: 0,0:17:42.46,0:17:46.43,Flashback,LOKI,0,0,0,,His mother was married to another man.
+Dialogue: 0,0:17:47.08,0:17:50.48,Flashback,LOKI,0,0,0,,The story about Albert being the previous\Nboss's bastard is a big, fat lie.
+Dialogue: 0,0:17:51.15,0:17:55.97,Flashback,LOKI,0,0,0,,It's true that the boss\N and his mother had an affair,
+Dialogue: 0,0:17:55.97,0:17:58.03,Flashback,LOKI,0,0,0,,but that was before she got married.
+Dialogue: 0,0:17:58.65,0:18:05.17,Flashback,LOKI,0,0,0,,Based on his birthday, there's pretty much \Nzero chance he's the boss's son.
+Dialogue: 0,0:18:05.17,0:18:06.96,Flashback,NOEL,0,0,0,,Did the boss know that?
+Dialogue: 0,0:18:07.38,0:18:09.68,Flashback,LOKI,0,0,0,,He probably had an inkling.
+Dialogue: 0,0:18:10.13,0:18:15.95,Flashback,LOKI,0,0,0,,But he couldn't say no \Nwhen it came to an old flame.
+Dialogue: 0,0:18:18.52,0:18:23.49,Flashback,LOKI,0,0,0,,He accepted Albert, knowing the bit\N about him being his son was a lie,
+Dialogue: 0,0:18:24.57,0:18:26.50,Flashback,LOKI,0,0,0,,as a tribute to his past love.
+Dialogue: 0,0:18:28.08,0:18:30.06,Flashback,LOKI,0,0,0,,That's the truth of it.
+Dialogue: 0,0:18:30.43,0:18:31.81,Flashback,NOEL,0,0,0,,I see.
+Dialogue: 0,0:18:31.81,0:18:36.71,Flashback,LOKI,0,0,0,,That's all you have to say? I really had\N to go out on a limb to dig that up!
+Dialogue: 0,0:18:36.71,0:18:38.96,Flashback,NOEL,0,0,0,,And now we're even.
+Dialogue: 0,0:18:41.59,0:18:44.49,Flashback,NOEL,0,0,0,,I've got another job for you.
+Dialogue: 0,0:18:45.42,0:18:46.95,Flashback,LOKI,0,0,0,,What am I investigating?
+Dialogue: 0,0:18:47.38,0:18:49.91,Flashback,NOEL,0,0,0,,The former boss's cause of death.
+Dialogue: 0,0:18:49.91,0:18:52.33,Flashback,NOEL,0,0,0,,Find the doctor who saw him breathe his last.
+Dialogue: 0,0:18:53.29,0:18:54.40,Flashback,LOKI,0,0,0,,You mean...
+Dialogue: 0,0:18:55.13,0:18:58.10,Flashback,NOEL,0,0,0,,That was Albert's biggest mistake.
+Dialogue: 0,0:18:58.10,0:18:59.98,Flashback,NOEL,0,0,0,,With this,
+Dialogue: 0,0:19:00.83,0:19:02.13,Flashback,NOEL,0,0,0,,it'll be checkmate.
+Dialogue: 0,0:19:05.23,0:19:08.14,Default,LAIOS,0,0,0,,Boss, I have two questions for you.
+Dialogue: 0,0:19:08.68,0:19:10.14,Default,ALBERT,0,0,0,,Wh-What?
+Dialogue: 0,0:19:10.69,0:19:14.52,Default,LAIOS,0,0,0,,First, you aren't really \Nthe former boss's son, are you?
+Dialogue: 0,0:19:14.52,0:19:17.03,Default,ALBERT,0,0,0,,Wha? What are you saying?
+Dialogue: 0,0:19:17.03,0:19:18.60,Default,ALBERT,0,0,0,,How'd you know about that?!
+Dialogue: 0,0:19:18.60,0:19:23.99,Default,LAIOS,0,0,0,,Second, you poisoned him and made it\N look like he died of illness, didn't you?!
+Dialogue: 0,0:19:24.60,0:19:26.81,Default,ALBERT,0,0,0,,D-D-D-Don't be stupid!
+Dialogue: 0,0:19:28.31,0:19:30.05,Default,ALBERT,0,0,0,,D-Do you have any proof?!
+Dialogue: 0,0:19:30.05,0:19:33.92,Default,ALBERT,0,0,0,,Are you telling me you dug up his grave \Na-and investigated his corpse?!
+Dialogue: 0,0:19:33.92,0:19:36.13,Default,NOEL,0,0,0,,There was no need for that.
+Dialogue: 0,0:19:37.09,0:19:41.42,Default,NOEL,0,0,0,,The doctor who saw to him spilled the beans.
+Dialogue: 0,0:19:42.25,0:19:47.72,Default,NOEL,0,0,0,,He said he had his suspicions, but you \Nbribed him to sweep it all under the rug.
+Dialogue: 0,0:19:48.49,0:19:51.84,Default,NOEL,0,0,0,,The scene you caused\N in the tavern was your undoing.
+Dialogue: 0,0:19:51.84,0:19:55.81,Default,NOEL,0,0,0,,You overreacted to me\N claiming I'd poisoned you.
+Dialogue: 0,0:19:56.36,0:20:00.86,Default,NOEL,0,0,0,,You practically admitted\Nwhat you'd done then and there.
+Dialogue: 0,0:20:01.28,0:20:03.50,Default,ALBERT,0,0,0,,Lies and slander! This is nonsense!
+Dialogue: 0,0:20:03.50,0:20:04.64,Default,NOEL,0,0,0,,Confess.
+Dialogue: 0,0:20:06.38,0:20:10.20,Default,NOEL,0,0,0,,Talkers have a handy skill, you see.
+Dialogue: 0,0:20:10.20,0:20:14.35,Default,NOEL,0,0,0,,We can make criminals cop to their crimes.
+Dialogue: 0,0:20:14.35,0:20:16.42,Default,NOEL,0,0,0,,And I used it on the doctor.
+Dialogue: 0,0:20:17.20,0:20:22.18,Default,NOEL,0,0,0,,The night is long, and I plan \Nto enjoy every minute of it.
+Dialogue: 0,0:20:28.94,0:20:33.39,Default,LAIOS,0,0,0,,Albert, we can no longer follow you.
+Dialogue: 0,0:20:33.79,0:20:36.85,Default,ALBERT,0,0,0,,Y-You bastards...
+Dialogue: 0,0:20:37.82,0:20:39.70,Default,LAIOS,0,0,0,,You have no morals, no heart.
+Dialogue: 0,0:20:39.70,0:20:42.50,Default,LAIOS,0,0,0,,We will not serve such a despicable man.
+Dialogue: 0,0:20:42.82,0:20:47.28,Default,ALBERT,0,0,0,,You've gotta be kidding me! \NThe old man named his successor, you know?!
+Dialogue: 0,0:20:47.28,0:20:49.87,Default,LAIOS,0,0,0,,Says the man who murdered him!
+Dialogue: 0,0:20:53.28,0:20:55.80,Default,LAIOS,0,0,0,,You really are a lost cause.
+Dialogue: 0,0:20:55.80,0:20:58.00,Default,LAIOS,0,0,0,,But we have to respect the old boss's wishes.
+Dialogue: 0,0:20:58.86,0:21:01.05,Default,LAIOS,0,0,0,,We'll give you one last chance.
+Dialogue: 0,0:21:04.28,0:21:06.49,Default,LAIOS,0,0,0,,Fight him in single combat.
+Dialogue: 0,0:21:06.49,0:21:10.43,Default,LAIOS,0,0,0,,Win the duel, and we'll officially \Nrecognize you as our boss.
+Dialogue: 0,0:21:10.43,0:21:12.70,Default,ALBERT,0,0,0,,A-A duel?
+Dialogue: 0,0:21:13.06,0:21:14.47,Default,ALBERT,0,0,0,,Don't be ridiculous!
+Dialogue: 0,0:21:14.47,0:21:17.68,Default,ALBERT,0,0,0,,You want me to fight that asshole?!
+Dialogue: 0,0:21:17.68,0:21:20.70,Default,LAIOS,0,0,0,,You don't need to fight yourself.
+Dialogue: 0,0:21:20.70,0:21:23.42,Default,LAIOS,0,0,0,,You can choose someone to represent you.
+Dialogue: 0,0:21:24.65,0:21:26.78,Default,LAIOS,0,0,0,,You may select any one of us.
+Dialogue: 0,0:21:27.68,0:21:31.99,Default,ALBERT,0,0,0,,Why should I?! I'm Albert Gambino!
+Dialogue: 0,0:21:31.99,0:21:35.21,Default,ALBERT,0,0,0,,I don't have to listen to anything you say!
+Dialogue: 0,0:21:35.94,0:21:37.73,Default,FINOCCHIO,0,0,0,,Pathetic.
+Dialogue: 0,0:21:37.73,0:21:40.17,Default,FINOCCHIO,0,0,0,,Accept your fate already.
+Dialogue: 0,0:21:40.61,0:21:44.13,Default,FINOCCHIO,0,0,0,,You're embarrassing me as part of the family.
+Dialogue: 0,0:21:44.43,0:21:47.26,Default,ALBERT,0,0,0,,Finocchio Barzini?
+Dialogue: 0,0:21:47.62,0:21:49.63,Default,FINOCCHIO,0,0,0,,Wow, where is the respect?
+Dialogue: 0,0:21:49.63,0:21:53.81,Default,FINOCCHIO,0,0,0,,Kindly address me as\N {\i1}Miss{\i0} Finocchio, won't you?
+Dialogue: 0,0:21:54.07,0:21:55.74,Default,ALBERT,0,0,0,,Wh-Why are you here?
+Dialogue: 0,0:21:55.74,0:21:57.34,Default,FINOCCHIO,0,0,0,,Why, you ask?
+Dialogue: 0,0:21:59.43,0:22:04.05,Default,FINOCCHIO,0,0,0,,To serve as witness for the duel, of course.
+Dialogue: 0,0:23:34.99,0:23:40.00,Default,Sign,0,0,0,,{\an3\fs20\fnTimes New Roman\shad0\bord0\c&H7C7F7D&\b0\pos(564.308,279.993)}The {\b1}Makings {\b0}of a {\b1}Champion
+

@@ -1,0 +1,399 @@
+[Script Info]
+Title: Crunchyroll
+Original Script: greeinc  [http://www.crunchyroll.com/user/greeinc]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+LayoutResX: 640
+LayoutResY: 360
+YCbCr Matrix: TV.709
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,20,20,18,0
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,18,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.89,0:00:03.75,Default,NOEL,0,0,0,,Yup, this is Lloyd's handwriting all right.
+Dialogue: 0,0:00:04.28,0:00:08.96,Default,NOEL,0,0,0,,Basically, he made some bad \Ninvestments and fell deep into debt,
+Dialogue: 0,0:00:09.72,0:00:14.76,Default,NOEL,0,0,0,,so he used our party funds, \N12.8 million fil, to pay it off.
+Dialogue: 0,0:00:14.76,0:00:19.01,Default,NOEL,0,0,0,,Then he and Tanya fled Etrai \Nbefore this all came to light.
+Dialogue: 0,0:00:19.01,0:00:20.18,Default,NOEL,0,0,0,,Is that right?
+Dialogue: 0,0:00:20.18,0:00:21.39,Default,WALTER,0,0,0,,Yeah.
+Dialogue: 0,0:00:23.60,0:00:25.09,Default,NOEL,0,0,0,,He's such an idiot!
+Dialogue: 0,0:00:25.09,0:00:28.77,Default,WALTER,0,0,0,,What's so funny? \NThose two screwed us over, you know!
+Dialogue: 0,0:00:29.40,0:00:31.67,Default,NOEL,0,0,0,,That's why I'm busting a gut.
+Dialogue: 0,0:00:31.67,0:00:34.90,Default,NOEL,0,0,0,,Look how the mighty Lloyd has fallen!
+Dialogue: 0,0:00:35.72,0:00:37.81,Default,NOEL,0,0,0,,You should be laughing too, Walter!
+Dialogue: 0,0:00:37.81,0:00:39.98,Default,WALTER,0,0,0,,This ain't a laughing matter, you moron!
+Dialogue: 0,0:00:40.68,0:00:44.05,Default,NOEL,0,0,0,,When and where did you get this letter?
+Dialogue: 0,0:00:44.05,0:00:46.54,Default,WALTER,0,0,0,,Just now at Lloyd's lodgings.
+Dialogue: 0,0:00:46.54,0:00:49.25,Default,NOEL,0,0,0,,Weren't we supposed to meet\N there this afternoon?
+Dialogue: 0,0:00:49.25,0:00:53.59,Default,WALTER,0,0,0,,Yeah, except I got the scoop \Non a good job at the pub last night.
+Dialogue: 0,0:00:54.15,0:00:58.05,Default,WALTER,0,0,0,,So I went early to talk to him. I didn't \Nwant anyone getting there ahead of us.
+Dialogue: 0,0:00:58.79,0:01:04.06,Default,WALTER,0,0,0,,But his place was emptied out, and the owner \Nof the lodge gave me that letter.
+Dialogue: 0,0:01:04.44,0:01:07.54,Default,NOEL,0,0,0,,Did you ask when Lloyd left?
+Dialogue: 0,0:01:07.54,0:01:10.40,Default,WALTER,0,0,0,,Last night at around 8 o'clock, supposedly.
+Dialogue: 0,0:01:11.04,0:01:15.90,Default,NOEL,0,0,0,,Meaning they slipped out right before \NEtrai shuts its gates for the night.
+Dialogue: 0,0:01:16.28,0:01:19.88,Default,NOEL,0,0,0,,It's 9:30 AM now. More than half a day later.
+Dialogue: 0,0:01:20.40,0:01:23.56,Default,NOEL,0,0,0,,And we weren't supposed to find out \Nfor another few hours.
+Dialogue: 0,0:01:23.56,0:01:25.37,Default,NOEL,0,0,0,,What a cheap way to buy time.
+Dialogue: 0,0:01:25.37,0:01:27.44,Default,WALTER,0,0,0,,So, what're we gonna do?
+Dialogue: 0,0:01:27.44,0:01:29.56,Default,NOEL,0,0,0,,There should be a record of their departure.
+Dialogue: 0,0:01:29.56,0:01:32.09,Default,NOEL,0,0,0,,We can ask the authorities\Nwhich gate they left from
+Dialogue: 0,0:01:32.09,0:01:33.56,Default,NOEL,0,0,0,,and suss out their destination.
+Dialogue: 0,0:01:33.56,0:01:34.59,Default,WALTER,0,0,0,,Can we catch up to them?
+Dialogue: 0,0:01:35.07,0:01:39.03,Default,NOEL,0,0,0,,They're probably on foot since \Nrenting a horse would leave a paper trail.
+Dialogue: 0,0:01:39.03,0:01:41.55,Default,NOEL,0,0,0,,If we rent some good steeds, \Nwe'll catch up easy.
+Dialogue: 0,0:01:40.47,0:01:41.55,Default,WALTER,0,0,0,,{\an8}Okay, let's go!
+Dialogue: 0,0:01:41.55,0:01:44.19,Default,NOEL,0,0,0,,Hold it, hold it. What's your plan?
+Dialogue: 0,0:01:44.19,0:01:46.85,Default,WALTER,0,0,0,,I'm gonna find Lloyd and sock him in the face!
+Dialogue: 0,0:01:46.85,0:01:49.23,Default,WALTER,0,0,0,,That's the only thing that'll quell my rage!
+Dialogue: 0,0:01:50.92,0:01:54.18,Default,NOEL,0,0,0,,So you'll deck him, fight about it, \Nand then laugh it off?
+Dialogue: 0,0:01:54.74,0:01:59.64,Default,NOEL,0,0,0,,Trust a muscle-brained meat fairy to write a script\Nthat's all sunshine and rainbows.
+Dialogue: 0,0:01:59.64,0:02:00.24,Default,WALTER,0,0,0,,Wha...
+Dialogue: 0,0:02:00.24,0:02:01.20,Default,WALTER,0,0,0,,What was that?
+Dialogue: 0,0:02:01.83,0:02:04.91,Default,NOEL,0,0,0,,Listen up. They chose to ditch us and run.
+Dialogue: 0,0:02:05.25,0:02:07.56,Default,NOEL,0,0,0,,You can't just walk back\Nthat kind of betrayal.
+Dialogue: 0,0:02:08.51,0:02:10.93,Default,NOEL,0,0,0,,It's not a matter of catching them \Nand talking it out.
+Dialogue: 0,0:02:10.93,0:02:13.13,Default,NOEL,0,0,0,,Worst case, we're fighting them to the death.
+Dialogue: 0,0:02:14.69,0:02:18.56,Default,NOEL,0,0,0,,Walter, are you certain you can take on Lloyd?
+Dialogue: 0,0:02:19.85,0:02:21.73,Default,WALTER,0,0,0,,With your support, yeah.
+Dialogue: 0,0:02:22.17,0:02:24.76,Default,NOEL,0,0,0,,Then can you fight Tanya too?
+Dialogue: 0,0:02:27.17,0:02:30.32,Default,NOEL,0,0,0,,Even if we manage to win, \Nwe won't get our money back.
+Dialogue: 0,0:02:30.32,0:02:31.86,Default,NOEL,0,0,0,,It'd just be a waste of time.
+Dialogue: 0,0:02:31.86,0:02:35.79,Default,NOEL,0,0,0,,They knew that and figured \Nwe wouldn't come after them.
+Dialogue: 0,0:02:35.79,0:02:38.53,Default,NOEL,0,0,0,,That's why they chose to "elope."
+Dialogue: 0,0:02:38.53,0:02:42.21,Default,WALTER,0,0,0,,Damn it! So we just sit here and take it?!
+Dialogue: 0,0:02:42.21,0:02:44.53,Default,NOEL,0,0,0,,Just take it? Don't be stupid.
+Dialogue: 0,0:02:45.11,0:02:48.04,Default,NOEL,0,0,0,,My motto is to repay friend and foe \Nalike a thousand times over!
+Dialogue: 0,0:04:20.96,0:04:24.93,Default,WALTER,0,0,0,,I was wondering where we were going \Nsince you told me to gear up.
+Dialogue: 0,0:04:25.38,0:04:28.02,Default,WALTER,0,0,0,,Why the Orc Club, of all places?
+Dialogue: 0,0:04:28.96,0:04:32.16,Default,NOEL,0,0,0,,Walter, you're dumb but you're not incapable.
+Dialogue: 0,0:04:32.16,0:04:33.52,Default,NOEL,0,0,0,,You're an excellent Warrior.
+Dialogue: 0,0:04:34.06,0:04:35.75,Default,WALTER,0,0,0,,What're you talking about?
+Dialogue: 0,0:04:35.75,0:04:36.98,Default,NOEL,0,0,0,,You have your role,
+Dialogue: 0,0:04:37.32,0:04:39.89,Default,NOEL,0,0,0,,and I have mine.
+Dialogue: 0,0:04:39.89,0:04:44.26,Default,NOEL,0,0,0,,In other words, leave the thinking to me.
+Dialogue: 0,0:04:49.51,0:04:50.78,Default,NOEL,0,0,0,,Listen up, Seekers!
+Dialogue: 0,0:04:50.78,0:04:53.04,Default,NOEL,0,0,0,,I've got a request for everyone here!
+Dialogue: 0,0:04:54.90,0:04:58.66,Default,NOEL,0,0,0,,Lloyd and Tanya, two members \Nof our group, Blue Beyond,
+Dialogue: 0,0:04:58.66,0:05:01.21,Default,NOEL,0,0,0,,have embezzled our party \Nfunds and run away.
+Dialogue: 0,0:05:01.89,0:05:04.92,Default,NOEL,0,0,0,,We want you to find them \Nand capture them alive!
+Dialogue: 0,0:05:05.34,0:05:08.05,Default,NOEL,0,0,0,,We're offering a reward of two million fil!
+Dialogue: 0,0:05:08.05,0:05:09.05,Default,WOLF,0,0,0,,Oh?
+Dialogue: 0,0:05:10.05,0:05:14.04,Default,WALTER,0,0,0,,Noel! Why'd you have to go and do that?!
+Dialogue: 0,0:05:14.04,0:05:18.22,Default,NOEL,0,0,0,,Even if we find them ourselves,\Nwe can't do anything alone.
+Dialogue: 0,0:05:18.22,0:05:19.73,Default,WALTER,0,0,0,,Buy why tell everyone?
+Dialogue: 0,0:05:19.73,0:05:24.19,Default,NOEL,0,0,0,,We'll never get our guys \Nwithout casting a wide net.
+Dialogue: 0,0:05:24.19,0:05:26.46,Default,WALTER,0,0,0,,Huh? "Our guys"?
+Dialogue: 0,0:05:26.46,0:05:27.91,Default,NOEL,0,0,0,,You'll see soon enough.
+Dialogue: 0,0:05:28.35,0:05:30.57,Default,NOEL,0,0,0,,Anyone here willing to take the job?
+Dialogue: 0,0:05:31.92,0:05:33.12,Default,WOLF,0,0,0,,Count us in.
+Dialogue: 0,0:05:33.47,0:05:35.94,Default,WOLF,0,0,0,,Lightning Bite accepts your request.
+Dialogue: 0,0:05:35.94,0:05:37.08,Default,NOEL,0,0,0,,Wolf...
+Dialogue: 0,0:05:37.08,0:05:40.47,Default,WOLF,0,0,0,,You'll really pay two million \Nif we capture them alive?
+Dialogue: 0,0:05:40.47,0:05:42.74,Default,NOEL,0,0,0,,You have my word I'll pay you on the spot.
+Dialogue: 0,0:05:42.74,0:05:44.21,Default,WOLF,0,0,0,,Do you know where they went?
+Dialogue: 0,0:05:44.21,0:05:46.63,Default,NOEL,0,0,0,,Nope, not a clue.
+Dialogue: 0,0:05:46.63,0:05:50.18,Default,NOEL,0,0,0,,But we know they fled before \Nthe town gates closed last night.
+Dialogue: 0,0:05:50.55,0:05:52.50,Default,NOEL,0,0,0,,They're probably on foot.
+Dialogue: 0,0:05:52.50,0:05:54.68,Default,WOLF,0,0,0,,Should be easy to catch up, then.
+Dialogue: 0,0:05:54.68,0:05:56.32,Default,WOLF,0,0,0,,Okay, let's go!
+Dialogue: 0,0:05:56.32,0:05:57.40,Default,SEEKER 1,0,0,0,,You're on!
+Dialogue: 0,0:05:57.40,0:05:58.06,Default,SEEKER 2,0,0,0,,I'm in too!
+Dialogue: 0,0:05:58.06,0:05:59.69,Default,SEEKER 3,0,0,0,,We'll also take the job!
+Dialogue: 0,0:06:04.73,0:06:06.46,Default,NOEL,0,0,0,,Was my hunch wrong?
+Dialogue: 0,0:06:06.46,0:06:07.82,Default,STUBBLES,0,0,0,,Hey.
+Dialogue: 0,0:06:07.82,0:06:11.02,Default,STUBBLES,0,0,0,,I got a question about your request.
+Dialogue: 0,0:06:11.52,0:06:13.58,Default,NOEL,0,0,0,,{\i1}Nope. There we go.
+Dialogue: 0,0:06:15.66,0:06:17.79,Default,WALTER,0,0,0,,You know where Lloyd and Tanya are?!
+Dialogue: 0,0:06:17.79,0:06:22.13,Default,STUBBLES,0,0,0,,Yeah. I saw a couple of travelers just\N like 'em on my way back from a job.
+Dialogue: 0,0:06:22.13,0:06:23.79,Default,STUBBLES,0,0,0,,It had to be them.
+Dialogue: 0,0:06:24.07,0:06:25.75,Default,WALTER,0,0,0,,Where? Tell me now!
+Dialogue: 0,0:06:25.75,0:06:28.02,Default,STUBBLES,0,0,0,,I'm not talking for free, man.
+Dialogue: 0,0:06:28.02,0:06:29.99,Default,STUBBLES,0,0,0,,Capturing them's worth two million, right?
+Dialogue: 0,0:06:29.99,0:06:30.88,Default,NOEL,0,0,0,,One million.
+Dialogue: 0,0:06:30.88,0:06:31.72,Default,STUBBLES,0,0,0,,Huh?
+Dialogue: 0,0:06:32.08,0:06:34.79,Default,NOEL,0,0,0,,Your party couldn't take them out.
+Dialogue: 0,0:06:34.79,0:06:39.44,Default,NOEL,0,0,0,,Which is why you want our help \Nin exchange for your intel.
+Dialogue: 0,0:06:39.44,0:06:41.10,Default,NOEL,0,0,0,,That's what this is about, right?
+Dialogue: 0,0:06:41.10,0:06:43.44,Default,NOEL,0,0,0,,In that case, you get half. One million.
+Dialogue: 0,0:06:43.44,0:06:45.56,Default,STUBBLES,0,0,0,,That's ridiculous, man!
+Dialogue: 0,0:06:45.56,0:06:48.69,Default,STUBBLES,0,0,0,,I have a party of four, okay? \NHow about one and a half?
+Dialogue: 0,0:06:48.69,0:06:49.70,Default,NOEL,0,0,0,,One.
+Dialogue: 0,0:06:49.70,0:06:50.95,Default,STUBBLES,0,0,0,,Okay, 1.4 million!
+Dialogue: 0,0:06:50.95,0:06:56.53,Default,NOEL,0,0,0,,One million. If you don't like \Nthe terms, we're done here.
+Dialogue: 0,0:06:56.94,0:06:58.45,Default,NOEL,0,0,0,,{\i1}He's shabby.
+Dialogue: 0,0:06:58.45,0:07:00.94,Default,NOEL,0,0,0,,{\i1}An older Seeker who's down on his luck.
+Dialogue: 0,0:07:00.94,0:07:04.92,Default,NOEL,0,0,0,,{\i1}He's probably broke all the time \Nand can't afford to be picky about work.
+Dialogue: 0,0:07:06.67,0:07:10.26,Default,STUBBLES,0,0,0,,Fine. One million it is.
+Dialogue: 0,0:07:10.26,0:07:13.01,Default,STUBBLES,0,0,0,,But you better pay us on the spot!
+Dialogue: 0,0:07:13.01,0:07:14.67,Default,NOEL,0,0,0,,We have a deal.
+Dialogue: 0,0:07:14.67,0:07:16.43,Default,NOEL,0,0,0,,Now, where are they?
+Dialogue: 0,0:07:17.00,0:07:20.79,Default,STUBBLES,0,0,0,,We passed them on Varley Road, \Noutside the south gate.
+Dialogue: 0,0:07:20.79,0:07:23.40,Default,STUBBLES,0,0,0,,They're probably headed for Carnot Village.
+Dialogue: 0,0:07:23.40,0:07:28.31,Default,NOEL,0,0,0,,Understood. Get your party \Nand wait for us at the south gate.
+Dialogue: 0,0:07:28.31,0:07:28.98,Default,NOEL,0,0,0,,Walter.
+Dialogue: 0,0:07:29.53,0:07:31.34,Default,NOEL,0,0,0,,You go with him.
+Dialogue: 0,0:07:31.34,0:07:32.33,Default,WALTER,0,0,0,,What about you?
+Dialogue: 0,0:07:32.81,0:07:35.48,Default,NOEL,0,0,0,,I need to take care of something first.
+Dialogue: 0,0:07:35.48,0:07:36.95,Default,WALTER,0,0,0,,And what's that?
+Dialogue: 0,0:07:37.84,0:07:39.00,Default,NOEL,0,0,0,,I'll tell you later.
+Dialogue: 0,0:07:42.33,0:07:44.88,Default,NOEL,0,0,0,,Thanks for waiting. Let's head out.
+Dialogue: 0,0:07:46.86,0:07:50.88,Default,WALTER,0,0,0,,Noel, are you confident \Nyou can fight Lloyd and Tanya?
+Dialogue: 0,0:07:50.88,0:07:54.34,Default,NOEL,0,0,0,,I am. I'll show them no mercy.
+Dialogue: 0,0:07:54.78,0:07:56.92,Default,WALTER,0,0,0,,Even if you have to kill them?
+Dialogue: 0,0:07:56.92,0:07:58.06,Default,NOEL,0,0,0,,Of course.
+Dialogue: 0,0:07:59.25,0:08:05.11,Default,NOEL,0,0,0,,Walter, I've always had a contingency \Nplan for allies betraying me.
+Dialogue: 0,0:08:05.11,0:08:07.77,Default,NOEL,0,0,0,,People are easily led astray, after all.
+Dialogue: 0,0:08:07.77,0:08:11.28,Default,WALTER,0,0,0,,You mean you {\i1}never{\i0} trusted them? \NBut they were our friends!
+Dialogue: 0,0:08:11.65,0:08:14.05,Default,NOEL,0,0,0,,Trusting someone doesn't \Nmean having blind faith.
+Dialogue: 0,0:08:14.48,0:08:16.44,Default,NOEL,0,0,0,,You should doubt them yourself.
+Dialogue: 0,0:08:16.44,0:08:19.41,Default,NOEL,0,0,0,,Doubt them and then decide \Nif you still want to team up with them.
+Dialogue: 0,0:08:19.41,0:08:21.79,Default,NOEL,0,0,0,,That's the basics of building any party.
+Dialogue: 0,0:08:23.04,0:08:24.82,Default,NOEL,0,0,0,,You can wait right here if you want.
+Dialogue: 0,0:08:24.82,0:08:28.25,Default,WALTER,0,0,0,,Don't mock me! I'm not that weak.
+Dialogue: 0,0:08:28.78,0:08:31.11,Default,NOEL,0,0,0,,You're soft. Too soft.
+Dialogue: 0,0:08:31.11,0:08:35.01,Default,NOEL,0,0,0,,If you aren't fully committed, \Nthis is going to be painful for you.
+Dialogue: 0,0:08:43.31,0:08:48.11,Default,LLOYD,0,0,0,,Let's get some good rest tonight \Nand set out again tomorrow morning.
+Dialogue: 0,0:08:48.11,0:08:49.61,Default,TANYA,0,0,0,,Yeah, you're right.
+Dialogue: 0,0:08:50.08,0:08:53.82,Default,LLOYD,0,0,0,,Don't worry. You know how Noel is.
+Dialogue: 0,0:08:54.33,0:08:57.92,Default,LLOYD,0,0,0,,If he knows he can't get his money back, \Nhe won't bother—
+Dialogue: 0,0:08:57.92,0:09:00.88,Default,NOEL,0,0,0,,Heya! Enjoying a fun date in a rural village?
+Dialogue: 0,0:09:05.58,0:09:06.50,Default,NOEL,0,0,0,,Don't move!
+Dialogue: 0,0:09:05.91,0:09:06.14,Default,SIGN,0,0,0,,{\fad(111,1)\an8\fnImpact\fs36\shad0\blur3\c&HFCFFFC&\3c&HBEEEE9&\pos(357.333,29.333)}STUN HOWL
+Dialogue: 0,0:09:06.19,0:09:06.52,Default,SIGN,0,0,0,,{\fad(1,290)\an8\fnImpact\fs36\shad0\blur3\c&HFCFFFC&\3c&HBEEEE9&\t(\fs48)\move(374.666,42,374.666,22)}STUN HOWL
+Dialogue: 0,0:09:13.34,0:09:16.75,Default,NOEL,0,0,0,,That was Stun Howl. You let your guard down.
+Dialogue: 0,0:09:17.05,0:09:20.05,Default,SIGN,0,0,0,,{\an1\fs20\fnTimes New Roman\shad0\bord0\c&H7C7F7D&\b0\pos(336,251.333)}This {\b1}Talker{\b0} Is {\b1}Ruthless
+Dialogue: 0,0:09:20.97,0:09:21.89,Default,WALTER,0,0,0,,Why?!
+Dialogue: 0,0:09:21.89,0:09:24.02,Default,WALTER,0,0,0,,Why'd you betray us?!
+Dialogue: 0,0:09:24.83,0:09:25.75,Default,LLOYD,0,0,0,,Sorry.
+Dialogue: 0,0:09:25.75,0:09:27.33,Default,WALTER,0,0,0,,"Sorry"? That's it?!
+Dialogue: 0,0:09:27.33,0:09:28.73,Default,NOEL,0,0,0,,Stop, Walter.
+Dialogue: 0,0:09:29.17,0:09:33.20,Default,NOEL,0,0,0,,Lloyd, I understand the situation \Nfrom your letter.
+Dialogue: 0,0:09:33.67,0:09:36.45,Default,NOEL,0,0,0,,But what'd you do with the reward \Nfrom the lesser vampires?
+Dialogue: 0,0:09:37.13,0:09:39.73,Default,LLOYD,0,0,0,,I'm sorry. I used that too.
+Dialogue: 0,0:09:39.73,0:09:40.91,Default,NOEL,0,0,0,,For another investment?
+Dialogue: 0,0:09:41.53,0:09:44.05,Default,LLOYD,0,0,0,,No, to pay back a debt.
+Dialogue: 0,0:09:44.62,0:09:47.02,Default,NOEL,0,0,0,,{\i1}I see what's going on here now.
+Dialogue: 0,0:09:47.66,0:09:51.26,Default,NOEL,0,0,0,,The investment story was a lie, wasn't it?
+Dialogue: 0,0:09:51.26,0:09:52.91,Default,NOEL,0,0,0,,You were really gambling.
+Dialogue: 0,0:09:53.70,0:09:56.46,Default,NOEL,0,0,0,,What was it? Cards? Dice? Roulette?
+Dialogue: 0,0:09:56.46,0:09:59.30,Default,NOEL,0,0,0,,You lost big and fell into debt \Nwith some unsavory types.
+Dialogue: 0,0:09:59.30,0:10:02.95,Default,NOEL,0,0,0,,That's why you used the party's money, right?
+Dialogue: 0,0:10:02.95,0:10:07.34,Default,NOEL,0,0,0,,Answer me. Did you gamble away \Nthe money I entrusted to you?
+Dialogue: 0,0:10:08.28,0:10:08.89,Default,LLOYD,0,0,0,,I'm sorry—
+Dialogue: 0,0:10:08.89,0:10:14.07,Default,WALTER,0,0,0,,Screw you! We put our lives \Non the line to earn that money!
+Dialogue: 0,0:10:14.47,0:10:17.07,Default,LLOYD,0,0,0,,You have no idea how hard it is \Nto be the leader!
+Dialogue: 0,0:10:17.44,0:10:20.94,Default,LLOYD,0,0,0,,It's not like I {\i1}wanted{\i0} to use the party funds!
+Dialogue: 0,0:10:20.94,0:10:22.02,Default,LLOYD,0,0,0,,But before I knew it,
+Dialogue: 0,0:10:22.02,0:10:25.57,Default,LLOYD,0,0,0,,I was in massive debt. \NI didn't have any choice about it.
+Dialogue: 0,0:10:26.24,0:10:29.18,Default,LLOYD,0,0,0,,If you want to criticize me, go right ahead!
+Dialogue: 0,0:10:29.18,0:10:31.71,Default,LLOYD,0,0,0,,But do you really have any right?
+Dialogue: 0,0:10:31.71,0:10:34.85,Default,LLOYD,0,0,0,,You push all the burdens\Nof leadership onto me,
+Dialogue: 0,0:10:34.85,0:10:37.46,Default,LLOYD,0,0,0,,but want all the privileges when it suits you?
+Dialogue: 0,0:10:37.46,0:10:38.09,Default,LLOYD,0,0,0,,That's messed—
+Dialogue: 0,0:10:42.25,0:10:44.55,Default,NOEL,0,0,0,,Do we have any right?
+Dialogue: 0,0:10:44.55,0:10:46.77,Default,NOEL,0,0,0,,You bet your ass we do.
+Dialogue: 0,0:10:46.77,0:10:50.08,Default,NOEL,0,0,0,,You're the one who wanted to be \Nthe leader in the first place.
+Dialogue: 0,0:10:50.48,0:10:53.43,Default,NOEL,0,0,0,,Now you wanna talk about how\N hard it is? You've got some nerve!
+Dialogue: 0,0:10:53.43,0:10:59.07,Default,NOEL,0,0,0,,You gambled yourself into debt because \Nyou're a screwup! That's the bottom line!
+Dialogue: 0,0:11:00.57,0:11:01.57,Default,LLOYD,0,0,0,,Please...
+Dialogue: 0,0:11:02.00,0:11:03.57,Default,LLOYD,0,0,0,,No more...
+Dialogue: 0,0:11:05.23,0:11:08.25,Default,NOEL,0,0,0,,If you want me to forgive you,\Nthen take another thousand kicks.
+Dialogue: 0,0:11:08.54,0:11:10.96,Default,NOEL,0,0,0,,I'll hear your apology after that.
+Dialogue: 0,0:11:10.96,0:11:13.32,Default,TANYA,0,0,0,,Please, stop this!
+Dialogue: 0,0:11:13.32,0:11:14.96,Default,TANYA,0,0,0,,Don't hurt Lloyd any more.
+Dialogue: 0,0:11:15.28,0:11:17.67,Default,NOEL,0,0,0,,Shall I kick you instead?
+Dialogue: 0,0:11:18.72,0:11:21.43,Default,NOEL,0,0,0,,I don't discriminate against women.
+Dialogue: 0,0:11:21.79,0:11:25.64,Default,NOEL,0,0,0,,I won't hold back just because you're one.
+Dialogue: 0,0:11:26.05,0:11:27.99,Default,TANYA,0,0,0,,Wait! That's not what I meant!
+Dialogue: 0,0:11:27.99,0:11:29.14,Default,NOEL,0,0,0,,Spit it out.
+Dialogue: 0,0:11:29.67,0:11:32.39,Default,NOEL,0,0,0,,You were gambling with him too, weren't you?
+Dialogue: 0,0:11:32.52,0:11:33.35,Default,SIGN,0,0,0,,{\fad(230,50)\fnTimes New Roman\b1\pos(273.334,92.667)\fs30\bord1\blur4\c&H020400&\3c&HB596D2&\frz10.23}C{\c&H97288F&}o{\c&HC45CC3&}n{\c&HE071D9&}f{\c&HC45CC3&}e{\c&H97288F&}s{\c&H020400&}s
+Dialogue: 0,0:11:34.39,0:11:36.15,Default,TANYA,0,0,0,,Yes, that's right.
+Dialogue: 0,0:11:36.15,0:11:38.77,Default,TANYA,0,0,0,,I dipped into the party funds too.
+Dialogue: 0,0:11:38.77,0:11:41.18,Default,TANYA,0,0,0,,But this is all Lloyd's stupid fault.
+Dialogue: 0,0:11:41.18,0:11:44.78,Default,TANYA,0,0,0,,We could've won big if he'd let me play more.
+Dialogue: 0,0:11:45.33,0:11:47.98,Default,NOEL,0,0,0,,{\i1}Talker skill: Confess.
+Dialogue: 0,0:11:48.46,0:11:51.50,Default,NOEL,0,0,0,,{\i1}It forces a target to tell the truth.
+Dialogue: 0,0:11:53.17,0:11:56.67,Default,TANYA,0,0,0,,Noel! Do you have any idea what you just did?
+Dialogue: 0,0:11:56.67,0:11:59.57,Default,TANYA,0,0,0,,It's illegal to use mind control\Nskills for personal gain!
+Dialogue: 0,0:11:59.57,0:12:01.51,Default,NOEL,0,0,0,,Yes, I'd normally go straight to jail.
+Dialogue: 0,0:12:01.92,0:12:06.19,Default,NOEL,0,0,0,,But you're a criminal \Nwho embezzled party funds.
+Dialogue: 0,0:12:06.19,0:12:09.26,Default,NOEL,0,0,0,,Imperial law allows the use of \Nmind control skills if and only if
+Dialogue: 0,0:12:09.26,0:12:11.73,Default,NOEL,0,0,0,,it's to make criminals admit to their crimes.
+Dialogue: 0,0:12:12.83,0:12:15.15,Default,NOEL,0,0,0,,You're the ones going straight to jail.
+Dialogue: 0,0:12:15.15,0:12:16.87,Default,TANYA,0,0,0,,N-No way...
+Dialogue: 0,0:12:18.65,0:12:20.26,Default,NOEL,0,0,0,,Congratulations!
+Dialogue: 0,0:12:20.26,0:12:23.03,Default,NOEL,0,0,0,,Embezzlement is punishable \Nby ten years of hard labor.
+Dialogue: 0,0:12:23.80,0:12:26.69,Default,NOEL,0,0,0,,You can work your asses to death together.
+Dialogue: 0,0:12:29.24,0:12:31.89,Default,STUBBLES,0,0,0,,Looks like you're done talking.
+Dialogue: 0,0:12:31.89,0:12:34.58,Default,STUBBLES,0,0,0,,Time to pay up, then.
+Dialogue: 0,0:12:35.03,0:12:38.79,Default,STUBBLES,0,0,0,,A million fil here and now. \NDon't go back on your word now.
+Dialogue: 0,0:12:39.12,0:12:41.25,Default,NOEL,0,0,0,,You'll get your money. Just wait.
+Dialogue: 0,0:12:41.57,0:12:44.88,Default,STUBBLES,0,0,0,,Hey, you better not have tricked us!
+Dialogue: 0,0:12:44.88,0:12:46.72,Default,NOEL,0,0,0,,Get your filthy mitts off me.
+Dialogue: 0,0:12:47.50,0:12:48.68,Default,STUBBLES,0,0,0,,Wh-Why you...
+Dialogue: 0,0:12:49.00,0:12:51.03,Default,NOEL,0,0,0,,I said you'll get your money.
+Dialogue: 0,0:12:51.03,0:12:56.06,Default,NOEL,0,0,0,,Just sit tight and wait there \Nwith your cheap gear, you loser.
+Dialogue: 0,0:12:56.06,0:12:57.31,Default,STUBBLES,0,0,0,,Say that again!
+Dialogue: 0,0:13:01.84,0:13:04.50,Default,STUBBLESPARTY1,0,0,0,,H-Hey, what have you done?!
+Dialogue: 0,0:13:05.18,0:13:07.06,Flashback,BRANDON,0,0,0,,That's a cardiac concussion.
+Dialogue: 0,0:13:11.16,0:13:17.87,Flashback,BRANDON,0,0,0,,You use a powerful strike to the target's \Nheart to temporarily paralyze it.
+Dialogue: 0,0:13:18.95,0:13:23.09,Flashback,BRANDON,0,0,0,,Even the strongest of fighters will fail \Nto remain conscious after taking that.
+Dialogue: 0,0:13:23.56,0:13:27.90,Flashback,BRANDON,0,0,0,,Unlike other classes, \NTalkers have no way to buff themselves.
+Dialogue: 0,0:13:28.31,0:13:29.80,Flashback,BRANDON,0,0,0,,That's where this move comes in.
+Dialogue: 0,0:13:30.18,0:13:32.27,Flashback,BRANDON,0,0,0,,It'll help you defend yourself.
+Dialogue: 0,0:13:33.22,0:13:36.48,Flashback,BRANDON,0,0,0,,Noel, I don't want you getting yourself killed.
+Dialogue: 0,0:13:42.94,0:13:43.94,Default,NOEL,0,0,0,,There he is.
+Dialogue: 0,0:13:50.70,0:13:54.98,Default,FINOCCHIO,0,0,0,,My goodness! Must the boonies always\N be so dreadfully dusty?
+Dialogue: 0,0:13:54.98,0:13:58.37,Default,STUBBLESPARTY1,0,0,0,,Is that... the slave trader Finocchio Barzini?
+Dialogue: 0,0:13:58.37,0:14:00.58,Default,FINOCCHIO,0,0,0,,Did I keep you, my darling Noel?
+Dialogue: 0,0:14:00.58,0:14:02.79,Default,NOEL,0,0,0,,{\i1}The biggest mafia group\Nin the imperial capital
+Dialogue: 0,0:14:03.41,0:14:09.76,Default,NOEL,0,0,0,,{\i1}is the Luciano family. And this is one of their\Nlieutenants, the boss of the Barzini subfamily.
+Dialogue: 0,0:14:09.76,0:14:11.48,Default,NOEL,0,0,0,,{\i1}He's a man who is...
+Dialogue: 0,0:14:12.31,0:14:15.60,Default,NOEL,0,0,0,,{\i1}refined yet vulgar, cheery yet cruel.
+Dialogue: 0,0:14:15.60,0:14:17.73,Default,NOEL,0,0,0,,{\i1}The very definition of two-faced.
+Dialogue: 0,0:14:17.73,0:14:19.88,Default,NOEL,0,0,0,,{\i1}That's why people have dubbed\N him the Mad Clown.
+Dialogue: 0,0:14:20.65,0:14:21.69,Default,NOEL,0,0,0,,You sure took your time.
+Dialogue: 0,0:14:21.69,0:14:26.69,Default,FINOCCHIO,0,0,0,,Gosh! I rushed all the way here \Njust for you, you know!
+Dialogue: 0,0:14:27.10,0:14:29.86,Default,WALTER,0,0,0,,Noel, is this what you were up to earlier?
+Dialogue: 0,0:14:29.86,0:14:34.91,Default,NOEL,0,0,0,,Exactly. I had a feeling those\N two would be dead broke.
+Dialogue: 0,0:14:35.31,0:14:39.29,Default,NOEL,0,0,0,,So I made a deal with Finocchio \Nto recoup the money we're out.
+Dialogue: 0,0:14:39.80,0:14:40.87,Default,WALTER,0,0,0,,Don't tell me...
+Dialogue: 0,0:14:41.35,0:14:44.69,Default,NOEL,0,0,0,,I'm selling Lloyd and Tanya off \Nto Finocchio as slaves.
+Dialogue: 0,0:14:44.69,0:14:47.59,Default,NOEL,0,0,0,,That should cover our losses.
+Dialogue: 0,0:14:48.30,0:14:50.01,Default,TANYA,0,0,0,,W-We'll never agree to that!
+Dialogue: 0,0:14:50.01,0:14:53.24,Default,NOEL,0,0,0,,Then I'll be forced to hand you over\N to the military police.
+Dialogue: 0,0:14:53.88,0:15:01.10,Default,NOEL,0,0,0,,Do you know the survival rate for prisoners \Nsent to work in the mines for ten years?
+Dialogue: 0,0:15:01.67,0:15:04.83,Default,NOEL,0,0,0,,A measly 2 percent. Compared to that,
+Dialogue: 0,0:15:04.83,0:15:10.03,Default,NOEL,0,0,0,,you're better off being sold into slavery.\NYou might luck out with a kind master.
+Dialogue: 0,0:15:10.72,0:15:14.15,Default,NOEL,0,0,0,,There you have it. \NTry to find them nice buyers.
+Dialogue: 0,0:15:14.15,0:15:15.66,Default,FINOCCHIO,0,0,0,,You got it!
+Dialogue: 0,0:15:15.66,0:15:18.28,Default,FINOCCHIO,0,0,0,,Let me begin my appraisal.
+Dialogue: 0,0:15:19.45,0:15:20.75,Default,NOEL,0,0,0,,Six million fil?
+Dialogue: 0,0:15:20.75,0:15:22.27,Default,NOEL,0,0,0,,That's way too low!
+Dialogue: 0,0:15:22.27,0:15:23.58,Default,FINOCCHIO,0,0,0,,I'm sorry.
+Dialogue: 0,0:15:23.58,0:15:26.15,Default,FINOCCHIO,0,0,0,,It's just a matter of bad timing.
+Dialogue: 0,0:15:26.15,0:15:27.40,Default,NOEL,0,0,0,,What do you mean?
+Dialogue: 0,0:15:28.01,0:15:29.97,Default,FINOCCHIO,0,0,0,,Keep this between us.
+Dialogue: 0,0:15:29.97,0:15:33.55,Default,FINOCCHIO,0,0,0,,The Holy Cross Church is about to issue \Nan ordinance of honorable poverty.
+Dialogue: 0,0:15:33.99,0:15:37.10,Default,FINOCCHIO,0,0,0,,Basically, the rich will have \Nto cut back on luxuries.
+Dialogue: 0,0:15:37.10,0:15:42.21,Default,FINOCCHIO,0,0,0,,Spending too much on slaves \Nwould draw the church's ire.
+Dialogue: 0,0:15:42.21,0:15:45.02,Default,FINOCCHIO,0,0,0,,We'd greatly like to avoid that.
+Dialogue: 0,0:15:45.46,0:15:49.84,Default,NOEL,0,0,0,,Even the mafia that runs Etrai \Ncan't defy the church, huh?
+Dialogue: 0,0:15:49.84,0:15:51.01,Default,FINOCCHIO,0,0,0,,Something like that.
+Dialogue: 0,0:15:52.64,0:15:53.74,Default,NOEL,0,0,0,,Okay, fine.
+Dialogue: 0,0:15:53.74,0:15:56.32,Default,FINOCCHIO,0,0,0,,I'm glad you're so understanding!
+Dialogue: 0,0:15:56.32,0:15:58.53,Default,FINOCCHIO,0,0,0,,I love you, my darling Noel! Smooch!
+Dialogue: 0,0:15:58.53,0:16:00.50,Default,NOEL,0,0,0,,I'll sell them for 11 million fil.
+Dialogue: 0,0:16:00.50,0:16:04.75,Default,FINOCCHIO,0,0,0,,Oh, thank you kindly!\NEleven million, coming right up—
+Dialogue: 0,0:16:05.75,0:16:08.75,Default,FINOCCHIO,0,0,0,,Wait, why'd the price increase \Nby five million?!
+Dialogue: 0,0:16:08.75,0:16:11.01,Default,NOEL,0,0,0,,It just went up to 12 million.
+Dialogue: 0,0:16:11.01,0:16:13.76,Default,FINOCCHIO,0,0,0,,What?! What in the world are you saying?
+Dialogue: 0,0:16:13.76,0:16:14.92,Default,NOEL,0,0,0,,Now it's 13 million.
+Dialogue: 0,0:16:14.92,0:16:16.89,Default,FINOCCHIO,0,0,0,,Whoa! Whoa, whoa, whoa!
+Dialogue: 0,0:16:16.89,0:16:18.01,Default,NOEL,0,0,0,,Now it's 14 million.
+Dialogue: 0,0:16:18.01,0:16:19.57,Default,FINOCCHIO,0,0,0,,Hey, Noel.
+Dialogue: 0,0:16:20.31,0:16:21.89,Default,NOEL,0,0,0,,Actually, make it 15 million.
+Dialogue: 0,0:16:21.89,0:16:23.26,Default,FINOCCHIO,0,0,0,,You little punk!
+Dialogue: 0,0:16:23.26,0:16:25.99,Default,FINOCCHIO,0,0,0,,How far are you gonna take this nonsense?!
+Dialogue: 0,0:16:25.99,0:16:28.04,Default,FINOCCHIO,0,0,0,,You think you can pull one over on {\i1}me{\i0}?
+Dialogue: 0,0:16:28.04,0:16:30.07,Default,FINOCCHIO,0,0,0,,If you wanna be pig feed so bad,
+Dialogue: 0,0:16:30.07,0:16:32.99,Default,FINOCCHIO,0,0,0,,I'll gladly cut you up right here and now!
+Dialogue: 0,0:16:33.35,0:16:35.65,Default,NOEL,0,0,0,,If you buy them for 15 million,
+Dialogue: 0,0:16:35.65,0:16:38.95,Default,NOEL,0,0,0,,I'll tell everyone you bought \Nthem for 30, double that.
+Dialogue: 0,0:16:40.01,0:16:43.83,Default,FINOCCHIO,0,0,0,,You mean to fudge the sale price \Nto increase their value?
+Dialogue: 0,0:16:43.83,0:16:46.37,Default,FINOCCHIO,0,0,0,,Even with the religious ordinance coming up,
+Dialogue: 0,0:16:46.37,0:16:51.55,Default,FINOCCHIO,0,0,0,,the ever-discerning Finocchio Barzini \Nprocured a pair of slaves for 30 million.
+Dialogue: 0,0:16:51.97,0:16:55.08,Default,FINOCCHIO,0,0,0,,That should garner quite a bit of \Ninterest from the wealthy.
+Dialogue: 0,0:16:55.91,0:16:58.81,Default,FINOCCHIO,0,0,0,,Those two over there are young and beautiful.
+Dialogue: 0,0:16:58.81,0:17:04.44,Default,FINOCCHIO,0,0,0,,If there's plenty of demand, you should be\N able to offload them for 90 million.
+Dialogue: 0,0:17:04.93,0:17:09.23,Default,FINOCCHIO,0,0,0,,But you only need to pay me 15 million.
+Dialogue: 0,0:17:09.23,0:17:11.73,Default,FINOCCHIO,0,0,0,,You get to keep all the profit.
+Dialogue: 0,0:17:12.72,0:17:15.70,Default,FINOCCHIO,0,0,0,,We'll both be in a lot of \Nhot water if this gets out.
+Dialogue: 0,0:17:15.70,0:17:18.91,Default,NOEL,0,0,0,,That kind of risk is a walk\N in the park for you, no?
+Dialogue: 0,0:17:20.17,0:17:24.62,Default,FINOCCHIO,0,0,0,,Ugh, I always knew you were \Nout of your mind, but not like this!
+Dialogue: 0,0:17:24.62,0:17:29.38,Default,FINOCCHIO,0,0,0,,Say, are you interested in joining my family?\NI'll give you a leadership role.
+Dialogue: 0,0:17:29.38,0:17:31.82,Default,NOEL,0,0,0,,I'll pass. So, what do you say?
+Dialogue: 0,0:17:31.82,0:17:32.84,Default,FINOCCHIO,0,0,0,,Okay!
+Dialogue: 0,0:17:33.15,0:17:36.91,Default,FINOCCHIO,0,0,0,,But never again, you hear me? \NYou silly goose!
+Dialogue: 0,0:17:36.91,0:17:38.34,Default,FINOCCHIO,0,0,0,,Oh, right.
+Dialogue: 0,0:17:39.01,0:17:41.39,Default,FINOCCHIO,0,0,0,,You there, nasty fellow!
+Dialogue: 0,0:17:41.39,0:17:42.56,Default,STUBBLES,0,0,0,,Y-Yes?!
+Dialogue: 0,0:17:42.56,0:17:45.30,Default,FINOCCHIO,0,0,0,,Breathe a word of this to anyone,
+Dialogue: 0,0:17:45.30,0:17:50.72,Default,FINOCCHIO,0,0,0,,and both you and your family \Nwill all be dinner for my pigs!
+Dialogue: 0,0:17:50.72,0:17:51.56,Default,FINOCCHIO,0,0,0,,You got that?
+Dialogue: 0,0:17:51.56,0:17:54.30,Default,STUBBLES,0,0,0,,I-I... I understand!
+Dialogue: 0,0:17:55.40,0:17:57.90,Default,FINOCCHIO,0,0,0,,Here. The upfront payment I promised.
+Dialogue: 0,0:17:57.90,0:18:01.41,Default,TANYA,0,0,0,,Noel, please spare me! \NWe're friends, aren't we?
+Dialogue: 0,0:18:01.87,0:18:06.12,Default,NOEL,0,0,0,,Friends don't gamble\N with their friends' money.
+Dialogue: 0,0:18:06.61,0:18:09.54,Default,NOEL,0,0,0,,Once a traitor, always a traitor.
+Dialogue: 0,0:18:09.54,0:18:10.77,Default,NOEL,0,0,0,,Goodbye.
+Dialogue: 0,0:18:11.43,0:18:12.92,Default,TANYA,0,0,0,,Help me, Walter!
+Dialogue: 0,0:18:14.42,0:18:16.18,Default,TANYA,0,0,0,,You've gotta be kidding me!
+Dialogue: 0,0:18:16.18,0:18:20.19,Default,TANYA,0,0,0,,Aren't you in love with me?! \NSo help me out here!
+Dialogue: 0,0:18:20.19,0:18:23.82,Default,TANYA,0,0,0,,You're not gonna do squat when it counts? \NAre your virgin balls the size of grapes?
+Dialogue: 0,0:18:23.82,0:18:25.83,Default,TANYA,0,0,0,,Die, you waste of space!
+Dialogue: 0,0:18:25.83,0:18:28.29,Default,TANYA,0,0,0,,You useless muscleheaded piece of shit!
+Dialogue: 0,0:18:28.29,0:18:31.48,Default,TANYA,0,0,0,,Even a half-dead cur would be \Nmore useful than you!
+Dialogue: 0,0:18:31.48,0:18:36.12,Default,FINOCCHIO,0,0,0,,Dearie me. Women are so frightening.
+Dialogue: 0,0:18:37.03,0:18:39.45,Default,FINOCCHIO,0,0,0,,See you soon, my darling Noel!
+Dialogue: 0,0:18:39.45,0:18:41.41,Default,FINOCCHIO,0,0,0,,Mwah!
+Dialogue: 0,0:18:42.97,0:18:44.62,Default,NOEL,0,0,0,,We're leaving, Walter.
+Dialogue: 0,0:18:46.24,0:18:48.38,Default,NOEL,0,0,0,,Here's your reward. One million fil.
+Dialogue: 0,0:18:48.38,0:18:50.33,Default,NOEL,0,0,0,,Your patience paid off, huh?
+Dialogue: 0,0:18:51.82,0:18:54.04,Default,STUBBLES,0,0,0,,Screw you, you weak-ass buffer!
+Dialogue: 0,0:18:54.70,0:18:57.28,Default,NOEL,0,0,0,,Even your insults are as lame as you look.
+Dialogue: 0,0:18:57.28,0:18:59.51,Default,NOEL,0,0,0,,Try to take a page \Nout of Tanya's book, will you?
+Dialogue: 0,0:18:59.51,0:19:01.47,Default,STUBBLES,0,0,0,,You heartless devil!
+Dialogue: 0,0:19:02.15,0:19:03.38,Default,NOEL,0,0,0,,{\i1}Devil?
+Dialogue: 0,0:19:04.14,0:19:06.46,Default,NOEL,0,0,0,,{\i1}For us Seekers who hunt \Nabyssal beasts for a living,
+Dialogue: 0,0:19:06.46,0:19:10.44,Default,NOEL,0,0,0,,{\i1}calling someone that is about the highest \Nform of resentment you can express.
+Dialogue: 0,0:19:10.95,0:19:11.94,Default,NOEL,0,0,0,,{\i1}But if I'm a devil...
+Dialogue: 0,0:19:12.44,0:19:17.48,Default,NOEL,0,0,0,,{\i1}I'll use that notoriety to forge myself \Ninto the strongest in the world!
+Dialogue: 0,0:19:30.33,0:19:33.86,Default,WALTER,0,0,0,,What, you come to see me off?
+Dialogue: 0,0:19:36.14,0:19:37.71,Default,WALTER,0,0,0,,Hey, this is...
+Dialogue: 0,0:19:43.18,0:19:45.12,Flashback,NOEL,0,0,0,,Are you going to quit being a Seeker?
+Dialogue: 0,0:19:47.20,0:19:52.48,Flashback,NOEL,0,0,0,,Walter, this business is no stranger\N to party member turnover.
+Dialogue: 0,0:19:53.34,0:19:56.05,Flashback,NOEL,0,0,0,,If anything, this is a good opportunity.
+Dialogue: 0,0:19:56.05,0:19:59.49,Flashback,NOEL,0,0,0,,If we make a name as up-and-coming heels...
+Dialogue: 0,0:19:59.93,0:20:02.28,Flashback,WALTER,0,0,0,,You're strong.
+Dialogue: 0,0:20:03.00,0:20:05.79,Flashback,WALTER,0,0,0,,Unlike me. I'm...
+Dialogue: 0,0:20:06.31,0:20:11.27,Flashback,NOEL,0,0,0,,Yes, you lack fortitude. And brains.
+Dialogue: 0,0:20:11.27,0:20:13.65,Flashback,NOEL,0,0,0,,But you're an excellent Warrior.
+Dialogue: 0,0:20:14.11,0:20:17.77,Flashback,NOEL,0,0,0,,I know how strong you are better than anyone.
+Dialogue: 0,0:20:18.95,0:20:19.96,Flashback,WALTER,0,0,0,,Noel?
+Dialogue: 0,0:20:20.44,0:20:23.60,Flashback,NOEL,0,0,0,,Walter, let's rebuild\N Blue Beyond from scratch.
+Dialogue: 0,0:20:24.25,0:20:26.11,Flashback,NOEL,0,0,0,,I need you.
+Dialogue: 0,0:20:31.80,0:20:35.01,Flashback,WALTER,0,0,0,,Sorry, I'm going to quit being a Seeker.
+Dialogue: 0,0:20:35.35,0:20:37.57,Flashback,WALTER,0,0,0,,I'm really sorry.
+Dialogue: 0,0:20:41.85,0:20:44.03,Default,NOEL,0,0,0,,Well, I did what I came to do, so see ya.
+Dialogue: 0,0:20:44.56,0:20:46.48,Default,NOEL,0,0,0,,Take care, Walter.
+Dialogue: 0,0:20:48.38,0:20:51.45,Default,WALTER,0,0,0,,Can't tell if the bastard has a heart or not.
+Dialogue: 0,0:20:53.03,0:20:58.13,Default,WALTER,0,0,0,,Did you know? \NYou were actually the one Tanya loved.
+Dialogue: 0,0:20:58.54,0:21:01.72,Default,WALTER,0,0,0,,But you were looking for something different.
+Dialogue: 0,0:21:02.16,0:21:04.75,Default,WALTER,0,0,0,,Not a lover, not an emotional pillar,
+Dialogue: 0,0:21:04.75,0:21:07.55,Default,WALTER,0,0,0,,but strength and strength alone.
+Dialogue: 0,0:21:08.68,0:21:12.52,Default,WALTER,0,0,0,,You were the only one out\N of the lot of us who was special.
+Dialogue: 0,0:21:20.78,0:21:22.76,Default,WALTER,0,0,0,,Good luck, Noel.
+Dialogue: 0,0:21:22.76,0:21:26.37,Default,WALTER,0,0,0,,You were the best \Nbrother-in-arms a guy could ask for.
+Dialogue: 0,0:21:35.08,0:21:38.18,Default,NOEL,0,0,0,,Now everything's back to square one.
+Dialogue: 0,0:21:46.96,0:21:52.01,Default,NOEL,0,0,0,,Snakes shed their old skins in order to \Ngrow new, stronger scales.
+Dialogue: 0,0:21:53.03,0:21:54.65,Default,NOEL,0,0,0,,I guess I should too.
+Dialogue: 0,0:21:56.80,0:22:02.34,Default,NOEL,0,0,0,,As of this day, Blue Beyond is born anew.
+Dialogue: 0,0:23:35.03,0:23:40.04,Default,SIGN,0,0,0,,{\an3\fs20\fnTimes New Roman\shad0\bord0\c&H7C7F7D&\b0\pos(575.333,220.666)}The {\b1}Real Deal
+
