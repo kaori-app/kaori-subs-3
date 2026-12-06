@@ -1,0 +1,212 @@
+[Script Info]
+Title: English (US)
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: OP_ED,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,20,0
+Style: Default - Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Default,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: sign_9062_7_The_Boy_From_the,Verdana,33,&H4BFCFCFC,&H000000FF,&H00090909,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,30,30,20,1
+Style: sign_16136_66_Beware_of_fallin,Verdana,27,&H0092A2A4,&H000000FF,&H002A5570,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,8,30,30,20,1
+Style: italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: italicstop,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: main,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: flashback,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: flashback italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: flashbacktop,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: flashbackitalicstop,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: sign_4510_46_Kaina_of_the_Gre,Verdana,36,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,30,30,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:57.75,0:00:58.71,main,Kaina,0,0,0,,Caddis flies!
+Dialogue: 0,0:01:08.07,0:01:09.76,main,Kaina,0,0,0,,That's a big hole...
+Dialogue: 0,0:01:12.79,0:01:14.75,main,Kaina,0,0,0,,Yes! That one's carrying eggs!
+Dialogue: 0,0:01:20.17,0:01:21.19,main,Kaina,0,0,0,,Score!
+Dialogue: 0,0:02:21.99,0:02:26.49,sign_4510_46_Kaina_of_the_Gre,Title,0,0,0,,{\pos(318,120)\fad(1172,430)\blur.5\t(1,4050,\fs37)\t(4050,4480,\fs40)}Kaina of the Great Snow Sea
+Dialogue: 1,0:03:48.06,0:03:52.06,sign_9062_7_The_Boy_From_the,Caption,0,0,0,,{\move(322,210,322,215)\bord0\t(1,3920,\fs38)\t(1,1024,\c&HFFFFFF&\1a&H19&)\t(2920,3290,\c&HFCFCFC&\1a&H4b&)}The Boy from the Canopy
+Dialogue: 0,0:03:48.06,0:03:52.06,sign_9062_7_The_Boy_From_the,Caption,0,0,0,,{\move(322,210,322,215)\bord0\t(1,3920,\fs38)\t(1,1024,\c&HFFFFFF&\1a&H19&\blur2)\t(2920,3290,\c&HFCFCFC&\1a&H4b&\blur0)}The Boy from the Canopy
+Dialogue: 0,0:04:09.62,0:04:12.37,main,Gramps A,0,0,0,,Ah, Kaina's back.
+Dialogue: 0,0:04:42.70,0:04:43.51,main,Kaina,0,0,0,,I'm home!
+Dialogue: 0,0:04:43.70,0:04:48.01,main,Grans A,0,0,0,,Oh, welcome back, Kaina. \NThank you for going out.
+Dialogue: 0,0:04:50.57,0:04:51.58,main,Gramps B,0,0,0,,Wow!
+Dialogue: 0,0:04:51.58,0:04:54.89,main,Grans A,0,0,0,,Ah, will you look at that! \NYou caught one with eggs.
+Dialogue: 0,0:04:55.18,0:04:57.23,main,Kaina,0,0,0,,Yeah, I did.
+Dialogue: 0,0:04:57.23,0:04:59.69,main,Gramps B,0,0,0,,That's good work!
+Dialogue: 0,0:04:59.69,0:05:04.73,main,Grans B,0,0,0,,Eh? Did Kaina catch this bug?
+Dialogue: 0,0:05:04.73,0:05:08.33,main,Grans A,0,0,0,,That's right, Kaina caught it.
+Dialogue: 0,0:05:08.33,0:05:10.82,main,Grans B,0,0,0,,Very impressive.
+Dialogue: 0,0:05:12.66,0:05:16.85,main,Grans A,0,0,0,,We'll take care of the rest. You go change.
+Dialogue: 0,0:05:16.85,0:05:18.33,main,Kaina,0,0,0,,Okay. Thanks.
+Dialogue: 0,0:05:19.15,0:05:22.07,main,Grans A,0,0,0,,We haven't had raw eggs in ages.
+Dialogue: 0,0:05:22.47,0:05:24.59,main,Gramps B,0,0,0,,We should smoke the legs!
+Dialogue: 0,0:05:55.35,0:05:57.02,main,Kaina,0,0,0,,I was right, it {\i1}is{\i0} moving!
+Dialogue: 0,0:05:57.73,0:06:00.23,main,Gramps A,0,0,0,,Kaina, food's ready!
+Dialogue: 0,0:06:00.23,0:06:01.27,main,Kaina,0,0,0,,Okay!
+Dialogue: 0,0:06:02.74,0:06:05.87,main,Kaina,0,0,0,,That's when I saw the one \Ncarrying eggs near the hole.
+Dialogue: 0,0:06:05.87,0:06:09.88,main,Kaina,0,0,0,,So I steadied my aim, and bam! Bull's-eye!
+Dialogue: 0,0:06:10.04,0:06:14.35,main,Kaina,0,0,0,,I hit the mark, but then it fell \Nthrough the hole in the Canopy.
+Dialogue: 0,0:06:14.35,0:06:17.85,main,Kaina,0,0,0,,Then a giant spire tree bug \Nflew over to snag our grub.
+Dialogue: 0,0:06:17.85,0:06:21.47,main,Kaina,0,0,0,,But right before it got to the \Nfly, I pulled the rope up!
+Dialogue: 0,0:06:21.47,0:06:23.17,main,Kaina,0,0,0,,It was a close one.
+Dialogue: 0,0:06:23.57,0:06:27.83,main,Grans A,0,0,0,,Kaina, please don't do anything dangerous.
+Dialogue: 0,0:06:27.83,0:06:30.65,main,Grans A,0,0,0,,You could've fallen through the hole.
+Dialogue: 0,0:06:30.65,0:06:32.76,main,Kaina,0,0,0,,Yeah, I'll be careful.
+Dialogue: 0,0:06:33.91,0:06:39.74,main,Grans B,0,0,0,,To think there's such a \Nbig hole in the Canopy...
+Dialogue: 0,0:06:39.74,0:06:43.71,main,Kaina,0,0,0,,Caddis flies are attracted to holes, \Nso it makes the hunting easier.
+Dialogue: 0,0:06:44.84,0:06:48.63,main,Gramps B,0,0,0,,They repair holes.
+Dialogue: 0,0:06:48.63,0:06:52.43,main,Gramps B,0,0,0,,That's why we're not supposed \Nto hunt too many of them.
+Dialogue: 0,0:06:52.43,0:06:57.96,main,Grans A,0,0,0,,It's not like we have enough people \Nhere for overhunting to be a problem.
+Dialogue: 0,0:07:01.31,0:07:04.20,main,Gramps A,0,0,0,,The growing number of holes in the Canopy
+Dialogue: 0,0:07:04.20,0:07:07.77,main,Gramps A,0,0,0,,and the drop in water output \Nfrom the orbital spire tree...
+Dialogue: 0,0:07:07.77,0:07:10.60,main,Gramps A,0,0,0,,I wonder if those two are related.
+Dialogue: 0,0:07:10.60,0:07:12.32,main,Kaina,0,0,0,,I wonder, too.
+Dialogue: 0,0:07:12.91,0:07:15.78,main,Kaina,0,0,0,,The holes are bigger now,
+Dialogue: 0,0:07:15.78,0:07:19.74,main,Kaina,0,0,0,,but the number of bugs that gather \Naround them seems to be decreasing.
+Dialogue: 0,0:07:24.18,0:07:25.46,main,Kaina,0,0,0,,Thank you for the food.
+Dialogue: 0,0:07:26.76,0:07:30.21,main,Grans A,0,0,0,,Kaina, take this to the Signkeeper.
+Dialogue: 0,0:07:30.21,0:07:31.57,main,Kaina,0,0,0,,Oh, okay.
+Dialogue: 0,0:07:38.28,0:07:41.47,main,Gramps A,0,0,0,,I feel bad for that boy. He's \Ngoing to suffer so much hardship.
+Dialogue: 0,0:07:41.47,0:07:44.45,main,Gramps B,0,0,0,,I'll go hunting with him next time, then.
+Dialogue: 0,0:07:44.45,0:07:47.54,main,Gramps A,0,0,0,,No, I'm talking about further down the line.
+Dialogue: 0,0:07:47.54,0:07:48.19,main,Gramps B,0,0,0,,Huh?
+Dialogue: 0,0:07:48.57,0:07:51.07,main,Gramps A,0,0,0,,We're low on water.
+Dialogue: 0,0:07:51.07,0:07:54.82,main,Gramps A,0,0,0,,This orbital spire tree is dying.
+Dialogue: 0,0:07:54.82,0:07:58.65,main,Grans A,0,0,0,,We don't have a whole lot \Nof time left, but he does.
+Dialogue: 0,0:08:00.29,0:08:08.39,main,Grans B,0,0,0,,Once we die, he'll be the only one left.
+Dialogue: 0,0:08:13.38,0:08:15.59,main,Kaina,0,0,0,,Signkeeper, I brought you food.
+Dialogue: 0,0:08:15.59,0:08:16.38,main,Signkeeper,0,0,0,,Ah!
+Dialogue: 0,0:08:18.43,0:08:20.64,main,Signkeeper,0,0,0,,Just leave it there.
+Dialogue: 0,0:08:21.49,0:08:24.39,main,Kaina,0,0,0,,Here. We've got fresh eggs today.
+Dialogue: 0,0:08:24.83,0:08:28.81,main,Signkeeper,0,0,0,,Oh? Kaina, did you catch that yourself?
+Dialogue: 0,0:08:28.81,0:08:29.77,main,Kaina,0,0,0,,That's right.
+Dialogue: 0,0:08:29.77,0:08:34.03,main,Signkeeper,0,0,0,,Caddis fly eggs are rich in ollagen.
+Dialogue: 0,0:08:34.03,0:08:37.11,main,Kaina,0,0,0,,Ol... What?
+Dialogue: 0,0:08:37.11,0:08:38.11,main,Signkeeper,0,0,0,,Beats me.
+Dialogue: 0,0:08:39.05,0:08:43.12,main,Signkeeper,0,0,0,,Here, let's go over yesterday's \Nlesson. Read it aloud.
+Dialogue: 0,0:08:43.12,0:08:47.75,sign_16136_66_Beware_of_fallin,Caption,0,0,0,,Beware of {\c&H403D7D&\fs37}falling objects
+Dialogue: 0,0:08:43.95,0:08:47.75,main,Kaina,0,0,0,,"Beware of falling objects..."
+Dialogue: 0,0:08:47.93,0:08:49.86,main,Kaina,0,0,0,,This one makes sense.
+Dialogue: 0,0:08:50.21,0:08:52.38,main,Signkeeper,0,0,0,,Okay, next.
+Dialogue: 0,0:08:52.83,0:09:01.59,main,Kaina,0,0,0,,"Hand-holding... Authentication \Nceremony... Sends shredded price..."
+Dialogue: 0,0:09:02.73,0:09:05.14,main,Kaina,0,0,0,,Hey, is this really right?
+Dialogue: 0,0:09:05.14,0:09:09.40,main,Signkeeper,0,0,0,,This is the correct way to read them, \Npassed down from our ancestors.
+Dialogue: 0,0:09:09.40,0:09:10.54,main,Kaina,0,0,0,,What does it mean?
+Dialogue: 0,0:09:10.54,0:09:11.69,main,Signkeeper,0,0,0,,No clue.
+Dialogue: 0,0:09:11.94,0:09:14.73,main,Kaina,0,0,0,,What's the point in just reading them?
+Dialogue: 0,0:09:14.73,0:09:16.19,main,Kaina,0,0,0,,They're all like this.
+Dialogue: 0,0:09:16.36,0:09:19.71,main,Signkeeper,0,0,0,,Ah, listen well, Kaina.
+Dialogue: 0,0:09:19.71,0:09:21.98,main,Signkeeper,0,0,0,,What's important isn't what the words mean.
+Dialogue: 0,0:09:21.98,0:09:27.37,main,Signkeeper,0,0,0,,Billboards only come to life \Nwhen you read them out loud.
+Dialogue: 0,0:09:27.58,0:09:28.73,main,Kaina,0,0,0,,What does that mean?
+Dialogue: 0,0:09:28.73,0:09:30.51,main,Signkeeper,0,0,0,,One day, you'll understand.
+Dialogue: 0,0:09:30.51,0:09:32.45,main,Kaina,0,0,0,,What a halfhearted answer...
+Dialogue: 0,0:09:32.98,0:09:35.92,main,Kaina,0,0,0,,What's the point of these \Nwritten words, anyway?
+Dialogue: 0,0:09:35.92,0:09:39.20,main,Signkeeper,0,0,0,,They served a very important purpose.
+Dialogue: 0,0:09:39.20,0:09:40.89,main,Signkeeper,0,0,0,,Lemme think...
+Dialogue: 0,0:09:41.86,0:09:48.14,main,Signkeeper,0,0,0,,For example, they inscribed words of prayer \Nand read them out loud during rituals.
+Dialogue: 0,0:09:48.14,0:09:49.06,main,Kaina,0,0,0,,What are rituals?
+Dialogue: 0,0:09:49.67,0:09:58.86,main,Signkeeper,0,0,0,,Rituals are when people are in need \Nof some great, unimaginable strength,
+Dialogue: 0,0:09:58.86,0:10:01.85,main,Signkeeper,0,0,0,,so they surrender themselves \Nto a higher power,
+Dialogue: 0,0:10:01.85,0:10:12.34,main,Signkeeper,0,0,0,,and this, you know, energy would {\i1}roar{\i0} as \Nit flowed into them and their surroundings!
+Dialogue: 0,0:10:13.34,0:10:16.24,main,Signkeeper,0,0,0,,Something like that. Understand?
+Dialogue: 0,0:10:16.24,0:10:17.39,main,Kaina,0,0,0,,Um...
+Dialogue: 0,0:10:19.95,0:10:23.55,main,Signkeeper,0,0,0,,Back when there were other \Nvillages on the Canopy,
+Dialogue: 0,0:10:23.55,0:10:26.83,main,Signkeeper,0,0,0,,we used to have these people \Ncalled billboard readers.
+Dialogue: 0,0:10:26.83,0:10:34.52,main,Signkeeper,0,0,0,,They went from village to village, \Ncollecting billboards and studying how to read them.
+Dialogue: 0,0:10:34.52,0:10:41.95,main,Signkeeper,0,0,0,,As the spire trees began to dry up, \Nthe other villages started to crumble,
+Dialogue: 0,0:10:42.51,0:10:49.67,main,Signkeeper,0,0,0,,and we thought we were the only \Nvillage left in the entire world.
+Dialogue: 0,0:10:49.67,0:10:52.79,main,Signkeeper,0,0,0,,But that's when we found \Na man collapsed outside.
+Dialogue: 0,0:10:53.02,0:10:56.19,main,Signkeeper,0,0,0,,He was the last billboard reader.
+Dialogue: 0,0:10:56.19,0:11:00.38,main,Kaina,0,0,0,,You learned how to read from him?
+Dialogue: 0,0:11:00.38,0:11:09.14,main,Signkeeper,0,0,0,,That's right. Others made fun of me, \Nsaying that reading is useless, but—
+Dialogue: 0,0:11:09.14,0:11:13.25,main,Kaina,0,0,0,,Hey, if that person came \Nfrom another village,
+Dialogue: 0,0:11:13.25,0:11:16.73,main,Kaina,0,0,0,,doesn't that mean there were \Nother villages that survived?
+Dialogue: 0,0:11:16.73,0:11:24.93,main,Signkeeper,0,0,0,,The billboard reader had been wandering \Nalone because his village had perished.
+Dialogue: 0,0:11:25.56,0:11:31.91,main,Signkeeper,0,0,0,,He said this was the only \Nvillage with survivors.
+Dialogue: 0,0:11:32.07,0:11:36.36,main,Signkeeper,0,0,0,,There is no one else on the Canopy.
+Dialogue: 0,0:11:37.26,0:11:38.59,main,Kaina,0,0,0,,I see.
+Dialogue: 0,0:11:39.64,0:11:41.09,main,Kaina,0,0,0,,What about in the Snow Sea?
+Dialogue: 0,0:11:41.43,0:11:43.70,main,Signkeeper,0,0,0,,Snow Sea, you say?
+Dialogue: 0,0:11:43.70,0:11:47.39,main,Kaina,0,0,0,,I saw a mass of light traveling slowly.
+Dialogue: 0,0:11:47.39,0:11:50.18,main,Signkeeper,0,0,0,,Probably just a swarm of glow bugs.
+Dialogue: 0,0:11:50.18,0:11:52.46,main,Kaina,0,0,0,,I don't think it was a swarm.
+Dialogue: 0,0:11:52.93,0:11:55.31,main,Kaina,0,0,0,,If they aren't bugs, what would they be?
+Dialogue: 0,0:11:55.31,0:12:00.57,main,Signkeeper,0,0,0,,No one knows what kind of \Ncreatures dwell in the Snow Sea.
+Dialogue: 0,0:12:00.57,0:12:03.70,main,Kaina,0,0,0,,Maybe they're not creatures, but people.
+Dialogue: 0,0:12:05.62,0:12:09.74,main,Signkeeper,0,0,0,,Are you saying that you \Nwant to go find out, Kaina?
+Dialogue: 0,0:12:09.74,0:12:11.62,main,Kaina,0,0,0,,Huh? Um...
+Dialogue: 0,0:12:12.33,0:12:17.50,main,Kaina,0,0,0,,No, don't worry about it. I was just curious.
+Dialogue: 0,0:13:12.52,0:13:14.89,main,Jarge,0,0,0,,Princess Ririha, over there!
+Dialogue: 0,0:13:16.46,0:13:19.77,main,Ririha,0,0,0,,You're right. I can't believe a \Nfloater is so close to the surface.
+Dialogue: 0,0:13:19.77,0:13:23.02,main,Jarge,0,0,0,,It's a sign of how high the Snow Sea has risen.
+Dialogue: 0,0:13:23.45,0:13:26.15,main,Ririha,0,0,0,,I suppose we should be thankful \Nfor the Snow Sea, just this once.
+Dialogue: 0,0:13:26.15,0:13:28.36,main,Jarge,0,0,0,,Let's hurry, before it starts snowing!
+Dialogue: 0,0:13:28.36,0:13:29.13,main,Ririha,0,0,0,,Right.
+Dialogue: 0,0:13:29.61,0:13:30.12,main,Ririha,0,0,0,,Yah!
+Dialogue: 0,0:13:35.87,0:13:36.95,main,Jarge,0,0,0,,Get ready!
+Dialogue: 0,0:13:36.95,0:13:38.12,main,Soldiers,0,0,0,,Yes, sir!
+Dialogue: 0,0:13:49.19,0:13:53.13,main,Tranada,0,0,0,,We can't do it! Commander Jarge,\N this is impossible!
+Dialogue: 0,0:13:54.14,0:13:56.79,main,Jarge,0,0,0,,Our negotiation deadline with the \NValghians is quickly approaching.
+Dialogue: 0,0:13:56.79,0:13:59.26,main,Jarge,0,0,0,,If we don't do it now, we \Nwon't get another chance!
+Dialogue: 0,0:13:59.26,0:14:03.51,main,Ririha,0,0,0,,This is the only way to reach the \Nland where the sage resides. Please!
+Dialogue: 0,0:14:03.51,0:14:05.56,main,Jarge,0,0,0,,Our thoughts are the same.
+Dialogue: 0,0:14:05.56,0:14:09.77,main,Jarge,0,0,0,,We must take our chances with Princess \NRiriha's plan if we are to save Atland!
+Dialogue: 0,0:14:09.77,0:14:12.53,main,Ririha,0,0,0,,Surely Father will understand.
+Dialogue: 0,0:14:15.18,0:14:17.92,main,Ririha,0,0,0,,Look! The wind's pushing it down!
+Dialogue: 0,0:14:18.44,0:14:20.28,main,Jarge,0,0,0,,Good, now we can make it!
+Dialogue: 0,0:14:21.23,0:14:23.32,main,Atholl,0,0,0,,Princess Ririha, snow's starting to fall!
+Dialogue: 0,0:14:23.32,0:14:24.66,main,Ririha,0,0,0,,This is bad...
+Dialogue: 0,0:14:27.04,0:14:28.33,main,Ririha,0,0,0,,We're close!
+Dialogue: 0,0:14:28.33,0:14:29.83,main,Tranada,0,0,0,,I can reach it this time!
+Dialogue: 0,0:14:32.90,0:14:33.80,main,Tranada,0,0,0,,It's no good.
+Dialogue: 0,0:14:33.80,0:14:35.34,main,Jarge,0,0,0,,Don't give up!
+Dialogue: 0,0:14:40.94,0:14:43.10,main,Atholl,0,0,0,,Commander Jarge! A Valghian \Nship's on our tail!
+Dialogue: 0,0:14:43.87,0:14:45.34,main,Ririha,0,0,0,,Of all the times...
+Dialogue: 0,0:15:01.75,0:15:03.22,main,Jarge,0,0,0,,Get underneath it!
+Dialogue: 0,0:15:05.62,0:15:06.61,main,Jarge,0,0,0,,Give it to me!
+Dialogue: 0,0:15:06.61,0:15:07.50,main,Tranada,0,0,0,,Commander!
+Dialogue: 0,0:15:14.05,0:15:14.75,main,Ririha,0,0,0,,He did it!
+Dialogue: 0,0:15:42.27,0:15:44.19,main,Jarge,0,0,0,,Princess Ririha, this way!
+Dialogue: 0,0:16:02.13,0:16:03.26,main,Tranada,0,0,0,,Crap!
+Dialogue: 0,0:16:07.43,0:16:09.18,main,Atholl,0,0,0,,Commander, the ropes are tied!
+Dialogue: 0,0:16:09.18,0:16:11.97,main,Jarge,0,0,0,,Cut the securing ropes! Princess \NRiriha, please get inside the basket!
+Dialogue: 0,0:16:11.97,0:16:13.49,main,Ririha,0,0,0,,I shall fight with you!
+Dialogue: 0,0:16:24.24,0:16:25.20,main,Ririha,0,0,0,,Atholl!
+Dialogue: 0,0:16:33.71,0:16:34.67,main,Ririha,0,0,0,,Tranada!
+Dialogue: 0,0:16:34.67,0:16:36.04,main,Jarge,0,0,0,,Please, get inside the basket!
+Dialogue: 0,0:16:39.42,0:16:40.21,main,Ririha,0,0,0,,Jarge!
+Dialogue: 0,0:16:46.51,0:16:48.23,main,Jarge,0,0,0,,Princess Ririha, forgive me!
+Dialogue: 0,0:16:52.52,0:16:53.63,main,Ririha,0,0,0,,Watch out!
+Dialogue: 0,0:16:54.48,0:16:55.73,main,Ririha,0,0,0,,Jarge!
+Dialogue: 0,0:17:04.30,0:17:05.78,main,Jarge,0,0,0,,Princess Ririha...
+Dialogue: 0,0:17:06.00,0:17:08.79,main,Jarge,0,0,0,,Please... Save Atland...
+Dialogue: 0,0:17:46.78,0:17:50.00,main,Kaina,0,0,0,,That light must be...
+Dialogue: 0,0:18:22.72,0:18:25.89,main,Ririha,0,0,0,,The sage's forest...
+Dialogue: 0,0:19:09.48,0:19:13.26,main,Kaina,0,0,0,,I can't believe there's a hole here, too.
+Dialogue: 0,0:19:18.85,0:19:20.08,main,Kaina,0,0,0,,There are loads of them.
+Dialogue: 0,0:19:36.76,0:19:37.44,main,Kaina,0,0,0,,Huh?
+Dialogue: 0,0:19:39.14,0:19:41.71,main,Kaina,0,0,0,,I've never seen a floater travel this high.
+Dialogue: 0,0:19:49.16,0:19:50.54,main,Kaina,0,0,0,,Darn...
+Dialogue: 0,0:19:51.89,0:19:53.03,main,Kaina,0,0,0,,Hm?
+Dialogue: 0,0:19:57.14,0:19:58.37,main,Kaina,0,0,0,,Is that...
+Dialogue: 0,0:19:59.68,0:20:00.71,main,Kaina,0,0,0,,A person?
+Dialogue: 0,0:20:01.30,0:20:01.96,main,Kaina,0,0,0,,What?
+Dialogue: 0,0:20:01.96,0:20:04.04,main,Kaina,0,0,0,,Oh, uh...
+Dialogue: 0,0:20:04.04,0:20:05.46,main,Kaina,0,0,0,,Um, I know!
+Dialogue: 0,0:20:30.04,0:20:31.11,main,Kaina,0,0,0,,No...
+Dialogue: 0,0:21:08.44,0:21:09.69,main,Kaina,0,0,0,,What?!
+
