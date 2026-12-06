@@ -1,0 +1,336 @@
+[Script Info]
+Title: [Erai-raws] English (US)
+ScaledBorderAndShadow: yes
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: italicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashback italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashbacktop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0018,0
+Style: flashbackitalicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: overlaptop,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap italics,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: sign_generic,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0010,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:19.74,0:00:24.19,Default,TORTURE,0000,0000,0000,,'Tis time for torture, Princess.
+Dialogue: 0,0:00:38.20,0:00:45.52,sign_generic,,0000,0000,0000,,{\b1\c&H7B26D7&\3c&HFFFFFD&\bord4\an8\fs28}'Tis Time for {\c&H05010A&}"Torture," {\c&H7817D9&}Princess
+Dialogue: 0,0:01:59.99,0:02:05.08,Default,TORTURE,0000,0000,0000,,Princess, today's torture \Nis beach sword fighting.
+Dialogue: 0,0:02:05.79,0:02:07.41,Default,TORTURE,0000,0000,0000,,The rules are simple.
+Dialogue: 0,0:02:07.41,0:02:10.29,Default,TORTURE,0000,0000,0000,,Pop the balloons on your \Nopponents’ heads to win.
+Dialogue: 0,0:02:08.33,0:02:11.63,sign_generic,SIGN,0000,0000,0000,,{\b1\fs16\c&H28302F&\3c&HBEDCEC&\fade(200,1)\pos(123,320)}Lieutorment\N\N\N\N\N\N\N{\fs20}Youki
+Dialogue: 0,0:02:08.33,0:02:11.63,sign_generic,SIGN,0000,0000,0000,,{\b1\fs16\c&H28302F&\3c&HBEDCEC&\fade(200,1)\pos(519,125)}Lieutorment\N\N\N\N\N\N\N{\fs20}Inki
+Dialogue: 0,0:02:10.29,0:02:11.63,Default,EX,0000,0000,0000,,How is this torture, exactly?
+Dialogue: 0,0:02:12.13,0:02:14.75,Default,TORTURE,0000,0000,0000,,Your opponents shall be Youki and Inki.
+Dialogue: 0,0:02:14.75,0:02:19.43,Default,TORTURE,0000,0000,0000,,Should you lose, Princess, you will \Ndivulge the empire's secrets.
+Dialogue: 0,0:02:19.43,0:02:23.35,Default,PRINCESS,0000,0000,0000,,I see. So, what if I win?
+Dialogue: 0,0:02:23.35,0:02:25.93,Default,YOUKI,0000,0000,0000,,You think you can win?
+Dialogue: 0,0:02:25.93,0:02:27.22,Default,INKI,0000,0000,0000,,Snicker.
+Dialogue: 0,0:02:27.22,0:02:28.02,Default,PRINCESS,0000,0000,0000,,What?
+Dialogue: 0,0:02:29.06,0:02:34.73,Default,YOUKI,0000,0000,0000,,We're champions of the Hell-Lord's \Nbeach sword fighting tag team tournament.
+Dialogue: 0,0:02:34.73,0:02:36.87,Default,INKI,0000,0000,0000,,F-For two years in a row.
+Dialogue: 0,0:02:36.87,0:02:41.61,sign_generic,SIGN,0000,0000,0000,,{\b1\pos(320,100)\3c&HFBD4E1&\c&H582D3A&}5th Hell-Lord's Beach Sword Fighting Tournament
+Dialogue: 0,0:02:37.69,0:02:41.03,Default,EX,0000,0000,0000,,Sounds like the Hell-Lord \Nholds some fun events.
+Dialogue: 0,0:02:41.61,0:02:45.03,Default,INKI,0000,0000,0000,,W-We're the strongest members \Nof the Hellhorde's forces.
+Dialogue: 0,0:02:45.03,0:02:49.31,Default,YOUKI,0000,0000,0000,,There's no way you can defeat us!
+Dialogue: 0,0:02:50.58,0:02:53.04,Default,PRINCESS,0000,0000,0000,,You heard them.
+Dialogue: 0,0:02:53.04,0:02:56.25,Default,TORTURE,0000,0000,0000,,Very well. In the event you win,
+Dialogue: 0,0:02:56.52,0:02:58.88,Default,TORTURE,0000,0000,0000,,I shall grant you any request.
+Dialogue: 0,0:02:59.17,0:03:01.13,Default,PRINCESS,0000,0000,0000,,Anything?
+Dialogue: 0,0:03:01.13,0:03:04.05,Default,TORTURE,0000,0000,0000,,Yes. I shall even set you free.
+Dialogue: 0,0:03:04.05,0:03:05.26,Default,PRINCESS,0000,0000,0000,,Well, well.
+Dialogue: 0,0:03:09.68,0:03:11.97,Default,TORTURE,0000,0000,0000,,Let the battle begin!
+Dialogue: 0,0:03:13.73,0:03:17.36,Default,YOUKI,0000,0000,0000,,Let's go, In-chan. We’ll \Nstart with Strategy B-shift.
+Dialogue: 0,0:03:17.36,0:03:18.40,Default,INKI,0000,0000,0000,,Got it.
+Dialogue: 0,0:03:18.82,0:03:22.82,italics,YOUKI/ID,0000,0000,0000,,With Strategy B, I draw the enemy's \Nattention with my swift movements...
+Dialogue: 0,0:03:22.82,0:03:23.82,italics,INKI/ID,0000,0000,0000,,While I—
+Dialogue: 0,0:03:25.99,0:03:26.83,Default,BOTH,0000,0000,0000,,What?
+Dialogue: 0,0:03:28.65,0:03:29.86,Default,YOUKI,0000,0000,0000,,No way.
+Dialogue: 0,0:03:30.29,0:03:31.71,Default,EX,0000,0000,0000,,What did you expect?
+Dialogue: 0,0:03:31.71,0:03:35.99,Default,EX,0000,0000,0000,,Her Highness is the Princess and\NCommander of the Imperial Third Legion.
+Dialogue: 0,0:03:37.42,0:03:39.77,Default,EX,0000,0000,0000,,There's no way just the two \Nof you could defeat her.
+Dialogue: 0,0:03:39.77,0:03:44.39,Default,INKI,0000,0000,0000,,S-So you really are a commander.
+Dialogue: 0,0:03:44.39,0:03:45.51,Default,PRINCESS,0000,0000,0000,,Rude!
+Dialogue: 0,0:03:46.35,0:03:48.75,Default,PRINCESS,0000,0000,0000,,Since I was a young girl,
+Dialogue: 0,0:03:48.75,0:03:53.01,Default,PRINCESS,0000,0000,0000,,I was trained in the art of the sword by \Ntop-class swordsmen of the Imperial Army.
+Dialogue: 0,0:03:58.44,0:04:00.73,flashback,JIMOCHI,0000,0000,0000,,Spin ten times, and then start running.
+Dialogue: 0,0:04:00.73,0:04:03.82,flashback,JIMOCHI,0000,0000,0000,,Whoever touches the tree first wins.
+Dialogue: 0,0:04:03.82,0:04:04.98,flashback,EX,0000,0000,0000,,Teach her to use a sword.
+Dialogue: 0,0:04:04.98,0:04:08.31,flashback,YOUNG PRINCESS,0000,0000,0000,,Whoever reaches the tree first gets all \Nof tonight's dessert to themselves.
+Dialogue: 0,0:04:08.31,0:04:09.58,flashback,EX,0000,0000,0000,,Learn to use a sword!
+Dialogue: 0,0:04:13.71,0:04:15.17,flashback,JIMOCHI,0000,0000,0000,,There!
+Dialogue: 0,0:04:15.46,0:04:18.29,flashback,JIMOCHI,0000,0000,0000,,I win!
+Dialogue: 0,0:04:18.29,0:04:20.96,Default,PRINCESS,0000,0000,0000,,Jimochi taught me everything there is to know
+Dialogue: 0,0:04:20.96,0:04:23.80,Default,PRINCESS,0000,0000,0000,,about swordplay and the brutality of combat.
+Dialogue: 0,0:04:24.88,0:04:28.26,Default,PRINCESS,0000,0000,0000,,There's no way you could defeat me.
+Dialogue: 0,0:04:28.26,0:04:30.72,Default,EX,0000,0000,0000,,Based on that anecdote, \NI think they could beat you.
+Dialogue: 0,0:04:32.10,0:04:35.14,Default,PRINCESS,0000,0000,0000,,It’s just you now, You-chan.
+Dialogue: 0,0:04:36.31,0:04:40.02,Default,YOUKI,0000,0000,0000,,Princess-chan, remember the rules.
+Dialogue: 0,0:04:40.02,0:04:43.95,Default,YOUKI,0000,0000,0000,,Pop the balloons to win. \NThere are no other rules.
+Dialogue: 0,0:04:44.86,0:04:48.24,Default,YOUKI,0000,0000,0000,,I summon thee, my final weapon!
+Dialogue: 0,0:04:48.87,0:04:53.25,Default,YOUKI,0000,0000,0000,,In other words, all that matters \Nis that you pop the balloons!
+Dialogue: 0,0:04:53.08,0:04:54.62,sign_generic,SIGN,0000,0000,0000,,{\fnGeorgia\fs25\an7\b0\c&HF3B634&\3c&HFFFEF3&\fade(150,0)\bord1.5}Gatling Water Gun
+Dialogue: 0,0:04:53.08,0:04:54.62,sign_generic,SIGN,0000,0000,0000,,{\fnGeorgia\an6\pos(624,251)\fs25\c&H003AE6&\3c&HCBFFFF&\fade(150,0)\bord1.5}Youki Custom
+Dialogue: 0,0:04:54.62,0:04:59.41,Default,YOUKI,0000,0000,0000,,This water gun can fire 45 shots per second.
+Dialogue: 0,0:05:04.04,0:05:06.42,Default,YOUKI,0000,0000,0000,,I win! Victory is mine!
+Dialogue: 0,0:05:07.93,0:05:09.18,Default,YOUKI,0000,0000,0000,,What?!
+Dialogue: 0,0:05:09.18,0:05:13.10,Default,TORTURE,0000,0000,0000,,Oh, no. After all we've been \Nthrough, I'd forgotten.
+Dialogue: 0,0:05:13.10,0:05:18.35,Default,TORTURE,0000,0000,0000,,The Princess’ swordsmanship is truly \Ntop-level, even for the Imperial Army!
+Dialogue: 0,0:05:19.23,0:05:20.84,Default,TORTURE,0000,0000,0000,,She’s a proper warrior!
+Dialogue: 0,0:05:22.02,0:05:24.11,Default,YOUKI,0000,0000,0000,,Crud. I'm out of ammo.
+Dialogue: 0,0:05:25.11,0:05:29.07,italics,TORTURE/ID,0000,0000,0000,,At this rate, I'll be forced \Nto release the Princess.
+Dialogue: 0,0:05:29.53,0:05:31.91,italics,TORTURE/ID,0000,0000,0000,,I must join the fight.
+Dialogue: 0,0:05:32.33,0:05:33.62,italics,TORTURE/ID,0000,0000,0000,,No, I can't.
+Dialogue: 0,0:05:33.62,0:05:38.71,italics,TORTURE/ID,0000,0000,0000,,When I first explained the rules, I said \Nher opponents would be Youki and Inki.
+Dialogue: 0,0:05:39.88,0:05:41.00,italics,TORTURE/ID,0000,0000,0000,,What should I do?
+Dialogue: 0,0:05:43.09,0:05:47.26,Default,DEVIL TORTURE,0000,0000,0000,,Ignore the rules. \NDo whatever it takes to win.
+Dialogue: 0,0:05:47.26,0:05:49.51,italics,TORTURE/ID,0000,0000,0000,,The devil on my shoulder.
+Dialogue: 0,0:05:50.01,0:05:57.52,sign_generic,,0000,0000,0000,,{\b1\pos(207,212)\3c&HBFC975&}Torture Party
+Dialogue: 0,0:05:50.68,0:05:53.47,Default,POLITICIAN TORTURE,0000,0000,0000,,You must only make an effort \Nto keep your public promises.
+Dialogue: 0,0:05:53.47,0:05:55.18,Default,POLITICIAN TORTURE,0000,0000,0000,,You needn't actually keep them.
+Dialogue: 0,0:05:55.18,0:05:57.52,italics,TORTURE/ID,0000,0000,0000,,The politician on my shoulder.
+Dialogue: 0,0:05:57.52,0:06:02.44,Default,WRITER TORTURE,0000,0000,0000,,Besides, it would be no fun \Nif she won too easily.
+Dialogue: 0,0:06:02.44,0:06:03.27,italics,TORTURE/ID,0000,0000,0000,,The writer.
+Dialogue: 0,0:06:03.48,0:06:07.61,Default,REVOLUTIONARY TORTURE,0000,0000,0000,,With passion, we can change \Nthe world, and even rules.
+Dialogue: 0,0:06:07.61,0:06:08.70,italics,TORTURE/ID,0000,0000,0000,,The revolutionary.
+Dialogue: 0,0:06:11.24,0:06:12.57,italics,TORTURE/ID,0000,0000,0000,,They're right.
+Dialogue: 0,0:06:13.33,0:06:17.96,main,TORTURE,0000,0000,0000,,Releasing the Princess \Nis out of the question.
+Dialogue: 0,0:06:20.75,0:06:24.09,Default,PRINCESS,0000,0000,0000,,It sure feels nice to move around.
+Dialogue: 0,0:06:24.84,0:06:27.21,Default,PRINCESS,0000,0000,0000,,This is fun!
+Dialogue: 0,0:06:29.55,0:06:32.39,Default,PRINCESS,0000,0000,0000,,It’s time to end this, You-chan.
+Dialogue: 0,0:06:33.26,0:06:37.47,Default,KRALL,0000,0000,0000,,Hold up, Princess-chan!
+Dialogue: 0,0:06:39.04,0:06:40.20,Default,,0000,0000,0000,,{\fs10\b1\c&H2B3D4B&\3c&HBADAED&\an6\fad(200,200)\pos(575,316)}Crab
+Dialogue: 0,0:06:41.15,0:06:44.65,sign_generic,SIGN,0000,0000,0000,,{\fs10\b1\c&H2B3D4B&\3c&HBADAED&\an7\pos(335,7)}Hell-Lord's Daughter\NUltimate Hyper Legendary\NCadet Harm-Marshal\N\N\N\N\N\N\N\N\N{\fs14}Maomao-chan
+Dialogue: 0,0:06:41.15,0:06:44.65,sign_generic,SIGN,0000,0000,0000,,{\fs12\b1\pos(154,352)\c&H1F2733&\3c&HACCDDC&}Krall Regiment\NCombat Soldier\N\N\N\N\N\N\N{\fs15}Mad Wolf
+Dialogue: 0,0:06:41.35,0:06:43.81,Default,MAOMAO,0000,0000,0000,,Prepare yourself!
+Dialogue: 0,0:06:44.65,0:06:47.15,sign_generic,SIGN,0000,0000,0000,,{\c&H3B4953&\b1\3c&HB9D9EB&\fs13\pos(570,170)}Beastmaster\N{\fs16}Krall
+Dialogue: 0,0:06:44.65,0:06:47.15,sign_generic,SIGN,0000,0000,0000,,{\b1\fs12\pos(66,162)\c&H20333E&\3c&HCCE6EF&}Combat Soldier\NFourth Class\N&\NPain-Private\N{\fs16}Giant
+Dialogue: 0,0:06:47.15,0:06:49.65,sign_generic,SIGN,0000,0000,0000,,{\b1\c&H252E38&\3c&HBEDFEA&\fs13\pos(156,338)\fade(0,200)}Torturer's Aide\N\N\N\N\N\N\N{\fs18}Datarma
+Dialogue: 0,0:06:47.15,0:06:49.82,sign_generic,SIGN,0000,0000,0000,,{\an7\fs11\b1\pos(462,7)\3c&HBFDBE6&\c&H19313A&}Hellholm Cafeteria Staff\NKitchen Sub-Leader\N\N\N\N\N\N\N\N\N\N{\fs15}Mad Kaiser
+Dialogue: 0,0:06:50.28,0:06:52.11,sign_generic,SIGN,0000,0000,0000,,{\b1\fs13\pos(144,271)\3c&HC2E1EC&\c&H2F3C3C&\fade(200,1)}Weaponsmith and Pain-Private\N\N\N\N\N\N\N\N\N{\fs18}Gilga
+Dialogue: 0,0:06:52.11,0:06:54.62,sign_generic,SIGN,0000,0000,0000,,{\b1\fs14\pos(543,224)\3c&HBDDCE9&\c&H343337&}Grand Inquisitor\N{\fs18}Torture Tortura
+Dialogue: 0,0:06:54.62,0:06:56.62,sign_generic,SIGN,0000,0000,0000,,{\b1\c&H37403A&\3c&HB6D6E3&\pos(127.547,201.321)}A Passing Seagull
+Dialogue: 0,0:06:56.62,0:06:57.86,Default,PRINCESS,0000,0000,0000,,Guys!
+Dialogue: 0,0:06:58.20,0:07:01.32,Default,TORTURE,0000,0000,0000,,We won't let you have your \Nway any longer, Princess.
+Dialogue: 0,0:07:01.75,0:07:04.59,Default,PRINCESS,0000,0000,0000,,All right. Bring it on, all of you.
+Dialogue: 0,0:07:04.59,0:07:06.96,Default,INKI,0000,0000,0000,,Go, You-chan!
+Dialogue: 0,0:07:04.59,0:07:07.50,sign_generic,,0000,0000,0000,,{\pos(530,185)\3c&H606E88&\c&H031327&}Disqualified
+Dialogue: 0,0:07:06.96,0:07:07.51,Default,YOUKI,0000,0000,0000,,What?!
+Dialogue: 0,0:07:07.51,0:07:09.63,Default,EX,0000,0000,0000,,You can do it, Your Highness!
+Dialogue: 0,0:07:12.09,0:07:13.43,Default,PRINCESS,0000,0000,0000,,Gotcha!
+Dialogue: 0,0:07:13.84,0:07:15.75,Default,KRALL,0000,0000,0000,,On your guard, Princess-chan!
+Dialogue: 0,0:07:15.75,0:07:17.89,Default,PRINCESS,0000,0000,0000,,Too easy, Krall-chan!
+Dialogue: 0,0:07:23.35,0:07:24.69,Default,YOUKI,0000,0000,0000,,I knew you would slide!
+Dialogue: 0,0:07:24.69,0:07:25.22,Default,YOUKI,0000,0000,0000,,Gotcha!
+Dialogue: 0,0:07:28.40,0:07:30.15,Default,PRINCESS,0000,0000,0000,,And I knew you would do that.
+Dialogue: 0,0:07:36.08,0:07:37.53,Default,INKI,0000,0000,0000,,You-chan's in trouble.
+Dialogue: 0,0:07:39.87,0:07:41.62,Default,YOUKI,0000,0000,0000,,If this is how it’s gonna be…
+Dialogue: 0,0:07:41.62,0:07:43.71,Default,YOUKI,0000,0000,0000,,It’s a free-for-all!
+Dialogue: 0,0:08:01.22,0:08:03.98,Default,MAOMAO,0000,0000,0000,,Stop right there!
+Dialogue: 0,0:08:05.52,0:08:07.94,Default,MAOMAO,0000,0000,0000,,Princess!
+Dialogue: 0,0:08:07.94,0:08:09.48,Default,PRINCESS,0000,0000,0000,,This is so much fun!
+Dialogue: 0,0:08:10.90,0:08:13.24,Default,MAOMAO,0000,0000,0000,,I caught you!
+Dialogue: 0,0:08:11.61,0:08:14.28,top,PRINCESS,0000,0000,0000,,You caught me!
+Dialogue: 0,0:08:15.66,0:08:20.49,sign_generic,SIGN,0000,0000,0000,,{\fs15\b1\3c&HE0E1D5&\c&H383435&\fade(400,1)\pos(129.773,80.792)}The Princess\Nhad fun
+Dialogue: 0,0:08:41.14,0:08:43.48,Default,PRINCESS,0000,0000,0000,,That was so much fun.
+Dialogue: 0,0:08:52.65,0:08:55.07,Default,EX,0000,0000,0000,,Wait, what? What happened to being released?
+Dialogue: 0,0:09:06.42,0:09:07.88,Default,LOUCH,0000,0000,0000,,Your Highness.
+Dialogue: 0,0:09:08.25,0:09:13.26,Default,LOUCH,0000,0000,0000,,Previously and the time before that, \NI failed because I was too focused on my spell.
+Dialogue: 0,0:09:14.80,0:09:16.05,Default,LOUCH,0000,0000,0000,,But this time,
+Dialogue: 0,0:09:16.59,0:09:23.93,Default,LOUCH,0000,0000,0000,,I, Louch Brittan, the White Knight, \Nwill be sure to save you.
+Dialogue: 0,0:09:18.01,0:09:23.93,sign_generic,SIGN,0000,0000,0000,,{\b1\c&H292E2A&\3c&HEAF6F5&\fs15\fade(300,1)\pos(587.829,199.102)}Imperial\NFirst\NLegion
+Dialogue: 0,0:09:18.01,0:09:23.93,sign_generic,SIGN,0000,0000,0000,,{\b1\c&H30322F&\3c&HEAF6F5&\fs15\fade(300,1)\pos(104.508,276.252)}Louch\NBrittan
+Dialogue: 0,0:09:26.44,0:09:29.69,Default,HELL-LORD,0000,0000,0000,,Who are you?
+Dialogue: 0,0:09:34.44,0:09:38.03,italics,LOUCH/ID,0000,0000,0000,,I couldn't sense him at all.
+Dialogue: 0,0:09:44.29,0:09:47.12,sign_generic,,0000,0000,0000,,{\b1\c&H8172F2&\bord0\an8\fs28}'Tis Time for {\c&H2C2A29&}"Torture," {\c&H8671E9&}Princess
+Dialogue: 0,0:09:48.50,0:09:51.13,Default,HELL-LORD,0000,0000,0000,,You’re a human, aren't you?
+Dialogue: 0,0:09:51.13,0:09:53.88,Default,HELL-LORD,0000,0000,0000,,What are you doing here?
+Dialogue: 0,0:09:53.88,0:09:57.93,italics,LOUCH/ID,0000,0000,0000,,A demon. His presence is overpowering.
+Dialogue: 0,0:09:57.93,0:09:59.76,italics,LOUCH/ID,0000,0000,0000,,He's no ordinary demon.
+Dialogue: 0,0:10:00.76,0:10:01.69,Default,LOUCH,0000,0000,0000,,First strike.
+Dialogue: 0,0:10:02.22,0:10:03.89,Default,LOUCH,0000,0000,0000,,Holy Moon!
+Dialogue: 0,0:10:07.94,0:10:09.40,Default,HELL-LORD,0000,0000,0000,,Are you perhaps lost?
+Dialogue: 0,0:10:12.56,0:10:13.89,Default,HELL-LORD,0000,0000,0000,,Settle down.
+Dialogue: 0,0:10:13.89,0:10:18.74,Default,HELL-LORD,0000,0000,0000,,I understand why a human would feel \Nuneasy if they wandered into this place.
+Dialogue: 0,0:10:19.66,0:10:21.49,Default,LOUCH,0000,0000,0000,,Brittan Clan Swordstyle,
+Dialogue: 0,0:10:22.07,0:10:26.16,Default,LOUCH,0000,0000,0000,,Lightning Hurricane!
+Dialogue: 0,0:10:23.41,0:10:26.16,sign_generic,SIGN,0000,0000,0000,,{\b1\an8\i1\fs25\c&HDCDCDC&\3c&H923907&\fade(150,1)}Lightning Hurricane
+Dialogue: 0,0:10:26.41,0:10:29.33,Default,HELL-LORD,0000,0000,0000,,I just happened by here.
+Dialogue: 0,0:10:28.08,0:10:38.38,top,LOUCH,0000,0000,0000,,Lightning Hurricane! Lightning \NHurricane! Lightning Hurricane!
+Dialogue: 0,0:10:29.33,0:10:31.93,Default,HELL-LORD,0000,0000,0000,,I did not come to harm you.
+Dialogue: 0,0:10:31.93,0:10:35.05,Default,HELL-LORD,0000,0000,0000,,I was out attending a voice \Nactor's release event.
+Dialogue: 0,0:10:35.05,0:10:38.38,Default,HELL-LORD,0000,0000,0000,,I simply came across you on my way back.
+Dialogue: 0,0:10:38.38,0:10:39.88,Default,LOUCH,0000,0000,0000,,Release event?
+Dialogue: 0,0:10:40.55,0:10:44.81,Default,HELL-LORD,0000,0000,0000,,Normally, I watch quietly from \Nthe back with my arms folded,
+Dialogue: 0,0:10:44.81,0:10:47.73,Default,HELL-LORD,0000,0000,0000,,but today, I moved up a \Nbit towards the front.
+Dialogue: 0,0:10:48.23,0:10:53.06,Default,HELL-LORD,0000,0000,0000,,Because I did, I felt more \Nlike a part of the concert.
+Dialogue: 0,0:10:53.06,0:10:54.73,Default,HELL-LORD,0000,0000,0000,,Geh-heh-heh.
+Dialogue: 0,0:10:57.11,0:10:59.86,italics,LOUCH/ID,0000,0000,0000,,A demon would never attend a release event.
+Dialogue: 0,0:10:59.86,0:11:02.52,italics,LOUCH/ID,0000,0000,0000,,It must be some kind of \Nterrible code word.
+Dialogue: 0,0:11:03.16,0:11:04.24,italics,LOUCH/ID,0000,0000,0000,,In that case…
+Dialogue: 0,0:11:06.08,0:11:08.37,Default,LOUCH,0000,0000,0000,,Focusing mana.
+Dialogue: 0,0:11:12.08,0:11:13.92,Default,LOUCH,0000,0000,0000,,White Knight Magic,
+Dialogue: 0,0:11:14.34,0:11:16.34,Default,LOUCH,0000,0000,0000,,Holy Shine!
+Dialogue: 0,0:11:14.59,0:11:16.34,sign_generic,SIGN,0000,0000,0000,,{\b1\an8\i1\fs30\c&HDCDCDC&\3c&H923907&\fade(200,1)}Holy Shine
+Dialogue: 0,0:11:28.68,0:11:29.85,Default,LOUCH,0000,0000,0000,,That should do it.
+Dialogue: 0,0:11:31.98,0:11:34.73,Default,HELL-LORD,0000,0000,0000,,Have you settled down some?
+Dialogue: 0,0:11:34.73,0:11:35.85,Default,LOUCH,0000,0000,0000,,Impossible.
+Dialogue: 0,0:11:37.98,0:11:39.68,Default,LOUCH,0000,0000,0000,,The recoil from my attack—
+Dialogue: 0,0:11:52.50,0:11:55.63,Default,LOUCH,0000,0000,0000,,Why did you save me? I'm a human.
+Dialogue: 0,0:11:55.63,0:11:59.55,Default,HELL-LORD,0000,0000,0000,,Geh-heh-heh. Your life has \Nvalue, just like mine.
+Dialogue: 0,0:11:59.55,0:12:03.17,Default,HELL-LORD,0000,0000,0000,,Besides, that adornment on your neck…
+Dialogue: 0,0:12:05.80,0:12:08.64,Default,HELL-LORD,0000,0000,0000,,It’s the emblem of the protagonist's unit
+Dialogue: 0,0:12:08.64,0:12:11.85,Default,HELL-LORD,0000,0000,0000,,from the Mobile Cavalry Soul \NCross anime, is it not?
+Dialogue: 0,0:12:12.56,0:12:15.56,sign_generic,SIGN,0000,0000,0000,,{\c&HFFFAFC&\b1\3c&H000300&\pos(154,143)\fade(200,1)}Mobile Cavalry Soul Cross
+Dialogue: 0,0:12:16.19,0:12:17.61,Default,LOUCH,0000,0000,0000,,How do you know that?
+Dialogue: 0,0:12:17.61,0:12:21.69,Default,LOUCH,0000,0000,0000,,No one’s ever noticed before because \Nit blends in with the rest of my outfit!
+Dialogue: 0,0:12:21.69,0:12:23.40,Default,,0000,0000,0000,,Geh-heh-heh.
+Dialogue: 0,0:12:23.40,0:12:25.66,Default,HELL-LORD,0000,0000,0000,,I have one as well.
+Dialogue: 0,0:12:28.27,0:12:33.58,Default,HELL-LORD,0000,0000,0000,,This emblem is truly well-made. It \Nlooks just like it does in the anime.
+Dialogue: 0,0:12:33.58,0:12:34.29,Default,LOUCH,0000,0000,0000,,You get it!
+Dialogue: 0,0:12:34.79,0:12:39.00,Default,HELL-LORD,0000,0000,0000,,I have thoughts about items from \Nanime being turned into merch.
+Dialogue: 0,0:12:39.00,0:12:41.91,Default,HELL-LORD,0000,0000,0000,,I wish they would stop including \Npictures of characters.
+Dialogue: 0,0:12:41.91,0:12:45.26,Default,HELL-LORD,0000,0000,0000,,The inclusion of such images \Nruins the world building.
+Dialogue: 0,0:12:45.26,0:12:48.80,Default,HELL-LORD,0000,0000,0000,,I wish to own the same \Nitems as the characters.
+Dialogue: 0,0:12:48.80,0:12:49.88,Default,LOUCH,0000,0000,0000,,Exactly!
+Dialogue: 0,0:12:54.60,0:12:56.85,Default,LOUCH,0000,0000,0000,,I apologize for suddenly attacking you.
+Dialogue: 0,0:12:56.85,0:12:59.35,Default,HELL-LORD,0000,0000,0000,,Geh-heh-heh. It’s fine.
+Dialogue: 0,0:13:10.37,0:13:17.46,italics,LOUCH/ID,0000,0000,0000,,I see. Not all demons are bad, \Nnor are they my enemies.
+Dialogue: 0,0:13:18.83,0:13:21.67,italics,LOUCH/ID,0000,0000,0000,,Only the Hell-Lord and his \Nforces are my enemies.
+Dialogue: 0,0:13:22.25,0:13:25.34,italics,LOUCH/ID,0000,0000,0000,,I mustn't fail to recognize that.
+Dialogue: 0,0:13:26.55,0:13:28.09,Default,LOUCH,0000,0000,0000,,Well, I suppose I should leave.
+Dialogue: 0,0:13:28.09,0:13:31.35,Default,HELL-LORD,0000,0000,0000,,Didn't you have something to do here?
+Dialogue: 0,0:13:31.35,0:13:34.73,Default,LOUCH,0000,0000,0000,,I've spent too long here already. \NI'll return another day.
+Dialogue: 0,0:13:35.52,0:13:37.27,Default,LOUCH,0000,0000,0000,,If we meet again…
+Dialogue: 0,0:13:38.60,0:13:41.24,Default,LOUCH,0000,0000,0000,,Let's discuss anime once more.
+Dialogue: 0,0:13:41.24,0:13:44.35,Default,HELL-LORD,0000,0000,0000,,Geh-heh-heh. Of course.
+Dialogue: 0,0:13:49.11,0:13:59.38,Default,HELL-LORD,0000,0000,0000,,Geh-heh-heh, scrub-a-heh-heh.
+Dialogue: 0,0:13:59.67,0:14:02.67,Default,MAOMAO,0000,0000,0000,,Papa's in a good mood.
+Dialogue: 0,0:14:02.67,0:14:05.25,Default,LULUNE,0000,0000,0000,,He said he made a new friend.
+Dialogue: 0,0:14:08.93,0:14:13.76,sign_generic,SIGN,0000,0000,0000,,{\b1\c&HFFFFE7&\2c&H130A04&\pos(451,216)\fade(200,1)}Mobile Cavalry Soul Cross
+Dialogue: 0,0:14:11.35,0:14:13.76,sign_generic,,0000,0000,0000,,{\b1\c&H7B26D7&\3c&HFFFFFD&\bord2\an8\fs28\fade(150,1)}'Tis Time for {\c&H05010A&}"Torture," {\c&H7817D9&}Princess
+Dialogue: 0,0:14:21.65,0:14:23.77,Default,VANILLA,0000,0000,0000,,Yes! A match!
+Dialogue: 0,0:14:23.77,0:14:27.19,Default,VANILLA,0000,0000,0000,,That’s three in a row. \NThat just leaves six more.
+Dialogue: 0,0:14:23.82,0:14:28.11,sign_generic,SIGN,0000,0000,0000,,{\b1\fs13\c&H252C2B&\3c&HB5D7E6&\pos(163,223)\fade(200,200)}Harm-Marshal\N{\fs15}Vanilla Peschutz
+Dialogue: 0,0:14:27.19,0:14:29.99,Default,VANILLA,0000,0000,0000,,I shall find the remaining matches \Nin one go, without any errors.
+Dialogue: 0,0:14:34.08,0:14:35.49,Default,VANILLA,0000,0000,0000,,Another pair.
+Dialogue: 0,0:14:36.75,0:14:40.46,Default,VANILLA,0000,0000,0000,,Nothing beats playing memory with cards.
+Dialogue: 0,0:14:42.50,0:14:44.38,Default,VANILLA,0000,0000,0000,,Besides, I can play by myself.
+Dialogue: 0,0:14:45.09,0:14:48.51,Default,VANILLA,0000,0000,0000,,I wonder if it would be \Nmore fun with friends.
+Dialogue: 0,0:14:49.72,0:14:51.51,Default,VANILLA,0000,0000,0000,,What am I thinking?
+Dialogue: 0,0:14:51.51,0:14:54.73,Default,VANILLA,0000,0000,0000,,I am the daughter of the \Nnoble House of Peschutz.
+Dialogue: 0,0:14:55.18,0:14:56.39,Default,VANILLA,0000,0000,0000,,I need no friends.
+Dialogue: 0,0:14:56.97,0:15:01.90,Default,VANILLA,0000,0000,0000,,Papa and Mama often tell me to enjoy \Nmyself unfettered by the family name,
+Dialogue: 0,0:15:01.90,0:15:05.73,Default,VANILLA,0000,0000,0000,,but my pride would never allow that.
+Dialogue: 0,0:15:07.90,0:15:08.86,Default,VANILLA,0000,0000,0000,,But…
+Dialogue: 0,0:15:10.28,0:15:13.16,Default,VANILLA,0000,0000,0000,,The amusement park sure was fun.
+Dialogue: 0,0:15:14.99,0:15:16.45,Default,VANILLA,0000,0000,0000,,Princess…
+Dialogue: 0,0:15:17.08,0:15:20.03,Default,VANILLA,0000,0000,0000,,I know. I'll use this to torture her.
+Dialogue: 0,0:15:20.03,0:15:22.37,Default,VANILLA,0000,0000,0000,,That’s right, it’s torture.
+Dialogue: 0,0:15:22.37,0:15:24.79,Default,VANILLA,0000,0000,0000,,It’s not that I want to play with her.
+Dialogue: 0,0:15:25.59,0:15:28.05,Default,VANILLA,0000,0000,0000,,Time for your torture, Princess!
+Dialogue: 0,0:15:29.80,0:15:33.47,Default,VANILLA,0000,0000,0000,,Today's torture is playing cards.
+Dialogue: 0,0:15:33.47,0:15:36.56,Default,VANILLA,0000,0000,0000,,If you tell me your secrets, \Nyou can play cards with me.
+Dialogue: 0,0:15:37.39,0:15:39.31,Default,EX,0000,0000,0000,,What kind of torture is that?
+Dialogue: 0,0:15:39.31,0:15:41.81,Default,EX,0000,0000,0000,,Do you truly believe Her Highness \Nwould divulge her secrets
+Dialogue: 0,0:15:41.81,0:15:43.90,Default,EX,0000,0000,0000,,just because she wants to play cards?
+Dialogue: 0,0:15:43.90,0:15:45.98,Default,PRINCESS,0000,0000,0000,,Cards are fun, aren't they?
+Dialogue: 0,0:15:45.98,0:15:46.82,Default,EX,0000,0000,0000,,Your Highness?
+Dialogue: 0,0:15:46.82,0:15:48.03,Default,PRINCESS,0000,0000,0000,,Speaking of cards…
+Dialogue: 0,0:15:50.49,0:15:54.40,flashback,YOUNG PRINCESS,0000,0000,0000,,I can't play any cards because \NI'm stuck here and here.
+Dialogue: 0,0:15:54.40,0:15:58.54,flashback,JIMOCHI,0000,0000,0000,,My, my. Whatever could be stopping you?
+Dialogue: 0,0:15:58.04,0:15:59.41,flashbacktop,YOUNG PRINCESS,0000,0000,0000,,It’s you, Jimochi!
+Dialogue: 0,0:15:59.70,0:16:01.46,flashback,JIMOCHI,0000,0000,0000,,What will you do?
+Dialogue: 0,0:16:01.46,0:16:05.04,flashback,JIMOCHI,0000,0000,0000,,You can only pass one more \Ntime, Your Highness.
+Dialogue: 0,0:16:05.04,0:16:07.21,flashback,JIMOCHI,0000,0000,0000,,Will you pass again?
+Dialogue: 0,0:16:09.42,0:16:10.05,flashback,YOUNG PRINCESS,0000,0000,0000,,Pass.
+Dialogue: 0,0:16:10.05,0:16:12.34,flashback,JIMOCHI,0000,0000,0000,,I win!
+Dialogue: 0,0:16:12.34,0:16:18.10,flashback,JIMOCHI,0000,0000,0000,,At this rate, tomorrow night's \Ndessert will be all mine as well.
+Dialogue: 0,0:16:18.68,0:16:23.06,flashback,YOUNG PRINCESS,0000,0000,0000,,I want dessert!
+Dialogue: 0,0:16:24.19,0:16:26.11,Default,PRINCESS,0000,0000,0000,,The frustration of defeat.
+Dialogue: 0,0:16:26.11,0:16:30.28,Default,PRINCESS,0000,0000,0000,,Every tear I shed made my mind stronger.
+Dialogue: 0,0:16:30.28,0:16:34.07,Default,EX,0000,0000,0000,,Your Highness, you must've really \Nregretted not eating that dessert.
+Dialogue: 0,0:16:34.07,0:16:36.78,Default,PRINCESS,0000,0000,0000,,That’s just how fun playing cards is.
+Dialogue: 0,0:16:36.78,0:16:37.62,Default,EX,0000,0000,0000,,What?
+Dialogue: 0,0:16:37.99,0:16:41.66,Default,PRINCESS,0000,0000,0000,,Oh, but that doesn't mean \NI'd reveal any secrets.
+Dialogue: 0,0:16:41.66,0:16:44.50,Default,PRINCESS,0000,0000,0000,,I can resist playing cards.
+Dialogue: 0,0:16:44.50,0:16:46.00,Default,EX,0000,0000,0000,,Are you sure about that?
+Dialogue: 0,0:16:46.00,0:16:52.67,sign_generic,,0000,0000,0000,,{\b1\fs35\an8\bord0\c&H5F56DC&\fnComic Sans MS}BADOOM
+Dialogue: 0,0:16:46.38,0:16:50.84,Default,PRINCESS,0000,0000,0000,,Anyway, it’s an attractive \Ninvitation, but I must decline.
+Dialogue: 0,0:16:50.84,0:16:52.67,Default,VANILLA,0000,0000,0000,,What? But…
+Dialogue: 0,0:16:52.97,0:16:56.30,Default,VANILLA,0000,0000,0000,,Playing with cards is fun. Really fun.
+Dialogue: 0,0:16:56.30,0:17:01.14,Default,VANILLA,0000,0000,0000,,It can be something basic, like what \Nyou had for breakfast this morning.
+Dialogue: 0,0:17:01.14,0:17:03.06,Default,PRINCESS,0000,0000,0000,,I probably shouldn't be saying this,
+Dialogue: 0,0:17:03.06,0:17:06.15,Default,PRINCESS,0000,0000,0000,,but that's not a secret you \Nneed to extract from me.
+Dialogue: 0,0:17:07.31,0:17:10.32,Default,PRINCESS,0000,0000,0000,,Wait a minute. Do you want \Nto play cards with me?
+Dialogue: 0,0:17:11.53,0:17:13.61,Default,VANILLA,0000,0000,0000,,O-Obviously not!
+Dialogue: 0,0:17:13.61,0:17:17.41,Default,VANILLA,0000,0000,0000,,It’s not like I want to \Nplay Old Maid together,
+Dialogue: 0,0:17:17.41,0:17:20.58,Default,VANILLA,0000,0000,0000,,which can only be played \Nwith at least two players.
+Dialogue: 0,0:17:20.58,0:17:23.45,Default,VANILLA,0000,0000,0000,,I definitely don't want to \Nplay President or Speed either.
+Dialogue: 0,0:17:23.45,0:17:25.29,Default,EX,0000,0000,0000,,Just laying it all out there, aren't you?
+Dialogue: 0,0:17:25.91,0:17:29.08,Default,PRINCESS,0000,0000,0000,,If you want to play, then \Nyou should just say so.
+Dialogue: 0,0:17:29.08,0:17:32.71,Default,VANILLA,0000,0000,0000,,I am the daughter of the \Nnoble House of Peschutz.
+Dialogue: 0,0:17:33.17,0:17:36.72,Default,VANILLA,0000,0000,0000,,I don't experience the \Nflippant desire to play cards.
+Dialogue: 0,0:17:36.72,0:17:40.10,Default,VANILLA,0000,0000,0000,,A proud lady like myself needs no friends!
+Dialogue: 0,0:17:42.93,0:17:45.60,Default,PRINCESS,0000,0000,0000,,All right. I'll tell you a secret.
+Dialogue: 0,0:17:45.60,0:17:46.77,Default,EX,0000,0000,0000,,Your Highness?
+Dialogue: 0,0:17:47.56,0:17:54.07,Default,PRINCESS,0000,0000,0000,,I also believed that a proud \Nknight like myself needs no friends.
+Dialogue: 0,0:17:54.82,0:17:55.74,Default,PRINCESS,0000,0000,0000,,But…
+Dialogue: 0,0:18:10.25,0:18:11.54,Default,PRINCESS,0000,0000,0000,,The truth is…
+Dialogue: 0,0:18:14.59,0:18:16.34,Default,PRINCESS,0000,0000,0000,,I wanted friends.
+Dialogue: 0,0:18:26.48,0:18:28.02,Default,VANILLA,0000,0000,0000,,Me, too.
+Dialogue: 0,0:18:38.95,0:18:41.66,Default,PRINCESS,0000,0000,0000,,Come on. I've told you my secret.
+Dialogue: 0,0:18:42.53,0:18:43.87,Default,PRINCESS,0000,0000,0000,,Let's play.
+Dialogue: 0,0:18:45.45,0:18:46.62,Default,VANILLA,0000,0000,0000,,Okay.
+Dialogue: 0,0:18:51.46,0:18:53.63,Default,PRINCESS,0000,0000,0000,,Which card is the Joker?
+Dialogue: 0,0:18:53.63,0:18:55.84,Default,VANILLA,0000,0000,0000,,Hey, that's not fair.
+Dialogue: 0,0:18:55.84,0:18:57.76,Default,PRINCESS,0000,0000,0000,,Come on, hurry up.
+Dialogue: 0,0:18:58.09,0:19:00.93,Default,VANILLA,0000,0000,0000,,Let's see. This one.
+Dialogue: 0,0:19:00.93,0:19:03.97,Default,PRINCESS,0000,0000,0000,,Oh? You're sure you want that one?
+Dialogue: 0,0:19:03.97,0:19:06.02,Default,EX,0000,0000,0000,,Ah, I see.
+Dialogue: 0,0:19:06.02,0:19:08.14,Default,VANILLA,0000,0000,0000,,Uh, um…
+Dialogue: 0,0:19:08.14,0:19:09.49,Default,VANILLA,0000,0000,0000,,Actually, I want this one.
+Dialogue: 0,0:19:13.06,0:19:15.40,sign_generic,SIGN,0000,0000,0000,,{\fs18\b1\3c&HC6C7BC&\c&H383435&\fade(400,1)\pos(528.773,240.792)}Vanilla made\Na friend
+Dialogue: 0,0:19:15.69,0:19:20.57,Default,HELL-LORD,0000,0000,0000,,I see. So the Princess wanted friends.
+Dialogue: 0,0:19:20.57,0:19:21.61,Default,KANADGE,0000,0000,0000,,Yes, Your Majesty.
+Dialogue: 0,0:19:21.61,0:19:26.41,Default,KANADGE,0000,0000,0000,,Perhaps she'd been avoiding it until \Nnow since she'd been betrayed before.
+Dialogue: 0,0:19:26.41,0:19:28.29,Default,,0000,0000,0000,,Geh-heh-heh.
+Dialogue: 0,0:19:28.29,0:19:32.62,Default,HELL-LORD,0000,0000,0000,,I'm glad she made a friend.
+Dialogue: 0,0:21:09.97,0:21:12.55,Default,TORTURE,0000,0000,0000,,Send off the report...
+Dialogue: 0,0:21:09.97,0:21:12.98,sign_generic,SIGN,0000,0000,0000,,{\pos(454,62)\frz7.324\3c&HCBD3E4&\c&H636F7B&}Send Daily\NReport
+Dialogue: 0,0:21:13.36,0:21:15.20,Default,TORTURE,0000,0000,0000,,And work is done.
+Dialogue: 0,0:21:20.20,0:21:22.73,italics,TORTURE/ID,0000,0000,0000,,What should I have for dinner?
+Dialogue: 0,0:21:23.52,0:21:28.17,italics,TORTURE/ID,0000,0000,0000,,Tonight, I have business outside the \Nhouse, so perhaps I'll eat out.
+Dialogue: 0,0:21:52.93,0:21:54.43,sign_generic,,0000,0000,0000,,{\c&H454B5A&\3c&H9FA7B8&\pos(340,345)\frx326\fry12\frz16.8}Meal Tickets
+Dialogue: 0,0:21:56.59,0:21:58.03,Default,EMPLOYEE,0000,0000,0000,,Welcome.
+Dialogue: 0,0:22:04.95,0:22:08.94,italics,TORTURE/ID,0000,0000,0000,,A roast beef bowl. I didn't \Nknow they offered that.
+Dialogue: 0,0:22:09.79,0:22:14.78,italics,TORTURE/ID,0000,0000,0000,,Curry. Come to think of it, I often \Nhear the curry is delicious as well.
+Dialogue: 0,0:22:15.36,0:22:17.61,italics,TORTURE/ID,0000,0000,0000,,Perhaps I'll order some next time.
+Dialogue: 0,0:22:18.06,0:22:24.79,italics,TORTURE/ID,0000,0000,0000,,But I end up ordering the same thing \Ndespite thinking that every time.
+Dialogue: 0,0:22:26.00,0:22:27.56,Default,EMPLOYEE,0000,0000,0000,,Thanks for waiting.
+Dialogue: 0,0:22:29.09,0:22:30.56,italics,TORTURE/ID,0000,0000,0000,,A chicken and egg bowl.
+Dialogue: 0,0:22:30.99,0:22:33.53,italics,TORTURE/ID,0000,0000,0000,,I've tried all kinds \Nof chicken and egg bowls,
+Dialogue: 0,0:22:33.53,0:22:37.57,italics,TORTURE/ID,0000,0000,0000,,but nothing beats the chicken and egg \Nbowl served by this beef bowl chain.
+Dialogue: 0,0:22:38.76,0:22:43.26,italics,TORTURE/ID,0000,0000,0000,,This spoon that makes it so easy \Nto eat is a delight as well.
+Dialogue: 0,0:22:51.04,0:22:54.02,italics,TORTURE/ID,0000,0000,0000,,Yes, this. This was the right choice.
+Dialogue: 0,0:22:55.22,0:23:01.70,italics,TORTURE/ID,0000,0000,0000,,The strength of chains is their ability to \Nprovide the exact same flavor you imagine every time.
+Dialogue: 0,0:23:02.39,0:23:08.35,italics,TORTURE/ID,0000,0000,0000,,After eating more than half, add a sprinkle \Nof soy sauce to modify the flavor.
+Dialogue: 0,0:23:08.66,0:23:11.11,italics,TORTURE/ID,0000,0000,0000,,Now it’s time for round two.
+Dialogue: 0,0:23:24.53,0:23:29.29,italics,TORTURE/ID,0000,0000,0000,,Since it’s a bit chilly tonight, \NI can tell how warm my stomach feels.
+Dialogue: 0,0:23:29.98,0:23:31.11,italics,TORTURE/ID,0000,0000,0000,,Now then.
+Dialogue: 0,0:23:33.18,0:23:35.36,italics,TORTURE/ID,0000,0000,0000,,Time to buy tissues and head home.
+
