@@ -1,0 +1,632 @@
+[Script Info]
+Title: Korean Zombie Death Car
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+Video Zoom: 8
+Video Colorspace: BT.601
+YCbCr Matrix: TV.601
+Video Aspect Ratio: c1.77778
+
+[Aegisub Project Garbage]
+Last Style Storage: Zombie
+Audio File: [VCB-Studio] Kore wa Zombie Desuka？ Of the Dead [10][Ma10p_1080p][x265_flac_ac3].mkv
+Video File: [VCB-Studio] Kore wa Zombie Desuka？ Of the Dead [10][Ma10p_1080p][x265_flac_ac3].mkv
+Video AR Mode: 4
+Video AR Value: 1.777778
+Video Zoom Percent: 0.625000
+Scroll Position: 545
+Active Line: 557
+Video Position: 37656
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Blue Highway,65,&H00FFFFFF,&H000000FF,&H0012103E,&HA010106F,0,0,0,0,100,100,0,0,1,3,1,2,50,50,35,1
+Style: Necro Notebook,Blue Highway,65,&H00FFFFFF,&H000000FF,&H00262626,&HA04D4D4D,0,0,0,0,98,100,0,0,1,3,1,8,50,50,35,0
+Style: ZtOiMtBlIeE,NewBaskerville,68,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,120,120,90,1
+Style: imajinary skrolling tekst,YanksHand,60,&H00FFD8FF,&H000000FF,&H00AD2FA2,&H00000000,0,0,0,0,105,92,1,0,1,2.8,0,2,10,10,130,1
+Style: md,Swis721 Md BT,75,&H00171717,&H000000FF,&H002D3136,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,15,15,15,1
+Style: black lith,Lithograph,75,&H00171717,&H000000FF,&H002D3136,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,15,15,15,1
+Style: fire magick,VTCGoblinHandSC,90,&H0000247E,&H00000000,&H00A2DDFF,&H1E00002C,0,0,0,0,100,100,0,0,1,3,0,2,15,15,15,1
+Style: this next. kthx; bye.,Shazi Hand,78,&H00FFFFFF,&H000000FF,&H00A340B9,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,15,15,173,1
+Style: Zombie OP the Dead,HouseofTerror,90,&H00000000,&H000000FF,&H00BBBBBF,&H00000000,0,0,0,0,100,100,0,0,1,4.5,0,2,15,15,48,1
+Style: zombifiED,Ardour GM,72,&H00FFFFFF,&H000000FF,&H005C3244,&H00452B38,0,0,0,0,105,100,0,0,1,0.15,3,7,45,45,30,1
+Style: Misc,Brush Script Std,80,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,15,15,15,1
+Style: IntroducingBricks,Fansub Block,30,&H00000000,&H000000FF,&H00000000,&H00000000,0,0,0,0,200,200,0,0,1,0,0,9,15,15,15,1
+Style: Next,Basic Comical NC,68,&H00FFFFFF,&H000000FF,&H009A39C4,&H009A39C4,0,0,0,0,100,100,0,0,1,0,0,2,15,15,15,1
+Style: Title,Timeless,60,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,1.5,0,1,0,0,2,45,15,110,1
+Style: Note,VAG Rounded Std Light,68,&H00FFFFFF,&H000000FF,&H00442B16,&HA06F3310,0,0,0,0,100,100,0,0,1,3,1,8,135,135,45,0
+Style: NotesTop,VAG Rounded Std Light,55,&H00FFFFFF,&H000000FF,&H00442B16,&HA06F3310,0,0,0,0,100,100,0,0,1,3,1,8,135,135,45,0
+Style: IN_Romaji,Alex,62,&H00FFFFFF,&H96180D38,&H2D210D5B,&H00000000,0,0,0,0,100,100,0,0,1,3,0,7,30,30,20,1
+Style: IN_Kanji,EPSON 太角ゴシック体Ｂ,45,&H00FFFFFF,&H96180D38,&H2D210D5B,&H00000000,0,0,0,0,90,100,0,0,1,3,0,7,30,30,20,1
+Style: IN_English,Alex,62,&H00FFFFFF,&H00180D38,&H2D210D5B,&H00000000,0,0,0,0,100,100,0,0,1,3,0,9,30,30,20,1
+Style: ED_Romaji,BPreplay,55,&H00FFFFFF,&H32A861BD,&H00CD6EE9,&H00000000,0,0,0,0,100,100,0,0,1,3,0,8,30,30,30,1
+Style: ED_Kanji,EPSON 丸ゴシック体Ｍ,45,&H00FFFFFF,&H32A861BD,&H00CD6EE9,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,30,30,30,1
+Style: ED_English,BPreplay,55,&H00FFFFFF,&H000000FF,&H00382227,&H009A465A,0,0,0,0,100,100,0,0,1,2,2,2,30,30,30,1
+Style: lol,Blue Highway,40,&H00878789,&H000000FF,&H00262626,&HA04D4D4D,0,0,0,0,98,100,0,0,1,0,0,8,50,50,35,0
+Style: IN2_Romaji,Clannad,55,&H00E3FFD9,&H9668C14A,&H6042921D,&HA0658F54,0,0,0,0,100,100,0,0,1,3,1,7,40,50,30,1
+Style: IN2_English,Clannad,55,&H00E3FFD9,&H9668C14A,&H6042921D,&HA0658F54,0,0,0,0,100,100,0,0,1,3,1,9,40,40,30,1
+Style: IN2_Kanji,Kozuka Mincho Pro B,55,&H00E3FFD9,&H9668C14A,&H6042921D,&HA0658F54,0,0,0,0,100,100,0,0,1,3,1,7,40,50,30,1
+Style: OP_Romaji,Scratch,50,&H00FFFFFF,&H00808080,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3,0,8,30,30,30,0
+Style: OP_Kanji,onryou,40,&H00FFFFFF,&H00808080,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,30,30,30,1
+Style: OP_English,Scratch,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3,0,2,30,30,30,0
+Style: OP Romaji,HouseofTerror,90,&H00BDCF81,&H007F7F7F,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4.5,0,8,15,15,48,1
+Style: OP Kanji,DFKai-SB,48,&H00BDCF81,&H007F7F7F,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4.5,0,8,15,15,48,1
+Style: OP English,HouseofTerror,90,&H00BDCF81,&H007F7F7F,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4.5,0,2,15,15,48,1
+Style: HarunaMuted,Blue Highway,65,&H00FFFFFF,&H000000FF,&H00262626,&HA04D4D4D,0,0,0,0,98,100,0,0,1,3,1,8,50,50,35,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.29,0:00:04.13,Default,,0,0,0,,Our homeroom teacher, Mr. Kurisu,
+Dialogue: 0,0:00:04.13,0:00:06.63,Default,,0,0,0,,has taken some time off due to illness.
+Dialogue: 0,0:00:07.67,0:00:11.34,Default,,0,0,0,,We have a new substitute teacher to fill in for him from today.
+Dialogue: 0,0:00:12.26,0:00:13.51,Default,,0,0,0,,Please welcome Ms. Rie.
+Dialogue: 0,0:00:15.35,0:00:19.02,Default,,0,0,0,,My name is Rie. It's a pleasure to meet you all.
+Dialogue: 0,0:00:19.56,0:00:21.31,Default,,0,0,0,,Rie!
+Dialogue: 0,0:00:21.31,0:00:23.52,Default,,0,0,0,,{\i1}Wasn't she at that mixer the other day?
+Dialogue: 0,0:00:23.52,0:00:24.69,Default,,0,0,0,,She's cute!
+Dialogue: 0,0:00:24.69,0:00:26.03,Default,,0,0,0,,Thank you!
+Dialogue: 0,0:00:39.66,0:00:43.16,OP Romaji,,0,0,0,,{\be2\fad(150,150)}{\kf38}mi{\kf25}tsu{\kf43}me{\kf34}a{\kf10}t{\kf42}ta {\kf17}to{\kf23}ki {\kf21}ga {\kf21}to{\kf33}ma{\kf10}t{\kf33}ta
+Dialogue: 0,0:00:43.16,0:00:47.79,OP Romaji,,0,0,0,,{\be2\fad(150,150)}{\kf31}mo{\kf22}no{\kf43}ga{\kf22}ta{\kf21}ri {\kf38}wa {\kf25}tsu{\kf20}ki {\kf9}yo{\kf8}ru {\kf25}ni {\kf18}ha{\kf25}ji{\kf26}ma{\kf19}t{\kf111}ta
+Dialogue: 0,0:00:47.79,0:00:51.34,OP Romaji,,0,0,0,,{\be2\fad(150,150)}{\kf60}ro{\kf30}ku{\kf31}sa{\kf24}re{\kf25}ru {\kf37}shi{\kf22}i{\kf126}n
+Dialogue: 0,0:00:53.34,0:00:56.76,OP Romaji,,0,0,0,,{\be2\fad(150,150)}{\kf32}da{\kf21}i{\kf21}jo{\kf15}u{\kf11}bu {\kf15}ki{\kf26}mi {\kf42}wa {\kf22}wa{\kf21}ri {\kf8}to {\kf16}shi{\kf28}n{\kf35}pu{\kf29}ru
+Dialogue: 0,0:00:56.76,0:01:01.41,OP Romaji,,0,0,0,,{\be2\fad(150,150)}{\kf14}o{\kf42}so{\kf42}re{\kf22}na{\kf23}i{\kf34}de {\kf26}sho{\kf20}u{\kf22}do{\kf22}u {\kf20}ni {\kf22}ma{\kf8}ka{\kf41}se{\kf107}te
+Dialogue: 0,0:01:01.41,0:01:06.14,OP Romaji,,0,0,0,,{\be2\fad(150,150)}{\kf36}ko{\kf12}ta{\kf11}e {\kf30}wa {\kf33}so{\kf27}ko {\kf36}ni {\kf22}a{\kf21}ru {\kf108}yo  {\kf16}It'{\kf17}s {\kf104}true
+Dialogue: 0,0:01:06.81,0:01:10.23,OP Romaji,,0,0,0,,{\be2\fad(150,150)}{\kf21}gi{\kf17}ko{\kf24}chi{\kf16}na{\kf92}i {\kf33}su{\kf9}t{\kf20}te{\kf10}pu {\kf100}de
+Dialogue: 0,0:01:10.23,0:01:13.57,OP Romaji,,0,0,0,,{\be2\fad(150,150)}{\kf40}ki{\kf30}mi {\kf19}to {\kf34}o{\kf32}do{\kf23}ru {\kf14}ro{\kf15}n{\kf127}do
+Dialogue: 0,0:01:13.57,0:01:16.91,OP Romaji,,0,0,0,,{\be2\fad(150,150)}{\kf21}tsu{\kf24}ma{\kf23}zu{\kf13}i{\kf101}ta {\kf11}fu{\kf22}ri {\kf14}wo {\kf17}shi{\kf88}te
+Dialogue: 0,0:01:16.91,0:01:22.67,OP Romaji,,0,0,0,,{\be2\fad(150,150)}{\kf47}i{\kf30}ki {\kf24}mo {\kf25}ka{\kf40}sa{\kf24}na{\kf73}ru {\kf37}shu{\kf31}n{\kf29}ka{\kf216}n
+Dialogue: 0,0:01:26.29,0:01:30.84,OP Romaji,,0,0,0,,{\be2\fad(150,150)}{\kf43}fu{\kf32}ke {\kf25}yo {\kf36}a{\kf18}ra{\kf30}shi {\kf36}na{\kf26}ri{\kf29}hi{\kf28}bi{\kf33}ke {\kf19}i{\kf24}na{\kf41}zu{\kf35}ma
+Dialogue: 0,0:01:31.23,0:01:33.80,OP Romaji,,0,0,0,,{\be2\fad(150,150)}{\kf21}a{\kf14}fu{\kf33}re{\kf24}ru {\kf23}no {\kf28}pa{\kf36}sho{\kf30}na{\kf33}a{\kf15}to
+Dialogue: 0,0:01:34.13,0:01:39.90,OP Romaji,,0,0,0,,{\be2\fad(150,150)}{\kf41}te{\kf28}n{\kf49}shi {\kf22}ga {\kf27}ka{\kf43}na{\kf25}de{\kf19}ru {\kf14}mi{\kf14}chi {\kf141}no {\kf44}me{\kf40}ro{\kf70}di
+Dialogue: 0,0:01:39.90,0:01:47.73,OP Romaji,,0,0,0,,{\fs60}{\be2\fad(150,150)}{\kf36}ge{\kf11}n{\kf15}so{\kf22}u {\kf15}no {\kf26}jo{\kf27}so{\kf10}u {\kf15}ni {\kf20}se{\kf24}n{\kf19}ko{\kf13}u {\kf22}ga {\kf29}ho{\kf32}to{\kf13}ba{\kf45}shi{\kf30}ru {\kf73}yo {\kf21}na {\kf10}mo {\kf29}na{\kf32}ki {\kf22}mi{\kf26}ra{\kf36}i {\kf110}wa
+Dialogue: 0,0:01:47.73,0:01:52.99,OP Romaji,,0,0,0,,{\be2\fad(150,150)}{\kf38}bo{\kf39}ku{\kf34}ta{\kf41}chi {\kf18}de {\kf40}ki{\kf23}ri{\kf24}hi{\kf17}ra{\kf12}i{\kf100}ta {\kf20}ko{\kf12}no {\kf21}so{\kf12}ra {\kf75}wo
+Dialogue: 0,0:01:52.99,0:02:00.16,OP Romaji,,0,0,0,,{\be2\fad(150,150)}{\kf44}ze{\kf20}n{\kf20}so{\kf11}ku {\kf144}de {\kf44}i{\kf42}ma {\kf39}ka{\kf40}ke{\kf22}nu{\kf15}ke{\kf276}te
+Dialogue: 0,0:00:39.66,0:00:43.16,OP Kanji,,0,0,0,,{\be2\fad(150,150)}{\kf38}見{\kf25}つ{\kf43}め{\kf34}合{\kf10}っ{\kf42}た　{\kf17}時{\kf23}間{\kf21}が{\kf21}止{\kf33}ま{\kf10}っ{\kf33}た
+Dialogue: 0,0:00:43.16,0:00:47.79,OP Kanji,,0,0,0,,{\be2\fad(150,150)}{\kf31}モ{\kf22}ノ{\kf43}ガ{\kf22}タ{\kf21}リ{\kf38}は{\kf45}　月{\kf17}夜{\kf25}に{\kf43}始{\kf26}ま{\kf19}っ{\kf111}た
+Dialogue: 0,0:00:47.79,0:00:51.34,OP Kanji,,0,0,0,,{\be2\fad(150,150)}{\kf60}ロッ{\kf30}ク{\kf31}さあ{\kf24}れ{\kf25}る {\kf37\rOP Romaji\fs49.5}Sce{\kf148}ne
+Dialogue: 0,0:00:53.34,0:00:56.76,OP Kanji,,0,0,0,,{\be2\fad(150,150)}{\kf74}解{\kf26}除{\kf15}キ{\kf26}ーは{\kf42}わ{\kf43}れ{\kf8}と{\kf16}シ{\kf28}ン{\kf35}プ{\kf29}ル
+Dialogue: 0,0:00:56.76,0:01:01.41,OP Kanji,,0,0,0,,{\be2\fad(150,150)}{\kf56}恐{\kf42}れ{\kf22}な{\kf23}い{\kf34}で　{\kf46}衝{\kf44}動{\kf20}に{\kf22}魔{\kf8}カ{\kf41}セ{\kf107}テ
+Dialogue: 0,0:01:01.41,0:01:06.14,OP Kanji,,0,0,0,,{\be2\fad(150,150)}{\kf48}答{\kf11}え{\kf30}は{\kf33}そ{\kf27}こ{\kf36}に{\kf22}あ{\kf21}る{\kf108}よ　{\rOP Romaji\fs49.5\kf16}It'{\kf17}s {\kf104}true
+Dialogue: 0,0:01:06.81,0:01:10.23,OP Kanji,,0,0,0,,{\be2\fad(150,150)}{\kf21}ぎ{\kf17}こ{\kf24}ち{\kf16}な{\kf92}い{\kf33}ス{\kf9}テ{\kf20}ッ{\kf10}プ{\kf100}で
+Dialogue: 0,0:01:10.23,0:01:13.57,OP Kanji,,0,0,0,,{\be2\fad(150,150)}{\kf40}キ{\kf30}ミ{\kf19}と{\kf66}踊{\kf23}る{\kf14}ロ{\kf15}ン{\kf127}ド
+Dialogue: 0,0:01:13.57,0:01:16.91,OP Kanji,,0,0,0,,{\be2\fad(150,150)}{\kf21}つ{\kf24}ま{\kf23}づ{\kf13}い{\kf101}た{\kf11}振{\kf22}り{\kf14}を{\kf17}し{\kf88}て
+Dialogue: 0,0:01:16.91,0:01:22.67,OP Kanji,,0,0,0,,{\be2\fad(150,150)}{\kf77}息{\kf24}も{\kf65}重{\kf24}な{\kf73}る{\kf68}瞬{\kf245}間
+Dialogue: 0,0:01:26.29,0:01:30.84,OP Kanji,,0,0,0,,{\be2\fad(150,150)}{\kf43}吹{\kf32}け{\kf25}よ{\kf84}嵐{\kf36}　鳴{\kf26}り{\kf29}ひ{\kf28}び{\kf33}け{\kf43}稲{\kf76}妻
+Dialogue: 0,0:01:31.23,0:01:33.80,OP Kanji,,0,0,0,,{\be2\fad(150,150)}{\kf21}あ{\kf14}ふ{\kf33}れ{\kf24}る{\kf23}の　{\kf28\rOP Romaji\fs49.5}Pa{\kf36}ssio{\kf63}na{\kf15}to
+Dialogue: 0,0:01:34.13,0:01:39.90,OP Kanji,,0,0,0,,{\be2\fad(150,150)}{\kf69}天{\kf49}使{\kf22}が{\kf70}奏{\kf25}で{\kf19}る{\kf14}未{\kf14}知{\kf141}の{\kf44}メ{\kf40}ロ{\kf70}ディ
+Dialogue: 0,0:01:39.90,0:01:47.73,OP Kanji,,0,0,0,,{\be2\fad(150,150)}{\kf47}幻{\kf37}想{\kf15}の{\kf26}序{\kf37}奏{\kf15}に{\kf44}閃{\kf32}光{\kf22}が{\kf29}ほ{\kf32}と{\kf13}ば{\kf45}し{\kf30}る{\kf73}よ {\kf21}名{\kf10}も{\kf29}無{\kf32}き{\kf22}未{\kf62}来{\kf110}は
+Dialogue: 0,0:01:47.73,0:01:52.99,OP Kanji,,0,0,0,,{\be2\fad(150,150)}{\kf77}僕{\kf34}た{\kf41}ち{\kf18}で{\kf40}切{\kf23}り{\kf41}拓{\kf12}い{\kf100}た {\kf20}こ{\kf12}の{\kf33}空{\kf75}を
+Dialogue: 0,0:01:52.99,0:02:00.16,OP Kanji,,0,0,0,,{\be2\fad(150,150)}{\kf64}全{\kf31}速{\kf144}で　{\kf86}今{\kf39}駆{\kf40}け{\kf22}抜{\kf15}け{\kf276}て
+Dialogue: 0,0:00:39.66,0:00:43.16,OP English,,0,0,0,,{\be2\fad(250,250)}As I look at my surroundings, time has stopped.
+Dialogue: 0,0:00:43.16,0:00:47.79,OP English,,0,0,0,,{\be2\fad(250,250)}The story began a long time ago.
+Dialogue: 0,0:00:47.79,0:00:51.34,OP English,,0,0,0,,{\be2\fad(250,250)}Everything since then has been recorded.
+Dialogue: 0,0:00:53.34,0:00:56.76,OP English,,0,0,0,,{\be2\fad(250,250)}It's fine! It is quite SIMPLE.
+Dialogue: 0,0:00:56.76,0:01:01.41,OP English,,0,0,0,,{\be2\fad(250,250)}Don't be frightened. Just leave it to your instincts.
+Dialogue: 0,0:01:01.41,0:01:06.14,OP English,,0,0,0,,{\be2\fad(250,250)}The answer is always there. It's true.
+Dialogue: 0,0:01:06.81,0:01:10.23,OP English,,0,0,0,,{\be2\fad(250,250)}Dance a rondo with you
+Dialogue: 0,0:01:10.23,0:01:13.57,OP English,,0,0,0,,{\be2\fad(250,250)}in some clumsy steps.
+Dialogue: 0,0:01:13.57,0:01:16.91,OP English,,0,0,0,,{\be2\fad(250,250)}Even though we may trip, we'll still be strong,
+Dialogue: 0,0:01:16.91,0:01:22.67,OP English,,0,0,0,,{\be2\fad(250,250)}and concentrate all our spirit into this single moment.
+Dialogue: 0,0:01:26.29,0:01:30.84,OP English,,0,0,0,,{\be2\fad(250,250)}In this storm with thunder and lightning,
+Dialogue: 0,0:01:31.23,0:01:33.80,OP English,,0,0,0,,{\be2\fad(250,250)}this passion is overflowing
+Dialogue: 0,0:01:34.13,0:01:39.90,OP English,,0,0,0,,{\be2\fad(250,250)}with the unknown MELODY that the angels are playing.
+Dialogue: 0,0:01:39.90,0:01:47.73,OP English,,0,0,0,,{\be2\fad(250,250)}In the musical introduction of fantasy, star light overflows into the nameless future.
+Dialogue: 0,0:01:47.73,0:01:52.99,OP English,,0,0,0,,{\be2\fad(250,250)}Beneath the sky that we have opened together,
+Dialogue: 0,0:01:52.99,0:02:00.16,OP English,,0,0,0,,{\be2\fad(250,250)}in this very moment, we will run towards it with all our strength.
+Dialogue: 1,0:01:57.70,0:02:01.37,Default,,0,0,0,,Back from the dead, I live again as a zombie.
+Dialogue: 0,0:02:01.83,0:02:04.75,Default,,0,0,12,,I've discovered that though the world may be cruel, I'm never alone.
+Dialogue: 0,0:02:04.75,0:02:08.04,Default,,0,0,12,,And now, Head Instructor Ariel seeks to impose further trials upon me.
+Dialogue: 0,0:02:08.04,0:02:11.26,Default,,0,0,0,,A neverending battle stretches before me, Aikawa Ayumu!
+Dialogue: 2,0:02:08.25,0:02:09.05,ZtOiMtBlIeE,,0,0,0,,{\fad(300,100)\blur1\c&H0098D8&\clip(540,0,660,171)\t(\clip(1260,0,1380,171))}But, that's all right
+Dialogue: 1,0:02:08.25,0:02:09.05,ZtOiMtBlIeE,,0,0,0,,{\fs72\fad(300,150)\blur2.5\c&H0025C0&\t(0,800,\fs67.5\blur1.5)}But, that's all right
+Dialogue: 0,0:02:08.25,0:02:14.01,ZtOiMtBlIeE,,0,0,0,,{\fad(800,0)\blur0.5}But, that's all right
+Dialogue: 0,0:02:17.47,0:02:19.97,Default,,0,0,30,,Well? What are you playing at?
+Dialogue: 0,0:02:20.56,0:02:22.10,Default,,0,0,30,,Aikawa Ayumu,
+Dialogue: 0,0:02:23.06,0:02:25.27,Default,,0,0,30,,Chris is far too dangerous for you.
+Dialogue: 0,0:02:25.27,0:02:26.48,Default,,0,0,30,,As you are now,
+Dialogue: 0,0:02:26.48,0:02:28.90,Default,,0,0,30,,she could destroy you without lifting a finger.
+Dialogue: 0,0:02:29.36,0:02:30.40,Default,,0,0,30,,But...
+Dialogue: 0,0:02:30.40,0:02:31.86,Default,,0,0,30,,What about Haruna's mana?!
+Dialogue: 0,0:02:31.86,0:02:32.82,Default,,0,0,30,,Ayumu,
+Dialogue: 0,0:02:33.99,0:02:36.16,Default,,0,0,30,,Chris taught me everything I know.
+Dialogue: 0,0:02:36.16,0:02:38.16,Default,,0,0,30,,Are you still prepared to challenge her?
+Dialogue: 0,0:02:39.62,0:02:40.41,Default,,0,0,0,,Yes.
+Dialogue: 0,0:02:40.91,0:02:41.29,Default,,0,0,0,,In that case...
+Dialogue: 0,0:02:41.87,0:02:45.92,Default,,0,0,0,,We'll need to make you into a full-fledged Magiclad Girl!
+Dialogue: 0,0:02:46.79,0:02:47.79,Default,,0,0,0,,A test?
+Dialogue: 0,0:02:48.63,0:02:51.42,Default,,0,0,0,,Apparently they'll wipe my memories if I fail.
+Dialogue: 0,0:02:51.42,0:02:53.30,Default,,0,0,0,,From how far back?
+Dialogue: 0,0:02:53.67,0:02:55.30,Necro Notebook,,0,0,0,,{Eu} Will you forget me, too?
+Dialogue: 0,0:02:55.80,0:02:59.14,Note,,0,0,0,,This is the imagination of our weak-willed protagonist, Aikawa Ayumu. (CV Sakuma Rei)
+Dialogue: 0,0:02:56.26,0:02:59.93,Default,,0,0,30,,{\fad(0,500)}No, Big Bro, don't do it! Don't forget about me as well!
+Dialogue: 0,0:03:00.05,0:03:00.93,Necro Notebook,,0,0,0,,{Eu} Will you forget me, too?
+Dialogue: 0,0:03:00.93,0:03:01.89,Default,,0,0,0,,Eu...
+Dialogue: 0,0:03:01.89,0:03:03.06,Default,,0,0,0,,You dumbass!
+Dialogue: 0,0:03:06.89,0:03:11.15,Default,,0,0,0,,If your memories get wiped, I'll have to go back home!
+Dialogue: 0,0:03:11.61,0:03:13.57,Default,,0,0,0,,You gotta pass the test!
+Dialogue: 0,0:03:14.07,0:03:17.07,Default,,0,0,0,,Are you kidding me? I don't even know what the test is, let alone how!
+Dialogue: 0,0:03:23.37,0:03:25.83,Default,,0,0,0,,I'm your new teacher, Haruna!
+Dialogue: 0,0:03:25.83,0:03:26.50,Default,,0,0,0,,Meet you pleased to!{She literally reverses yoroshiku > shiku yoro}
+Dialogue: 0,0:03:27.17,0:03:29.13,Default,,0,0,0,,{\i1}Does this school just hire anyone?
+Dialogue: 0,0:03:29.13,0:03:31.34,Default,,0,0,0,,Haruna's a teacher?
+Dialogue: 0,0:03:31.34,0:03:36.13,Default,,0,0,0,,She taught us a lot about fried eggs, so I guess that makes sense.
+Dialogue: 0,0:03:36.13,0:03:36.97,Default,,0,0,0,,Awesome!
+Dialogue: 0,0:03:36.97,0:03:39.51,Default,,0,0,0,,A harem's forming around me as we speak!
+Dialogue: 1,0:03:39.51,0:03:48.77,this next. kthx; bye.,,0,0,0,,{\blur0.8\alpha&H30&\c&HD4CAC5&\fscx140\fscy131\pos(858,253.5)}Fried {\c&HC3BCB9&}Eggs
+Dialogue: 0,0:03:39.51,0:03:48.77,this next. kthx; bye.,,0,0,0,,{\blur3.5\alpha&H90&\c&HD3C7C1&\fscx140\fscy131\pos(858,253.5)}Fried Eggs
+Dialogue: 0,0:03:40.39,0:03:42.93,Default,,0,0,0,,All right! Today's class will be about fried eggs!
+Dialogue: 0,0:03:42.93,0:03:45.43,Default,,0,0,0,,Excuse me, what page is that in the textbook?
+Dialogue: 0,0:03:45.43,0:03:47.85,Default,,0,0,0,,My class is a hands-on experience!
+Dialogue: 0,0:03:47.85,0:03:48.77,Default,,0,0,0,,Your textbooks won't be necessary.
+Dialogue: 0,0:03:50.23,0:03:52.61,Default,,0,0,0,,Her genius is too much for us mortals to comprehend.
+Dialogue: 0,0:03:52.61,0:03:54.03,Default,,0,0,0,,That it is.
+Dialogue: 0,0:03:54.98,0:03:58.82,Default,,0,0,0,,She's become quite spirited since she arrived here.
+Dialogue: 0,0:03:58.82,0:04:01.24,Default,,0,0,0,,Perhaps she picked it up from you.
+Dialogue: 0,0:04:02.28,0:04:03.28,Default,,0,0,0,,Perhaps.
+Dialogue: 0,0:04:03.58,0:04:06.29,Default,,0,0,0,,So, you start by cracking an egg into the beaker...
+Dialogue: 0,0:04:06.58,0:04:10.25,Default,,0,0,0,,Finally, we'll get to find out how Haruna makes her fried eggs!
+Dialogue: 0,0:04:10.25,0:04:11.29,Default,,0,0,0,,It'll be great!
+Dialogue: 1,0:04:11.29,0:04:14.30,this next. kthx; bye.,,0,0,0,,{\blur0.8\alpha&H30&\c&HD4CAC5&\fscx140\fscy131\pos(879,261)}Fried {\c&HC3BCB9&}Eggs
+Dialogue: 0,0:04:11.29,0:04:14.30,this next. kthx; bye.,,0,0,0,,{\blur3.5\alpha&H90&\c&HD3C7C1&\fscx140\fscy131\pos(879,261)}Fried Eggs
+Dialogue: 0,0:04:11.88,0:04:14.30,Default,,0,0,0,,Mix it all 'round and scramble it real good!
+Dialogue: 0,0:04:16.38,0:04:19.05,Default,,0,0,0,,Next, you gotta add something like a philosopher's stone...
+Dialogue: 0,0:04:19.05,0:04:20.93,Default,,0,0,0,,I don't think we have any of those.
+Dialogue: 0,0:04:21.26,0:04:23.93,Default,,0,0,0,,...or if you don't have that, you can substitute soft rubber like so.
+Dialogue: 0,0:04:24.68,0:04:25.93,Default,,0,0,0,,Will it be okay like that?
+Dialogue: 0,0:04:27.27,0:04:29.14,Default,,0,0,0,,Then, mix for about thirty minutes,
+Dialogue: 0,0:04:29.14,0:04:30.52,Default,,0,0,0,,at mach speed!
+Dialogue: 0,0:04:32.77,0:04:33.69,Default,,0,0,0,,Ms. Haruna!
+Dialogue: 1,0:04:33.69,0:04:35.69,this next. kthx; bye.,,0,0,0,,{\blur0.8\alpha&H30&\c&HD4CAC5&\fscx140\fscy131\pos(858,253.5)}Fried {\c&HC3BCB9&}Eggs
+Dialogue: 0,0:04:33.69,0:04:35.69,this next. kthx; bye.,,0,0,0,,{\blur3.5\alpha&H90&\c&HD3C7C1&\fscx140\fscy131\pos(858,253.5)}Fried Eggs
+Dialogue: 0,0:04:34.52,0:04:35.69,Default,,0,0,0,,What the heck is this?!{it's a terrifying CG blob!!! run for your badly drawn lives}
+Dialogue: 0,0:04:36.19,0:04:42.24,Default,,0,0,0,,Oh, there's only a paper-thin difference between the recipes for fried eggs and slime.
+Dialogue: 0,0:04:42.24,0:04:43.45,Default,,0,0,0,,That's news to me!
+Dialogue: 0,0:04:45.79,0:04:49.29,Default,,0,0,0,,I'm impressed she was able to make so much slime.
+Dialogue: 0,0:04:49.29,0:04:51.37,Default,,0,0,0,,You're a natural at alchemy, Haruna!
+Dialogue: 0,0:04:51.37,0:04:52.96,Default,,0,0,0,,Thanks!
+Dialogue: 0,0:04:54.59,0:04:56.71,Default,,0,0,0,,Huh? What's going on?
+Dialogue: 0,0:05:02.09,0:05:04.22,Default,,0,0,0,,Wow! It's a perverted slime!{also called Fanservislime}
+Dialogue: 0,0:05:04.68,0:05:07.47,Default,,0,0,0,,Don't worry, it only dissolves clothes.
+Dialogue: 0,0:05:08.06,0:05:09.73,Default,,0,0,0,,That's a perverted slime all right!
+Dialogue: 0,0:05:10.23,0:05:12.48,Default,,0,0,0,,Stop staring, you creep! Jerkface!
+Dialogue: 0,0:05:13.10,0:05:14.86,Default,,0,0,0,,We've got no time for that!
+Dialogue: 0,0:05:16.90,0:05:18.44,Default,,0,0,0,,Ms. Haruna!
+Dialogue: 0,0:05:18.44,0:05:20.24,Default,,0,0,0,,It's all wet and slimy!
+Dialogue: 0,0:05:20.24,0:05:21.28,Default,,0,0,0,,My students are in trouble!
+Dialogue: 0,0:05:21.28,0:05:22.11,Default,,0,0,0,,Wh-What can I do?!
+Dialogue: 0,0:05:22.57,0:05:25.45,Default,,0,0,0,,It leaves only their socks and panties.
+Dialogue: 0,0:05:25.45,0:05:26.28,Default,,0,0,0,,This slime...
+Dialogue: 0,0:05:26.28,0:05:27.12,Default,,0,0,0,,is a gentleman!
+Dialogue: 0,0:05:27.12,0:05:29.08,Default,,0,0,0,,You shut up!
+Dialogue: 0,0:05:29.08,0:05:30.79,Default,,0,0,0,,Looks like we're in trouble.
+Dialogue: 0,0:05:30.79,0:05:32.37,Default,,0,0,0,,What will you do, Ayumu?
+Dialogue: 0,0:05:33.21,0:05:34.00,Default,,0,0,0,,What else {\i1}can{\i0} I do?
+Dialogue: 0,0:05:34.92,0:05:37.00,Default,,0,0,0,,Let's see what you're made of.
+Dialogue: 0,0:05:43.63,0:05:45.01,Default,,0,0,0,,I'm a zombie!
+Dialogue: 0,0:05:45.01,0:05:46.60,Default,,0,0,0,,The limits of the human body don't apply to me!
+Dialogue: 0,0:05:54.52,0:05:55.90,Default,,0,0,0,,What a gentleman!
+Dialogue: 0,0:05:57.82,0:05:59.90,Default,,0,0,0,,No!
+Dialogue: 0,0:06:00.74,0:06:01.65,Default,,0,0,0,,Taeko!
+Dialogue: 0,0:06:05.32,0:06:06.74,Default,,0,0,0,,Taeko, wake up!
+Dialogue: 0,0:06:06.74,0:06:07.62,Default,,0,0,0,,Mihara!
+Dialogue: 0,0:06:07.62,0:06:08.70,Default,,0,0,0,,Grab my hand!
+Dialogue: 0,0:06:11.87,0:06:13.66,Default,,0,0,0,,Get outta here, you freak!
+Dialogue: 0,0:06:12.25,0:06:13.66,Default,,0,0,0,,There's no time for that!
+Dialogue: 0,0:06:14.50,0:06:15.67,Default,,0,0,0,,Orito!
+Dialogue: 0,0:06:25.38,0:06:26.43,Default,,0,0,0,,Haruna!
+Dialogue: 0,0:06:26.89,0:06:27.93,Default,,0,0,0,,Ayumoron!
+Dialogue: 0,0:06:27.93,0:06:32.85,Default,,0,0,0,,I only became a teacher because I wanted to help you!
+Dialogue: 0,0:06:32.85,0:06:34.73,Default,,0,0,0,,I know! Hold on!
+Dialogue: 0,0:06:34.73,0:06:37.10,Default,,0,0,0,,Where do you think you're touching?!
+Dialogue: 0,0:06:37.10,0:06:38.69,Default,,0,0,0,,Stop it! You're pulling me down!
+Dialogue: 0,0:06:46.45,0:06:47.66,Default,,0,0,0,,My, my.
+Dialogue: 0,0:06:51.49,0:06:52.95,Default,,0,0,0,,Wow.
+Dialogue: 0,0:06:54.21,0:06:54.96,Default,,0,0,0,,Oh?
+Dialogue: 0,0:06:55.83,0:06:57.63,Default,,0,0,0,,What a gentleman!
+Dialogue: 0,0:06:59.25,0:06:59.96,Default,,0,0,0,,My eyes!{Ariel rules}
+Dialogue: 0,0:07:02.67,0:07:03.80,Default,,0,0,0,,Head Instructor!
+Dialogue: 0,0:07:03.80,0:07:04.97,Default,,0,0,0,,Thank you!
+Dialogue: 0,0:07:06.30,0:07:08.97,Default,,0,0,0,,And you were doing so well, too....
+Dialogue: 0,0:07:20.23,0:07:23.86,Default,,0,0,0,,So what are all these weird people doing in my house?
+Dialogue: 0,0:07:24.24,0:07:26.86,Necro Notebook,,0,0,0,,{eu}You have amnesia.
+Dialogue: 0,0:07:27.74,0:07:28.86,Default,,0,0,0,,Ayumoron...
+Dialogue: 0,0:07:29.28,0:07:31.33,Default,,0,0,0,,Um, my name's Aikawa Ayumu.
+Dialogue: 0,0:07:31.33,0:07:33.12,Default,,0,0,0,,Ayumoron is Ayumoron!
+Dialogue: 0,0:07:33.74,0:07:35.62,Default,,0,0,0,,So it came to this, huh?
+Dialogue: 0,0:07:38.92,0:07:41.29,Default,,0,0,0,,There's no longer anything we can do.
+Dialogue: 0,0:07:41.29,0:07:45.76,Default,,0,0,0,,In fact, it's better this way. At least now Ayumu will be safe from further danger.
+Dialogue: 0,0:07:46.67,0:07:49.39,Default,,0,0,0,,How can you talk that way about Ayumoron?!
+Dialogue: 0,0:07:49.84,0:07:53.14,Default,,0,0,0,,Though somewhat tactless, she has a point.
+Dialogue: 0,0:07:55.43,0:07:57.02,Default,,0,0,0,,Let's go home.
+Dialogue: 0,0:07:59.31,0:08:01.02,Default,,0,0,0,,Sorry, hold on.
+Dialogue: 0,0:08:02.06,0:08:04.28,Default,,0,0,0,,You don't have to go.
+Dialogue: 0,0:08:05.11,0:08:07.19,Default,,0,0,0,,I feel like you belong here.
+Dialogue: 0,0:08:08.45,0:08:10.03,Default,,0,0,0,,Ayumoron.
+Dialogue: 0,0:08:14.12,0:08:15.20,Default,,0,0,0,,Head Instructor!
+Dialogue: 0,0:08:15.58,0:08:17.41,Default,,0,0,0,,I'm having second thoughts.
+Dialogue: 0,0:08:17.41,0:08:18.71,Default,,0,0,0,,Me too.
+Dialogue: 0,0:08:18.71,0:08:23.29,Default,,0,0,0,,I don't want all of this to have been for nothing.
+Dialogue: 0,0:08:23.29,0:08:26.17,Necro Notebook,,0,0,0,,{Eu} The time Ayumu spent with everyone...
+Dialogue: 0,0:08:27.88,0:08:29.09,Default,,0,0,0,,Head Instructor!
+Dialogue: 0,0:08:30.09,0:08:34.56,Default,,0,0,0,,Please! Don't let Ayumoron forget about us!
+Dialogue: 0,0:08:40.44,0:08:43.11,Default,,0,0,0,,Well, I haven't finished my tea yet,
+Dialogue: 0,0:08:43.56,0:08:47.82,Default,,0,0,0,,so I guess we've got enough time for a make-up test.
+Dialogue: 0,0:08:49.07,0:08:50.53,Default,,0,0,0,,Head Instructor!
+Dialogue: 0,0:08:53.16,0:08:54.53,Default,,0,0,0,,The make-up test is as follows:
+Dialogue: 0,0:08:54.53,0:08:57.95,Default,,0,0,0,,By directly accessing Ayumu's subconscious,
+Dialogue: 0,0:08:57.95,0:09:00.79,Default,,0,0,0,,you may be able to recover his memories.
+Dialogue: 0,0:09:00.79,0:09:02.96,Default,,0,0,0,,The rest is up to you. Good luck!
+Dialogue: 0,0:09:03.38,0:09:05.34,Default,,0,0,0,,She doesn't seem at all concerned about this.
+Dialogue: 0,0:09:05.34,0:09:09.80,Default,,0,0,0,,I believe her apparent flippancy is merely the result of her heavy responsibilities.
+Dialogue: 0,0:09:09.80,0:09:11.47,Default,,0,0,0,,Madame Hellscythe! You can talk!
+Dialogue: 0,0:09:12.01,0:09:16.81,Default,,0,0,0,,We currently exist in spirit form, unrestrained by the shackles of our physical bodies.
+Dialogue: 0,0:09:16.81,0:09:17.97,Default,,0,0,0,,Thus, we can communicate mentally.
+Dialogue: 0,0:09:18.43,0:09:21.48,Default,,0,0,0,,Magic is an incredible thing.
+Dialogue: 0,0:09:23.35,0:09:24.48,Default,,0,0,0,,Ayumoron!
+Dialogue: 0,0:09:27.36,0:09:28.19,Default,,0,0,0,,Yes?
+Dialogue: 0,0:09:28.19,0:09:29.57,Default,,0,0,0,,Not you!
+Dialogue: 0,0:09:30.24,0:09:31.86,Default,,0,0,0,,I'm really sorry.
+Dialogue: 0,0:09:31.86,0:09:35.24,Default,,0,0,0,,I guess my main body is causing you trouble.
+Dialogue: 0,0:09:35.91,0:09:37.49,Default,,0,0,0,,What are you?
+Dialogue: 0,0:09:37.91,0:09:41.00,Default,,0,0,0,,A small piece of Ayumu's lost memory.
+Dialogue: 0,0:09:48.42,0:09:49.13,Default,,0,0,0,,Let's go.
+Dialogue: 0,0:09:49.80,0:09:52.30,Default,,0,0,0,,I'm sorry to bother you, Ms. Eucliwood.
+Dialogue: 0,0:09:56.72,0:09:57.68,Default,,0,0,0,,Well, then.
+Dialogue: 0,0:10:00.18,0:10:02.52,Default,,0,0,0,,You can't call yourself a full-fledged Magiclad Girl
+Dialogue: 0,0:10:03.19,0:10:06.90,Default,,0,0,0,,until you can pass a test like this with your eyes shut.
+Dialogue: 0,0:10:11.78,0:10:14.28,Default,,0,0,30,,So this is my subconscious?
+Dialogue: 0,0:10:14.66,0:10:16.16,Default,,0,0,30,,It is indeed.
+Dialogue: 0,0:10:16.70,0:10:19.03,Default,,0,0,30,,It resembles you greatly.
+Dialogue: 0,0:10:19.03,0:10:21.54,Default,,0,0,30,,What sort of person was I?
+Dialogue: 0,0:10:24.71,0:10:26.13,Default,,0,0,30,,You were a piece of shit.
+Dialogue: 0,0:10:27.25,0:10:28.75,Default,,0,0,30,,Goal!
+Dialogue: 0,0:10:41.35,0:10:43.93,Default,,0,0,0,,What is this embarrassingly decorated stage?
+Dialogue: 0,0:10:43.93,0:10:46.27,Default,,0,0,0,,It's the final boss's room!
+Dialogue: 0,0:10:47.98,0:10:50.61,Default,,0,0,0,,Wow, I was a real try-hard, wasn't I?
+Dialogue: 0,0:10:57.20,0:10:58.37,Default,,0,0,0,,Well done making it this far,
+Dialogue: 0,0:10:58.37,0:10:59.91,Default,,0,0,0,,you lowly insects.
+Dialogue: 0,0:11:00.62,0:11:03.16,md,,0,0,0,,{\fad(500,0)\bord3\blur0.5\3c&HEEECEB&\1c&HEEECEB&\pos(960,825)\fscx195\fscy193\1a&HFF&\t(300,500,\1a&H00)}(Aikawa Ayumu)
+Dialogue: 1,0:11:00.62,0:11:03.16,md,,0,0,0,,{\fad(500,0)\blur0.5\c&H000000&\pos(960,825)\fscx195\fscy193}(Aikawa Ayumu)
+Dialogue: 0,0:11:00.78,0:11:03.16,Default,,0,0,30,,My name is Asmodeus.
+Dialogue: 0,0:11:03.58,0:11:04.29,Default,,0,0,0,,Ass?
+Dialogue: 0,0:11:04.83,0:11:07.67,Default,,0,0,0,,Asmodeus is the demon of lust.
+Dialogue: 0,0:11:07.67,0:11:11.17,md,,0,0,0,,{\bord3\blur0.5\3c&HEEECEB&\1c&HEEECEB&\pos(960,825)\fscx195\fscy193}(Aikawa Ayumu)
+Dialogue: 1,0:11:07.67,0:11:11.17,md,,0,0,0,,{\blur0.5\c&H000000&\pos(960,825)\fscx195\fscy193}(Aikawa Ayumu)
+Dialogue: 0,0:11:08.13,0:11:11.17,Default,,0,0,30,,I see you're as knowledgeable as ever, Eucliwood.
+Dialogue: 0,0:11:13.80,0:11:15.17,Default,,0,0,0,,What a creep!
+Dialogue: 0,0:11:15.59,0:11:17.55,Default,,0,0,0,,He does represent lust, after all.
+Dialogue: 0,0:11:17.55,0:11:22.56,md,,0,0,0,,{\bord2.25\blur0.5\3c&HEEECEB&\1c&HEEECEB&\fscx102\fscy98\pos(943.5,862.5)}(Aikawa Ayumu)
+Dialogue: 1,0:11:17.55,0:11:22.56,md,,0,0,0,,{\blur0.5\c&H000000&\fscx102\fscy98\pos(943.5,862.5)}(Aikawa Ayumu)
+Dialogue: 0,0:11:17.59,0:11:22.56,md,,0,0,0,,{\fad(1000,0)\bord2.25\fax-0.13\blur0.5\c&H000000&\3c&HEEECEB&\fnVipond Angular\fscx71\fscy94\pos(450,859.5)}(Aikawa Ayumu)
+Dialogue: 0,0:11:19.09,0:11:20.93,Default,,0,0,0,,{\pos(517.5,1036.5)}Greetings. I am Beelzebub. {not sure}{i'm pretty sure that's what he says}
+Dialogue: 0,0:11:19.68,0:11:22.56,md,,0,0,0,,{\fad(1000,0)\bord2.25\blur0.5\c&H000000&\3c&HEEECEB&\pos(1494,865.5)\fnStrayhorn MT Std Regular\fscx112\fscy101}(Aikawa Ayumu)
+Dialogue: 0,0:11:20.93,0:11:22.56,Default,,900,0,0,,{\pos(1459.5,1035)}You may call me Behemoth.
+Dialogue: 0,0:11:23.02,0:11:24.35,Default,,0,0,0,,How pretentious.
+Dialogue: 0,0:11:25.18,0:11:26.06,Default,,0,0,0,,My head hurts.
+Dialogue: 0,0:11:26.10,0:11:28.56,md,,0,0,0,,{\fad(1000,0)\bord2.25\blur0.5\3c&HCBC8C7&\1c&HCBC8C7&\pos(1285.5,864)\fnNewBaskerville\b0\fscx173\fscy152}(Aikawa Ayumu)
+Dialogue: 1,0:11:26.10,0:11:28.56,md,,0,0,0,,{\fad(250,0)\blur0.5\c&H000000&\pos(1285.5,864)\fnNewBaskerville\b0\fscx173\fscy152}(Aikawa Ayumu)
+Dialogue: 0,0:11:27.39,0:11:28.56,Default,,0,0,30,,Lucifer{if there's a faggot 2 lines back, you might as well go with Lucifur}.
+Dialogue: 0,0:11:28.60,0:11:30.31,md,,0,0,0,,{\fad(500,0)\bord3\blur0.5\3c&HEEECEB&\1c&HEEECEB&\pos(960,810)\fscx197\fscy182\fnFranklin Gothic Medium}(Aikawa Ayumu)
+Dialogue: 1,0:11:28.60,0:11:30.31,md,,0,0,0,,{\fad(500,0)\blur0.5\c&H000000&\pos(960,810)\fscx197\fscy182\fnFranklin Gothic Medium}(Aikawa Ayumu)
+Dialogue: 0,0:11:29.19,0:11:30.31,Default,,0,0,0,,Stop it!
+Dialogue: 0,0:11:30.36,0:11:32.07,md,,0,0,0,,{\fad(500,0)\fax0.2\bord2.25\blur0.5\3c&HEEECEB&\1c&HEEECEB&\fnPhantasia\b0\fscx200\fscy161\pos(937.5,825)}(Aikawa Ayumu)
+Dialogue: 1,0:11:30.36,0:11:32.07,md,,0,0,0,,{\fad(400,0)\fax0.2\blur0.5\c&H000000&\fnPhantasia\b0\fscx200\fscy161\pos(937.5,825)}(Aikawa Ayumu)
+Dialogue: 0,0:11:30.98,0:11:32.07,Default,,0,0,0,,Leviathan. {?}{yep}
+Dialogue: 0,0:11:32.07,0:11:38.07,md,,0,0,0,,{\bord2.25\blur0.5\3c&HEEECEB&\1c&HEEECEB&\pos(492,901.5)\fnGothic725 Bd BT\fscx108\fscy117}(Aikawa Ayumu)
+Dialogue: 1,0:11:32.07,0:11:38.07,md,,0,0,0,,{\blur0.5\c&H000000&\pos(492,901.5)\fnGothic725 Bd BT\fscx108\fscy117}(Aikawa Ayumu)
+Dialogue: 0,0:11:32.44,0:11:35.40,Default,,0,0,15,,Stop introducing yourselves! It's mortifying!
+Dialogue: 0,0:11:35.40,0:11:38.07,Default,,0,0,15,,Indeed. It's demonically disgusting.
+Dialogue: 0,0:11:38.11,0:11:39.32,black lith,,0,0,0,,{\fad(500,0)\bord3\blur0.5\3c&HEEECEB&\1c&HEEECEB&\fscx146\fscy184\pos(960,825)}(Aikawa Ayumu)
+Dialogue: 1,0:11:38.11,0:11:39.32,black lith,,0,0,0,,{\fad(350,0)\blur0.5\c&H000000&\fscx146\fscy184\pos(960,825)}(Aikawa Ayumu)
+Dialogue: 0,0:11:38.66,0:11:39.32,Default,,0,0,0,,Satan{apparently the whole gang is here}.
+Dialogue: 0,0:11:39.78,0:11:41.83,Default,,0,0,0,,Of course. That's just like Ayumu.
+Dialogue: 0,0:11:41.83,0:11:52.84,md,,0,0,0,,{\bord2.25\blur0.5\3c&HEEECEB&\1c&HEEECEB&\pos(492,901.5)\fnGothic725 Bd BT\fscx108\fscy117}(Aikawa Ayumu)
+Dialogue: 1,0:11:41.83,0:11:52.84,md,,0,0,0,,{\blur0.5\c&H000000&\pos(492,901.5)\fnGothic725 Bd BT\fscx108\fscy117}(Aikawa Ayumu)
+Dialogue: 0,0:11:42.24,0:11:45.08,Default,,0,0,15,,Um... Was I really like this?
+Dialogue: 0,0:11:47.37,0:11:49.21,Default,,0,0,15,,Dammit! I feel so itchy!
+Dialogue: 0,0:11:49.21,0:11:52.84,Default,,0,0,15,,Does seeing yourself make you realize how sad you are?
+Dialogue: 0,0:11:55.38,0:11:57.17,Default,,0,0,0,,To hell with the lot of you!
+Dialogue: 0,0:11:57.42,0:11:59.47,Default,,0,0,0,,I'm here to get Ayumu's memories back!
+Dialogue: 0,0:12:00.72,0:12:02.81,Default,,0,0,0,,Such a courageous maiden.
+Dialogue: 0,0:12:02.81,0:12:06.39,Default,,0,0,0,,We are Aikawa Ayumu's sins incarnate.
+Dialogue: 0,0:12:06.39,0:12:09.27,Default,,0,0,0,,Do you think you can defeat us?
+Dialogue: 0,0:12:09.27,0:12:11.36,Default,,0,0,0,,Let's enjoy ourselves for a bit.
+Dialogue: 0,0:12:12.48,0:12:15.23,Default,,0,0,0,,Stop it! Don't say another word!
+Dialogue: 0,0:12:15.23,0:12:18.99,Default,,0,0,0,,Once we silence these fools, we'll be able to access Ayumu's heart.
+Dialogue: 0,0:12:18.99,0:12:19.91,Default,,0,0,0,,Acknowledged.
+Dialogue: 0,0:12:20.32,0:12:22.99,Default,,0,0,0,,Okay! Let's go, dammit!
+Dialogue: 0,0:12:23.58,0:12:24.99,Default,,0,0,0,,If we're in spirit form,
+Dialogue: 0,0:12:24.99,0:12:26.62,Default,,0,0,0,,I can transform!
+Dialogue: 0,0:12:27.00,0:12:28.12,Default,,0,0,0,,Htaed!
+Dialogue: 0,0:12:29.04,0:12:29.62,Default,,0,0,0,,What?!
+Dialogue: 0,0:12:33.67,0:12:34.71,Default,,0,0,0,,Fo!
+Dialogue: 0,0:12:34.71,0:12:35.63,Default,,0,0,0,,Impossible!{pro TL by reanimated}
+Dialogue: 0,0:12:37.97,0:12:39.17,Default,,0,0,0,,Regnibrah!
+Dialogue: 0,0:12:40.93,0:12:42.14,Default,,0,0,0,,Tub a!
+Dialogue: 0,0:12:44.51,0:12:48.93,Default,,0,0,0,,Gnimrahc dna Ylevol!
+Dialogue: 0,0:12:54.57,0:12:55.57,Default,,0,0,0,,They sucked!
+Dialogue: 0,0:12:55.57,0:12:57.69,Default,,0,0,0,,Well, this {\i1}is{\i0} Ayumu's subconscious.
+Dialogue: 0,0:12:57.69,0:12:59.70,Default,,0,0,0,,Of course. That's just like Ayumu.
+Dialogue: 0,0:13:03.07,0:13:05.41,Default,,0,0,0,,Enjoy this victory while you can.
+Dialogue: 0,0:13:05.41,0:13:07.83,Default,,0,0,0,,We are the Alpha and the Omega. {was unfinished on the pad but i think that's pretty much it}
+Dialogue: 0,0:13:07.83,0:13:10.29,Default,,0,0,0,,This is merely a prelude to the end.
+Dialogue: 0,0:13:08.70,0:13:11.33,Default,,0,0,0,,Stop! Don't say another word!
+Dialogue: 0,0:13:11.33,0:13:12.75,Default,,0,0,0,,This is getting annoying.
+Dialogue: 0,0:13:12.75,0:13:13.54,Default,,0,0,0,,Let's go.
+Dialogue: 0,0:13:20.05,0:13:21.84,Default,,0,0,0,,Ayumoron! Are you here?!
+Dialogue: 0,0:13:32.64,0:13:33.27,Default,,0,0,0,,Oh!
+Dialogue: 0,0:13:33.27,0:13:34.35,Default,,0,0,0,,It's Ayumoron!
+Dialogue: 0,0:13:36.23,0:13:38.03,Default,,0,0,0,,C'mon, let's go home!
+Dialogue: 0,0:13:38.03,0:13:39.86,Default,,0,0,0,,Don't forget to say thanks!
+Dialogue: 0,0:13:40.65,0:13:42.28,Default,,0,0,0,,What a pain.
+Dialogue: 0,0:13:44.78,0:13:46.03,Default,,0,0,0,,Who cares?
+Dialogue: 0,0:13:46.03,0:13:48.12,Default,,0,0,0,,What are you talking about? C'mon, let's go!
+Dialogue: 0,0:13:49.41,0:13:51.87,Default,,0,0,0,,My name is Belphegor.
+Dialogue: 0,0:13:52.12,0:13:53.87,Default,,0,0,0,,Huh? Is this a joke?
+Dialogue: 0,0:13:54.12,0:13:57.09,Default,,0,0,0,,Lust and greed are just small fry compared to me.
+Dialogue: 0,0:13:57.80,0:14:00.59,Default,,0,0,0,,I am Aikawa Ayumu's true nature,
+Dialogue: 0,0:14:00.63,0:14:01.88,Default,,0,0,0,,Belphegor.
+Dialogue: 0,0:14:02.34,0:14:05.47,Default,,0,0,0,,Belphegor, the demon of sloth.
+Dialogue: 0,0:14:02.13,0:14:05.84,Necro Notebook,,0,1200,0,,{\fad(0,350)}{Eu} Sloth
+Dialogue: 0,0:14:06.18,0:14:08.26,Default,,0,0,0,,So he's got no motivation at all?
+Dialogue: 0,0:14:08.26,0:14:11.06,Default,,0,0,0,,That's even more like Ayumu.
+Dialogue: 0,0:14:11.73,0:14:14.73,Default,,0,0,0,,From the start, all I wanted was a quiet life.
+Dialogue: 0,0:14:14.73,0:14:19.27,Default,,0,0,0,,But then you guys showed up and threw everything into turmoil.
+Dialogue: 0,0:14:19.94,0:14:22.78,Default,,0,0,0,,Ayumu's changed. He no longer thinks that way.
+Dialogue: 0,0:14:22.78,0:14:24.24,Default,,0,0,0,,I wonder.
+Dialogue: 0,0:14:24.61,0:14:29.16,Default,,0,0,0,,Even the most powerful magic cannot reveal the innermost truths of the heart.
+Dialogue: 0,0:14:30.24,0:14:34.16,Default,,0,0,0,,Do you understand how much worry you've caused me?
+Dialogue: 0,0:14:34.75,0:14:36.92,Default,,0,0,0,,You don't need to worry about me.
+Dialogue: 0,0:14:37.75,0:14:41.13,Default,,0,0,0,,Aikawa Ayumu is naïve.
+Dialogue: 0,0:14:41.13,0:14:44.97,Default,,0,0,0,,He's not the kind of person who could just accept that and leave you alone.
+Dialogue: 0,0:14:45.51,0:14:47.22,Default,,0,0,0,,Isn't that a good thing?
+Dialogue: 0,0:14:47.22,0:14:49.39,Default,,0,0,0,,Well, that's how things used to be.
+Dialogue: 0,0:14:49.39,0:14:51.01,Default,,0,0,0,,Because from this point onwards,
+Dialogue: 0,0:14:51.81,0:14:53.23,Default,,0,0,0,,I'll be Aikawa Ayumu!
+Dialogue: 0,0:15:00.65,0:15:01.65,Default,,0,0,0,,Oh, Ayumu.
+Dialogue: 0,0:15:01.65,0:15:03.82,Default,,0,0,0,,Did your memories return?
+Dialogue: 0,0:15:03.82,0:15:05.07,Default,,0,0,0,,Head Instructor.
+Dialogue: 0,0:15:06.41,0:15:08.37,Default,,0,0,0,,Wait a moment, please.
+Dialogue: 0,0:15:08.37,0:15:09.37,Default,,0,0,0,,Okay...
+Dialogue: 0,0:15:20.79,0:15:23.71,Default,,0,0,0,,My name is Belphegor,
+Dialogue: 0,0:15:24.09,0:15:25.17,Default,,0,0,0,,the Another.
+Dialogue: 0,0:15:26.59,0:15:29.09,Default,,0,0,0,,Another Ayumu?{another what}
+Dialogue: 0,0:15:29.60,0:15:31.93,Default,,0,0,0,,In other words, another possible Ayumu.
+Dialogue: 0,0:15:32.35,0:15:34.93,Default,,0,0,0,,You can call me "Ayumu Alternative", if you wish.
+Dialogue: 0,0:15:34.93,0:15:38.10,Default,,0,0,0,,That's a bit long, so I'll just call you "Dark Ayumu".
+Dialogue: 0,0:15:39.65,0:15:41.11,Default,,0,0,0,,Whatever.
+Dialogue: 0,0:15:41.11,0:15:44.61,Default,,0,0,0,,Here's what you get for messing around with me today!
+Dialogue: 0,0:15:44.61,0:15:45.86,Default,,0,0,0,,Oh?
+Dialogue: 0,0:15:48.57,0:15:51.12,Default,,0,0,0,,A person's true nature is revealed by their underwear.
+Dialogue: 0,0:15:52.20,0:15:56.16,Default,,0,0,0,,Oh dear. It seems I let lust get the better of me.
+Dialogue: 0,0:15:56.16,0:15:59.92,Default,,0,0,0,,It's dreadfully hard to keep the others in check.
+Dialogue: 0,0:16:00.71,0:16:03.50,Default,,0,0,0,,Haruna and the others failed, didn't they?
+Dialogue: 0,0:16:04.17,0:16:05.84,Default,,0,0,0,,No, they succeeded.
+Dialogue: 0,0:16:05.84,0:16:07.63,Default,,0,0,0,,From now on, I'll live for myself.
+Dialogue: 0,0:16:08.22,0:16:09.51,Default,,0,0,0,,I see.
+Dialogue: 0,0:16:11.43,0:16:13.47,Default,,0,0,0,,Well, I'm off to school.
+Dialogue: 0,0:16:14.85,0:16:18.02,Default,,0,0,0,,Oh, since you saw my panties, I'll have to kill you later, okay?
+Dialogue: 0,0:16:20.98,0:16:21.77,Default,,0,0,0,,Where'd Ayumoron go?!
+Dialogue: 0,0:16:21.77,0:16:24.11,Default,,0,0,0,,He just left.
+Dialogue: 0,0:16:24.11,0:16:27.03,Default,,0,0,0,,You let him go out wearing that ridiculous outfit?
+Dialogue: 0,0:16:25.53,0:16:27.03,Necro Notebook,,0,0,0,,{Eu} That won't do.
+Dialogue: 0,0:16:32.91,0:16:34.53,Default,,0,0,0,,Raison d'être.
+Dialogue: 0,0:16:34.79,0:16:37.87,Default,,0,0,0,,Who {\i1}is{\i0} that creep?
+Dialogue: 0,0:16:37.87,0:16:39.79,Default,,0,0,0,,Isn't that Aikawa?
+Dialogue: 0,0:16:45.88,0:16:47.80,Default,,0,0,0,,Everything's such a pain.
+Dialogue: 0,0:16:48.47,0:16:50.05,Default,,0,0,0,,Even living itself.
+Dialogue: 0,0:16:50.38,0:16:53.05,Default,,0,0,0,,Wow, he's laying it on thick today.
+Dialogue: 0,0:16:53.55,0:16:55.01,Default,,0,0,0,,What's wrong?
+Dialogue: 0,0:16:55.01,0:16:58.02,Default,,0,0,0,,Did you come up with something new?
+Dialogue: 0,0:16:58.02,0:16:58.89,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:16:58.89,0:17:02.44,Default,,0,0,0,,This world is full of dark secrets that should never be revealed.
+Dialogue: 0,0:17:02.44,0:17:03.19,Default,,0,0,0,,Right.
+Dialogue: 0,0:17:03.73,0:17:06.98,Default,,0,0,0,,It's a good thing the rest of you can live out your lives in ignorance.
+Dialogue: 0,0:17:06.98,0:17:08.03,Default,,0,0,0,,Right, right.
+Dialogue: 0,0:17:08.03,0:17:09.07,Default,,0,0,0,,Why don't we go to the nurse's office?
+Dialogue: 0,0:17:09.61,0:17:15.08,Default,,0,0,0,,Aikawa's not feeling too well today, so try not to bother him.
+Dialogue: 0,0:17:15.41,0:17:18.58,Default,,0,0,0,,Aikawa, could you stop by the faculty office later on?
+Dialogue: 0,0:17:20.21,0:17:21.87,Default,,0,0,0,,So I'm the only one at fault?
+Dialogue: 0,0:17:23.08,0:17:24.38,Default,,0,0,0,,Goddammit!
+Dialogue: 0,0:17:24.38,0:17:25.71,Default,,0,0,0,,Haruna?
+Dialogue: 0,0:17:25.71,0:17:27.88,Default,,0,0,0,,Is this how you repay my kindness?!
+Dialogue: 0,0:17:28.42,0:17:29.84,Default,,0,0,0,,Oh, my...
+Dialogue: 0,0:17:31.93,0:17:34.85,Default,,0,0,0,,And what do you plan to do about it without your powers?
+Dialogue: 0,0:17:39.47,0:17:41.60,Necro Notebook,,0,0,0,,{\fad(600,0)}{Eu} I'll be your opponent.
+Dialogue: 0,0:17:42.06,0:17:43.02,Default,,0,0,0,,Eu?
+Dialogue: 0,0:17:44.44,0:17:47.11,Default,,0,0,0,,Please, stop that. Don't you know about my feelings for you?
+Dialogue: 0,0:17:49.53,0:17:51.11,Default,,0,0,0,,He confessed!
+Dialogue: 0,0:17:51.11,0:17:55.74,Default,,0,0,0,,Now, now. I said feelings, but not whether they were "like" or "love".
+Dialogue: 0,0:17:57.74,0:17:59.66,Default,,0,0,0,,Ouch! That really hurts!
+Dialogue: 0,0:17:59.66,0:18:02.87,Default,,0,0,0,,Stop it, Aikawa! Don't say any more!
+Dialogue: 0,0:18:03.17,0:18:06.92,Default,,0,0,0,,Whatever! Let's take this outside!
+Dialogue: 0,0:18:12.09,0:18:14.38,Default,,0,0,0,,Another fight on school grounds?
+Dialogue: 0,0:18:14.76,0:18:17.26,Default,,0,0,0,,It seem fate brings me to do battle here time and time again.
+Dialogue: 0,0:18:18.56,0:18:20.27,Default,,0,0,0,,Looks like my darling piece of shit's causing another commotion.
+Dialogue: 0,0:18:21.31,0:18:23.27,Default,,0,0,0,,He seems different.
+Dialogue: 0,0:18:23.27,0:18:25.77,Default,,0,0,0,,I don't like the way he is today.
+Dialogue: 0,0:18:28.27,0:18:30.03,Necro Notebook,,0,0,0,,{Eu} I will stop you.
+Dialogue: 0,0:18:30.98,0:18:32.28,Default,,0,0,0,,How sorrowful.
+Dialogue: 0,0:18:32.28,0:18:33.74,Default,,0,0,0,,Why must we fight?
+Dialogue: 0,0:18:33.74,0:18:35.16,Default,,0,0,0,,Is it fate?
+Dialogue: 0,0:18:36.62,0:18:38.03,Default,,0,0,0,,What kind of line is that?
+Dialogue: 0,0:18:38.03,0:18:40.66,Default,,0,0,0,,You're surprised? It's just like him.
+Dialogue: 0,0:18:42.08,0:18:43.79,fire magick,,0,0,0,,{\2a&HFF&\an4\fax0.28\blur0.6\frz22.09\move(957,663,1017,663)\ko20\c&H000128&\3c&H000128&}{right}H{\ko20}ta{\ko20}ed\N{middle}{\ko20}fo\N{left}{\ko20}Reg{\ko20}ni{\ko20}br{\ko20}ah
+Dialogue: 1,0:18:42.08,0:18:43.79,fire magick,,0,0,0,,{\2a&HFF&\1c&HA2DDFF&\bord3\an4\fax0.28\blur1\frz22.09\move(957,660,1017,660)\ko20}{right}H{\ko20}ta{\ko20}ed\N{middle}{\ko20}fo\N{left}{\ko20}Reg{\ko20}ni{\ko20}br{\ko20}ah
+Dialogue: 2,0:18:42.08,0:18:43.79,fire magick,,0,0,0,,{\2a&HFF&\bord0\an4\fax0.28\blur0.6\frz22.09\move(957,660,1017,660)\ko20}{right}H{\ko20}ta{\ko20}ed\N{middle}{\ko20}fo\N{left}{\ko20}Reg{\ko20}ni{\ko20}br{\ko20}ah
+Dialogue: 0,0:18:45.37,0:18:47.67,fire magick,,0,0,0,,{\2a&HFF&\an4\fax0.28\blur0.6\ko20\move(636,619.5,702,619.5)\frz21.5\c&H000128&\3c&H000128&}{rightmost}a {\ko20}tu{\ko20}b\N{right middle}{\ko20}Gni{\ko20}m{\ko20}ra{\ko20}hc\N{left middle}{\ko20}dna {leftmost}{\ko20}Y{\ko20}le{\ko20}vo{\ko20}l
+Dialogue: 1,0:18:45.37,0:18:47.67,fire magick,,0,0,0,,{\2a&HFF&\1c&HA2DDFF&\bord3\an4\fax0.28\blur1\ko20\move(636,615,702,615)\frz21.5}{rightmost}a {\ko20}tu{\ko20}b\N{right middle}{\ko20}Gni{\ko20}m{\ko20}ra{\ko20}hc\N{left middle}{\ko20}dna {leftmost}{\ko20}Y{\ko20}le{\ko20}vol
+Dialogue: 2,0:18:45.37,0:18:47.67,fire magick,,0,0,0,,{\2a&HFF&\bord0\an4\fax0.28\blur0.6\ko20\move(636,615,702,615)\frz21.5}{rightmost}a {\ko20}tu{\ko20}b\N{right middle}{\ko20}Gni{\ko20}m{\ko20}ra{\ko20}hc\N{left middle}{\ko20}dna {leftmost}{\ko20}Y{\ko20}le{\ko20}vol
+Dialogue: 0,0:19:01.06,0:19:03.10,Default,,0,0,0,,Go, Necromancer!
+Dialogue: 0,0:19:03.10,0:19:06.06,Default,,0,0,0,,Show that weird Ayumu who's boss!
+Dialogue: 0,0:19:11.90,0:19:12.44,Default,,0,0,0,,Cool!
+Dialogue: 0,0:19:12.44,0:19:13.94,Default,,0,0,0,,300%!
+Dialogue: 0,0:19:23.08,0:19:24.58,Default,,0,0,0,,You're cute, Eu.
+Dialogue: 0,0:19:26.21,0:19:28.58,Default,,0,0,0,,{\i1}You're not the Ayumu I came to love!
+Dialogue: 0,0:19:29.79,0:19:31.84,Default,,0,0,0,,If you want to tell me something, write it.
+Dialogue: 0,0:19:47.35,0:19:50.02,Default,,0,0,0,,Would you like to join me, Eu?
+Dialogue: 0,0:19:51.73,0:19:51.77,fire magick,,0,0,0,,{\alpha&He0&\bord3\shad3\fs3\an5\blur1.2\4a&He0&\fnPhantasia\b0\frz318.8\3c&H92EEFF&\1c&H92EEFF&\4c&H000014&\fscx3491\fscy3564\pos(636.5,930.499)}Imperial Wrath
+Dialogue: 1,0:19:51.73,0:19:51.77,fire magick,,0,0,0,,{\alpha&He0&\bord0\shad0\fs3\an5\blur0.8\fnPhantasia\b0\frz318.8\c&H001695&\fscx3491\fscy3564\pos(633.5,930.499)}Imperial Wrath
+Dialogue: 0,0:19:51.77,0:19:51.82,fire magick,,0,0,0,,{\alpha&HaF&\pos(687.435,875.91)\fscx2839.59\fscy2833.39\bord2.67\shad2.67\fs3\an5\blur1.2\4a&Ha0&\fnPhantasia\b0\frz318.8\3c&H92EEFF&\1c&H92EEFF&\4c&H000014&}Imperial Wrath
+Dialogue: 1,0:19:51.77,0:19:51.82,fire magick,,0,0,0,,{\alpha&H9F&\pos(684.78,875.91)\fscx2839.59\fscy2833.39\bord0\shad0\fs3\an5\blur0.8\fnPhantasia\b0\frz318.8\c&H001695&}Imperial Wrath
+Dialogue: 0,0:19:51.82,0:19:51.86,fire magick,,0,0,0,,{\alpha&H8F&\bord2.85\shad2.85\fs3\an5\blur1.2\4a&H80&\fnPhantasia\b0\frz318.8\3c&H92EEFF&\1c&H92EEFF&\4c&H000014&\pos(657.48,956.02)\fscx3327\fscy3319}Imperial Wrath
+Dialogue: 1,0:19:51.82,0:19:51.86,fire magick,,0,0,0,,{\alpha&H5F&\bord0\shad0\fs3\an5\blur0.8\fnPhantasia\b0\frz318.8\c&H001695&\pos(654.63,956.02)\fscx3327\fscy3319}Imperial Wrath
+Dialogue: 0,0:19:51.86,0:19:51.90,fire magick,,0,0,0,,{\alpha&H5F&\pos(671.79,885.3)\fscx2885.96\fscy2879.66\bord2.7\shad2.7\fs3\an5\blur1.2\4a&H50&\fnPhantasia\b0\frz318.8\3c&H92EEFF&\1c&H92EEFF&\4c&H000014&}Imperial Wrath
+Dialogue: 1,0:19:51.86,0:19:51.90,fire magick,,0,0,0,,{\alpha&H3F&\pos(669.09,885.3)\fscx2885.96\fscy2879.66\bord0\shad0\fs3\an5\blur0.8\fnPhantasia\b0\frz318.8\c&H001695&}Imperial Wrath
+Dialogue: 0,0:19:51.90,0:19:51.94,fire magick,,0,0,0,,{\alpha&H3F&\bord2.88\shad2.88\fs3\an5\blur1.2\4a&H30&\fnPhantasia\b0\frz318.8\3c&H92EEFF&\1c&H92EEFF&\4c&H000014&\fscx3123\fscy3078\pos(652.436,925.755)}Imperial Wrath
+Dialogue: 1,0:19:51.90,0:19:51.94,fire magick,,0,0,0,,{\alpha&H1F&\bord0\shad0\fs3\an5\blur0.8\fnPhantasia\b0\frz318.8\c&H001695&\fscx3123\fscy3078\pos(649.571,925.755)}Imperial Wrath
+Dialogue: 0,0:19:51.94,0:19:51.98,fire magick,,0,0,0,,{\pos(664.755,880.755)\fscx2916.31\fscy2909.95\bord2.73\shad2.73\fs3\an5\blur1.2\4a&H00&\fnPhantasia\b0\frz318.8\3c&H92EEFF&\1c&H92EEFF&\4c&H000014&}Imperial Wrath
+Dialogue: 1,0:19:51.94,0:19:51.98,fire magick,,0,0,0,,{\alpha&H1F&\pos(662.04,880.755)\fscx2916.31\fscy2909.95\bord0\shad0\fs3\an5\blur0.8\fnPhantasia\b0\frz318.8\c&H001695&}Imperial Wrath
+Dialogue: 0,0:19:51.98,0:19:52.02,fire magick,,0,0,0,,{\pos(647.655,889.65)\fscx3103.48\fscy3096.71\bord2.91\shad2.91\fs3\an5\blur1.2\4a&H00&\fnPhantasia\b0\frz318.8\3c&H92EEFF&\1c&H92EEFF&\4c&H000014&}Imperial Wrath
+Dialogue: 1,0:19:51.98,0:19:52.02,fire magick,,0,0,0,,{\alpha&H0F&\pos(644.745,889.65)\fscx3103.48\fscy3096.71\bord0\shad0\fs3\an5\blur0.8\fnPhantasia\b0\frz318.8\c&H001695&}Imperial Wrath
+Dialogue: 0,0:19:52.02,0:19:52.07,fire magick,,0,0,0,,{\pos(662.835,866.34)\fscx2929.97\fscy2923.58\bord2.73\shad2.73\fs3\an5\blur1.2\4a&H00&\fnPhantasia\b0\frz318.8\3c&H92EEFF&\1c&H92EEFF&\4c&H000014&}Imperial Wrath
+Dialogue: 1,0:19:52.02,0:19:52.07,fire magick,,0,0,0,,{\pos(660.105,866.34)\fscx2929.97\fscy2923.58\bord0\shad0\fs3\an5\blur0.8\fnPhantasia\b0\frz318.8\c&H001695&}Imperial Wrath
+Dialogue: 0,0:19:52.07,0:19:52.11,fire magick,,0,0,0,,{\pos(657.51,882.66)\fscx3005.39\fscy2998.83\bord2.82\shad2.82\fs3\an5\blur1.2\4a&H00&\fnPhantasia\b0\frz318.8\3c&H92EEFF&\1c&H92EEFF&\4c&H000014&}Imperial Wrath
+Dialogue: 1,0:19:52.07,0:19:52.11,fire magick,,0,0,0,,{\pos(654.69,882.66)\fscx3005.39\fscy2998.83\bord0\shad0\fs3\an5\blur0.8\fnPhantasia\b0\frz318.8\c&H001695&}Imperial Wrath
+Dialogue: 0,0:19:52.11,0:19:52.15,fire magick,,0,0,0,,{\pos(667.245,885.015)\fscx2919.57\fscy2913.2\bord2.73\shad2.73\fs3\an5\blur1.2\4a&H00&\fnPhantasia\b0\frz318.8\3c&H92EEFF&\1c&H92EEFF&\4c&H000014&}Imperial Wrath
+Dialogue: 1,0:19:52.11,0:19:52.15,fire magick,,0,0,0,,{\pos(664.515,885.015)\fscx2919.57\fscy2913.2\bord0\shad0\fs3\an5\blur0.8\fnPhantasia\b0\frz318.8\c&H001695&}Imperial Wrath
+Dialogue: 0,0:19:52.15,0:19:52.19,fire magick,,0,0,0,,{\pos(672.195,884.895)\fscx2919.93\fscy2913.56\bord2.73\shad2.73\fs3\an5\blur1.2\4a&H00&\fnPhantasia\b0\frz318.8\3c&H92EEFF&\1c&H92EEFF&\4c&H000014&}Imperial Wrath
+Dialogue: 1,0:19:52.15,0:19:52.19,fire magick,,0,0,0,,{\pos(669.465,884.895)\fscx2919.93\fscy2913.56\bord0\shad0\fs3\an5\blur0.8\fnPhantasia\b0\frz318.8\c&H001695&}Imperial Wrath
+Dialogue: 0,0:19:52.19,0:19:52.23,fire magick,,0,0,0,,{\pos(669.45,874.275)\fscx2920.38\fscy2914.01\bord2.73\shad2.73\fs3\an5\blur1.2\4a&H00&\fnPhantasia\b0\frz318.8\3c&H92EEFF&\1c&H92EEFF&\4c&H000014&}Imperial Wrath
+Dialogue: 1,0:19:52.19,0:19:52.23,fire magick,,0,0,0,,{\pos(666.72,874.275)\fscx2920.38\fscy2914.01\bord0\shad0\fs3\an5\blur0.8\fnPhantasia\b0\frz318.8\c&H001695&}Imperial Wrath
+Dialogue: 0,0:19:52.23,0:19:52.27,fire magick,,0,0,0,,{\pos(668.31,877.71)\fscx2920.69\fscy2914.31\bord2.73\shad2.73\fs3\an5\blur1.2\4a&H00&\fnPhantasia\b0\frz318.8\3c&H92EEFF&\1c&H92EEFF&\4c&H000014&}Imperial Wrath
+Dialogue: 1,0:19:52.23,0:19:52.27,fire magick,,0,0,0,,{\pos(665.565,877.71)\fscx2920.69\fscy2914.31\bord0\shad0\fs3\an5\blur0.8\fnPhantasia\b0\frz318.8\c&H001695&}Imperial Wrath
+Dialogue: 0,0:19:52.27,0:19:52.32,fire magick,,0,0,0,,{\pos(669.765,885.12)\fscx2920.32\fscy2913.95\bord2.73\shad2.73\fs3\an5\blur1.2\4a&H00&\fnPhantasia\b0\frz318.8\3c&H92EEFF&\1c&H92EEFF&\4c&H000014&}Imperial Wrath
+Dialogue: 1,0:19:52.27,0:19:52.32,fire magick,,0,0,0,,{\pos(667.035,885.12)\fscx2920.32\fscy2913.95\bord0\shad0\fs3\an5\blur0.8\fnPhantasia\b0\frz318.8\c&H001695&}Imperial Wrath
+Dialogue: 0,0:19:52.32,0:19:52.36,fire magick,,0,0,0,,{\pos(666.885,870.99)\fscx2920.3\fscy2913.93\bord2.73\shad2.73\fs3\an5\blur1.2\4a&H00&\fnPhantasia\b0\frz318.8\3c&H92EEFF&\1c&H92EEFF&\4c&H000014&}Imperial Wrath
+Dialogue: 1,0:19:52.32,0:19:52.36,fire magick,,0,0,0,,{\pos(664.155,870.99)\fscx2920.3\fscy2913.93\bord0\shad0\fs3\an5\blur0.8\fnPhantasia\b0\frz318.8\c&H001695&}Imperial Wrath
+Dialogue: 0,0:19:52.36,0:19:52.40,fire magick,,0,0,0,,{\pos(671.805,869.52)\fscx2919.76\fscy2913.39\bord2.73\shad2.73\fs3\an5\blur1.2\4a&H00&\fnPhantasia\b0\frz318.8\3c&H92EEFF&\1c&H92EEFF&\4c&H000014&}Imperial Wrath
+Dialogue: 1,0:19:52.36,0:19:52.40,fire magick,,0,0,0,,{\pos(669.075,869.52)\fscx2919.76\fscy2913.39\bord0\shad0\fs3\an5\blur0.8\fnPhantasia\b0\frz318.8\c&H001695&}Imperial Wrath
+Dialogue: 0,0:19:52.40,0:19:52.44,fire magick,,0,0,0,,{\pos(665.07,868.59)\fscx2919.02\fscy2912.65\bord2.73\shad2.73\fs3\an5\blur1.2\4a&H00&\fnPhantasia\b0\frz318.8\3c&H92EEFF&\1c&H92EEFF&\4c&H000014&}Imperial Wrath
+Dialogue: 1,0:19:52.40,0:19:52.44,fire magick,,0,0,0,,{\pos(662.34,868.59)\fscx2919.02\fscy2912.65\bord0\shad0\fs3\an5\blur0.8\fnPhantasia\b0\frz318.8\c&H001695&}Imperial Wrath
+Dialogue: 0,0:19:52.44,0:19:52.48,fire magick,,0,0,0,,{\pos(662.88,884.715)\fscx2918.53\fscy2912.16\bord2.73\shad2.73\fs3\an5\blur1.2\4a&H00&\fnPhantasia\b0\frz318.8\3c&H92EEFF&\1c&H92EEFF&\4c&H000014&}Imperial Wrath
+Dialogue: 1,0:19:52.44,0:19:52.48,fire magick,,0,0,0,,{\pos(660.15,884.715)\fscx2918.53\fscy2912.16\bord0\shad0\fs3\an5\blur0.8\fnPhantasia\b0\frz318.8\c&H001695&}Imperial Wrath
+Dialogue: 0,0:19:52.48,0:19:52.52,fire magick,,0,0,0,,{\pos(664.815,875.685)\fscx2918.11\fscy2911.74\bord2.73\shad2.73\fs3\an5\blur1.2\4a&H00&\fnPhantasia\b0\frz318.8\3c&H92EEFF&\1c&H92EEFF&\4c&H000014&}Imperial Wrath
+Dialogue: 1,0:19:52.48,0:19:52.52,fire magick,,0,0,0,,{\pos(662.085,875.685)\fscx2918.11\fscy2911.74\bord0\shad0\fs3\an5\blur0.8\fnPhantasia\b0\frz318.8\c&H001695&}Imperial Wrath
+Dialogue: 0,0:19:52.52,0:19:52.57,fire magick,,0,0,0,,{\pos(666.42,883.77)\fscx2917.97\fscy2911.6\bord2.73\shad2.73\fs3\an5\blur1.2\4a&H00&\fnPhantasia\b0\frz318.8\3c&H92EEFF&\1c&H92EEFF&\4c&H000014&}Imperial Wrath
+Dialogue: 1,0:19:52.52,0:19:52.57,fire magick,,0,0,0,,{\pos(663.69,883.77)\fscx2917.97\fscy2911.6\bord0\shad0\fs3\an5\blur0.8\fnPhantasia\b0\frz318.8\c&H001695&}Imperial Wrath
+Dialogue: 0,0:19:52.57,0:19:52.61,fire magick,,0,0,0,,{\pos(670.935,870.69)\fscx2919.9\fscy2913.53\bord2.73\shad2.73\fs3\an5\blur1.2\4a&H00&\fnPhantasia\b0\frz318.8\3c&H92EEFF&\1c&H92EEFF&\4c&H000014&}Imperial Wrath
+Dialogue: 1,0:19:52.57,0:19:52.61,fire magick,,0,0,0,,{\pos(668.205,870.69)\fscx2919.9\fscy2913.53\bord0\shad0\fs3\an5\blur0.8\fnPhantasia\b0\frz318.8\c&H001695&}Imperial Wrath
+Dialogue: 0,0:19:52.61,0:19:52.65,fire magick,,0,0,0,,{\pos(662.925,871.32)\fscx2922.86\fscy2916.48\bord2.73\shad2.73\fs3\an5\blur1.2\4a&H00&\fnPhantasia\b0\frz318.8\3c&H92EEFF&\1c&H92EEFF&\4c&H000014&}Imperial Wrath
+Dialogue: 1,0:19:52.61,0:19:52.65,fire magick,,0,0,0,,{\pos(660.195,871.32)\fscx2922.86\fscy2916.48\bord0\shad0\fs3\an5\blur0.8\fnPhantasia\b0\frz318.8\c&H001695&}Imperial Wrath
+Dialogue: 0,0:19:52.65,0:19:52.69,fire magick,,0,0,0,,{\pos(663.345,879.315)\fscx2925.43\fscy2919.05\bord2.73\shad2.73\fs3\an5\blur1.2\4a&H00&\fnPhantasia\b0\frz318.8\3c&H92EEFF&\1c&H92EEFF&\4c&H000014&}Imperial Wrath
+Dialogue: 1,0:19:52.65,0:19:52.69,fire magick,,0,0,0,,{\pos(660.615,879.315)\fscx2925.43\fscy2919.05\bord0\shad0\fs3\an5\blur0.8\fnPhantasia\b0\frz318.8\c&H001695&}Imperial Wrath
+Dialogue: 0,0:19:52.69,0:19:52.73,fire magick,,0,0,0,,{\pos(666.495,874.41)\fscx2925.66\fscy2919.27\bord2.73\shad2.73\fs3\an5\blur1.2\4a&H00&\fnPhantasia\b0\frz318.8\3c&H92EEFF&\1c&H92EEFF&\4c&H000014&}Imperial Wrath
+Dialogue: 1,0:19:52.69,0:19:52.73,fire magick,,0,0,0,,{\pos(663.765,874.41)\fscx2925.66\fscy2919.27\bord0\shad0\fs3\an5\blur0.8\fnPhantasia\b0\frz318.8\c&H001695&}Imperial Wrath
+Dialogue: 0,0:19:52.73,0:19:52.77,fire magick,,0,0,0,,{\pos(664.8,879.54)\fscx2924.35\fscy2917.97\bord2.73\shad2.73\fs3\an5\blur1.2\4a&H00&\fnPhantasia\b0\frz318.8\3c&H92EEFF&\1c&H92EEFF&\4c&H000014&}Imperial Wrath
+Dialogue: 1,0:19:52.73,0:19:52.77,fire magick,,0,0,0,,{\pos(662.055,879.54)\fscx2924.35\fscy2917.97\bord0\shad0\fs3\an5\blur0.8\fnPhantasia\b0\frz318.8\c&H001695&}Imperial Wrath
+Dialogue: 0,0:19:52.77,0:19:52.82,fire magick,,0,0,0,,{\pos(664.29,875.355)\fscx2923.93\fscy2917.55\bord2.73\shad2.73\fs3\an5\blur1.2\4a&H00&\fnPhantasia\b0\frz318.8\3c&H92EEFF&\1c&H92EEFF&\4c&H000014&}Imperial Wrath
+Dialogue: 1,0:19:52.77,0:19:52.82,fire magick,,0,0,0,,{\pos(661.56,875.355)\fscx2923.93\fscy2917.55\bord0\shad0\fs3\an5\blur0.8\fnPhantasia\b0\frz318.8\c&H001695&}Imperial Wrath
+Dialogue: 0,0:19:52.82,0:19:52.86,fire magick,,0,0,0,,{\pos(664.725,881.655)\fscx2923.38\fscy2917\bord2.73\shad2.73\fs3\an5\blur1.2\4a&H00&\fnPhantasia\b0\frz318.8\3c&H92EEFF&\1c&H92EEFF&\4c&H000014&}Imperial Wrath
+Dialogue: 1,0:19:52.82,0:19:52.86,fire magick,,0,0,0,,{\pos(661.995,881.655)\fscx2923.38\fscy2917\bord0\shad0\fs3\an5\blur0.8\fnPhantasia\b0\frz318.8\c&H001695&}Imperial Wrath
+Dialogue: 0,0:19:52.86,0:19:52.90,fire magick,,0,0,0,,{\pos(666.69,875.415)\fscx2923.53\fscy2917.15\bord2.73\shad2.73\fs3\an5\blur1.2\4a&H00&\fnPhantasia\b0\frz318.8\3c&H92EEFF&\1c&H92EEFF&\4c&H000014&}Imperial Wrath
+Dialogue: 1,0:19:52.86,0:19:52.90,fire magick,,0,0,0,,{\pos(663.96,875.415)\fscx2923.53\fscy2917.15\bord0\shad0\fs3\an5\blur0.8\fnPhantasia\b0\frz318.8\c&H001695&}Imperial Wrath
+Dialogue: 0,0:19:52.90,0:19:52.94,fire magick,,0,0,0,,{\pos(664.32,875.49)\fscx2923.92\fscy2917.54\bord2.73\shad2.73\fs3\an5\blur1.2\4a&H00&\fnPhantasia\b0\frz318.8\3c&H92EEFF&\1c&H92EEFF&\4c&H000014&}Imperial Wrath
+Dialogue: 1,0:19:52.90,0:19:52.94,fire magick,,0,0,0,,{\pos(661.575,875.49)\fscx2923.92\fscy2917.54\bord0\shad0\fs3\an5\blur0.8\fnPhantasia\b0\frz318.8\c&H001695&}Imperial Wrath
+Dialogue: 0,0:19:52.94,0:19:52.98,fire magick,,0,0,0,,{\pos(666.585,870.33)\fscx2923.68\fscy2917.3\bord2.73\shad2.73\fs3\an5\blur1.2\4a&H00&\fnPhantasia\b0\frz318.8\3c&H92EEFF&\1c&H92EEFF&\4c&H000014&}Imperial Wrath
+Dialogue: 1,0:19:52.94,0:19:52.98,fire magick,,0,0,0,,{\pos(663.855,870.33)\fscx2923.68\fscy2917.3\bord0\shad0\fs3\an5\blur0.8\fnPhantasia\b0\frz318.8\c&H001695&}Imperial Wrath
+Dialogue: 0,0:19:52.98,0:19:53.02,fire magick,,0,0,0,,{\pos(664.695,876.48)\fscx2924.64\fscy2918.26\bord2.73\shad2.73\fs3\an5\blur1.2\4a&H00&\fnPhantasia\b0\frz318.8\3c&H92EEFF&\1c&H92EEFF&\4c&H000014&}Imperial Wrath
+Dialogue: 1,0:19:52.98,0:19:53.02,fire magick,,0,0,0,,{\pos(661.95,876.48)\fscx2924.64\fscy2918.26\bord0\shad0\fs3\an5\blur0.8\fnPhantasia\b0\frz318.8\c&H001695&}Imperial Wrath
+Dialogue: 0,0:19:53.02,0:19:53.07,fire magick,,0,0,0,,{\pos(665.49,880.41)\fscx2925.25\fscy2918.87\bord2.73\shad2.73\fs3\an5\blur1.2\4a&H00&\fnPhantasia\b0\frz318.8\3c&H92EEFF&\1c&H92EEFF&\4c&H000014&}Imperial Wrath
+Dialogue: 1,0:19:53.02,0:19:53.07,fire magick,,0,0,0,,{\pos(662.76,880.41)\fscx2925.25\fscy2918.87\bord0\shad0\fs3\an5\blur0.8\fnPhantasia\b0\frz318.8\c&H001695&}Imperial Wrath
+Dialogue: 0,0:19:53.07,0:19:53.11,fire magick,,0,0,0,,{\pos(667.065,874.11)\fscx2926.31\fscy2919.92\bord2.73\shad2.73\fs3\an5\blur1.2\4a&H00&\fnPhantasia\b0\frz318.8\3c&H92EEFF&\1c&H92EEFF&\4c&H000014&}Imperial Wrath
+Dialogue: 1,0:19:53.07,0:19:53.11,fire magick,,0,0,0,,{\pos(664.335,874.11)\fscx2926.31\fscy2919.92\bord0\shad0\fs3\an5\blur0.8\fnPhantasia\b0\frz318.8\c&H001695&}Imperial Wrath
+Dialogue: 0,0:19:53.11,0:19:53.15,fire magick,,0,0,0,,{\pos(668.565,873.795)\fscx2926.78\fscy2920.4\bord2.73\shad2.73\fs3\an5\blur1.2\4a&H00&\fnPhantasia\b0\frz318.8\3c&H92EEFF&\1c&H92EEFF&\4c&H000014&}Imperial Wrath
+Dialogue: 1,0:19:53.11,0:19:53.15,fire magick,,0,0,0,,{\pos(665.82,873.795)\fscx2926.78\fscy2920.4\bord0\shad0\fs3\an5\blur0.8\fnPhantasia\b0\frz318.8\c&H001695&}Imperial Wrath
+Dialogue: 0,0:19:53.15,0:19:53.19,fire magick,,0,0,0,,{\pos(666.345,877.29)\fscx2927.62\fscy2921.23\bord2.73\shad2.73\fs3\an5\blur1.2\4a&H00&\fnPhantasia\b0\frz318.8\3c&H92EEFF&\1c&H92EEFF&\4c&H000014&}Imperial Wrath
+Dialogue: 1,0:19:53.15,0:19:53.19,fire magick,,0,0,0,,{\pos(663.6,877.29)\fscx2927.62\fscy2921.23\bord0\shad0\fs3\an5\blur0.8\fnPhantasia\b0\frz318.8\c&H001695&}Imperial Wrath
+Dialogue: 0,0:19:53.19,0:19:53.23,fire magick,,0,0,0,,{\pos(666.255,877.38)\fscx2928.63\fscy2922.24\bord2.73\shad2.73\fs3\an5\blur1.2\4a&H00&\fnPhantasia\b0\frz318.8\3c&H92EEFF&\1c&H92EEFF&\4c&H000014&}Imperial Wrath
+Dialogue: 1,0:19:53.19,0:19:53.23,fire magick,,0,0,0,,{\pos(663.525,877.38)\fscx2928.63\fscy2922.24\bord0\shad0\fs3\an5\blur0.8\fnPhantasia\b0\frz318.8\c&H001695&}Imperial Wrath
+Dialogue: 0,0:19:54.23,0:19:55.15,Default,,0,0,0,,You're angry?
+Dialogue: 0,0:20:10.33,0:20:16.26,Default,,0,0,0,,So what? You made me a zombie yourself.
+Dialogue: 0,0:20:19.72,0:20:21.89,Necro Notebook,,0,0,0,,{Eu} Make dinner.
+Dialogue: 0,0:20:22.01,0:20:23.01,Necro Notebook,,0,0,0,,{Eu} Meat, too.
+Dialogue: 0,0:20:24.64,0:20:26.06,Default,,0,0,0,,Old notes!
+Dialogue: 0,0:20:26.68,0:20:27.77,Necro Notebook,,0,0,0,,{Eu} That was interesting.
+Dialogue: 0,0:20:27.89,0:20:29.27,Necro Notebook,,0,0,0,,{Eu} So don't ever do it again.
+Dialogue: 0,0:20:29.39,0:20:30.90,Necro Notebook,,0,0,0,,{Eu} Who are you?
+Dialogue: 0,0:20:35.15,0:20:36.86,Default,,0,0,0,,Who am I?
+Dialogue: 0,0:20:37.69,0:20:42.03,Default,,0,0,0,,Who? Who? Who? Who?
+Dialogue: 0,0:20:44.41,0:20:45.79,Default,,0,0,0,,Don't cry, necromancer!
+Dialogue: 0,0:20:46.20,0:20:47.91,Default,,0,0,0,,We're gonna get Ayumu back, right?
+Dialogue: 0,0:20:59.30,0:21:00.18,Default,,0,0,0,,Ayumoron!
+Dialogue: 0,0:21:00.93,0:21:03.18,Default,,0,0,0,,Don't call me "Ayumoron"!
+Dialogue: 0,0:21:03.47,0:21:05.01,Default,,0,0,0,,Call me "Another"!
+Dialogue: 0,0:21:05.56,0:21:07.56,Default,,0,0,0,,Or "Alternative"!
+Dialogue: 0,0:21:07.56,0:21:09.56,Default,,0,0,0,,Shut up! You're Ayumoron!
+Dialogue: 0,0:21:09.56,0:21:10.23,Default,,0,0,0,,Ayumu!
+Dialogue: 2,0:21:11.19,0:21:13.19,Necro Notebook,,0,0,0,,{\bord0\blur0.8\c&HDADAD4&\3c&HEEECEB&\fscx160\fscy156\pos(1293,991.5)}Who are you?
+Dialogue: 1,0:21:11.19,0:21:13.19,Necro Notebook,,0,0,0,,{\bord3\blur8.5\c&HA49C6E&\3c&HA49C6E&\fscx160\fscy156\pos(1293,991.5)}Who are you?
+Dialogue: 0,0:21:11.19,0:21:13.19,Necro Notebook,,0,0,0,,{\bord3\blur4.5\c&HA49C6E&\3c&H723E44&\fscx160\fscy156\pos(1293,991.5)}Who are you?
+Dialogue: 0,0:21:18.36,0:21:19.32,Default,,0,0,0,,I am...
+Dialogue: 0,0:21:21.28,0:21:22.57,Default,,0,0,0,,{\i1}Come back...
+Dialogue: 0,0:21:23.20,0:21:24.07,Default,,0,0,0,,{\i1}Ayumu!
+Dialogue: 0,0:21:27.37,0:21:28.04,Default,,0,0,0,,Eu.
+Dialogue: 0,0:21:35.25,0:21:36.84,Default,,0,0,0,,S-Stop it! Haruna!
+Dialogue: 0,0:21:36.84,0:21:39.17,Default,,0,0,0,,Come back, Ayumu!
+Dialogue: 0,0:21:50.39,0:21:52.02,Default,,0,0,0,,Oh, right. I...
+Dialogue: 0,0:21:54.06,0:21:55.81,Default,,0,0,0,,Damn you, Ayumoron!
+Dialogue: 0,0:21:55.81,0:21:58.82,Default,,0,0,0,,Isn't there something you're meant to say at this point, you piece of shit?
+Dialogue: 0,0:22:00.19,0:22:03.70,Default,,0,0,0,,Yeah. I'm back, and...
+Dialogue: 0,0:22:04.57,0:22:06.37,Default,,0,0,0,,Could you grab my lower half?
+Dialogue: 0,0:22:06.37,0:22:08.33,Default,,0,0,0,,Your lower half? What are you, a pervert?
+Dialogue: 0,0:22:09.83,0:22:13.33,Default,,0,0,0,,You truly are as hopeless as you are disgusting.
+Dialogue: 0,0:22:13.33,0:22:15.33,Necro Notebook,,0,0,0,,{Eu} He's a stupid freak any way you look at him.
+Dialogue: 0,0:22:18.34,0:22:21.80,Default,,0,0,0,,I'll call that a pass. Barely.
+Dialogue: 0,0:22:24.51,0:22:27.60,Default,,0,0,30,,{\i1}Although most people don't realize it,
+Dialogue: 0,0:22:28.01,0:22:32.06,Default,,0,0,30,,{\i1\q2}this world is filled with dark secrets that must never be revealed.
+Dialogue: 0,0:22:32.93,0:22:37.23,Default,,0,0,30,,{\q2}Ah. This Aikawa Ayumu looks pretty interesting, for a human.
+Dialogue: 0,0:22:38.61,0:22:40.73,Default,,0,0,30,,Sorry. I guess I got a bit carried away.
+Dialogue: 0,0:22:43.28,0:22:47.37,Default,,0,0,30,,{\i1}And once you know that, you can't go back.
+Dialogue: 0,0:22:49.24,0:22:53.75,Default,,0,0,30,,First you, and now Ariel's looking after Aikawa too?
+Dialogue: 0,0:22:54.54,0:22:56.37,Default,,0,0,30,,He sure is one of the chosen few.
+Dialogue: 0,0:22:56.37,0:22:59.88,Default,,0,0,30,,I'lll be taking care of Aikawa, so don't worry about it.
+Dialogue: 0,0:23:00.88,0:23:04.34,Default,,0,0,30,,Aw, c'mon. I need him as my assistant.
+Dialogue: 0,0:23:05.26,0:23:08.80,Default,,0,0,30,,{\i1}Since you can't just ignore it all.
+Dialogue: 0,0:23:08.80,0:23:10.39,Default,,0,0,30,,{\i1}Not with all these interesting people around.
+Dialogue: 0,0:23:11.01,0:23:15.39,Default,,0,0,30,,{\q2}Since my memory's back, it's okay if Haruna stays here, right?
+Dialogue: 0,0:23:16.06,0:23:17.81,Default,,0,0,30,,Ayumu, you jerk!
+Dialogue: 0,0:23:17.81,0:23:21.36,Default,,0,0,30,,Don't act as if I {\i1}want{\i0} to stay with you, okay?
+Dialogue: 0,0:23:21.36,0:23:22.53,Default,,0,0,30,,Don't get the wrong idea!
+Dialogue: 0,0:23:22.98,0:23:24.74,Default,,0,0,30,,What wrong idea?
+Dialogue: 0,0:23:24.74,0:23:27.32,Default,,0,0,30,,You really are a disgusting person.
+Dialogue: 0,0:23:27.32,0:23:27.91,Default,,0,0,30,,Sera.
+Dialogue: 0,0:23:29.16,0:23:32.91,Default,,0,0,30,,But if you weren't, you wouldn't be Aikawa Ayumu.
+Dialogue: 0,0:23:43.84,0:23:46.55,Default,,0,0,30,,Well, it's good that everything's back to normal,
+Dialogue: 0,0:23:46.55,0:23:48.43,Default,,0,0,30,,but that doesn't make it any less of a pain.
+Dialogue: 0,0:23:52.43,0:23:54.93,Necro Notebook,,0,0,0,,{eu} But, that's all right.
+Dialogue: 0,0:23:58.85,0:24:00.27,Default,,0,0,0,,Yeah.
+Dialogue: 1,0:24:11.20,0:24:16.20,imajinary skrolling tekst,,0,0,0,,{\fs78\fscx100\bord0\blur0.6\fad(500,500)\pos(960,124.5)}(CV: Shimamoto Sumi, Horie Yui, Sakuma Rei)
+Dialogue: 0,0:24:11.20,0:24:16.20,imajinary skrolling tekst,,0,0,0,,{\fs78\fscx100\blur0.5\fad(500,500)\c&H9C0C8F&\pos(960,124.5)}(CV: Shimamoto Sumi, Horie Yui, Sakuma Rei)
+Dialogue: 0,0:24:11.49,0:24:13.33,Default,,0,0,0,,And that was the last episode!
+Dialogue: 0,0:24:13.33,0:24:14.83,Default,,0,0,0,,Don't end!
+Dialogue: 0,0:24:14.83,0:24:17.00,Default,,0,0,0,,I wanna do this next week too!
+Dialogue: 0,0:24:17.00,0:24:18.67,Default,,0,0,0,,The end marks a new beginning,
+Dialogue: 0,0:24:18.67,0:24:19.54,Default,,0,0,0,,so don't cry.
+Dialogue: 0,0:24:19.54,0:24:22.38,Default,,0,0,0,,That was a pretty cool line, but you look as sad as us!
+Dialogue: 0,0:24:23.34,0:24:25.88,Default,,0,0,0,,Thank you! Please don't forget about us!
+Dialogue: 0,0:24:25.88,0:24:27.88,Default,,0,0,0,,Support us forever and ever!
+Dialogue: 0,0:24:28.30,0:24:31.34,Default,,0,0,0,,As long as you remember us, we'll be with you forever.
+Dialogue: 0,0:24:31.34,0:24:33.97,Default,,0,0,0,,There you go again, trying to act cool when you're crying on the inside!
+Dialogue: 0,0:24:35.10,0:24:37.56,Default,,0,0,0,,Bye bye! See you later!
+Dialogue: 0,0:24:38.44,0:24:39.52,Default,,0,0,0,,Thank you.
+Dialogue: 0,0:24:40.10,0:24:42.11,Default,,0,0,0,,ED
+Dialogue: 0,0:24:56.70,0:24:59.12,zombifiED,,0,0,0,,{\blur2\fad(200,350)}I can't move
+Dialogue: 0,0:24:59.66,0:25:01.33,zombifiED,,0,0,0,,{\blur2\fad(200,250)}He's touching me
+Dialogue: 0,0:25:01.33,0:25:06.34,zombifiED,,0,0,0,,{\blur2\fad(200,350)}The distance between us presses down on my heart
+Dialogue: 0,0:25:07.30,0:25:17.02,zombifiED,,0,0,0,,{\blur2\fad(200,350)}Even the chatter all around me seems distant and all is frozen
+Dialogue: 0,0:25:18.27,0:25:23.35,zombifiED,,0,0,0,,{\blur2\fad(200,250)}On the girl that can sleep in a clamorous forest
+Dialogue: 0,0:25:23.35,0:25:31.78,zombifiED,,0,0,0,,{\blur2\fad(200,350)}falls a rain so bittersweet it brings the flowers to bloom
+Dialogue: 0,0:25:32.53,0:25:37.79,zombifiED,,0,0,0,,{\blur2\fad(200,350)}My love is so innocent the entire world is jealous
+Dialogue: 0,0:25:38.04,0:25:43.21,zombifiED,,0,0,0,,{\blur2\fad(200,350)}Why won't I look back to you?
+Dialogue: 0,0:25:43.21,0:25:48.67,zombifiED,,0,0,0,,{\blur2\fad(200,350)}I want to tell you of my love, but my mask is in the way
+Dialogue: 0,0:25:48.67,0:25:53.93,zombifiED,,0,0,0,,{\blur2\fad(200,350)}I want to take it off and embrace you
+Dialogue: 0,0:25:53.93,0:25:56.51,zombifiED,,0,0,0,,{\blur2\fad(200,350)}But I can't
+Dialogue: 0,0:25:56.51,0:25:59.14,zombifiED,,0,0,0,,{\blur2\fad(200,350)}Love is new to me
+Dialogue: 0,0:26:07.32,0:26:09.90,zombifiED,,0,0,0,,{\blur2\fad(200,350)}Love is new to me
+Comment: 0,0:00:26.01,0:00:27.05,Zombie OP the Dead,,0,0,0,,{OP starts here}
+Comment: 0,0:24:40.08,0:24:40.13,zombifiED,,0,0,0,,{The Beginning of the End[ing]}
+
