@@ -1,0 +1,894 @@
+[Script Info]
+Title: Moyashimon Returns 03
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1920
+YCbCr Matrix: TV.709
+Video Aspect Ratio: c1.77778
+ScaledBorderAndShadow: yes
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,LTFinnegan Medium,75,&H00FFFFFF,&H0000F0FF,&H00000000,&H85000000,0,0,0,0,100,100,0,0,1,3.4,0.8,2,220,220,55,0
+Style: DialogueB,laCartoonerie,65,&H00FFFFFF,&H0000F0FF,&H000E4B2C,&H8E000000,-1,0,0,0,100,100,0,0,1,3.8,0.5,2,135,135,55,0
+Style: signs,laCartoonerie,78,&H00FFFFFF,&H0000F0FF,&H000E4B2C,&H00000000,0,0,0,0,100,100,0,0,1,0,0,8,15,15,15,0
+Style: titles,BD Cartoon Shout,68,&H003898E4,&H0000F0FF,&H00707370,&H00000000,-1,0,0,0,100,150,0,0,1,0,0,8,15,15,368,0
+Style: titles bottom layer,BD Cartoon Shout,68,&H32414267,&H0000F0FF,&H32414267,&H00000000,-1,0,0,0,100,150,0,0,1,5.25,0,8,15,15,368,0
+Style: Opening,D3 Streetism,63,&H00C5F7F7,&H000019FF,&H00111115,&H96000000,0,0,0,0,100,100,0,0,1,2.25,1.5,2,15,15,45,1
+Style: Ending - TL,Tellural,53,&H00FFFFFF,&H000019FF,&H32111115,&H96000000,0,0,0,0,100,100,0,0,1,1.95,0,8,15,15,35,1
+Style: Opening 2,D3 Streetism,63,&HFFC5F7F7,&H000019FF,&H6410351A,&H00000000,0,0,0,0,100,100,0,0,1,7.5,0,2,15,15,45,1
+Style: moya,Brady Bunch Remastered,15,&H0012B2ED,&H0000F0FF,&H001114AA,&H00000000,0,0,0,0,1000,1000,0,0,1,7.5,0,5,15,15,15,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 10,0:00:02.42,0:00:03.50,Default,Oikawa,0,0,0,,Why...
+Dialogue: 10,0:00:04.00,0:00:05.67,Default,Sawaki,0,0,0,,Oh, Oikawa.
+Dialogue: 10,0:00:05.67,0:00:07.17,Default,Misato,0,0,0,,You came just in time.
+Dialogue: 10,0:00:07.17,0:00:09.51,Default,Misato,0,0,0,,Looks like there's no way to tell what it is if we can't get in from here.
+Dialogue: 10,0:00:10.14,0:00:11.51,Default,Oikawa,0,0,0,,You believe me?
+Dialogue: 10,0:00:11.85,0:00:13.93,Default,Kawahama,0,0,0,,Just come over here, Leader.
+Dialogue: 10,0:00:13.93,0:00:15.89,Default,Misato,0,0,0,,We didn't know about this opening, either.
+Dialogue: 10,0:00:16.47,0:00:18.27,Default,Misato,0,0,0,,We'll never get anywhere without you.
+Dialogue: 10,0:00:18.27,0:00:22.15,Default,Sawaki,0,0,0,,I wonder if there's some trick to this wall, like those puzzle boxes?
+Dialogue: 10,0:00:22.15,0:00:26.44,Default,Misato,0,0,0,,I don't know, but usually, these things are simple once you get them open.
+Dialogue: 10,0:00:24.44,0:00:25.61,Default,,0,0,0,,{\an8}...you believe me?
+Dialogue: 10,0:00:29.95,0:00:32.24,Default,Misato,0,0,0,,Whoa, what are you doing?!
+Dialogue: 10,0:00:32.24,0:00:33.74,Default,,0,0,0,,How annoying! Get off of me!
+Dialogue: 10,0:00:35.95,0:00:38.25,Default,Oikawa,0,0,0,,Oh man! I'm really hungry.
+Dialogue: 10,0:00:39.21,0:00:41.29,Default,Oikawa,0,0,0,,Let's go eat, men!
+Dialogue: 10,0:00:41.29,0:00:43.13,Default,All,0,0,0,,Shut up!
+Dialogue: 10,0:00:45.09,0:00:49.38,Default,Itsuki,0,0,0,,Sawaki Souemon Tadayasu is the second son of a yeast factory owner,
+Dialogue: 10,0:00:49.38,0:00:51.72,Default,Itsuki,0,0,0,,and has just started college this spring.
+Dialogue: 10,0:00:51.72,0:00:55.81,Default,Itsuki,0,0,0,,He has a special ability which allows him to see microbes with the naked eye.
+Dialogue: 10,0:00:55.81,0:00:57.14,Default,Itsuki,0,0,0,,Isn't that amazing?
+Dialogue: 10,0:00:58.27,0:01:00.39,DialogueB,Oryzae,0,0,0,,Oikawa doesn't know about it yet, though.
+Dialogue: 10,0:01:00.39,0:01:02.02,DialogueB,Cerevisiae,0,0,0,,Really? You're keeping it a secret?
+Dialogue: 10,0:02:38.70,0:02:42.79,Default,Hasegawa,0,0,0,,You said my marriage could wait until I get some results from my research.
+Dialogue: 10,0:02:43.20,0:02:44.83,Default,Dad,0,0,0,,{\i1}Then, if I may ask,
+Dialogue: 10,0:02:44.83,0:02:47.29,Default,Dad,0,0,0,,{\i1}when are these results going to show up?
+Dialogue: 10,0:02:47.75,0:02:50.09,Default,Hasegawa,0,0,0,,But a promise is a promise.
+Dialogue: 10,0:02:50.09,0:02:53.17,Default,Hasegawa,0,0,0,,I have no intention of quitting school just yet.
+Dialogue: 10,0:02:53.17,0:02:56.34,Default,Dad,0,0,0,,{\i1}Then I have an idea as well.
+Dialogue: 10,0:02:57.72,0:02:59.35,Default,Hasegawa,0,0,0,,This isn't good.
+Dialogue: 10,0:03:05.06,0:03:08.44,Default,Voice,0,0,0,,Please leave a message after the tone.
+Dialogue: 10,0:03:09.19,0:03:12.07,Default,Sawaki,0,0,0,,Hasegawa, please get here soon!
+Dialogue: 10,0:03:12.07,0:03:14.90,Default,Oikawa,0,0,0,,There's something we want to ask you!
+Dialogue: 10,0:03:15.28,0:03:18.41,Default,Sawaki,0,0,0,,We're being forced to work for the soybean team even though we're on the rice team!
+Dialogue: 10,0:03:21.08,0:03:22.41,Default,Mutou,0,0,0,,An opening?
+Dialogue: 10,0:03:22.41,0:03:25.41,Default,Mutou,0,0,0,,I don't know anything about that. What opening?
+Dialogue: 10,0:03:26.33,0:03:28.29,Default,Mutou,0,0,0,,Hey! Don't stop working!
+Dialogue: 10,0:03:29.83,0:03:34.13,Default,Kawahama,0,0,0,,You think it's a secret lab of Itsuki's or something, right, Oikawa?
+Dialogue: 10,0:03:34.13,0:03:37.93,Default,Oikawa,0,0,0,,I think Yuuki knows something,
+Dialogue: 10,0:03:38.26,0:03:40.68,Default,Oikawa,0,0,0,,about what's underground, if not about the opening.
+Dialogue: 10,0:03:46.14,0:03:49.94,Default,Oikawa,0,0,0,,And I get the feeling Hasegawa knows something, too.
+Dialogue: 10,0:03:50.52,0:03:52.98,Default,Mutou,0,0,0,,Speaking of Haruka, she's not here yet.
+Dialogue: 10,0:03:52.98,0:03:54.44,Default,Sawaki,0,0,0,,I left her a voicemail.
+Dialogue: 10,0:03:55.24,0:03:56.57,Default,Oikawa,0,0,0,,She's coming, right?
+Dialogue: 10,0:03:56.57,0:03:59.45,Default,,0,0,0,,I hope she gets here soon.
+Dialogue: 10,0:03:59.45,0:04:02.49,Default,Hasegawa,0,0,0,,They've got to be able to handle things themselves,
+Dialogue: 10,0:04:02.49,0:04:05.12,Default,Hasegawa,0,0,0,,in case I get forced to go back someday.
+Dialogue: 10,0:04:06.66,0:04:08.83,Default,Mutou,0,0,0,,Hey, Misato, you're empty-handed!
+Dialogue: 10,0:04:08.83,0:04:10.75,Default,Mutou,0,0,0,,Carry those miso balls!
+Dialogue: 10,0:04:10.75,0:04:12.21,Default,Misato,0,0,0,,Going out for a smoke.
+Dialogue: 10,0:04:19.59,0:04:25.27,Default,Misato,0,0,0,,Sawaki will have to tell the microbe killer the truth sooner or later.
+Dialogue: 10,0:04:25.27,0:04:26.77,Default,Misato,0,0,0,,Oh well, I'm sure he can do it.
+Dialogue: 10,0:04:28.60,0:04:30.77,Default,Misato,0,0,0,,They seem to get along well.
+Dialogue: 10,0:04:36.28,0:04:39.78,Default,Misato,0,0,0,,Oh, yeah, I need to carry the miso balls. Break's over...
+Dialogue: 10,0:04:42.62,0:04:44.53,Default,Hasegawa,0,0,0,,I just came to see how things were going.
+Dialogue: 10,0:04:44.53,0:04:46.20,Default,Hasegawa,0,0,0,,Looks like you guys have things under control.
+Dialogue: 10,0:04:51.87,0:04:53.00,Default,Hasegawa,0,0,0,,I leave it in your hands.
+Dialogue: 10,0:04:57.88,0:04:59.80,Default,Sawaki,0,0,0,,Hasegawa's still not here.
+Dialogue: 10,0:05:00.09,0:05:02.55,Default,Misato,0,0,0,,She was here, but she left... I think.
+Dialogue: 10,0:05:02.55,0:05:04.14,Default,All,0,0,0,,What?!
+Dialogue: 10,0:05:04.14,0:05:04.97,Default,Sawaki,0,0,0,,She was here?
+Dialogue: 10,0:05:06.89,0:05:09.68,Default,Oikawa,0,0,0,,I wanted to ask her about the opening.
+Dialogue: 10,0:05:09.68,0:05:12.10,Default,Mutou,0,0,0,,Haruka's probably pretty busy, too.
+Dialogue: 10,0:05:12.56,0:05:16.69,Default,Mutou,0,0,0,,Come on! Without Haruka, we've gotta keep moving or it'll never get done!
+Dialogue: 10,0:05:19.36,0:05:20.86,Default,Oikawa,0,0,0,,I'll show you!
+Dialogue: 10,0:05:21.28,0:05:23.41,DialogueB,Oryzae,0,0,0,,Oikawa's working hard!
+Dialogue: 10,0:05:23.41,0:05:25.49,DialogueB,Oryzae,0,0,0,,Better work hard, too, Tadayasu!
+Dialogue: 10,0:05:25.45,0:05:26.12,Default,Sawaki,0,0,0,,Shut up.
+Dialogue: 10,0:05:28.41,0:05:32.62,DialogueB,Sojae,0,0,0,,Today in the fermentation cellar, they're making rice malt miso.
+Dialogue: 10,0:05:32.62,0:05:34.83,DialogueB,Oryzae,0,0,0,,The difference between this and making soy sauce
+Dialogue: 10,0:05:34.83,0:05:37.17,DialogueB,Oryzae,0,0,0,,is when the soybeans and malt are mixed together.
+Dialogue: 10,0:05:39.67,0:05:43.38,DialogueB,Sojae,0,0,0,,Cover it up, you moldy little chicken shits!
+Dialogue: 10,0:05:43.18,0:05:45.01,DialogueB,All,0,0,0,,{\an8}Sir, yes, sir!
+Dialogue: 10,0:05:43.38,0:05:48.85,DialogueB,Sojae,0,0,0,,Malt is poured over rice that's been steamed in a steaming basket to make rice malt.
+Dialogue: 10,0:05:49.18,0:05:52.56,DialogueB,Sojae,0,0,0,,The amount of rice malt used in proportion to the amount of soybeans
+Dialogue: 10,0:05:52.56,0:05:55.98,DialogueB,Sojae,0,0,0,,determines how sweet or sharp the miso will be.
+Dialogue: 10,0:05:55.98,0:05:58.86,DialogueB,Oryzae,0,0,0,,This time we're making a type called 100% malt,
+Dialogue: 10,0:05:58.86,0:06:02.95,DialogueB,Oryzae,0,0,0,,a sweet, mild miso made with equal amounts of soybeans and rice malt.
+Dialogue: 10,0:06:03.61,0:06:08.53,DialogueB,Sojae,0,0,0,,The beans are soaked in water during preliminary preparations, until they double in size.
+Dialogue: 10,0:06:05.91,0:06:14.46,DialogueB,Text,0,0,0,,{\an8}Occupied
+Dialogue: 10,0:06:08.53,0:06:14.46,DialogueB,Sojae,0,0,0,,Using an equal quantity of rice malt means we would need twice as many soybeans.
+Dialogue: 10,0:06:15.17,0:06:17.38,DialogueB,Sojae,0,0,0,,Next we burst it, boys!
+Dialogue: 10,0:06:17.38,0:06:18.88,DialogueB,All,0,0,0,,Sir, yes, sir!
+Dialogue: 10,0:06:18.88,0:06:23.22,DialogueB,Sojae,0,0,0,,Then, once we reach the rice, we "burst" it.
+Dialogue: 10,0:06:23.22,0:06:26.01,DialogueB,Sojae,0,0,0,,That's what we call it when all of us microbes diffuse
+Dialogue: 10,0:06:26.01,0:06:29.22,DialogueB,,0,0,0,,through the rice, right to its center, turning it into rice malt.
+Dialogue: 10,0:06:29.56,0:06:31.47,DialogueB,Oryzae,0,0,0,,By the way, this is how it's written!
+Dialogue: 10,0:06:31.97,0:06:34.52,DialogueB,Sojae,0,0,0,,Meanwhile, the steamed and crushed soybeans
+Dialogue: 10,0:06:34.52,0:06:36.85,DialogueB,Sojae,0,0,0,,are formed into lumps called "miso balls,"
+Dialogue: 10,0:06:36.85,0:06:39.98,DialogueB,Sojae,0,0,0,,and allowed to sit for two weeks to dry the outsides.
+Dialogue: 10,0:06:40.78,0:06:47.74,DialogueB,Oryzae,0,0,0,,Drying the outsides allows microbes that help in making the miso take hold on to the surface,
+Dialogue: 10,0:06:47.74,0:06:50.28,DialogueB,Oryzae,0,0,0,,while lactic acid bacteria work on the insides,
+Dialogue: 10,0:06:50.28,0:06:52.75,DialogueB,Oryzae,0,0,0,,giving the miso its acidic flavor.
+Dialogue: 10,0:06:53.79,0:06:58.92,DialogueB,Sojae,0,0,0,,Once these preparations are done, crushed miso balls, salt, and rice malt are mixed together,
+Dialogue: 10,0:06:58.92,0:07:01.05,DialogueB,Sojae,0,0,0,,and it's finally time to make miso.
+Dialogue: 10,0:07:01.05,0:07:06.63,DialogueB,Oryzae,0,0,0,,Oh, and making the rice malt is timed to match the end of the two-week miso ball preparation.
+Dialogue: 10,0:07:07.97,0:07:11.26,DialogueB,Sojae,0,0,0,,That's the quick version, but there you go. That's how miso is made!
+Dialogue: 10,0:07:11.81,0:07:15.94,Default,Sawaki,0,0,0,,I didn't know you had to stimulate the fermentation of miso.
+Dialogue: 10,0:07:15.94,0:07:18.44,Default,Sawaki,0,0,0,,It takes a lot more work than soy sauce.
+Dialogue: 10,0:07:18.44,0:07:20.86,Default,Oikawa,0,0,0,,Your family owns a mold-starter business and you didn't know that?
+Dialogue: 10,0:07:20.86,0:07:22.11,Default,Oikawa,0,0,0,,And you call yourself Souemon?
+Dialogue: 10,0:07:22.65,0:07:26.49,Default,Sawaki,0,0,0,,I'm just the carefree second son...
+Dialogue: 10,0:07:26.78,0:07:30.49,Default,Itsuki,0,0,0,,There are still many miso producers that make miso
+Dialogue: 10,0:07:30.78,0:07:34.00,Default,Itsuki,0,0,0,,using the ancient Japanese miso ball technique.
+Dialogue: 10,0:07:34.37,0:07:38.75,Default,Itsuki,0,0,0,,Incidentally, I hear Hiyoshi Liquor Store is reopening.
+Dialogue: 10,0:07:38.75,0:07:41.25,Default,Itsuki,0,0,0,,Would anyone like to go visit with me?
+Dialogue: 10,0:07:41.25,0:07:46.26,Default,All,0,0,0,,{\an8}Yes! Me! Me! I'll go!
+Dialogue: 10,0:07:43.13,0:07:46.26,Default,Mutou,0,0,0,,Not until we're finished making the miso balls!
+Dialogue: 10,0:07:51.72,0:07:54.02,Default,Itsuki,0,0,0,,You can come after you finish.
+Dialogue: 10,0:07:56.43,0:07:59.52,Default,Oikawa,0,0,0,,Yuuki is at Hiyoshi Liquor Store.
+Dialogue: 10,0:07:59.90,0:08:01.81,Default,Oikawa,0,0,0,,We might be able to ask him about the opening.
+Dialogue: 10,0:08:02.77,0:08:04.65,Default,Oikawa,0,0,0,,Let's get to work, men!
+Dialogue: 10,0:08:04.65,0:08:05.53,Default,All,0,0,0,,Yeah!
+Dialogue: 10,0:08:06.78,0:08:08.95,Default,Hasegawa,0,0,0,,{\i1}I'm getting nowhere,
+Dialogue: 10,0:08:08.95,0:08:11.53,Default,Hasegawa,0,0,0,,{\i1}in my research, and everything else.
+Dialogue: 10,0:08:12.16,0:08:14.54,Default,Hasegawa,0,0,0,,{\i1}No matter where I try to run,
+Dialogue: 10,0:08:14.83,0:08:17.33,Default,Hasegawa,0,0,0,,{\i1}I'm still just a bird in a cage.
+Dialogue: 10,0:08:18.71,0:08:21.08,DialogueB,Yeast,0,0,0,,Haruka seems down.
+Dialogue: 10,0:08:21.08,0:08:23.59,DialogueB,Yeast,0,0,0,,I really wish she'd look at me again.
+Dialogue: 10,0:08:23.59,0:08:25.59,DialogueB,Yeast,0,0,0,,Cheer up, Haruka!
+Dialogue: 10,0:08:27.22,0:08:29.80,Default,Yuuki,0,0,0,,Welcome to the new Hiyoshi Liquor Store!
+Dialogue: 10,0:08:30.09,0:08:32.55,Default,Yuuki,0,0,0,,This is what my ideal liquor store looks like.
+Dialogue: 10,0:08:34.89,0:08:38.81,Default,Yuuki,0,0,0,,I thought a store that didn't offer a view of the inside might seem harder for people to enter.
+Dialogue: 10,0:08:38.81,0:08:41.56,Default,Yuuki,0,0,0,,I got rid of the curtain and shelves, and widened the entrance.
+Dialogue: 10,0:08:42.23,0:08:44.82,Default,Tomoharu,0,0,0,,Doesn't this big thing cover a lot?
+Dialogue: 10,0:08:45.32,0:08:48.86,Default,Yuuki,0,0,0,,That blocks direct sunlight during the brightest part of the day.
+Dialogue: 10,0:08:48.86,0:08:51.82,Default,Yuuki,0,0,0,,You didn't even know that? Keep your mouth shut, idiot.
+Dialogue: 10,0:08:53.57,0:08:54.78,Default,Yuuki,0,0,0,,Please come in.
+Dialogue: 10,0:08:56.37,0:08:57.58,Default,Oikawa,0,0,0,,Wow!
+Dialogue: 10,0:08:58.16,0:09:01.58,Default,Oikawa,0,0,0,,It does look much bigger and brighter!
+Dialogue: 10,0:09:01.58,0:09:03.67,Default,Sawaki,0,0,0,,R-Really?
+Dialogue: 10,0:09:11.43,0:09:13.05,Default,Kikuji,0,0,0,,Hey there, kiddo.
+Dialogue: 10,0:09:13.97,0:09:17.22,Default,Yuuki,0,0,0,,I thought a town liquor store should be more specialized.
+Dialogue: 10,0:09:18.22,0:09:21.48,Default,Yuuki,0,0,0,,So we've limited or done away with beers sold by the case,
+Dialogue: 10,0:09:21.48,0:09:25.48,Default,Yuuki,0,0,0,,{\q2}and we no longer sell big name sake or other liquors \Nthat can be bought at supermarkets or convenience stores.
+Dialogue: 10,0:09:25.98,0:09:28.99,Default,Tomoharu,0,0,0,,How long do you think this store has supplied those things?
+Dialogue: 10,0:09:29.74,0:09:33.70,Default,Itsuki,0,0,0,,But doesn't that mean you'll have fewer students as customers?
+Dialogue: 10,0:09:33.70,0:09:37.54,Default,Kikuji,0,0,0,,Even though we're close to the school, surprisingly few students come here.
+Dialogue: 10,0:09:37.54,0:09:43.46,Default,Kikuji,0,0,0,,If students have money, they'd rather use it to fill their bellies, not buy alcohol.
+Dialogue: 10,0:09:43.46,0:09:44.88,Default,Yuuki,0,0,0,,Sorry, Sawaki!
+Dialogue: 10,0:09:45.54,0:09:48.34,Default,Sawaki,0,0,0,,Wh-Why are there so many microbes?
+Dialogue: 10,0:09:48.34,0:09:50.63,Default,Yuuki,0,0,0,,The brewery near here is remodeling.
+Dialogue: 10,0:09:50.63,0:09:53.89,Default,Yuuki,0,0,0,,The wood they removed had a good flavor because of the cellar yeast,
+Dialogue: 10,0:09:54.18,0:09:56.64,Default,Yuuki,0,0,0,,so we used it for interior decorating.
+Dialogue: 10,0:09:57.18,0:10:01.64,DialogueB,Oryzae,0,0,0,,Cellar yeast refers to yeasts and other microbes that reside on surfaces in breweries.
+Dialogue: 10,0:10:01.64,0:10:03.48,Default,Yuuki,0,0,0,,Sawaki, are you okay?
+Dialogue: 10,0:10:03.48,0:10:05.65,Default,Sawaki,0,0,0,,I'll try to ignore it. Don't worry about me.
+Dialogue: 10,0:10:06.27,0:10:09.03,Default,Itsuki,0,0,0,,It is true that the town's liquor stores have a disadvantage.
+Dialogue: 10,0:10:09.53,0:10:13.03,Default,Itsuki,0,0,0,,Supermarkets and discount stores sell alcohol at lower prices,
+Dialogue: 10,0:10:13.45,0:10:17.53,Default,Itsuki,0,0,0,,and convenience stores sell all kinds of snacks to eat with the drinks.
+Dialogue: 10,0:10:17.87,0:10:19.16,Default,Yuuki,0,0,0,,That's right!
+Dialogue: 10,0:10:19.16,0:10:20.91,Default,,0,0,0,,Competing head-to-head with them won't work!
+Dialogue: 10,0:10:21.50,0:10:25.04,Default,Yuuki,0,0,0,,That's why, instead of selling rare and premium liquors,
+Dialogue: 10,0:10:25.37,0:10:30.00,Default,Yuuki,0,0,0,,we want to use sake and become the kind of store that'll make people say, "You can find that at Hiyoshi."
+Dialogue: 10,0:10:31.05,0:10:33.26,Default,Yuuki,0,0,0,,There are many types of sake,
+Dialogue: 10,0:10:33.26,0:10:37.97,Default,Yuuki,0,0,0,,so just having lots of types that you don't see in bigger stores gives them a sort of rare feel.
+Dialogue: 10,0:10:38.35,0:10:41.27,Default,Yuuki,0,0,0,,We gave all the product labels a modern pop look.
+Dialogue: 10,0:10:41.27,0:10:45.73,Default,Yuuki,0,0,0,,We'll also share stories about the breweries they came from, and offer samples when possible, too.
+Dialogue: 10,0:10:46.31,0:10:47.02,Default,Mutou,0,0,0,,Samples?!
+Dialogue: 10,0:10:47.56,0:10:48.86,Default,Misato,0,0,0,,People can try the drinks?
+Dialogue: 10,0:10:48.86,0:10:50.40,Default,Kawahama,0,0,0,,We'll have to drop in more often.
+Dialogue: 10,0:10:51.03,0:10:55.40,Default,Yuuki,0,0,0,,The ultimate goal is to help customers find their favorite bottle,
+Dialogue: 10,0:10:55.70,0:10:59.16,Default,Yuuki,0,0,0,,but first and foremost, I want this to be a store people can easily walk into.
+Dialogue: 10,0:11:01.66,0:11:05.79,Default,Tomoharu,0,0,0,,But that's no different from the sake tasting corners with sommeliers at department stores.
+Dialogue: 10,0:11:05.79,0:11:07.42,Default,Tomoharu,0,0,0,,It's not unusual at all.
+Dialogue: 10,0:11:07.42,0:11:10.42,Default,Tomoharu,0,0,0,,There are liquor stores all over town that offer samples.
+Dialogue: 10,0:11:10.75,0:11:12.63,Default,Yuuki,0,0,0,,Oh, there are?
+Dialogue: 10,0:11:12.63,0:11:13.97,Default,Yuuki,0,0,0,,Then start doing the same.
+Dialogue: 10,0:11:13.97,0:11:15.17,Default,Tomoharu,0,0,0,,Do your research!
+Dialogue: 10,0:11:15.17,0:11:17.43,Default,Yuuki,0,0,0,,I didn't know! I'm a minor!
+Dialogue: 10,0:11:19.22,0:11:20.43,Default,Tomoharu,0,0,0,,What?
+Dialogue: 10,0:11:20.64,0:11:25.18,Default,Yuuki,0,0,0,,This week, we'll be featuring my family's brewery in "This Week's Owner's Recommendation."
+Dialogue: 10,0:11:25.73,0:11:28.27,Default,Yuuki,0,0,0,,Starting today, I'd like you to visit breweries all around Japan
+Dialogue: 10,0:11:28.27,0:11:31.19,Default,Yuuki,0,0,0,,and send back information on the good ones each week.
+Dialogue: 10,0:11:31.52,0:11:33.69,Default,Yuuki,0,0,0,,Be sure to talk to the workers in each brewery.
+Dialogue: 10,0:11:34.03,0:11:38.20,Default,Yuuki,0,0,0,,If you hear any interesting info, it will be easier for us to sell their products.
+Dialogue: 10,0:11:39.57,0:11:41.20,Default,Yuuki,0,0,0,,I'll give you one year.
+Dialogue: 10,0:11:41.20,0:11:42.12,Default,Yuuki,0,0,0,,Off you go!
+Dialogue: 10,0:11:42.12,0:11:42.95,Default,Tomoharu,0,0,0,,What?!
+Dialogue: 10,0:11:43.33,0:11:46.96,Default,Itsuki,0,0,0,,I see. It is faster to learn through doing.
+Dialogue: 10,0:11:49.33,0:11:52.34,Default,Mutou,0,0,0,,Yuuki, you've totally taken the lead in this store!
+Dialogue: 10,0:11:52.34,0:11:53.96,Default,Sawaki,0,0,0,,Kei, since when...
+Dialogue: 10,0:11:54.26,0:11:56.80,Default,Kikuji,0,0,0,,That may indeed be a good idea.
+Dialogue: 10,0:11:56.80,0:11:58.97,Default,Kikuji,0,0,0,,If we kept running this store like before, it would never last.
+Dialogue: 10,0:11:59.76,0:12:03.97,Default,Kikuji,0,0,0,,And you always said you wanted to become a TV star, but you've never done anything about it.
+Dialogue: 10,0:12:04.35,0:12:05.60,Default,All,0,0,0,,A TV star?!
+Dialogue: 10,0:12:06.52,0:12:07.98,Default,Tomoharu,0,0,0,,Don't tell them that, Grandpa...
+Dialogue: 10,0:12:08.39,0:12:12.40,Default,Kikuji,0,0,0,,You're working at this store, so get your attitude in line and work!
+Dialogue: 10,0:12:12.40,0:12:14.48,Default,Tomoharu,0,0,0,,But I'm still doing my skin care routine!
+Dialogue: 10,0:12:14.48,0:12:17.11,Default,Sawaki,0,0,0,,Want to ask Kei about the you-know-what?
+Dialogue: 10,0:12:17.11,0:12:19.07,Default,Oikawa,0,0,0,,No. I'll work it out myself.
+Dialogue: 10,0:12:19.07,0:12:20.49,Default,Sawaki,0,0,0,,Oikawa!
+Dialogue: 10,0:12:20.49,0:12:22.99,Default,Sawaki,0,0,0,,Yourself? Aren't we a team?
+Dialogue: 10,0:12:23.58,0:12:26.50,Default,Itsuki,0,0,0,,I'm going to have a drink. You all head on back.
+Dialogue: 10,0:12:27.50,0:12:28.62,Default,Sawaki,0,0,0,,Oikawa!
+Dialogue: 10,0:12:38.09,0:12:39.43,Default,Sawaki,0,0,0,,Oikawa!
+Dialogue: 10,0:12:40.89,0:12:42.72,DialogueB,Oryzae,0,0,0,,It's Tadayasu!
+Dialogue: 10,0:12:42.72,0:12:46.02,DialogueB,Oryzae,0,0,0,,Tadayasu, Haruka seems sort of down.
+Dialogue: 10,0:12:46.81,0:12:48.02,Default,Sawaki,0,0,0,,Hasegawa's here?
+Dialogue: 10,0:12:53.52,0:12:58.28,Default,Oikawa,0,0,0,,Do you know what's under this school, or about any openings that lead there?
+Dialogue: 10,0:12:58.28,0:12:58.90,Default,Hasegawa,0,0,0,,Openings?
+Dialogue: 10,0:12:59.36,0:13:02.11,Default,Oikawa,0,0,0,,You don't know, either?
+Dialogue: 10,0:13:02.11,0:13:04.41,Default,Hasegawa,0,0,0,,I've never heard of anything underground.
+Dialogue: 10,0:13:05.08,0:13:08.54,Default,Sawaki,0,0,0,,If Hasegawa doesn't even know, then maybe it really is a secret.
+Dialogue: 10,0:13:09.21,0:13:11.54,Default,Sawaki,0,0,0,,I guess we'll have to ask the professor.
+Dialogue: 10,0:13:12.67,0:13:13.54,Default,Oikawa,0,0,0,,Hasegawa...
+Dialogue: 10,0:13:13.96,0:13:18.17,Default,Itsuki,0,0,0,,What is the research that food researchers desire the most?
+Dialogue: 10,0:13:18.71,0:13:21.55,Default,Oikawa,0,0,0,,The professor asked me that.
+Dialogue: 10,0:13:21.55,0:13:22.80,Default,Hasegawa,0,0,0,,Hmm...
+Dialogue: 10,0:13:22.80,0:13:25.76,Default,Hasegawa,0,0,0,,Assuming that, by what we want to do the most,
+Dialogue: 10,0:13:26.31,0:13:29.18,Default,Hasegawa,0,0,0,,he meant something we can't actually do...
+Dialogue: 10,0:13:29.60,0:13:32.94,Default,Hasegawa,0,0,0,,Thinking like the professor would, I'd say experimenting on humans.
+Dialogue: 10,0:13:40.19,0:13:44.45,Default,Hasegawa,0,0,0,,The results you get from experimenting on mice are only the results for mice.
+Dialogue: 10,0:13:44.45,0:13:47.58,Default,Hasegawa,0,0,0,,So I'm just thinking in extremes, like the professor might.
+Dialogue: 10,0:13:48.04,0:13:56.71,Default,Hasegawa,0,0,0,,But if I had to give a reason for it, experiments on mice are conducted to test the safety or danger of products.
+Dialogue: 10,0:13:56.71,0:14:02.42,Default,Hasegawa,0,0,0,,Even if one product is safe, we don't know if it's still safe when combined with something else.
+Dialogue: 10,0:14:03.76,0:14:09.68,Default,Hasegawa,0,0,0,,Some time ago, it was found that mixing preservatives in vitamin drinks produced toxins.
+Dialogue: 10,0:14:10.39,0:14:12.06,Default,Hasegawa,0,0,0,,Keeping that line of thinking,
+Dialogue: 10,0:14:12.06,0:14:15.73,Default,Hasegawa,0,0,0,,for instance, some say that long-term experiments are being conducted
+Dialogue: 10,0:14:15.73,0:14:20.23,Default,Hasegawa,0,0,0,,to quietly test the effects of marketed food additives on humans.
+Dialogue: 10,0:14:20.99,0:14:24.07,Default,Hasegawa,0,0,0,,But I'm only thinking in extremes, so don't...
+Dialogue: 10,0:14:27.45,0:14:28.66,Default,Oikawa,0,0,0,,It's open.
+Dialogue: 10,0:14:28.66,0:14:30.33,Default,Hasegawa,0,0,0,,I'm surprised...
+Dialogue: 10,0:14:30.33,0:14:32.08,Default,Hasegawa,0,0,0,,I really didn't know this was here.
+Dialogue: 10,0:14:33.25,0:14:35.75,Default,Kawahama,0,0,0,,This saves us the trouble of breaking down the wall.
+Dialogue: 10,0:14:36.42,0:14:39.84,Default,Hasegawa,0,0,0,,What do you suppose this opening is, Oikawa?
+Dialogue: 10,0:14:39.84,0:14:42.97,Default,Oikawa,0,0,0,,Honestly, I have no idea,
+Dialogue: 10,0:14:42.97,0:14:47.80,Default,Oikawa,0,0,0,,but I was thinking Professor Itsuki may be using an old underground military facility
+Dialogue: 10,0:14:47.80,0:14:51.02,Default,Oikawa,0,0,0,,to conduct some sort of scary experiment.
+Dialogue: 10,0:14:51.35,0:14:54.39,Default,Kawahama,0,0,0,,It wouldn't surprise me if he was.
+Dialogue: 10,0:14:54.39,0:14:57.52,Default,Hasegawa,0,0,0,,Do you think that because I was talking about human experiments?
+Dialogue: 10,0:14:57.73,0:15:02.28,Default,Oikawa,0,0,0,,There was nothing in the university records about the military using any facilities here as research labs.
+Dialogue: 10,0:15:02.86,0:15:05.78,Default,Oikawa,0,0,0,,Yet there were records of a parade ground and anti-aircraft artillery,
+Dialogue: 10,0:15:06.03,0:15:09.78,Default,Oikawa,0,0,0,,and we know the professor did research on aviation fuel.
+Dialogue: 10,0:15:10.12,0:15:14.87,Default,Oikawa,0,0,0,,So I thought he must've done some other kind of research here, too.
+Dialogue: 10,0:15:16.08,0:15:20.29,Default,Mutou,0,0,0,,It does seem like there's a lot about the professor's research that we don't know.
+Dialogue: 10,0:15:20.96,0:15:23.92,Default,Mutou,0,0,0,,It wouldn't surprise me if there is something underground.
+Dialogue: 10,0:15:23.92,0:15:24.88,Default,Misato,0,0,0,,What do you want to do?
+Dialogue: 10,0:15:24.88,0:15:27.68,Default,,0,0,0,,Itsuki and or even Yuuki might be down there now.
+Dialogue: 10,0:15:28.09,0:15:32.64,Default,Oikawa,0,0,0,,After all the investigating I've done and having heard what Hasegawa said, honestly,
+Dialogue: 10,0:15:32.64,0:15:35.35,Default,Oikawa,0,0,0,,I'm wondering if I'd be better off not knowing.
+Dialogue: 10,0:15:35.35,0:15:39.94,Default,Oikawa,0,0,0,,But if I'm going to have regrets whether I find out or not, then I'd rather I did.
+Dialogue: 10,0:15:40.44,0:15:42.02,Default,Oikawa,0,0,0,,I want to know!
+Dialogue: 10,0:15:50.74,0:15:52.95,Default,Kawahama,0,0,0,,It's just a crazy idea, but...
+Dialogue: 10,0:15:53.62,0:15:57.46,Default,Kawahama,0,0,0,,Remember when Aya was talking about the legends of this school?
+Dialogue: 10,0:15:57.46,0:16:03.46,Default,Misato,0,0,0,,Oh, like the stories about students suddenly disappearing, and that thing about the lake?
+Dialogue: 10,0:16:03.75,0:16:04.96,Default,Sawaki,0,0,0,,Now that you mention it,
+Dialogue: 10,0:16:04.96,0:16:09.97,Default,,0,0,0,,I heard the foundation of the windmill on the lake is the same one as a building the military once used.
+Dialogue: 10,0:16:09.97,0:16:12.14,Default,Sawaki,0,0,0,,Oikawa said she found it in the university records.
+Dialogue: 10,0:16:13.01,0:16:15.27,Default,Mutou,0,0,0,,When you add that to the equation...
+Dialogue: 10,0:16:15.27,0:16:18.48,Default,Hasegawa,0,0,0,,Why would you add something that stupid to the equation?
+Dialogue: 10,0:16:31.87,0:16:32.74,Default,Sawaki,0,0,0,,Yeast?
+Dialogue: 10,0:16:43.67,0:16:45.84,Default,Itsuki,0,0,0,,I see you're all together...
+Dialogue: 10,0:16:46.42,0:16:49.17,Default,Itsuki,0,0,0,,I guess I should have shut the door.
+Dialogue: 10,0:16:49.17,0:16:50.84,Default,Oikawa,0,0,0,,P-Professor...
+Dialogue: 10,0:16:51.22,0:16:52.97,Default,Oikawa,0,0,0,,What's down there?
+Dialogue: 10,0:16:55.18,0:16:58.10,Default,Itsuki,0,0,0,,Come on. I'll show you.
+Dialogue: 10,0:17:06.90,0:17:10.07,Default,Itsuki,0,0,0,,The temperature is stable underground...
+Dialogue: 10,0:17:10.07,0:17:17.75,Default,Itsuki,0,0,0,,So I made some wort last summer, added wild yeast, and brought it down here to ferment.
+Dialogue: 10,0:17:17.75,0:17:19.83,Default,Itsuki,0,0,0,,In the case of top-fermented beer,
+Dialogue: 10,0:17:19.83,0:17:24.17,Default,Itsuki,0,0,0,,the ideal temperature for the yeast to do its work is between 10 and 25 degrees Celsius.
+Dialogue: 10,0:17:24.17,0:17:28.17,Default,Itsuki,0,0,0,,And since underground temperatures stay in that range even throughout summer...
+Dialogue: 10,0:17:28.17,0:17:31.68,Default,Itsuki,0,0,0,,See? The beer's done, no problem.
+Dialogue: 10,0:17:32.80,0:17:34.35,Default,Mutou,0,0,0,,Can we have some?
+Dialogue: 10,0:17:34.35,0:17:37.43,Default,Itsuki,0,0,0,,Certainly. But you'll drink it all, won't you, Mutou?
+Dialogue: 10,0:17:38.10,0:17:40.93,Default,Itsuki,0,0,0,,That's why I wanted to keep this place a secret.
+Dialogue: 10,0:17:41.27,0:17:44.94,Default,Itsuki,0,0,0,,But recently it's been getting cold at night, so I guess you won't drink too much.
+Dialogue: 10,0:17:45.19,0:17:46.90,Default,Mutou,0,0,0,,I don't know about that...
+Dialogue: 10,0:17:46.90,0:17:49.19,Default,Itsuki,0,0,0,,Come on over, everyone.
+Dialogue: 10,0:17:50.49,0:17:52.95,Default,Oikawa,0,0,0,,Beer? That's it?
+Dialogue: 10,0:17:53.45,0:17:55.45,Default,Itsuki,0,0,0,,This is a malt cellar.
+Dialogue: 10,0:17:55.45,0:17:58.41,Default,Itsuki,0,0,0,,I'm thinking of preparing some sake here.
+Dialogue: 10,0:17:58.41,0:17:59.75,Default,Oikawa,0,0,0,,A malt cellar?
+Dialogue: 10,0:17:59.75,0:18:02.46,Default,Yuuki,0,0,0,,Amazing, isn't it? I was surprised, too.
+Dialogue: 10,0:18:04.71,0:18:05.83,Default,Oikawa,0,0,0,,But that's...
+Dialogue: 10,0:18:06.38,0:18:10.42,Default,Oikawa,0,0,0,,Professor, what exactly is this underground passage?
+Dialogue: 10,0:18:10.42,0:18:14.34,Default,Yuuki,0,0,0,,It was originally Hiyoshi Liquor's malt cellar and storeroom.
+Dialogue: 10,0:18:14.72,0:18:16.85,Default,Oikawa,0,0,0,,H-Hiyoshi Liquor?
+Dialogue: 10,0:18:16.85,0:18:20.35,Default,Oikawa,0,0,0,,The Hiyoshi Liquor Store used to be a brewery.
+Dialogue: 10,0:18:20.35,0:18:23.60,Default,Yuuki,0,0,0,,The grandfather closed the brewery and started the liquor store.
+Dialogue: 10,0:18:24.19,0:18:28.44,Default,Itsuki,0,0,0,,Malt cellars and storehouses like this were often constructed
+Dialogue: 10,0:18:28.44,0:18:32.61,Default,Ituuki,0,0,0,,beneath breweries and fermenting facilities built on good, solid ground.
+Dialogue: 10,0:18:33.15,0:18:39.12,Default,Itsuki,0,0,0,,You don't see them much anymore, though, due to issues with property lines and such.
+Dialogue: 10,0:18:39.66,0:18:45.04,Default,Itsuki,0,0,0,,Fortunately, Hiyoshi's underground areas extended to this campus, so it was able to remain here.
+Dialogue: 10,0:18:45.04,0:18:48.88,Default,Oikawa,0,0,0,,You mean this and all the other routes are...
+Dialogue: 10,0:18:49.13,0:18:53.67,Default,Itsuki,0,0,0,,The opening at Hiyoshi's end was just connected to this one in its construction.
+Dialogue: 10,0:18:53.67,0:18:56.89,Default,Itsuki,0,0,0,,Though, this is the only route we can still use.
+Dialogue: 10,0:18:56.89,0:19:03.27,Default,Itsuki,0,0,0,,Oh, but this route leads to Hiyoshi's secret nighttime bar that you've all visited once before,
+Dialogue: 10,0:19:03.27,0:19:05.10,Default,Itsuki,0,0,0,,so you mustn't use it.
+Dialogue: 10,0:19:21.58,0:19:22.83,Default,Sawaki,0,0,0,,Everyone's drinking.
+Dialogue: 10,0:19:23.83,0:19:27.00,Default,Oikawa,0,0,0,,I'm hopeless, aren't I?
+Dialogue: 10,0:19:27.92,0:19:30.34,Default,Oikawa,0,0,0,,Getting all excited on my own...
+Dialogue: 10,0:19:30.34,0:19:32.96,Default,Oikawa,0,0,0,,And it turned out to be just a simple passageway.
+Dialogue: 10,0:19:34.80,0:19:38.93,Default,Oikawa,0,0,0,,Sawaki, I apologize for dragging you along and putting you through all that.
+Dialogue: 10,0:19:39.43,0:19:41.39,Default,Sawaki,0,0,0,,That's what was bothering you?
+Dialogue: 10,0:19:41.93,0:19:44.93,Default,Sawaki,0,0,0,,Hey, anyone would get curious if they saw an opening like that.
+Dialogue: 10,0:19:50.94,0:19:53.94,Default,Sawaki,0,0,0,,Oikawa... maybe I'm the one who should apologize.
+Dialogue: 10,0:19:57.95,0:20:00.07,Default,Sawaki,0,0,0,,There's something I've been hiding from you.
+Dialogue: 10,0:20:00.07,0:20:02.20,Default,Sawaki,0,0,0,,The professor and all the others know about it, too.
+Dialogue: 10,0:20:02.87,0:20:06.29,Default,Sawaki,0,0,0,,You're the only one I haven't told.
+Dialogue: 10,0:20:08.21,0:20:09.12,Default,Sawaki,0,0,0,,I'll tell you now.
+Dialogue: 10,0:20:09.58,0:20:10.96,Default,Sawaki,0,0,0,,Come with me, Oikawa.
+Dialogue: 10,0:21:50.48,0:21:52.94,DialogueB,All,0,0,0,,Microbe Theater Returns!
+Dialogue: 10,0:21:56.77,0:21:59.74,DialogueB,Oryzae,0,0,0,,It sure is hard for humans to make miso.
+Dialogue: 10,0:21:59.74,0:22:02.11,DialogueB,Sojae,0,0,0,,All they're doing is preparing it.
+Dialogue: 10,0:22:02.11,0:22:05.28,DialogueB,Sojae,0,0,0,,We microbes are the ones who actually make the miso.
+Dialogue: 10,0:22:05.28,0:22:06.78,DialogueB,Oryzae,0,0,0,,That's true!
+Dialogue: 10,0:22:07.24,0:22:10.50,DialogueB,Sojae,0,0,0,,Miso itself has a very long history.
+Dialogue: 10,0:22:10.50,0:22:13.75,DialogueB,Sojae,0,0,0,,There are theories that it was brought over from China,
+Dialogue: 10,0:22:13.75,0:22:15.54,DialogueB,Sojae,0,0,0,,but records of life in the Jomon era
+Dialogue: 10,0:22:15.88,0:22:20.21,DialogueB,Sojae,0,0,0,,have shown that people back then had already made something called "Jomon miso" from acorns.
+Dialogue: 10,0:22:20.76,0:22:22.47,DialogueB,Sojae,0,0,0,,Records of the Asuka period
+Dialogue: 10,0:22:22.47,0:22:27.30,DialogueB,Sojae,0,0,0,,mention something called "mishou," the product that would come to be known as "miso."
+Dialogue: 10,0:22:27.30,0:22:31.14,DialogueB,Sojae,0,0,0,,It's said that the name "miso" was derived from this "mishou"...
+Dialogue: 10,0:22:33.89,0:22:36.94,DialogueB,Sojae,0,0,0,,But the character used to write the "so" in "miso"
+Dialogue: 10,0:22:36.94,0:22:39.11,DialogueB,Sojae,0,0,0,,is not used anywhere else.
+Dialogue: 10,0:22:39.11,0:22:41.49,DialogueB,Sojae,0,0,0,,It was invented just for miso!
+Dialogue: 10,0:22:42.03,0:22:45.16,DialogueB,Oryzae,0,0,0,,Expect no less of the fermented goods we brew!
+Dialogue: 10,0:22:45.16,0:22:47.96,DialogueB,Oryzae,0,0,0,,We'll keep brewing up the good stuff from now on!
+Dialogue: 10,0:22:47.96,0:22:49.95,DialogueB,Oryzae,0,0,0,,Yeah!
+Dialogue: 1,0:20:29.23,0:20:31.10,Ending - TL,,0,0,0,,{\blur1.5}Oryzae, sojae, japanicus
+Dialogue: 0,0:20:29.23,0:20:31.10,Ending - TL,,0,0,0,,{\blur4.5}Oryzae, sojae, japanicus
+Dialogue: 1,0:20:31.10,0:20:33.19,Ending - TL,,0,0,0,,{\blur1.5}Sinensis is a parasite of bugs
+Dialogue: 0,0:20:31.10,0:20:33.19,Ending - TL,,0,0,0,,{\blur4.5}Sinensis is a parasite of bugs
+Dialogue: 1,0:20:33.48,0:20:37.19,Ending - TL,,0,0,0,,{\blur1.5}Aceti produces acetic acid and makes ethanol
+Dialogue: 0,0:20:33.48,0:20:37.19,Ending - TL,,0,0,0,,{\blur4.5}Aceti produces acetic acid and makes ethanol
+Dialogue: 1,0:20:37.69,0:20:39.78,Ending - TL,,0,0,0,,{\blur1.5}Casei, sake, coli, cremoris
+Dialogue: 0,0:20:37.69,0:20:39.78,Ending - TL,,0,0,0,,{\blur4.5}Casei, sake, coli, cremoris
+Dialogue: 1,0:20:39.78,0:20:41.74,Ending - TL,,0,0,0,,{\blur1.5}Versatilis makes it red
+Dialogue: 0,0:20:39.78,0:20:41.74,Ending - TL,,0,0,0,,{\blur4.5}Versatilis makes it red
+Dialogue: 1,0:20:41.95,0:20:45.16,Ending - TL,,0,0,0,,{\blur1.5}Cholerae looks like a jelly bean
+Dialogue: 0,0:20:41.95,0:20:45.16,Ending - TL,,0,0,0,,{\blur4.5}Cholerae looks like a jelly bean
+Dialogue: 1,0:20:46.20,0:20:50.17,Ending - TL,,0,0,0,,{\blur1.5}It's all about a really tiny world, invisible to the eye
+Dialogue: 0,0:20:46.20,0:20:50.17,Ending - TL,,0,0,0,,{\blur4.5}It's all about a really tiny world, invisible to the eye
+Dialogue: 1,0:20:50.21,0:20:55.96,Ending - TL,,0,0,0,,{\blur1.5}But I'm sure it's all important work
+Dialogue: 0,0:20:50.21,0:20:55.96,Ending - TL,,0,0,0,,{\blur4.5}But I'm sure it's all important work
+Dialogue: 1,0:20:56.84,0:21:00.55,Ending - TL,,0,0,0,,{\blur1.5}I kind of want to take a look
+Dialogue: 0,0:20:56.84,0:21:00.55,Ending - TL,,0,0,0,,{\blur4.5}I kind of want to take a look
+Dialogue: 1,0:21:01.01,0:21:05.22,Ending - TL,,0,0,0,,{\blur1.5}I just want to share in the fun you've had lately
+Dialogue: 0,0:21:01.01,0:21:05.22,Ending - TL,,0,0,0,,{\blur4.5}I just want to share in the fun you've had lately
+Dialogue: 1,0:21:05.31,0:21:09.02,Ending - TL,,0,0,0,,{\blur1.5}I want to teach you too
+Dialogue: 0,0:21:05.31,0:21:09.02,Ending - TL,,0,0,0,,{\blur4.5}I want to teach you too
+Dialogue: 1,0:21:09.52,0:21:12.94,Ending - TL,,0,0,0,,{\blur1.5}I just want to share the fun I've had lately
+Dialogue: 0,0:21:09.52,0:21:12.94,Ending - TL,,0,0,0,,{\blur4.5}I just want to share the fun I've had lately
+Dialogue: 1,0:21:12.94,0:21:17.53,Ending - TL,,0,0,0,,{\blur1.5}I want you to see it too one day
+Dialogue: 0,0:21:12.94,0:21:17.53,Ending - TL,,0,0,0,,{\blur4.5}I want you to see it too one day
+Dialogue: 1,0:21:17.90,0:21:22.28,Ending - TL,,0,0,0,,{\blur1.5}I just want to share the fun I've had lately
+Dialogue: 0,0:21:17.90,0:21:22.28,Ending - TL,,0,0,0,,{\blur4.5}I just want to share the fun I've had lately
+Dialogue: 1,0:21:22.28,0:21:25.99,Ending - TL,,0,0,0,,{\blur1.5}I want to teach you too
+Dialogue: 0,0:21:22.28,0:21:25.99,Ending - TL,,0,0,0,,{\blur4.5}I want to teach you too
+Dialogue: 1,0:21:26.49,0:21:30.29,Ending - TL,,0,0,0,,{\blur1.5}I just want to share the fun I've had lately
+Dialogue: 0,0:21:26.49,0:21:30.29,Ending - TL,,0,0,0,,{\blur4.5}I just want to share the fun I've had lately
+Dialogue: 1,0:21:30.83,0:21:32.67,Ending - TL,,0,0,0,,{\blur1.5}Koningi, vulgaris, acidophilus
+Dialogue: 0,0:21:30.83,0:21:32.67,Ending - TL,,0,0,0,,{\blur4.5}Koningi, vulgaris, acidophilus
+Dialogue: 1,0:21:32.67,0:21:34.84,Ending - TL,,0,0,0,,{\blur1.5}Trichoides, hiding everywhere
+Dialogue: 0,0:21:32.67,0:21:34.84,Ending - TL,,0,0,0,,{\blur4.5}Trichoides, hiding everywhere
+Dialogue: 1,0:21:35.09,0:21:38.76,Ending - TL,,0,0,0,,{\blur1.5}Mucedo is famous for its antennas
+Dialogue: 0,0:21:35.09,0:21:38.76,Ending - TL,,0,0,0,,{\blur4.5}Mucedo is famous for its antennas
+Dialogue: 1,0:21:39.30,0:21:41.13,Ending - TL,,0,0,0,,{\blur1.5}Faecalis, furfur, geotrichum
+Dialogue: 0,0:21:39.30,0:21:41.13,Ending - TL,,0,0,0,,{\blur4.5}Faecalis, furfur, geotrichum
+Dialogue: 1,0:21:41.13,0:21:43.30,Ending - TL,,0,0,0,,{\blur1.5}Bulgaricus produces a lot of nice bacteria
+Dialogue: 0,0:21:41.13,0:21:43.30,Ending - TL,,0,0,0,,{\blur4.5}Bulgaricus produces a lot of nice bacteria
+Dialogue: 1,0:21:43.59,0:21:46.72,Ending - TL,,0,0,0,,{\blur1.5}Twist them and they look like Pylori
+Dialogue: 0,0:21:43.59,0:21:46.72,Ending - TL,,0,0,0,,{\blur4.5}Twist them and they look like Pylori
+Dialogue: 1,0:01:09.61,0:01:13.57,Opening,,0,0,0,,{\fad(300,0)}The morning alarm goes off
+Dialogue: 1,0:01:13.57,0:01:17.16,Opening,,0,0,0,,Great weather greets me here where it begins
+Dialogue: 1,0:01:17.16,0:01:21.79,Opening,,0,0,0,,Why am I so excited lately?
+Dialogue: 1,0:01:21.79,0:01:24.46,Opening,,0,0,0,,I want to go see you
+Dialogue: 1,0:01:24.46,0:01:27.92,Opening,,0,0,0,,I've gotten sort of used to
+Dialogue: 1,0:01:27.92,0:01:31.55,Opening,,0,0,0,,my new way of life
+Dialogue: 1,0:01:31.55,0:01:34.34,Opening,,0,0,0,,The feelings that sprung up in my heart that day
+Dialogue: 1,0:01:34.34,0:01:38.60,Opening,,0,0,0,,grew when I became aware of them
+Dialogue: 1,0:01:38.60,0:01:42.19,Opening,,0,0,0,,The vast blue sky stretches out above
+Dialogue: 1,0:01:42.19,0:01:45.69,Opening,,0,0,0,,Not a single cloud is there
+Dialogue: 1,0:01:45.69,0:01:52.49,Opening,,0,0,0,,I want to tell you about all my feelings
+Dialogue: 1,0:01:52.49,0:01:56.49,Opening,,0,0,0,,You, more than anybody else
+Dialogue: 1,0:01:56.49,0:02:00.12,Opening,,0,0,0,,should make me smile
+Dialogue: 1,0:02:00.12,0:02:03.50,Opening,,0,0,0,,I won't bargain with you
+Dialogue: 1,0:02:03.50,0:02:06.92,Opening,,0,0,0,,but be honest
+Dialogue: 1,0:02:06.92,0:02:10.96,Opening,,0,0,0,,And if you become
+Dialogue: 1,0:02:10.96,0:02:14.55,Opening,,0,0,0,,special to someone later
+Dialogue: 1,0:02:14.55,0:02:18.01,Opening,,0,0,0,,I want to change, myself and others,
+Dialogue: 1,0:02:18.01,0:02:26.02,Opening,,0,0,0,,{\fad(0,2000)}to make the present better
+Dialogue: 0,0:01:09.61,0:01:13.57,Opening 2,,0,0,0,,{\fad(300,0)\blur4.5}The morning alarm goes off
+Dialogue: 0,0:01:13.57,0:01:17.16,Opening 2,,0,0,0,,{\blur4.5}Great weather greets me here where it begins
+Dialogue: 0,0:01:17.16,0:01:21.79,Opening 2,,0,0,0,,{\blur4.5}Why am I so excited lately?
+Dialogue: 0,0:01:21.79,0:01:24.46,Opening 2,,0,0,0,,{\blur4.5}I want to go see you
+Dialogue: 0,0:01:24.46,0:01:27.92,Opening 2,,0,0,0,,{\blur4.5}I've gotten sort of used to
+Dialogue: 0,0:01:27.92,0:01:31.55,Opening 2,,0,0,0,,{\blur4.5}my new way of life
+Dialogue: 0,0:01:31.55,0:01:34.34,Opening 2,,0,0,0,,{\blur4.5}The feelings that sprung up in my heart that day
+Dialogue: 0,0:01:34.34,0:01:38.60,Opening 2,,0,0,0,,{\blur4.5}grew when I became aware of them
+Dialogue: 0,0:01:38.60,0:01:42.19,Opening 2,,0,0,0,,{\blur4.5}The vast blue sky stretches out above
+Dialogue: 0,0:01:42.19,0:01:45.69,Opening 2,,0,0,0,,{\blur4.5}Not a single cloud is there
+Dialogue: 0,0:01:45.69,0:01:52.49,Opening 2,,0,0,0,,{\blur4.5}I want to tell you about all my feelings
+Dialogue: 0,0:01:52.49,0:01:56.49,Opening 2,,0,0,0,,{\blur4.5}You, more than anybody else
+Dialogue: 0,0:01:56.49,0:02:00.12,Opening 2,,0,0,0,,{\blur4.5}should make me smile
+Dialogue: 0,0:02:00.12,0:02:03.50,Opening 2,,0,0,0,,{\blur4.5}I won't bargain with you
+Dialogue: 0,0:02:03.50,0:02:06.92,Opening 2,,0,0,0,,{\blur4.5}but be honest
+Dialogue: 0,0:02:06.92,0:02:10.96,Opening 2,,0,0,0,,{\blur4.5}And if you become
+Dialogue: 0,0:02:10.96,0:02:14.55,Opening 2,,0,0,0,,{\blur4.5}special to someone later
+Dialogue: 0,0:02:14.55,0:02:18.01,Opening 2,,0,0,0,,{\blur4.5}I want to change, myself and others,
+Dialogue: 0,0:02:18.01,0:02:26.02,Opening 2,,0,0,0,,{\fad(0,2000)\blur4.5}to make the present better
+Dialogue: 1,0:01:04.11,0:01:09.32,moya,,0,0,0,,{\an8\fs19.5\bord0\blur0.9\pos(960,-45)\c&H00B8E8&\alpha&HFF&\t(0,859,\alpha&H00&)}Mo{\alpha&HFF&\t(150,984,\alpha&H00&)}ya{\alpha&HFF&\t(275,1109,\alpha&H00&)}shi{\alpha&HFF&\t(400,1234,\alpha&H00&)}mo{\alpha&HFF&\t(567,1276,\alpha&H00&)}n
+Dialogue: 0,0:01:04.11,0:01:09.32,moya,,0,0,0,,{\an8\fs19.5\bord9\blur0.9\pos(960,-45)\c&H07207D&\alpha&HFF&\t(0,859,\alpha&H00&)\3c&H07207D&}Mo{\alpha&HFF&\t(150,984,\alpha&H00&)}ya{\alpha&HFF&\t(275,1109,\alpha&H00&)}shi{\alpha&HFF&\t(400,1234,\alpha&H00&)}mo{\alpha&HFF&\t(567,1276,\alpha&H00&)}n
+Dialogue: 0,0:01:05.77,0:01:09.24,moya,,0,0,0,,{\bord0\blur1.5\pos(933,916.5)\c&H09208D&\clip(716,708,759,975)\t(0,648,\clip(732,716,1119,983))}Returns
+Dialogue: 0,0:01:09.24,0:01:09.32,moya,,0,0,0,,{\bord0\blur1.5\pos(933,916.5)\c&H09208D&\clip(m 799.5 967.5 l 801 960 799.5 951 792 948 790.5 937.5 783 927 784.5 918 784.5 912 795 912 799.5 919.5 807 922.5 819 915 820.5 903 811.5 895.5 807 894 799.5 886.5 792 883.5 792 874.5 783 868.5 927 864 919.5 871.5 928.5 879 936 889.5 939 892.5 951 883.5 964.5 865.5 985.5 870 993 879 1002 883.5 1008 891 1014 898.5 1021.5 906 1030.5 903 1033.5 894 1027.5 885 1020 876 1015.5 867 1027.5 859.5 1042.5 841.5 1275 843 1404 1033.5 807 1054.5 456 1011)}Returns
+Dialogue: 1,0:01:09.32,0:01:09.40,moya,,0,0,0,,{\an8\fs19.5\bord0\blur0.9\pos(960,-45)\c&H00B8E8&\iclip(m 1276.5 117 l 1282.5 105 1282.5 88.5 1288.5 88.5 1296 111 1302 111 1308 102 1302 78 1311 61.5 1306.5 33 1290 10.5 1263 4.5 1237.5 4.5 1221 4.5 1219.5 15 1218 22.5 1206 27 1189.5 33 1188 42 1194 49.5 1219.5 40.5 1219.5 51 1221 60 1225.5 69 1227 76.5 1216.5 81 1218 84 1213.5 84 1210.5 90 1212 99 1218 100.5 1227 97.5 1239 88.5 1249.5 84 1255.5 87 1260 102 1260 109.5 m 786 16.5 l 783 34.5 771 52.5 760.5 60 759 67.5 754.5 67.5 748.5 64.5 735 67.5 723 66 717 70.5 714 78 705 78 700.5 69 705 61.5 699 51 678 55.5 669 58.5 669 48 663 37.5 666 33 681 28.5 693 25.5 684 13.5 672 6 661.5 0 783 0 786 12)}Moyashimon
+Dialogue: 0,0:01:09.32,0:01:09.40,moya,,0,0,0,,{\an8\fs19.5\bord9\blur0.9\pos(960,-45)\c&H07207D&\3c&H07207D&\iclip(m 1276.5 117 l 1282.5 105 1282.5 88.5 1288.5 88.5 1296 111 1302 111 1308 102 1302 78 1311 61.5 1306.5 33 1290 10.5 1263 4.5 1237.5 4.5 1221 4.5 1219.5 15 1218 22.5 1206 27 1189.5 33 1188 42 1194 49.5 1219.5 40.5 1219.5 51 1221 60 1225.5 69 1227 76.5 1216.5 81 1218 84 1213.5 84 1210.5 90 1212 99 1218 100.5 1227 97.5 1239 88.5 1249.5 84 1255.5 87 1260 102 1260 109.5 m 786 16.5 l 783 34.5 771 52.5 760.5 60 759 67.5 754.5 67.5 748.5 64.5 735 67.5 723 66 717 70.5 714 78 705 78 700.5 69 705 61.5 699 51 678 55.5 669 58.5 669 48 663 37.5 666 33 681 28.5 693 25.5 684 13.5 672 6 661.5 0 783 0 786 12)}Moyashimon
+Dialogue: 0,0:01:09.32,0:01:09.40,moya,,0,0,0,,{\bord0\blur1.5\pos(933,916.5)\c&H09208D&\clip(m 1008 963 l 1003.5 955.5 996 951 988.5 945 984 939 975 936 976.5 922.5 978 907.5 975 888 982.5 889.5 993 888 1008 891 1015.5 888 1020 879 1011 870 850.5 823.5 838.5 877.5 829.5 894 825 915 828 937.5 829.5 943.5 819 949.5 817.5 960 817.5 967.5 787.5 975 792 969 792 963 789 955.5 783 951 771 955.5 768 963 757.5 967.5 751.5 975 744 963 751.5 951 763.5 945 775.5 939 780 927 774 921 765 919.5 756 925.5 748.5 924 739.5 936 732 771 1236 763.5 1291.5 867 1272 949.5 1260 1000.5)}Returns
+Dialogue: 1,0:01:09.40,0:01:09.49,moya,,0,0,0,,{\an8\fs19.5\bord0\blur0.9\pos(960,-45)\c&H00B8E8&\clip(m 1305 3 l 1177.5 9 1162.5 16.5 1150.5 16.5 1149 25.5 1155 33 1156.5 42 1165.5 51 1164 60 1161 66 1152 69 1144.5 61.5 1143 54 1134 51 1131 42 1131 36 1122 30 1117.5 22.5 1107 45 1099.5 43.5 1092 24 1095 1.5 705 0 702 16.5 702 24 706.5 31.5 711 37.5 717 46.5 724.5 54 726 63 718.5 69 714 72 705 64.5 700.5 58.5 693 54 687 49.5 681 57 672 66 663 73.5 652.5 76.5 643.5 76.5 642 85.5 639 93 637.5 96 637.5 102 639 109.5 636 115.5 636 121.5 649.5 126 660 126 883.5 135 919.5 118.5 936 115.5 945 118.5 945 106.5 933 99 921 93 909 85.5 912 79.5 916.5 76.5 924 78 930 81 940.5 87 948 84 966 61.5 961.5 55.5 958.5 49.5 961.5 43.5 970.5 43.5 975 48 982.5 51 991.5 52.5 1000.5 52.5 1009.5 58.5 1021.5 64.5 1033.5 55.5 1038 54 1044 57 1047 61.5 1051.5 63 1054.5 72 1047 78 1038 82.5 1044 90 1045.5 96 1057.5 97.5 1062 100.5 1075.5 102 1084.5 102 1087.5 109.5 1084.5 115.5 1072.5 117 1059 115.5 1047 117 1035 139.5 1417.5 162)}Moyashimon
+Dialogue: 0,0:01:09.40,0:01:09.49,moya,,0,0,0,,{\an8\fs19.5\bord9\blur0.9\pos(960,-45)\c&H07207D&\3c&H07207D&\clip(m 1305 3 l 1177.5 9 1162.5 16.5 1150.5 16.5 1149 25.5 1155 33 1156.5 42 1165.5 51 1164 60 1161 66 1152 69 1144.5 61.5 1143 54 1134 51 1131 42 1131 36 1122 30 1117.5 22.5 1107 45 1099.5 43.5 1092 24 1095 1.5 705 0 702 16.5 702 24 706.5 31.5 711 37.5 717 46.5 724.5 54 726 63 718.5 69 714 72 705 64.5 700.5 58.5 693 54 687 49.5 681 57 672 66 663 73.5 652.5 76.5 643.5 76.5 642 85.5 639 93 637.5 96 637.5 102 639 109.5 636 115.5 636 121.5 649.5 126 660 126 883.5 135 919.5 118.5 936 115.5 945 118.5 945 106.5 933 99 921 93 909 85.5 912 79.5 916.5 76.5 924 78 930 81 940.5 87 948 84 966 61.5 961.5 55.5 958.5 49.5 961.5 43.5 970.5 43.5 975 48 982.5 51 991.5 52.5 1000.5 52.5 1009.5 58.5 1021.5 64.5 1033.5 55.5 1038 54 1044 57 1047 61.5 1051.5 63 1054.5 72 1047 78 1038 82.5 1044 90 1045.5 96 1057.5 97.5 1062 100.5 1075.5 102 1084.5 102 1087.5 109.5 1084.5 115.5 1072.5 117 1059 115.5 1047 117 1035 139.5 1417.5 162)}Moyashimon
+Dialogue: 1,0:12:29.83,0:12:32.00,moya,,0,0,0,,{\fs10.5\fscy1350\fad(236,0)\bord0\blur0.75\c&H15B3F1&\pos(264,868.5)}Moyashimon\N\N\N\N{\fs6\fscy1000\c&H060D85&\blur0.9\b1}Returns
+Dialogue: 0,0:12:29.83,0:12:32.00,moya,,0,0,0,,{\fs10.5\fscy1350\fad(236,0)\bord4.95\blur0.75\c&H090C80&\3c&H090C80&\pos(264,868.5)}Moyashimon\N\N\N\N{\alpha&HFF&\fs6\fscy1000}Returns
+Dialogue: 1,0:12:32.04,0:12:34.50,moya,,0,0,0,,{\fs10.5\fscy1350\fad(236,227)\bord0\blur0.75\c&H17B5F0&\pos(264,868.5)}Moyashimon\N\N\N\N{\fs6\fscy1000\c&H060C88&\blur0.9\b1}Returns
+Dialogue: 0,0:12:32.04,0:12:34.50,moya,,0,0,0,,{\fs10.5\fscy1350\fad(236,227)\bord4.95\blur0.75\c&H000B7C&\3c&H000B7C&\pos(264,868.5)}Moyashimon\N\N\N\N{\alpha&HFF&\fs6\fscy1000}Returns
+Dialogue: 0,0:03:05.06,0:03:07.06,signs,Text,0,0,0,,{\fscx99.865\xbord0\xshad0\fscy98.792\ybord0\yshad0\fax0.05\blur0.75\fs37.5\c&HF2F3F1&\fnLato\frz20.66\frx8.065\fry-2.669\org(602,267)\pos(765,243)}Hasegawa
+Dialogue: 0,0:04:16.21,0:04:19.26,signs,Text,0,0,0,,{\fscx99.966\xbord0\xshad0\fscy99.966\ybord0\yshad0\blur1.05\fax-0.05\xshad-2.999\yshad-1.499\fs52.5\fnArial Rounded MT Std Extra Bold\b1\frz21.56\frx1.334\fry-1.334\org(1319,548)\pos(505.5,411)\c&H171713&\4c&H0D0E0F&}Fermentation {\c&H12120F&}Cellar
+Dialogue: 0,0:05:26.12,0:05:26.58,signs,Text,0,0,0,,{\fs9\fscx1000\fscy1000\b1\c&H414E57&\blur0.9\pos(957,309)}Grains (Rice This Time) + Malt
+Dialogue: 0,0:05:26.12,0:05:26.58,signs,Textred,0,0,0,,{\b1\c&H2D16D5&\fs7.5\fscx1000\fscy1000\blur0.9\pos(556.5,888)}Gonna Burst!
+Dialogue: 0,0:05:26.58,0:05:26.62,signs,Text,0,0,0,,{\pos(957,309)\fscx1000\fscy1000\fs9\b1\c&H414E57&\blur0.9}Grains (Rice This Time) + Malt
+Dialogue: 0,0:05:26.58,0:05:26.62,signs,Textred,0,0,0,,{\pos(556.5,888)\fscx1000\fscy1000\b1\c&H2D16D5&\fs7.5\blur0.9}Gonna Burst!
+Dialogue: 0,0:05:26.62,0:05:26.66,signs,Text,0,0,0,,{\pos(971.985,301.11)\fscx975.49\fscy975.49\fs9\b1\c&H414E57&\blur0.9}Grains (Rice This Time) + Malt
+Dialogue: 0,0:05:26.62,0:05:26.66,signs,Textred,0,0,0,,{\pos(581.31,865.92)\fscx975.49\fscy975.49\b1\c&H2D16D5&\fs7.5\blur0.9}Gonna Burst!
+Dialogue: 0,0:05:26.66,0:05:26.70,signs,Text,0,0,0,,{\pos(997.5,287.745)\fscx933.71\fscy933.71\fs9\b1\c&H414E57&\blur0.9}Grains (Rice This Time) + Malt
+Dialogue: 0,0:05:26.66,0:05:26.70,signs,Textred,0,0,0,,{\pos(623.55,828.36)\fscx933.71\fscy933.71\b1\c&H2D16D5&\fs7.5\blur0.9}Gonna Burst!
+Dialogue: 0,0:05:26.70,0:05:26.74,signs,Text,0,0,0,,{\pos(1025.955,272.82)\fscx887.13\fscy887.13\fs9\b1\c&H414E57&\blur0.9}Grains (Rice This Time) + Malt
+Dialogue: 0,0:05:26.70,0:05:26.74,signs,Textred,0,0,0,,{\pos(670.65,786.465)\fscx887.13\fscy887.13\b1\c&H2D16D5&\fs7.5\blur0.9}Gonna Burst!
+Dialogue: 0,0:05:26.70,0:05:26.74,signs,Text,0,0,0,,{\pos(1293,1048.5)\fscx1000\fscy1000\c&H454F5A&\fs10.5\blur1.05\b1}Soybeans
+Dialogue: 0,0:05:26.74,0:05:26.78,signs,Text,0,0,0,,{\pos(1055.28,257.535)\fscx839.14\fscy839.14\fs9\b1\c&H414E57&\blur0.9}Grains (Rice This Time) + Malt
+Dialogue: 0,0:05:26.74,0:05:26.78,signs,Textred,0,0,0,,{\pos(719.205,743.4)\fscx839.14\fscy839.14\b1\c&H2D16D5&\fs7.5\blur0.9}Gonna Burst!
+Dialogue: 0,0:05:26.74,0:05:26.78,signs,Text,0,0,0,,{\pos(1307.865,991.14)\fscx945.51\fscy945.51\c&H454F5A&\fs10.5\blur1.05\b1}Soybeans
+Dialogue: 0,0:05:26.78,0:05:26.83,signs,Text,0,0,0,,{\pos(1084.335,242.235)\fscx791.53\fscy791.53\fs9\b1\c&H414E57&\blur0.9}Grains (Rice This Time) + Malt
+Dialogue: 0,0:05:26.78,0:05:26.83,signs,Textred,0,0,0,,{\pos(767.325,700.545)\fscx791.53\fscy791.53\b1\c&H2D16D5&\fs7.5\blur0.9}Gonna Burst!
+Dialogue: 0,0:05:26.78,0:05:26.83,signs,Text,0,0,0,,{\pos(1322.61,934.065)\fscx891.28\fscy891.28\c&H454F5A&\fs10.5\blur1.05\b1}Soybeans
+Dialogue: 0,0:05:26.83,0:05:26.87,signs,Text,0,0,0,,{\pos(1112.925,227.34)\fscx744.76\fscy744.76\fs9\b1\c&H414E57&\blur0.9}Grains (Rice This Time) + Malt
+Dialogue: 0,0:05:26.83,0:05:26.87,signs,Textred,0,0,0,,{\pos(814.65,658.56)\fscx744.76\fscy744.76\b1\c&H2D16D5&\fs7.5\blur0.9}Gonna Burst!
+Dialogue: 0,0:05:26.83,0:05:26.87,signs,Text,0,0,0,,{\pos(1337.07,878.34)\fscx838.39\fscy838.39\c&H454F5A&\fs10.5\blur1.05\b1}Soybeans
+Dialogue: 0,0:05:26.87,0:05:26.91,signs,Text,0,0,0,,{\pos(1140.51,212.895)\fscx699.65\fscy699.65\fs9\b1\c&H414E57&\blur0.9}Grains (Rice This Time) + Malt
+Dialogue: 0,0:05:26.87,0:05:26.91,signs,Textred,0,0,0,,{\pos(860.31,618)\fscx699.65\fscy699.65\b1\c&H2D16D5&\fs7.5\blur0.9}Gonna Burst!
+Dialogue: 0,0:05:26.87,0:05:26.91,signs,Text,0,0,0,,{\pos(1351.05,824.52)\fscx787.37\fscy787.37\c&H454F5A&\fs10.5\blur1.05\b1}Soybeans
+Dialogue: 0,0:05:26.91,0:05:26.95,signs,Text,0,0,0,,{\pos(1166.97,199.11)\fscx656.32\fscy656.32\fs9\b1\c&H414E57&\blur0.9}Grains (Rice This Time) + Malt
+Dialogue: 0,0:05:26.91,0:05:26.95,signs,Text,0,0,0,,{\pos(-450,222)\fscx100\fscy100\c&H47515B&\b1\blur1.05}Wheat + Soybeans + Malt
+Dialogue: 0,0:05:26.91,0:05:26.95,signs,Textred,0,0,0,,{\pos(904.11,579.12)\fscx656.32\fscy656.32\b1\c&H2D16D5&\fs7.5\blur0.9}Gonna Burst!
+Dialogue: 0,0:05:26.91,0:05:26.95,signs,Text,0,0,0,,{\pos(1364.43,772.965)\fscx738.54\fscy738.54\c&H454F5A&\fs10.5\blur1.05\b1}Soybeans
+Dialogue: 0,0:05:26.95,0:05:26.99,signs,Text,0,0,0,,{\pos(1192.11,185.955)\fscx615.22\fscy615.22\fs9\b1\c&H414E57&\blur0.9}Grains (Rice This Time) + Malt
+Dialogue: 0,0:05:26.95,0:05:26.99,signs,Text,0,0,0,,{\pos(-324.15,207.345)\fscx93.79\fscy93.79\c&H47515B&\b1\blur1.05}Wheat + Soybeans + Malt
+Dialogue: 0,0:05:26.95,0:05:26.99,signs,Textred,0,0,0,,{\pos(945.705,542.16)\fscx615.22\fscy615.22\b1\c&H2D16D5&\fs7.5\blur0.9}Gonna Burst!
+Dialogue: 0,0:05:26.95,0:05:26.99,signs,Text,0,0,0,,{\pos(1377.165,723.825)\fscx691.94\fscy691.94\c&H454F5A&\fs10.5\blur1.05\b1}Soybeans
+Dialogue: 0,0:05:26.99,0:05:27.04,signs,Text,0,0,0,,{\pos(1215.72,173.52)\fscx576.54\fscy576.54\fs9\b1\c&H414E57&\blur0.9}Grains (Rice This Time) + Malt
+Dialogue: 0,0:05:26.99,0:05:27.04,signs,Text,0,0,0,,{\pos(-205.245,193.62)\fscx87.89\fscy87.89\c&H47515B&\b1\blur1.05}Wheat + Soybeans + Malt
+Dialogue: 0,0:05:26.99,0:05:27.04,signs,Textred,0,0,0,,{\pos(984.825,507.33)\fscx576.54\fscy576.54\b1\c&H2D16D5&\fs7.5\blur0.9}Gonna Burst!
+Dialogue: 0,0:05:26.99,0:05:27.04,signs,Textred,0,0,0,,{\pos(-225,627.33)\fscx650\fscy650\b1\c&H2D16D5&\fs7.5\blur0.9}Gonna Burst!
+Dialogue: 0,0:05:26.99,0:05:27.04,signs,Text,0,0,0,,{\pos(1389.135,677.52)\fscx647.94\fscy647.94\c&H454F5A&\fs10.5\blur1.05\b1}Soybeans
+Dialogue: 0,0:05:26.99,0:05:27.04,signs,TextL,0,0,0,,{\pos(1149,1039.5)\fscx900\fscy900\fs7.5\blur1.05\b1\c&H212E35&}Miso Barrel
+Dialogue: 0,0:05:27.04,0:05:27.08,signs,Text,0,0,0,,{\pos(1237.98,161.94)\fscx540.14\fscy540.14\fs9\b1\c&H414E57&\blur0.9}Grains (Rice This Time) + Malt
+Dialogue: 0,0:05:27.04,0:05:27.08,signs,Text,0,0,0,,{\pos(-93.735,180.795)\fscx82.33\fscy82.33\c&H47515B&\b1\blur1.05}Wheat + Soybeans + Malt
+Dialogue: 0,0:05:27.04,0:05:27.08,signs,Textred,0,0,0,,{\pos(1021.65,474.675)\fscx540.14\fscy540.14\b1\c&H2D16D5&\fs7.5\blur0.9}Gonna Burst!
+Dialogue: 0,0:05:27.04,0:05:27.08,signs,Textred,0,0,0,,{\pos(-112.425,587.22)\fscx609.18\fscy609.18\b1\c&H2D16D5&\fs7.5\blur0.9}Gonna Burst!
+Dialogue: 0,0:05:27.04,0:05:27.08,signs,Text,0,0,0,,{\pos(1400.295,634.275)\fscx606.77\fscy606.77\c&H454F5A&\fs10.5\blur1.05\b1}Soybeans
+Dialogue: 0,0:05:27.04,0:05:27.08,signs,TextL,0,0,0,,{\pos(1173.63,973.11)\fscx833.83\fscy833.83\fs7.5\blur1.05\b1\c&H212E35&}Miso Barrel
+Dialogue: 0,0:05:27.04,0:05:27.08,signs,TextL,0,0,0,,{\pos(-90.135,968.28)\fscx850\fscy939.71\fs7.5\blur1.05\b1\c&H212E35&}Soy Sauce Barrel
+Dialogue: 0,0:05:27.08,0:05:27.12,signs,Text,0,0,0,,{\pos(1258.59,151.185)\fscx506.4\fscy506.4\fs9\b1\c&H414E57&\blur0.9}Grains (Rice This Time) + Malt
+Dialogue: 0,0:05:27.08,0:05:27.12,signs,Text,0,0,0,,{\pos(1.155,167.055)\fscx78.87\fscy78.87\c&H47515B&\b1\blur1.05}Wheat + Soybeans + Malt
+Dialogue: 0,0:05:27.08,0:05:27.12,signs,Textred,0,0,0,,{\pos(1055.775,444.39)\fscx506.4\fscy506.4\b1\c&H2D16D5&\fs7.5\blur0.9}Gonna Burst!
+Dialogue: 0,0:05:27.08,0:05:27.12,signs,Textred,0,0,0,,{\pos(-8.1,549.945)\fscx571.64\fscy571.64\b1\c&H2D16D5&\fs7.5\blur0.9}Gonna Burst!
+Dialogue: 0,0:05:27.08,0:05:27.12,signs,Text,0,0,0,,{\pos(1410.66,594.21)\fscx568.69\fscy568.69\c&H454F5A&\fs10.5\blur1.05\b1}Soybeans
+Dialogue: 0,0:05:27.08,0:05:27.12,signs,TextL,0,0,0,,{\pos(1198.59,912.285)\fscx786.28\fscy786.28\fs7.5\blur1.05\b1\c&H212E35&}Miso Barrel
+Dialogue: 0,0:05:27.08,0:05:27.12,signs,TextL,0,0,0,,{\pos(12.975,907.35)\fscx797.14\fscy881.27\fs7.5\blur1.05\b1\c&H212E35&}Soy Sauce Barrel
+Dialogue: 0,0:05:27.12,0:05:27.16,signs,TextL,0,0,0,,{\pos(1225.125,855.105)\fscx760.93\fscy760.93\fs7.5\blur1.05\b1\c&H212E35&}Miso Barrel
+Dialogue: 0,0:05:27.12,0:05:27.16,signs,Text,0,0,0,,{\pos(1277.49,141.285)\fscx475.48\fscy475.48\fs9\b1\c&H414E57&\blur0.9}Grains (Rice This Time) + Malt
+Dialogue: 0,0:05:27.12,0:05:27.16,signs,Text,0,0,0,,{\pos(96.63,156.225)\fscx74.05\fscy74.05\c&H47515B&\b1\blur1.05}Wheat + Soybeans + Malt
+Dialogue: 0,0:05:27.12,0:05:27.16,signs,Textred,0,0,0,,{\pos(1087.065,416.58)\fscx475.48\fscy475.48\b1\c&H2D16D5&\fs7.5\blur0.9}Gonna Burst!
+Dialogue: 0,0:05:27.12,0:05:27.16,signs,Textred,0,0,0,,{\pos(87.975,515.76)\fscx536.67\fscy536.67\b1\c&H2D16D5&\fs7.5\blur0.9}Gonna Burst!
+Dialogue: 0,0:05:27.12,0:05:27.16,signs,Text,0,0,0,,{\pos(1419.795,557.49)\fscx532.81\fscy532.81\c&H454F5A&\fs10.5\blur1.05\b1}Soybeans
+Dialogue: 0,0:05:27.12,0:05:27.16,signs,TextL,0,0,0,,{\pos(107.64,851.37)\fscx748.73\fscy827.75\fs7.5\blur1.05\b1\c&H212E35&}Soy Sauce Barrel
+Dialogue: 0,0:05:27.16,0:05:27.20,signs,TextL,0,0,0,,{\pos(1244.655,803.835)\fscx712.52\fscy712.52\fs7.5\blur1.05\b1\c&H212E35&}Miso Barrel
+Dialogue: 0,0:05:27.16,0:05:27.20,signs,TextL,0,0,0,,{\pos(193.665,800.43)\fscx705\fscy779.41\fs7.5\blur1.05\b1\c&H212E35&}Soy Sauce Barrel
+Dialogue: 0,0:05:27.16,0:05:27.20,signs,Text,0,0,0,,{\pos(1294.68,132.285)\fscx447.33\fscy447.33\fs9\b1\c&H414E57&\blur0.9}Grains (Rice This Time) + Malt
+Dialogue: 0,0:05:27.16,0:05:27.20,signs,Text,0,0,0,,{\pos(183.705,146.535)\fscx69.6\fscy69.6\c&H47515B&\b1\blur1.05}Wheat + Soybeans + Malt
+Dialogue: 0,0:05:27.16,0:05:27.20,signs,Textred,0,0,0,,{\pos(1115.52,391.29)\fscx447.33\fscy447.33\b1\c&H2D16D5&\fs7.5\blur0.9}Gonna Burst!
+Dialogue: 0,0:05:27.16,0:05:27.20,signs,Textred,0,0,0,,{\pos(175.215,484.71)\fscx504.98\fscy504.98\b1\c&H2D16D5&\fs7.5\blur0.9}Gonna Burst!
+Dialogue: 0,0:05:27.16,0:05:27.20,signs,Text,0,0,0,,{\pos(1428.555,523.965)\fscx501.53\fscy501.53\c&H454F5A&\fs10.5\blur1.05\b1}Soybeans
+Dialogue: 0,0:05:27.20,0:05:27.24,signs,TextL,0,0,0,,{\pos(1261.485,757.89)\fscx666.56\fscy666.56\fs7.5\blur1.05\b1\c&H212E35&}Miso Barrel
+Dialogue: 0,0:05:27.20,0:05:27.24,signs,TextL,0,0,0,,{\pos(270.72,754.875)\fscx665.73\fscy735.99\fs7.5\blur1.05\b1\c&H212E35&}Soy Sauce Barrel
+Dialogue: 0,0:05:27.20,0:05:27.24,signs,Text,0,0,0,,{\pos(1309.965,124.215)\fscx422.32\fscy422.32\fs9\b1\c&H414E57&\blur0.9}Grains (Rice This Time) + Malt
+Dialogue: 0,0:05:27.20,0:05:27.24,signs,Text,0,0,0,,{\pos(261.36,137.655)\fscx65.69\fscy65.69\c&H47515B&\b1\blur1.05}Wheat + Soybeans + Malt
+Dialogue: 0,0:05:27.20,0:05:27.24,signs,Textred,0,0,0,,{\pos(1140.84,368.73)\fscx422.32\fscy422.32\b1\c&H2D16D5&\fs7.5\blur0.9}Gonna Burst!
+Dialogue: 0,0:05:27.20,0:05:27.24,signs,Textred,0,0,0,,{\pos(253.275,456.84)\fscx476.78\fscy476.78\b1\c&H2D16D5&\fs7.5\blur0.9}Gonna Burst!
+Dialogue: 0,0:05:27.20,0:05:27.24,signs,Text,0,0,0,,{\pos(1436.445,493.965)\fscx473.73\fscy473.73\c&H454F5A&\fs10.5\blur1.05\b1}Soybeans
+Dialogue: 0,0:05:27.24,0:05:27.29,signs,TextL,0,0,0,,{\pos(1277.64,718.02)\fscx634.8\fscy634.8\fs7.5\blur1.05\b1\c&H212E35&}Miso Barrel
+Dialogue: 0,0:05:27.24,0:05:27.29,signs,TextL,0,0,0,,{\pos(338.505,714.75)\fscx630.94\fscy697.53\fs7.5\blur1.05\b1\c&H212E35&}Soy Sauce Barrel
+Dialogue: 0,0:05:27.24,0:05:27.29,signs,Text,0,0,0,,{\pos(1323.6,117.15)\fscx400.01\fscy400.01\fs9\b1\c&H414E57&\blur0.9}Grains (Rice This Time) + Malt
+Dialogue: 0,0:05:27.24,0:05:27.29,signs,Text,0,0,0,,{\pos(329.565,129.825)\fscx62.28\fscy62.28\c&H47515B&\b1\blur1.05}Wheat + Soybeans + Malt
+Dialogue: 0,0:05:27.24,0:05:27.29,signs,Textred,0,0,0,,{\pos(1163.4,348.75)\fscx400.01\fscy400.01\b1\c&H2D16D5&\fs7.5\blur0.9}Gonna Burst!
+Dialogue: 0,0:05:27.24,0:05:27.29,signs,Textred,0,0,0,,{\pos(322.065,432.3)\fscx451.91\fscy451.91\b1\c&H2D16D5&\fs7.5\blur0.9}Gonna Burst!
+Dialogue: 0,0:05:27.24,0:05:27.29,signs,Text,0,0,0,,{\pos(1443.42,467.58)\fscx449.35\fscy449.35\c&H454F5A&\fs10.5\blur1.05\b1}Soybeans
+Dialogue: 0,0:05:27.29,0:05:27.33,signs,TextL,0,0,0,,{\pos(1290.795,683.22)\fscx601.4\fscy601.4\fs7.5\blur1.05\b1\c&H212E35&}Miso Barrel
+Dialogue: 0,0:05:27.29,0:05:27.33,signs,TextL,0,0,0,,{\pos(396.9,680.31)\fscx600.6\fscy663.99\fs7.5\blur1.05\b1\c&H212E35&}Soy Sauce Barrel
+Dialogue: 0,0:05:27.29,0:05:27.33,signs,Text,0,0,0,,{\pos(1335.195,111)\fscx381.08\fscy381.08\fs9\b1\c&H414E57&\blur0.9}Grains (Rice This Time) + Malt
+Dialogue: 0,0:05:27.29,0:05:27.33,signs,Text,0,0,0,,{\pos(388.485,123.195)\fscx59.28\fscy59.28\c&H47515B&\b1\blur1.05}Wheat + Soybeans + Malt
+Dialogue: 0,0:05:27.29,0:05:27.33,signs,Textred,0,0,0,,{\pos(1182.57,331.635)\fscx381.08\fscy381.08\b1\c&H2D16D5&\fs7.5\blur0.9}Gonna Burst!
+Dialogue: 0,0:05:27.29,0:05:27.33,signs,Textred,0,0,0,,{\pos(381.12,411.255)\fscx430.53\fscy430.53\b1\c&H2D16D5&\fs7.5\blur0.9}Gonna Burst!
+Dialogue: 0,0:05:27.29,0:05:27.33,signs,Text,0,0,0,,{\pos(1449.27,444.84)\fscx427.94\fscy427.94\c&H454F5A&\fs10.5\blur1.05\b1}Soybeans
+Dialogue: 0,0:05:27.33,0:05:27.37,signs,TextL,0,0,0,,{\pos(1301.49,654.27)\fscx572.44\fscy572.44\fs7.5\blur1.05\b1\c&H212E35&}Miso Barrel
+Dialogue: 0,0:05:27.33,0:05:27.37,signs,TextL,0,0,0,,{\pos(445.365,651.675)\fscx575.87\fscy636.65\fs7.5\blur1.05\b1\c&H212E35&}Soy Sauce Barrel
+Dialogue: 0,0:05:27.33,0:05:27.37,signs,Text,0,0,0,,{\pos(1344.825,105.9)\fscx365.31\fscy365.31\fs9\b1\c&H414E57&\blur0.9}Grains (Rice This Time) + Malt
+Dialogue: 0,0:05:27.33,0:05:27.37,signs,Text,0,0,0,,{\pos(437.355,117.615)\fscx56.82\fscy56.82\c&H47515B&\b1\blur1.05}Wheat + Soybeans + Malt
+Dialogue: 0,0:05:27.33,0:05:27.37,signs,Textred,0,0,0,,{\pos(1198.515,317.415)\fscx365.31\fscy365.31\b1\c&H2D16D5&\fs7.5\blur0.9}Gonna Burst!
+Dialogue: 0,0:05:27.33,0:05:27.37,signs,Textred,0,0,0,,{\pos(430.275,393.735)\fscx412.73\fscy412.73\b1\c&H2D16D5&\fs7.5\blur0.9}Gonna Burst!
+Dialogue: 0,0:05:27.33,0:05:27.37,signs,Text,0,0,0,,{\pos(1454.28,426)\fscx410.59\fscy410.59\c&H454F5A&\fs10.5\blur1.05\b1}Soybeans
+Dialogue: 0,0:05:27.37,0:05:27.41,signs,TextL,0,0,0,,{\pos(1309.38,631.155)\fscx546.24\fscy546.24\fs7.5\blur1.05\b1\c&H212E35&}Miso Barrel
+Dialogue: 0,0:05:27.37,0:05:27.41,signs,TextL,0,0,0,,{\pos(483.9,629.055)\fscx555.52\fscy614.15\fs7.5\blur1.05\b1\c&H212E35&}Soy Sauce Barrel
+Dialogue: 0,0:05:27.37,0:05:27.41,signs,Text,0,0,0,,{\pos(1352.535,101.88)\fscx352.69\fscy352.69\fs9\b1\c&H414E57&\blur0.9}Grains (Rice This Time) + Malt
+Dialogue: 0,0:05:27.37,0:05:27.41,signs,Text,0,0,0,,{\pos(476.22,113.235)\fscx54.84\fscy54.84\c&H47515B&\b1\blur1.05}Wheat + Soybeans + Malt
+Dialogue: 0,0:05:27.37,0:05:27.41,signs,Textred,0,0,0,,{\pos(1211.28,306.09)\fscx352.69\fscy352.69\b1\c&H2D16D5&\fs7.5\blur0.9}Gonna Burst!
+Dialogue: 0,0:05:27.37,0:05:27.41,signs,Textred,0,0,0,,{\pos(469.125,379.83)\fscx398.72\fscy398.72\b1\c&H2D16D5&\fs7.5\blur0.9}Gonna Burst!
+Dialogue: 0,0:05:27.37,0:05:27.41,signs,Text,0,0,0,,{\pos(1458.345,411.135)\fscx397.35\fscy397.35\c&H454F5A&\fs10.5\blur1.05\b1}Soybeans
+Dialogue: 0,0:05:27.41,0:05:27.45,signs,TextL,0,0,0,,{\pos(1314.3,614.07)\fscx522.25\fscy522.25\fs7.5\blur1.05\b1\c&H212E35&}Miso Barrel
+Dialogue: 0,0:05:27.41,0:05:27.45,signs,TextL,0,0,0,,{\pos(511.89,612.45)\fscx541.45\fscy598.6\fs7.5\blur1.05\b1\c&H212E35&}Soy Sauce Barrel
+Dialogue: 0,0:05:27.41,0:05:27.45,signs,Text,0,0,0,,{\pos(1357.965,98.91)\fscx343.77\fscy343.77\fs9\b1\c&H414E57&\blur0.9}Grains (Rice This Time) + Malt
+Dialogue: 0,0:05:27.41,0:05:27.45,signs,Text,0,0,0,,{\pos(504.525,110.07)\fscx53.4\fscy53.4\c&H47515B&\b1\blur1.05}Wheat + Soybeans + Malt
+Dialogue: 0,0:05:27.41,0:05:27.45,signs,Textred,0,0,0,,{\pos(1220.295,297.96)\fscx343.77\fscy343.77\b1\c&H2D16D5&\fs7.5\blur0.9}Gonna Burst!
+Dialogue: 0,0:05:27.41,0:05:27.45,signs,Textred,0,0,0,,{\pos(497.61,369.705)\fscx388.38\fscy388.38\b1\c&H2D16D5&\fs7.5\blur0.9}Gonna Burst!
+Dialogue: 0,0:05:27.41,0:05:27.45,signs,Text,0,0,0,,{\pos(1461.315,400.26)\fscx387.58\fscy387.58\c&H454F5A&\fs10.5\blur1.05\b1}Soybeans
+Dialogue: 0,0:05:27.45,0:05:27.49,signs,TextL,0,0,0,,{\pos(1318.65,603.99)\fscx517.19\fscy517.19\fs7.5\blur1.05\b1\c&H212E35&}Miso Barrel
+Dialogue: 0,0:05:27.45,0:05:27.49,signs,TextL,0,0,0,,{\pos(529.35,602.13)\fscx532.45\fscy588.65\fs7.5\blur1.05\b1\c&H212E35&}Soy Sauce Barrel
+Dialogue: 0,0:05:27.45,0:05:27.49,signs,Text,0,0,0,,{\pos(1361.58,97.155)\fscx337.89\fscy337.89\fs9\b1\c&H414E57&\blur0.9}Grains (Rice This Time) + Malt
+Dialogue: 0,0:05:27.45,0:05:27.49,signs,Text,0,0,0,,{\pos(522.015,108)\fscx52.53\fscy52.53\c&H47515B&\b1\blur1.05}Wheat + Soybeans + Malt
+Dialogue: 0,0:05:27.45,0:05:27.49,signs,Textred,0,0,0,,{\pos(1226.25,292.8)\fscx337.89\fscy337.89\b1\c&H2D16D5&\fs7.5\blur0.9}Gonna Burst!
+Dialogue: 0,0:05:27.45,0:05:27.49,signs,Textred,0,0,0,,{\pos(515.385,363.42)\fscx381.8\fscy381.8\b1\c&H2D16D5&\fs7.5\blur0.9}Gonna Burst!
+Dialogue: 0,0:05:27.45,0:05:27.49,signs,Text,0,0,0,,{\pos(1463.1,393.495)\fscx381.16\fscy381.16\c&H454F5A&\fs10.5\blur1.05\b1}Soybeans
+Dialogue: 0,0:05:27.49,0:05:37.13,signs,TextL,0,0,0,,{\pos(1317.39,599.4)\fscx497.85\fscy497.85\fs7.5\blur1.05\b1\c&H212E35&}Miso Barrel
+Dialogue: 0,0:05:27.49,0:05:28.29,signs,TextL,0,0,0,,{\pos(535.71,598.26)\fscx529.65\fscy585.55\fs7.5\blur1.05\b1\c&H212E35&}Soy Sauce Barrel
+Dialogue: 0,0:05:27.49,0:05:37.13,signs,Text,0,0,0,,{\pos(1362.795,96.405)\fscx335.94\fscy335.94\fs9\b1\c&H414E57&\blur0.9}Grains (Rice This Time) + Malt
+Dialogue: 0,0:05:27.49,0:05:37.13,signs,Text,0,0,0,,{\pos(528.195,107.115)\fscx52.27\fscy52.27\c&H47515B&\b1\blur1.05}Wheat + Soybeans + Malt
+Dialogue: 0,0:05:27.49,0:05:37.13,signs,Textred,0,0,0,,{\pos(1228.26,290.91)\fscx335.94\fscy335.94\b1\c&H2D16D5&\fs7.5\blur0.9}Gonna Burst!
+Dialogue: 0,0:05:27.49,0:05:37.13,signs,Textred,0,0,0,,{\pos(521.94,361.11)\fscx379.4\fscy379.4\b1\c&H2D16D5&\fs7.5\blur0.9}Gonna Burst!
+Dialogue: 0,0:05:27.49,0:05:31.04,signs,Text,0,0,0,,{\pos(1463.865,391.035)\fscx379.2\fscy379.2\c&H454F5A&\fs10.5\blur1.05\b1}Soybeans
+Dialogue: 0,0:05:28.29,0:05:28.37,signs,TextL,0,0,0,,{\pos(535.71,598.26)\fscx529.65\fscy585.55\fs7.5\blur1.05\b1\c&H212E35&\clip(m 390 627 l 396 628.5 405 633 414 642 754.5 646.5 735 489 183 486)}Soy Sauce Barrel
+Dialogue: 0,0:05:28.37,0:05:32.79,signs,TextL,0,0,0,,{\pos(535.71,598.26)\fscx529.65\fscy585.55\fs7.5\blur1.05\b1\c&H212E35&}Soy Sauce Barrel
+Dialogue: 0,0:05:31.04,0:05:31.12,signs,Text,0,0,0,,{\pos(1463.865,391.035)\fscx379.2\fscy379.2\c&H454F5A&\fs10.5\blur1.05\b1\clip(m 1530 435 l 1534.5 421.5 1543.5 403.5 1555.5 387 1458 351 1294.5 396 1338 514.5)}Soybeans
+Dialogue: 0,0:05:31.12,0:05:31.21,signs,Text,0,0,0,,{\pos(1463.865,391.035)\fscx379.2\fscy379.2\c&H454F5A&\fs10.5\blur1.05\b1\clip(m 1522.5 432 l 1522.5 427.5 1524 415.5 1531.5 399 1539 384 1375.5 342 1327.5 490.5)}Soybeans
+Dialogue: 0,0:05:31.21,0:05:31.29,signs,Text,0,0,0,,{\pos(1463.865,391.035)\fscx379.2\fscy379.2\c&H454F5A&\fs10.5\blur1.05\b1\clip(m 1521 435 l 1519.5 424.5 1518 411 1524 393 1371 369 1318.5 510)}Soybeans
+Dialogue: 0,0:05:31.29,0:05:31.37,signs,Text,0,0,0,,{\pos(1463.865,391.035)\fscx379.2\fscy379.2\c&H454F5A&\fs10.5\blur1.05\b1\clip(m 1524 432 l 1519.5 421.5 1518 409.5 1518 394.5 1521 378 1353 364.5 1311 514.5)}Soybeans
+Dialogue: 0,0:05:31.37,0:05:31.46,signs,Text,0,0,0,,{\pos(1463.865,391.035)\fscx379.2\fscy379.2\c&H454F5A&\fs10.5\blur1.05\b1\clip(m 1524 424.5 l 1519.5 411 1516.5 393 1516.5 378 1353 352.5 1321.5 466.5 1528.5 462)}Soybeans
+Dialogue: 0,0:05:31.46,0:05:31.54,signs,Text,0,0,0,,{\pos(1463.865,391.035)\fscx379.2\fscy379.2\c&H454F5A&\fs10.5\blur1.05\b1\clip(m 1528.5 429 l 1524 417 1518 400.5 1516.5 378 1342.5 369 1326 475.5)}Soybeans
+Dialogue: 0,0:05:31.54,0:05:31.62,signs,Text,0,0,0,,{\pos(1463.865,391.035)\fscx379.2\fscy379.2\c&H454F5A&\fs10.5\blur1.05\b1\clip(m 1531.5 432 l 1524 409.5 1519.5 388.5 1330.5 348 1308 508.5)}Soybeans
+Dialogue: 0,0:05:31.62,0:05:31.96,signs,Text,0,0,0,,{\pos(1463.865,391.035)\fscx379.2\fscy379.2\c&H454F5A&\fs10.5\blur1.05\b1\clip(m 1531.5 432 l 1524 409.5 1519.5 388.5 1330.5 348 1308 508.5)}Soybeans
+Dialogue: 0,0:05:31.96,0:05:32.04,signs,Text,0,0,0,,{\pos(1463.865,391.035)\fscx379.2\fscy379.2\c&H454F5A&\fs10.5\blur1.05\b1\clip(m 1540.5 432 l 1534.5 418.5 1528.5 402 1527 378 1317 351 1318.5 514.5)}Soybeans
+Dialogue: 0,0:05:32.04,0:05:32.29,signs,Text,0,0,0,,{\pos(1463.865,391.035)\fscx379.2\fscy379.2\c&H454F5A&\fs10.5\blur1.05\b1}Soybeans
+Dialogue: 0,0:05:32.29,0:05:32.37,signs,Text,0,0,0,,{\pos(1463.865,391.035)\fscx379.2\fscy379.2\c&H454F5A&\fs10.5\blur1.05\b1\clip(m 1489.5 391.5 l 1492.5 403.5 1497 411 1506 417 1518 417 1527 411 1534.5 402 1563 402 1566 442.5 1564.5 490.5 1395 480 1302 469.5 1297.5 357 1461 342)}Soybeans
+Dialogue: 0,0:05:32.37,0:05:32.71,signs,Text,0,0,0,,{\pos(1463.865,391.035)\fscx379.2\fscy379.2\c&H454F5A&\fs10.5\blur1.05\b1}Soybeans
+Dialogue: 0,0:05:32.71,0:05:32.79,signs,Text,0,0,0,,{\pos(1463.865,391.035)\fscx379.2\fscy379.2\c&H454F5A&\fs10.5\blur1.05\b1\clip(m 1506 433.5 l 1512 424.5 1513.5 418.5 1527 417 1536 418.5 1615.5 343.5 940.5 444)}Soybeans
+Dialogue: 0,0:05:32.79,0:05:32.87,signs,TextL,0,0,0,,{\pos(535.71,598.26)\fscx529.65\fscy585.55\fs7.5\blur1.05\b1\c&H212E35&\clip(m 388.5 627 l 393 619.5 403.5 618 417 619.5 427.5 627 430.5 643.5 769.5 642 768 466.5 108 468)}Soy Sauce Barrel
+Dialogue: 0,0:05:32.79,0:05:37.13,signs,Text,0,0,0,,{\pos(1463.865,391.035)\fscx379.2\fscy379.2\c&H454F5A&\fs10.5\blur1.05\b1}Soybeans
+Dialogue: 0,0:05:32.87,0:05:32.96,signs,TextL,0,0,0,,{\pos(535.71,598.26)\fscx529.65\fscy585.55\fs7.5\blur1.05\b1\c&H212E35&\clip(m 409.5 643.5 l 406.5 631.5 399 625.5 388.5 624 375 624 360 544.5 877.5 547.5 858 679.5)}Soy Sauce Barrel
+Dialogue: 0,0:05:32.96,0:05:36.46,signs,TextL,0,0,0,,{\pos(535.71,598.26)\fscx529.65\fscy585.55\fs7.5\blur1.05\b1\c&H212E35&}Soy Sauce Barrel
+Dialogue: 0,0:05:36.46,0:05:36.54,signs,TextL,0,0,0,,{\pos(535.71,598.26)\fscx529.65\fscy585.55\fs7.5\blur1.05\b1\c&H212E35&\clip(m 423 646.5 l 421.5 633 414 628.5 403.5 622.5 393 622.5 382.5 628.5 336 531 877.5 534 856.5 690)}Soy Sauce Barrel
+Dialogue: 0,0:05:36.54,0:05:37.13,signs,TextL,0,0,0,,{\pos(535.71,598.26)\fscx529.65\fscy585.55\fs7.5\blur1.05\b1\c&H212E35&}Soy Sauce Barrel
+Dialogue: 0,0:05:37.13,0:05:37.63,signs,Text,0,0,0,,{\blur1.5\fs15\fscx1000\fscy1000\b1\c&H010101&\pos(960,307.5)}Malt Cellar 2 (Miso)
+Dialogue: 0,0:05:37.63,0:05:37.67,signs,Text,0,0,0,,{\blur1.5\fs10.5\fscx1000\fscy1000\b1\c&H010101&\pos(1234.5,208.5)}Malt Cellar 2 (Miso)
+Dialogue: 0,0:05:37.67,0:05:37.71,signs,Text,0,0,0,,{\pos(1314,184.5)\fscx1000\fscy1000\blur1.5\fs9\b1\c&H010101&}Malt Cellar 2 (Miso)
+Dialogue: 0,0:05:37.71,0:05:37.75,signs,Text,0,0,0,,{\pos(1348.26,170.205)\fscx950.07\fscy950.07\blur1.5\fs9\b1\c&H010101&}Malt Cellar 2 (Miso)
+Dialogue: 0,0:05:37.75,0:05:37.80,signs,Text,0,0,0,,{\pos(1367.265,163.35)\fscx912.69\fscy912.69\blur1.5\fs9\b1\c&H010101&}Malt Cellar 2 (Miso)
+Dialogue: 0,0:05:37.80,0:05:37.84,signs,Text,0,0,0,,{\pos(1379.16,159.03)\fscx889.46\fscy889.46\blur1.5\fs9\b1\c&H010101&}Malt Cellar 2 (Miso)
+Dialogue: 0,0:05:37.84,0:05:37.88,signs,Text,0,0,0,,{\pos(1387.035,156.195)\fscx873.86\fscy873.86\blur1.5\fs9\b1\c&H010101&}Malt Cellar 2 (Miso)
+Dialogue: 0,0:05:37.88,0:05:37.92,signs,Text,0,0,0,,{\pos(1392.495,154.23)\fscx863.21\fscy863.21\blur1.5\fs9\b1\c&H010101&}Malt Cellar 2 (Miso)
+Dialogue: 0,0:05:37.92,0:05:37.96,signs,Text,0,0,0,,{\pos(1396.35,152.865)\fscx855.61\fscy855.61\blur1.5\fs9\b1\c&H010101&}Malt Cellar 2 (Miso)
+Dialogue: 0,0:05:37.96,0:05:38.00,signs,Text,0,0,0,,{\pos(1399.065,151.86)\fscx850.26\fscy850.26\blur1.5\fs9\b1\c&H010101&}Malt Cellar 2 (Miso)
+Dialogue: 0,0:05:38.00,0:05:38.05,signs,Text,0,0,0,,{\pos(1400.985,151.11)\fscx846.99\fscy846.99\blur1.5\fs9\b1\c&H010101&}Malt Cellar 2 (Miso)
+Dialogue: 0,0:05:38.05,0:05:39.63,signs,Text,0,0,0,,{\pos(1402.26,150.645)\fscx844.44\fscy844.44\blur1.5\fs9\b1\c&H010101&}Malt Cellar 2 (Miso)
+Dialogue: 0,0:05:42.88,0:05:54.44,signs,Text,0,0,0,,{\fscx99.696\xbord0\xshad0\fscy99.696\ybord0\yshad0\blur1.05\fs60\c&H010503&\b1\frx4.008\fry-4.008\pos(1606.5,390)\frz355.3\fad(0,1641)}Steamed Rice
+Dialogue: 1,0:06:14.42,0:06:14.62,signs,Text,0,0,0,,{\fs90\blur0.9\b1\c&HE2F3F1&\pos(913.5,264)}Rice Cross-section
+Dialogue: 0,0:06:14.42,0:06:14.62,signs,Text,0,0,0,,{\fs90\bord6\b1\c&H1B7DD9&\pos(913.5,264)\3c&H1B7DD9&}Rice Cross-section
+Dialogue: 1,0:06:14.62,0:06:14.67,signs,Text,0,0,0,,{\pos(913.5,264)\fscx100\fscy100\bord0\fs90\blur0.9\b1\c&HE2F3F1&}Rice Cross-section
+Dialogue: 0,0:06:14.62,0:06:14.67,signs,Text,0,0,0,,{\pos(913.5,264)\fscx100\fscy100\bord6\fs90\b1\c&H1B7DD9&\3c&H1B7DD9&}Rice Cross-section
+Dialogue: 1,0:06:14.67,0:06:14.71,signs,Text,0,0,0,,{\pos(1053.915,325.935)\fscx85.46\fscy85.46\bord0\fs90\blur0.9\b1\c&HE2F3F1&}Rice Cross-section
+Dialogue: 0,0:06:14.67,0:06:14.71,signs,Text,0,0,0,,{\pos(1053.915,325.935)\fscx85.46\fscy85.46\bord5.1\fs90\b1\c&H1B7DD9&\3c&H1B7DD9&}Rice Cross-section
+Dialogue: 1,0:06:14.71,0:06:14.75,signs,Text,0,0,0,,{\fscx63\fscy63\bord0\fs90\blur0.9\b1\c&HE2F3F1&\pos(1274.415,426.435)}Rice Cross-section
+Dialogue: 0,0:06:14.71,0:06:14.75,signs,Text,0,0,0,,{\fscx63\fscy63\bord4.5\fs90\b1\c&H1B7DD9&\3c&H1B7DD9&\pos(1274.415,426.435)}Rice Cross-section
+Dialogue: 1,0:06:14.75,0:06:14.79,signs,Text,0,0,0,,{\pos(1434.915,502.935)\fscx45\fscy45\bord0\fs90\blur0.75\b1\c&HE2F3F1&}Rice Cross-section
+Dialogue: 0,0:06:14.75,0:06:14.79,signs,Text,0,0,0,,{\pos(1434.915,502.935)\fscx45\fscy45\bord3\fs90\b1\c&H1B7DD9&\3c&H1B7DD9&}Rice Cross-section
+Dialogue: 1,0:06:14.79,0:06:14.83,signs,Text,0,0,0,,{\pos(1503.78,535.83)\fscx39.58\fscy39.58\bord0\fs90\blur0.75\b1\c&HE2F3F1&}Rice Cross-section
+Dialogue: 0,0:06:14.79,0:06:14.83,signs,Text,0,0,0,,{\pos(1503.78,535.83)\fscx39.58\fscy39.58\bord2.64\fs90\b1\c&H1B7DD9&\3c&H1B7DD9&}Rice Cross-section
+Dialogue: 1,0:06:14.83,0:06:14.87,signs,Text,0,0,0,,{\pos(1542.66,555.9)\fscx35.24\fscy35.24\bord0\fs90\blur0.75\b1\c&HE2F3F1&}Rice Cross-section
+Dialogue: 0,0:06:14.83,0:06:14.87,signs,Text,0,0,0,,{\pos(1542.66,555.9)\fscx35.24\fscy35.24\bord2.34\fs90\b1\c&H1B7DD9&\3c&H1B7DD9&}Rice Cross-section
+Dialogue: 1,0:06:14.87,0:06:14.92,signs,Text,0,0,0,,{\pos(1566.36,568.305)\fscx32.56\fscy32.56\bord0\fs90\blur0.75\b1\c&HE2F3F1&}Rice Cross-section
+Dialogue: 0,0:06:14.87,0:06:14.92,signs,Text,0,0,0,,{\pos(1566.36,568.305)\fscx32.56\fscy32.56\bord2.16\fs90\b1\c&H1B7DD9&\3c&H1B7DD9&}Rice Cross-section
+Dialogue: 1,0:06:14.92,0:06:14.96,signs,Text,0,0,0,,{\pos(1581.105,576.075)\fscx30.9\fscy30.9\bord0\fs90\blur0.75\b1\c&HE2F3F1&}Rice Cross-section
+Dialogue: 0,0:06:14.92,0:06:14.96,signs,Text,0,0,0,,{\pos(1581.105,576.075)\fscx30.9\fscy30.9\bord2.07\fs90\b1\c&H1B7DD9&\3c&H1B7DD9&}Rice Cross-section
+Dialogue: 1,0:06:14.96,0:06:15.00,signs,Text,0,0,0,,{\pos(1589.76,580.425)\fscx29.99\fscy29.99\bord0\fs90\blur0.75\b1\c&HE2F3F1&}Rice Cross-section
+Dialogue: 0,0:06:14.96,0:06:15.00,signs,Text,0,0,0,,{\pos(1589.76,580.425)\fscx29.99\fscy29.99\bord2.01\fs90\b1\c&H1B7DD9&\3c&H1B7DD9&}Rice Cross-section
+Dialogue: 1,0:06:15.00,0:06:15.04,signs,Text,0,0,0,,{\pos(1594.26,582.795)\fscx29.49\fscy29.49\bord0\fs90\blur0.75\b1\c&HE2F3F1&}Rice Cross-section
+Dialogue: 0,0:06:15.00,0:06:15.04,signs,Text,0,0,0,,{\pos(1594.26,582.795)\fscx29.49\fscy29.49\bord1.98\fs90\b1\c&H1B7DD9&\3c&H1B7DD9&}Rice Cross-section
+Dialogue: 1,0:06:15.04,0:06:29.18,signs,Text,0,0,0,,{\pos(1595.49,583.53)\fscx29.32\fscy29.32\bord0\fs90\blur0.75\b1\c&HE2F3F1&}Rice Cross-section
+Dialogue: 0,0:06:15.04,0:06:29.18,signs,Text,0,0,0,,{\pos(1595.49,583.53)\fscx29.32\fscy29.32\bord1.95\fs90\b1\c&H1B7DD9&\3c&H1B7DD9&}Rice Cross-section
+Dialogue: 1,0:06:29.18,0:06:29.22,signs,Text,0,0,0,,{\pos(960,28.5)\fscx1000\fscy1000\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:29.18,0:06:29.22,signs,Text,0,0,0,,{\pos(960,28.5)\fscx1000\fscy1000\bord3\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:29.22,0:06:29.26,signs,Text,0,0,0,,{\pos(960,29.16)\fscx998.7\fscy998.7\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:29.22,0:06:29.26,signs,Text,0,0,0,,{\pos(960,29.16)\fscx998.7\fscy998.7\bord3\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:29.26,0:06:29.31,signs,Text,0,0,0,,{\pos(960.015,29.805)\fscx997.46\fscy997.46\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:29.26,0:06:29.31,signs,Text,0,0,0,,{\pos(960.015,29.805)\fscx997.46\fscy997.46\bord3\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:29.31,0:06:29.35,signs,Text,0,0,0,,{\pos(960.015,30.435)\fscx996.24\fscy996.24\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:29.31,0:06:29.35,signs,Text,0,0,0,,{\pos(960.015,30.435)\fscx996.24\fscy996.24\bord3\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:29.35,0:06:29.39,signs,Text,0,0,0,,{\pos(960.015,31.095)\fscx994.97\fscy994.97\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:29.35,0:06:29.39,signs,Text,0,0,0,,{\pos(960.015,31.095)\fscx994.97\fscy994.97\bord2.97\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:29.39,0:06:29.43,signs,Text,0,0,0,,{\pos(960.03,31.755)\fscx993.68\fscy993.68\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:29.39,0:06:29.43,signs,Text,0,0,0,,{\pos(960.03,31.755)\fscx993.68\fscy993.68\bord2.97\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:29.43,0:06:29.47,signs,Text,0,0,0,,{\pos(960.03,32.385)\fscx992.45\fscy992.45\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:29.43,0:06:29.47,signs,Text,0,0,0,,{\pos(960.03,32.385)\fscx992.45\fscy992.45\bord2.97\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:29.47,0:06:29.51,signs,Text,0,0,0,,{\pos(960.045,33.03)\fscx991.19\fscy991.19\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:29.47,0:06:29.51,signs,Text,0,0,0,,{\pos(960.045,33.03)\fscx991.19\fscy991.19\bord2.97\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:29.51,0:06:29.56,signs,Text,0,0,0,,{\pos(960.045,33.66)\fscx990\fscy990\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:29.51,0:06:29.56,signs,Text,0,0,0,,{\pos(960.045,33.66)\fscx990\fscy990\bord2.97\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:29.56,0:06:29.60,signs,Text,0,0,0,,{\pos(960.045,34.35)\fscx988.65\fscy988.65\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:29.56,0:06:29.60,signs,Text,0,0,0,,{\pos(960.045,34.35)\fscx988.65\fscy988.65\bord2.97\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:29.60,0:06:29.64,signs,Text,0,0,0,,{\pos(960.045,34.98)\fscx987.46\fscy987.46\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:29.60,0:06:29.64,signs,Text,0,0,0,,{\pos(960.045,34.98)\fscx987.46\fscy987.46\bord2.97\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:29.64,0:06:29.68,signs,Text,0,0,0,,{\pos(960.03,35.64)\fscx986.17\fscy986.17\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:29.64,0:06:29.68,signs,Text,0,0,0,,{\pos(960.03,35.64)\fscx986.17\fscy986.17\bord2.97\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:29.68,0:06:29.72,signs,Text,0,0,0,,{\pos(960.03,36.315)\fscx984.8\fscy984.8\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:29.68,0:06:29.72,signs,Text,0,0,0,,{\pos(960.03,36.315)\fscx984.8\fscy984.8\bord2.94\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:29.72,0:06:29.76,signs,Text,0,0,0,,{\pos(960.03,36.945)\fscx983.58\fscy983.58\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:29.72,0:06:29.76,signs,Text,0,0,0,,{\pos(960.03,36.945)\fscx983.58\fscy983.58\bord2.94\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:29.76,0:06:29.81,signs,Text,0,0,0,,{\pos(960.03,37.545)\fscx982.43\fscy982.43\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:29.76,0:06:29.81,signs,Text,0,0,0,,{\pos(960.03,37.545)\fscx982.43\fscy982.43\bord2.94\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:29.81,0:06:29.85,signs,Text,0,0,0,,{\pos(960.06,38.19)\fscx981.17\fscy981.17\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:29.81,0:06:29.85,signs,Text,0,0,0,,{\pos(960.06,38.19)\fscx981.17\fscy981.17\bord2.94\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:29.85,0:06:29.89,signs,Text,0,0,0,,{\pos(960.06,38.835)\fscx979.9\fscy979.9\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:29.85,0:06:29.89,signs,Text,0,0,0,,{\pos(960.06,38.835)\fscx979.9\fscy979.9\bord2.94\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:29.89,0:06:29.93,signs,Text,0,0,0,,{\pos(960.045,39.48)\fscx978.63\fscy978.63\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:29.89,0:06:29.93,signs,Text,0,0,0,,{\pos(960.045,39.48)\fscx978.63\fscy978.63\bord2.94\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:29.93,0:06:29.97,signs,Text,0,0,0,,{\pos(960.06,40.08)\fscx977.49\fscy977.49\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:29.93,0:06:29.97,signs,Text,0,0,0,,{\pos(960.06,40.08)\fscx977.49\fscy977.49\bord2.94\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:29.97,0:06:30.01,signs,Text,0,0,0,,{\pos(960.06,40.695)\fscx976.31\fscy976.31\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:29.97,0:06:30.01,signs,Text,0,0,0,,{\pos(960.06,40.695)\fscx976.31\fscy976.31\bord2.94\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:30.01,0:06:30.06,signs,Text,0,0,0,,{\pos(960.075,41.295)\fscx975.21\fscy975.21\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:30.01,0:06:30.06,signs,Text,0,0,0,,{\pos(960.075,41.295)\fscx975.21\fscy975.21\bord2.94\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:30.06,0:06:30.10,signs,Text,0,0,0,,{\pos(960.09,41.925)\fscx973.96\fscy973.96\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:30.06,0:06:30.10,signs,Text,0,0,0,,{\pos(960.09,41.925)\fscx973.96\fscy973.96\bord2.91\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:30.10,0:06:30.14,signs,Text,0,0,0,,{\pos(960.09,42.555)\fscx972.77\fscy972.77\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:30.10,0:06:30.14,signs,Text,0,0,0,,{\pos(960.09,42.555)\fscx972.77\fscy972.77\bord2.91\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:30.14,0:06:30.18,signs,Text,0,0,0,,{\pos(960.09,43.2)\fscx971.49\fscy971.49\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:30.14,0:06:30.18,signs,Text,0,0,0,,{\pos(960.09,43.2)\fscx971.49\fscy971.49\bord2.91\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:30.18,0:06:30.22,signs,Text,0,0,0,,{\pos(960.09,43.8)\fscx970.32\fscy970.32\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:30.18,0:06:30.22,signs,Text,0,0,0,,{\pos(960.09,43.8)\fscx970.32\fscy970.32\bord2.91\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:30.22,0:06:30.26,signs,Text,0,0,0,,{\pos(960.105,44.385)\fscx969.18\fscy969.18\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:30.22,0:06:30.26,signs,Text,0,0,0,,{\pos(960.105,44.385)\fscx969.18\fscy969.18\bord2.91\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:30.26,0:06:30.31,signs,Text,0,0,0,,{\pos(960.105,44.985)\fscx968\fscy968\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:30.26,0:06:30.31,signs,Text,0,0,0,,{\pos(960.105,44.985)\fscx968\fscy968\bord2.91\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:30.31,0:06:30.35,signs,Text,0,0,0,,{\pos(960.12,45.585)\fscx966.85\fscy966.85\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:30.31,0:06:30.35,signs,Text,0,0,0,,{\pos(960.12,45.585)\fscx966.85\fscy966.85\bord2.91\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:30.35,0:06:30.39,signs,Text,0,0,0,,{\pos(960.12,46.185)\fscx965.7\fscy965.7\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:30.35,0:06:30.39,signs,Text,0,0,0,,{\pos(960.12,46.185)\fscx965.7\fscy965.7\bord2.91\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:30.39,0:06:30.43,signs,Text,0,0,0,,{\pos(960.135,46.83)\fscx964.42\fscy964.42\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:30.39,0:06:30.43,signs,Text,0,0,0,,{\pos(960.135,46.83)\fscx964.42\fscy964.42\bord2.88\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:30.43,0:06:30.47,signs,Text,0,0,0,,{\pos(960.135,47.43)\fscx963.25\fscy963.25\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:30.43,0:06:30.47,signs,Text,0,0,0,,{\pos(960.135,47.43)\fscx963.25\fscy963.25\bord2.88\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:30.47,0:06:30.52,signs,Text,0,0,0,,{\pos(960.15,48.03)\fscx962.11\fscy962.11\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:30.47,0:06:30.52,signs,Text,0,0,0,,{\pos(960.15,48.03)\fscx962.11\fscy962.11\bord2.88\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:30.52,0:06:30.56,signs,Text,0,0,0,,{\pos(960.165,48.6)\fscx961.01\fscy961.01\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:30.52,0:06:30.56,signs,Text,0,0,0,,{\pos(960.165,48.6)\fscx961.01\fscy961.01\bord2.88\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:30.56,0:06:30.60,signs,Text,0,0,0,,{\pos(960.165,49.23)\fscx959.79\fscy959.79\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:30.56,0:06:30.60,signs,Text,0,0,0,,{\pos(960.165,49.23)\fscx959.79\fscy959.79\bord2.88\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:30.60,0:06:30.64,signs,Text,0,0,0,,{\pos(960.165,49.815)\fscx958.68\fscy958.68\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:30.60,0:06:30.64,signs,Text,0,0,0,,{\pos(960.165,49.815)\fscx958.68\fscy958.68\bord2.88\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:30.64,0:06:30.68,signs,Text,0,0,0,,{\pos(960.18,50.43)\fscx957.44\fscy957.44\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:30.64,0:06:30.68,signs,Text,0,0,0,,{\pos(960.18,50.43)\fscx957.44\fscy957.44\bord2.88\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:30.68,0:06:30.72,signs,Text,0,0,0,,{\pos(960.18,51.045)\fscx956.24\fscy956.24\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:30.68,0:06:30.72,signs,Text,0,0,0,,{\pos(960.18,51.045)\fscx956.24\fscy956.24\bord2.88\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:30.72,0:06:30.77,signs,Text,0,0,0,,{\pos(960.18,51.63)\fscx955.12\fscy955.12\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:30.72,0:06:30.77,signs,Text,0,0,0,,{\pos(960.18,51.63)\fscx955.12\fscy955.12\bord2.88\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:30.77,0:06:30.81,signs,Text,0,0,0,,{\pos(960.18,52.2)\fscx954.06\fscy954.06\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:30.77,0:06:30.81,signs,Text,0,0,0,,{\pos(960.18,52.2)\fscx954.06\fscy954.06\bord2.85\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:30.81,0:06:30.85,signs,Text,0,0,0,,{\pos(960.195,52.8)\fscx952.89\fscy952.89\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:30.81,0:06:30.85,signs,Text,0,0,0,,{\pos(960.195,52.8)\fscx952.89\fscy952.89\bord2.85\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:30.85,0:06:30.89,signs,Text,0,0,0,,{\pos(960.195,53.385)\fscx951.76\fscy951.76\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:30.85,0:06:30.89,signs,Text,0,0,0,,{\pos(960.195,53.385)\fscx951.76\fscy951.76\bord2.85\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:30.89,0:06:30.93,signs,Text,0,0,0,,{\pos(960.21,53.97)\fscx950.62\fscy950.62\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:30.89,0:06:30.93,signs,Text,0,0,0,,{\pos(960.21,53.97)\fscx950.62\fscy950.62\bord2.85\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:30.93,0:06:30.97,signs,Text,0,0,0,,{\pos(960.21,54.615)\fscx949.38\fscy949.38\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:30.93,0:06:30.97,signs,Text,0,0,0,,{\pos(960.21,54.615)\fscx949.38\fscy949.38\bord2.85\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:30.97,0:06:31.02,signs,Text,0,0,0,,{\pos(960.225,55.185)\fscx948.27\fscy948.27\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:30.97,0:06:31.02,signs,Text,0,0,0,,{\pos(960.225,55.185)\fscx948.27\fscy948.27\bord2.85\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:31.02,0:06:31.06,signs,Text,0,0,0,,{\pos(960.225,55.74)\fscx947.2\fscy947.2\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:31.02,0:06:31.06,signs,Text,0,0,0,,{\pos(960.225,55.74)\fscx947.2\fscy947.2\bord2.85\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:31.06,0:06:31.10,signs,Text,0,0,0,,{\pos(960.225,56.325)\fscx946.08\fscy946.08\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:31.06,0:06:31.10,signs,Text,0,0,0,,{\pos(960.225,56.325)\fscx946.08\fscy946.08\bord2.85\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:31.10,0:06:31.14,signs,Text,0,0,0,,{\pos(960.225,56.91)\fscx944.98\fscy944.98\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:31.10,0:06:31.14,signs,Text,0,0,0,,{\pos(960.225,56.91)\fscx944.98\fscy944.98\bord2.82\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:31.14,0:06:31.18,signs,Text,0,0,0,,{\pos(960.24,57.45)\fscx943.9\fscy943.9\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:31.14,0:06:31.18,signs,Text,0,0,0,,{\pos(960.24,57.45)\fscx943.9\fscy943.9\bord2.82\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:31.18,0:06:31.22,signs,Text,0,0,0,,{\pos(960.255,58.035)\fscx942.82\fscy942.82\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:31.18,0:06:31.22,signs,Text,0,0,0,,{\pos(960.255,58.035)\fscx942.82\fscy942.82\bord2.82\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:31.22,0:06:31.27,signs,Text,0,0,0,,{\pos(960.255,58.62)\fscx941.66\fscy941.66\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:31.22,0:06:31.27,signs,Text,0,0,0,,{\pos(960.255,58.62)\fscx941.66\fscy941.66\bord2.82\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:31.27,0:06:31.31,signs,Text,0,0,0,,{\pos(960.27,59.19)\fscx940.57\fscy940.57\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:31.27,0:06:31.31,signs,Text,0,0,0,,{\pos(960.27,59.19)\fscx940.57\fscy940.57\bord2.82\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:31.31,0:06:31.35,signs,Text,0,0,0,,{\pos(960.27,59.775)\fscx939.44\fscy939.44\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:31.31,0:06:31.35,signs,Text,0,0,0,,{\pos(960.27,59.775)\fscx939.44\fscy939.44\bord2.82\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:31.35,0:06:31.39,signs,Text,0,0,0,,{\pos(960.285,60.315)\fscx938.42\fscy938.42\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:31.35,0:06:31.39,signs,Text,0,0,0,,{\pos(960.285,60.315)\fscx938.42\fscy938.42\bord2.82\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 1,0:06:31.39,0:06:31.43,signs,Text,0,0,0,,{\pos(960.27,60.885)\fscx937.33\fscy937.33\bord0\blur1.2\fs10.5\b1\c&H0012C7&}Burst
+Dialogue: 0,0:06:31.39,0:06:31.43,signs,Text,0,0,0,,{\pos(960.27,60.885)\fscx937.33\fscy937.33\bord2.82\blur1.05\fs10.5\b1\c&H0012C7&\3c&H0012C7&}Burst
+Dialogue: 0,0:07:06.30,0:07:07.26,signs,Text,0,0,0,,{\blur1.5\alpha&HFF&\t(0,938,\alpha&H00&)\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1\move(679.5,424.5,816,424.5,21,938)}Miso
+Dialogue: 0,0:07:07.26,0:07:07.30,signs,Text,0,0,0,,{\pos(816,424.5)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:07.30,0:07:07.34,signs,Text,0,0,0,,{\pos(820.98,424.5)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:07.34,0:07:07.39,signs,Text,0,0,0,,{\pos(826.14,424.485)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:07.39,0:07:07.43,signs,Text,0,0,0,,{\pos(831.06,424.5)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:07.39,0:07:07.47,signs,Text,0,0,0,,{\blur1.05\fs60\fscx90\c&H0C131A&\fnArial Rounded MT\b1\frz309.9\move(1815,894,1822.5,895.5,25,67)}This process is only one example.
+Dialogue: 0,0:07:07.43,0:07:07.47,signs,Text,0,0,0,,{\pos(836.07,424.5)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:07.47,0:07:07.51,signs,Text,0,0,0,,{\pos(841.065,424.5)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:07.47,0:07:07.51,signs,Text,0,0,0,,{\fscx95\blur1.05\fs60\c&H0C131A&\fnArial Rounded MT\b1\pos(1480.5,525)\frz340.2}This process is only one example.
+Dialogue: 0,0:07:07.51,0:07:07.55,signs,Text,0,0,0,,{\pos(845.925,424.515)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:07.51,0:07:07.55,signs,Text,0,0,0,,{\fscx95\blur1.05\fs60\c&H0C131A&\fnArial Rounded MT\b1\frz340.2\pos(1485,525)}This process is only one example.
+Dialogue: 0,0:07:07.55,0:07:07.59,signs,Text,0,0,0,,{\pos(850.8,424.515)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:07.55,0:07:07.59,signs,Text,0,0,0,,{\fscx93\blur1.05\fs60\c&H0C131A&\fnArial Rounded MT\b1\frz357.1\pos(1264.5,487.5)}This process is only one example.
+Dialogue: 0,0:07:07.59,0:07:07.64,signs,Text,0,0,0,,{\pos(855.63,424.515)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:07.59,0:07:07.64,signs,Text,0,0,0,,{\fscx93\blur1.05\fs60\c&H0C131A&\fnArial Rounded MT\b1\frz357.1\pos(1269,487.5)}This process is only one example.
+Dialogue: 0,0:07:07.64,0:07:07.68,signs,Text,0,0,0,,{\pos(860.415,424.5)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:07.64,0:07:07.68,signs,Text,0,0,0,,{\fax-0.1\fscx90\blur1.05\fs60\c&H0C131A&\fnArial Rounded MT\b1\frz5.36\pos(1189.5,573)}This process is only one example.
+Dialogue: 0,0:07:07.68,0:07:07.72,signs,Text,0,0,0,,{\pos(865.2,424.515)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:07.68,0:07:07.72,signs,Text,0,0,0,,{\fax-0.1\fscx90\blur1.05\fs60\c&H0C131A&\fnArial Rounded MT\b1\frz5.36\pos(1194,573)}This process is only one example.
+Dialogue: 0,0:07:07.72,0:07:07.76,signs,Text,0,0,0,,{\pos(869.94,424.515)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:07.72,0:07:07.76,signs,Text,0,0,0,,{\fax-0.1\fscx90\blur1.05\fs60\c&H0C131A&\fnArial Rounded MT\b1\frz355.9\pos(1339.5,570)}This process is only one example.
+Dialogue: 0,0:07:07.76,0:07:07.80,signs,Text,0,0,0,,{\pos(874.635,424.515)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:07.76,0:07:07.80,signs,Text,0,0,0,,{\fax-0.1\fscx90\blur1.05\fs60\c&H0C131A&\fnArial Rounded MT\b1\frz355.9\pos(1344,570)}This process is only one example.
+Dialogue: 0,0:07:07.80,0:07:07.84,signs,Text,0,0,0,,{\pos(879.345,424.53)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:07.80,0:07:07.84,signs,Text,0,0,0,,{\pos(1473,579)\frz347.6\fax-0.1\fscx90\blur1.05\fs60\c&H0C131A&\fnArial Rounded MT\b1}This process is only one example.
+Dialogue: 0,0:07:07.84,0:07:07.89,signs,Text,0,0,0,,{\pos(883.965,424.53)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:07.84,0:07:07.89,signs,Text,0,0,0,,{\pos(1477.56,578.985)\frz347.6\fax-0.1\fscx90\blur1.05\fs60\c&H0C131A&\fnArial Rounded MT\b1}This process is only one example.
+Dialogue: 0,0:07:07.89,0:07:07.93,signs,Text,0,0,0,,{\pos(888.51,424.53)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:07.89,0:07:07.93,signs,Text,0,0,0,,{\pos(1456.905,571.635)\frz349.32\fax-0.1\fscx90\blur1.05\fs60\c&H0C131A&\fnArial Rounded MT\b1}This process is only one example.
+Dialogue: 0,0:07:07.93,0:07:07.97,signs,Text,0,0,0,,{\pos(893.07,424.53)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:07.93,0:07:07.97,signs,Text,0,0,0,,{\pos(1461.42,571.65)\frz349.32\fax-0.1\fscx90\blur1.05\fs60\c&H0C131A&\fnArial Rounded MT\b1}This process is only one example.
+Dialogue: 0,0:07:07.97,0:07:08.01,signs,Text,0,0,0,,{\pos(897.435,424.515)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:07.97,0:07:08.01,signs,Text,0,0,0,,{\pos(1469.13,572.4)\frz349.06\fax-0.1\fscx90\blur1.05\fs60\c&H0C131A&\fnArial Rounded MT\b1}This process is only one example.
+Dialogue: 0,0:07:08.01,0:07:08.05,signs,Text,0,0,0,,{\pos(901.86,424.515)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:08.01,0:07:08.05,signs,Text,0,0,0,,{\pos(1473.555,572.415)\frz349.06\fax-0.1\fscx90\blur1.05\fs60\c&H0C131A&\fnArial Rounded MT\b1}This process is only one example.
+Dialogue: 0,0:07:08.05,0:07:08.09,signs,Text,0,0,0,,{\pos(906.24,424.515)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:08.05,0:07:08.09,signs,Text,0,0,0,,{\pos(1477.92,572.4)\frz349.06\fax-0.1\fscx90\blur1.05\fs60\c&H0C131A&\fnArial Rounded MT\b1}This process is only one example.
+Dialogue: 0,0:07:08.09,0:07:08.14,signs,Text,0,0,0,,{\pos(910.5,424.53)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:08.09,0:07:08.14,signs,Text,0,0,0,,{\pos(1482.21,572.43)\frz349.05\fax-0.1\fscx90\blur1.05\fs60\c&H0C131A&\fnArial Rounded MT\b1}This process is only one example.
+Dialogue: 0,0:07:08.14,0:07:08.18,signs,Text,0,0,0,,{\pos(914.655,424.53)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:08.14,0:07:08.18,signs,Text,0,0,0,,{\pos(1486.365,572.4)\frz349.05\fax-0.1\fscx90\blur1.05\fs60\c&H0C131A&\fnArial Rounded MT\b1}This process is only one example.
+Dialogue: 0,0:07:08.18,0:07:08.22,signs,Text,0,0,0,,{\pos(918.84,424.53)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:08.18,0:07:08.22,signs,Text,0,0,0,,{\pos(1490.505,572.415)\frz349.05\fax-0.1\fscx90\blur1.05\fs60\c&H0C131A&\fnArial Rounded MT\b1}This process is only one example.
+Dialogue: 0,0:07:08.22,0:07:08.26,signs,Text,0,0,0,,{\pos(922.695,424.53)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:08.22,0:07:08.26,signs,Text,0,0,0,,{\pos(1494.465,572.4)\frz349.06\fax-0.1\fscx90\blur1.05\fs60\c&H0C131A&\fnArial Rounded MT\b1}This process is only one example.
+Dialogue: 0,0:07:08.26,0:07:08.30,signs,Text,0,0,0,,{\pos(926.805,424.53)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:08.26,0:07:08.30,signs,Text,0,0,0,,{\pos(1498.485,572.43)\frz349.05\fax-0.1\fscx90\blur1.05\fs60\c&H0C131A&\fnArial Rounded MT\b1}This process is only one example.
+Dialogue: 0,0:07:08.30,0:07:08.34,signs,Text,0,0,0,,{\pos(930.585,424.53)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:08.30,0:07:08.34,signs,Text,0,0,0,,{\pos(1502.355,572.43)\frz349.05\fax-0.1\fscx90\blur1.05\fs60\c&H0C131A&\fnArial Rounded MT\b1}This process is only one example.
+Dialogue: 0,0:07:08.34,0:07:08.39,signs,Text,0,0,0,,{\pos(934.365,424.53)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:08.34,0:07:08.39,signs,Text,0,0,0,,{\pos(1506.105,572.43)\frz349.05\fax-0.1\fscx90\blur1.05\fs60\c&H0C131A&\fnArial Rounded MT\b1}This process is only one example.
+Dialogue: 0,0:07:08.39,0:07:08.43,signs,Text,0,0,0,,{\pos(938.1,424.53)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:08.39,0:07:08.43,signs,Text,0,0,0,,{\pos(1509.81,572.43)\frz349.05\fax-0.1\fscx90\blur1.05\fs60\c&H0C131A&\fnArial Rounded MT\b1}This process is only one example.
+Dialogue: 0,0:07:08.43,0:07:08.47,signs,Text,0,0,0,,{\pos(941.49,424.53)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:08.43,0:07:08.47,signs,Text,0,0,0,,{\pos(1513.26,572.43)\frz349.05\fax-0.1\fscx90\blur1.05\fs60\c&H0C131A&\fnArial Rounded MT\b1}This process is only one example.
+Dialogue: 0,0:07:08.47,0:07:08.51,signs,Text,0,0,0,,{\pos(944.88,424.53)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:08.47,0:07:08.51,signs,Text,0,0,0,,{\pos(1516.665,572.415)\frz349.05\fax-0.1\fscx90\blur1.05\fs60\c&H0C131A&\fnArial Rounded MT\b1}This process is only one example.
+Dialogue: 0,0:07:08.51,0:07:08.55,signs,Text,0,0,0,,{\pos(948.255,424.53)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:08.51,0:07:08.55,signs,Text,0,0,0,,{\pos(1519.98,572.43)\frz349.05\fax-0.1\fscx90\blur1.05\fs60\c&H0C131A&\fnArial Rounded MT\b1}This process is only one example.
+Dialogue: 0,0:07:08.55,0:07:08.59,signs,Text,0,0,0,,{\pos(951.39,424.545)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:08.55,0:07:08.59,signs,Text,0,0,0,,{\pos(1523.16,572.4)\frz349.05\fax-0.1\fscx90\blur1.05\fs60\c&H0C131A&\fnArial Rounded MT\b1}This process is only one example.
+Dialogue: 0,0:07:08.59,0:07:08.64,signs,Text,0,0,0,,{\pos(954.39,424.53)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:08.59,0:07:08.64,signs,Text,0,0,0,,{\pos(1526.175,572.4)\frz349.05\fax-0.1\fscx90\blur1.05\fs60\c&H0C131A&\fnArial Rounded MT\b1}This process is only one example.
+Dialogue: 0,0:07:08.64,0:07:08.68,signs,Text,0,0,0,,{\pos(957.285,424.545)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:08.64,0:07:08.68,signs,Text,0,0,0,,{\pos(1529.13,572.4)\frz349.05\fax-0.1\fscx90\blur1.05\fs60\c&H0C131A&\fnArial Rounded MT\b1}This process is only one example.
+Dialogue: 0,0:07:08.68,0:07:08.72,signs,Text,0,0,0,,{\pos(960.105,424.545)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:08.68,0:07:08.72,signs,Text,0,0,0,,{\pos(1531.86,572.385)\frz349.05\fax-0.1\fscx90\blur1.05\fs60\c&H0C131A&\fnArial Rounded MT\b1}This process is only one example.
+Dialogue: 0,0:07:08.72,0:07:08.76,signs,Text,0,0,0,,{\pos(962.745,424.545)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:08.72,0:07:08.76,signs,Text,0,0,0,,{\pos(1534.5,572.385)\frz349.05\fax-0.1\fscx90\blur1.05\fs60\c&H0C131A&\fnArial Rounded MT\b1}This process is only one example.
+Dialogue: 0,0:07:08.76,0:07:08.80,signs,Text,0,0,0,,{\pos(965.085,424.545)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:08.76,0:07:08.80,signs,Text,0,0,0,,{\pos(1536.84,572.37)\frz349.06\fax-0.1\fscx90\blur1.05\fs60\c&H0C131A&\fnArial Rounded MT\b1}This process is only one example.
+Dialogue: 0,0:07:08.80,0:07:08.85,signs,Text,0,0,0,,{\pos(967.29,424.53)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:08.80,0:07:08.85,signs,Text,0,0,0,,{\pos(1539.09,572.355)\frz349.06\fax-0.1\fscx90\blur1.05\fs60\c&H0C131A&\fnArial Rounded MT\b1}This process is only one example.
+Dialogue: 0,0:07:08.85,0:07:08.89,signs,Text,0,0,0,,{\pos(969.3,424.53)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:08.85,0:07:08.89,signs,Text,0,0,0,,{\pos(1541.13,572.37)\frz349.06\fax-0.1\fscx90\blur1.05\fs60\c&H0C131A&\fnArial Rounded MT\b1}This process is only one example.
+Dialogue: 0,0:07:08.89,0:07:08.93,signs,Text,0,0,0,,{\pos(971.235,424.53)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:08.89,0:07:08.93,signs,Text,0,0,0,,{\pos(1543.065,572.37)\frz349.06\fax-0.1\fscx90\blur1.05\fs60\c&H0C131A&\fnArial Rounded MT\b1}This process is only one example.
+Dialogue: 0,0:07:08.93,0:07:08.97,signs,Text,0,0,0,,{\pos(972.96,424.545)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:08.93,0:07:08.97,signs,Text,0,0,0,,{\pos(1544.73,572.385)\frz349.05\fax-0.1\fscx90\blur1.05\fs60\c&H0C131A&\fnArial Rounded MT\b1}This process is only one example.
+Dialogue: 0,0:07:08.97,0:07:09.01,signs,Text,0,0,0,,{\pos(974.445,424.545)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:08.97,0:07:09.01,signs,Text,0,0,0,,{\pos(1546.23,572.37)\frz349.05\fax-0.1\fscx90\blur1.05\fs60\c&H0C131A&\fnArial Rounded MT\b1}This process is only one example.
+Dialogue: 0,0:07:09.01,0:07:09.05,signs,Text,0,0,0,,{\pos(975.645,424.545)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:09.01,0:07:09.05,signs,Text,0,0,0,,{\pos(1547.385,572.34)\frz349.06\fax-0.1\fscx90\blur1.05\fs60\c&H0C131A&\fnArial Rounded MT\b1}This process is only one example.
+Dialogue: 0,0:07:09.05,0:07:09.10,signs,Text,0,0,0,,{\pos(976.74,424.53)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:09.05,0:07:09.10,signs,Text,0,0,0,,{\pos(1548.495,572.355)\frz349.05\fax-0.1\fscx90\blur1.05\fs60\c&H0C131A&\fnArial Rounded MT\b1}This process is only one example.
+Dialogue: 0,0:07:09.10,0:07:09.14,signs,Text,0,0,0,,{\pos(977.52,424.545)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:09.10,0:07:09.14,signs,Text,0,0,0,,{\pos(1549.29,572.37)\frz349.05\fax-0.1\fscx90\blur1.05\fs60\c&H0C131A&\fnArial Rounded MT\b1}This process is only one example.
+Dialogue: 0,0:07:09.14,0:07:11.22,signs,Text,0,0,0,,{\pos(978.195,424.545)\blur1.5\c&H413C46&\fnwhere stars shine the brightest\b1\frz350.1}Miso
+Dialogue: 0,0:07:09.14,0:07:11.22,signs,Text,0,0,0,,{\pos(1549.995,572.385)\frz349.05\fax-0.1\fscx90\blur1.05\fs60\c&H0C131A&\fnArial Rounded MT\b1}This process is only one example.
+Dialogue: 0,0:08:25.55,0:08:27.55,signs,Text,0,0,0,,{\fscx96.696\xbord0\xshad0\fscy99.865\ybord0\yshad0\fax0.3\blur1.05\fscx174.053\q2\fs225\c&H2F2F2F&\fnEdo SZ\org(407,345)\frz331.9\pos(3375,468.429)\frx2.669\fry13.639}Hiyoshi Liquor Store
+Dialogue: 0,0:08:27.55,0:08:29.80,signs,Text,0,0,0,,{\blur0.9\fax0.1\fscx120\fs22.5\c&H2F2F2F&\fnEdo SZ\frz355.1\pos(970.285,270.429)}Hiyoshi Liquor Store
+Dialogue: 1,0:08:53.07,0:08:55.49,signs,Text,0,0,0,,{\an2\blur1.05\fs120\fnArtificeSSK\b1\frz13.28\c&HE9E8EA&\move(1389,835.5,1204.5,-69,24,2401)}Yuuki Liquor
+Dialogue: 0,0:08:53.07,0:08:55.49,signs,Text,0,0,0,,{\an2\bord4.5\fs120\fnArtificeSSK\b1\frz13.28\c&H66534B&\move(1389,835.5,1204.5,-69,24,2401)\3c&H66534B&}Yuuki Liquor
+Dialogue: 1,0:11:15.17,0:11:17.93,signs,Text,0,0,0,,{\blur1.8\fs135\c&H4C3C2D&\fnCentury\b1\frz8.673\move(1126.5,72,1126.5,799.5,24,2735)}Yuuki Liquor
+Dialogue: 0,0:11:15.17,0:11:17.93,signs,Text,0,0,0,,{\bord3\fs135\c&H4C3C2D&\3c&H4C3C2D&\blur1.5\fnCentury\b1\frz8.673\move(1126.5,72,1126.5,799.5,24,2735)}Yuuki Liquor
+Dialogue: 0,0:11:17.22,0:11:17.26,signs,Text,0,0,0,,{\pos(1093.5,-97.5)\blur1.5\fs82.5\fnPen of Truth\b1\frz6.317\c&HC4CDBC&}This Week's Owner's Recommendation
+Dialogue: 0,0:11:17.26,0:11:17.30,signs,Text,0,0,0,,{\pos(1093.5,-86.265)\blur1.5\fs82.5\fnPen of Truth\b1\frz6.317\c&HC4CDBC&}This Week's Owner's Recommendation
+Dialogue: 0,0:11:17.30,0:11:17.34,signs,Text,0,0,0,,{\pos(1093.485,-75.135)\blur1.5\fs82.5\fnPen of Truth\b1\frz6.317\c&HC4CDBC&}This Week's Owner's Recommendation
+Dialogue: 0,0:11:17.34,0:11:17.39,signs,Text,0,0,0,,{\pos(1093.485,-63.96)\blur1.5\fs82.5\fnPen of Truth\b1\frz6.317\c&HC4CDBC&}This Week's Owner's Recommendation
+Dialogue: 0,0:11:17.39,0:11:17.43,signs,Text,0,0,0,,{\pos(1093.485,-52.725)\blur1.5\fs82.5\fnPen of Truth\b1\frz6.317\c&HC4CDBC&}This Week's Owner's Recommendation
+Dialogue: 0,0:11:17.43,0:11:17.47,signs,Text,0,0,0,,{\pos(1093.485,-41.52)\blur1.5\fs82.5\fnPen of Truth\b1\frz6.317\c&HC4CDBC&}This Week's Owner's Recommendation
+Dialogue: 0,0:11:17.47,0:11:17.51,signs,Text,0,0,0,,{\pos(1093.485,-30.36)\blur1.5\fs82.5\fnPen of Truth\b1\frz6.317\c&HC4CDBC&}This Week's Owner's Recommendation
+Dialogue: 0,0:11:17.51,0:11:17.55,signs,Text,0,0,0,,{\pos(1093.5,-19.185)\blur1.5\fs82.5\fnPen of Truth\b1\frz6.317\c&HC4CDBC&}This Week's Owner's Recommendation
+Dialogue: 0,0:11:17.55,0:11:17.59,signs,Text,0,0,0,,{\pos(1093.485,-8.025)\blur1.5\fs82.5\fnPen of Truth\b1\frz6.317\c&HC4CDBC&}This Week's Owner's Recommendation
+Dialogue: 0,0:11:17.59,0:11:17.64,signs,Text,0,0,0,,{\pos(1093.47,3.225)\blur1.5\fs82.5\fnPen of Truth\b1\frz6.317\c&HC4CDBC&}This Week's Owner's Recommendation
+Dialogue: 0,0:11:17.64,0:11:17.68,signs,Text,0,0,0,,{\pos(1093.485,14.415)\blur1.5\fs82.5\fnPen of Truth\b1\frz6.317\c&HC4CDBC&}This Week's Owner's Recommendation
+Dialogue: 0,0:11:17.68,0:11:17.72,signs,Text,0,0,0,,{\pos(1093.485,25.59)\blur1.5\fs82.5\fnPen of Truth\b1\frz6.317\c&HC4CDBC&}This Week's Owner's Recommendation
+Dialogue: 0,0:11:17.72,0:11:17.76,signs,Text,0,0,0,,{\pos(1093.5,36.765)\blur1.5\fs82.5\fnPen of Truth\b1\frz6.317\c&HC4CDBC&}This Week's Owner's Recommendation
+Dialogue: 0,0:11:17.76,0:11:17.80,signs,Text,0,0,0,,{\pos(1093.5,47.97)\blur1.5\fs82.5\fnPen of Truth\b1\frz6.317\c&HC4CDBC&}This Week's Owner's Recommendation
+Dialogue: 0,0:11:17.80,0:11:17.84,signs,Text,0,0,0,,{\pos(1093.485,59.145)\blur1.5\fs82.5\fnPen of Truth\b1\frz6.317\c&HC4CDBC&}This Week's Owner's Recommendation
+Dialogue: 0,0:11:17.84,0:11:17.89,signs,Text,0,0,0,,{\pos(1093.485,70.335)\blur1.5\fs82.5\fnPen of Truth\b1\frz6.317\c&HC4CDBC&\clip(m 1077 96 l 1059 117 1036.5 124.5 1009.5 129 972 127.5 939 127.5 889.5 127.5 855 132 829.5 136.5 802.5 147 768 154.5 747 160.5 739.5 162 747 175.5 769.5 180 787.5 181.5 816 181.5 831 178.5 858 175.5 886.5 181.5 952.5 196.5 1003.5 196.5 1761 94.5 1704 0 1167 6 1095 9)}This Week's Owner's Recommendation
+Dialogue: 0,0:11:17.89,0:11:17.93,signs,Text,0,0,0,,{\pos(1093.5,81.525)\blur1.5\fs82.5\fnPen of Truth\b1\frz6.317\c&HC4CDBC&\clip(m 1071 106.5 l 1053 127.5 1030.5 135 1003.5 139.5 966 138 933 138 883.5 138 849 142.5 823.5 147 796.5 157.5 762 165 741 171 733.5 172.5 741 186 763.5 190.5 781.5 192 810 192 825 189 852 186 880.5 192 946.5 207 997.5 207 1755 105 1698 6 1161 15 1089 19.5)}This Week's Owner's Recommendation
+Dialogue: 0,0:11:17.93,0:11:17.97,signs,Text,0,0,0,,{\pos(1046.22,114.405)\blur1.5\fs82.5\fnPen of Truth\b1\frz6.317\c&HC4CDBC&}This Week's Owner's Recommendation
+Dialogue: 1,0:11:17.93,0:11:17.97,signs,Text,0,0,0,,{\pos(1050,808.5)\blur1.8\fs135\c&H4C3C2D&\fnCentury\b1\frz8.673\clip(m 705 882 l 712.5 888 726 891 735 894 747 894 760.5 886.5 768 867 1585.5 507 1725 933 951 976.5 564 981 550.5 832.5)}Yuuki Liquor
+Dialogue: 0,0:11:17.93,0:11:17.97,signs,Text,0,0,0,,{\pos(1050,808.5)\bord3\fs135\c&H4C3C2D&\3c&H4C3C2D&\blur1.5\fnCentury\b1\frz8.673\clip(m 705 882 l 712.5 888 726 891 735 894 747 894 760.5 886.5 768 867 1585.5 507 1725 933 951 976.5 564 981 550.5 832.5)}Yuuki Liquor
+Dialogue: 0,0:11:17.97,0:11:18.01,signs,Text,0,0,0,,{\pos(1036.8,138.42)\blur1.5\fs82.5\fnPen of Truth\b1\frz6.317\c&HC4CDBC&}This Week's Owner's Recommendation
+Dialogue: 1,0:11:17.97,0:11:18.01,signs,Text,0,0,0,,{\pos(1040.565,832.515)\blur1.8\fs135\c&H4C3C2D&\fnCentury\b1\frz8.673\clip(m 693 906 l 700.5 912 714 915 723 918 735 918 748.5 910.5 756 891 1573.5 531 1713 957 939 1000.5 552 1005 538.5 856.5)}Yuuki Liquor
+Dialogue: 0,0:11:17.97,0:11:18.01,signs,Text,0,0,0,,{\pos(1040.565,832.515)\bord3\fs135\c&H4C3C2D&\3c&H4C3C2D&\blur1.5\fnCentury\b1\frz8.673\clip(m 693 906 l 700.5 912 714 915 723 918 735 918 748.5 910.5 756 891 1573.5 531 1713 957 939 1000.5 552 1005 538.5 856.5)}Yuuki Liquor
+Dialogue: 0,0:11:18.01,0:11:18.05,signs,Text,0,0,0,,{\pos(972.495,133.395)\blur1.5\fs82.5\fnPen of Truth\b1\frz6.317\c&HC4CDBC&\clip(m 450 249 l 468 222 483 189 1545 70.5 1578 306 519 270)}This Week's Owner's Recommendation
+Dialogue: 1,0:11:18.01,0:11:18.05,signs,Text,0,0,0,,{\pos(985.41,822.465)\blur1.8\fs135\c&H4C3C2D&\fnCentury\b1\frz8.673\clip(m 660 901.5 l 667.5 907.5 681 910.5 690 913.5 702 913.5 715.5 906 723 886.5 1540.5 526.5 1680 952.5 906 996 519 1000.5 505.5 852)}Yuuki Liquor
+Dialogue: 0,0:11:18.01,0:11:18.05,signs,Text,0,0,0,,{\pos(985.41,822.465)\bord3\fs135\c&H4C3C2D&\3c&H4C3C2D&\blur1.5\fnCentury\b1\frz8.673\clip(m 660 901.5 l 667.5 907.5 681 910.5 690 913.5 702 913.5 715.5 906 723 886.5 1540.5 526.5 1680 952.5 906 996 519 1000.5 505.5 852)}Yuuki Liquor
+Dialogue: 0,0:11:18.05,0:11:18.09,signs,Text,0,0,0,,{\pos(979.41,145.74)\blur1.5\fs82.5\fnPen of Truth\b1\frz6.317\c&HC4CDBC&\clip(m 462 256.5 l 481.5 216 501 169.5 1590 57 1578 447 484.5 279)}This Week's Owner's Recommendation
+Dialogue: 1,0:11:18.05,0:11:18.09,signs,Text,0,0,0,,{\pos(992.25,834.69)\blur1.8\fs135\c&H4C3C2D&\fnCentury\b1\frz8.673\clip(m 666 910.5 l 673.5 916.5 687 919.5 696 922.5 708 922.5 721.5 915 729 895.5 1546.5 535.5 1686 961.5 912 1005 525 1009.5 511.5 861)}Yuuki Liquor
+Dialogue: 0,0:11:18.05,0:11:18.09,signs,Text,0,0,0,,{\pos(992.25,834.69)\bord3\fs135\c&H4C3C2D&\3c&H4C3C2D&\blur1.5\fnCentury\b1\frz8.673\clip(m 666 910.5 l 673.5 916.5 687 919.5 696 922.5 708 922.5 721.5 915 729 895.5 1546.5 535.5 1686 961.5 912 1005 525 1009.5 511.5 861)}Yuuki Liquor
+Dialogue: 0,0:11:18.09,0:11:18.14,signs,Text,0,0,0,,{\pos(1041.345,129.615)\blur1.5\fs82.5\fnPen of Truth\b1\frz6.317\c&HC4CDBC&\clip(m 522 241.5 l 544.5 195 561 147 1627.5 49.5 1659 265.5 612 268.5 540 249)}This Week's Owner's Recommendation
+Dialogue: 1,0:11:18.09,0:11:18.14,signs,Text,0,0,0,,{\pos(1050.48,821.04)\blur1.8\fs135\c&H4C3C2D&\fnCentury\b1\frz8.673\clip(m 717 901.5 l 724.5 907.5 738 910.5 747 913.5 759 913.5 772.5 906 780 886.5 1597.5 526.5 1737 952.5 963 996 576 1000.5 562.5 852)}Yuuki Liquor
+Dialogue: 0,0:11:18.09,0:11:18.14,signs,Text,0,0,0,,{\pos(1050.48,821.04)\bord3\fs135\c&H4C3C2D&\3c&H4C3C2D&\blur1.5\fnCentury\b1\frz8.673\clip(m 717 901.5 l 724.5 907.5 738 910.5 747 913.5 759 913.5 772.5 906 780 886.5 1597.5 526.5 1737 952.5 963 996 576 1000.5 562.5 852)}Yuuki Liquor
+Dialogue: 0,0:11:18.14,0:11:18.18,signs,Text,0,0,0,,{\pos(1038.48,135.3)\blur1.5\fs82.5\fnPen of Truth\b1\frz6.317\c&HC4CDBC&\clip(m 516 246 l 531 223.5 553.5 178.5 567 154.5 1629 58.5 1668 369 549 267)}This Week's Owner's Recommendation
+Dialogue: 1,0:11:18.14,0:11:18.18,signs,Text,0,0,0,,{\pos(1047.555,826.74)\blur1.8\fs135\c&H4C3C2D&\fnCentury\b1\frz8.673\clip(m 717 904.5 l 724.5 910.5 738 913.5 747 916.5 759 916.5 772.5 909 780 889.5 1597.5 529.5 1737 955.5 963 999 576 1003.5 562.5 855)}Yuuki Liquor
+Dialogue: 0,0:11:18.14,0:11:18.18,signs,Text,0,0,0,,{\pos(1047.555,826.74)\bord3\fs135\c&H4C3C2D&\3c&H4C3C2D&\blur1.5\fnCentury\b1\frz8.673\clip(m 717 904.5 l 724.5 910.5 738 913.5 747 916.5 759 916.5 772.5 909 780 889.5 1597.5 529.5 1737 955.5 963 999 576 1003.5 562.5 855)}Yuuki Liquor
+Dialogue: 0,0:11:18.18,0:11:18.26,signs,Text,0,0,0,,{\pos(1095.48,106.815)\blur1.5\fs82.5\fnPen of Truth\b1\frz6.317\c&HC4CDBC&\clip(m 568.5 216 l 585 174 597 138 1683 45 1707 288 655.5 276)}This Week's Owner's Recommendation
+Dialogue: 1,0:11:18.18,0:11:18.26,signs,Text,0,0,0,,{\pos(1104,810.765)\blur1.8\fs135\c&H4C3C2D&\fnCentury\b1\frz8.673\clip(m 747 901.5 l 754.5 907.5 768 910.5 777 913.5 789 913.5 802.5 906 810 886.5 1627.5 526.5 1767 952.5 993 996 606 1000.5 592.5 852)}Yuuki Liquor
+Dialogue: 0,0:11:18.18,0:11:18.26,signs,Text,0,0,0,,{\pos(1104,810.765)\bord3\fs135\c&H4C3C2D&\3c&H4C3C2D&\blur1.5\fnCentury\b1\frz8.673\clip(m 747 901.5 l 754.5 907.5 768 910.5 777 913.5 789 913.5 802.5 906 810 886.5 1627.5 526.5 1767 952.5 993 996 606 1000.5 592.5 852)}Yuuki Liquor
+Dialogue: 0,0:11:18.26,0:11:18.30,signs,Text,0,0,0,,{\pos(1116.915,103.65)\blur1.5\fs82.5\fnPen of Truth\b1\frz6.317\c&HC4CDBC&\clip(m 589.5 214.5 l 613.5 156 621 126 1705.5 40.5 1713 309 621 249)}This Week's Owner's Recommendation
+Dialogue: 1,0:11:18.26,0:11:18.43,signs,Text,0,0,0,,{\pos(1119.555,811.245)\blur1.8\fs135\c&H4C3C2D&\fnCentury\b1\frz8.673\clip(m 766.5 895.5 l 774 901.5 787.5 904.5 796.5 907.5 808.5 907.5 822 900 829.5 880.5 1647 520.5 1786.5 946.5 1012.5 990 625.5 994.5 612 846)}Yuuki Liquor
+Dialogue: 0,0:11:18.26,0:11:18.43,signs,Text,0,0,0,,{\pos(1119.555,811.245)\bord3\fs135\c&H4C3C2D&\3c&H4C3C2D&\blur1.5\fnCentury\b1\frz8.673\clip(m 766.5 895.5 l 774 901.5 787.5 904.5 796.5 907.5 808.5 907.5 822 900 829.5 880.5 1647 520.5 1786.5 946.5 1012.5 990 625.5 994.5 612 846)}Yuuki Liquor
+Dialogue: 0,0:11:18.30,0:11:18.34,signs,Text,0,0,0,,{\pos(1116.9,103.65)\blur1.5\fs82.5\fnPen of Truth\b1\frz6.317\c&HC4CDBC&\clip(m 591 217.5 l 615 154.5 624 126 1698 36 1707 331.5 667.5 261)}This Week's Owner's Recommendation
+Dialogue: 0,0:11:18.34,0:11:18.43,signs,Text,0,0,0,,{\pos(1116.915,103.665)\blur1.5\fs82.5\fnPen of Truth\b1\frz6.317\c&HC4CDBC&\clip(m 585 228 l 621 126 1707 40.5 1728 312 678 261)}This Week's Owner's Recommendation
+Dialogue: 0,0:18:19.85,0:18:23.60,signs,Text,0,0,0,,{\blur1.05\fs67.5\fad(1523,0)\fnArtificeSSK\pos(960,3)\c&H59DAEA&}Hiyoshi Liquor Store First Generation
+Dialogue: 0,0:22:21.63,0:22:21.67,signs,Text,0,0,0,,{\pos(2014.5,159)\fscx1000\fscy1000\c&H000100&\b1\blur1.05\fs13.5}Mishou
+Dialogue: 0,0:22:21.67,0:22:21.72,signs,Text,0,0,0,,{\pos(2014.53,158.97)\fscx1000.14\fscy1000.14\c&H000100&\b1\blur1.05\fs13.5}Mishou
+Dialogue: 0,0:22:21.72,0:22:21.76,signs,Text,0,0,0,,{\pos(1824.12,170.985)\fscx913.42\fscy913.42\c&H000100&\b1\blur1.05\fs13.5}Mishou
+Dialogue: 0,0:22:21.76,0:22:21.80,signs,Text,0,0,0,,{\pos(1824.165,170.94)\fscx913.6\fscy913.6\c&H000100&\b1\blur1.05\fs13.5}Mishou
+Dialogue: 0,0:22:21.80,0:22:21.88,signs,Text,0,0,0,,{\fscx850.6\fscy850.6\c&H000100&\b1\blur1.05\fs13.5\pos(1684.665,179.94)}Mishou
+Dialogue: 0,0:22:21.88,0:22:21.92,signs,Text,0,0,0,,{\pos(1584.165,193.44)\fscx800.6\fscy800.6\c&H000100&\b1\blur1.05\fs13.5}Mishou
+Dialogue: 0,0:22:21.92,0:22:21.97,signs,Text,0,0,0,,{\pos(1584.165,193.44)\fscx800.59\fscy800.59\c&H000100&\b1\blur1.05\fs13.5}Mishou
+Dialogue: 0,0:22:21.97,0:22:22.01,signs,Text,0,0,0,,{\pos(1507.215,198.93)\fscx757.25\fscy757.25\c&H000100&\b1\blur1.05\fs13.5}Mishou
+Dialogue: 0,0:22:22.01,0:22:22.05,signs,Text,0,0,0,,{\pos(1507.215,198.945)\fscx757.24\fscy757.24\c&H000100&\b1\blur1.05\fs13.5}Mishou
+Dialogue: 0,0:22:22.05,0:22:22.09,signs,Text,0,0,0,,{\pos(1452.24,202.905)\fscx726.1\fscy726.1\c&H000100&\b1\blur1.05\fs13.5}Mishou
+Dialogue: 0,0:22:22.09,0:22:22.13,signs,Text,0,0,0,,{\pos(1452.225,202.905)\fscx726.08\fscy726.08\c&H000100&\b1\blur1.05\fs13.5}Mishou
+Dialogue: 0,0:22:22.13,0:22:22.17,signs,Text,0,0,0,,{\pos(1418.58,205.425)\fscx706.69\fscy706.69\c&H000100&\b1\blur1.05\fs13.5}Mishou
+Dialogue: 0,0:22:22.17,0:22:22.22,signs,Text,0,0,0,,{\pos(1418.565,205.425)\fscx706.65\fscy706.65\c&H000100&\b1\blur1.05\fs13.5}Mishou
+Dialogue: 0,0:22:22.22,0:22:27.30,signs,Text,0,0,0,,{\pos(1406.895,206.31)\fscx699.89\fscy699.89\c&H000100&\b1\blur1.05\fs13.5}Mishou
+Dialogue: 1,0:02:33.07,0:02:37.03,titles,,0,0,0,,{\blur0.6\fad(483,474)}Team Oikawa
+Dialogue: 0,0:02:33.07,0:02:37.03,titles bottom layer,,0,0,0,,{\blur0.6\fad(483,474)}Team Oikawa
+Comment: 10,0:00:00.00,0:00:00.00,Default,chptr,0,0,0,,{Intro}
+Comment: 10,0:01:01.96,0:01:01.96,Default,chptr,0,0,0,,{OP}
+Comment: 10,0:02:32.01,0:02:32.01,Default,chptr,0,0,0,,{Part A}
+Comment: 10,0:12:31.98,0:12:31.98,Default,chptr,0,0,0,,{Part B}
+Comment: 10,0:20:19.95,0:20:19.95,Default,chptr,0,0,0,,{ED}
+Comment: 10,0:21:49.91,0:21:49.91,Default,chptr,0,0,0,,{Microbe Theater}
+Comment: 10,0:01:01.96,0:01:02.00,Default,,0,0,0,,{OP}
+Comment: 10,0:02:32.01,0:02:32.05,Default,,0,0,0,,{part a}
+Comment: 10,0:12:31.94,0:12:31.98,Default,,0,0,0,,{part b}
+Comment: 10,0:20:19.91,0:20:19.95,Default,,0,0,0,,{ED}
+Comment: 10,0:21:49.87,0:21:49.91,Default,,0,0,0,,{part c}
+

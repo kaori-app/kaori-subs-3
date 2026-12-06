@@ -1,0 +1,872 @@
+[Script Info]
+Title: HorribleSubs
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+Video Aspect Ratio: c1.777778
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Puritan,78,&H00F1F4F9,&H000000FF,&H00092333,&H96000000,-1,0,0,0,100,100,0,0,1,3.75,1.125,2,120,120,53,1
+Style: signs,Puritan,78,&H00F1F4F9,&H000000FF,&H000F1115,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,15,15,15,1
+Style: ep title,Kronika,45,&H001B01BC,&H000000FF,&H00FAF3F7,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,1208,15,60,1
+Style: OP,Raleigh BT,68,&H00FFFFFF,&H000000FF,&H000E0D48,&H96000000,-1,0,0,0,100,100,0,0,1,1.2,0,9,75,75,38,1
+Style: ED,Lydian BT,68,&H002C4061,&H000000FF,&H00FFFFFF,&H96000000,-1,0,0,0,100,100,1.5,0,1,1.8,0,1,60,60,30,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 5,0:00:11.64,0:00:14.97,Default,Minami,0,0,0,,Welcome to the Department of Dairy Science!
+Dialogue: 5,0:00:15.43,0:00:18.68,Default,Minami,0,0,0,,For the next year, you will live in student housing
+Dialogue: 5,0:00:19.14,0:00:22.56,Default,Minami,0,0,0,,pursuing your studies, as well as practicums in agriculture.
+Dialogue: 5,0:00:22.56,0:00:26.90,Default,Minami,0,0,0,,We have many livestock, so there's no such thing as a holiday on the farm!
+Dialogue: 5,0:00:27.86,0:00:28.90,Default,Minami,0,0,0,,Here's the cattle shed!
+Dialogue: 5,0:00:29.45,0:00:33.32,Default,Minami,0,0,0,,{\an8}In Japan, dairy cows are generally kept in enclosures,
+Dialogue: 5,0:00:33.32,0:00:35.03,Default,Minami,0,0,0,,{\an8}but here at Ezo Ag,
+Dialogue: 5,0:00:35.03,0:00:39.75,Default,Minami,0,0,0,,{\an8}we have implemented a pasture-based dairy system which allows us to keep our cows...
+Dialogue: 5,0:00:37.41,0:00:38.87,Default,H,0,0,0,,{\i1}Ugh!
+Dialogue: 5,0:00:38.87,0:00:40.92,Default,H,0,0,0,,{\i1}How can you all stand the smell?
+Dialogue: 5,0:00:44.75,0:00:46.13,Default,H,0,0,0,,{\i1}It's huge!
+Dialogue: 5,0:00:51.68,0:00:53.34,Default,Teacher,0,0,0,,Oh, sorry.
+Dialogue: 5,0:00:53.34,0:00:55.80,Default,Teacher,0,0,0,,I was just changing this one's straw bedding.
+Dialogue: 5,0:00:55.80,0:00:58.60,Default,Teacher,0,0,0,,Mr. Minami, can you put him back in his stall?
+Dialogue: 5,0:00:58.60,0:00:59.60,Default,Minami,0,0,0,,Sure thing.
+Dialogue: 5,0:01:04.69,0:01:06.11,Default,H,0,0,0,,{\i1}You're just leaving him there?
+Dialogue: 5,0:01:06.11,0:01:07.48,Default,Voices,0,0,0,,{\an8}Aww, so cute.
+Dialogue: 5,0:01:06.11,0:01:07.48,Default,H,0,0,0,,{\i1}Won't he run off?
+Dialogue: 5,0:01:09.19,0:01:11.57,Default,H,0,0,0,,{\i1}Maybe I should grab a hold of him...
+Dialogue: 5,0:01:19.66,0:01:21.83,Default,H,0,0,0,,Hey!
+Dialogue: 5,0:01:22.58,0:01:24.96,Default,Minami,0,0,0,,Oh, where'd he run off to?
+Dialogue: 5,0:01:24.96,0:01:27.09,Default,Komaba,0,0,0,,A student chased him toward the fields.
+Dialogue: 5,0:01:27.09,0:01:28.59,Default,Minami,0,0,0,,What an idiot.
+Dialogue: 5,0:01:28.59,0:01:31.01,Default,Minami,0,0,0,,He would've come along if you held a feeding pail.
+Dialogue: 5,0:01:31.59,0:01:34.30,Default,Yoshino,0,0,0,,Well, he's gone off somewhere.
+Dialogue: 5,0:01:34.30,0:01:37.01,Default,Ota,0,0,0,,Uh-oh, we have a lost one.
+Dialogue: 10,0:01:37.01,0:01:52.03,Default,chapter,0,0,0,,{OP}
+Dialogue: 5,0:03:06.98,0:03:07.02,Default,chapter,0,0,0,,{Part A}
+Dialogue: 5,0:03:08.48,0:03:09.94,Default,H,0,0,0,,Blue skies...
+Dialogue: 5,0:03:12.11,0:03:13.78,Default,H,0,0,0,,The great outdoors...
+Dialogue: 5,0:03:15.03,0:03:16.70,Default,H,0,0,0,,No cell reception...
+Dialogue: 5,0:03:17.70,0:03:19.87,Default,H,0,0,0,,A clingy calf...
+Dialogue: 5,0:03:21.12,0:03:22.91,Default,H,0,0,0,,Where am I?
+Dialogue: 5,0:03:28.46,0:03:29.58,Default,H,0,0,0,,Why, you—
+Dialogue: 5,0:03:34.51,0:03:36.17,Default,H,0,0,0,,It's your fault.
+Dialogue: 5,0:03:36.17,0:03:38.76,Default,H,0,0,0,,All your fault, you jerk!
+Dialogue: 5,0:03:38.76,0:03:41.43,Default,H,0,0,0,,If a bear shows up, I'll sacrifice you and run!
+Dialogue: 5,0:03:47.02,0:03:50.56,Default,H,0,0,0,,Hey, did you hear that?
+Dialogue: 5,0:03:53.40,0:03:55.78,Default,H,0,0,0,,{\i1}A... bear?
+Dialogue: 5,0:03:56.49,0:03:58.11,Default,Mikage,0,0,0,,Found you!
+Dialogue: 5,0:03:58.11,0:04:00.36,Default,H,0,0,0,,{\i1}A Horseman of the Apocalypse?!
+Dialogue: 5,0:04:00.36,0:04:03.91,Default,Mikage,0,0,0,,Uh, you're Hachiken, right?
+Dialogue: 5,0:04:03.91,0:04:04.91,Default,Mikage,0,0,0,,I came to get you.
+Dialogue: 5,0:04:05.95,0:04:06.91,Default,Mikage,0,0,0,,You okay?
+Dialogue: 5,0:04:10.29,0:04:11.71,Default,H,0,0,0,,A feeding pail?
+Dialogue: 5,0:04:12.04,0:04:13.92,Default,H,0,0,0,,It's that simple?
+Dialogue: 5,0:04:13.92,0:04:17.30,Default,Mikage,0,0,0,,Animals just run faster when you chase them.
+Dialogue: 5,0:04:17.30,0:04:19.01,Default,H,0,0,0,,So that's it...
+Dialogue: 5,0:04:19.01,0:04:20.80,Default,H,0,0,0,,But why the horse?
+Dialogue: 5,0:04:20.80,0:04:22.34,Default,Mikage,0,0,0,,I got one from the equestrian club.
+Dialogue: 5,0:04:22.93,0:04:24.76,Default,Mikage,0,0,0,,I can go anywhere on a horse.
+Dialogue: 5,0:04:24.76,0:04:28.31,Default,H,0,0,0,,Wow, I'm impressed you can control such a huge horse.
+Dialogue: 5,0:04:28.31,0:04:30.06,Default,Mikage,0,0,0,,It's just a plow horse.
+Dialogue: 5,0:04:30.06,0:04:32.69,Default,Mikage,0,0,0,,I've been riding since I was little, so I'm used to it.
+Dialogue: 5,0:04:33.48,0:04:36.23,Default,Mikage,0,0,0,,My family has a farm with cows and horses.
+Dialogue: 5,0:04:36.23,0:04:38.99,Default,Mikage,0,0,0,,I thought I might carry on the family business, so I came to this school.
+Dialogue: 5,0:04:39.70,0:04:42.07,Default,H,0,0,0,,What was your name again?
+Dialogue: 5,0:04:42.07,0:04:44.62,Default,Mikage,0,0,0,,I'm your classmate, Mikage.
+Dialogue: 5,0:04:44.62,0:04:46.08,Default,Mikage,0,0,0,,Mikage Aki.
+Dialogue: 5,0:04:46.08,0:04:47.08,Default,Mikage,0,0,0,,Nice to meet you.
+Dialogue: 5,0:04:50.08,0:04:51.92,Default,Sakuragi,0,0,0,,Welcome, students!
+Dialogue: 5,0:04:51.92,0:04:53.88,Default,Sakuragi,0,0,0,,I'm your homeroom teacher, Sakuragi.
+Dialogue: 5,0:04:53.88,0:04:55.71,Default,Sakuragi,0,0,0,,We'll be together for the next three years.
+Dialogue: 5,0:04:55.71,0:04:59.59,Default,Sakuragi,0,0,0,,You've been living in the dorms, so you probably know each other already.
+Dialogue: 5,0:05:00.30,0:05:02.72,Default,Sakuragi,0,0,0,,But let's have everyone introduce themselves.
+Dialogue: 5,0:05:03.89,0:05:07.72,Default,Aikawa,0,0,0,,I'm Aikawa Shinnosuke, from Makubetsu East Junior High.
+Dialogue: 5,0:05:07.72,0:05:09.02,Default,Aikawa,0,0,0,,I want to become a vet.
+Dialogue: 5,0:05:10.48,0:05:13.98,Default,Komaba,0,0,0,,Komaba Ichirou, from Shimizu First Junior High!
+Dialogue: 5,0:05:13.98,0:05:17.11,Default,Komaba,0,0,0,,I'm gonna carry on the family \Ndairy business once I graduate!
+Dialogue: 5,0:05:17.11,0:05:18.57,Default,Komaba,0,0,0,,I'm on the baseball team!
+Dialogue: 5,0:05:18.57,0:05:19.69,Default,Komaba,0,0,0,,We're gonna try for nationals!
+Dialogue: 5,0:05:21.32,0:05:25.57,Default,Inada,0,0,0,,I am Inada Tamako, from Obihiro Kawanishi Central Junior High.
+Dialogue: 5,0:05:25.57,0:05:29.41,Default,Inada,0,0,0,,I'd like to study agribusiness management and set up a world-class farm.
+Dialogue: 5,0:05:31.04,0:05:32.33,Default,Tokiwa,0,0,0,,I'm Tokiwa Keiji!
+Dialogue: 5,0:05:32.33,0:05:34.79,Default,Tokiwa,0,0,0,,From Nakasatsunai South Junior High!
+Dialogue: 5,0:05:34.79,0:05:36.92,Default,Tokiwa,0,0,0,,I'm gonna take up my family's poultry farm!
+Dialogue: 5,0:05:38.13,0:05:41.09,Default,Yoshino,0,0,0,,Yoshino Mayumi, from Shimourahoro Junior High.
+Dialogue: 5,0:05:41.09,0:05:45.09,Default,Yoshino,0,0,0,,I want to start up a cheese business \Nusing milk from my family's dairy farm.
+Dialogue: 5,0:05:45.43,0:05:47.47,Default,H,0,0,0,,{\i1}What's with these guys?
+Dialogue: 5,0:05:47.47,0:05:48.76,Default,Sakuragi,0,0,0,,Next, Hachiken.
+Dialogue: 5,0:05:49.68,0:05:50.56,Default,Sakuragi,0,0,0,,Hachiken!
+Dialogue: 5,0:05:50.56,0:05:51.60,Default,H,0,0,0,,R-Right!
+Dialogue: 5,0:05:52.02,0:05:55.27,Default,Nishikura,0,0,0,,Hey, it's the guy who got lost\N during the campus orientation.
+Dialogue: 5,0:05:55.27,0:05:55.94,Default,Ochanomizu,0,0,0,,Yeah, it is.
+Dialogue: 5,0:05:57.23,0:06:01.07,Default,H,0,0,0,,I'm Hachiken Yuugo, from New Sapporo Junior High.
+Dialogue: 5,0:06:01.69,0:06:04.70,Default,H,0,0,0,,Um, nice to meet you all.
+Dialogue: 5,0:06:04.70,0:06:06.11,Default,Ochanomizu,0,0,0,,New Sapporo Junior High?
+Dialogue: 5,0:06:06.11,0:06:07.62,Default,Nishikura,0,0,0,,Isn't that a prep school?
+Dialogue: 5,0:06:11.62,0:06:15.33,Default,Sakuragi,0,0,0,,We're now going to split the forty of you up into eight teams.
+Dialogue: 5,0:06:15.33,0:06:18.92,Default,Sakuragi,0,0,0,,Each team will work together on chores like the AM-PM barn practicum.
+Dialogue: 9,0:06:19.67,0:06:22.05,Default,Sakuragi,0,0,0,,You'll draw lots to form five-person teams.
+Dialogue: 5,0:06:22.05,0:06:23.88,Default,Sakuragi,0,0,0,,Be nice to your teammates for the next three years.
+Dialogue: 5,0:06:53.50,0:06:54.91,Default,Beppu,0,0,0,,Here, eat this.
+Dialogue: 5,0:06:55.54,0:06:57.50,Default,Beppu,0,0,0,,You've still got a ways to go until breakfast.
+Dialogue: 5,0:06:58.17,0:06:59.38,Default,H,0,0,0,,Thanks.
+Dialogue: 5,0:07:00.79,0:07:03.51,Default,Beppu,0,0,0,,G'luck. Night!
+Dialogue: 5,0:07:20.27,0:07:21.32,Default,H,0,0,0,,{\i1}I'm sleepy...
+Dialogue: 5,0:07:21.32,0:07:22.40,Default,H,0,0,0,,{\i1}Cold...
+Dialogue: 5,0:07:22.40,0:07:24.15,Default,Aikawa,0,0,0,,Man...
+Dialogue: 5,0:07:24.15,0:07:27.07,Default,Aikawa,0,0,0,,The livestock practicum lasts a whole week, right?
+Dialogue: 5,0:07:27.07,0:07:27.95,Default,H,0,0,0,,Yeah...
+Dialogue: 5,0:07:28.95,0:07:29.70,Default,H,0,0,0,,Uh, you're...
+Dialogue: 5,0:07:29.70,0:07:32.41,Default,Aikawa,0,0,0,,Aikawa. Aikawa Shinnosuke.
+Dialogue: 5,0:07:32.41,0:07:33.87,Default,Aikawa,0,0,0,,Nice to meet you, Hachiken.
+Dialogue: 5,0:07:34.70,0:07:35.70,Default,H,0,0,0,,Same here.
+Dialogue: 5,0:07:36.46,0:07:39.04,Default,H,0,0,0,,You want to be a vet, right?
+Dialogue: 5,0:07:39.04,0:07:39.79,Default,Aikawa,0,0,0,,Yeah.
+Dialogue: 5,0:07:39.79,0:07:41.46,Default,Aikawa,0,0,0,,Ever since I was a child.
+Dialogue: 5,0:07:41.46,0:07:43.50,Default,Aikawa,0,0,0,,I'm already about to give up, though.
+Dialogue: 5,0:07:43.50,0:07:44.67,Default,Aikawa,0,0,0,,What about you?
+Dialogue: 5,0:07:44.67,0:07:49.18,Default,Aikawa,0,0,0,,If you came from Sapporo to a high school way out in the boonies, you must have a reason.
+Dialogue: 5,0:07:50.01,0:07:51.68,Default,H,0,0,0,,Because it's a boarding school...
+Dialogue: 5,0:07:51.68,0:07:53.18,Default,H,0,0,0,,I don't have to go to home.
+Dialogue: 5,0:07:55.31,0:07:56.39,Default,Inada-B,0,0,0,,Get help!
+Dialogue: 5,0:07:56.39,0:07:57.27,Default,Student,0,0,0,,What about nets?
+Dialogue: 5,0:07:57.27,0:07:58.81,Default,Inada-B,0,0,0,,Nah! Just get help!
+Dialogue: 5,0:07:58.81,0:08:00.19,Default,H,0,0,0,,Something up?
+Dialogue: 5,0:08:00.19,0:08:01.56,Default,Student,0,0,0,,Oh, first-years?
+Dialogue: 5,0:08:01.56,0:08:02.98,Default,Student,0,0,0,,Guys, help us out!
+Dialogue: 5,0:08:02.98,0:08:05.11,Default,Student,0,0,0,,The chickens intended for a practicum got loose!
+Dialogue: 5,0:08:05.48,0:08:07.94,Default,H,0,0,0,,Oh, uh... Okay, I'll help!
+Dialogue: 5,0:08:07.94,0:08:10.28,Default,Aikawa,0,0,0,,But what about our practicum?
+Dialogue: 5,0:08:10.28,0:08:12.20,Default,Komaba,0,0,0,,All right, let's catch 'em quick!
+Dialogue: 5,0:08:12.53,0:08:13.66,Default,H,0,0,0,,What?!
+Dialogue: 5,0:08:13.66,0:08:15.66,Default,Tamako,0,0,0,,I'll let the instructor know.
+Dialogue: 5,0:08:15.66,0:08:18.46,Default,Tamako,0,0,0,,Don't hold them back.
+Dialogue: 5,0:08:18.46,0:08:20.21,Default,Tokiwa,0,0,0,,Hey, Tamako!
+Dialogue: 5,0:08:20.21,0:08:21.17,Default,Tokiwa,0,0,0,,Get back here!
+Dialogue: 5,0:08:23.42,0:08:25.00,Default,Student,0,0,0,,Whew, thank god!
+Dialogue: 5,0:08:25.00,0:08:26.67,Default,Student,0,0,0,,Thanks, first-years!
+Dialogue: 5,0:08:26.67,0:08:27.46,Default,H,0,0,0,,Sure...
+Dialogue: 5,0:08:28.13,0:08:29.55,Default,Inada-B,0,0,0,,We should thank you.
+Dialogue: 5,0:08:32.51,0:08:35.60,Default,Inada-B,0,0,0,,We'll give you some smoked chicken when it's done!
+Dialogue: 5,0:08:35.60,0:08:36.18,Default,Student,0,0,0,,Yeah!
+Dialogue: 5,0:08:36.18,0:08:37.35,Default,Inada-B,0,0,0,,Which dorm room are you in?
+Dialogue: 5,0:08:37.35,0:08:38.48,Default,Inada-B,0,0,0,,What're your names?
+Dialogue: 5,0:08:43.90,0:08:45.44,Default,Students,0,0,0,,Good morning!
+Dialogue: 5,0:08:45.44,0:08:47.94,Default,Chicken Instructor,0,0,0,,Hey! Great work right off the bat from you all!
+Dialogue: 5,0:08:48.69,0:08:50.65,Default,Chicken Instructor,0,0,0,,All right, come on in.
+Dialogue: 5,0:08:50.65,0:08:52.95,Default,H,0,0,0,,{\i1}It's gonna be like this for three years?
+Dialogue: 5,0:08:54.16,0:08:56.66,Default,H,0,0,0,,Ugh, it stinks...
+Dialogue: 5,0:08:58.12,0:08:59.37,Default,H,0,0,0,,Wow!
+Dialogue: 5,0:09:01.04,0:09:03.13,Default,H,0,0,0,,It's like an egg factory!
+Dialogue: 5,0:09:03.13,0:09:05.67,Default,CI,0,0,0,,Hachiken and Tokiwa, collect the eggs.
+Dialogue: 5,0:09:05.67,0:09:07.05,Default,Tokiwa,0,0,0,,Okay!
+Dialogue: 5,0:09:14.22,0:09:15.64,Default,H,0,0,0,,You're good at this.
+Dialogue: 5,0:09:15.64,0:09:17.97,Default,Tokiwa,0,0,0,,My family runs a poultry farm.
+Dialogue: 5,0:09:17.97,0:09:22.06,Default,H,0,0,0,,I didn't know chicken coops were so systematic.
+Dialogue: 5,0:09:22.44,0:09:25.94,Default,H,0,0,0,,It's only for chickens to eat feed and lay eggs.
+Dialogue: 5,0:09:26.23,0:09:32.40,Default,Tokiwa,0,0,0,,These kinds of efficiency-first coops which aren't kind to the chickens are criticized in the West, though.
+Dialogue: 5,0:09:33.32,0:09:36.58,Default,H,0,0,0,,I think the efficiency is pretty impressive, actually.
+Dialogue: 5,0:09:45.67,0:09:46.96,Default,H,0,0,0,,Tell me something...
+Dialogue: 5,0:09:46.96,0:09:47.67,Default,Tokiwa,0,0,0,,Yeah?
+Dialogue: 5,0:09:47.67,0:09:50.71,Default,H,0,0,0,,Where do chicken eggs come out of?
+Dialogue: 5,0:09:50.71,0:09:52.09,Default,Tokiwa,0,0,0,,Where?
+Dialogue: 5,0:09:52.09,0:09:53.13,Default,Tokiwa,0,0,0,,The anus, of course.
+Dialogue: 5,0:09:53.84,0:09:55.51,Default,H,0,0,0,,{\i1}The same as poop?!
+Dialogue: 5,0:09:55.51,0:09:59.51,Default,Tokiwa,0,0,0,,To be more precise, it's called the cloaca, and the oviduct opens directly into the intestine—
+Dialogue: 5,0:10:00.31,0:10:01.98,Default,H,0,0,0,,Aren't these dirty, then?!
+Dialogue: 5,0:10:01.98,0:10:05.44,Default,Komaba,0,0,0,,Well, that's why we're giving them a good scrub by hand.
+Dialogue: 5,0:10:05.44,0:10:08.82,Default,Tokiwa,0,0,0,,Each egg's full of the farmer's tender, loving care! Delicious!
+Dialogue: 5,0:10:10.44,0:10:11.44,Default,H,0,0,0,,{\i1}But...
+Dialogue: 5,0:10:11.78,0:10:15.91,Default,H,0,0,0,,{\fad(0,1500)\i1}But it's like poop!
+Dialogue: 5,0:10:16.28,0:10:17.95,Default,Announcement,0,0,0,,{\an8\i1}It's time for breakfast.
+Dialogue: 5,0:10:17.95,0:10:20.66,Default,Announcement,0,0,0,,{\an8\i1}All students, please report to the dining hall.
+Dialogue: 5,0:10:21.12,0:10:24.00,Default,Announcement,0,0,0,,{\an8\i1}I repeat, it's time for breakfast.
+Dialogue: 5,0:10:24.00,0:10:27.21,Default,Announcement,0,0,0,,{\an8\i1}All students, please report to the dining hall.
+Dialogue: 5,0:10:26.25,0:10:28.50,Default,Tokiwa,0,0,0,,Wonder what's on the menu.
+Dialogue: 5,0:10:32.01,0:10:33.30,Default,Mikage,0,0,0,,It's a silver spoon.
+Dialogue: 5,0:10:34.59,0:10:36.80,Default,Yoshino,0,0,0,,Is there a meaning behind it?
+Dialogue: 5,0:10:36.80,0:10:40.93,Default,Mikage,0,0,0,,In Europe, they give a newborn child a silver spoon.
+Dialogue: 5,0:10:40.93,0:10:43.81,Default,Mikage,0,0,0,,It's to ensure they never go hungry.
+Dialogue: 5,0:10:45.64,0:10:47.48,Default,H,0,0,0,,All right, let's eat...
+Dialogue: 5,0:10:49.40,0:10:51.40,Default,All,0,0,0,,Let's dig in!
+Dialogue: 5,0:10:52.73,0:10:54.90,Default,Beppu,0,0,0,,What's wrong? It'll get cold.
+Dialogue: 5,0:10:55.61,0:10:57.66,Default,H,0,0,0,,I'll let you have this...
+Dialogue: 5,0:10:57.66,0:10:58.74,Default,H,0,0,0,,to thank you.
+Dialogue: 5,0:10:58.74,0:10:59.53,Default,Beppu,0,0,0,,Really?
+Dialogue: 5,0:10:59.53,0:11:01.45,Default,Beppu,0,0,0,,Yay!
+Dialogue: 5,0:11:07.46,0:11:08.79,Default,H,0,0,0,,{\i1}The anus...
+Dialogue: 5,0:11:10.09,0:11:11.63,Default,Mikage,0,0,0,,Looks delicious!
+Dialogue: 5,0:11:15.59,0:11:16.59,Default,H,0,0,0,,{\i1}Wait a minute...
+Dialogue: 5,0:11:18.72,0:11:20.14,Default,H,0,0,0,,{\i1}Wait a minute!
+Dialogue: 5,0:11:24.35,0:11:25.35,Default,H,0,0,0,,Wait a minute!
+Dialogue: 5,0:11:25.35,0:11:26.98,Default,H,0,0,0,,That came from the anus...
+Dialogue: 5,0:11:26.98,0:11:28.44,Default,H,0,0,0,,The anus!
+Dialogue: 5,0:11:36.32,0:11:39.03,Default,Tamako,0,0,0,,It's tasty because it's fresh!
+Dialogue: 5,0:11:41.28,0:11:43.95,Default,H,0,0,0,,{\i1}Forget Tamako!
+Dialogue: 5,0:11:43.95,0:11:45.79,Default,chapter,0,0,0,,{Part B}
+Dialogue: 5,0:11:45.79,0:11:46.54,Default,Komaba,0,0,0,,What's the matter?
+Dialogue: 5,0:11:46.83,0:11:50.33,Default,H,0,0,0,,This school's hard on your nerves...
+Dialogue: 5,0:11:50.33,0:11:51.63,Default,Komaba,0,0,0,,Is it?
+Dialogue: 5,0:11:51.63,0:11:53.30,Default,Komaba,0,0,0,,But math's coming up.
+Dialogue: 5,0:11:53.30,0:11:55.67,Default,Komaba,0,0,0,,General subjects are harder on my nerves.
+Dialogue: 5,0:11:57.09,0:12:00.51,Default,H,0,0,0,,{\i1}Finally, time for normal high school stuff!
+Dialogue: 5,0:12:00.84,0:12:03.01,Default,H,0,0,0,,{\i1}But wow, I'm at an agricultural high school, all right.
+Dialogue: 5,0:12:03.01,0:12:03.97,Default,H,0,0,0,,{\i1}It's way too thin!
+Dialogue: 5,0:12:04.35,0:12:05.81,Default,H,0,0,0,,{\i1}The content's sparse too.
+Dialogue: 5,0:12:05.81,0:12:07.89,Default,H,0,0,0,,{\i1}I'm gonna ace this for sure!
+Dialogue: 5,0:12:07.89,0:12:09.69,Default,H,0,0,0,,{\i1}The true enemy is...
+Dialogue: 5,0:12:11.65,0:12:13.98,Default,Yachiyo,0,0,0,,I'm Yachiyo, in charge of livestock science.
+Dialogue: 5,0:12:13.98,0:12:16.40,Default,Yachiyo,0,0,0,,I'll start with the basics.
+Dialogue: 5,0:12:16.99,0:12:19.95,Default,Yachiyo,0,0,0,,But because this area has a lot of dairy farms,
+Dialogue: 5,0:12:19.95,0:12:22.20,Default,Yachiyo,0,0,0,,the class will emphasize dairy cows.
+Dialogue: 5,0:12:22.20,0:12:22.82,Default,Yachiyo,0,0,0,,Okay.
+Dialogue: 5,0:12:25.49,0:12:29.66,Default,H,0,0,0,,{\i1}I took advantage of spring break and already studied the textbook. Nothing will stop me!
+Dialogue: 5,0:12:29.66,0:12:32.50,Default,H,0,0,0,,{\i1}I've already memorized all the numbers!
+Dialogue: 5,0:12:32.50,0:12:36.17,Default,H,0,0,0,,{\i1}I'm gonna get the top score on the next exam—
+Dialogue: 5,0:12:33.59,0:12:36.92,Default,Yachiyo,0,0,0,,{\an8}Okay, about all the reference stats in this textbook.
+Dialogue: 5,0:12:36.92,0:12:39.30,Default,Yachiyo,0,0,0,,{\an8}They're based on the national average.
+Dialogue: 5,0:12:39.30,0:12:42.14,Default,Yachiyo,0,0,0,,{\an8}The cows in Hokkaido are big, so those numbers don't fit.
+Dialogue: 5,0:12:42.47,0:12:45.31,Default,Yachiyo,0,0,0,,So we'll be using another reference text in class.
+Dialogue: 5,0:12:45.97,0:12:47.72,Default,H,0,0,0,,{\i1}Dammit...
+Dialogue: 5,0:12:50.52,0:12:51.56,Default,Tokiwa,0,0,0,,Hachiken!
+Dialogue: 5,0:12:52.27,0:12:54.11,Default,Tokiwa,0,0,0,,You're smart, right?
+Dialogue: 5,0:12:54.11,0:12:55.36,Default,H,0,0,0,,Huh? Not really—
+Dialogue: 5,0:12:55.36,0:12:56.78,Default,Tokiwa,0,0,0,,Teach me math!
+Dialogue: 5,0:12:56.78,0:12:59.11,Default,Tokiwa,0,0,0,,I'm already lost at page one!
+Dialogue: 5,0:13:00.07,0:13:01.70,Default,H,0,0,0,,But this is junior high stuff.
+Dialogue: 5,0:13:01.70,0:13:04.62,Default,Tokiwa,0,0,0,,No, I totally sucked back then too!
+Dialogue: 5,0:13:04.62,0:13:07.12,Default,Tokiwa,0,0,0,,Besides, I got in here because I was\N recommended for being a farmer's son.
+Dialogue: 5,0:13:07.45,0:13:08.33,Default,H,0,0,0,,Really?
+Dialogue: 5,0:13:08.33,0:13:11.41,Default,Tokiwa,0,0,0,,Despite scoring one out of five in math, I got in without taking the entrance exam.
+Dialogue: 5,0:13:11.41,0:13:13.96,Default,Otanishi,0,0,0,,We got in through referral too, but we weren't {\i1}that{\i0} bad!
+Dialogue: 5,0:13:13.96,0:13:15.13,Default,Toyoda,0,0,0,,Don't make us sound bad.
+Dialogue: 5,0:13:15.13,0:13:16.59,Default,Otanishi,0,0,0,,My best grade was a three!
+Dialogue: 5,0:13:16.59,0:13:17.63,Default,Toyoda,0,0,0,,What, on a ten-point scale?
+Dialogue: 5,0:13:17.63,0:13:18.59,Default,Otanishi,0,0,0,,No, five!
+Dialogue: 5,0:13:18.59,0:13:20.59,Default,Toyoda,0,0,0,,Me too! I always got twos in English.
+Dialogue: 5,0:13:20.59,0:13:21.93,Default,Otanishi,0,0,0,,Oh, same here.
+Dialogue: 5,0:13:23.05,0:13:25.01,Default,H,0,0,0,,{\i1}Man, they're so dumb.
+Dialogue: 5,0:13:25.35,0:13:26.22,Default,Tokiwa,0,0,0,,Yeah?
+Dialogue: 5,0:13:26.22,0:13:27.01,Default,H,0,0,0,,All right...
+Dialogue: 5,0:13:27.01,0:13:28.18,Default,H,0,0,0,,Want to start with the basics?
+Dialogue: 5,0:13:28.89,0:13:31.35,Default,Tokiwa,0,0,0,,Don't underestimate how dumb I am, though!
+Dialogue: 5,0:13:31.35,0:13:32.06,Default,H,0,0,0,,No problem.
+Dialogue: 5,0:13:32.06,0:13:33.35,Default,H,0,0,0,,I'll stick with you till you get it.
+Dialogue: 5,0:13:33.35,0:13:34.48,Default,Tokiwa,0,0,0,,Really? Thanks!
+Dialogue: 5,0:13:34.90,0:13:38.73,Default,H,0,0,0,,{\i1}If this is what my classmates are like, I guess I'll be top student in the class, no problem.
+Dialogue: 5,0:13:39.40,0:13:40.78,Default,H,0,0,0,,First, take X...
+Dialogue: 5,0:13:40.78,0:13:42.11,Default,Tokiwa,0,0,0,,What's "X"?
+Dialogue: 5,0:13:42.11,0:13:42.82,Default,H,0,0,0,,Huh?
+Dialogue: 5,0:13:42.82,0:13:45.45,Default,Nimata,0,0,0,,Aikawa, you want to be a vet?
+Dialogue: 5,0:13:45.45,0:13:46.66,Default,Aikawa,0,0,0,,Yeah.
+Dialogue: 5,0:13:46.66,0:13:49.74,Default,Nimata,0,0,0,,What's the deal with somatic cell cloning research these days?
+Dialogue: 5,0:13:49.74,0:13:51.66,Default,Nishikura,0,0,0,,Once TPP kicks into gear,
+Dialogue: 5,0:13:51.66,0:13:54.83,Default,Nishikura,0,0,0,,Japan won't be able to compete with imported agricultural products
+Dialogue: 5,0:13:54.83,0:13:57.04,Default,Nishikura,0,0,0,,unless it can grow high-quality produce in large quantities at low cost.
+Dialogue: 5,0:13:57.04,0:14:00.26,Default,Nimata,0,0,0,,Japan won't be able to insist on \Nnot cloning beef cattle anymore.
+Dialogue: 5,0:14:00.26,0:14:02.67,Default,Tamako,0,0,0,,Hey, I'm interested in that topic.
+Dialogue: 5,0:14:03.22,0:14:06.55,Default,Aikawa,0,0,0,,Well, if we're talking recent research...
+Dialogue: 5,0:14:06.55,0:14:09.81,Default,Aikawa,0,0,0,,Cloning cows from somatic cells is a really complicated process,
+Dialogue: 5,0:14:09.81,0:14:11.60,Default,Aikawa,0,0,0,,so the success rate is really low.
+Dialogue: 5,0:14:11.60,0:14:13.23,Default,Aikawa,0,0,0,,More and more research institutes are giving up.
+Dialogue: 5,0:14:13.23,0:14:18.06,Default,Aikawa,0,0,0,,They say clones have a shorter lifespan, but a study found Dolly was actually an exception.
+Dialogue: 5,0:14:13.94,0:14:17.73,Default,Aikawa,0,0,0,,{\an8}The genetic blueprint gets reset during the early developmental stages following insemination,
+Dialogue: 5,0:14:17.73,0:14:19.44,Default,Aikawa,0,0,0,,{\an8}and as cells proliferate and differentiation continues...
+Dialogue: 5,0:14:18.06,0:14:21.32,Default,Aikawa,0,0,0,,You need to select good genetic markers, then do a blastocyst biopsy to...
+Dialogue: 5,0:14:19.44,0:14:22.57,Default,Aikawa,0,0,0,,{\an8}By silencing the XIST gene on the \NX-chromosome, they've improved...
+Dialogue: 5,0:14:21.32,0:14:22.57,Default,H,0,0,0,,{\i1}Are they speaking in code?!
+Dialogue: 5,0:14:25.49,0:14:27.70,Default,H,0,0,0,,Isn't that college-level science?
+Dialogue: 5,0:14:27.70,0:14:32.75,Default,Aikawa,0,0,0,,Oh, our knowledge is really skewed, so it's nothing to be proud of.
+Dialogue: 5,0:14:32.75,0:14:34.96,Default,Todoroki,0,0,0,,All right, line up, first-years!
+Dialogue: 5,0:14:35.33,0:14:38.25,Default,Todoroki,0,0,0,,We'll test your endurance with a marathon today.
+Dialogue: 5,0:14:38.25,0:14:39.42,Default,Students,0,0,0,,What?!
+Dialogue: 5,0:14:39.42,0:14:41.55,Default,Todoroki,0,0,0,,One lap around the school campus!
+Dialogue: 5,0:14:41.55,0:14:43.13,Default,Todoroki,0,0,0,,Let's start with warm-ups!
+Dialogue: 5,0:14:43.97,0:14:45.22,Default,H,0,0,0,,One lap?
+Dialogue: 5,0:14:45.22,0:14:47.14,Default,Aikawa,0,0,0,,That's not so bad.
+Dialogue: 5,0:14:47.14,0:14:48.68,Default,Todoroki,0,0,0,,Oh, and by the way...
+Dialogue: 5,0:14:48.68,0:14:55.56,Default,Todoroki,0,0,0,,Our campus, which includes fields and forest used in practicums, is the largest in the nation for a high school.
+Dialogue: 5,0:14:59.19,0:15:01.90,Default,Todoroki,0,0,0,,One lap covers twenty kilometers.
+Dialogue: 5,0:15:03.69,0:15:06.70,Default,H,0,0,0,,I... want to quit this school already.
+Dialogue: 5,0:15:06.70,0:15:08.49,Default,Todoroki,0,0,0,,Hey! No slacking!
+Dialogue: 5,0:15:11.37,0:15:14.91,Default,Komaba,0,0,0,,Hey, the evening livestock practicum's about to start.
+Dialogue: 5,0:15:14.91,0:15:16.79,Default,H,0,0,0,,{\i1}Gimme a break.
+Dialogue: 5,0:15:16.79,0:15:19.50,Default,Komaba,0,0,0,,If we don't get this done quickly, I'll miss practice.
+Dialogue: 5,0:15:19.50,0:15:21.34,Default,H,0,0,0,,{\i1}You're still up for that?
+Dialogue: 5,0:15:21.34,0:15:23.76,Default,Aikawa,0,0,0,,Komaba, you already joined a club?
+Dialogue: 5,0:15:23.76,0:15:26.63,Default,Komaba,0,0,0,,I've been training with them since spring break.
+Dialogue: 5,0:15:26.63,0:15:28.09,Default,Komaba,0,0,0,,Want to join me on the baseball team?
+Dialogue: 5,0:15:28.09,0:15:30.01,Default,H,0,0,0,,I don't like sports...
+Dialogue: 5,0:15:30.01,0:15:31.93,Default,Aikawa,0,0,0,,Neither do I.
+Dialogue: 5,0:15:31.93,0:15:36.35,Default,H,0,0,0,,Actually, why the hell does this school have {\i1}two{\i0} baseball fields, anyway?
+Dialogue: 5,0:15:36.35,0:15:39.23,Default,Komaba,0,0,0,,This school isn't short on space, that's for sure.
+Dialogue: 5,0:15:39.52,0:15:40.73,Default,Mikage,0,0,0,,Hey!
+Dialogue: 5,0:15:43.86,0:15:45.61,Default,Komaba,0,0,0,,You've joined a club too, Aki?
+Dialogue: 5,0:15:45.61,0:15:46.03,Default,H,0,0,0,,{\i1}"Aki"?
+Dialogue: 5,0:15:46.57,0:15:48.70,Default,Mikage,0,0,0,,Yeah, over spring break.
+Dialogue: 5,0:15:48.70,0:15:50.91,Default,Aikawa,0,0,0,,You two seem like good friends.
+Dialogue: 5,0:15:50.91,0:15:52.45,Default,Komaba,0,0,0,,We went to the same junior high.
+Dialogue: 5,0:15:52.45,0:15:53.91,Default,Komaba,0,0,0,,We're next-door neighbors too.
+Dialogue: 5,0:15:54.29,0:15:56.83,Default,Komaba,0,0,0,,Don't bring a horse all the way here.
+Dialogue: 5,0:15:56.83,0:16:00.00,Default,Mikage,0,0,0,,I borrowed him from the neighboring university, so I'm just moving him.
+Dialogue: 5,0:16:00.00,0:16:02.25,Default,H,0,0,0,,{\i1}These two are close, huh...
+Dialogue: 5,0:16:02.25,0:16:04.30,Default,Mikage,0,0,0,,Hachiken, did you choose a club already?
+Dialogue: 5,0:16:04.30,0:16:05.05,Default,H,0,0,0,,Huh?
+Dialogue: 5,0:16:05.05,0:16:07.88,Default,H,0,0,0,,No, I might not join any...
+Dialogue: 5,0:16:07.88,0:16:09.88,Default,Mikage,0,0,0,,You're required to join one, you know?
+Dialogue: 5,0:16:09.88,0:16:10.93,Default,H,0,0,0,,What? Seriously?
+Dialogue: 5,0:16:10.93,0:16:12.43,Default,Komaba,0,0,0,,There are no cultural clubs, either!
+Dialogue: 5,0:16:12.43,0:16:13.22,Default,Komaba,0,0,0,,It's all athletics!
+Dialogue: 5,0:16:13.68,0:16:15.22,Default,H,0,0,0,,{\i1}Damn jock school!
+Dialogue: 5,0:16:15.60,0:16:18.10,Default,Mikage,0,0,0,,If you haven't decided, how about the equestrian club?
+Dialogue: 5,0:16:18.10,0:16:19.27,Default,Mikage,0,0,0,,Horses are so cute!
+Dialogue: 5,0:16:21.06,0:16:22.56,Default,H,0,0,0,,{\i1}Cute?
+Dialogue: 5,0:16:22.56,0:16:25.02,Default,Mikage,0,0,0,,So come check us out sometime!
+Dialogue: 5,0:16:25.02,0:16:26.61,Default,H,0,0,0,,Okay, I will at some point.
+Dialogue: 5,0:16:26.61,0:16:28.40,Default,Komaba,0,0,0,,All right, off we go to the practicum.
+Dialogue: 5,0:16:35.58,0:16:37.58,Default,CI,0,0,0,,Hey, be careful!
+Dialogue: 5,0:16:37.58,0:16:39.04,Default,CI,0,0,0,,They're a valuable product!
+Dialogue: 5,0:16:39.04,0:16:41.33,Default,Tokiwa,0,0,0,,Hachiken, you're exhausted.
+Dialogue: 5,0:16:41.33,0:16:43.50,Default,H,0,0,0,,And you're fine, Tokiwa?
+Dialogue: 5,0:16:43.50,0:16:47.71,Default,Tokiwa,0,0,0,,Sure, I'm tired, but I totally prefer \Npracticums over studying textbooks!
+Dialogue: 5,0:16:47.71,0:16:49.01,Default,Tokiwa,0,0,0,,Komaba, you don't look tired at all.
+Dialogue: 5,0:16:49.55,0:16:51.80,Default,Komaba,0,0,0,,I get lots of sleep during class!
+Dialogue: 5,0:16:51.80,0:16:52.72,Default,H,0,0,0,,{\i1}Why're you bragging?!
+Dialogue: 5,0:16:56.22,0:16:59.31,Default,H,0,0,0,,This... is the last of 'em.
+Dialogue: 5,0:17:00.06,0:17:02.27,Default,Instructor,0,0,0,,All right, all done!
+Dialogue: 5,0:17:02.27,0:17:03.52,Default,Instructor,0,0,0,,You can go home!
+Dialogue: 5,0:17:03.52,0:17:04.44,Default,Komaba,0,0,0,,Thanks.
+Dialogue: 5,0:17:04.44,0:17:05.94,Default,Tokiwa,0,0,0,,I'm starving!
+Dialogue: 5,0:17:05.94,0:17:08.03,Default,Aikawa,0,0,0,,Dinner will be awesome.
+Dialogue: 5,0:17:14.87,0:17:16.45,Default,H,0,0,0,,The wind's really blowing!
+Dialogue: 5,0:17:17.95,0:17:19.50,Default,Gardening Instructor,0,0,0,,Hey!
+Dialogue: 5,0:17:19.50,0:17:21.37,Default,Gardening Instructor,0,0,0,,Chicken Instructor!
+Dialogue: 5,0:17:21.37,0:17:23.21,Default,Gardening Instructor,0,0,0,,Can I borrow some of your students?
+Dialogue: 5,0:17:23.63,0:17:24.67,Default,Chicken Instructor,0,0,0,,What's the matter?
+Dialogue: 5,0:17:24.67,0:17:27.30,Default,GI,0,0,0,,The greenhouse got damaged by the sudden gusts.
+Dialogue: 5,0:17:27.30,0:17:29.17,Default,GI,0,0,0,,There's supposed to be a cold front tonight.
+Dialogue: 5,0:17:29.17,0:17:31.01,Default,GI,0,0,0,,We could lose our crops to frost!
+Dialogue: 5,0:17:31.01,0:17:31.84,Default,CI,0,0,0,,We can't allow that!
+Dialogue: 5,0:17:31.84,0:17:33.09,Default,CI,0,0,0,,All hands on deck!
+Dialogue: 5,0:17:39.68,0:17:40.31,Default,CI,0,0,0,,Hey!
+Dialogue: 5,0:17:40.73,0:17:42.69,Default,CI,0,0,0,,Get a firm grip on it, Aikawa!
+Dialogue: 5,0:17:43.77,0:17:44.98,Default,Aikawa,0,0,0,,Okay!
+Dialogue: 5,0:17:45.69,0:17:47.48,Default,Komaba,0,0,0,,Hey, pull harder!
+Dialogue: 5,0:17:53.03,0:17:56.45,Default,Tokiwa,0,0,0,,Tamako, don't tell me {\i1}you're{\i0} getting blown away by the wind!
+Dialogue: 5,0:17:56.45,0:17:58.33,Default,CI,0,0,0,,Hachiken, go help her!
+Dialogue: 5,0:17:58.33,0:17:59.29,Default,H,0,0,0,,Why me?
+Dialogue: 5,0:18:06.25,0:18:07.92,Default,H,0,0,0,,Damn it...
+Dialogue: 5,0:18:11.51,0:18:14.55,Default,H,0,0,0,,Crap!
+Dialogue: 5,0:18:26.85,0:18:29.52,Default,H,0,0,0,,I... I'm starving.
+Dialogue: 5,0:18:29.52,0:18:30.78,Default,Komaba,0,0,0,,It's seven.
+Dialogue: 5,0:18:30.78,0:18:32.65,Default,Komaba,0,0,0,,We totally won't make it to the dining hall in time.
+Dialogue: 5,0:18:36.03,0:18:36.95,Default,CI,0,0,0,,Nice work!
+Dialogue: 5,0:18:36.95,0:18:38.57,Default,GI,0,0,0,,You've been a huge help.
+Dialogue: 5,0:18:39.49,0:18:40.62,Default,CI,0,0,0,,You guys must be starving!
+Dialogue: 5,0:18:40.62,0:18:41.29,Default,CI,0,0,0,,Eat up!
+Dialogue: 5,0:18:42.37,0:18:45.83,Default,CI,0,0,0,,Although, it's whatever we managed to find.
+Dialogue: 5,0:18:47.17,0:18:48.84,Default,CI,0,0,0,,The pickles are from the gardening instructor.
+Dialogue: 5,0:18:50.25,0:18:52.01,Default,CI,0,0,0,,The eggs are from me!
+Dialogue: 5,0:18:53.09,0:18:55.22,Default,Students,0,0,0,,Let's dig in!
+Dialogue: 5,0:18:59.43,0:19:00.81,Default,Komaba,0,0,0,,Gimme the soy sauce!
+Dialogue: 5,0:19:00.81,0:19:02.14,Default,Tokiwa,0,0,0,,Wait, wait.
+Dialogue: 5,0:19:02.14,0:19:04.77,Default,Tokiwa,0,0,0,,Break the yolk, then pour it over!
+Dialogue: 5,0:19:04.77,0:19:05.89,Default,Komaba,0,0,0,,C'mon, gimme!
+Dialogue: 5,0:19:05.89,0:19:08.10,Default,Tokiwa,0,0,0,,Not yet. It tastes even better when you pour it on.
+Dialogue: 5,0:19:08.10,0:19:09.02,Default,Komaba,0,0,0,,You already did.
+Dialogue: 5,0:19:09.02,0:19:10.57,Default,Tokiwa,0,0,0,,Just three more drops...
+Dialogue: 5,0:19:10.57,0:19:11.57,Default,Komaba,0,0,0,,It's all black now.
+Dialogue: 5,0:19:11.57,0:19:14.15,Default,Tokiwa,0,0,0,,Nah, it needs even more.
+Dialogue: 5,0:19:43.18,0:19:47.02,Default,H,0,0,0,,{\i1}Super tasty!
+Dialogue: 5,0:19:48.02,0:19:49.40,Default,H,0,0,0,,Damn you, anus...
+Dialogue: 5,0:19:49.40,0:19:50.56,Default,H,0,0,0,,Damn you!
+Dialogue: 5,0:19:50.56,0:19:53.36,Default,Tokiwa,0,0,0,,Shut up! I told you it's the cloaca.
+Dialogue: 5,0:19:53.36,0:19:57.07,Default,H,0,0,0,,Tokiwa, how can something so tasty come out of an anus?!
+Dialogue: 5,0:19:57.07,0:19:59.16,Default,H,0,0,0,,Chickens are amazing.
+Dialogue: 5,0:19:59.16,0:20:01.28,Default,Tokiwa,0,0,0,,I'm glad you think that... but kind of mad too!
+Dialogue: 5,0:20:01.28,0:20:04.20,Default,H,0,0,0,,Amazing!
+Dialogue: 5,0:20:15.34,0:20:16.84,Default,H,0,0,0,,I'm beat.
+Dialogue: 5,0:20:16.84,0:20:19.51,Default,H,0,0,0,,I'm tired inside and out.
+Dialogue: 5,0:20:19.88,0:20:22.10,Default,Beppu,0,0,0,,Oh, are you down for the count already?
+Dialogue: 5,0:20:22.10,0:20:24.76,Default,Nishikawa,0,0,0,,Since you came all the way out \Nhere from a big city like Sapporo,
+Dialogue: 5,0:20:24.76,0:20:27.18,Default,Nishikawa,0,0,0,,you must've wanted to come to this school, right?
+Dialogue: 5,0:20:27.18,0:20:29.98,Default,Beppu,0,0,0,,Let's tough it out together till graduation.
+Dialogue: 5,0:20:30.90,0:20:34.32,Default,H,0,0,0,,Nishikawa, Beppu, what're you guys' goals?
+Dialogue: 5,0:20:34.69,0:20:39.40,Default,Nishikawa,0,0,0,,My family has a farm, so I signed up for \Nagricultural sciences to carry on their business.
+Dialogue: 5,0:20:39.40,0:20:40.99,Default,Nishikawa,0,0,0,,Our potatoes are awesome.
+Dialogue: 5,0:20:40.99,0:20:44.03,Default,Beppu,0,0,0,,I signed up for food science because I want to make good food!
+Dialogue: 5,0:20:45.16,0:20:50.33,Default,H,0,0,0,,What's with this whole "you're a loser if you don't have a dream" vibe?
+Dialogue: 5,0:20:50.67,0:20:52.71,Default,Nishikawa,0,0,0,,Huh? What was that?
+Dialogue: 5,0:20:52.71,0:20:54.34,Default,H,0,0,0,,Nothing.
+Dialogue: 5,0:20:55.00,0:20:56.84,Default,Beppu,0,0,0,,Hey, it's bath time!
+Dialogue: 5,0:20:56.84,0:20:57.92,Default,Beppu,0,0,0,,Hurry!
+Dialogue: 5,0:20:57.92,0:21:01.72,Default,Nishikawa,0,0,0,,Why do we only get fifteen minutes each to wash up and change clothes?!
+Dialogue: 5,0:21:01.72,0:21:02.84,Default,H,0,0,0,,Is this a prison?
+Dialogue: 5,0:21:02.84,0:21:03.30,Default,Nishikawa,0,0,0,,Here!
+Dialogue: 5,0:21:03.30,0:21:06.22,Default,Beppu,0,0,0,,What else can they do? There're too many of us!
+Dialogue: 5,0:21:07.47,0:21:09.02,Default,Otanishi,0,0,0,,Hey, hurry up!
+Dialogue: 5,0:21:09.02,0:21:09.98,Default,Otanishi,0,0,0,,The next team's waiting!
+Dialogue: 5,0:21:09.98,0:21:11.19,Default,Nishikawa,0,0,0,,That's too fast!
+Dialogue: 5,0:21:11.19,0:21:12.60,Default,Nishikawa,0,0,0,,Give us a bit more time!
+Dialogue: 5,0:21:12.60,0:21:14.81,Default,Otanishi,0,0,0,,Shut up! It'll cut into our free time!
+Dialogue: 5,0:21:14.81,0:21:16.65,Default,Nishikawa,0,0,0,,Whatever, just wait!
+Dialogue: 5,0:21:16.65,0:21:18.82,Default,Nishikawa,0,0,0,,Hey, don't come in!
+Dialogue: 5,0:21:21.95,0:21:25.16,Default,H,0,0,0,,{\i1}I'm really exhausted...
+Dialogue: 10,0:21:26.95,0:21:26.99,Default,chapter,0,0,0,,{ED}
+Dialogue: 0,0:21:26.99,0:21:31.92,ED,,0,0,0,,{\fad(250,250)\blur0.75}Some days I feel like writing a letter
+Dialogue: 0,0:21:31.92,0:21:36.84,ED,,0,0,0,,{\fad(250,250)\blur0.75}Didn't I have a postcard somewhere?
+Dialogue: 0,0:21:36.84,0:21:45.72,ED,,0,0,0,,{\fad(250,250)\blur0.75}Faint nostalgia overcomes me when I see your face
+Dialogue: 0,0:21:51.10,0:21:55.73,ED,,0,0,0,,{\fad(250,250)\blur0.75}How are you feeling?
+Dialogue: 0,0:22:00.94,0:22:05.20,ED,,0,0,0,,{\fad(250,250)\blur0.75}Are you very busy?
+Dialogue: 0,0:22:06.53,0:22:10.87,ED,,0,0,0,,{\fad(250,250)\blur0.75}I chased my dreams as in a daze
+Dialogue: 0,0:22:10.87,0:22:16.00,ED,,0,0,0,,{\fad(250,250)\blur0.75}What did I get in return?
+Dialogue: 0,0:22:16.00,0:22:25.18,ED,,0,0,0,,{\fad(250,250)\blur0.75}Let's sing of our feelings for a change,
+Dialogue: 0,0:22:25.18,0:22:30.39,ED,,0,0,0,,{\fad(250,250)\blur0.75}and in the course of that,
+Dialogue: 0,0:22:30.39,0:22:35.56,ED,,0,0,0,,{\fad(250,250)\blur0.75}let us talk of what became of the dream we chased
+Dialogue: 0,0:22:35.56,0:22:38.77,ED,,0,0,0,,{\fad(250,250)\blur0.75}I'll talk of tomorrow
+Dialogue: 0,0:22:39.77,0:22:44.15,ED,,0,0,0,,{\fad(250,250)\blur0.75}The best thing is
+Dialogue: 0,0:22:44.15,0:22:47.16,ED,,0,0,0,,{\fad(250,250)\blur0.75}to face your future
+Dialogue: 0,0:01:52.03,0:01:56.45,OP,,0,0,0,,{\fad(150,150)\blur4.5}Like the rays of a true summer
+Dialogue: 1,0:01:56.32,0:02:00.29,OP,,0,0,0,,{\fad(150,150)\blur4.5}that scorch our skin
+Dialogue: 0,0:02:02.54,0:02:06.88,OP,,0,0,0,,{\fad(150,150)\blur4.5}my love for you burns in me
+Dialogue: 1,0:02:06.71,0:02:09.42,OP,,0,0,0,,{\fad(150,150)\blur4.5}We're driving to the sea
+Dialogue: 2,0:02:09.25,0:02:12.97,OP,,0,0,0,,{\fad(150,150)\blur4.5}I stroke your cheeks as you drive
+Dialogue: 3,0:02:12.84,0:02:16.76,OP,,0,0,0,,{\fad(150,150)\blur4.5}I can smell the salt on the breeze this summer day
+Dialogue: 0,0:02:19.76,0:02:23.60,OP,,0,0,0,,{\fad(150,150)\blur4.5}Our beach parasols are so colorful
+Dialogue: 1,0:02:23.48,0:02:27.15,OP,,0,0,0,,{\fad(150,150)\blur4.5}They stick out from the sand like flowers
+Dialogue: 2,0:02:27.02,0:02:29.27,OP,,0,0,0,,{\fad(150,150)\blur4.5}I kiss you
+Dialogue: 3,0:02:29.11,0:02:32.78,OP,,0,0,0,,{\fad(150,150)\blur4.5}I want to feel you
+Dialogue: 4,0:02:32.65,0:02:36.99,OP,,0,0,0,,{\fad(150,150)\blur4.5}a lot closer to me
+Dialogue: 5,0:02:36.86,0:02:40.08,OP,,0,0,0,,{\fad(150,150)\blur4.5}Only look at me
+Dialogue: 0,0:02:41.04,0:02:43.29,OP,,0,0,0,,{\fad(150,150)\blur4.5}I kiss you
+Dialogue: 1,0:02:43.12,0:02:46.96,OP,,0,0,0,,{\fad(150,150)\blur4.5}I feel like my heart has gotten fat
+Dialogue: 2,0:02:46.79,0:02:53.80,OP,,0,0,0,,{\fad(150,150)\blur4.5}on the feelings I have for you, hoping to put it into words
+Dialogue: 3,0:02:53.63,0:02:57.34,OP,,0,0,0,,{\fad(150,150)\blur4.5}So I kiss you
+Dialogue: 5,0:02:57.22,0:03:02.18,OP,,0,0,0,,{\fad(150,150)\blur4.5}And so I kiss you
+Dialogue: 1,0:03:22.16,0:03:27.12,ep title,Sign 0322,0,0,0,,{\fad(901,972)\blur0.6}Episode 1\N\N\N\N\N\N\N\N\N\N\N\N\N\h\h\h\h{\fs82.5\c&H101726&}Welcome to\N{\fs45}\h\h\h\h{\fs82.5}Ezo Ag
+Dialogue: 0,0:03:22.16,0:03:27.12,ep title,Sign 0322,0,0,0,,{\fad(901,972)\bord0.3\c&HFAF3F7&\blur9}Episode 1\N\N\N\N\N\N\N\N\N\N\N\N\N\h\h\h\h{\fs82.5}Welcome to\N{\fs45}\h\h\h\h{\fs82.5}Ezo Ag
+Dialogue: 0,0:00:11.72,0:00:11.76,signs,Sign 0014,0,0,0,,{\pos(960,537)\fnSchoolbell\blur1.2\fs105\c&HE5DCD2&\clip(m 681 715.5 l 702 603 360 525 343.5 741)}Hokkaido\N\N\N\N{\c&HCDBFAE&}Ooezo Agricultural High School
+Dialogue: 0,0:00:11.76,0:00:11.80,signs,Sign 0014,0,0,0,,{\pos(960,537)\fnSchoolbell\blur1.2\fs105\c&HE5DCD2&\clip(2,m 2220 1584 l 2280 1266 2409 651 2469 384 465 390 288 1251 279 1500)}Hokkaido\N\N\N\N{\c&HCDBFAE&}Ooezo Agricultural High School
+Dialogue: 0,0:00:11.76,0:00:11.80,signs,Sign 0014,0,0,0,,{\pos(960,537)\alpha&H55&\fnSchoolbell\blur1.2\fs105\c&HE5DCD2&\clip(2,m 2220 1587 l 2280 1266 2409 651 2472 378 462 387 285 1248 273 1500 m 279 1500 l 288 1251 465 390 2469 384 2409 651 2280 1266 2220 1584)}Hokkaido\N\N\N\N{\c&HCDBFAE&}Ooezo Agricultural High School
+Dialogue: 0,0:00:11.76,0:00:11.80,signs,Sign 0014,0,0,0,,{\pos(960,537)\alpha&HAA&\fnSchoolbell\blur1.2\fs105\c&HE5DCD2&\clip(2,m 2223 1587 l 2283 1266 2412 651 2472 378 459 384 282 1248 273 1503 m 273 1500 l 285 1248 462 387 2472 378 2409 651 2280 1266 2220 1587)}Hokkaido\N\N\N\N{\c&HCDBFAE&}Ooezo Agricultural High School
+Dialogue: 0,0:00:11.80,0:00:14.97,signs,Sign 0014,0,0,0,,{\pos(960,537)\fnSchoolbell\blur1.2\fs105\c&HE5DCD2&}Hokkaido\N\N\N\N{\c&HCDBFAE&}Ooezo Agricultural High School
+Dialogue: 1,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\pos(991.5,405)\fnmikachan-lite\fs90\fax-0.35\blur1.05\b1\c&H484A47&\frz14.64\fscx98\fscy125}Dairy Science
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(678,264,686,593)\blur1.5\p1\c&HE9F3F1&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(686,264,693,593)\blur1.5\p1\c&HE9F3F1&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(693,264,701,593)\blur1.5\p1\c&HE9F3F1&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(701,264,708,593)\blur1.5\p1\c&HE9F3F1&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(708,264,716,593)\blur1.5\p1\c&HE9F3F1&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(716,264,723,593)\blur1.5\p1\c&HE9F3F1&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(723,264,731,593)\blur1.5\p1\c&HE9F3F1&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(731,264,738,593)\blur1.5\p1\c&HE9F3F1&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(738,264,746,593)\blur1.5\p1\c&HEAF3F1&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(746,264,753,593)\blur1.5\p1\c&HEAF3F1&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(753,264,761,593)\blur1.5\p1\c&HEAF3F1&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(761,264,768,593)\blur1.5\p1\c&HEAF3F1&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(768,264,776,593)\blur1.5\p1\c&HEAF3F1&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(776,264,783,593)\blur1.5\p1\c&HEAF3F1&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(783,264,791,593)\blur1.5\p1\c&HEAF3F1&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(791,264,798,593)\blur1.5\p1\c&HEBF3F1&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(798,264,806,593)\blur1.5\p1\c&HEBF3F2&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(806,264,813,593)\blur1.5\p1\c&HEBF3F2&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(813,264,821,593)\blur1.5\p1\c&HEBF3F2&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(821,264,828,593)\blur1.5\p1\c&HEBF3F2&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(828,264,836,593)\blur1.5\p1\c&HEBF4F2&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(836,264,843,593)\blur1.5\p1\c&HEBF4F2&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(843,264,851,593)\blur1.5\p1\c&HECF4F2&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(851,264,858,593)\blur1.5\p1\c&HECF4F2&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(858,264,866,593)\blur1.5\p1\c&HECF4F2&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(866,264,873,593)\blur1.5\p1\c&HECF4F2&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(873,264,881,593)\blur1.5\p1\c&HECF4F2&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(881,264,888,593)\blur1.5\p1\c&HECF4F2&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(888,264,896,593)\blur1.5\p1\c&HECF4F2&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(896,264,903,593)\blur1.5\p1\c&HEDF4F2&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(903,264,911,593)\blur1.5\p1\c&HEDF4F2&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(911,264,918,593)\blur1.5\p1\c&HEDF4F2&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(918,264,926,593)\blur1.5\p1\c&HEDF4F3&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(926,264,933,593)\blur1.5\p1\c&HEDF4F3&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(933,264,941,593)\blur1.5\p1\c&HEDF4F3&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(941,264,948,593)\blur1.5\p1\c&HEDF4F3&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(948,264,956,593)\blur1.5\p1\c&HEEF4F3&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(956,264,963,593)\blur1.5\p1\c&HEEF4F3&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(963,264,971,593)\blur1.5\p1\c&HEEF4F3&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(971,264,978,593)\blur1.5\p1\c&HEEF4F3&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(978,264,986,593)\blur1.5\p1\c&HEEF5F3&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(986,264,993,593)\blur1.5\p1\c&HEEF5F3&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(993,264,1001,593)\blur1.5\p1\c&HEEF5F3&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(1001,264,1008,593)\blur1.5\p1\c&HEEF5F3&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(1008,264,1016,593)\blur1.5\p1\c&HEFF5F3&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(1016,264,1023,593)\blur1.5\p1\c&HEFF5F3&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(1023,264,1031,593)\blur1.5\p1\c&HEFF5F3&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(1031,264,1038,593)\blur1.5\p1\c&HEFF5F3&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(1038,264,1046,593)\blur1.5\p1\c&HEFF5F4&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(1046,264,1053,593)\blur1.5\p1\c&HEFF5F4&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(1053,264,1061,593)\blur1.5\p1\c&HEFF5F4&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(1061,264,1068,593)\blur1.5\p1\c&HF0F5F4&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(1068,264,1076,593)\blur1.5\p1\c&HF0F5F4&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(1076,264,1083,593)\blur1.5\p1\c&HF0F5F4&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(1083,264,1091,593)\blur1.5\p1\c&HF0F5F4&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(1091,264,1098,593)\blur1.5\p1\c&HF0F5F4&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(1098,264,1106,593)\blur1.5\p1\c&HF0F5F4&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(1106,264,1113,593)\blur1.5\p1\c&HF0F5F4&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(1113,264,1121,593)\blur1.5\p1\c&HF1F5F4&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(1121,264,1128,593)\blur1.5\p1\c&HF1F5F4&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(1128,264,1136,593)\blur1.5\p1\c&HF1F6F4&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(1136,264,1143,593)\blur1.5\p1\c&HF1F6F4&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(1143,264,1151,593)\blur1.5\p1\c&HF1F6F4&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(1151,264,1158,593)\blur1.5\p1\c&HF1F6F4&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(1158,264,1166,593)\blur1.5\p1\c&HF1F6F5&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(1166,264,1173,593)\blur1.5\p1\c&HF2F6F5&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(1173,264,1181,593)\blur1.5\p1\c&HF2F6F5&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(1181,264,1188,593)\blur1.5\p1\c&HF2F6F5&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(1188,264,1196,593)\blur1.5\p1\c&HF2F6F5&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(1196,264,1203,593)\blur1.5\p1\c&HF2F6F5&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(1203,264,1211,593)\blur1.5\p1\c&HF2F6F5&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(1211,264,1218,593)\blur1.5\p1\c&HF2F6F5&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(1218,264,1226,593)\blur1.5\p1\c&HF3F6F5&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(1226,264,1233,593)\blur1.5\p1\c&HF3F6F5&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(1233,264,1241,593)\blur1.5\p1\c&HF3F6F5&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(1241,264,1248,593)\blur1.5\p1\c&HF3F6F5&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(1248,264,1256,593)\blur1.5\p1\c&HF3F6F5&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(1256,264,1263,593)\blur1.5\p1\c&HF3F6F5&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(1263,264,1271,593)\blur1.5\p1\c&HF3F6F5&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:04:49.62,0:04:51.92,signs,Sign 0449,0,0,0,,{\an7\pos(0,0)\clip(1271,264,1278,593)\blur1.5\p1\c&HF4F7F6&}m 702 387 l 700.5 588 l 1236 460.5 l 1282.5 348 l 1239 283.5 l 1180.5 271.5
+Dialogue: 0,0:06:10.58,0:06:12.08,signs,Sign 0611,0,0,0,,{\pos(1244.621,-145.108)\org(6,102)\fscx99.99\fscy99.841\frz-12.185\fry1.334\frx2.67\fax0.101\fnpastel\fs120\blur0.75}About Practicums
+Dialogue: 0,0:06:10.58,0:06:12.08,signs,Sign 0611,0,0,0,,{\pos(1453.979,537)\org(980,482)\fscx99.159\fscy100\frz0\fry6.704\frx0\fax0.1\fnpastel\fs105\c&HF1ECCF&\blur0.75}Forming Teams
+Dialogue: 0,0:06:18.92,0:06:18.96,signs,Sign 0622,0,0,0,,{\pos(544.5,778.5)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:18.92,0:06:18.96,signs,Sign 0622,0,0,0,,{\pos(1495.965,1109.745)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:18.96,0:06:19.00,signs,Sign 0622,0,0,0,,{\pos(537.915,774.96)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:18.96,0:06:19.00,signs,Sign 0622,0,0,0,,{\pos(1489.38,1106.19)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:19.00,0:06:19.05,signs,Sign 0622,0,0,0,,{\pos(531.285,771.345)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:19.00,0:06:19.05,signs,Sign 0622,0,0,0,,{\pos(1482.75,1102.59)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:19.05,0:06:19.09,signs,Sign 0622,0,0,0,,{\pos(524.865,767.94)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:19.05,0:06:19.09,signs,Sign 0622,0,0,0,,{\pos(1476.33,1099.185)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:19.09,0:06:19.13,signs,Sign 0622,0,0,0,,{\pos(518.43,764.535)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:19.09,0:06:19.13,signs,Sign 0622,0,0,0,,{\pos(1469.895,1095.78)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:19.13,0:06:19.17,signs,Sign 0622,0,0,0,,{\pos(512.04,761.025)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:19.13,0:06:19.17,signs,Sign 0622,0,0,0,,{\pos(1463.505,1092.27)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:19.17,0:06:19.21,signs,Sign 0622,0,0,0,,{\pos(505.665,757.53)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:19.17,0:06:19.21,signs,Sign 0622,0,0,0,,{\pos(1457.13,1088.775)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:19.21,0:06:19.25,signs,Sign 0622,0,0,0,,{\pos(499.275,754.095)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:19.21,0:06:19.25,signs,Sign 0622,0,0,0,,{\pos(1450.74,1085.34)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:19.25,0:06:19.30,signs,Sign 0622,0,0,0,,{\pos(492.915,750.765)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:19.25,0:06:19.30,signs,Sign 0622,0,0,0,,{\pos(1444.38,1082.01)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:19.30,0:06:19.34,signs,Sign 0622,0,0,0,,{\pos(486.645,747.375)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:19.30,0:06:19.34,signs,Sign 0622,0,0,0,,{\pos(1438.11,1078.62)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:19.34,0:06:19.38,signs,Sign 0622,0,0,0,,{\pos(480.405,744.015)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:19.34,0:06:19.38,signs,Sign 0622,0,0,0,,{\pos(1431.87,1075.26)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:19.38,0:06:19.42,signs,Sign 0622,0,0,0,,{\pos(474.075,740.67)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:19.38,0:06:19.42,signs,Sign 0622,0,0,0,,{\pos(1425.54,1071.915)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:19.42,0:06:19.46,signs,Sign 0622,0,0,0,,{\pos(467.94,737.34)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:19.42,0:06:19.46,signs,Sign 0622,0,0,0,,{\pos(1419.405,1068.585)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:19.46,0:06:19.50,signs,Sign 0622,0,0,0,,{\pos(461.76,733.98)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:19.46,0:06:19.50,signs,Sign 0622,0,0,0,,{\pos(1413.225,1065.225)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:19.50,0:06:19.55,signs,Sign 0622,0,0,0,,{\pos(455.55,730.62)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:19.50,0:06:19.55,signs,Sign 0622,0,0,0,,{\pos(1407.015,1061.865)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:19.55,0:06:19.59,signs,Sign 0622,0,0,0,,{\pos(449.46,727.38)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:19.55,0:06:19.59,signs,Sign 0622,0,0,0,,{\pos(1400.925,1058.625)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:19.59,0:06:19.63,signs,Sign 0622,0,0,0,,{\pos(443.37,724.125)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:19.59,0:06:19.63,signs,Sign 0622,0,0,0,,{\pos(1394.835,1055.37)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:19.63,0:06:19.67,signs,Sign 0622,0,0,0,,{\pos(437.295,720.87)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:19.63,0:06:19.67,signs,Sign 0622,0,0,0,,{\pos(1388.76,1052.115)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:19.67,0:06:19.71,signs,Sign 0622,0,0,0,,{\pos(431.235,717.57)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:19.67,0:06:19.71,signs,Sign 0622,0,0,0,,{\pos(1382.7,1048.815)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:19.71,0:06:19.75,signs,Sign 0622,0,0,0,,{\pos(425.22,714.315)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:19.71,0:06:19.75,signs,Sign 0622,0,0,0,,{\pos(1376.685,1045.56)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:19.75,0:06:19.80,signs,Sign 0622,0,0,0,,{\pos(419.205,711.12)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:19.75,0:06:19.80,signs,Sign 0622,0,0,0,,{\pos(1370.67,1042.365)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:19.80,0:06:19.84,signs,Sign 0622,0,0,0,,{\pos(413.25,707.91)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:19.80,0:06:19.84,signs,Sign 0622,0,0,0,,{\pos(1364.715,1039.155)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:19.84,0:06:19.88,signs,Sign 0622,0,0,0,,{\pos(407.265,704.685)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:19.84,0:06:19.88,signs,Sign 0622,0,0,0,,{\pos(1358.73,1035.93)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:19.88,0:06:19.92,signs,Sign 0622,0,0,0,,{\pos(401.295,701.52)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:19.88,0:06:19.92,signs,Sign 0622,0,0,0,,{\pos(1352.76,1032.75)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:19.92,0:06:19.96,signs,Sign 0622,0,0,0,,{\pos(395.355,698.325)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:19.92,0:06:19.96,signs,Sign 0622,0,0,0,,{\pos(1346.82,1029.57)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:19.96,0:06:20.00,signs,Sign 0622,0,0,0,,{\pos(389.49,695.145)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:19.96,0:06:20.00,signs,Sign 0622,0,0,0,,{\pos(1340.955,1026.39)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:20.00,0:06:20.05,signs,Sign 0622,0,0,0,,{\pos(383.625,691.98)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:20.00,0:06:20.05,signs,Sign 0622,0,0,0,,{\pos(1335.09,1023.225)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:20.05,0:06:20.09,signs,Sign 0622,0,0,0,,{\pos(377.685,688.815)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:20.05,0:06:20.09,signs,Sign 0622,0,0,0,,{\pos(1329.15,1020.06)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:20.09,0:06:20.13,signs,Sign 0622,0,0,0,,{\pos(371.895,685.695)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:20.09,0:06:20.13,signs,Sign 0622,0,0,0,,{\pos(1323.36,1016.94)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:20.13,0:06:20.17,signs,Sign 0622,0,0,0,,{\pos(366.15,682.62)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:20.13,0:06:20.17,signs,Sign 0622,0,0,0,,{\pos(1317.615,1013.865)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:20.17,0:06:20.21,signs,Sign 0622,0,0,0,,{\pos(360.3,679.485)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:20.17,0:06:20.21,signs,Sign 0622,0,0,0,,{\pos(1311.765,1010.73)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:20.21,0:06:20.25,signs,Sign 0622,0,0,0,,{\pos(354.615,676.44)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:20.21,0:06:20.25,signs,Sign 0622,0,0,0,,{\pos(1306.08,1007.685)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:20.25,0:06:20.30,signs,Sign 0622,0,0,0,,{\pos(348.915,673.365)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:20.25,0:06:20.30,signs,Sign 0622,0,0,0,,{\pos(1300.38,1004.61)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:20.30,0:06:20.34,signs,Sign 0622,0,0,0,,{\pos(343.275,670.365)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:20.30,0:06:20.34,signs,Sign 0622,0,0,0,,{\pos(1294.74,1001.61)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:20.34,0:06:20.38,signs,Sign 0622,0,0,0,,{\pos(337.695,667.335)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:20.34,0:06:20.38,signs,Sign 0622,0,0,0,,{\pos(1289.16,998.58)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:20.38,0:06:20.42,signs,Sign 0622,0,0,0,,{\pos(332.07,664.32)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:20.38,0:06:20.42,signs,Sign 0622,0,0,0,,{\pos(1283.535,995.565)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:20.42,0:06:20.46,signs,Sign 0622,0,0,0,,{\pos(326.475,661.245)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:20.42,0:06:20.46,signs,Sign 0622,0,0,0,,{\pos(1277.94,992.49)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:20.46,0:06:20.50,signs,Sign 0622,0,0,0,,{\pos(320.865,658.305)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:20.46,0:06:20.50,signs,Sign 0622,0,0,0,,{\pos(1272.33,989.55)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:20.50,0:06:20.55,signs,Sign 0622,0,0,0,,{\pos(315.255,655.305)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:20.50,0:06:20.55,signs,Sign 0622,0,0,0,,{\pos(1266.72,986.55)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:20.55,0:06:20.59,signs,Sign 0622,0,0,0,,{\pos(309.825,652.32)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:20.55,0:06:20.59,signs,Sign 0622,0,0,0,,{\pos(1261.29,983.565)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:20.59,0:06:20.63,signs,Sign 0622,0,0,0,,{\pos(304.26,649.335)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:20.59,0:06:20.63,signs,Sign 0622,0,0,0,,{\pos(1255.725,980.58)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:20.63,0:06:20.67,signs,Sign 0622,0,0,0,,{\pos(298.785,646.38)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:20.63,0:06:20.67,signs,Sign 0622,0,0,0,,{\pos(1250.25,977.625)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:20.67,0:06:20.71,signs,Sign 0622,0,0,0,,{\pos(293.295,643.425)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:20.67,0:06:20.71,signs,Sign 0622,0,0,0,,{\pos(1244.76,974.67)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:20.71,0:06:20.76,signs,Sign 0622,0,0,0,,{\pos(287.94,640.56)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:20.71,0:06:20.76,signs,Sign 0622,0,0,0,,{\pos(1239.405,971.805)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:20.76,0:06:20.80,signs,Sign 0622,0,0,0,,{\pos(282.51,637.65)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:20.76,0:06:20.80,signs,Sign 0622,0,0,0,,{\pos(1233.975,968.895)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:20.80,0:06:20.84,signs,Sign 0622,0,0,0,,{\pos(277.11,634.74)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:20.80,0:06:20.84,signs,Sign 0622,0,0,0,,{\pos(1228.575,965.985)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:20.84,0:06:20.88,signs,Sign 0622,0,0,0,,{\pos(271.89,631.905)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:20.84,0:06:20.88,signs,Sign 0622,0,0,0,,{\pos(1223.355,963.15)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:20.88,0:06:20.92,signs,Sign 0622,0,0,0,,{\pos(266.565,629.1)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:20.88,0:06:20.92,signs,Sign 0622,0,0,0,,{\pos(1218.03,960.345)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:20.92,0:06:20.96,signs,Sign 0622,0,0,0,,{\pos(261.27,626.205)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:20.92,0:06:20.96,signs,Sign 0622,0,0,0,,{\pos(1212.735,957.45)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:20.96,0:06:21.01,signs,Sign 0622,0,0,0,,{\pos(256.005,623.43)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:20.96,0:06:21.01,signs,Sign 0622,0,0,0,,{\pos(1207.47,954.675)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:21.01,0:06:21.05,signs,Sign 0622,0,0,0,,{\pos(250.845,620.61)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:21.01,0:06:21.05,signs,Sign 0622,0,0,0,,{\pos(1202.31,951.855)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:21.05,0:06:21.09,signs,Sign 0622,0,0,0,,{\pos(245.655,617.775)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:21.05,0:06:21.09,signs,Sign 0622,0,0,0,,{\pos(1197.12,949.02)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:21.09,0:06:21.13,signs,Sign 0622,0,0,0,,{\pos(240.525,615.045)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:21.09,0:06:21.13,signs,Sign 0622,0,0,0,,{\pos(1191.99,946.29)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:21.13,0:06:21.17,signs,Sign 0622,0,0,0,,{\pos(235.44,612.315)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:21.13,0:06:21.17,signs,Sign 0622,0,0,0,,{\pos(1186.905,943.56)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:21.17,0:06:21.21,signs,Sign 0622,0,0,0,,{\pos(230.31,609.525)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:21.17,0:06:21.21,signs,Sign 0622,0,0,0,,{\pos(1181.775,940.77)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:21.21,0:06:21.26,signs,Sign 0622,0,0,0,,{\pos(225.3,606.87)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:21.21,0:06:21.26,signs,Sign 0622,0,0,0,,{\pos(1176.765,938.115)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:21.26,0:06:21.30,signs,Sign 0622,0,0,0,,{\pos(220.275,604.185)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:21.26,0:06:21.30,signs,Sign 0622,0,0,0,,{\pos(1171.74,935.43)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:21.30,0:06:21.34,signs,Sign 0622,0,0,0,,{\pos(215.25,601.455)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:21.30,0:06:21.34,signs,Sign 0622,0,0,0,,{\pos(1166.715,932.7)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:21.34,0:06:21.38,signs,Sign 0622,0,0,0,,{\pos(210.345,598.83)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:21.34,0:06:21.38,signs,Sign 0622,0,0,0,,{\pos(1161.81,930.075)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:21.38,0:06:21.42,signs,Sign 0622,0,0,0,,{\pos(205.47,596.205)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:21.38,0:06:21.42,signs,Sign 0622,0,0,0,,{\pos(1156.935,927.45)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:21.42,0:06:21.46,signs,Sign 0622,0,0,0,,{\pos(200.58,593.595)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:21.42,0:06:21.46,signs,Sign 0622,0,0,0,,{\pos(1152.045,924.84)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:21.46,0:06:21.51,signs,Sign 0622,0,0,0,,{\pos(195.72,590.955)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:21.46,0:06:21.51,signs,Sign 0622,0,0,0,,{\pos(1147.185,922.2)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:21.51,0:06:21.55,signs,Sign 0622,0,0,0,,{\pos(190.995,588.435)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:21.51,0:06:21.55,signs,Sign 0622,0,0,0,,{\pos(1142.46,919.68)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:21.55,0:06:21.59,signs,Sign 0622,0,0,0,,{\pos(186.165,585.84)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:21.55,0:06:21.59,signs,Sign 0622,0,0,0,,{\pos(1137.63,917.085)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:21.59,0:06:21.63,signs,Sign 0622,0,0,0,,{\pos(181.395,583.245)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:21.59,0:06:21.63,signs,Sign 0622,0,0,0,,{\pos(1132.86,914.49)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:21.63,0:06:21.67,signs,Sign 0622,0,0,0,,{\pos(176.685,580.725)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:21.63,0:06:21.67,signs,Sign 0622,0,0,0,,{\pos(1128.15,911.97)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:21.67,0:06:21.71,signs,Sign 0622,0,0,0,,{\pos(172.14,578.295)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:21.67,0:06:21.71,signs,Sign 0622,0,0,0,,{\pos(1123.605,909.54)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:21.71,0:06:21.76,signs,Sign 0622,0,0,0,,{\pos(167.445,575.7)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:21.71,0:06:21.76,signs,Sign 0622,0,0,0,,{\pos(1118.91,906.945)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:21.76,0:06:21.80,signs,Sign 0622,0,0,0,,{\pos(162.855,573.315)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:21.76,0:06:21.80,signs,Sign 0622,0,0,0,,{\pos(1114.32,904.56)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:21.80,0:06:21.84,signs,Sign 0622,0,0,0,,{\pos(158.325,570.795)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:21.80,0:06:21.84,signs,Sign 0622,0,0,0,,{\pos(1109.79,902.04)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:21.84,0:06:21.88,signs,Sign 0622,0,0,0,,{\pos(153.81,568.47)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:21.84,0:06:21.88,signs,Sign 0622,0,0,0,,{\pos(1105.275,899.715)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:21.88,0:06:21.92,signs,Sign 0622,0,0,0,,{\pos(149.325,566.01)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:21.88,0:06:21.92,signs,Sign 0622,0,0,0,,{\pos(1100.79,897.255)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:21.92,0:06:21.96,signs,Sign 0622,0,0,0,,{\pos(144.945,563.64)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:21.92,0:06:21.96,signs,Sign 0622,0,0,0,,{\pos(1096.41,894.885)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:21.96,0:06:22.01,signs,Sign 0622,0,0,0,,{\pos(140.505,561.3)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:21.96,0:06:22.01,signs,Sign 0622,0,0,0,,{\pos(1091.97,892.545)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:22.01,0:06:22.05,signs,Sign 0622,0,0,0,,{\pos(136.215,558.99)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:22.01,0:06:22.05,signs,Sign 0622,0,0,0,,{\pos(1087.68,890.235)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:22.05,0:06:22.09,signs,Sign 0622,0,0,0,,{\pos(131.925,556.68)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:22.05,0:06:22.09,signs,Sign 0622,0,0,0,,{\pos(1083.39,887.925)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:22.09,0:06:22.13,signs,Sign 0622,0,0,0,,{\pos(127.68,554.4)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:22.09,0:06:22.13,signs,Sign 0622,0,0,0,,{\pos(1079.145,885.645)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:22.13,0:06:22.17,signs,Sign 0622,0,0,0,,{\pos(123.51,552.165)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:22.13,0:06:22.17,signs,Sign 0622,0,0,0,,{\pos(1074.975,883.41)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:22.17,0:06:22.21,signs,Sign 0622,0,0,0,,{\pos(119.4,549.945)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:22.17,0:06:22.21,signs,Sign 0622,0,0,0,,{\pos(1070.865,881.19)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:22.21,0:06:22.26,signs,Sign 0622,0,0,0,,{\pos(115.305,547.71)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:22.21,0:06:22.26,signs,Sign 0622,0,0,0,,{\pos(1066.77,878.955)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:22.26,0:06:22.30,signs,Sign 0622,0,0,0,,{\pos(111.24,545.49)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:22.26,0:06:22.30,signs,Sign 0622,0,0,0,,{\pos(1062.705,876.735)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:22.30,0:06:22.34,signs,Sign 0622,0,0,0,,{\pos(107.265,543.405)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:22.30,0:06:22.34,signs,Sign 0622,0,0,0,,{\pos(1058.73,874.65)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:22.34,0:06:22.38,signs,Sign 0622,0,0,0,,{\pos(103.305,541.35)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:22.34,0:06:22.38,signs,Sign 0622,0,0,0,,{\pos(1054.77,872.595)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:22.38,0:06:22.42,signs,Sign 0622,0,0,0,,{\pos(99.435,539.19)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:22.38,0:06:22.42,signs,Sign 0622,0,0,0,,{\pos(1050.9,870.435)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:22.42,0:06:22.47,signs,Sign 0622,0,0,0,,{\pos(95.685,537.225)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:22.42,0:06:22.47,signs,Sign 0622,0,0,0,,{\pos(1047.15,868.47)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:22.47,0:06:22.51,signs,Sign 0622,0,0,0,,{\pos(91.89,535.215)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:22.47,0:06:22.51,signs,Sign 0622,0,0,0,,{\pos(1043.355,866.46)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:22.51,0:06:22.55,signs,Sign 0622,0,0,0,,{\pos(88.185,533.19)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:22.51,0:06:22.55,signs,Sign 0622,0,0,0,,{\pos(1039.65,864.435)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:22.55,0:06:22.59,signs,Sign 0622,0,0,0,,{\pos(84.51,531.24)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:22.55,0:06:22.59,signs,Sign 0622,0,0,0,,{\pos(1035.975,862.485)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:22.59,0:06:22.63,signs,Sign 0622,0,0,0,,{\pos(80.97,529.305)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:22.59,0:06:22.63,signs,Sign 0622,0,0,0,,{\pos(1032.435,860.55)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:22.63,0:06:22.67,signs,Sign 0622,0,0,0,,{\pos(77.445,527.43)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:22.63,0:06:22.67,signs,Sign 0622,0,0,0,,{\pos(1028.91,858.66)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:22.67,0:06:22.72,signs,Sign 0622,0,0,0,,{\pos(73.995,525.57)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:22.67,0:06:22.72,signs,Sign 0622,0,0,0,,{\pos(1025.46,856.8)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:22.72,0:06:22.76,signs,Sign 0622,0,0,0,,{\pos(70.575,523.755)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:22.72,0:06:22.76,signs,Sign 0622,0,0,0,,{\pos(1022.04,855)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:22.76,0:06:22.80,signs,Sign 0622,0,0,0,,{\pos(67.365,522.015)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:22.76,0:06:22.80,signs,Sign 0622,0,0,0,,{\pos(1018.83,853.26)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:22.80,0:06:22.84,signs,Sign 0622,0,0,0,,{\pos(64.095,520.26)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:22.80,0:06:22.84,signs,Sign 0622,0,0,0,,{\pos(1015.56,851.505)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:22.84,0:06:22.88,signs,Sign 0622,0,0,0,,{\pos(60.825,518.52)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:22.84,0:06:22.88,signs,Sign 0622,0,0,0,,{\pos(1012.29,849.765)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:22.88,0:06:22.92,signs,Sign 0622,0,0,0,,{\pos(57.795,516.855)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:22.88,0:06:22.92,signs,Sign 0622,0,0,0,,{\pos(1009.26,848.1)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:22.92,0:06:22.97,signs,Sign 0622,0,0,0,,{\pos(54.765,515.235)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:22.92,0:06:22.97,signs,Sign 0622,0,0,0,,{\pos(1006.23,846.48)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:22.97,0:06:23.01,signs,Sign 0622,0,0,0,,{\pos(51.765,513.63)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:22.97,0:06:23.01,signs,Sign 0622,0,0,0,,{\pos(1003.23,844.875)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:23.01,0:06:23.05,signs,Sign 0622,0,0,0,,{\pos(48.9,512.115)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:23.01,0:06:23.05,signs,Sign 0622,0,0,0,,{\pos(1000.365,843.36)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:23.05,0:06:23.09,signs,Sign 0622,0,0,0,,{\pos(46.08,510.645)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:23.05,0:06:23.09,signs,Sign 0622,0,0,0,,{\pos(997.545,841.89)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:23.09,0:06:23.13,signs,Sign 0622,0,0,0,,{\pos(43.41,509.145)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:23.09,0:06:23.13,signs,Sign 0622,0,0,0,,{\pos(994.875,840.39)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:23.13,0:06:23.17,signs,Sign 0622,0,0,0,,{\pos(40.785,507.66)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:23.13,0:06:23.17,signs,Sign 0622,0,0,0,,{\pos(992.25,838.905)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:23.17,0:06:23.22,signs,Sign 0622,0,0,0,,{\pos(38.265,506.355)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:23.17,0:06:23.22,signs,Sign 0622,0,0,0,,{\pos(989.73,837.6)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:23.22,0:06:23.26,signs,Sign 0622,0,0,0,,{\pos(35.88,505.035)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:23.22,0:06:23.26,signs,Sign 0622,0,0,0,,{\pos(987.345,836.28)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:23.26,0:06:23.30,signs,Sign 0622,0,0,0,,{\pos(33.6,503.85)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:23.26,0:06:23.30,signs,Sign 0622,0,0,0,,{\pos(985.065,835.08)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:23.30,0:06:23.34,signs,Sign 0622,0,0,0,,{\pos(31.38,502.65)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:23.30,0:06:23.34,signs,Sign 0622,0,0,0,,{\pos(982.845,833.895)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:23.34,0:06:23.38,signs,Sign 0622,0,0,0,,{\pos(29.34,501.495)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:23.34,0:06:23.38,signs,Sign 0622,0,0,0,,{\pos(980.805,832.74)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:23.38,0:06:23.42,signs,Sign 0622,0,0,0,,{\pos(27.27,500.52)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:23.38,0:06:23.42,signs,Sign 0622,0,0,0,,{\pos(978.735,831.765)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:23.42,0:06:23.47,signs,Sign 0622,0,0,0,,{\pos(25.41,499.455)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:23.42,0:06:23.47,signs,Sign 0622,0,0,0,,{\pos(976.875,830.7)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:23.47,0:06:23.51,signs,Sign 0622,0,0,0,,{\pos(23.61,498.495)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:23.47,0:06:23.51,signs,Sign 0622,0,0,0,,{\pos(975.075,829.74)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:23.51,0:06:23.55,signs,Sign 0622,0,0,0,,{\pos(22.005,497.625)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:23.51,0:06:23.55,signs,Sign 0622,0,0,0,,{\pos(973.47,828.87)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:23.55,0:06:23.59,signs,Sign 0622,0,0,0,,{\pos(20.535,496.83)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:23.55,0:06:23.59,signs,Sign 0622,0,0,0,,{\pos(972,828.075)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:23.59,0:06:23.63,signs,Sign 0622,0,0,0,,{\pos(19.185,496.08)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:23.59,0:06:23.63,signs,Sign 0622,0,0,0,,{\pos(970.65,827.325)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:23.63,0:06:23.67,signs,Sign 0622,0,0,0,,{\pos(18.06,495.495)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:23.63,0:06:23.67,signs,Sign 0622,0,0,0,,{\pos(969.525,826.74)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:23.67,0:06:23.72,signs,Sign 0622,0,0,0,,{\pos(16.995,494.895)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:23.67,0:06:23.72,signs,Sign 0622,0,0,0,,{\pos(968.46,826.14)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:23.72,0:06:23.76,signs,Sign 0622,0,0,0,,{\pos(16.185,494.475)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:23.72,0:06:23.76,signs,Sign 0622,0,0,0,,{\pos(967.65,825.72)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:23.76,0:06:23.80,signs,Sign 0622,0,0,0,,{\pos(15.465,494.1)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:23.76,0:06:23.80,signs,Sign 0622,0,0,0,,{\pos(966.93,825.345)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:23.80,0:06:23.84,signs,Sign 0622,0,0,0,,{\pos(15.06,493.89)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:23.80,0:06:23.84,signs,Sign 0622,0,0,0,,{\pos(966.525,825.135)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:23.84,0:06:23.88,signs,Sign 0622,0,0,0,,{\pos(14.685,493.695)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:23.84,0:06:23.88,signs,Sign 0622,0,0,0,,{\pos(966.15,824.94)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:23.88,0:06:23.97,signs,Sign 0622,0,0,0,,{\pos(14.67,493.71)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:23.88,0:06:23.97,signs,Sign 0622,0,0,0,,{\pos(966.135,824.955)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:23.97,0:06:24.05,signs,Sign 0622,0,0,0,,{\pos(14.67,493.725)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:23.97,0:06:24.05,signs,Sign 0622,0,0,0,,{\pos(966.135,824.97)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:24.05,0:06:25.89,signs,Sign 0622,0,0,0,,{\pos(14.655,493.725)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H252721&}Girls
+Dialogue: 0,0:06:24.05,0:06:25.89,signs,Sign 0622,0,0,0,,{\pos(966.12,824.97)\fnPolo\frz339.4\fs90\fax0.3\blur0.9\c&H262426&}Boys
+Dialogue: 0,0:06:41.32,0:06:43.32,signs,Sign 0642,0,0,0,,{\pos(969,294)\fnPlaytime With Hot Toddies\shad2.25\blur0.975\fs30\frz358.3\c&HC5AE9F&\4c&H674837&}Ooezo Agricultural High School Dormitory for Future Agriculture Managers
+Dialogue: 0,0:08:40.85,0:08:43.31,signs,Sign 0842,0,0,0,,{\pos(973.5,739.5)\fnKronika\fax0.2\blur1.05\xshad-3\yshad3\c&H64595F&\frz353.7\4c&HAE7F6F&}Chicken Coop
+Dialogue: 0,0:09:55.30,0:09:55.34,signs,Sign 0958,0,0,0,,{\pos(1942.845,520.5)\fnShazi Hand\fs40.5\blur0.855\c&H464445&\frz302.4}Intestines
+Dialogue: 0,0:09:55.34,0:09:55.39,signs,Sign 0958,0,0,0,,{\pos(1897.74,520.5)\fnShazi Hand\fs40.5\blur0.855\c&H464445&\frz302.4}Intestines
+Dialogue: 0,0:09:55.39,0:09:55.43,signs,Sign 0958,0,0,0,,{\pos(1853.49,520.5)\fnShazi Hand\fs40.5\blur0.855\c&H464445&\frz302.4}Intestines
+Dialogue: 0,0:09:55.39,0:09:55.43,signs,Sign 0958,0,0,0,,{\pos(1958.415,424.5)\fnShazi Hand\fs45\blur0.855\c&H464445&\frz7.932}Oviduct
+Dialogue: 0,0:09:55.43,0:09:55.47,signs,Sign 0958,0,0,0,,{\pos(1810.245,520.5)\fnShazi Hand\fs40.5\blur0.855\c&H464445&\frz302.4}Intestines
+Dialogue: 0,0:09:55.43,0:09:55.47,signs,Sign 0958,0,0,0,,{\pos(1915.185,424.5)\fnShazi Hand\fs45\blur0.855\c&H464445&\frz7.932}Oviduct
+Dialogue: 0,0:09:55.47,0:09:55.51,signs,Sign 0958,0,0,0,,{\pos(1768.245,520.5)\fnShazi Hand\fs40.5\blur0.855\c&H464445&\frz302.4}Intestines
+Dialogue: 0,0:09:55.47,0:09:55.51,signs,Sign 0958,0,0,0,,{\pos(1873.185,424.5)\fnShazi Hand\fs45\blur0.855\c&H464445&\frz7.932}Oviduct
+Dialogue: 0,0:09:55.51,0:09:55.55,signs,Sign 0958,0,0,0,,{\pos(1727.52,520.5)\fnShazi Hand\fs40.5\blur0.855\c&H464445&\frz302.4}Intestines
+Dialogue: 0,0:09:55.51,0:09:55.55,signs,Sign 0958,0,0,0,,{\pos(1832.445,424.5)\fnShazi Hand\fs45\blur0.855\c&H464445&\frz7.932}Oviduct
+Dialogue: 0,0:09:55.51,0:09:55.55,signs,Sign 0958,0,0,0,,{\pos(1919.7,300)\fnShazi Hand\fs40.5\blur0.855\c&H464445&\frz13.11}Ovary
+Dialogue: 0,0:09:55.55,0:09:55.59,signs,Sign 0958,0,0,0,,{\pos(1688.37,520.5)\fnShazi Hand\fs40.5\blur0.855\c&H464445&\frz302.4}Intestines
+Dialogue: 0,0:09:55.55,0:09:55.59,signs,Sign 0958,0,0,0,,{\pos(1793.295,424.5)\fnShazi Hand\fs45\blur0.855\c&H464445&\frz7.932}Oviduct
+Dialogue: 0,0:09:55.55,0:09:55.59,signs,Sign 0958,0,0,0,,{\pos(1880.55,300)\fnShazi Hand\fs40.5\blur0.855\c&H464445&\frz13.11}Ovary
+Dialogue: 0,0:09:55.59,0:09:55.64,signs,Sign 0958,0,0,0,,{\pos(1650.93,520.5)\fnShazi Hand\fs40.5\blur0.855\c&H464445&\frz302.4}Intestines
+Dialogue: 0,0:09:55.59,0:09:55.64,signs,Sign 0958,0,0,0,,{\pos(1755.855,424.5)\fnShazi Hand\fs45\blur0.855\c&H464445&\frz7.932}Oviduct
+Dialogue: 0,0:09:55.59,0:09:55.64,signs,Sign 0958,0,0,0,,{\pos(1843.065,300)\fnShazi Hand\fs40.5\blur0.855\c&H464445&\frz13.11}Ovary
+Dialogue: 0,0:09:55.64,0:09:55.68,signs,Sign 0958,0,0,0,,{\pos(1615.32,520.5)\fnShazi Hand\fs40.5\blur0.855\c&H464445&\frz302.4}Intestines
+Dialogue: 0,0:09:55.64,0:09:55.68,signs,Sign 0958,0,0,0,,{\pos(1720.245,424.5)\fnShazi Hand\fs45\blur0.855\c&H464445&\frz7.932}Oviduct
+Dialogue: 0,0:09:55.64,0:09:55.68,signs,Sign 0958,0,0,0,,{\pos(1807.455,300)\fnShazi Hand\fs40.5\blur0.855\c&H464445&\frz13.11}Ovary
+Dialogue: 0,0:09:55.68,0:09:55.72,signs,Sign 0958,0,0,0,,{\pos(1581.93,520.5)\fnShazi Hand\fs40.5\blur0.855\c&H464445&\frz302.4}Intestines
+Dialogue: 0,0:09:55.68,0:09:55.72,signs,Sign 0958,0,0,0,,{\pos(1686.855,424.5)\fnShazi Hand\fs45\blur0.855\c&H464445&\frz7.932}Oviduct
+Dialogue: 0,0:09:55.68,0:09:55.72,signs,Sign 0958,0,0,0,,{\pos(1774.05,300)\fnShazi Hand\fs40.5\blur0.855\c&H464445&\frz13.11}Ovary
+Dialogue: 0,0:09:55.72,0:09:55.76,signs,Sign 0958,0,0,0,,{\pos(1550.835,520.5)\fnShazi Hand\fs40.5\blur0.855\c&H464445&\frz302.4}Intestines
+Dialogue: 0,0:09:55.72,0:09:55.76,signs,Sign 0958,0,0,0,,{\pos(1655.745,424.5)\fnShazi Hand\fs45\blur0.855\c&H464445&\frz7.932}Oviduct
+Dialogue: 0,0:09:55.72,0:09:55.76,signs,Sign 0958,0,0,0,,{\pos(1742.925,300)\fnShazi Hand\fs40.5\blur0.855\c&H464445&\frz13.11}Ovary
+Dialogue: 0,0:09:55.76,0:09:55.80,signs,Sign 0958,0,0,0,,{\pos(1522.23,520.5)\fnShazi Hand\fs40.5\blur0.855\c&H464445&\frz302.4}Intestines
+Dialogue: 0,0:09:55.76,0:09:55.80,signs,Sign 0958,0,0,0,,{\pos(1627.155,424.5)\fnShazi Hand\fs45\blur0.855\c&H464445&\frz7.932}Oviduct
+Dialogue: 0,0:09:55.76,0:09:55.80,signs,Sign 0958,0,0,0,,{\pos(1714.275,300)\fnShazi Hand\fs40.5\blur0.855\c&H464445&\frz13.11}Ovary
+Dialogue: 0,0:09:55.80,0:09:55.85,signs,Sign 0958,0,0,0,,{\pos(1496.13,520.5)\fnShazi Hand\fs40.5\blur0.855\c&H464445&\frz302.4}Intestines
+Dialogue: 0,0:09:55.80,0:09:55.85,signs,Sign 0958,0,0,0,,{\pos(1601.04,424.5)\fnShazi Hand\fs45\blur0.855\c&H464445&\frz7.932}Oviduct
+Dialogue: 0,0:09:55.80,0:09:55.85,signs,Sign 0958,0,0,0,,{\pos(1688.25,300)\fnShazi Hand\fs40.5\blur0.855\c&H464445&\frz13.11}Ovary
+Dialogue: 0,0:09:55.85,0:09:55.89,signs,Sign 0958,0,0,0,,{\pos(1472.94,520.5)\fnShazi Hand\fs40.5\blur0.855\c&H464445&\frz302.4}Intestines
+Dialogue: 0,0:09:55.85,0:09:55.89,signs,Sign 0958,0,0,0,,{\pos(1577.85,424.5)\fnShazi Hand\fs45\blur0.855\c&H464445&\frz7.932}Oviduct
+Dialogue: 0,0:09:55.85,0:09:55.89,signs,Sign 0958,0,0,0,,{\pos(1665.03,300)\fnShazi Hand\fs40.5\blur0.855\c&H464445&\frz13.11}Ovary
+Dialogue: 0,0:09:55.89,0:09:55.93,signs,Sign 0958,0,0,0,,{\pos(1452.765,520.5)\fnShazi Hand\fs40.5\blur0.855\c&H464445&\frz302.4}Intestines
+Dialogue: 0,0:09:55.89,0:09:55.93,signs,Sign 0958,0,0,0,,{\pos(1557.66,424.5)\fnShazi Hand\fs45\blur0.855\c&H464445&\frz7.932}Oviduct
+Dialogue: 0,0:09:55.89,0:09:55.93,signs,Sign 0958,0,0,0,,{\pos(1644.825,300)\fnShazi Hand\fs40.5\blur0.855\c&H464445&\frz13.11}Ovary
+Dialogue: 0,0:09:55.93,0:09:55.97,signs,Sign 0958,0,0,0,,{\pos(1435.62,520.5)\fnShazi Hand\fs40.5\blur0.855\c&H464445&\frz302.4}Intestines
+Dialogue: 0,0:09:55.93,0:09:55.97,signs,Sign 0958,0,0,0,,{\pos(1540.485,424.5)\fnShazi Hand\fs45\blur0.855\c&H464445&\frz7.932}Oviduct
+Dialogue: 0,0:09:55.93,0:09:55.97,signs,Sign 0958,0,0,0,,{\pos(1627.59,300)\fnShazi Hand\fs40.5\blur0.855\c&H464445&\frz13.11}Ovary
+Dialogue: 0,0:09:55.97,0:09:56.01,signs,Sign 0958,0,0,0,,{\pos(1421.625,520.5)\fnShazi Hand\fs40.5\blur0.855\c&H464445&\frz302.4}Intestines
+Dialogue: 0,0:09:55.97,0:09:56.01,signs,Sign 0958,0,0,0,,{\pos(1526.52,424.5)\fnShazi Hand\fs45\blur0.855\c&H464445&\frz7.932}Oviduct
+Dialogue: 0,0:09:55.97,0:09:56.01,signs,Sign 0958,0,0,0,,{\pos(1613.655,300)\fnShazi Hand\fs40.5\blur0.855\c&H464445&\frz13.11}Ovary
+Dialogue: 0,0:09:56.01,0:09:56.05,signs,Sign 0958,0,0,0,,{\pos(1410.87,520.5)\fnShazi Hand\fs40.5\blur0.855\c&H464445&\frz302.4}Intestines
+Dialogue: 0,0:09:56.01,0:09:56.05,signs,Sign 0958,0,0,0,,{\pos(1515.78,424.5)\fnShazi Hand\fs45\blur0.855\c&H464445&\frz7.932}Oviduct
+Dialogue: 0,0:09:56.01,0:09:56.05,signs,Sign 0958,0,0,0,,{\pos(1602.855,300)\fnShazi Hand\fs40.5\blur0.855\c&H464445&\frz13.11}Ovary
+Dialogue: 0,0:09:56.05,0:09:56.10,signs,Sign 0958,0,0,0,,{\pos(1403.325,520.5)\fnShazi Hand\fs40.5\blur0.855\c&H464445&\frz302.4}Intestines
+Dialogue: 0,0:09:56.05,0:09:56.10,signs,Sign 0958,0,0,0,,{\pos(1508.295,424.5)\fnShazi Hand\fs45\blur0.855\c&H464445&\frz7.932}Oviduct
+Dialogue: 0,0:09:56.05,0:09:56.10,signs,Sign 0958,0,0,0,,{\pos(1595.34,300)\fnShazi Hand\fs40.5\blur0.855\c&H464445&\frz13.11}Ovary
+Dialogue: 0,0:09:56.10,0:09:56.14,signs,Sign 0958,0,0,0,,{\pos(1399.125,520.5)\fnShazi Hand\fs40.5\blur0.855\c&H464445&\frz302.4}Intestines
+Dialogue: 0,0:09:56.10,0:09:56.14,signs,Sign 0958,0,0,0,,{\pos(1504.11,424.5)\fnShazi Hand\fs45\blur0.855\c&H464445&\frz7.932}Oviduct
+Dialogue: 0,0:09:56.10,0:09:56.14,signs,Sign 0958,0,0,0,,{\pos(1591.125,300)\fnShazi Hand\fs40.5\blur0.855\c&H464445&\frz13.11}Ovary
+Dialogue: 0,0:09:56.14,0:09:59.52,signs,Sign 0958,0,0,0,,{\pos(1398,520.5)\fnShazi Hand\fs40.5\blur0.855\c&H464445&\frz302.4}Intestines
+Dialogue: 0,0:09:56.14,0:09:59.52,signs,Sign 0958,0,0,0,,{\pos(1503,424.5)\fnShazi Hand\fs45\blur0.855\c&H464445&\frz7.932}Oviduct
+Dialogue: 0,0:09:56.14,0:09:59.52,signs,Sign 0958,0,0,0,,{\pos(1590,300)\fnShazi Hand\fs40.5\blur0.855\c&H464445&\frz13.11}Ovary
+Dialogue: 0,0:10:15.91,0:10:20.66,signs,Sign 1018,0,0,0,,{\pos(972,292.5)\fnPlaytime With Hot Toddies\shad3\blur1.2\fs33\frz358.3\c&HEFEEF2&\4c&H716E80&}Ooezo Agricultural High School Dormitory for Future Agriculture Managers
+Dialogue: 0,0:12:16.40,0:12:22.83,signs,Sign 1214,0,0,0,,{\pos(510,97.5)\fs60\blur1.65\b1\fnKG Ten Thousand Reasons\frz3.091\c&HFFFFFF&}Livestock Science
+Dialogue: 0,0:12:42.14,0:12:45.97,signs,Sign 1214,0,0,0,,{\pos(510,97.5)\fs60\blur1.65\b1\fnKG Ten Thousand Reasons\frz3.091\c&HFFFFFF&}Livestock Science
+Dialogue: 1,0:12:47.73,0:12:49.48,signs,Sign 1249,0,0,0,,{\fscx96.023\xbord0\xshad0\fscy99.865\ybord0\yshad0\pos(1198.5,628.5)\fnFrom Where You Are\fax0.15\blur1.5\fs180\q2\c&H3D3F3F&\frx-2.669\fry15.075\frz338}Campus Mottos\h\h\N\N{\fax0\fs105\fscx76.818\frz345}Defy Logic  Cooperation  Diligence
+Dialogue: 0,0:12:47.73,0:12:49.48,signs,Sign 1249,0,0,0,,{\an7\pos(0,0)\blur1.5\c&HF2F6F8&\clip(402,0,1557,953)\p1}m 684 -138 l 472.5 928.5 1438.5 939 1549.5 480
+Dialogue: 1,0:16:52.72,0:16:54.72,signs,Sign 1654,0,0,0,,{\pos(1012.5,966)\fnCenturyOldStyle-Light\blur0.9\fs45\frz358.3\c&H3E3D49&}Feed Store Room \N{\fs30\fscx80} (Biological Production Association: Practicum Room)
+Dialogue: 0,0:16:52.72,0:16:54.72,signs,Sign 1654,0,0,0,,{\an7\pos(0,0)\clip(800,885,1203,893)\blur1.5\p1\c&H96AEBE&}m 879 895.5 l 813 976.5 l 814.5 1017 l 1197 1029 l 1203 1000.5 l 1185 960 l 1122 906 l 1087.5 900
+Dialogue: 0,0:16:52.72,0:16:54.72,signs,Sign 1654,0,0,0,,{\an7\pos(0,0)\clip(800,893,1203,900)\blur1.5\p1\c&H95ADBD&}m 879 895.5 l 813 976.5 l 814.5 1017 l 1197 1029 l 1203 1000.5 l 1185 960 l 1122 906 l 1087.5 900
+Dialogue: 0,0:16:52.72,0:16:54.72,signs,Sign 1654,0,0,0,,{\an7\pos(0,0)\clip(800,900,1203,908)\blur1.5\p1\c&H95ADBD&}m 879 895.5 l 813 976.5 l 814.5 1017 l 1197 1029 l 1203 1000.5 l 1185 960 l 1122 906 l 1087.5 900
+Dialogue: 0,0:16:52.72,0:16:54.72,signs,Sign 1654,0,0,0,,{\an7\pos(0,0)\clip(800,908,1203,915)\blur1.5\p1\c&H95ADBD&}m 879 895.5 l 813 976.5 l 814.5 1017 l 1197 1029 l 1203 1000.5 l 1185 960 l 1122 906 l 1087.5 900
+Dialogue: 0,0:16:52.72,0:16:54.72,signs,Sign 1654,0,0,0,,{\an7\pos(0,0)\clip(800,915,1203,923)\blur1.5\p1\c&H95ADBD&}m 879 895.5 l 813 976.5 l 814.5 1017 l 1197 1029 l 1203 1000.5 l 1185 960 l 1122 906 l 1087.5 900
+Dialogue: 0,0:16:52.72,0:16:54.72,signs,Sign 1654,0,0,0,,{\an7\pos(0,0)\clip(800,923,1203,930)\blur1.5\p1\c&H94ACBD&}m 879 895.5 l 813 976.5 l 814.5 1017 l 1197 1029 l 1203 1000.5 l 1185 960 l 1122 906 l 1087.5 900
+Dialogue: 0,0:16:52.72,0:16:54.72,signs,Sign 1654,0,0,0,,{\an7\pos(0,0)\clip(800,930,1203,938)\blur1.5\p1\c&H94ACBD&}m 879 895.5 l 813 976.5 l 814.5 1017 l 1197 1029 l 1203 1000.5 l 1185 960 l 1122 906 l 1087.5 900
+Dialogue: 0,0:16:52.72,0:16:54.72,signs,Sign 1654,0,0,0,,{\an7\pos(0,0)\clip(800,938,1203,945)\blur1.5\p1\c&H94ACBD&}m 879 895.5 l 813 976.5 l 814.5 1017 l 1197 1029 l 1203 1000.5 l 1185 960 l 1122 906 l 1087.5 900
+Dialogue: 0,0:16:52.72,0:16:54.72,signs,Sign 1654,0,0,0,,{\an7\pos(0,0)\clip(800,945,1203,953)\blur1.5\p1\c&H94ACBC&}m 879 895.5 l 813 976.5 l 814.5 1017 l 1197 1029 l 1203 1000.5 l 1185 960 l 1122 906 l 1087.5 900
+Dialogue: 0,0:16:52.72,0:16:54.72,signs,Sign 1654,0,0,0,,{\an7\pos(0,0)\clip(800,953,1203,960)\blur1.5\p1\c&H93ABBC&}m 879 895.5 l 813 976.5 l 814.5 1017 l 1197 1029 l 1203 1000.5 l 1185 960 l 1122 906 l 1087.5 900
+Dialogue: 0,0:16:52.72,0:16:54.72,signs,Sign 1654,0,0,0,,{\an7\pos(0,0)\clip(800,960,1203,968)\blur1.5\p1\c&H93ABBC&}m 879 895.5 l 813 976.5 l 814.5 1017 l 1197 1029 l 1203 1000.5 l 1185 960 l 1122 906 l 1087.5 900
+Dialogue: 0,0:16:52.72,0:16:54.72,signs,Sign 1654,0,0,0,,{\an7\pos(0,0)\clip(800,968,1203,975)\blur1.5\p1\c&H93ABBC&}m 879 895.5 l 813 976.5 l 814.5 1017 l 1197 1029 l 1203 1000.5 l 1185 960 l 1122 906 l 1087.5 900
+Dialogue: 0,0:16:52.72,0:16:54.72,signs,Sign 1654,0,0,0,,{\an7\pos(0,0)\clip(800,975,1203,983)\blur1.5\p1\c&H93ABBC&}m 879 895.5 l 813 976.5 l 814.5 1017 l 1197 1029 l 1203 1000.5 l 1185 960 l 1122 906 l 1087.5 900
+Dialogue: 0,0:16:52.72,0:16:54.72,signs,Sign 1654,0,0,0,,{\an7\pos(0,0)\clip(800,983,1203,990)\blur1.5\p1\c&H92AABC&}m 879 895.5 l 813 976.5 l 814.5 1017 l 1197 1029 l 1203 1000.5 l 1185 960 l 1122 906 l 1087.5 900
+Dialogue: 0,0:16:52.72,0:16:54.72,signs,Sign 1654,0,0,0,,{\an7\pos(0,0)\clip(800,990,1203,998)\blur1.5\p1\c&H92AABC&}m 879 895.5 l 813 976.5 l 814.5 1017 l 1197 1029 l 1203 1000.5 l 1185 960 l 1122 906 l 1087.5 900
+Dialogue: 0,0:16:52.72,0:16:54.72,signs,Sign 1654,0,0,0,,{\an7\pos(0,0)\clip(800,998,1203,1005)\blur1.5\p1\c&H92AABB&}m 879 895.5 l 813 976.5 l 814.5 1017 l 1197 1029 l 1203 1000.5 l 1185 960 l 1122 906 l 1087.5 900
+Dialogue: 0,0:16:52.72,0:16:54.72,signs,Sign 1654,0,0,0,,{\an7\pos(0,0)\clip(800,1005,1203,1013)\blur1.5\p1\c&H92AABB&}m 879 895.5 l 813 976.5 l 814.5 1017 l 1197 1029 l 1203 1000.5 l 1185 960 l 1122 906 l 1087.5 900
+Dialogue: 0,0:16:52.72,0:16:54.72,signs,Sign 1654,0,0,0,,{\an7\pos(0,0)\clip(800,1013,1203,1020)\blur1.5\p1\c&H91A9BB&}m 879 895.5 l 813 976.5 l 814.5 1017 l 1197 1029 l 1203 1000.5 l 1185 960 l 1122 906 l 1087.5 900
+Dialogue: 0,0:16:52.72,0:16:54.72,signs,Sign 1654,0,0,0,,{\an7\pos(0,0)\clip(800,1020,1203,1028)\blur1.5\p1\c&H91A9BB&}m 879 895.5 l 813 976.5 l 814.5 1017 l 1197 1029 l 1203 1000.5 l 1185 960 l 1122 906 l 1087.5 900
+Dialogue: 0,0:16:52.72,0:16:54.72,signs,Sign 1654,0,0,0,,{\an7\pos(0,0)\clip(800,1028,1203,1035)\blur1.5\p1\c&H91A9BB&}m 879 895.5 l 813 976.5 l 814.5 1017 l 1197 1029 l 1203 1000.5 l 1185 960 l 1122 906 l 1087.5 900
+Dialogue: 0,0:16:52.72,0:16:54.72,signs,Sign 1654,0,0,0,,{\an7\pos(0,0)\clip(800,1035,1203,1043)\blur1.5\p1\c&H91A9BB&}m 879 895.5 l 813 976.5 l 814.5 1017 l 1197 1029 l 1203 1000.5 l 1185 960 l 1122 906 l 1087.5 900
+Dialogue: 0,0:16:52.72,0:16:54.72,signs,Sign 1654,0,0,0,,{\an7\pos(0,0)\clip(800,1043,1203,1050)\blur1.5\p1\c&H91A9BB&}m 879 895.5 l 813 976.5 l 814.5 1017 l 1197 1029 l 1203 1000.5 l 1185 960 l 1122 906 l 1087.5 900
+Dialogue: 0,0:20:10.29,0:20:12.54,signs,Sign 2011,0,0,0,,{\pos(969,294)\fnPlaytime With Hot Toddies\shad2.25\blur1.125\fs34.5\c&H92745E&\4c&H31231C&\frz358.9}Ooezo Agricultural High School Dormitory for Future Agriculture Managers
+Dialogue: 0,0:20:12.54,0:20:14.05,signs,Sign 2013,0,0,0,,{\an2\pos(925.5,729)\fnPassingNotes\fax0.05\blur0.825\fs49.5\c&H656867&\b0\frz352.8\1a&H0F&}Nishikawa Hajime{\fnPuritan}\h\h\h\h\h\N\N\N\N\N\N{\fnPassingNotes\frz353.5\fs54\c&H464647&}Hachiken Yuugo{\fnPuritan}\h\N\N\N\N\N{\fnPassingNotes\frz355.2\c&H3E3C3C&}Beppu Tarou
+Dialogue: 0,0:22:45.99,0:22:49.95,signs,,0,0,0,,{\an7\pos(171,105)\fad(527,0)\fs55.5\blur0.637\fnPerpetua\c&HFFFFFF&}This story is a work of fiction.\N\NThe people and groups are fictitious, but the themes relating to food and life are firmly based\N in reality. Visiting the places and facilities used as models can be dangerous and may result\N in contracting diseases from the animals. Please enjoy this story as a work of fiction.
+

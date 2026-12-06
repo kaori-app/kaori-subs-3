@@ -1,0 +1,857 @@
+[Script Info]
+Title: Moyashimon Returns 08
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1920
+PlayResY: 1080
+YCbCr Matrix: TV.709
+Video Aspect Ratio: c1.77778
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,LTFinnegan Medium,75,&H00FFFFFF,&H0000F0FF,&H00000000,&H85000000,0,0,0,0,100,100,0,0,1,3.4,0.8,2,220,220,55,0
+Style: DialogueB,laCartoonerie,65,&H00FFFFFF,&H0000F0FF,&H000E4B2C,&H8E000000,-1,0,0,0,100,100,0,0,1,3.8,0.5,2,135,135,55,0
+Style: signs,laCartoonerie,78,&H00FFFFFF,&H0000F0FF,&H000E4B2C,&H00000000,0,0,0,0,100,100,0,0,1,0,0,8,15,15,15,0
+Style: signs 2,Janda Curlygirl Chunky,83,&H00040505,&H000019FF,&H00E4E3E3,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,15,15,15,1
+Style: Opening,D3 Streetism,63,&H00C5F7F7,&H000019FF,&H00111115,&H96000000,0,0,0,0,100,100,0,0,1,2.25,1.5,2,15,15,45,1
+Style: Opening 2,D3 Streetism,63,&HFFC5F7F7,&H000019FF,&H6410351A,&H00000000,0,0,0,0,100,100,0,0,1,7.5,0,2,15,15,45,1
+Style: Ending - TL,Tellural,53,&H00FFFFFF,&H000019FF,&H32111115,&H96000000,0,0,0,0,100,100,0,0,1,1.95,0,8,15,15,53,1
+Style: titles,BD Cartoon Shout,68,&H003797E8,&H0000F0FF,&H00707370,&H00000000,0,0,0,0,100,150,0,0,1,0,0,8,15,15,368,0
+Style: titles bottom layer,BD Cartoon Shout,68,&H004A4B6D,&H0000F0FF,&H004A4B6D,&H00000000,0,0,0,0,100,150,0,0,1,5.25,0,8,15,15,368,0
+Style: moya,Brady Bunch Remastered,15,&H0012B2ED,&H0000F0FF,&H001114AA,&H00000000,0,0,0,0,1000,1000,0,0,1,7.5,0,5,15,15,15,0
+Style: frapenese,LTFinnegan Medium,70,&H00FFFFFF,&H0000F0FF,&H00061100,&H85000000,0,0,0,0,100,100,0,0,1,3,0.8,2,155,155,55,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 10,0:00:01.54,0:00:03.34,Default,Hase/Text,0,0,0,,{\i1}On days when something good happened,
+Dialogue: 10,0:00:03.34,0:00:06.88,Default,Hase/Text,0,0,0,,{\i1}I always liked to go to bed without a bath.
+Dialogue: 10,0:00:09.51,0:00:12.97,Default,Dad,0,0,0,,Haruka, take your bath!
+Dialogue: 10,0:00:12.97,0:00:13.81,Default,Hasegawa,0,0,0,,No!
+Dialogue: 10,0:00:13.81,0:00:15.77,Default,Dad,0,0,0,,Then get in with your daddy!
+Dialogue: 10,0:00:15.77,0:00:17.48,Default,Hasegawa,0,0,0,,That's even worse...
+Dialogue: 10,0:00:17.48,0:00:19.77,Default,Hasegawa,0,0,0,,{\i1}I felt like I could still smell the good
+Dialogue: 10,0:00:19.77,0:00:22.02,Default,,0,0,0,,{\i1}memory of that day on my body,
+Dialogue: 10,0:00:22.56,0:00:25.48,Default,Hasegawa,0,0,0,,{\i1}and that the water would wash it all off.
+Dialogue: 10,0:00:28.86,0:00:33.66,Default,Ryuuta,0,0,0,,Wow, Mont Saint-Michel is beautiful even from a distance.
+Dialogue: 10,0:00:34.16,0:00:35.45,Default,Hasegawa,0,0,0,,Is it?
+Dialogue: 10,0:00:37.29,0:00:41.67,Default,Hasegawa,0,0,0,,I just want to get in the bath and wash off this sticky sea air.
+Dialogue: 10,0:00:45.42,0:00:47.26,Default,Hasegawa,0,0,0,,{\i1}When I think about it now,
+Dialogue: 10,0:00:47.26,0:00:49.01,Default,Hasegawa,0,0,0,,{\i1}I guess I'm still a child.
+Dialogue: 10,0:00:50.34,0:00:51.18,Default,Sawaki,0,0,0,,Nu...
+Dialogue: 10,0:00:51.18,0:00:53.18,Default,Misato,0,0,0,,Nuits-St.-Georges.
+Dialogue: 10,0:00:53.55,0:00:56.68,Default,Kawahama,0,0,0,,Looks like we're finally in Burgundy.
+Dialogue: 10,0:00:58.60,0:01:00.94,Default,Sawaki,0,0,0,,We get off next, at Beaune Station.
+Dialogue: 10,0:01:00.94,0:01:03.81,Default,Sawaki,0,0,0,,Hasegawa might come to Beaune.
+Dialogue: 10,0:01:03.81,0:01:04.69,Default,Misato,0,0,0,,Yeah.
+Dialogue: 10,0:01:04.98,0:01:12.91,Default,Kawahama,0,0,0,,It's kind of weird seeing Nuits-St.-Georges and Beaune as actual places, and not just labels on wine bottles.
+Dialogue: 10,0:01:14.32,0:01:17.66,Default,Sawaki,0,0,0,,I don't know much about wine, so it's all over my head.
+Dialogue: 10,0:01:17.66,0:01:19.29,Default,Kawahama,0,0,0,,Wine is the nation's culture.
+Dialogue: 10,0:01:19.79,0:01:22.08,Default,Kawahama,0,0,0,,No matter how much you know about France,
+Dialogue: 10,0:01:22.08,0:01:24.79,Default,Kawahama,0,0,0,,if you don't know wine, it's not even worth considering.
+Dialogue: 10,0:01:25.13,0:01:27.09,Default,Kawahama,0,0,0,,There's nothing to worry about, though.
+Dialogue: 10,0:01:27.09,0:01:29.63,Default,Misato,0,0,0,,Yeah, wine is just another alcoholic beverage.
+Dialogue: 10,0:01:29.63,0:01:30.80,Default,Misato,0,0,0,,So, Sawaki...
+Dialogue: 10,0:01:31.38,0:01:33.18,Default,Misato,0,0,0,,Have you picked up any Hasegawa microbes yet?
+Dialogue: 10,0:01:33.68,0:01:37.68,Default,Sawaki,0,0,0,,Not a trace, as of right now.
+Dialogue: 10,0:01:38.35,0:01:41.43,Default,Sawaki,0,0,0,,{\an8}But if this is really the entrance to Burgundy,
+Dialogue: 10,0:01:41.43,0:01:43.94,Default,Sawaki,0,0,0,,{\an8}Hasegawa is sure to pass through.
+Dialogue: 10,0:01:54.24,0:01:57.53,Default,Ryuuta,0,0,0,,We can go straight to Beaune by car from here.
+Dialogue: 10,0:01:57.53,0:01:59.58,Default,Ryuuta,0,0,0,,It's the boonies, but it's a really nice place.
+Dialogue: 10,0:02:01.00,0:02:02.62,Default,Hasegawa,0,0,0,,Burgundy...
+Dialogue: 10,0:02:03.37,0:02:05.83,Default,Hasegawa,0,0,0,,You do know I'm not going to drink, right?
+Dialogue: 10,0:02:06.46,0:02:08.29,Default,Kawahama,0,0,0,,I guess we just wait at the station.
+Dialogue: 10,0:02:08.29,0:02:13.51,Default,Sawaki,0,0,0,,Either that, or we look for churches that might be hosting the wedding.
+Dialogue: 10,0:02:15.18,0:02:19.51,Default,Misato,0,0,0,,Just a thought, but is Hasegawa really the kind of girl who would come straight here?
+Dialogue: 10,0:02:19.93,0:02:20.89,Default,Sawaki,0,0,0,,Huh?
+Dialogue: 10,0:02:20.89,0:02:22.77,Default,Kawahama,0,0,0,,But this{\fscx50} {\r\i1}is{\i0} her wedding, right?
+Dialogue: 10,0:02:22.77,0:02:25.02,Default,Kawahama,0,0,0,,She wouldn't bail on that... would she?
+Dialogue: 10,0:02:27.06,0:02:28.23,Default,Misato,0,0,0,,I can see it.
+Dialogue: 10,0:02:28.98,0:02:30.02,Default,Sawaki,0,0,0,,Yes.
+Dialogue: 10,0:04:03.95,0:04:05.50,Default,Misato,0,0,0,,Mud puddle!
+Dialogue: 10,0:04:05.70,0:04:07.37,Default,Kawahama,0,0,0,,Go around, go around!
+Dialogue: 10,0:04:08.50,0:04:11.04,Default,Kawahama,0,0,0,,This region is Côte-d'Or.
+Dialogue: 10,0:04:11.04,0:04:13.04,Default,Misato,0,0,0,,Does it have any churches?
+Dialogue: 10,0:04:13.04,0:04:14.75,Default,Sawaki,0,0,0,,All I see are fields.
+Dialogue: 10,0:04:18.63,0:04:21.26,Default,Sawaki,0,0,0,,I guess grapes aren't really grown by stringing them up.
+Dialogue: 10,0:04:21.55,0:04:26.68,Default,Kawahama,0,0,0,,Wine grapes are planted densely, so they're always hungry as they grow.
+Dialogue: 10,0:04:26.68,0:04:29.52,Default,Kawahama,0,0,0,,When they're planted close together, the roots have to grow long and deep.
+Dialogue: 10,0:04:29.89,0:04:36.90,Default,Kawahama,0,0,0,,The idea is that, if the vines are free to grow at leisure, they can send all their nutrients to the grape bunches.
+Dialogue: 10,0:04:38.69,0:04:41.45,Default,Kawahama,0,0,0,,Each vine produces about eight bunches.
+Dialogue: 10,0:04:41.45,0:04:43.53,Default,Kawahama,0,0,0,,That's about a third of a bottle of wine.
+Dialogue: 10,0:04:43.91,0:04:48.08,Default,Sawaki,0,0,0,,So even with grapes as far as the eye can see, it still doesn't yield that much wine.
+Dialogue: 10,0:04:50.46,0:04:52.67,Default,Kawahama,0,0,0,,Look, it's the Romanée-Conti vineyard.
+Dialogue: 10,0:04:53.13,0:04:54.75,Default,Kawahama,0,0,0,,They're so small...
+Dialogue: 10,0:04:54.75,0:04:57.30,Default,Sawaki,0,0,0,,They're growing right next to so many other vines.
+Dialogue: 10,0:04:57.30,0:04:59.67,Default,Sawaki,0,0,0,,What makes Romanée-Conti so different?
+Dialogue: 10,0:05:00.05,0:05:01.72,Default,Misato,0,0,0,,Something is different.
+Dialogue: 10,0:05:01.72,0:05:03.18,Default,,0,0,0,,I just don't know what.
+Dialogue: 10,0:05:03.18,0:05:07.56,Default,Kawahama,0,0,0,,If this is Romanée-Conti, that means we've reached the Route des Grand Crus.
+Dialogue: 10,0:05:09.35,0:05:10.02,Default,Misato,0,0,0,,Hey!
+Dialogue: 10,0:05:11.19,0:05:12.56,Default,Kawahama,0,0,0,,That looks promising.
+Dialogue: 10,0:05:12.56,0:05:13.60,Default,Sawaki,0,0,0,,It sure does.
+Dialogue: 10,0:05:17.82,0:05:19.74,Default,Sawaki,0,0,0,,We actually got here pretty easily, huh?
+Dialogue: 10,0:05:21.07,0:05:23.11,Default,Misato,0,0,0,,Watch out! Mud puddle!
+Dialogue: 10,0:05:23.11,0:05:24.91,Default,Kawahama,0,0,0,,We're wobbling!
+Dialogue: 10,0:05:24.91,0:05:25.62,Default,Sawaki,0,0,0,,C-Car!
+Dialogue: 10,0:05:36.42,0:05:37.50,Default,Misato,0,0,0,,Everyone okay?
+Dialogue: 10,0:05:37.50,0:05:38.30,Default,Kawahama,0,0,0,,Yeah...
+Dialogue: 10,0:05:38.30,0:05:38.75,Default,Sawaki,0,0,0,,Yes.
+Dialogue: 10,0:05:49.14,0:05:50.35,DialogueB,Oryzae,0,0,0,,She looks like Kei!
+Dialogue: 10,0:05:50.35,0:05:51.73,DialogueB,Cerevisiae,0,0,0,,Who is that?
+Dialogue: 10,0:05:52.69,0:05:54.85,DialogueB,Oryzae,0,0,0,,Oops, looks like we're on.
+Dialogue: 10,0:05:55.69,0:05:59.61,DialogueB,Oryzae,0,0,0,,Well, Tadayasu and his friends' adventures with running
+Dialogue: 10,0:05:59.61,0:06:02.95,DialogueB,,0,0,0,,into girls who look like Kei and such will continue shortly.
+Dialogue: 10,0:06:02.95,0:06:04.28,DialogueB,Oryzae,0,0,0,,But now A. oryzae and...
+Dialogue: 10,0:06:04.28,0:06:09.66,DialogueB,Cerevisiae,0,0,0,,S. cerevisiae will give you a simple explanation of some complicated facts about wine.
+Dialogue: 10,0:06:09.91,0:06:13.41,DialogueB,Oryzae,0,0,0,,Wine is an alcoholic beverage made by fermenting grapes.
+Dialogue: 10,0:06:13.41,0:06:16.63,DialogueB,Oryzae,0,0,0,,The naturally occurring beverage has a long history alongside mankind.
+Dialogue: 10,0:06:16.67,0:06:18.67,DialogueB,Oryzae,0,0,0,,Even the ancient Greeks drank lots of it.
+Dialogue: 10,0:06:19.17,0:06:21.17,DialogueB,Cerevisae,0,0,0,,Now, along with beer,
+Dialogue: 10,0:06:21.17,0:06:22.76,DialogueB,Cerevisae,0,0,0,,it is produced all around the globe,
+Dialogue: 10,0:06:22.76,0:06:24.97,DialogueB,Cerevisie,0,0,0,,representing a whole world of liquors.
+Dialogue: 10,0:06:24.97,0:06:28.18,DialogueB,Oryzae,0,0,0,,The number one wine in many respects
+Dialogue: 10,0:06:28.18,0:06:29.68,DialogueB,Oryzae,0,0,0,,is French wine.
+Dialogue: 10,0:06:30.14,0:06:34.94,DialogueB,Cerevisiae,0,0,0,,{\an8}Today we'll tell you all about the wine produced in Burgundy, where Tadayasu and his friends are.
+Dialogue: 10,0:06:35.31,0:06:38.23,DialogueB,Oryzae,0,0,0,,Burgundy is a vineyard region that stretches nearly 300 kilometers
+Dialogue: 10,0:06:38.23,0:06:41.40,DialogueB,Oryzae,0,0,0,,from Chablis in the north to Beaujolais in the south.
+Dialogue: 10,0:06:41.40,0:06:44.45,DialogueB,Cerevisiae,0,0,0,,Grapes used to make Burgundy wine are cultivated here.
+Dialogue: 10,0:06:44.86,0:06:49.95,DialogueB,Oryzae,0,0,0,,Loosely speaking, Burgundy wine is classified by region.
+Dialogue: 10,0:06:49.95,0:06:55.16,DialogueB,Oryzae,0,0,0,,The highest classification, Grand Cru, refers to the highest grade vineyards.
+Dialogue: 10,0:06:55.16,0:06:58.00,DialogueB,Cerevisiae,0,0,0,,Just because wine is high grade and expensive doesn't mean it'll taste great.
+Dialogue: 10,0:06:58.00,0:07:00.46,DialogueB,Cerevisiae,0,0,0,,The final product differs depending on the maker.
+Dialogue: 10,0:07:00.46,0:07:05.01,DialogueB,Oryzae,0,0,0,,A skilled maker can produce wine with better flavor than the highest grade wines,
+Dialogue: 10,0:07:05.01,0:07:06.47,DialogueB,Oryzae,0,0,0,,and the reverse is possible, too.
+Dialogue: 10,0:07:07.43,0:07:11.76,DialogueB,Oryzae,0,0,0,,Anyway, Tadayasu and his friends have just met a French girl who looks like Kei.
+Dialogue: 10,0:07:11.76,0:07:13.64,DialogueB,Oryzae,0,0,0,,What will happen next?
+Dialogue: 10,0:07:13.64,0:07:15.81,DialogueB,Oryzae,0,0,0,,Will they find Haruka?
+Dialogue: 10,0:07:15.81,0:07:17.98,DialogueB,Cerevisiae,0,0,0,,Okay, see you later!
+Dialogue: 10,0:07:21.48,0:07:24.90,Default,Marie,0,0,0,,I asked, and they said there's no wedding here.
+Dialogue: 10,0:07:24.90,0:07:26.99,Default,Marie,0,0,0,,Besides, this isn't a church.
+Dialogue: 10,0:07:27.45,0:07:28.82,Default,Misato,0,0,0,,It's not a church?
+Dialogue: 10,0:07:28.82,0:07:30.99,Default,Kawahama,0,0,0,,So much for running off with the bride.
+Dialogue: 10,0:07:31.33,0:07:33.04,Default,Marie,0,0,0,,Who are you guys?
+Dialogue: 10,0:07:33.79,0:07:37.00,Default,Marie,0,0,0,,You're not dressed like people who are going to a wedding.
+Dialogue: 10,0:07:37.54,0:07:39.79,Default,Sawaki,0,0,0,,We're not here to cause any trouble.
+Dialogue: 10,0:07:39.79,0:07:42.38,Default,Sawaki,0,0,0,,We came here from Japan to look for our friend.
+Dialogue: 10,0:07:42.38,0:07:44.76,Default,Marie,0,0,0,,And that friend is the bride-to-be?
+Dialogue: 10,0:07:45.13,0:07:48.97,Default,Sawaki,0,0,0,,Yes. You could say it's sort of a political marriage crisis.
+Dialogue: 10,0:07:48.97,0:07:52.85,Default,Misato,0,0,0,,Truth is, if we don't find her, we'll be in a lurch, too.
+Dialogue: 10,0:07:52.85,0:07:53.81,Default,Marie,0,0,0,,Huh?
+Dialogue: 10,0:07:53.81,0:07:57.39,Default,Sawaki,0,0,0,,Anyway, the only thing we know for sure is that the wedding is taking place
+Dialogue: 10,0:07:57.39,0:07:59.40,Default,Sawaki,0,0,0,,somewhere in the middle of the Route des Grand Crus.
+Dialogue: 10,0:08:00.19,0:08:02.52,Default,Marie,0,0,0,,Well, it's got nothing to do with me,
+Dialogue: 10,0:08:02.98,0:08:05.57,Default,Marie,0,0,0,,but this place is called the Château du Clos de Vougeot,
+Dialogue: 10,0:08:05.57,0:08:07.28,Default,Marie,0,0,0,,and it used to be a monastery.
+Dialogue: 10,0:08:08.07,0:08:10.53,Default,Sawaki,0,0,0,,So it must be at some other church.
+Dialogue: 10,0:08:10.53,0:08:13.66,Default,Kawahama,0,0,0,,Was Mutou's information even right?
+Dialogue: 10,0:08:13.66,0:08:16.04,Default,Misato,0,0,0,,We're seriously in for it if we don't find Hasegawa!
+Dialogue: 10,0:08:17.58,0:08:19.25,Default,Marie,0,0,0,,Well, I'll be going now.
+Dialogue: 10,0:08:20.04,0:08:21.25,Default,Kawahama,0,0,0,,What?
+Dialogue: 10,0:08:23.17,0:08:25.42,Default,Marie,0,0,0,,I mean, you're all okay, right?
+Dialogue: 10,0:08:25.42,0:08:27.13,Default,,0,0,0,,And I even translated for you!
+Dialogue: 10,0:08:29.26,0:08:30.93,Default,All,0,0,0,,Ow! It hurts!
+Dialogue: 10,0:08:30.93,0:08:32.93,Default,Marie,0,0,0,,No! That's low!
+Dialogue: 10,0:08:32.93,0:08:35.01,Default,,0,0,0,,You Japanese people play dirty!
+Dialogue: 10,0:08:37.02,0:08:39.35,Default,Misato,0,0,0,,A Burgundy girl who can speak Japanese...
+Dialogue: 10,0:08:39.35,0:08:41.65,Default,Kawahama,0,0,0,,I guess luck really was on our side.
+Dialogue: 10,0:08:41.65,0:08:43.11,Default,Kawahama,0,0,0,,We'd better not let her out of our sight.
+Dialogue: 10,0:08:43.11,0:08:44.02,Default,,0,0,0,,Yeah.
+Dialogue: 10,0:08:44.02,0:08:46.15,Default,Marie,0,0,0,,I can hear you.
+Dialogue: 10,0:08:52.16,0:08:54.91,Default,Marie,0,0,0,,No money, no place to stay, and now they're even pretending to be hurt.
+Dialogue: 10,0:08:54.91,0:08:57.41,Default,Kawahama,0,0,0,,What do you mean, "pretending?" That's rude!
+Dialogue: 10,0:08:57.87,0:09:01.04,Default,Marie,0,0,0,,I understand that you want to find your friend,
+Dialogue: 10,0:09:01.04,0:09:04.67,Default,Marie,0,0,0,,but if you want to stay at my place, you're going to have to do some work.
+Dialogue: 10,0:09:05.42,0:09:09.42,Default,Kawahama,0,0,0,,We're going to make you apologize to the bike rental shop, you know?
+Dialogue: 10,0:09:09.63,0:09:11.59,Default,Misato,0,0,0,,Leave it to a returnee from overseas!
+Dialogue: 10,0:09:11.59,0:09:13.68,Default,Misato,0,0,0,,You won't even cave in to a Burgundy girl, huh?
+Dialogue: 10,0:09:13.68,0:09:14.85,Default,Kawahama,0,0,0,,Leave it to me!
+Dialogue: 10,0:09:14.85,0:09:17.43,Default,Marie,0,0,0,,There's a small banquet happening at my home today.
+Dialogue: 10,0:09:17.64,0:09:20.23,Default,Marie,0,0,0,,If you'll work as waiters, I'll give you some beds.
+Dialogue: 10,0:09:20.23,0:09:22.69,Default,Misato,0,0,0,,We have experience as garçons.
+Dialogue: 10,0:09:22.69,0:09:25.27,Default,Misato,0,0,0,,No matter who the guests are, just leave them to us.
+Dialogue: 10,0:09:26.52,0:09:28.78,Default,Marie,0,0,0,,It's just a pointless banquet,
+Dialogue: 10,0:09:28.78,0:09:31.74,Default,Marie,0,0,0,,so even weird-looking outsiders like you guys won't stand out.
+Dialogue: 10,0:09:33.99,0:09:36.58,Default,Sawaki,0,0,0,,Wow, what a mansion...
+Dialogue: 10,0:09:36.58,0:09:40.37,Default,Kawahama,0,0,0,,Domaines in France really are like castles...
+Dialogue: 10,0:09:43.37,0:09:45.71,Default,Guy,0,0,0,,Is that you, Marie? How you've grown!
+Dialogue: 10,0:09:45.71,0:09:46.92,Default,Grandpa,0,0,0,,Thanks for your help.
+Dialogue: 10,0:09:47.80,0:09:48.88,Default,Marie,0,0,0,,I forgot...
+Dialogue: 10,0:09:49.21,0:09:51.17,Default,Marie,0,0,0,,I was irritated with them.
+Dialogue: 10,0:09:53.84,0:09:57.81,DialogueB,Oryzae,0,0,0,,By the way, Marie and these gentlemen are speaking in French.
+Dialogue: 10,0:09:57.81,0:09:59.14,DialogueB,Sojae,0,0,0,,Bonjour!
+Dialogue: 10,0:09:59.43,0:10:01.89,Default,Grandpa,0,0,0,,Did the winery have it ready for you?
+Dialogue: 10,0:10:01.89,0:10:04.48,Default,Marie,0,0,0,,If you wanted arrangements for wine produced somewhere else,
+Dialogue: 10,0:10:04.48,0:10:06.15,Default,Marie,0,0,0,,you might as well have had this banquet in a restaurant.
+Dialogue: 10,0:10:06.48,0:10:07.73,Default,Grandpa,0,0,0,,Sorry, Marie.
+Dialogue: 10,0:10:07.73,0:10:12.86,Default,,0,0,0,,It seems our guest today has just recently taken an interest in wine.
+Dialogue: 10,0:10:12.86,0:10:15.24,Default,Marie,0,0,0,,Burgundy natives are supposed to make fun of people
+Dialogue: 10,0:10:15.24,0:10:19.16,Default,,0,0,0,,who think they're all into wine by lying out our asses to them!
+Dialogue: 10,0:10:19.95,0:10:21.50,Default,Guy,0,0,0,,I like that strategy,
+Dialogue: 10,0:10:21.50,0:10:24.71,Default,,0,0,0,,but he's a work acquaintance since my father's time,
+Dialogue: 10,0:10:24.71,0:10:26.17,Default,Guy,0,0,0,,so I just couldn't do that.
+Dialogue: 10,0:10:26.42,0:10:28.50,Default,Guy,0,0,0,,But in exchange,
+Dialogue: 10,0:10:28.50,0:10:34.22,Default,Guy,0,0,0,,I intend to buy plenty of wine from your father and, of course, your grandfather.
+Dialogue: 10,0:10:34.22,0:10:35.68,Default,Lady,0,0,0,,Besides, Marie...
+Dialogue: 10,0:10:36.01,0:10:38.97,Default,Lady,0,0,0,,Your grandfather plans to retire this year, yes?
+Dialogue: 10,0:10:38.97,0:10:42.06,Default,Lady,0,0,0,,Will you at last make your debut in the winery business?
+Dialogue: 10,0:10:43.89,0:10:44.81,Default,Marie,0,0,0,,Why should I?
+Dialogue: 10,0:10:45.52,0:10:50.02,Default,Lady,0,0,0,,Well, you were born into a historical Burgundy domaine...
+Dialogue: 10,0:10:50.02,0:10:51.19,Default,Marie,0,0,0,,I won't do it.
+Dialogue: 10,0:10:51.86,0:10:56.24,Default,Marie,0,0,0,,I'm only next in line because my brother decided to run off and get a job in Paris, right?
+Dialogue: 10,0:10:56.24,0:10:59.74,Default,Marie,0,0,0,,I can't accept such a one-sided proposition.
+Dialogue: 10,0:10:59.74,0:11:01.91,Default,Sawaki,0,0,0,,I have no idea what they're saying.
+Dialogue: 10,0:11:01.91,0:11:03.08,Default,Kawahama,0,0,0,,She's mad.
+Dialogue: 10,0:11:03.08,0:11:04.66,Default,Misato,0,0,0,,Was it a bad idea for us to come?
+Dialogue: 10,0:11:04.66,0:11:05.71,Default,Marie,0,0,0,,Let's bust a move!
+Dialogue: 10,0:11:05.92,0:11:07.92,Default,Marie,0,0,0,,Bring that wooden box from the back.
+Dialogue: 10,0:11:07.92,0:11:09.04,Default,Misato,0,0,0,,Hey, Japanese.
+Dialogue: 10,0:11:09.04,0:11:09.71,Default,Kawahama,0,0,0,,Bust a move?
+Dialogue: 10,0:11:10.34,0:11:12.42,Default,Grandpa,0,0,0,,Marie, who are those young men?
+Dialogue: 10,0:11:12.42,0:11:14.22,Default,Marie,0,0,0,,I just picked them up. They're our garçons.
+Dialogue: 10,0:11:14.59,0:11:18.01,Default,Marie,0,0,0,,When someone talks about a banquet at a domaine, they mean a wine drinking party.
+Dialogue: 10,0:11:18.01,0:11:19.72,Default,Marie,0,0,0,,We don't serve a full course or anything.
+Dialogue: 10,0:11:20.30,0:11:23.72,Default,Marie,0,0,0,,You'll just hustle out about three dishes, and that's it.
+Dialogue: 10,0:11:24.10,0:11:26.77,Default,Kawahama,0,0,0,,It sounded like you were arguing earlier. Is everything okay?
+Dialogue: 10,0:11:26.77,0:11:29.19,Default,Misato,0,0,0,,Do you make wine, too?
+Dialogue: 10,0:11:29.19,0:11:31.98,Default,Kawahama,0,0,0,,He's actually the successor to a long-standing business, too.
+Dialogue: 10,0:11:32.86,0:11:37.86,Default,Kawahama,0,0,0,,His brother ran off, so as the second son, he was next in line to take over.
+Dialogue: 10,0:11:37.86,0:11:38.99,Default,Sawaki,0,0,0,,Yeah, well...
+Dialogue: 10,0:11:39.28,0:11:42.79,Default,Marie,0,0,0,,I'm going to get out of this dumb place and aim higher.
+Dialogue: 10,0:11:43.66,0:11:46.16,Default,Marie,0,0,0,,I'll study as much as it takes to do it.
+Dialogue: 10,0:11:46.16,0:11:48.25,Default,Marie,0,0,0,,I'll learn lots of other languages besides Japanese, too.
+Dialogue: 10,0:11:52.34,0:11:55.92,Default,Kawahama,0,0,0,,A Burgundy winery is a dumb place?
+Dialogue: 10,0:11:55.92,0:11:59.01,Default,Misato,0,0,0,,I guess that's how it seems to someone who was born here.
+Dialogue: 10,0:12:04.22,0:12:05.89,Default,Chef,0,0,0,,Are you boys Japanese?
+Dialogue: 10,0:12:06.27,0:12:08.02,Default,Misato,0,0,0,,Who's this guy?
+Dialogue: 10,0:12:08.02,0:12:10.52,Default,Marie,0,0,0,,He's the chef in charge of the meat tonight.
+Dialogue: 10,0:12:10.52,0:12:11.90,Default,Kawahama,0,0,0,,Well, anyway, bonjour.
+Dialogue: 10,0:12:12.23,0:12:13.57,Default,Chef,0,0,0,,That's perfect.
+Dialogue: 10,0:12:13.57,0:12:15.53,Default,,0,0,0,,The appetizer tonight is Japanese sashimi.
+Dialogue: 10,0:12:15.99,0:12:16.78,Default,Marie,0,0,0,,Why?
+Dialogue: 10,0:12:17.15,0:12:18.70,Default,Marie,0,0,0,,Sashimi with wine?
+Dialogue: 10,0:12:18.70,0:12:20.49,Default,Chef,0,0,0,,It was the guest's request.
+Dialogue: 10,0:12:20.49,0:12:24.79,Default,Chef,0,0,0,,I thought we'd be serving the usual Burgundy cuisine, so it threw me for a loop, too.
+Dialogue: 10,0:12:24.99,0:12:27.45,Default,Marie,0,0,0,,Calling on a chef to make sashimi?!
+Dialogue: 10,0:12:27.45,0:12:28.71,Default,Marie,0,0,0,,You coordinate with the wine!
+Dialogue: 10,0:12:28.71,0:12:30.25,Default,Marie,0,0,0,,What does he think he's playing at?
+Dialogue: 10,0:12:30.25,0:12:31.92,Default,Sawaki,0,0,0,,Is something wrong?
+Dialogue: 10,0:12:31.92,0:12:33.59,Default,Misato,0,0,0,,Are we fired already?
+Dialogue: 10,0:12:33.59,0:12:35.30,Default,Kawahama,0,0,0,,They're talking about the food.
+Dialogue: 10,0:12:35.67,0:12:38.30,Default,Chef,0,0,0,,The next course is beef, so I'll make it count!
+Dialogue: 10,0:12:38.30,0:12:39.59,Default,Marie,0,0,0,,For God's sake!
+Dialogue: 10,0:12:39.59,0:12:41.80,Default,Marie,0,0,0,,If I don't say something, I think I might go crazy!
+Dialogue: 10,0:12:42.26,0:12:43.89,Default,Sawaki,0,0,0,,If we get fired,
+Dialogue: 10,0:12:43.89,0:12:46.31,Default,,0,0,0,,we'll be looking for Hasegawa on foot.
+Dialogue: 10,0:12:46.31,0:12:49.06,Default,Ryuuta,0,0,0,,So, through the union of food and wine,
+Dialogue: 10,0:12:49.44,0:12:53.56,Default,Ryuuta,0,0,0,,which I express as marriage, or with respect to France, mariage...
+Dialogue: 10,0:12:53.56,0:12:58.07,Default,Ryuuta,0,0,0,,I've been searching for a white wine that matches sashimi, Japan's very culture.
+Dialogue: 10,0:12:58.86,0:13:00.36,Default,Hasegawa,0,0,0,,You guys are here?
+Dialogue: 10,0:13:00.36,0:13:01.70,Default,Sawaki,0,0,0,,L-Long time no see.
+Dialogue: 10,0:13:02.57,0:13:04.24,Default,Ryuuta,0,0,0,,{\an8}And to take it a step further,
+Dialogue: 10,0:13:03.66,0:13:05.66,Default,Misato,0,0,0,,This has nothing to do with us.
+Dialogue: 10,0:13:04.24,0:13:07.41,Default,Ryuuta,0,0,0,,{\an8}as a mariage with Japanese sashimi.
+Dialogue: 10,0:13:05.66,0:13:07.41,Default,Kawahama,0,0,0,,Just let him talk.
+Dialogue: 10,0:13:07.91,0:13:13.42,Default,Ryuuta,0,0,0,,This is something I heard secondhand from a Japanese friend of mine living in France.
+Dialogue: 10,0:13:13.67,0:13:20.55,Default,Ryuuta,0,0,0,,He said that France's famous Guérande salt is even better with sashimi than wasabi and soy sauce.
+Dialogue: 10,0:13:20.92,0:13:21.55,Default,Misato,0,0,0,,Huh?
+Dialogue: 10,0:13:21.55,0:13:22.05,Default,Kawahama,0,0,0,,Salt?
+Dialogue: 10,0:13:22.34,0:13:24.89,Default,Ryuuta,0,0,0,,And that is another mariage...
+Dialogue: 10,0:13:25.47,0:13:26.64,Default,Misato,0,0,0,,Show some respect!
+Dialogue: 10,0:13:26.64,0:13:28.06,Default,,0,0,0,,How could you put salt on sashimi?!
+Dialogue: 10,0:13:28.06,0:13:31.52,Default,Kawahama,0,0,0,,Your friend is just an idiotic Francophile!
+Dialogue: 10,0:13:31.52,0:13:32.90,Default,Ryuuta,0,0,0,,Wh-What did you say?!
+Dialogue: 10,0:13:32.90,0:13:33.73,Default,Misato,0,0,0,,Go, Sawaki!
+Dialogue: 10,0:13:34.94,0:13:35.61,Default,Sawaki,0,0,0,,Right!
+Dialogue: 10,0:13:35.86,0:13:37.23,Default,Oryzae,0,0,0,,A. oryzae to the rescue!
+Dialogue: 10,0:13:38.36,0:13:40.03,Default,Ryuuta,0,0,0,,Wh-What are you doing?!
+Dialogue: 10,0:13:40.03,0:13:41.86,Default,Ryuuta,0,0,0,,N-Now I remember!
+Dialogue: 10,0:13:42.24,0:13:44.53,Default,Ryuuta,0,0,0,,You're the two guys who were in the restaurant the other day!
+Dialogue: 10,0:13:44.53,0:13:46.20,Default,Ryuuta,0,0,0,,What are you doing here?!
+Dialogue: 10,0:13:47.28,0:13:48.41,Default,Sawaki,0,0,0,,This is the Japanese way.
+Dialogue: 10,0:13:48.41,0:13:49.12,Default,Lady,0,0,0,,Merci.
+Dialogue: 10,0:13:50.50,0:13:53.62,Default,Marie,0,0,0,,If you're going to have sashimi with soy sauce, you might as well drink sake, not white wine.
+Dialogue: 10,0:13:54.04,0:13:55.71,Default,Ryuuta,0,0,0,,What are you saying?!
+Dialogue: 10,0:13:55.71,0:13:58.88,Default,Ryuuta,0,0,0,,Exchange this for a fresh plate of sashimi, now!
+Dialogue: 10,0:13:58.88,0:13:59.63,Default,Marie,0,0,0,,Are you...
+Dialogue: 10,0:14:00.34,0:14:04.18,Default,Marie,0,0,0,,the type who tries to sound informed by saying white wine goes with oysters?
+Dialogue: 10,0:14:04.18,0:14:05.80,Default,Ryuuta,0,0,0,,Wh-What?
+Dialogue: 10,0:14:06.30,0:14:07.76,Default,Marie,0,0,0,,What was all that about mariage?
+Dialogue: 10,0:14:08.35,0:14:13.89,Default,Marie,0,0,0,,If a Frenchman told you, "I found the perfect orange juice to pair with freshly cooked rice,"
+Dialogue: 10,0:14:13.89,0:14:15.27,Default,Marie,0,0,0,,would it make you happy?
+Dialogue: 10,0:14:15.69,0:14:16.98,Default,Marie,0,0,0,,Let me tell you something.
+Dialogue: 10,0:14:16.98,0:14:19.78,Default,Marie,0,0,0,,Drinking beer to match the oil used in Chinese food is fine,
+Dialogue: 10,0:14:20.15,0:14:22.19,Default,Marie,0,0,0,,but laojiu is a far better match.
+Dialogue: 10,0:14:22.57,0:14:26.24,Default,Misato,0,0,0,,And beer works fine with Korean barbecue, but makgeolli is even better.
+Dialogue: 10,0:14:26.24,0:14:28.08,Default,Kawahama,0,0,0,,You've gotta have tequila with tacos.
+Dialogue: 10,0:14:28.66,0:14:32.33,Default,Marie,0,0,0,,If you want to drink wine with sushi and tempura, that's your choice,
+Dialogue: 10,0:14:32.33,0:14:34.71,Default,Marie,0,0,0,,but trying to match wine with everything...
+Dialogue: 10,0:14:34.71,0:14:37.33,Default,Marie,0,0,0,,To me, it looks like you're just playing around.
+Dialogue: 10,0:14:37.33,0:14:38.59,Default,Ryuuta,0,0,0,,Are you stupid?!
+Dialogue: 10,0:14:39.00,0:14:41.09,Default,Ryuuta,0,0,0,,Am I not the host of this banquet?!
+Dialogue: 10,0:14:41.51,0:14:44.68,Default,Ryuuta,0,0,0,,What's wrong with placing an order that I'm paying for?!
+Dialogue: 10,0:14:45.30,0:14:47.59,Default,Marie,0,0,0,,This is what it's like, Grandpa.
+Dialogue: 10,0:14:47.59,0:14:49.68,Default,Marie,0,0,0,,I'm not taking over this vineyard.
+Dialogue: 10,0:14:52.64,0:14:55.06,Default,Marie,0,0,0,,What do we leave behind in this world by making wine?
+Dialogue: 10,0:14:55.06,0:14:57.48,Default,Marie,0,0,0,,Is something that ends up stacked in some rich guy's wine cellar,
+Dialogue: 10,0:14:57.48,0:15:00.19,Default,Marie,0,0,0,,only to disappear one day, our pride and joy?
+Dialogue: 10,0:15:01.28,0:15:04.19,Default,Marie,0,0,0,,The Pinot and Chardonnay you make are exquisite, Grandpa.
+Dialogue: 10,0:15:04.90,0:15:09.70,Default,Marie,0,0,0,,{\q2}Is even the main drink served at the end of this banquet \Ngoing to be some foreign alcohol that he chose?
+Dialogue: 10,0:15:10.08,0:15:11.99,Default,Marie,0,0,0,,This is a domaine!
+Dialogue: 10,0:15:11.99,0:15:13.91,Default,Marie,0,0,0,,If it's just a hobby to you, then do it somewhere else!
+Dialogue: 10,0:15:19.13,0:15:21.67,Default,Grandpa,0,0,0,,My deepest apologies, everyone.
+Dialogue: 10,0:15:21.67,0:15:24.72,Default,Grandpa,0,0,0,,I will have fresh plates served right away.
+Dialogue: 10,0:15:24.97,0:15:27.22,Default,Grandpa,0,0,0,,Marie cannot take over the vineyard.
+Dialogue: 10,0:15:27.22,0:15:30.22,Default,Grandpa,0,0,0,,It's unspeakable to think of a wine maker choosing who drinks the wine.
+Dialogue: 10,0:15:30.85,0:15:32.97,Default,Ryuuta,0,0,0,,What the hell was all that about?
+Dialogue: 10,0:15:32.97,0:15:34.89,Default,Ryuuta,0,0,0,,And in front of Haruka... what an insult!
+Dialogue: 10,0:15:34.89,0:15:35.98,Default,Hasegawa,0,0,0,,Are you that stupid?
+Dialogue: 10,0:15:35.98,0:15:36.52,Default,,0,0,0,,Huh?
+Dialogue: 10,0:15:36.52,0:15:38.23,Default,Hasegawa,0,0,0,,You should feel humiliated.
+Dialogue: 10,0:15:38.90,0:15:40.48,Default,Hasegawa,0,0,0,,Sawaki, would you pull out my chair?
+Dialogue: 10,0:15:40.48,0:15:41.32,Default,,0,0,0,,I'm leaving.
+Dialogue: 10,0:15:54.58,0:15:56.33,Default,Sawaki,0,0,0,,Should we really stay here tonight?
+Dialogue: 10,0:15:56.33,0:15:58.04,Default,Misato,0,0,0,,{\i1}That's{\i0\fscx120} {\r}what worries you? What about the money?!
+Dialogue: 10,0:15:58.04,0:15:59.79,Default,Kawahama,0,0,0,,Since Hasegawa left,
+Dialogue: 10,0:15:59.79,0:16:02.13,Default,,0,0,0,,there's no need for us to stay here.
+Dialogue: 10,0:16:02.13,0:16:03.25,Default,Ryuuta,0,0,0,,Haruka!
+Dialogue: 10,0:16:03.80,0:16:05.96,Default,Ryuuta,0,0,0,,How dare you belittle me?!
+Dialogue: 10,0:16:05.96,0:16:08.30,Default,Ryuuta,0,0,0,,Who do you think I'm doing all this for?!
+Dialogue: 10,0:16:12.01,0:16:14.81,Default,Guy,0,0,0,,At any rate, I've fulfilled my obligation to Hasegawa.
+Dialogue: 10,0:16:14.81,0:16:16.56,Default,Guy,0,0,0,,He can't say anything.
+Dialogue: 10,0:16:16.56,0:16:18.44,Default,Lady,0,0,0,,But what will we do?
+Dialogue: 10,0:16:18.44,0:16:20.90,Default,Lady,0,0,0,,With Marie behaving like that as her grandfather's about to retire,
+Dialogue: 10,0:16:21.36,0:16:23.40,Default,Lady,0,0,0,,is this the end of the domaine?
+Dialogue: 10,0:16:23.82,0:16:27.36,Default,Guy,0,0,0,,Yes, and her father's wine is second-rate at best.
+Dialogue: 10,0:16:27.36,0:16:31.66,Default,Guy,0,0,0,,Looks like this is the time for our company to cut ties with this domaine.
+Dialogue: 10,0:16:34.66,0:16:38.41,Default,Driver,0,0,0,,Miss Haruka has not yet left the building...
+Dialogue: 10,0:16:38.41,0:16:40.29,Default,Ryuuta,0,0,0,,I don't care!
+Dialogue: 10,0:16:45.75,0:16:47.51,Default,Misato,0,0,0,,There he goes.
+Dialogue: 10,0:16:47.51,0:16:49.97,Default,Hasegawa,0,0,0,,The driver will be back.
+Dialogue: 10,0:16:50.72,0:16:52.43,Default,Sawaki,0,0,0,,I'm going to look for Marie.
+Dialogue: 10,0:16:53.26,0:16:55.18,Default,Hasegawa,0,0,0,,Please find her, Sawaki.
+Dialogue: 10,0:16:55.18,0:16:56.93,Default,Hasegawa,0,0,0,,I need to apologize to her.
+Dialogue: 10,0:16:57.27,0:17:00.48,Default,Hasegawa,0,0,0,,I acted selfishly after accepting an invitation to her château.
+Dialogue: 10,0:17:00.48,0:17:01.94,Default,Hasegawa,0,0,0,,She has the right to be angry.
+Dialogue: 10,0:17:02.44,0:17:03.65,Default,Hasegawa,0,0,0,,But that aside,
+Dialogue: 10,0:17:03.65,0:17:05.73,Default,Hasegawa,0,0,0,,what are you guys doing here?
+Dialogue: 10,0:17:06.69,0:17:07.94,Default,Misato,0,0,0,,Tell her, Kawahama.
+Dialogue: 10,0:17:08.24,0:17:12.74,Default,Kawahama,0,0,0,,The professor sent us here to buy wine and cheese.
+Dialogue: 10,0:17:12.74,0:17:13.41,Default,Misato,0,0,0,,Yep.
+Dialogue: 10,0:17:13.41,0:17:16.83,Default,Kawahama,0,0,0,,But we went through hell in Paris, and now we're broke.
+Dialogue: 10,0:17:16.83,0:17:17.95,Default,Misato,0,0,0,,It's sad, really.
+Dialogue: 10,0:17:18.29,0:17:20.33,Default,Kawahama,0,0,0,,So lend us some money, Hasegawa.
+Dialogue: 10,0:17:20.33,0:17:22.33,Default,Hasegawa,0,0,0,,You find me, and that's all you ask?!
+Dialogue: 10,0:17:23.17,0:17:24.96,Default,Kawahama,0,0,0,,It's different for Sawaki, though.
+Dialogue: 10,0:17:25.21,0:17:29.97,Default,Misato,0,0,0,,Sawaki came here on behalf of everyone else to bring you back.
+Dialogue: 10,0:17:30.22,0:17:31.84,Default,Hasegawa,0,0,0,,What? Me?
+Dialogue: 10,0:17:31.84,0:17:33.97,Default,Hasegawa,0,0,0,,I'm just here on vacation!
+Dialogue: 10,0:17:33.97,0:17:35.85,Default,Hasegawa,0,0,0,,Even if no one came for me, I'd go back home!
+Dialogue: 10,0:17:37.39,0:17:39.47,Default,Misato,0,0,0,,You're here to get married, aren't you?
+Dialogue: 10,0:17:39.89,0:17:43.56,Default,Kawahama,0,0,0,,Itsuki heard it straight from your dad.
+Dialogue: 10,0:17:43.56,0:17:47.02,Default,Kawahama,0,0,0,,But the others don't think that's what you really want.
+Dialogue: 10,0:17:47.02,0:17:48.48,Default,Hasegawa,0,0,0,,Wait a minute!
+Dialogue: 10,0:17:48.48,0:17:49.99,Default,,0,0,0,,I haven't heard anything about this!
+Dialogue: 10,0:17:50.32,0:17:52.49,Default,Misato,0,0,0,,That was probably his intention.
+Dialogue: 10,0:17:53.20,0:17:55.62,Default,Hasegawa,0,0,0,,He can't say he didn't know,
+Dialogue: 10,0:17:55.62,0:17:57.49,Default,Hasegawa,0,0,0,,after coming all the way out here.
+Dialogue: 10,0:17:57.83,0:18:00.87,Default,Hasegawa,0,0,0,,But no matter where I go or what I do,
+Dialogue: 10,0:18:00.87,0:18:03.25,Default,Hasegawa,0,0,0,,in the end, I'm just a bird in a cage.
+Dialogue: 10,0:18:03.25,0:18:04.58,Default,Misato,0,0,0,,Are you okay with that?
+Dialogue: 10,0:18:04.58,0:18:06.34,Default,Kawahama,0,0,0,,Yeah. It's not like you.
+Dialogue: 10,0:18:08.34,0:18:09.55,Default,Sawaki,0,0,0,,Ma—
+Dialogue: 10,0:18:09.55,0:18:12.34,Default,Marie,0,0,0,,What did he mean, he's the one paying?!
+Dialogue: 10,0:18:12.76,0:18:15.97,Default,Marie,0,0,0,,There's no way that creep knows the difference between wines!
+Dialogue: 10,0:18:16.22,0:18:17.97,Default,Marie,0,0,0,,Don't you agree?!
+Dialogue: 10,0:18:18.31,0:18:22.48,Default,Marie,0,0,0,,I don't want to take over the domaine just to have jerks like him kissing up to me!
+Dialogue: 10,0:18:22.98,0:18:26.36,Default,Sawaki,0,0,0,,H-Hasegawa says she wants to apologize to you.
+Dialogue: 10,0:18:26.65,0:18:28.86,Default,Marie,0,0,0,,Not interested. I'm going to sleep.
+Dialogue: 10,0:18:29.44,0:18:31.36,Default,Marie,0,0,0,,Tell her I was in bed naked.
+Dialogue: 10,0:18:32.24,0:18:35.78,Default,Marie,0,0,0,,You guys can just find beds wherever and get some rest.
+Dialogue: 10,0:18:40.58,0:18:44.29,Default,Aya,0,0,0,,You should stir things up now and then, too.
+Dialogue: 10,0:18:53.26,0:18:55.76,Default,Sawaki,0,0,0,,Y-You didn't mean now, did you, Aya?
+Dialogue: 10,0:18:55.76,0:18:57.34,Default,Oryzae,0,0,0,,I guess not.
+Dialogue: 10,0:18:57.34,0:18:58.26,Default,Kawahama,0,0,0,,There he is.
+Dialogue: 10,0:18:58.26,0:18:59.72,Default,Misato,0,0,0,,Sawaki, was Marie in?
+Dialogue: 10,0:19:00.01,0:19:01.68,Default,Sawaki,0,0,0,,She said she was going to sleep.
+Dialogue: 10,0:19:01.68,0:19:02.64,Default,Sawaki,0,0,0,,She was naked.
+Dialogue: 10,0:19:02.64,0:19:03.35,Default,Kawahama,0,0,0,,For real?!
+Dialogue: 10,0:19:03.35,0:19:04.73,Default,Misato,0,0,0,,We'll ask for details later.
+Dialogue: 10,0:19:04.98,0:19:06.44,Default,Hasegawa,0,0,0,,I see.
+Dialogue: 10,0:19:06.44,0:19:08.23,Default,Hasegawa,0,0,0,,It's a shame, but I guess I'll leave for now.
+Dialogue: 10,0:19:08.98,0:19:11.53,Default,Hasegawa,0,0,0,,Let's meet at the morning market in Beaune tomorrow.
+Dialogue: 10,0:19:11.53,0:19:13.24,Default,Hasegawa,0,0,0,,I don't have my wallet, either.
+Dialogue: 10,0:19:13.65,0:19:17.16,Default,Hasegawa,0,0,0,,Give my regards to everyone here, and to the girl, too.
+Dialogue: 10,0:19:21.37,0:19:24.54,Default,Misato,0,0,0,,Ignoring her own will, even when it's about her wedding...
+Dialogue: 10,0:19:24.54,0:19:26.16,Default,Sawaki,0,0,0,,She is?
+Dialogue: 10,0:19:26.16,0:19:29.54,Default,Kawahama,0,0,0,,I wonder how she feels as she's going back to the hotel.
+Dialogue: 10,0:19:29.54,0:19:33.30,Default,Misato,0,0,0,,If I were in her shoes, I'd be feeling terrible.
+Dialogue: 10,0:19:33.30,0:19:34.59,Default,Kawahama,0,0,0,,Yeah.
+Dialogue: 10,0:19:34.59,0:19:36.76,Default,Sawaki,0,0,0,,I guess girls have it pretty rough, too.
+Dialogue: 10,0:19:37.09,0:19:39.30,Default,Kawahama,0,0,0,,Are you taking an interest in Marie now, Sawaki?
+Dialogue: 10,0:19:39.30,0:19:40.97,Default,Misato,0,0,0,,How did she look naked?
+Dialogue: 10,0:19:40.97,0:19:42.43,Default,Sawaki,0,0,0,,What are you asking that for?
+Dialogue: 10,0:19:42.43,0:19:46.77,Default,Sawaki,0,0,0,,Well... her situation seems really similar to mine.
+Dialogue: 10,0:19:47.23,0:19:51.15,Default,Sawaki,0,0,0,,But I guess what makes me and Marie different
+Dialogue: 10,0:19:51.15,0:19:56.07,Default,Sawaki,0,0,0,,is that I've never tried to find an alternative to get out of it...
+Dialogue: 10,0:19:58.82,0:20:01.99,Default,Driver,0,0,0,,I've gotten word that Ryuuta is in the hotel lobby, drinking.
+Dialogue: 10,0:20:02.24,0:20:03.16,Default,Hasegawa,0,0,0,,I see.
+Dialogue: 10,0:20:05.95,0:20:07.16,Default,Hasegawa,0,0,0,,Marriage?
+Dialogue: 10,0:20:08.00,0:20:10.00,Default,Hasegawa,0,0,0,,He's only doing this for himself.
+Dialogue: 10,0:21:51.60,0:21:53.98,DialogueB,All,0,0,0,,Microbe Theater Returns!
+Dialogue: 10,0:21:56.36,0:21:57.98,DialogueB,Cerevisiae,0,0,0,,We're S. cerevisiae!
+Dialogue: 10,0:21:57.98,0:22:00.74,DialogueB,Cerevisiae,0,0,0,,We ferment sugar into alcohol!
+Dialogue: 10,0:22:00.74,0:22:04.03,DialogueB,Cerevisiae,0,0,0,,Of course, we ferment wine, too!
+Dialogue: 10,0:22:04.03,0:22:05.16,DialogueB,Oryzae,0,0,0,,Hey-o!
+Dialogue: 10,0:22:05.16,0:22:08.54,DialogueB,Oryzae,0,0,0,,There are lots of different wines. Which kind is the tastiest?
+Dialogue: 10,0:22:08.54,0:22:10.00,DialogueB,Cerevisiae,0,0,0,,Well...
+Dialogue: 10,0:22:10.29,0:22:13.16,DialogueB,Cerevisiae,0,0,0,,Of all the different wines fermented around the world,
+Dialogue: 10,0:22:13.16,0:22:15.46,DialogueB,Cerevisiae,0,0,0,,the best wine comes from here!
+Dialogue: 10,0:22:15.83,0:22:20.42,DialogueB,Cerevisiae,0,0,0,,{\an8}And of all the French wines, the big two are Bordeaux and Burgundy.
+Dialogue: 10,0:22:20.42,0:22:22.09,DialogueB,Oryzae,0,0,0,,{\an8}The bottles are different shapes.
+Dialogue: 10,0:22:22.09,0:22:23.30,DialogueB,Cerevisiae,0,0,0,,{\an8}That's right!
+Dialogue: 10,0:22:23.30,0:22:25.97,DialogueB,Cerevisiae,0,0,0,,{\an8}No matter where in the world a wine comes from,
+Dialogue: 10,0:22:25.97,0:22:29.10,DialogueB,Cerevisiae,0,0,0,,{\an8}you can tell what type it is by the shape of the bottle.
+Dialogue: 10,0:22:29.10,0:22:31.22,DialogueB,Oryzae,0,0,0,,{\an8}So, which kind is the tastiest?
+Dialogue: 10,0:22:32.10,0:22:35.31,DialogueB,Cerevisiae,0,0,0,,We can't explain everything in such a short amount of time!
+Dialogue: 10,0:22:35.31,0:22:36.77,DialogueB,Oryzae,0,0,0,,What?!
+Dialogue: 10,0:22:37.81,0:22:41.03,DialogueB,Oryzae,0,0,0,,Then, how can humans find good wine?
+Dialogue: 10,0:22:43.15,0:22:45.74,DialogueB,Cerevisiae,0,0,0,,The best bet is to try all different kinds and compare.
+Dialogue: 10,0:22:46.53,0:22:48.03,DialogueB,Cerevisiae,0,0,0,,Yeah!
+Dialogue: 10,0:22:48.03,0:22:49.24,DialogueB,Cerevisiae,0,0,0,,Cheers!
+Dialogue: 10,0:22:49.24,0:22:50.74,DialogueB,Oryzae,0,0,0,,Just don't drink too much!
+Dialogue: 1,0:20:30.27,0:20:32.15,Ending - TL,,0,0,0,,{\blur1.5}We walk an uneven gravel path through life
+Dialogue: 0,0:20:30.27,0:20:32.15,Ending - TL,,0,0,0,,{\blur4.5}We walk an uneven gravel path through life
+Dialogue: 1,0:20:32.15,0:20:34.23,Ending - TL,,0,0,0,,{\blur1.5}Even that sort of unstable everyday life
+Dialogue: 0,0:20:32.15,0:20:34.23,Ending - TL,,0,0,0,,{\blur4.5}Even that sort of unstable everyday life
+Dialogue: 1,0:20:34.52,0:20:37.99,Ending - TL,,0,0,0,,{\blur1.5}turns into a little adventure for no reason
+Dialogue: 0,0:20:34.52,0:20:37.99,Ending - TL,,0,0,0,,{\blur4.5}turns into a little adventure for no reason
+Dialogue: 1,0:20:38.74,0:20:40.70,Ending - TL,,0,0,0,,{\blur1.5}How about we make a detour for once?
+Dialogue: 0,0:20:38.74,0:20:40.70,Ending - TL,,0,0,0,,{\blur4.5}How about we make a detour for once?
+Dialogue: 1,0:20:40.70,0:20:42.78,Ending - TL,,0,0,0,,{\blur1.5}How about we get rid of your weird obsessions?
+Dialogue: 0,0:20:40.70,0:20:42.78,Ending - TL,,0,0,0,,{\blur4.5}How about we get rid of your weird obsessions?
+Dialogue: 1,0:20:42.99,0:20:46.20,Ending - TL,,0,0,0,,{\blur1.5}Easier said than done
+Dialogue: 0,0:20:42.99,0:20:46.20,Ending - TL,,0,0,0,,{\blur4.5}Easier said than done
+Dialogue: 1,0:20:47.25,0:20:51.21,Ending - TL,,0,0,0,,{\blur1.5}This is the story of a little world we can't perceive
+Dialogue: 0,0:20:47.25,0:20:51.21,Ending - TL,,0,0,0,,{\blur4.5}This is the story of a little world we can't perceive
+Dialogue: 1,0:20:51.25,0:20:56.76,Ending - TL,,0,0,0,,{\blur1.5}But I know that this little world is what changes our lives
+Dialogue: 0,0:20:51.25,0:20:56.76,Ending - TL,,0,0,0,,{\blur4.5}But I know that this little world is what changes our lives
+Dialogue: 1,0:20:57.84,0:21:01.34,Ending - TL,,0,0,0,,{\blur1.5}I kind of want to take a look
+Dialogue: 0,0:20:57.84,0:21:01.34,Ending - TL,,0,0,0,,{\blur4.5}I kind of want to take a look
+Dialogue: 1,0:21:02.05,0:21:06.26,Ending - TL,,0,0,0,,{\blur1.5}I just want to share in the fun you've had lately
+Dialogue: 0,0:21:02.05,0:21:06.26,Ending - TL,,0,0,0,,{\blur4.5}I just want to share in the fun you've had lately
+Dialogue: 1,0:21:06.35,0:21:09.81,Ending - TL,,0,0,0,,{\blur1.5}I want to teach you too
+Dialogue: 0,0:21:06.35,0:21:09.81,Ending - TL,,0,0,0,,{\blur4.5}I want to teach you too
+Dialogue: 1,0:21:10.52,0:21:13.94,Ending - TL,,0,0,0,,{\blur1.5}I just want to share the fun I've had lately
+Dialogue: 0,0:21:10.52,0:21:13.94,Ending - TL,,0,0,0,,{\blur4.5}I just want to share the fun I've had lately
+Dialogue: 1,0:21:13.94,0:21:18.32,Ending - TL,,0,0,0,,{\blur1.5}I want you to see it too one day
+Dialogue: 0,0:21:13.94,0:21:18.32,Ending - TL,,0,0,0,,{\blur4.5}I want you to see it too one day
+Dialogue: 1,0:21:19.03,0:21:23.32,Ending - TL,,0,0,0,,{\blur1.5}I just want to share the fun I've had lately
+Dialogue: 0,0:21:19.03,0:21:23.32,Ending - TL,,0,0,0,,{\blur4.5}I just want to share the fun I've had lately
+Dialogue: 1,0:21:23.32,0:21:26.79,Ending - TL,,0,0,0,,{\blur1.5}I want to teach you too
+Dialogue: 0,0:21:23.32,0:21:26.79,Ending - TL,,0,0,0,,{\blur4.5}I want to teach you too
+Dialogue: 1,0:21:27.54,0:21:31.04,Ending - TL,,0,0,0,,{\blur1.5}I just want to share the fun I've had lately
+Dialogue: 0,0:21:27.54,0:21:31.04,Ending - TL,,0,0,0,,{\blur4.5}I just want to share the fun I've had lately
+Dialogue: 1,0:21:31.87,0:21:33.71,Ending - TL,,0,0,0,,{\blur1.5}We walk an uneven gravel path through life
+Dialogue: 0,0:21:31.87,0:21:33.71,Ending - TL,,0,0,0,,{\blur4.5}We walk an uneven gravel path through life
+Dialogue: 1,0:21:33.71,0:21:35.88,Ending - TL,,0,0,0,,{\blur1.5}Even that sort of unstable everyday life
+Dialogue: 0,0:21:33.71,0:21:35.88,Ending - TL,,0,0,0,,{\blur4.5}Even that sort of unstable everyday life
+Dialogue: 1,0:21:36.13,0:21:39.80,Ending - TL,,0,0,0,,{\blur1.5}turns into a little adventure for no reason
+Dialogue: 0,0:21:36.13,0:21:39.80,Ending - TL,,0,0,0,,{\blur4.5}turns into a little adventure for no reason
+Dialogue: 1,0:21:40.30,0:21:42.18,Ending - TL,,0,0,0,,{\blur1.5}The clock advances, tick-tock,
+Dialogue: 0,0:21:40.30,0:21:42.18,Ending - TL,,0,0,0,,{\blur4.5}The clock advances, tick-tock,
+Dialogue: 1,0:21:42.18,0:21:44.34,Ending - TL,,0,0,0,,{\blur1.5}but even so, let us think without haste
+Dialogue: 0,0:21:42.18,0:21:44.34,Ending - TL,,0,0,0,,{\blur4.5}but even so, let us think without haste
+Dialogue: 1,0:21:44.64,0:21:47.72,Ending - TL,,0,0,0,,{\blur1.5}about the path we should walk down
+Dialogue: 0,0:21:44.64,0:21:47.72,Ending - TL,,0,0,0,,{\blur4.5}about the path we should walk down
+Dialogue: 1,0:02:37.66,0:02:41.62,Opening,,0,0,0,,{\fad(300,0)}The morning alarm goes off
+Dialogue: 1,0:02:41.62,0:02:45.21,Opening,,0,0,0,,Great weather greets me here where it begins
+Dialogue: 1,0:02:45.21,0:02:49.84,Opening,,0,0,0,,Why am I so excited lately?
+Dialogue: 1,0:02:49.84,0:02:52.51,Opening,,0,0,0,,I want to go see you
+Dialogue: 1,0:02:52.51,0:02:55.97,Opening,,0,0,0,,I've gotten sort of used to
+Dialogue: 1,0:02:55.97,0:02:59.60,Opening,,0,0,0,,my new way of life
+Dialogue: 1,0:02:59.60,0:03:02.39,Opening,,0,0,0,,The feelings that sprung up in my heart that day
+Dialogue: 1,0:03:02.39,0:03:06.64,Opening,,0,0,0,,grew when I became aware of them
+Dialogue: 1,0:03:06.64,0:03:10.23,Opening,,0,0,0,,The vast blue sky stretches out above
+Dialogue: 1,0:03:10.23,0:03:13.74,Opening,,0,0,0,,Not a single cloud is there
+Dialogue: 1,0:03:13.74,0:03:20.53,Opening,,0,0,0,,I want to tell you about all my feelings
+Dialogue: 1,0:03:20.53,0:03:24.54,Opening,,0,0,0,,You, more than anybody else
+Dialogue: 1,0:03:24.54,0:03:28.17,Opening,,0,0,0,,should make me smile
+Dialogue: 1,0:03:28.17,0:03:31.54,Opening,,0,0,0,,I won't bargain with you
+Dialogue: 1,0:03:31.54,0:03:34.96,Opening,,0,0,0,,but be honest
+Dialogue: 1,0:03:34.96,0:03:39.01,Opening,,0,0,0,,And if you become
+Dialogue: 1,0:03:39.01,0:03:42.60,Opening,,0,0,0,,special to someone later
+Dialogue: 1,0:03:42.60,0:03:46.06,Opening,,0,0,0,,I want to change, myself and others,
+Dialogue: 1,0:03:46.06,0:03:54.07,Opening,,0,0,0,,{\fad(0,2000)}to make the present better
+Dialogue: 0,0:02:37.66,0:02:41.62,Opening 2,,0,0,0,,{\fad(300,0)\blur4.5}The morning alarm goes off
+Dialogue: 0,0:02:41.62,0:02:45.21,Opening 2,,0,0,0,,{\blur4.5}Great weather greets me here where it begins
+Dialogue: 0,0:02:45.21,0:02:49.84,Opening 2,,0,0,0,,{\blur4.5}Why am I so excited lately?
+Dialogue: 0,0:02:49.84,0:02:52.51,Opening 2,,0,0,0,,{\blur4.5}I want to go see you
+Dialogue: 0,0:02:52.51,0:02:55.97,Opening 2,,0,0,0,,{\blur4.5}I've gotten sort of used to
+Dialogue: 0,0:02:55.97,0:02:59.60,Opening 2,,0,0,0,,{\blur4.5}my new way of life
+Dialogue: 0,0:02:59.60,0:03:02.39,Opening 2,,0,0,0,,{\blur4.5}The feelings that sprung up in my heart that day
+Dialogue: 0,0:03:02.39,0:03:06.64,Opening 2,,0,0,0,,{\blur4.5}grew when I became aware of them
+Dialogue: 0,0:03:06.64,0:03:10.23,Opening 2,,0,0,0,,{\blur4.5}The vast blue sky stretches out above
+Dialogue: 0,0:03:10.23,0:03:13.74,Opening 2,,0,0,0,,{\blur4.5}Not a single cloud is there
+Dialogue: 0,0:03:13.74,0:03:20.53,Opening 2,,0,0,0,,{\blur4.5}I want to tell you about all my feelings
+Dialogue: 0,0:03:20.53,0:03:24.54,Opening 2,,0,0,0,,{\blur4.5}You, more than anybody else
+Dialogue: 0,0:03:24.54,0:03:28.17,Opening 2,,0,0,0,,{\blur4.5}should make me smile
+Dialogue: 0,0:03:28.17,0:03:31.54,Opening 2,,0,0,0,,{\blur4.5}I won't bargain with you
+Dialogue: 0,0:03:31.54,0:03:34.96,Opening 2,,0,0,0,,{\blur4.5}but be honest
+Dialogue: 0,0:03:34.96,0:03:39.01,Opening 2,,0,0,0,,{\blur4.5}And if you become
+Dialogue: 0,0:03:39.01,0:03:42.60,Opening 2,,0,0,0,,{\blur4.5}special to someone later
+Dialogue: 0,0:03:42.60,0:03:46.06,Opening 2,,0,0,0,,{\blur4.5}I want to change, myself and others,
+Dialogue: 0,0:03:46.06,0:03:54.07,Opening 2,,0,0,0,,{\fad(0,2000)\blur4.5}to make the present better
+Dialogue: 1,0:05:39.63,0:05:40.38,frapenese,Marie,0,0,0,,{\fncinnamon cake\fs105\bord0\blur0.6\3c&H242B2E&}Damn it!
+Dialogue: 0,0:05:39.63,0:05:40.38,frapenese,Marie,0,0,0,,{\fncinnamon cake\fs105\blur0.6\bord2.25\3c&H000103&\c&H000103&}Damn it!
+Dialogue: 1,0:05:40.63,0:05:41.26,frapenese,Marie,0,0,0,,{\fncinnamon cake\fs105\bord0\blur0.6\3c&H242B2E&\c&HFFFFFF&}Are you okay?
+Dialogue: 0,0:05:40.63,0:05:41.26,frapenese,Marie,0,0,0,,{\fncinnamon cake\fs105\blur0.6\bord2.25\3c&H000103&\c&H000103&}Are you okay?
+Dialogue: 1,0:05:42.88,0:05:44.14,frapenese,Marie,0,0,0,,{\fncinnamon cake\fs105\bord0\blur0.6\3c&H140E0F&}Relax, Marie!
+Dialogue: 0,0:05:42.88,0:05:44.14,frapenese,Marie,0,0,0,,{\fncinnamon cake\fs105\blur0.6\bord3.75\3c&H000103&\c&H000103&}Relax, Marie!
+Dialogue: 1,0:05:44.14,0:05:45.14,frapenese,Marie,0,0,0,,{\fncinnamon cake\fs105\bord0\blur0.6\3c&H140E0F&}Who are these people?
+Dialogue: 0,0:05:44.14,0:05:45.14,frapenese,Marie,0,0,0,,{\fncinnamon cake\fs105\blur0.6\bord3.3\3c&H000103&\c&H000103&}Who are these people?
+Dialogue: 1,0:05:45.39,0:05:47.64,frapenese,Marie,0,0,0,,{\fncinnamon cake\fs105\bord0\blur0.6\3c&H140E0F&}Why did they crash into my car?
+Dialogue: 0,0:05:45.39,0:05:47.64,frapenese,Marie,0,0,0,,{\fncinnamon cake\fs105\blur0.6\bord3.3\3c&H000103&\c&H000103&}Why did they crash into my car?
+Dialogue: 1,0:08:46.28,0:08:47.40,frapenese,Marie,0,0,0,,{\fncinnamon cake\fs105\bord0\blur0.6\3c&H140E0F&}Ah, Marie...
+Dialogue: 0,0:08:46.28,0:08:47.40,frapenese,Marie,0,0,0,,{\fncinnamon cake\fs105\bord3.3\blur0.6\3c&H140E0F&\c&H140E0F&}Ah, Marie...
+Dialogue: 1,0:08:47.65,0:08:51.41,frapenese,Marie,0,0,8,,{\q2\bord0\fncinnamon cake\fs97.5\blur0.6\3c&H140E0F&}you should have hit these guys harder in that crash.
+Dialogue: 0,0:08:47.65,0:08:51.41,frapenese,Marie,0,0,8,,{\q2\fncinnamon cake\fs97.5\bord3.3\blur0.6\3c&H140E0F&\c&H140E0F&}you should have hit these guys harder in that crash.
+Dialogue: 1,0:15:42.48,0:15:46.49,frapenese,Hasegawa,0,0,0,,{\fnShort Stack\blur0.68\bord0\b0\fsp-1.5\fs60\fscx90\c&HFFFFFF&}Please forgive his... no, our rudeness.
+Dialogue: 0,0:15:42.48,0:15:46.49,frapenese,Hasegawa,0,0,0,,{\fnShort Stack\blur0.68\bord4.5\b0\fsp-1.5\fs60\fscx90\c&H0A0B12&\3c&H0A0B12&}Please forgive his... no, our rudeness.
+Dialogue: 1,0:02:32.15,0:02:37.37,moya,,0,0,0,,{\an8\pos(960,-45)\fs19.5\bord0\blur0.9\c&H00B8E8&\alpha&HFF&\t(0,859,\alpha&H00&)}Mo{\alpha&HFF&\t(150,984,\alpha&H00&)}ya{\alpha&HFF&\t(275,1109,\alpha&H00&)}shi{\alpha&HFF&\t(400,1234,\alpha&H00&)}mo{\alpha&HFF&\t(567,1276,\alpha&H00&)}n
+Dialogue: 0,0:02:32.15,0:02:37.37,moya,,0,0,0,,{\an8\pos(960,-45)\fs19.5\bord9\blur0.9\c&H07207D&\alpha&HFF&\t(0,859,\alpha&H00&)\3c&H07207D&}Mo{\alpha&HFF&\t(150,984,\alpha&H00&)}ya{\alpha&HFF&\t(275,1109,\alpha&H00&)}shi{\alpha&HFF&\t(400,1234,\alpha&H00&)}mo{\alpha&HFF&\t(567,1276,\alpha&H00&)}n
+Dialogue: 0,0:02:33.82,0:02:37.28,moya,,0,0,0,,{\pos(933,916.5)\bord0\blur1.5\c&H09208D&\clip(716,708,759,975)\t(0,648,\clip(732,716,1119,983))}Returns
+Dialogue: 0,0:02:37.28,0:02:37.37,moya,,0,0,0,,{\pos(933,916.5)\bord0\blur1.5\c&H09208D&\clip(m 799.5 967.5 l 801 960 799.5 951 792 948 790.5 937.5 783 927 784.5 918 784.5 912 795 912 799.5 919.5 807 922.5 819 915 820.5 903 811.5 895.5 807 894 799.5 886.5 792 883.5 792 874.5 783 868.5 927 864 919.5 871.5 928.5 879 936 889.5 939 892.5 951 883.5 964.5 865.5 985.5 870 993 879 1002 883.5 1008 891 1014 898.5 1021.5 906 1030.5 903 1033.5 894 1027.5 885 1020 876 1015.5 867 1027.5 859.5 1042.5 841.5 1275 843 1404 1033.5 807 1054.5 456 1011)}Returns
+Dialogue: 1,0:02:37.37,0:02:37.45,moya,,0,0,0,,{\an8\pos(960,-45)\fs19.5\bord0\blur0.9\c&H00B8E8&\iclip(m 1276.5 117 l 1282.5 105 1282.5 88.5 1288.5 88.5 1296 111 1302 111 1308 102 1302 78 1311 61.5 1306.5 33 1290 10.5 1263 4.5 1237.5 4.5 1221 4.5 1219.5 15 1218 22.5 1206 27 1189.5 33 1188 42 1194 49.5 1219.5 40.5 1219.5 51 1221 60 1225.5 69 1227 76.5 1216.5 81 1218 84 1213.5 84 1210.5 90 1212 99 1218 100.5 1227 97.5 1239 88.5 1249.5 84 1255.5 87 1260 102 1260 109.5 m 786 16.5 l 783 34.5 771 52.5 760.5 60 759 67.5 754.5 67.5 748.5 64.5 735 67.5 723 66 717 70.5 714 78 705 78 700.5 69 705 61.5 699 51 678 55.5 669 58.5 669 48 663 37.5 666 33 681 28.5 693 25.5 684 13.5 672 6 661.5 0 783 0 786 12)}Moyashimon
+Dialogue: 0,0:02:37.37,0:02:37.45,moya,,0,0,0,,{\an8\pos(960,-45)\fs19.5\bord9\blur0.9\c&H07207D&\3c&H07207D&\iclip(m 1276.5 117 l 1282.5 105 1282.5 88.5 1288.5 88.5 1296 111 1302 111 1308 102 1302 78 1311 61.5 1306.5 33 1290 10.5 1263 4.5 1237.5 4.5 1221 4.5 1219.5 15 1218 22.5 1206 27 1189.5 33 1188 42 1194 49.5 1219.5 40.5 1219.5 51 1221 60 1225.5 69 1227 76.5 1216.5 81 1218 84 1213.5 84 1210.5 90 1212 99 1218 100.5 1227 97.5 1239 88.5 1249.5 84 1255.5 87 1260 102 1260 109.5 m 786 16.5 l 783 34.5 771 52.5 760.5 60 759 67.5 754.5 67.5 748.5 64.5 735 67.5 723 66 717 70.5 714 78 705 78 700.5 69 705 61.5 699 51 678 55.5 669 58.5 669 48 663 37.5 666 33 681 28.5 693 25.5 684 13.5 672 6 661.5 0 783 0 786 12)}Moyashimon
+Dialogue: 0,0:02:37.37,0:02:37.45,moya,,0,0,0,,{\pos(933,916.5)\bord0\blur1.5\c&H09208D&\clip(m 1008 963 l 1003.5 955.5 996 951 988.5 945 984 939 975 936 976.5 922.5 978 907.5 975 888 982.5 889.5 993 888 1008 891 1015.5 888 1020 879 1011 870 850.5 823.5 838.5 877.5 829.5 894 825 915 828 937.5 829.5 943.5 819 949.5 817.5 960 817.5 967.5 787.5 975 792 969 792 963 789 955.5 783 951 771 955.5 768 963 757.5 967.5 751.5 975 744 963 751.5 951 763.5 945 775.5 939 780 927 774 921 765 919.5 756 925.5 748.5 924 739.5 936 732 771 1236 763.5 1291.5 867 1272 949.5 1260 1000.5)}Returns
+Dialogue: 1,0:02:37.45,0:02:37.53,moya,,0,0,0,,{\an8\pos(960,-45)\fs19.5\bord0\blur0.9\c&H00B8E8&\clip(m 1305 3 l 1177.5 9 1162.5 16.5 1150.5 16.5 1149 25.5 1155 33 1156.5 42 1165.5 51 1164 60 1161 66 1152 69 1144.5 61.5 1143 54 1134 51 1131 42 1131 36 1122 30 1117.5 22.5 1107 45 1099.5 43.5 1092 24 1095 1.5 705 0 702 16.5 702 24 706.5 31.5 711 37.5 717 46.5 724.5 54 726 63 718.5 69 714 72 705 64.5 700.5 58.5 693 54 687 49.5 681 57 672 66 663 73.5 652.5 76.5 643.5 76.5 642 85.5 639 93 637.5 96 637.5 102 639 109.5 636 115.5 636 121.5 649.5 126 660 126 883.5 135 919.5 118.5 936 115.5 945 118.5 945 106.5 933 99 921 93 909 85.5 912 79.5 916.5 76.5 924 78 930 81 940.5 87 948 84 966 61.5 961.5 55.5 958.5 49.5 961.5 43.5 970.5 43.5 975 48 982.5 51 991.5 52.5 1000.5 52.5 1009.5 58.5 1021.5 64.5 1033.5 55.5 1038 54 1044 57 1047 61.5 1051.5 63 1054.5 72 1047 78 1038 82.5 1044 90 1045.5 96 1057.5 97.5 1062 100.5 1075.5 102 1084.5 102 1087.5 109.5 1084.5 115.5 1072.5 117 1059 115.5 1047 117 1035 139.5 1417.5 162)}Moyashimon
+Dialogue: 0,0:02:37.45,0:02:37.53,moya,,0,0,0,,{\an8\pos(960,-45)\fs19.5\bord9\blur0.9\c&H07207D&\3c&H07207D&\clip(m 1305 3 l 1177.5 9 1162.5 16.5 1150.5 16.5 1149 25.5 1155 33 1156.5 42 1165.5 51 1164 60 1161 66 1152 69 1144.5 61.5 1143 54 1134 51 1131 42 1131 36 1122 30 1117.5 22.5 1107 45 1099.5 43.5 1092 24 1095 1.5 705 0 702 16.5 702 24 706.5 31.5 711 37.5 717 46.5 724.5 54 726 63 718.5 69 714 72 705 64.5 700.5 58.5 693 54 687 49.5 681 57 672 66 663 73.5 652.5 76.5 643.5 76.5 642 85.5 639 93 637.5 96 637.5 102 639 109.5 636 115.5 636 121.5 649.5 126 660 126 883.5 135 919.5 118.5 936 115.5 945 118.5 945 106.5 933 99 921 93 909 85.5 912 79.5 916.5 76.5 924 78 930 81 940.5 87 948 84 966 61.5 961.5 55.5 958.5 49.5 961.5 43.5 970.5 43.5 975 48 982.5 51 991.5 52.5 1000.5 52.5 1009.5 58.5 1021.5 64.5 1033.5 55.5 1038 54 1044 57 1047 61.5 1051.5 63 1054.5 72 1047 78 1038 82.5 1044 90 1045.5 96 1057.5 97.5 1062 100.5 1075.5 102 1084.5 102 1087.5 109.5 1084.5 115.5 1072.5 117 1059 115.5 1047 117 1035 139.5 1417.5 162)}Moyashimon
+Dialogue: 1,0:12:00.80,0:12:03.01,moya,,0,0,0,,{\pos(1653,868.5)\fad(236,0)\fs10.5\fscy1350\bord0\blur0.68\c&H17B4F0&\3c&H100E8D&}Moyashimon\N\N\N\N{\fs6\fscy1000\c&H020F98&\blur0.82\b1\shad0.15}Returns
+Dialogue: 0,0:12:00.80,0:12:03.01,moya,,0,0,0,,{\pos(1653,868.5)\fad(236,0)\fs10.5\fscy1350\bord4.95\blur0.68\c&H000A67&\3c&H000A67&}Moyashimon\N\N\N\N{\alpha&HFF&\fs6\fscy1000}Returns
+Dialogue: 1,0:12:03.06,0:12:05.47,moya,,0,0,0,,{\pos(1644,868.5)\fad(236,227)\fs10.5\fscy1350\bord0\blur0.68\c&H15B4F1&}Moyashimon\N\N\N\N{\fs6\fscy1000\c&H0E0C7D&\blur0.68\b1}Returns
+Dialogue: 0,0:12:03.06,0:12:05.47,moya,,0,0,0,,{\pos(1644,868.5)\fad(236,227)\fs10.5\fscy1350\bord4.95\blur0.82\c&H0A0C5F&\3c&H0A0C5F&}Moyashimon\N\N\N\N{\alpha&HFF&\fs6\fscy1000}Returns
+Dialogue: 1,0:01:42.19,0:01:45.19,signs,Text,0,0,0,,{\pos(697.5,294)\fad(1026,0)\fs60\blur0.82\c&HFFFFFF&\fnSwagger}Paris - Gare de Lyon
+Dialogue: 0,0:01:42.19,0:01:45.19,signs,Text,0,0,0,,{\pos(697.5,294)\fad(1026,0)\bord3\blur1.05\fs60\c&H4B4950&\3c&H4B4950&\fnSwagger}Paris - Gare de Lyon
+Dialogue: 1,0:01:42.19,0:01:45.19,signs,Text,0,0,0,,{\pos(1119,642)\fad(1026,0)\fs67.5\blur0.82\c&HF6EDFF&\fnSwagger}Dijon Bourgogne Airport
+Dialogue: 0,0:01:42.19,0:01:45.19,signs,Text,0,0,0,,{\pos(1119,642)\fad(1026,0)\bord3\blur0.82\fs67.5\c&H7A23F2&\3c&H7A23F2&\fnSwagger}Dijon Bourgogne Airport
+Dialogue: 1,0:01:42.19,0:01:45.19,signs,Text,0,0,0,,{\pos(1312.5,1018.5)\fad(1026,0)\fs60\blur0.82\c&HFFFAF2&\fnSwagger}Beaune
+Dialogue: 0,0:01:42.19,0:01:45.19,signs,Text,0,0,0,,{\pos(1312.5,1018.5)\fad(1026,0)\bord3\blur0.82\fs60\c&HF98E2B&\3c&HF98E2B&\fnSwagger}Beaune
+Dialogue: 0,0:05:54.90,0:06:09.66,signs,Text,0,0,0,,{\b1\c&H252525&\blur1.2\fs135\fnRizzetto Script\move(975,1038,993,229.5,25,734)}Wine is...
+Dialogue: 0,0:06:18.67,0:06:29.68,signs,Text,0,0,0,,{\pos(460.5,82.5)\c&H27272A&\b1\fs67.5\blur1.05\frz16.92}Wine
+Dialogue: 0,0:06:18.67,0:06:29.68,signs,Text,0,0,0,,{\pos(682.5,31.5)\c&H27272A&\b1\fs67.5\blur1.05\frz9.46}Producing
+Dialogue: 0,0:06:18.67,0:06:29.68,signs,Text,0,0,0,,{\pos(952.5,15)\c&H27272A&\b1\fs67.5\blur1.05\frz359.5}Regions
+Dialogue: 0,0:06:18.67,0:06:29.68,signs,Text,0,0,0,,{\pos(1107,24)\c&H27272A&\b1\fs67.5\blur1.05\frz354.1}of
+Dialogue: 0,0:06:18.67,0:06:29.68,signs,Text,0,0,0,,{\pos(1203,37.5)\c&H27272A&\b1\fs67.5\blur1.05\frz351.1}the
+Dialogue: 0,0:06:18.67,0:06:29.68,signs,Text,0,0,0,,{\pos(1345.5,73.5)\c&H27272A&\b1\fs67.5\blur1.05\frz346.3}World
+Dialogue: 0,0:06:18.67,0:06:29.68,signs,Text,0,0,0,,{\pos(1206,468)\fs42\blur1.05\c&H333639&\b1}50{\fnSwaggerBold}° {\fnlaCartoonerie}North
+Dialogue: 0,0:06:18.67,0:06:29.68,signs,Text,0,0,0,,{\pos(1204.5,604.5)\fs42\blur1.05\c&H333639&\b1}30{\fnSwaggerBold}° {\fnlaCartoonerie}North
+Dialogue: 0,0:06:18.67,0:06:29.68,signs,Text,0,0,0,,{\pos(1182,772.5)\fs42\blur1.05\c&H333639&\b1}30{\fnSwaggerBold}° {\fnlaCartoonerie}South
+Dialogue: 0,0:06:18.67,0:06:29.68,signs,Text,0,0,0,,{\pos(1173,894)\fs42\blur1.05\c&H333639&\b1}50{\fnSwaggerBold}° {\fnlaCartoonerie}South
+Dialogue: 0,0:06:18.67,0:06:29.68,signs,Text,0,0,0,,{\pos(987,730.5)\fs42\blur1.05\c&H282B2F&\b1}Equator
+Dialogue: 0,0:06:29.68,0:06:34.94,signs,Text,0,0,0,,{\pos(1110.499,271)\fs42\blur1.2\c&H292821&\b1}Champagne
+Dialogue: 0,0:06:29.68,0:06:34.94,signs,Text,0,0,0,,{\pos(1309.5,205.5)\fs42\blur1.2\c&H292821&\b1}Alsace
+Dialogue: 0,0:06:29.68,0:06:34.94,signs,Text,0,0,0,,{\pos(885,376.5)\fs42\blur1.2\c&H292821&\b1}Loire
+Dialogue: 0,0:06:29.68,0:06:33.85,signs,Text,0,0,0,,{\pos(1209,397.5)\fs42\blur1.2\c&H292821&\b1}Burgundy
+Dialogue: 0,0:06:29.68,0:06:34.94,signs,Text,0,0,0,,{\pos(919.5,549)\fs42\blur1.2\c&H292821&\b1}Bordeaux
+Dialogue: 0,0:06:29.68,0:06:32.68,signs,Text,0,0,0,,{\pos(1242,612)\fs42\blur1.2\c&H292821&\b1}Rhône
+Dialogue: 0,0:06:29.68,0:06:31.93,signs,Text,0,0,0,,{\pos(1041,826.5)\fs42\blur1.2\c&H292821&\b1}Languedoc-Roussillon
+Dialogue: 0,0:06:29.68,0:06:32.43,signs,Text,0,0,0,,{\pos(1482,786)\fs42\blur1.2\c&H292821&\b1}Provence
+Dialogue: 0,0:06:29.68,0:06:30.60,signs,Text,0,0,0,,{\pos(549,856.5)\fs60\blur0.9\c&H252920&\b1}Spain
+Dialogue: 0,0:06:29.68,0:06:34.94,signs,Text,0,0,0,,{\pos(1455,9)\fs60\blur1.2\c&H252920&\b1}Belgium
+Dialogue: 0,0:06:29.68,0:06:34.94,signs,Text,0,0,0,,{\pos(1666.5,1006.5)\fs60\blur1.2\c&H292C2B&\b1}Mediterranean Sea
+Dialogue: 0,0:06:30.60,0:06:30.68,signs,Text,0,0,0,,{\pos(549,856.5)\fs60\blur0.9\c&H252920&\b1\clip(m 465 907.5 l 487.5 894 502.5 874.5 511.5 847.5 655.5 829.5 675 972 444 963)}Spain
+Dialogue: 0,0:06:30.68,0:06:30.77,signs,Text,0,0,0,,{\pos(549,856.5)\fs60\blur0.9\c&H252920&\b1\clip(m 501 936 l 523.5 922.5 538.5 903 547.5 876 660 771 711 1000.5 480 991.5)}Spain
+Dialogue: 0,0:06:30.77,0:06:30.85,signs,Text,0,0,0,,{\pos(549,856.5)\fs60\blur0.9\c&H252920&\b1\clip(m 534 970.5 l 556.5 957 571.5 937.5 580.5 910.5 556.5 661.5 744 1035 513 1026)}Spain
+Dialogue: 0,0:06:31.02,0:06:31.10,signs,Text,0,0,0,,{\pos(549,856.5)\fs60\blur0.9\c&H252920&\b1\clip(m 499.5 930 l 501 907.5 507 892.5 520.5 879 543 864 511.5 687 210 805.5 220.5 975)}Spain
+Dialogue: 0,0:06:31.10,0:06:31.18,signs,Text,0,0,0,,{\pos(549,856.5)\fs60\blur0.9\c&H252920&\b1\clip(m 553.5 939 l 555 916.5 561 901.5 574.5 888 597 873 565.5 696 264 814.5 274.5 984)}Spain
+Dialogue: 0,0:06:31.18,0:06:34.94,signs,Text,0,0,0,,{\pos(549,856.5)\fs60\blur0.9\c&H252920&\b1}Spain
+Dialogue: 0,0:06:31.93,0:06:32.02,signs,Text,0,0,0,,{\pos(1041,826.5)\fs42\blur1.2\c&H292821&\b1\clip(m 1032 895.5 l 1041 870 1071 849 1099.5 846 1126.5 846 1149 861 1311 898.5 1288.5 619.5 709.5 580.5 706.5 892.5)}Languedoc-Roussillon
+Dialogue: 0,0:06:32.02,0:06:32.10,signs,Text,0,0,0,,{\pos(1041,826.5)\fs42\blur1.2\c&H292821&\b1\clip(m 1069.5 879 l 1078.5 853.5 1108.5 832.5 1137 829.5 1164 829.5 1186.5 844.5 1359 948 1326 603 747 564 744 876)}Languedoc-Roussillon
+Dialogue: 0,0:06:32.10,0:06:32.18,signs,Text,0,0,0,,{\pos(1041,826.5)\fs42\blur1.2\c&H292821&\b1\clip(m 1110 853.5 l 1119 828 1149 807 1177.5 804 1204.5 804 1227 819 1399.5 922.5 1366.5 577.5 787.5 538.5 786 1072.5)}Languedoc-Roussillon
+Dialogue: 0,0:06:32.18,0:06:32.27,signs,Text,0,0,0,,{\pos(1041,826.5)\fs42\blur1.2\c&H292821&\b1\clip(m 1138.5 843 l 1153.5 804 1183.5 783 1212 780 1239 780 1261.5 795 1434 898.5 1401 553.5 709.5 831 1092 1030.5)}Languedoc-Roussillon
+Dialogue: 0,0:06:32.27,0:06:32.35,signs,Text,0,0,0,,{\pos(1041,826.5)\fs42\blur1.2\c&H292821&\b1\clip(m 1167 823.5 l 1182 784.5 1212 763.5 1240.5 760.5 1267.5 760.5 1290 775.5 1462.5 879 1429.5 534 738 811.5 1146 1021.5)}Languedoc-Roussillon
+Dialogue: 0,0:06:32.35,0:06:32.43,signs,Text,0,0,0,,{\pos(1041,826.5)\fs42\blur1.2\c&H292821&\b1\clip(m 1189.5 802.5 l 1204.5 763.5 1234.5 742.5 1263 739.5 1290 739.5 1312.5 754.5 1485 858 1452 513 657 895.5 1206 864)}Languedoc-Roussillon
+Dialogue: 0,0:06:32.43,0:06:34.94,signs,Text,0,0,0,,{\pos(1041,826.5)\fs42\blur1.2\c&H292821&\b1}Languedoc-Roussillon
+Dialogue: 0,0:06:32.43,0:06:32.52,signs,Text,0,0,0,,{\pos(1482,786)\fs42\blur1.2\c&H292821&\b1\clip(m 1393.5 840 l 1408.5 817.5 1416 793.5 1410 765 1690.5 726 1722 954)}Provence
+Dialogue: 0,0:06:32.52,0:06:32.60,signs,Text,0,0,0,,{\pos(1482,786)\fs42\blur1.2\c&H292821&\b1\clip(m 1392 819 l 1407 811.5 1419 793.5 1428 765 1428 733.5 1711.5 693 1743 895.5)}Provence
+Dialogue: 0,0:06:32.60,0:06:34.94,signs,Text,0,0,0,,{\pos(1482,786)\fs42\blur1.2\c&H292821&\b1}Provence
+Dialogue: 0,0:06:32.68,0:06:32.77,signs,Text,0,0,0,,{\pos(1242,612)\fs42\blur1.2\c&H292821&\b1\clip(m 1246.5 678 l 1255.5 654 1278 634.5 1305 616.5 1344 480 1009.5 505.5 978 771)}Rhône
+Dialogue: 0,0:06:32.77,0:06:32.85,signs,Text,0,0,0,,{\pos(1242,612)\fs42\blur1.2\c&H292821&\b1\clip(m 1245 672 l 1245 652.5 1255.5 624 1279.5 595.5 996 511.5 1011 708)}Rhône
+Dialogue: 0,0:06:32.85,0:06:32.98,signs,Text,0,0,0,,{\pos(1242,612)\fs42\blur1.2\c&H292821&\b1\clip(m 1249.5 658.5 l 1246.5 643.5 1246.5 621 1252.5 597 1278 565.5 1072.5 546 1003.5 726)}Rhône
+Dialogue: 0,0:06:32.98,0:06:33.06,signs,Text,0,0,0,,{\pos(1242,612)\fs42\blur1.2\c&H292821&\b1\clip(m 1257 660 l 1249.5 648 1245 627 1245 601.5 1258.5 573 1087.5 556.5 1051.5 696)}Rhône
+Dialogue: 0,0:06:33.06,0:06:33.10,signs,Text,0,0,0,,{\pos(1242,612)\fs42\blur1.2\c&H292821&\b1\clip(m 1258.5 649.5 l 1248 636 1240.5 612 1242 582 1117.5 562.5 1030.5 705)}Rhône
+Dialogue: 0,0:06:33.10,0:06:33.23,signs,Text,0,0,0,,{\pos(1242,612)\fs42\blur1.2\c&H292821&\b1\clip(m 1279.5 651 l 1260 640.5 1246.5 627 1234.5 603 1233 576 1038 582 1029 732)}Rhône
+Dialogue: 0,0:06:33.23,0:06:33.31,signs,Text,0,0,0,,{\pos(1242,612)\fs42\blur1.2\c&H292821&\b1\clip(m 1299 649.5 l 1273.5 642 1251 633 1233 609 1224 585 1077 601.5 1080 733.5)}Rhône
+Dialogue: 0,0:06:33.31,0:06:33.35,signs,Text,0,0,0,,{\pos(1242,612)\fs42\blur1.2\c&H292821&\b1\clip(m 1305 642 l 1285.5 640.5 1263 636 1243.5 627 1230 613.5 1215 586.5 1045.5 583.5 1029 783 1356 732)}Rhône
+Dialogue: 0,0:06:33.35,0:06:33.48,signs,Text,0,0,0,,{\pos(1242,612)\fs42\blur1.2\c&H292821&\b1\clip(m 1294.5 642 l 1275 640.5 1252.5 636 1233 627 1219.5 613.5 1204.5 586.5 1035 583.5 1018.5 783 1345.5 732)}Rhône
+Dialogue: 0,0:06:33.48,0:06:33.56,signs,Text,0,0,0,,{\pos(1242,612)\fs42\blur1.2\c&H292821&\b1\clip(m 1309.5 636 l 1290 637.5 1266 636 1248 631.5 1225.5 622.5 1203 600 1194 582 1012.5 594 1044 706.5 1504.5 714)}Rhône
+Dialogue: 0,0:06:33.56,0:06:33.60,signs,Text,0,0,0,,{\pos(1242,612)\fs42\blur1.2\c&H292821&\b1\clip(m 1308 630 l 1293 633 1272 634.5 1248 631.5 1225.5 624 1207.5 612 1191 580.5 1050 564 1050 703.5 1479 711 1437 558)}Rhône
+Dialogue: 0,0:06:33.60,0:06:34.94,signs,Text,0,0,0,,{\pos(1242,612)\fs42\blur1.2\c&H292821&\b1}Rhône
+Dialogue: 0,0:06:33.85,0:06:34.94,signs,Text,0,0,0,,{\pos(1209,397.5)\fs42\blur1.2\c&H292821&\b1\clip(m 1125 447 l 1135.5 435 1158 424.5 1188 420 1218 426 1246.5 445.5 1429.5 460.5 1392 331.5 967.5 304.5 942 462)}Burgundy
+Dialogue: 0,0:06:34.94,0:06:36.69,signs,Text,0,0,0,,{\move(666,343.5,666,-47.13,25,1735)\fs45\blur1.05\c&H303137&\b1}Yonne
+Dialogue: 0,0:06:34.94,0:06:38.27,signs,Text,0,0,0,,{\move(1054.5,723,1054.5,-29.985,25,3320)\fs45\blur1.05\c&H272830&\b1}Côte-d'Or
+Dialogue: 0,0:06:38.61,0:06:43.49,signs,Text,0,0,0,,{\move(904.59,1063.71,904.59,-41.805,26,4864)\fs45\blur1.05\c&H272830&\b1}Saône-et-Loire
+Dialogue: 0,0:06:41.69,0:06:44.45,signs,Text,0,0,0,,{\move(939.285,1068.645,939.285,449.82,22,2733)\fs45\blur1.05\c&H272830&\b1}Rhone
+Dialogue: 0,0:07:06.47,0:07:17.98,signs,Text,0,0,0,,{\pos(992.325,227.46)\b1\c&H252525&\blur1.2\fs135\fnRizzetto Script}Wine is...
+Dialogue: 1,0:09:36.87,0:09:40.37,signs,Text,0,0,0,,{\pos(960,784.5)\fad(485,0)\fscx92\bord4.8\3c&HE16466&\q2\blur0.6\fnLTFinnegan Medium\c&HE4E0D5&}Domaine = A privately owned vineyard where wine is brewed and bottled.
+Dialogue: 0,0:12:04.27,0:12:04.31,signs,,0,0,0,,{\fscy88.849\ybord0\yshad0\an5\pos(775.5,588)\fnRizzetto Script\blur1.2\fs4.5\fscx1000\fscy710.796\c&H010913&\b1\frx27.513\fry0\frz2.168\clip(m 804 630 l 807 601.5 805.5 552 511.5 508.5 519 682.5)}Speaking French
+Dialogue: 0,0:12:04.31,0:12:04.35,signs,,0,0,0,,{\fscy88.849\ybord0\yshad0\an5\pos(776.592,584.727)\fnRizzetto Script\blur1.2\fs4.5\fscx1000\fscy710.796\c&H010913&\b1\frx27.513\fry0\frz2.168\clip(m 804 630 l 807 601.5 805.5 552 511.5 508.5 519 682.5)}Speaking French
+Dialogue: 0,0:12:04.35,0:12:04.39,signs,,0,0,0,,{\an5\pos(683.592,491.727)\fnRizzetto Script\blur1.2\fs4.5\fscx1000\fscy1000\c&H010913&\b1\frz9.508\clip(m 790.5 504 l 784.5 487.5 781.5 468 784.5 448.5 453 436.5 366 672)}Speaking French
+Dialogue: 0,0:12:04.39,0:12:04.43,signs,,0,0,0,,{\an5\pos(685.306,490.013)\fnRizzetto Script\blur1.2\fs4.5\fscx1000\fscy1000\c&H010913&\b1\frz9.508\clip(m 790.5 504 l 784.5 487.5 781.5 468 784.5 448.5 453 436.5 366 672)}Speaking French
+Dialogue: 0,0:12:04.43,0:12:04.47,signs,,0,0,0,,{\an5\pos(610.305,446.52)\fscx1000\fscy1000\frz16.15\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:04.47,0:12:04.52,signs,,0,0,0,,{\an5\pos(612.24,444.33)\fscx994.41\fscy994.41\frz16.14\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:04.52,0:12:04.56,signs,,0,0,0,,{\an5\pos(572.085,433.14)\fscx1005.52\fscy1005.52\frz20.92\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:04.56,0:12:04.60,signs,,0,0,0,,{\an5\pos(574.2,431.085)\fscx999.71\fscy999.71\frz20.91\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:04.60,0:12:04.64,signs,,0,0,0,,{\an5\pos(562.92,428.055)\fscx999.19\fscy999.19\frz22.62\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:04.64,0:12:04.68,signs,,0,0,0,,{\an5\pos(565.035,426.015)\fscx993.92\fscy993.92\frz22.64\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:04.68,0:12:04.72,signs,,0,0,0,,{\an5\pos(567.24,423.84)\fscx988.69\fscy988.69\frz22.63\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:04.72,0:12:04.77,signs,,0,0,0,,{\an5\pos(569.385,421.815)\fscx983.14\fscy983.14\frz22.63\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:04.77,0:12:04.81,signs,,0,0,0,,{\an5\pos(571.515,419.79)\fscx977.65\fscy977.65\frz22.62\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:04.81,0:12:04.85,signs,,0,0,0,,{\an5\pos(573.57,417.78)\fscx972.84\fscy972.84\frz22.64\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:04.85,0:12:04.89,signs,,0,0,0,,{\an5\pos(574.32,415.95)\fscx968.12\fscy968.12\frz22.34\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:04.89,0:12:04.93,signs,,0,0,0,,{\an5\pos(576.36,414.06)\fscx962.29\fscy962.29\frz22.32\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:04.93,0:12:04.97,signs,,0,0,0,,{\an5\pos(574.665,412.68)\fscx957.95\fscy957.95\frz21.49\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:04.97,0:12:05.02,signs,,0,0,0,,{\an5\pos(576.645,410.775)\fscx952.91\fscy952.91\frz21.51\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:05.02,0:12:05.06,signs,,0,0,0,,{\an5\pos(572.85,409.98)\fscx948.48\fscy948.48\frz20.16\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:05.06,0:12:05.10,signs,,0,0,0,,{\an5\pos(574.845,408.15)\fscx943.54\fscy943.54\frz20.16\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:05.10,0:12:05.14,signs,,0,0,0,,{\an5\pos(567.36,408.69)\fscx939.33\fscy939.33\frz18.78\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:05.14,0:12:05.18,signs,,0,0,0,,{\an5\pos(569.325,406.92)\fscx933.82\fscy933.82\frz18.78\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:05.18,0:12:05.22,signs,,0,0,0,,{\an5\pos(557.28,409.2)\fscx930.49\fscy930.49\frz17.62\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:05.22,0:12:05.27,signs,,0,0,0,,{\an5\pos(559.35,407.355)\fscx925.29\fscy925.29\frz17.6\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:05.27,0:12:05.31,signs,,0,0,0,,{\an5\pos(544.23,410.775)\fscx921.34\fscy921.34\frz16.52\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:05.31,0:12:05.35,signs,,0,0,0,,{\an5\pos(546.225,408.99)\fscx916.97\fscy916.97\frz16.52\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:05.35,0:12:05.39,signs,,0,0,0,,{\an5\pos(529.5,412.83)\fscx913.24\fscy913.24\frz15.3\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:05.39,0:12:05.43,signs,,0,0,0,,{\an5\pos(531.645,411.03)\fscx909.34\fscy909.34\frz15.3\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:05.43,0:12:05.47,signs,,0,0,0,,{\an5\pos(514.695,414.87)\fscx905.4\fscy905.4\frz13.85\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:05.47,0:12:05.52,signs,,0,0,0,,{\an5\pos(516.9,413.1)\fscx901.48\fscy901.48\frz13.83\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:05.52,0:12:05.56,signs,,0,0,0,,{\an5\pos(501.285,416.535)\fscx897.71\fscy897.71\frz11.95\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:05.56,0:12:05.60,signs,,0,0,0,,{\an5\pos(503.445,414.81)\fscx893.67\fscy893.67\frz11.95\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:05.60,0:12:05.64,signs,,0,0,0,,{\an5\pos(490.635,417.705)\fscx889.7\fscy889.7\frz9.47\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:05.64,0:12:05.68,signs,,0,0,0,,{\an5\pos(492.825,415.965)\fscx885.9\fscy885.9\frz9.48\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:05.68,0:12:05.72,signs,,0,0,0,,{\an5\pos(483.165,419.13)\fscx886\fscy886\frz7.14\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:05.72,0:12:05.77,signs,,0,0,0,,{\an5\pos(485.37,417.45)\fscx881.92\fscy881.92\frz7.14\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:05.77,0:12:05.81,signs,,0,0,0,,{\an5\pos(477.015,420.27)\fscx877.95\fscy877.95\frz4.48\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:05.81,0:12:05.85,signs,,0,0,0,,{\an5\pos(479.25,418.5)\fscx874.15\fscy874.15\frz4.48\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:05.85,0:12:05.89,signs,,0,0,0,,{\an5\pos(471.72,421.545)\fscx870.4\fscy870.4\frz1.98\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:11.90,0:12:11.98,signs,Text,0,0,0,,{\an5\pos(1517.22,546.045)\fscx1200\fscy1200\frz359.3\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:11.98,0:12:12.02,signs,Text,0,0,0,,{\an5\pos(1524.24,525.87)\fscx1200.77\fscy1200.77\frz358.88\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:12.02,0:12:12.06,signs,Text,0,0,0,,{\an5\pos(1524.24,525.87)\fscx1200.68\fscy1200.68\frz358.88\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:12.06,0:12:12.11,signs,Text,0,0,0,,{\an5\pos(1527.15,506.43)\fscx1200.85\fscy1200.85\frz358.77\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:12.11,0:12:12.15,signs,Text,0,0,0,,{\an5\pos(1527.15,506.445)\fscx1200.84\fscy1200.84\frz358.77\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:12.15,0:12:12.19,signs,Text,0,0,0,,{\an5\pos(1523.415,487.86)\fscx1200.4\fscy1200.4\frz359.25\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:12.19,0:12:12.23,signs,Text,0,0,0,,{\an5\pos(1523.4,487.875)\fscx1200.34\fscy1200.34\frz359.24\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:12.23,0:12:12.27,signs,Text,0,0,0,,{\an5\pos(1513.62,470.235)\fscx1199.31\fscy1199.31\frz360.31\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:12.27,0:12:12.31,signs,Text,0,0,0,,{\an5\pos(1513.62,470.235)\fscx1199.29\fscy1199.29\frz360.31\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:12.31,0:12:12.40,signs,Text,0,0,0,,{\an5\pos(1501.785,453.555)\fscx1197.89\fscy1197.89\frz361.57\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:12.40,0:12:12.44,signs,Text,0,0,0,,{\an5\pos(1491.705,437.7)\fscx1196.95\fscy1196.95\frz362.66\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:12.44,0:12:12.48,signs,Text,0,0,0,,{\an5\pos(1491.72,437.715)\fscx1196.93\fscy1196.93\frz362.65\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:12.48,0:12:12.52,signs,Text,0,0,0,,{\an5\pos(1487.355,422.325)\fscx1196.4\fscy1196.4\frz363.16\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:12.52,0:12:12.56,signs,Text,0,0,0,,{\an5\pos(1487.385,422.325)\fscx1196.39\fscy1196.39\frz363.15\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:12.56,0:12:12.61,signs,Text,0,0,0,,{\an5\pos(1490.895,407.115)\fscx1196.91\fscy1196.91\frz362.86\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:12.61,0:12:12.65,signs,Text,0,0,0,,{\an5\pos(1490.91,407.115)\fscx1196.91\fscy1196.91\frz362.86\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:12.65,0:12:12.69,signs,Text,0,0,0,,{\an5\pos(1498.935,392.895)\fscx1199.74\fscy1199.74\frz362.26\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:12.69,0:12:12.73,signs,Text,0,0,0,,{\an5\pos(1498.935,392.895)\fscx1199.72\fscy1199.72\frz362.26\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:12.73,0:12:12.77,signs,Text,0,0,0,,{\an5\pos(1509.345,378.84)\fscx1200.8\fscy1200.8\frz361.22\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:12.77,0:12:12.82,signs,Text,0,0,0,,{\an5\pos(1509.345,378.84)\fscx1200.79\fscy1200.79\frz361.22\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:12.82,0:12:12.86,signs,Text,0,0,0,,{\an5\pos(1518.045,365.745)\fscx1201.54\fscy1201.54\frz360.35\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:12.86,0:12:12.90,signs,Text,0,0,0,,{\an5\pos(1518.045,365.73)\fscx1201.52\fscy1201.52\frz360.35\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:12.90,0:12:12.94,signs,Text,0,0,0,,{\an5\pos(1521.54,353.565)\fscx1201.88\fscy1201.88\frz360.01\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:12.94,0:12:12.98,signs,Text,0,0,0,,{\an5\pos(1521.54,353.565)\fscx1201.87\fscy1201.87\frz360.01\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:12.98,0:12:13.07,signs,Text,0,0,0,,{\an5\pos(1516.065,342.405)\fscx1201.43\fscy1201.43\frz360.62\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:13.07,0:12:13.11,signs,Text,0,0,0,,{\an5\pos(1503.825,332.385)\fscx1200.2\fscy1200.2\frz361.99\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:13.11,0:12:13.15,signs,Text,0,0,0,,{\an5\pos(1503.825,332.385)\fscx1200.19\fscy1200.19\frz361.99\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:13.15,0:12:13.23,signs,Text,0,0,0,,{\an5\pos(1490.22,323.43)\fscx1199.06\fscy1199.06\frz363.47\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:13.23,0:12:13.27,signs,Text,0,0,0,,{\an5\pos(1480.74,315.015)\fscx1198.34\fscy1198.34\frz364.44\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:13.27,0:12:13.32,signs,Text,0,0,0,,{\an5\pos(1480.755,315.015)\fscx1198.33\fscy1198.33\frz364.45\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:13.32,0:12:13.36,signs,Text,0,0,0,,{\an5\pos(1480.755,306.495)\fscx1198.11\fscy1198.11\frz364.28\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:13.36,0:12:13.40,signs,Text,0,0,0,,{\an5\pos(1480.755,306.525)\fscx1198.04\fscy1198.04\frz364.28\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:13.40,0:12:13.44,signs,Text,0,0,0,,{\an5\pos(1489.665,296.7)\fscx1198.69\fscy1198.69\frz363.1\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:13.44,0:12:13.48,signs,Text,0,0,0,,{\an5\pos(1489.905,296.175)\fscx1198.2\fscy1198.2\frz362.97\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:13.48,0:12:13.52,signs,Text,0,0,0,,{\an5\pos(1504.74,286.305)\fscx1198.89\fscy1198.89\frz361.32\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:13.52,0:12:13.57,signs,Text,0,0,0,,{\an5\pos(1504.98,285.825)\fscx1198.43\fscy1198.43\frz361.19\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:13.57,0:12:13.61,signs,Text,0,0,0,,{\an5\pos(1526.91,279.51)\fscx1202.34\fscy1202.34\frz359.33\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:13.61,0:12:13.65,signs,Text,0,0,0,,{\an5\pos(1526.88,279.525)\fscx1202.29\fscy1202.29\frz359.33\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:13.65,0:12:13.69,signs,Text,0,0,0,,{\an5\pos(1560.645,274.68)\fscx1204.86\fscy1204.86\frz355.75\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:13.69,0:12:13.73,signs,Text,0,0,0,,{\an5\pos(1560.645,274.665)\fscx1204.85\fscy1204.85\frz355.75\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1}Speaking French
+Dialogue: 0,0:12:13.73,0:12:13.82,signs,Text,0,0,0,,{\an5\pos(1601.64,275.52)\fscx1220.32\fscy1220.32\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1\frz350.3}Speaking French
+Dialogue: 0,0:12:13.82,0:12:13.90,signs,Text,0,0,0,,{\an5\pos(1687.14,293.52)\fscx1220.32\fscy1220.32\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1\frz341.5}Speaking French
+Dialogue: 0,0:12:13.90,0:12:13.98,signs,Text,0,0,0,,{\an5\pos(1753.14,311.52)\fscx1220.32\fscy1220.32\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1\frz333.8}Speaking French
+Dialogue: 0,0:12:13.98,0:12:14.07,signs,Text,0,0,0,,{\an5\pos(1753.14,311.52)\fscx1220.32\fscy1220.32\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1\frz335.5}Speaking French
+Dialogue: 0,0:12:14.07,0:12:14.15,signs,Text,0,0,0,,{\an5\pos(1706.64,293.52)\fscx1220.32\fscy1220.32\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1\frz342.3}Speaking French
+Dialogue: 0,0:12:14.15,0:12:14.23,signs,Text,0,0,0,,{\an5\pos(1634.64,272.52)\fscx1220.32\fscy1220.32\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1\frz352.8}Speaking French
+Dialogue: 0,0:12:14.23,0:12:14.32,signs,Text,0,0,0,,{\an5\pos(1546.14,259.02)\fscx1220.32\fscy1220.32\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1\frz3.42}Speaking French
+Dialogue: 0,0:12:14.32,0:12:14.40,signs,Text,0,0,0,,{\an5\pos(1438.14,256.02)\fscx1150.32\fscy1150.32\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1\frz14.35}Speaking French
+Dialogue: 0,0:12:14.40,0:12:14.48,signs,Text,0,0,0,,{\an5\pos(1268.64,295.02)\fscx1100\fscy1100\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1\frz33.03}Speaking French
+Dialogue: 0,0:12:14.48,0:12:14.57,signs,Text,0,0,0,,{\an5\pos(1139.64,481.02)\fscx1050\fscy1050\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1\frz59.01}Speaking French
+Dialogue: 0,0:12:14.57,0:12:14.65,signs,Text,0,0,0,,{\an5\pos(1082.64,871.02)\fscx1050\fscy1050\fnRizzetto Script\blur1.2\fs4.5\c&H07080F&\b1\frz86.84}Speaking French
+Dialogue: 0,0:22:15.50,0:22:17.59,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9}Bordeaux
+Dialogue: 0,0:22:15.50,0:22:18.59,signs,Text,0,0,0,,{\pos(1084.5,241.5)\c&H010101&\fs49.5\blur0.9}Burgundy
+Dialogue: 0,0:22:17.59,0:22:17.67,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 507 522 l 505.5 489 505.5 466.5 501 442.5 513 453 529.5 459 549 456 565.5 444 840 376.5 855 709.5)}Bordeaux
+Dialogue: 0,0:22:17.67,0:22:17.75,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 558 526.5 l 556.5 493.5 556.5 471 552 447 564 457.5 580.5 463.5 600 460.5 616.5 448.5 891 381 906 714)}Bordeaux
+Dialogue: 0,0:22:17.75,0:22:17.84,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 606 528 l 604.5 495 604.5 472.5 600 448.5 612 459 628.5 465 648 462 664.5 450 939 382.5 954 715.5)}Bordeaux
+Dialogue: 0,0:22:17.84,0:22:17.92,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 652.5 528 l 651 495 651 472.5 646.5 448.5 658.5 459 675 465 694.5 462 711 450 985.5 382.5 1000.5 715.5)}Bordeaux
+Dialogue: 0,0:22:18.00,0:22:18.09,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 462 489 l 478.5 480 498 475.5 513 474 535.5 477 546 450 559.5 420 235.5 292.5 238.5 607.5)}Bordeaux
+Dialogue: 0,0:22:18.09,0:22:18.17,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 510 490.5 l 526.5 481.5 546 477 561 475.5 583.5 478.5 594 451.5 607.5 421.5 283.5 294 286.5 609)}Bordeaux
+Dialogue: 0,0:22:18.17,0:22:18.25,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 556.5 492 l 573 483 592.5 478.5 607.5 477 630 480 640.5 453 654 423 330 295.5 333 610.5)}Bordeaux
+Dialogue: 0,0:22:18.25,0:22:18.34,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 603 490.5 l 619.5 481.5 639 477 654 475.5 676.5 478.5 687 451.5 700.5 421.5 376.5 294 379.5 609)}Bordeaux
+Dialogue: 0,0:22:18.34,0:22:18.42,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 642 493.5 l 658.5 484.5 678 480 693 478.5 715.5 481.5 726 454.5 739.5 424.5 415.5 297 418.5 612)}Bordeaux
+Dialogue: 0,0:22:18.42,0:22:18.75,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9}Bordeaux
+Dialogue: 0,0:22:18.59,0:22:18.67,signs,Text,0,0,0,,{\pos(1084.5,241.5)\c&H010101&\fs49.5\blur0.9\clip(m 1024.5 298.5 l 1029 276 1035 229.5 1314 232.5 1300.5 372)}Burgundy
+Dialogue: 0,0:22:18.67,0:22:18.75,signs,Text,0,0,0,,{\pos(1084.5,241.5)\c&H010101&\fs49.5\blur0.9\clip(m 1065 307.5 l 1068 280.5 1074 232.5 1320 226.5 1299 361.5)}Burgundy
+Dialogue: 0,0:22:18.75,0:22:18.84,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 529.5 447 l 517.5 460.5 507 468 493.5 471 474 465 459 459 448.5 451.5 483 645 906 646.5 859.5 246 573 289.5)}Bordeaux
+Dialogue: 0,0:22:18.75,0:22:18.84,signs,Text,0,0,0,,{\pos(1084.5,241.5)\c&H010101&\fs49.5\blur0.9\clip(m 1099.5 298.5 l 1104 282 1110 240 1273.5 238.5 1266 315 1230 424.5 897 445.5 781.5 375 810 240 828 156 979.5 147 1024.5 223.5 1024.5 258 1020 288 1017 289.5 1009.5 285 1005 276 996 270 982.5 267 963 264 951 265.5 924 282 913.5 369 939 397.5 1084.5 405 1113 396)}Burgundy
+Dialogue: 0,0:22:18.84,0:22:18.92,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 558 448.5 l 546 462 535.5 469.5 522 472.5 502.5 466.5 487.5 460.5 477 453 511.5 646.5 934.5 648 888 247.5 601.5 291)}Bordeaux
+Dialogue: 0,0:22:18.84,0:22:18.92,signs,Text,0,0,0,,{\pos(1084.5,241.5)\c&H010101&\fs49.5\blur0.9\clip(m 1131 298.5 l 1135.5 282 1141.5 240 1305 238.5 1297.5 315 1261.5 424.5 928.5 445.5 813 375 841.5 240 859.5 156 1011 147 1056 223.5 1056 258 1051.5 288 1048.5 289.5 1041 285 1036.5 276 1027.5 270 1014 267 994.5 268.5 982.5 265.5 955.5 282 945 369 970.5 397.5 1116 405 1144.5 396)}Burgundy
+Dialogue: 0,0:22:18.92,0:22:19.00,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 585 450 l 573 463.5 562.5 471 549 474 529.5 468 514.5 462 504 454.5 538.5 648 961.5 649.5 915 249 628.5 292.5)}Bordeaux
+Dialogue: 0,0:22:18.92,0:22:19.00,signs,Text,0,0,0,,{\pos(1084.5,241.5)\c&H010101&\fs49.5\blur0.9\clip(m 1167 300 l 1171.5 283.5 1177.5 241.5 1341 240 1333.5 316.5 1297.5 426 964.5 447 849 376.5 877.5 241.5 895.5 157.5 1047 148.5 1092 225 1092 259.5 1087.5 289.5 1084.5 291 1077 286.5 1072.5 277.5 1063.5 271.5 1050 268.5 1030.5 270 1018.5 267 1008 283.5 981 370.5 1006.5 399 1152 406.5 1180.5 397.5)}Burgundy
+Dialogue: 0,0:22:19.00,0:22:19.09,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 610.5 450 l 598.5 463.5 588 471 574.5 474 555 468 540 462 529.5 454.5 564 648 987 649.5 940.5 249 654 292.5)}Bordeaux
+Dialogue: 0,0:22:19.00,0:22:19.09,signs,Text,0,0,0,,{\pos(1084.5,241.5)\c&H010101&\fs49.5\blur0.9\clip(m 1192.5 304.5 l 1197 288 1203 246 1366.5 244.5 1359 321 1323 430.5 990 451.5 874.5 381 903 246 921 162 1072.5 153 1117.5 229.5 1117.5 264 1113 294 1110 295.5 1102.5 291 1098 282 1089 276 1075.5 273 1056 274.5 1044 271.5 1033.5 288 1006.5 375 1032 403.5 1177.5 411 1206 402)}Burgundy
+Dialogue: 0,0:22:19.09,0:22:19.17,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 636 448.5 l 624 462 613.5 469.5 600 472.5 580.5 466.5 565.5 460.5 555 453 589.5 646.5 1012.5 648 966 247.5 679.5 291)}Bordeaux
+Dialogue: 0,0:22:19.09,0:22:19.17,signs,Text,0,0,0,,{\pos(1084.5,241.5)\c&H010101&\fs49.5\blur0.9\clip(m 1147.5 247.5 l 1137 301.5 1126.5 285 1116 279 1099.5 274.5 1081.5 277.5 1072.5 274.5 1066.5 277.5 1066.5 286.5 1056 301.5 793.5 312 795 156 1137 159)}Burgundy
+Dialogue: 0,0:22:19.17,0:22:19.25,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 661.5 448.5 l 649.5 462 639 469.5 625.5 472.5 606 466.5 591 460.5 580.5 453 615 646.5 1038 648 991.5 247.5 705 291)}Bordeaux
+Dialogue: 0,0:22:19.17,0:22:19.25,signs,Text,0,0,0,,{\pos(1084.5,241.5)\c&H010101&\fs49.5\blur0.9\clip(m 1171.5 250.5 l 1161 304.5 1150.5 288 1140 282 1123.5 277.5 1105.5 280.5 1096.5 277.5 1090.5 280.5 1090.5 289.5 1080 304.5 817.5 315 819 159 1161 162)}Burgundy
+Dialogue: 0,0:22:19.25,0:22:19.34,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 685.5 448.5 l 673.5 462 663 469.5 649.5 472.5 630 466.5 615 460.5 604.5 453 639 646.5 1062 648 1015.5 247.5 729 291)}Bordeaux
+Dialogue: 0,0:22:19.25,0:22:19.34,signs,Text,0,0,0,,{\pos(1084.5,241.5)\c&H010101&\fs49.5\blur0.9\clip(m 1159.5 285 l 1173 295.5 1302 301.5 1276.5 64.5 774 97.5 694.5 294 816 450)}Burgundy
+Dialogue: 0,0:22:19.34,0:22:19.42,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 709.5 450 l 697.5 463.5 687 471 673.5 474 654 468 639 462 628.5 454.5 663 648 1086 649.5 1039.5 249 753 292.5)}Bordeaux
+Dialogue: 0,0:22:19.34,0:22:19.42,signs,Text,0,0,0,,{\pos(1084.5,241.5)\c&H010101&\fs49.5\blur0.9\clip(m 1152 285 l 1162.5 283.5 1176 286.5 1189.5 295.5 1252.5 312 1290 108 768 93 745.5 369)}Burgundy
+Dialogue: 0,0:22:19.42,0:22:19.50,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 729 450 l 717 463.5 706.5 471 693 474 673.5 468 658.5 462 648 454.5 682.5 648 1105.5 649.5 1059 249 772.5 292.5)}Bordeaux
+Dialogue: 0,0:22:19.42,0:22:24.26,signs,Text,0,0,0,,{\pos(1084.5,241.5)\c&H010101&\fs49.5\blur0.9}Burgundy
+Dialogue: 0,0:22:19.50,0:22:19.59,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 750 450 l 738 463.5 727.5 471 714 474 694.5 468 679.5 462 669 454.5 703.5 648 1126.5 649.5 1080 249 793.5 292.5)}Bordeaux
+Dialogue: 0,0:22:19.75,0:22:19.84,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 514.5 441 l 522 498 420 499.5 403.5 378)}Bordeaux
+Dialogue: 0,0:22:19.84,0:22:19.92,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 531 436.5 l 540 501 387 508.5 397.5 402)}Bordeaux
+Dialogue: 0,0:22:19.92,0:22:20.01,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 492 441 l 546 441 552 492 445.5 501)}Bordeaux
+Dialogue: 0,0:22:20.01,0:22:20.09,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 564 492 l 561 432 375 429 393 552)}Bordeaux
+Dialogue: 0,0:22:20.05,0:22:25.43,signs,,0,0,0,,{\pos(678,997.5)\fad(1442,1311)\fs72\blur0.97\shad2.25\c&H161B2B&\fnCaxton Std Book\b1\4c&H415B66&}Bordeaux
+Dialogue: 0,0:22:20.05,0:22:25.43,signs,,0,0,0,,{\pos(1324.5,997.5)\fad(1442,1311)\fs72\blur0.97\shad2.25\c&H121C2F&\fnCaxton Std Book\b1\4c&H415B66&}Burgundy
+Dialogue: 0,0:22:20.09,0:22:20.17,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 573 495 l 573 429 348 405 336 562.5)}Bordeaux
+Dialogue: 0,0:22:20.17,0:22:20.26,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 582 504 l 580.5 433.5 400.5 421.5 408 541.5)}Bordeaux
+Dialogue: 0,0:22:20.26,0:22:20.34,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 541.5 501 l 546 480 552 450 564 426 381 415.5 291 574.5)}Bordeaux
+Dialogue: 0,0:22:20.51,0:22:20.59,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 483 463.5 l 510 463.5 544.5 471 589.5 486 592.5 417 436.5 349.5)}Bordeaux
+Dialogue: 0,0:22:20.59,0:22:23.51,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 592.5 439.5 l 592.5 489 465 492 402 352.5)}Bordeaux
+Dialogue: 0,0:22:23.51,0:22:23.59,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 579 444 l 580.5 495 441 508.5 409.5 384)}Bordeaux
+Dialogue: 0,0:22:23.59,0:22:23.68,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 546 448.5 l 552 502.5 385.5 513 360 400.5)}Bordeaux
+Dialogue: 0,0:22:24.18,0:22:24.26,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 589.5 426 l 601.5 496.5 438 498 409.5 406.5)}Bordeaux
+Dialogue: 0,0:22:24.26,0:22:24.59,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9}Bordeaux
+Dialogue: 0,0:22:24.26,0:22:24.34,signs,Text,0,0,0,,{\pos(1084.5,241.5)\c&H010101&\fs49.5\blur0.9\clip(m 1129.5 301.5 l 1132.5 285 1140 270 1147.5 261 1162.5 187.5 841.5 211.5 883.5 381)}Burgundy
+Dialogue: 0,0:22:24.34,0:22:24.43,signs,Text,0,0,0,,{\pos(1084.5,241.5)\c&H010101&\fs49.5\blur0.9\clip(m 988.5 244.5 l 996 262.5 1006.5 297 1024.5 249 1032 196.5 948 171)}Burgundy
+Dialogue: 0,0:22:24.51,0:22:24.55,signs,Text,0,0,0,,{\pos(1084.5,241.5)\c&H010101&\fs49.5\blur0.9\clip(m 993 295.5 l 996 279 1002 258 1015.5 241.5 885 208.5 910.5 312)}Burgundy
+Dialogue: 0,0:22:24.55,0:22:24.68,signs,Text,0,0,0,,{\pos(1084.5,241.5)\c&H010101&\fs49.5\blur0.9\clip(m 1095 318 l 1096.5 300 1105.5 282 1110 276 1090.5 267 1075.5 249 988.5 207 918 327)}Burgundy
+Dialogue: 0,0:22:24.59,0:22:24.68,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 658.5 496.5 l 658.5 475.5 661.5 448.5 333 375 370.5 538.5)}Bordeaux
+Dialogue: 0,0:22:24.68,0:22:24.76,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 562.5 504 l 564 481.5 570 438 354 424.5 357 544.5)}Bordeaux
+Dialogue: 0,0:22:24.68,0:22:24.76,signs,Text,0,0,0,,{\pos(1084.5,241.5)\c&H010101&\fs49.5\blur0.9\clip(m 1182 301.5 l 1171.5 289.5 1167 277.5 1165.5 256.5 1123.5 211.5 900 271.5 907.5 310.5)}Burgundy
+Dialogue: 0,0:22:24.76,0:22:25.68,signs,Text,0,0,0,,{\pos(1084.5,241.5)\c&H010101&\fs49.5\blur0.9}Burgundy
+Dialogue: 0,0:22:24.93,0:22:25.01,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 529.5 448.5 l 547.5 472.5 550.5 456 684 381 652.5 453 658.5 469.5 654 490.5 726 501 771 301.5 465 270)}Bordeaux
+Dialogue: 0,0:22:25.01,0:22:25.09,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 495 444 l 514.5 468 522 453 588 376.5 618 447 625.5 462 625.5 477 624 492 786 498 789 294 399 256.5)}Bordeaux
+Dialogue: 0,0:22:25.09,0:22:25.18,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 609 493.5 l 612 480 612 462 600 444 736.5 391.5 777 525)}Bordeaux
+Dialogue: 0,0:22:25.18,0:22:25.22,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 606 492 l 612 480 610.5 462 601.5 441 708 418.5 760.5 532.5)}Bordeaux
+Dialogue: 0,0:22:25.22,0:22:25.34,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 609 492 l 613.5 483 616.5 462 610.5 445.5 774 415.5 780 517.5)}Bordeaux
+Dialogue: 0,0:22:25.34,0:22:25.43,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 648 457.5 l 642 475.5 624 489 765 496.5 774 385.5)}Bordeaux
+Dialogue: 0,0:22:25.43,0:22:25.51,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 642 496.5 l 627 474 666 474 690 462 804 430.5 793.5 556.5)}Bordeaux
+Dialogue: 0,0:22:25.59,0:22:25.68,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 571.5 450 l 573 480 576 508.5 390 522 366 384)}Bordeaux
+Dialogue: 0,0:22:25.68,0:22:25.76,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 652.5 436.5 l 649.5 460.5 655.5 496.5 426 498 418.5 415.5)}Bordeaux
+Dialogue: 0,0:22:25.68,0:22:25.76,signs,Text,0,0,0,,{\pos(1084.5,241.5)\c&H010101&\fs49.5\blur0.9\clip(m 1144.5 301.5 l 1152 285 1164 265.5 1183.5 247.5 1038 216 852 238.5 885 351)}Burgundy
+Dialogue: 0,0:22:25.76,0:22:26.18,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9}Bordeaux
+Dialogue: 0,0:22:25.76,0:22:25.84,signs,Text,0,0,0,,{\pos(1084.5,241.5)\c&H010101&\fs49.5\blur0.9\clip(m 1054.5 303 l 1060.5 282 1074 249 1092 231 861 217.5 885 301.5)}Burgundy
+Dialogue: 0,0:22:25.93,0:22:26.01,signs,Text,0,0,0,,{\pos(1084.5,241.5)\c&H010101&\fs49.5\blur0.9\clip(m 1096.5 301.5 l 1093.5 274.5 1089 264 1113 249 1276.5 220.5 1287 309)}Burgundy
+Dialogue: 0,0:22:26.01,0:22:26.09,signs,Text,0,0,0,,{\pos(1084.5,241.5)\c&H010101&\fs49.5\blur0.9\clip(m 982.5 262.5 l 996 276 999 303 1027.5 303 1041 258 1126.5 255 1143 300 1306.5 300 1278 175.5 1180.5 237 1165.5 273 1140 294 1093.5 163.5 943.5 157.5)}Burgundy
+Dialogue: 0,0:22:26.09,0:22:26.18,signs,Text,0,0,0,,{\pos(1084.5,241.5)\c&H010101&\fs49.5\blur0.9\clip(m 1120.5 300 l 1120.5 285 1129.5 255 1015.5 207 817.5 282 924 345)}Burgundy
+Dialogue: 0,0:22:26.18,0:22:26.26,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 630 498 l 624 432 601.5 450 589.5 459 574.5 463.5 558 462 538.5 454.5 366 411 378 540)}Bordeaux
+Dialogue: 0,0:22:26.18,0:22:26.97,signs,Text,0,0,0,,{\pos(1084.5,241.5)\c&H010101&\fs49.5\blur0.9}Burgundy
+Dialogue: 0,0:22:26.51,0:22:26.60,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 670.5 451.5 l 682.5 495 786 492 774 325.5)}Bordeaux
+Dialogue: 0,0:22:26.60,0:22:26.68,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 666 445.5 l 678 495 795 495 777 339)}Bordeaux
+Dialogue: 0,0:22:26.93,0:22:27.01,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 595.5 495 l 576 441 562.5 468 552 477 541.5 483 528 486 505.5 481.5 489 465 480 444 384 427.5 394.5 546 642 622.5)}Bordeaux
+Dialogue: 0,0:22:26.97,0:22:27.01,signs,Text,0,0,0,,{\pos(1084.5,241.5)\c&H010101&\fs49.5\blur0.9}Burgundy
+Dialogue: 0,0:22:27.01,0:22:27.10,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 648 444 l 661.5 496.5 403.5 502.5 393 405 564 448.5 577.5 453 586.5 456 598.5 456 609 451.5 618 439.5)}Bordeaux
+Dialogue: 0,0:22:27.01,0:22:27.10,signs,Text,0,0,0,,{\pos(1084.5,241.5)\c&H010101&\fs49.5\blur0.9\clip(m 1144.5 303 l 1156.5 283.5 1176 267 1177.5 258 1188 258 1183.5 216 765 186 816 339)}Burgundy
+Dialogue: 0,0:22:27.10,0:22:27.51,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9}Bordeaux
+Dialogue: 0,0:22:27.10,0:22:27.18,signs,Text,0,0,0,,{\pos(1084.5,241.5)\c&H010101&\fs49.5\blur0.9\clip(m 1123.5 301.5 l 1120.5 285 1128 259.5 1152 237 906 186 903 319.5)}Burgundy
+Dialogue: 0,0:22:27.18,0:22:27.26,signs,Text,0,0,0,,{\pos(1084.5,241.5)\c&H010101&\fs49.5\blur0.9\clip(m 1038 318 l 1057.5 288 1083 237 867 183 901.5 321)}Burgundy
+Dialogue: 0,0:22:27.26,0:22:27.35,signs,Text,0,0,0,,{\pos(1084.5,241.5)\c&H010101&\fs49.5\blur0.9\clip(m 1089 229.5 l 1086 250.5 1090.5 300 1260 310.5 1260 234 1176 273 1170 283.5 1156.5 289.5 1137 289.5 1123.5 286.5 1111.5 267 1101 235.5)}Burgundy
+Dialogue: 0,0:22:27.35,0:22:27.43,signs,Text,0,0,0,,{\pos(1084.5,241.5)\c&H010101&\fs49.5\blur0.9\clip(m 1122 282 l 1132.5 280.5 1150.5 277.5 1168.5 265.5 1176 240 1269 240 1251 372)}Burgundy
+Dialogue: 0,0:22:27.43,0:22:27.51,signs,Text,0,0,0,,{\pos(1084.5,241.5)\c&H010101&\fs49.5\blur0.9\clip(m 993 298.5 l 1000.5 276 1014 259.5 1032 241.5 903 156 927 277.5)}Burgundy
+Dialogue: 0,0:22:27.51,0:22:27.60,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 664.5 493.5 l 666 475.5 672 436.5 376.5 354 321 532.5)}Bordeaux
+Dialogue: 0,0:22:27.51,0:22:27.60,signs,Text,0,0,0,,{\pos(1084.5,241.5)\c&H010101&\fs49.5\blur0.9\clip(m 1080 306 l 1086 289.5 1074 288 1059 279 1048.5 262.5 1003.5 198 900 201 861 387)}Burgundy
+Dialogue: 0,0:22:27.60,0:22:27.68,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 589.5 496.5 l 591 478.5 595.5 457.5 586.5 459 576 459 564 456 549 448.5 394.5 457.5 429 532.5)}Bordeaux
+Dialogue: 0,0:22:27.60,0:22:27.68,signs,Text,0,0,0,,{\pos(1084.5,241.5)\c&H010101&\fs49.5\blur0.9\clip(m 1131 300 l 1120.5 283.5 1116 264 1123.5 243 957 208.5 921 334.5)}Burgundy
+Dialogue: 0,0:22:27.68,0:22:28.60,signs,Text,0,0,0,,{\pos(1084.5,241.5)\c&H010101&\fs49.5\blur0.9}Burgundy
+Dialogue: 0,0:22:27.76,0:22:27.85,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 627 448.5 l 642 465 657 493.5 831 505.5 838.5 289.5)}Bordeaux
+Dialogue: 0,0:22:27.85,0:22:27.93,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 579 448.5 l 606 492 781.5 492 777 316.5)}Bordeaux
+Dialogue: 0,0:22:27.93,0:22:28.01,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 540 444 l 561 474 571.5 492 777 492 781.5 337.5)}Bordeaux
+Dialogue: 0,0:22:28.01,0:22:28.10,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 508.5 439.5 l 549 493.5 745.5 504 793.5 309)}Bordeaux
+Dialogue: 0,0:22:28.10,0:22:28.18,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 501 451.5 l 540 495 766.5 528 784.5 337.5)}Bordeaux
+Dialogue: 0,0:22:28.18,0:22:28.26,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 498 441 l 517.5 465 541.5 492 792 508.5 781.5 342)}Bordeaux
+Dialogue: 0,0:22:28.26,0:22:28.35,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 529.5 444 l 570 493.5 610.5 493.5 624 483 645 480 663 486 678 495 789 487.5 793.5 319.5)}Bordeaux
+Dialogue: 0,0:22:28.35,0:22:28.43,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 591 441 l 619.5 472.5 631.5 492 729 493.5 780 343.5)}Bordeaux
+Dialogue: 0,0:22:28.47,0:22:28.60,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 570 492 l 567 481.5 567 451.5 390 421.5 391.5 525)}Bordeaux
+Dialogue: 0,0:22:28.60,0:22:28.68,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 649.5 496.5 l 646.5 481.5 645 451.5 406.5 396 331.5 553.5)}Bordeaux
+Dialogue: 0,0:22:28.60,0:22:28.68,signs,Text,0,0,0,,{\pos(1084.5,241.5)\c&H010101&\fs49.5\blur0.9\clip(m 1152 300 l 1161 280.5 1179 258 912 154.5 825 282)}Burgundy
+Dialogue: 0,0:22:28.68,0:22:29.10,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9}Bordeaux
+Dialogue: 0,0:22:28.68,0:22:28.76,signs,Text,0,0,0,,{\pos(1084.5,241.5)\c&H010101&\fs49.5\blur0.9\clip(m 1062 306 l 1068 282 1086 244.5 885 175.5 886.5 318)}Burgundy
+Dialogue: 0,0:22:28.85,0:22:28.93,signs,Text,0,0,0,,{\pos(1084.5,241.5)\c&H010101&\fs49.5\blur0.9\clip(m 1101 300 l 1099.5 280.5 1093.5 256.5 1072.5 226.5 1254 223.5 1276.5 348)}Burgundy
+Dialogue: 0,0:22:28.93,0:22:29.01,signs,Text,0,0,0,,{\pos(1084.5,241.5)\c&H010101&\fs49.5\blur0.9\clip(m 951 222 l 984 259.5 1002 303 1033.5 303 1036.5 285 1023 271.5 1014 249 1009.5 223.5 1134 216 1134 259.5 1146 300 1236 303 1242 153 909 129)}Burgundy
+Dialogue: 0,0:22:29.01,0:22:29.10,signs,Text,0,0,0,,{\pos(1084.5,241.5)\c&H010101&\fs49.5\blur0.9\clip(m 1065 301.5 l 1068 283.5 1077 267 1086 259.5 1081.5 247.5 1089 243 1096.5 246 1102.5 244.5 1123.5 243 1137 249 1153.5 264 1161 157.5 939 129 846 273)}Burgundy
+Dialogue: 0,0:22:29.10,0:22:29.18,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 621 442.5 l 627 492 450 489 436.5 397.5)}Bordeaux
+Dialogue: 0,0:22:29.10,0:22:31.10,signs,Text,0,0,0,,{\pos(1084.5,241.5)\c&H010101&\fs49.5\blur0.9}Burgundy
+Dialogue: 0,0:22:29.18,0:22:29.26,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 552 453 l 561 493.5 408 502.5 394.5 408)}Bordeaux
+Dialogue: 0,0:22:29.43,0:22:29.51,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 664.5 447 l 678 499.5 859.5 507 835.5 336)}Bordeaux
+Dialogue: 0,0:22:29.51,0:22:29.60,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 648 456 l 658.5 492 822 502.5 822 346.5)}Bordeaux
+Dialogue: 0,0:22:29.60,0:22:29.68,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 636 456 l 648 495 783 511.5 787.5 366)}Bordeaux
+Dialogue: 0,0:22:29.68,0:22:29.76,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 627 456 l 637.5 492 837 516 801 348)}Bordeaux
+Dialogue: 0,0:22:29.76,0:22:29.85,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 621 460.5 l 630 490.5 880.5 504 798 330)}Bordeaux
+Dialogue: 0,0:22:29.85,0:22:29.93,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 612 456 l 624 492 805.5 516 780 370.5)}Bordeaux
+Dialogue: 0,0:22:29.93,0:22:30.02,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 597 450 l 616.5 498 831 514.5 786 351)}Bordeaux
+Dialogue: 0,0:22:30.02,0:22:30.10,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 571.5 447 l 591 471 600 495 822 501 792 337.5)}Bordeaux
+Dialogue: 0,0:22:30.10,0:22:30.18,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9\clip(m 537 442.5 l 553.5 490.5 801 480 774 327 -3 15)}Bordeaux
+Dialogue: 0,0:22:30.18,0:22:31.10,signs,Text,0,0,0,,{\pos(595.5,447)\c&H010101&\fs45\blur0.9}Bordeaux
+Dialogue: 0,0:22:31.10,0:22:31.14,signs,Text,0,0,0,,{\pos(595.5,447)\fscx1000\fscy1000\c&H010101&\fs4.5\blur0.9}Bordeaux
+Dialogue: 0,0:22:31.10,0:22:31.14,signs,Text,0,0,0,,{\pos(1084.5,241.5)\fscx1100\fscy1100\c&H010101&\fs4.5\blur0.9}Burgundy
+Dialogue: 0,0:22:31.14,0:22:31.18,signs,Text,0,0,0,,{\pos(595.5,446.985)\fscx1000.08\fscy1000.08\c&H010101&\fs4.5\blur0.9}Bordeaux
+Dialogue: 0,0:22:31.14,0:22:31.18,signs,Text,0,0,0,,{\pos(1084.53,241.47)\fscx1100.09\fscy1100.09\c&H010101&\fs4.5\blur0.9}Burgundy
+Dialogue: 0,0:22:31.18,0:22:31.22,signs,Text,0,0,0,,{\pos(580.905,443.295)\fscx1039.69\fscy1039.69\c&H010101&\fs4.5\blur0.9}Bordeaux
+Dialogue: 0,0:22:31.18,0:22:31.22,signs,Text,0,0,0,,{\pos(1089.315,229.635)\fscx1143.66\fscy1143.66\c&H010101&\fs4.5\blur0.9}Burgundy
+Dialogue: 0,0:22:31.22,0:22:31.27,signs,Text,0,0,0,,{\pos(566.25,439.62)\fscx1079.32\fscy1079.32\c&H010101&\fs4.5\blur0.9}Bordeaux
+Dialogue: 0,0:22:31.22,0:22:31.27,signs,Text,0,0,0,,{\pos(1094.04,217.815)\fscx1187.25\fscy1187.25\c&H010101&\fs4.5\blur0.9}Burgundy
+Dialogue: 0,0:22:31.27,0:22:31.31,signs,Text,0,0,0,,{\pos(551.655,435.9)\fscx1119.34\fscy1119.34\c&H010101&\fs4.5\blur0.9}Bordeaux
+Dialogue: 0,0:22:31.27,0:22:31.31,signs,Text,0,0,0,,{\pos(1099.02,205.875)\fscx1231.27\fscy1231.27\c&H010101&\fs4.5\blur0.9}Burgundy
+Dialogue: 0,0:22:31.31,0:22:31.35,signs,Text,0,0,0,,{\pos(537.09,432.195)\fscx1159.26\fscy1159.26\c&H010101&\fs4.5\blur0.9}Bordeaux
+Dialogue: 0,0:22:31.31,0:22:31.35,signs,Text,0,0,0,,{\pos(1103.955,193.98)\fscx1275.19\fscy1275.19\c&H010101&\fs4.5\blur0.9}Burgundy
+Dialogue: 0,0:22:31.35,0:22:31.39,signs,Text,0,0,0,,{\pos(522.495,428.43)\fscx1199.61\fscy1199.61\c&H010101&\fs4.5\blur0.9}Bordeaux
+Dialogue: 0,0:22:31.35,0:22:31.39,signs,Text,0,0,0,,{\pos(1109.1,181.92)\fscx1319.57\fscy1319.57\c&H010101&\fs4.5\blur0.9}Burgundy
+Dialogue: 0,0:22:31.39,0:22:31.43,signs,Text,0,0,0,,{\pos(507.915,424.71)\fscx1239.6\fscy1239.6\c&H010101&\fs4.5\blur0.9}Bordeaux
+Dialogue: 0,0:22:31.39,0:22:31.43,signs,Text,0,0,0,,{\pos(1114.08,169.965)\fscx1363.56\fscy1363.56\c&H010101&\fs4.5\blur0.9}Burgundy
+Dialogue: 0,0:22:31.43,0:22:31.47,signs,Text,0,0,0,,{\pos(493.32,420.99)\fscx1279.51\fscy1279.51\c&H010101&\fs4.5\blur0.9\clip(m 561 480 l 544.5 468 526.5 447 519 420 529.5 384 324 367.5 223.5 514.5)}Bordeaux
+Dialogue: 0,0:22:31.43,0:22:31.47,signs,Text,0,0,0,,{\pos(1119,158.055)\fscx1407.46\fscy1407.46\c&H010101&\fs4.5\blur0.9}Burgundy
+Dialogue: 0,0:22:31.47,0:22:31.52,signs,Text,0,0,0,,{\pos(478.71,417.255)\fscx1319.65\fscy1319.65\c&H010101&\fs4.5\blur0.9\clip(m 562.5 480 l 543 468 528 448.5 520.5 426 523.5 396 532.5 378 277.5 390 219 562.5)}Bordeaux
+Dialogue: 0,0:22:31.47,0:22:31.52,signs,Text,0,0,0,,{\pos(1124.025,146.07)\fscx1451.62\fscy1451.62\c&H010101&\fs4.5\blur0.9}Burgundy
+Dialogue: 0,0:22:31.52,0:22:31.56,signs,Text,0,0,0,,{\pos(464.145,413.52)\fscx1359.84\fscy1359.84\c&H010101&\fs4.5\blur0.9}Bordeaux
+Dialogue: 0,0:22:31.52,0:22:31.56,signs,Text,0,0,0,,{\pos(1129.095,134.07)\fscx1495.82\fscy1495.82\c&H010101&\fs4.5\blur0.9}Burgundy
+Dialogue: 0,0:22:31.56,0:22:31.60,signs,Text,0,0,0,,{\pos(449.55,409.815)\fscx1399.69\fscy1399.69\c&H010101&\fs4.5\blur0.9}Bordeaux
+Dialogue: 0,0:22:31.56,0:22:31.60,signs,Text,0,0,0,,{\pos(1134,122.175)\fscx1539.66\fscy1539.66\c&H010101&\fs4.5\blur0.9}Burgundy
+Dialogue: 0,0:22:31.60,0:22:31.64,signs,Text,0,0,0,,{\pos(434.955,406.065)\fscx1439.97\fscy1439.97\c&H010101&\fs4.5\blur0.9}Bordeaux
+Dialogue: 0,0:22:31.60,0:22:31.64,signs,Text,0,0,0,,{\pos(1139.1,110.145)\fscx1583.97\fscy1583.97\c&H010101&\fs4.5\blur0.9}Burgundy
+Dialogue: 0,0:22:31.64,0:22:31.68,signs,Text,0,0,0,,{\pos(420.375,402.345)\fscx1479.93\fscy1479.93\c&H010101&\fs4.5\blur0.9}Bordeaux
+Dialogue: 0,0:22:31.64,0:22:31.68,signs,Text,0,0,0,,{\pos(1144.065,98.22)\fscx1627.92\fscy1627.92\c&H010101&\fs4.5\blur0.9}Burgundy
+Dialogue: 0,0:22:31.68,0:22:31.73,signs,Text,0,0,0,,{\pos(405.78,398.595)\fscx1520.02\fscy1520.02\c&H010101&\fs4.5\blur0.9}Bordeaux
+Dialogue: 0,0:22:31.68,0:22:31.73,signs,Text,0,0,0,,{\pos(1149.06,86.235)\fscx1672.02\fscy1672.02\c&H010101&\fs4.5\blur0.9}Burgundy
+Dialogue: 0,0:22:31.73,0:22:31.77,signs,Text,0,0,0,,{\pos(391.185,394.89)\fscx1560.07\fscy1560.07\c&H010101&\fs4.5\blur0.9}Bordeaux
+Dialogue: 0,0:22:31.73,0:22:31.77,signs,Text,0,0,0,,{\pos(1154.055,74.295)\fscx1716.08\fscy1716.08\c&H010101&\fs4.5\blur0.9}Burgundy
+Dialogue: 0,0:22:31.77,0:22:36.77,signs,Text,0,0,0,,{\pos(376.59,391.17)\fscx1599.92\fscy1599.92\c&H010101&\fs4.5\blur0.9}Bordeaux
+Dialogue: 0,0:22:31.77,0:22:36.77,signs,Text,0,0,0,,{\pos(1158.96,62.385)\fscx1759.91\fscy1759.91\c&H010101&\fs4.5\blur0.9}Burgundy
+Dialogue: 0,0:22:48.91,0:22:50.99,signs,Text,0,0,0,,{\pos(1662,244.5)\fad(860,0)\fs52.5\blur0.82\fnwhatever it takes\b1\c&H242327&}Only \Ndrink \Nalcohol \Nafter \Nyou are \Nof legal \Nage.
+Dialogue: 1,0:01:45.23,0:01:47.94,signs 2,Text,0,0,0,,{\pos(934.5,711)\fad(1031,0)\blur0.97}Dijon Airport
+Dialogue: 0,0:01:45.23,0:01:47.94,signs 2,Text,0,0,0,,{\pos(934.5,711)\fad(1031,0)\blur4.5\bord7.5\c&HE4E3E3&}Dijon Airport
+Dialogue: 1,0:04:00.03,0:04:03.95,titles,Text,0,0,0,,{\fad(483,474)\blur0.6}Mariage
+Dialogue: 0,0:04:00.03,0:04:03.95,titles bottom layer,Text,0,0,0,,{\fad(483,474)\blur0.6}Mariage
+Comment: 10,0:00:00.00,0:00:00.00,Default,chptr,0,0,0,,{Intro}
+Comment: 10,0:02:30.00,0:02:30.01,Default,chptr,0,0,0,,{OP}
+Comment: 10,0:03:59.97,0:03:59.97,Default,chptr,0,0,0,,{Part A}
+Comment: 10,0:12:02.99,0:12:02.99,Default,chptr,0,0,0,,{Part B}
+Comment: 10,0:20:20.99,0:20:20.99,Default,chptr,0,0,0,,{ED}
+Comment: 10,0:21:50.96,0:21:50.96,Default,chptr,0,0,0,,{Microbe Theater}
+Comment: 10,0:02:30.00,0:02:30.05,Default,,0,0,0,,{OP}
+Comment: 10,0:03:59.97,0:04:00.01,Default,,0,0,0,,{part a}
+Comment: 10,0:12:02.99,0:12:03.04,Default,,0,0,0,,{part b}
+Comment: 10,0:20:20.99,0:20:21.03,Default,,0,0,0,,{ED}
+Comment: 10,0:21:50.96,0:21:51.00,DialogueB,,0,0,0,,{part c}
+
