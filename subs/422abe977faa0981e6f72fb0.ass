@@ -1,0 +1,431 @@
+[Script Info]
+Title: [Erai-raws]
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,10,10,18,0
+Style: italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,0
+Style: flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: sign_generic,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,8,10,10,18,1
+Style: role_label,Times New Roman,20,&H002E3945,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,10,10,10,1
+Style: title,Georgia,20,&H00BAD4E0,&H000000FF,&H00202635,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: place_label,Times New Roman,16,&H00040604,&H000000FF,&H00EFEEF0,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,10,10,10,1
+Style: poster,Arial Black,10,&H002F4458,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.33,0:00:04.34,italics,Narrator,0,0,0,,We have long awaited a champion.
+Dialogue: 0,0:00:04.34,0:00:08.65,italics,Narrator,0,0,0,,But hundreds of years \Npassed and none appeared.
+Dialogue: 0,0:00:09.31,0:00:13.19,italics,Narrator,0,0,0,,Would that champion ever really come?
+Dialogue: 0,0:00:15.03,0:00:22.75,place_label,sign,0,0,0,,{\fad(860,0)\c&H1F1E20&\pos(584.666,204)}Royal Capital\NHexaldria
+Dialogue: 0,0:00:16.20,0:00:19.50,Default,King,0,0,0,,A level 999 Villager...
+Dialogue: 0,0:00:19.50,0:00:22.74,Default,King,0,0,0,,And a demon who seeks \Npeace with humanity.
+Dialogue: 0,0:00:23.09,0:00:27.26,Default,King,0,0,0,,Kurull has chosen to \Nalign with such people?
+Dialogue: 0,0:00:27.26,0:00:29.05,Default,King,0,0,0,,It seems unbelievable.
+Dialogue: 0,0:00:29.05,0:00:30.92,Default,Parna,0,0,0,,But it is the truth.
+Dialogue: 0,0:00:31.27,0:00:37.38,Default,King,0,0,0,,Someone changed the mind of Kurull, \Nwho was raised to hate demons...
+Dialogue: 0,0:00:37.38,0:00:38.85,Default,King,0,0,0,,Parna, was it?
+Dialogue: 0,0:00:39.12,0:00:42.47,Default,King,0,0,0,,Why were you not taken \Nin by this Villager?
+Dialogue: 0,0:00:42.47,0:00:47.23,Default,King,0,0,0,,Did you think that reporting this to \Nme would win you fortune or rank?
+Dialogue: 0,0:00:47.50,0:00:49.98,Default,Parna,0,0,0,,I have no need for fortune or rank.
+Dialogue: 0,0:00:50.31,0:00:52.31,Default,King,0,0,0,,Then what is it that you want?
+Dialogue: 0,0:00:52.31,0:00:55.15,Default,Parna,0,0,0,,I seek only one thing...
+Dialogue: 0,0:00:55.75,0:00:58.57,Default,Parna,0,0,0,,A world where demons do not exist!
+Dialogue: 0,0:01:20.77,0:01:21.94,Default,Parna,0,0,0,,Demons...
+Dialogue: 0,0:01:22.52,0:01:24.54,Default,Parna,0,0,0,,should be exterminated!
+Dialogue: 0,0:02:55.02,0:02:58.53,title,title,0,0,0,,{\fad(0,98)\fnGeorgia\an4\bord2\c&HBAD4E0&\3c&H202635&\pos(46,334)}Her Highness's Thinking
+Dialogue: 0,0:02:59.03,0:03:01.78,place_label,sign,0,0,0,,{\c&H1F1E20&\pos(583.666,261)}7 Days to\N{\fscx95}Casino Opening
+Dialogue: 0,0:02:59.71,0:03:01.77,Default,Rex,0,0,0,,I am the Hero, Rex!
+Dialogue: 0,0:03:01.77,0:03:06.92,Default,Rex,0,0,0,,Will you join me in pursuing this \Nlife-changing opportunity?!
+Dialogue: 0,0:03:01.99,0:03:06.91,role_label,sign,0,0,0,,{\fs32\fad(108,0)\frx22\fry320\frz23.38\pos(436,37)\c&H2D3443&}Hero
+Dialogue: 0,0:03:07.19,0:03:10.08,Default,Rex,0,0,0,,A casino will soon open in Valman!
+Dialogue: 0,0:03:10.08,0:03:15.00,poster,sign,0,0,0,,{\c&H282626&\fs15\pos(379,22)\frx32\fry338\frz2.25}Hiring Casino Staff\N\N\N{\fs12}Beginners Welcome! No Experience Needed!
+Dialogue: 0,0:03:10.08,0:03:15.00,poster,sign,0,0,0,,{\fnGeorgia\b0\c&H282626&\frx32\fry338\fs8\frz358.6\pos(361,94)}This is simple work that anyone can do. \NOur experienced staff will teach you how it's done!\N Choose cooking, sales, or anything you want to do.
+Dialogue: 0,0:03:10.08,0:03:15.00,poster,sign,0,0,0,,{\c&H282626&\fs12\frx30\fry342\pos(351,128)\frz356.8}High Pay, High Income
+Dialogue: 0,0:03:10.08,0:03:15.00,poster,sign,0,0,0,,{\c&H282626&\fs10\frz354.6\pos(339,203)\frx20\fry344}A job where you can prioritize work-life balance
+Dialogue: 0,0:03:10.08,0:03:15.00,poster,sign,0,0,0,,{\fnGeorgia\b0\c&H282626&\frx32\fry338\fs8\pos(330,236)\frz354.7}Two days off per week.\N Work the way that suits your lifestyle!
+Dialogue: 0,0:03:10.08,0:03:15.00,poster,sign,0,0,0,,{\c&H282626&\fs15\frx32\fry338\pos(350,288)\frz359.1}Cozy Workplace!
+Dialogue: 1,0:03:10.39,0:03:12.27,Default,Rex,0,0,0,,Come work with us there!
+Dialogue: 1,0:03:12.27,0:03:15.00,Default,Rex,0,0,0,,Let us devote ourselves \Nto backbreaking labor!
+Dialogue: 0,0:03:15.00,0:03:18.13,Default,Warrior A,0,0,0,,I figured it was about \Nhunting monsters or demons,
+Dialogue: 0,0:03:18.13,0:03:19.99,Default,Warrior A,0,0,0,,but he's just doing job recruitment.
+Dialogue: 0,0:03:19.99,0:03:23.43,Default,Monk A,0,0,0,,How much could you even \Nmake working there?
+Dialogue: 0,0:03:23.43,0:03:27.62,Default,Villager A,0,0,0,,Wasn't that Hero recruiting \Nfor a Demon King hunt before?
+Dialogue: 0,0:03:27.62,0:03:29.85,Default,Villager B,0,0,0,,Yeah. What happened with that?
+Dialogue: 0,0:03:29.85,0:03:31.77,Default,Rex,0,0,0,,This is the age of the casino!
+Dialogue: 0,0:03:31.77,0:03:33.98,Default,Rex,0,0,0,,Come, apply with us!
+Dialogue: 0,0:03:34.11,0:03:35.49,sign_generic,Sign,0,0,0,,{\fnArial Black\fad(270,0)\c&HEDF0F7&\3c&H7A73BF&\frz341.3\frx14\fry36\pos(385.333,34)}Now Hiring
+Dialogue: 0,0:03:40.85,0:03:43.74,Default,Kagami,0,0,0,,We're not getting much interest, are we?
+Dialogue: 0,0:03:43.74,0:03:47.70,Default,Kurull,0,0,0,,Fifty silver per month with \Na chance for promotion...
+Dialogue: 0,0:03:47.70,0:03:49.83,Default,Kurull,0,0,0,,I thought it was a perfectly fine offer.
+Dialogue: 0,0:03:49.83,0:03:53.00,Default,Kagami,0,0,0,,Yeah, the employees love the work,
+Dialogue: 0,0:03:53.00,0:03:56.43,Default,Kagami,0,0,0,,the customers have fun,\Nand we rake in the cash.
+Dialogue: 0,0:03:56.43,0:03:58.70,Default,Kagami,0,0,0,,It felt like a perfect plan to me, but...
+Dialogue: 0,0:03:58.70,0:04:01.57,Default,Kagami,0,0,0,,Hey, Hero! Step it up already!
+Dialogue: 0,0:04:02.10,0:04:04.80,Default,Rex,0,0,0,,This is all your fault, Master!
+Dialogue: 0,0:04:04.80,0:04:08.10,Default,Kagami,0,0,0,,Would you quit calling me "Master"?
+Dialogue: 0,0:04:08.10,0:04:12.28,Default,Tina,0,0,0,,You didn't realize we needed to hire \Nstaff until one week before opening.
+Dialogue: 0,0:04:12.28,0:04:14.30,Default,Tina,0,0,0,,You've got a screw loose or something!
+Dialogue: 0,0:04:14.30,0:04:16.08,Default,Kagami,0,0,0,,Don't be mad at me.
+Dialogue: 0,0:04:16.08,0:04:19.05,Default,Kagami,0,0,0,,It's not like I was just playing \Naround these last two months.
+Dialogue: 0,0:04:19.05,0:04:23.01,Default,Kagami,0,0,0,,I even happened upon a spawnblock \Nthe moment it was created,
+Dialogue: 0,0:04:23.01,0:04:25.52,Default,Kagami,0,0,0,,and made a cloth for Menow too.
+Dialogue: 0,0:04:26.63,0:04:29.16,Default,Takako,0,0,0,,What're you up to, Menow-chan?
+Dialogue: 0,0:04:29.16,0:04:34.49,Default,Menow,0,0,0,,I'm just worried. Can they \Nreally not sense my mana?
+Dialogue: 0,0:04:34.49,0:04:36.46,Default,Takako,0,0,0,,Don't worry, dearie.
+Dialogue: 0,0:04:36.46,0:04:39.07,Default,Takako,0,0,0,,Now, could you help me \Nset up for the opening?
+Dialogue: 0,0:04:39.07,0:04:41.42,Default,Takako,0,0,0,,I don't have nearly enough people.
+Dialogue: 0,0:04:42.16,0:04:46.52,Default,Kagami,0,0,0,,The rare item we need from \Nthe guild costs ten thousand gold.
+Dialogue: 0,0:04:47.50,0:04:52.32,Default,Kagami,0,0,0,,I've got just over five thousand, \Nso we need to double that.
+Dialogue: 0,0:04:52.32,0:04:55.17,Default,Alice,0,0,0,,And if we can't save \Nit up in ten months...
+Dialogue: 0,0:04:55.47,0:04:59.18,flashback,Esteller,0,0,0,,I'll use the Demon King \Nagain and attack with all my power.
+Dialogue: 0,0:04:59.52,0:05:04.01,Default,Kagami,0,0,0,,Even a big win in the lottery \Nwould only get us ten gold.
+Dialogue: 0,0:05:04.01,0:05:06.15,Default,Kagami,0,0,0,,It's a tough situation.
+Dialogue: 0,0:05:06.15,0:05:08.99,Default,Tina,0,0,0,,You should have planned \Nbetter, Kagami-san!
+Dialogue: 0,0:05:08.99,0:05:11.16,Default,Kagami,0,0,0,,You Priests can be harsh.
+Dialogue: 0,0:05:11.16,0:05:16.03,Default,Kurull,0,0,0,,If Parna were here, she could \Nprobably give us some advice...
+Dialogue: 0,0:05:16.70,0:05:19.29,flashback,Parna,0,0,0,,I'm out.
+Dialogue: 0,0:05:19.29,0:05:20.78,flashback,Kurull,0,0,0,,Parna-san...
+Dialogue: 0,0:05:20.78,0:05:24.12,flashback,Parna,0,0,0,,"We can't do it by normal means, so \Nwe'll make money with a casino."
+Dialogue: 0,0:05:24.12,0:05:25.69,flashback,Parna,0,0,0,,I understand that part.
+Dialogue: 0,0:05:25.69,0:05:26.67,flashback,Parna,0,0,0,,But...
+Dialogue: 0,0:05:26.67,0:05:31.45,flashback,Parna,0,0,0,,This party was originally formed \Nto hunt the Demon King.
+Dialogue: 0,0:05:31.45,0:05:35.68,flashback,Parna,0,0,0,,If we're not doing that anymore, \NI see no reason to stay.
+Dialogue: 0,0:05:35.68,0:05:38.15,flashback,Kagami,0,0,0,,Yeah, that makes sense.
+Dialogue: 0,0:05:38.51,0:05:40.77,flashback,Parna,0,0,0,,The meal was very good. I'll come again.
+Dialogue: 0,0:05:41.75,0:05:43.15,flashback,Takako,0,0,0,,We'll be here.
+Dialogue: 0,0:05:49.89,0:05:54.36,Default,Kagami,0,0,0,,Advice aside, I'd love to \Nhave her as a bunny girl.
+Dialogue: 0,0:05:54.36,0:05:56.24,Default,Tina,0,0,0,,Get serious!
+Dialogue: 0,0:05:56.24,0:05:58.91,Default,Kagami,0,0,0,,Let's revise the flyer, then.
+Dialogue: 0,0:06:03.77,0:06:05.15,Default,Kagami,0,0,0,,There!
+Dialogue: 0,0:06:05.15,0:06:06.59,Default,Kagami,0,0,0,,How about this?!
+Dialogue: 1,0:06:08.08,0:06:13.52,Default,Tina,0,0,0,,Not plausible! The implausibility \Nflows from every word!
+Dialogue: 0,0:06:08.09,0:06:14.19,sign_generic,sign,0,0,0,,{\fnComic Sans MS\b1\bord0\c&H3A2CB3&\move(509,299,509,-33,0,6100)\frz4.74}Apply Now!
+Dialogue: 0,0:06:09.77,0:06:15.47,sign_generic,sign,0,0,0,,{\fs12\fnComic Sans MS\b1\bord0\c&H3A2CB3&\frz4.74\move(280,365,280,58,0,5700)}Staff Comments
+Dialogue: 0,0:06:11.27,0:06:15.47,poster,sign,0,0,0,,{\an1\fs12\fnComic Sans MS\b1\bord0\c&H3A2CB3&\frz4.74\move(130,440,130,212,0,4200)\iclip(m 26 118 l 39 102 38 90 58 74 82 64 115 58 123 71 154 77 176 89 201 113 214 136 223 170 221 195 205 234 195 249 158 274 137 280 116 284 95 284 72 277 45 260 23 237 11 189 7 152)}R-san: "I love this fun,\Ncheery workplace!\NI even got a girlfriend\Nthere! I really won the\Nlottery!!"
+Dialogue: 1,0:06:13.52,0:06:15.47,Default,Kagami,0,0,0,,What, it's that bad?
+Dialogue: 0,0:06:15.47,0:06:19.76,Default,Kurull,0,0,0,,Your revisions aside, I think \Nwe should give it one more try.
+Dialogue: 0,0:06:19.76,0:06:22.23,Default,Alice,0,0,0,,Yeah. Let's split up and hand out flyers!
+Dialogue: 0,0:06:23.05,0:06:25.64,Default,Alice,0,0,0,,We're offering fun work!
+Dialogue: 0,0:06:25.64,0:06:28.02,Default,Alice,0,0,0,,Will you please join us?
+Dialogue: 0,0:06:28.02,0:06:30.52,Default,Alice,0,0,0,,Please!
+Dialogue: 0,0:06:30.82,0:06:32.65,italics,Alice,0,0,0,,This is so nice.
+Dialogue: 0,0:06:33.98,0:06:36.74,flashback,Kagami,0,0,0,,So, what will you guys do?
+Dialogue: 0,0:06:36.74,0:06:40.49,flashback,Kurull,0,0,0,,I've lived my whole life \Ndoing what I was told.
+Dialogue: 0,0:06:40.49,0:06:43.83,flashback,Kurull,0,0,0,,The knowledge and common \Nsense I was taught...
+Dialogue: 0,0:06:43.83,0:06:46.50,flashback,Kurull,0,0,0,,I thought I knew everything \Nthere was to the world.
+Dialogue: 0,0:06:47.84,0:06:49.89,flashback,Kurull,0,0,0,,This is serious! Please listen!
+Dialogue: 0,0:06:49.89,0:06:54.59,flashback,Kagami,0,0,0,,"My worldview has caused \Nme to ignore a lot of things.
+Dialogue: 0,0:06:54.59,0:06:56.53,flashback,Kagami,0,0,0,,So I'm going to learn more."
+Dialogue: 0,0:06:56.53,0:06:57.81,flashback,Kagami,0,0,0,,That sums it up, right?
+Dialogue: 0,0:06:59.10,0:07:01.93,flashback,Kagami,0,0,0,,If you don't know something,\Nyou can always learn.
+Dialogue: 0,0:07:01.93,0:07:04.20,flashback,Kagami,0,0,0,,I'll be happy to help too.
+Dialogue: 0,0:07:08.14,0:07:09.32,flashback,Kurull,0,0,0,,Right!
+Dialogue: 0,0:07:09.58,0:07:11.87,flashback,Kagami,0,0,0,,What say our Priest and our Hero?
+Dialogue: 0,0:07:11.87,0:07:14.06,flashback,Tina,0,0,0,,I'm still in training.
+Dialogue: 0,0:07:14.06,0:07:19.87,flashback,Tina,0,0,0,,But I want to work with Rex-san \Nand the others to raise my level.
+Dialogue: 0,0:07:19.87,0:07:23.89,flashback,Rex,0,0,0,,Like Kurull, I have a lot of \Nthings I still need to learn.
+Dialogue: 0,0:07:23.89,0:07:27.35,flashback,Rex,0,0,0,,So I want to learn at your \Nfeet, Kagami Koji...
+Dialogue: 0,0:07:27.75,0:07:28.70,flashback,Rex,0,0,0,,No...
+Dialogue: 0,0:07:29.44,0:07:30.63,flashback,Rex,0,0,0,,Master!
+Dialogue: 0,0:07:32.68,0:07:34.31,italics,Alice,0,0,0,,I have friends,
+Dialogue: 0,0:07:34.31,0:07:38.93,italics,Alice,0,0,0,,people who will help me achieve\Ncoexistence between demons and humans...
+Dialogue: 0,0:07:38.93,0:07:41.44,italics,Alice,0,0,0,,I wish Dad were here\Nso I could tell him.
+Dialogue: 0,0:07:43.93,0:07:46.26,Default,David,0,0,0,,You seem pleased with yourself.
+Dialogue: 0,0:07:47.59,0:07:49.82,Default,David,0,0,0,,You smile like an angel.
+Dialogue: 0,0:07:51.23,0:07:52.32,Default,Alice,0,0,0,,Who are you?
+Dialogue: 0,0:07:53.61,0:07:59.38,Default,David,0,0,0,,I am David Forlen, a servant \Nof the Hexaldria royal family.
+Dialogue: 0,0:07:57.16,0:07:59.37,role_label,sign,0,0,0,,{\fs14\move(490,-17,490,98,0,2210)}Merchant
+Dialogue: 0,0:07:57.75,0:07:59.37,role_label,sign,0,0,0,,{\fs14\move(490,-17,490,64,0,1620)}David Forlen
+Dialogue: 0,0:07:59.76,0:08:02.62,Default,David,0,0,0,,I have come to collect Princess Kurull.
+Dialogue: 0,0:08:02.62,0:08:05.20,Default,Kagami,0,0,0,,This old guy's a perv!
+Dialogue: 0,0:08:06.12,0:08:07.77,Default,Kagami,0,0,0,,Guards, guards!
+Dialogue: 0,0:08:07.77,0:08:12.80,Default,Kagami,0,0,0,,This guy was leering at a little \Ngirl and smiling like a weirdo!
+Dialogue: 0,0:08:12.80,0:08:14.46,Default,Alice,0,0,0,,What? Kagami-san?!
+Dialogue: 0,0:08:14.46,0:08:16.97,Default,David,0,0,0,,Wh-What are you talking about?!
+Dialogue: 0,0:08:16.97,0:08:19.69,Default,Kagami,0,0,0,,Arrest him at once!
+Dialogue: 0,0:08:19.69,0:08:22.48,Default,Villager C,0,0,0,,A perv? How awful!
+Dialogue: 0,0:08:22.48,0:08:24.51,Default,Villager D,0,0,0,,Don't look! Don't look!
+Dialogue: 0,0:08:24.51,0:08:27.26,Default,Villagers,0,0,0,,Look at him! Disgusting!
+Dialogue: 0,0:08:28.19,0:08:30.43,Default,Guard A,0,0,0,,Will you come with us?
+Dialogue: 0,0:08:30.43,0:08:32.73,Default,David,0,0,0,,N-No! I'm—
+Dialogue: 0,0:08:32.73,0:08:35.46,Default,Guard B,0,0,0,,You can explain back at \Nthe station. Let's go.
+Dialogue: 0,0:08:35.46,0:08:36.98,Default,Kagami,0,0,0,,Hurry, this way!
+Dialogue: 0,0:08:36.98,0:08:40.74,Default,Alice,0,0,0,,He didn't do anything wrong!\NLet him go!
+Dialogue: 0,0:08:46.71,0:08:49.96,Default,Alice,0,0,0,,I know you probably did \Nthat for a reason,
+Dialogue: 0,0:08:50.23,0:08:53.00,Default,Alice,0,0,0,,but I don't think it was \Na nice thing to do.
+Dialogue: 0,0:08:53.00,0:08:55.71,Default,Kagami,0,0,0,,You're so right, I feel kind of bad...
+Dialogue: 0,0:08:56.03,0:08:58.32,Default,Alice,0,0,0,,I'm sorry, David-san.
+Dialogue: 0,0:08:59.57,0:09:01.51,Default,David,0,0,0,,What a surprise.
+Dialogue: 0,0:09:01.51,0:09:04.36,Default,David,0,0,0,,Such a mature girl despite her young age.
+Dialogue: 0,0:09:04.36,0:09:08.52,Default,David,0,0,0,,I can see how you earned \NPrincess Kurull's trust.
+Dialogue: 0,0:09:10.50,0:09:13.43,Default,Rex,0,0,0,,I heard you got in a \Nfight with some guards?
+Dialogue: 0,0:09:13.43,0:09:14.60,Default,Kurull,0,0,0,,David?!
+Dialogue: 0,0:09:17.16,0:09:19.49,Default,David,0,0,0,,Your Highness, it's been too long!
+Dialogue: 0,0:09:19.49,0:09:23.61,Default,David,0,0,0,,You remain as beautiful as a \Nflower blooming in a wasteland!
+Dialogue: 0,0:09:23.98,0:09:25.78,Default,David,0,0,0,,I want to lick you all over!
+Dialogue: 0,0:09:26.07,0:09:29.29,Default,Tina,0,0,0,,You know some unusual \Ngentlemen, don't you?
+Dialogue: 0,0:09:29.29,0:09:30.67,Default,Rex,0,0,0,,Um, well...
+Dialogue: 0,0:09:30.67,0:09:32.93,Default,Rex,0,0,0,,David-dono is just like that.
+Dialogue: 0,0:09:32.93,0:09:35.29,Default,Rex,0,0,0,,He means well, but it comes \Nout in the worst ways...
+Dialogue: 0,0:09:35.58,0:09:38.62,Default,Kagami,0,0,0,,See? He's a total perv.
+Dialogue: 0,0:09:41.10,0:09:45.31,Default,Kurull,0,0,0,,David. Did you really come \Nhere to bring me back?
+Dialogue: 0,0:09:45.31,0:09:48.41,Default,David,0,0,0,,Yes. I came here on orders \Nfrom His Majesty.
+Dialogue: 0,0:09:48.41,0:09:50.55,Default,David,0,0,0,,I wish to see if it's true
+Dialogue: 0,0:09:50.55,0:09:54.48,Default,David,0,0,0,,that you abandoned your Demon King \Nhunt and chose to stay in this town.
+Dialogue: 0,0:09:54.48,0:09:56.32,Default,David,0,0,0,,The Priest, Tina-sama.
+Dialogue: 0,0:09:56.32,0:09:59.73,Default,David,0,0,0,,The Villager who seduced away \NPrincess Kurull, Kagami-sama.
+Dialogue: 0,0:09:59.73,0:10:03.32,Default,David,0,0,0,,And his companion, Alice-sama...
+Dialogue: 0,0:10:03.62,0:10:04.83,Default,David,0,0,0,,wasn't it?
+Dialogue: 0,0:10:04.83,0:10:06.45,Default,Alice,0,0,0,,Y-Yeah...
+Dialogue: 0,0:10:06.76,0:10:12.22,Default,David,0,0,0,,The Demon King has gone missing, thus \Nyou have called off your hunt...
+Dialogue: 0,0:10:12.22,0:10:15.15,Default,David,0,0,0,,But our reports also mentioned
+Dialogue: 0,0:10:15.15,0:10:18.96,Default,David,0,0,0,,you were keeping up your training and \Nworking daily towards a certain goal.
+Dialogue: 0,0:10:18.96,0:10:21.39,Default,David,0,0,0,,That's what I came to check in about.
+Dialogue: 0,0:10:22.70,0:10:27.98,Default,David,0,0,0,,If this serves your primary service \Nas a Sage, to hunt the Demon King,
+Dialogue: 0,0:10:27.98,0:10:30.31,Default,David,0,0,0,,then I will not take you back with me.
+Dialogue: 0,0:10:30.66,0:10:33.82,Default,Kurull,0,0,0,,W-We haven't given up!
+Dialogue: 0,0:10:33.82,0:10:39.48,Default,Kurull,0,0,0,,Rex-san and I are defeating lots of \Nmonsters while carrying out quests,
+Dialogue: 0,0:10:39.48,0:10:43.57,Default,Kurull,0,0,0,,practicing hard, and earning \Nmoney to buy better equipment!
+Dialogue: 0,0:10:43.57,0:10:48.02,Default,Kurull,0,0,0,,Kagami-san has reached level 999.
+Dialogue: 0,0:10:48.02,0:10:50.70,Default,Kurull,0,0,0,,We're learning from him to grow stronger.
+Dialogue: 0,0:10:50.70,0:10:55.83,Default,Kurull,0,0,0,,My drive to do my duty as a \NSage has never wavered once.
+Dialogue: 0,0:10:55.83,0:10:58.23,Default,Kurull,0,0,0,,Tell my father that as well!
+Dialogue: 0,0:10:58.23,0:11:00.09,italics,Tina,0,0,0,,Nice excuse!
+Dialogue: 0,0:11:00.71,0:11:03.60,Default,David,0,0,0,,You have made your thinking \Nclear, Highness.
+Dialogue: 0,0:11:03.60,0:11:05.29,Default,David,0,0,0,,It is truly excellent.
+Dialogue: 0,0:11:05.29,0:11:07.30,Default,David,0,0,0,,But regarding Kagami-sama...
+Dialogue: 0,0:11:07.30,0:11:11.09,Default,David,0,0,0,,I have heard tell of your \Nexploits in Salmaria.
+Dialogue: 0,0:11:11.37,0:11:16.37,Default,David,0,0,0,,Until I saw it for myself, I could not \Nbelieve you were a mere Villager.
+Dialogue: 0,0:11:16.37,0:11:22.19,Default,David,0,0,0,,But... with power like yours, could \Nyou not easily defeat the Demon King?
+Dialogue: 0,0:11:24.65,0:11:27.74,Default,Kagami,0,0,0,,You idiot! What do you \Nthink a Villager is?!
+Dialogue: 0,0:11:28.66,0:11:32.34,Default,Kagami,0,0,0,,In Salmaria, I just barely \Nbeat that guy with buff spells
+Dialogue: 0,0:11:32.34,0:11:35.65,Default,Kagami,0,0,0,,and potions and major help from everyone!
+Dialogue: 0,0:11:35.65,0:11:39.71,Default,Kagami,0,0,0,,And I wasn't even fighting the Demon \NKing, but his number one lackey!
+Dialogue: 0,0:11:41.49,0:11:44.94,Default,Kagami,0,0,0,,Look, I wanna defeat the Demon \NKing as much as anyone!
+Dialogue: 0,0:11:44.94,0:11:48.17,Default,Kagami,0,0,0,,That's why we need to make \Nmoney to get better gear,
+Dialogue: 0,0:11:48.17,0:11:50.32,Default,Kagami,0,0,0,,and give Kurull's party \Na lot of training!
+Dialogue: 0,0:11:50.32,0:11:51.61,Default,Kagami,0,0,0,,You got a problem with that?!
+Dialogue: 0,0:11:51.61,0:11:53.79,Default,David,0,0,0,,Is that the story, then?
+Dialogue: 0,0:11:53.79,0:11:59.78,Default,David,0,0,0,,Then I shall assist you while \Nwatching over Princess Kurull.
+Dialogue: 0,0:12:00.65,0:12:01.94,Default,Tina,0,0,0,,Assist us?
+Dialogue: 0,0:12:04.55,0:12:06.70,Default,Kagami,0,0,0,,To keep an eye on us, right?
+Dialogue: 0,0:12:06.70,0:12:10.30,Default,David,0,0,0,,I've heard you're recruiting staff.
+Dialogue: 0,0:12:10.30,0:12:12.37,Default,David,0,0,0,,Could I have a look?
+Dialogue: 0,0:12:12.37,0:12:14.13,Default,Alice,0,0,0,,This?
+Dialogue: 0,0:12:21.05,0:12:23.45,Default,David,0,0,0,,Leave this to me.
+Dialogue: 0,0:12:27.83,0:12:32.13,Default,Kagami,0,0,0,,Just a little change to the flyer \Nhas this may people showing up...
+Dialogue: 0,0:12:32.42,0:12:37.88,Default,David,0,0,0,,I merely emphasized the flexibility \Nin training period, the kinds of work,
+Dialogue: 0,0:12:37.88,0:12:41.65,Default,David,0,0,0,,the hours, as well as the \Nsafety of the workplace.
+Dialogue: 0,0:12:41.93,0:12:45.89,Default,Kagami,0,0,0,,So I was right about the \N"cozy workplace" part...
+Dialogue: 0,0:12:45.89,0:12:48.58,Default,Takako,0,0,0,,Oh, do they all want to work for us?
+Dialogue: 0,0:12:48.58,0:12:50.07,Default,Takako,0,0,0,,Remarkable!
+Dialogue: 0,0:12:50.07,0:12:52.12,Default,Kagami,0,0,0,,Hey, Takako-chan.
+Dialogue: 0,0:12:52.12,0:12:54.04,Default,Kagami,0,0,0,,It's all thanks to this guy.
+Dialogue: 0,0:12:54.34,0:12:56.64,Default,Kagami,0,0,0,,This is David, Kurull's servant.
+Dialogue: 0,0:12:56.64,0:12:59.51,Default,Kagami,0,0,0,,He'll be helping us out for a while.
+Dialogue: 0,0:13:01.54,0:13:04.80,italics,Takako,0,0,0,,A mature, competent man!
+Dialogue: 0,0:13:04.80,0:13:06.18,italics,Takako,0,0,0,,I like him!
+Dialogue: 0,0:13:06.18,0:13:09.67,Default,Takako,0,0,0,,I'm Takako. I look forward \Nto working with you!
+Dialogue: 0,0:13:11.79,0:13:14.22,Default,Rex,0,0,0,,Please help us, Master...
+Dialogue: 0,0:13:14.22,0:13:17.95,Default,Kagami,0,0,0,,You should probably keep \Nan eye on that guy.
+Dialogue: 0,0:13:18.77,0:13:24.39,Default,Kagami,0,0,0,,Don't you think it's odd that he's just \Nmonitoring us to check Kurull's reasoning?
+Dialogue: 0,0:13:24.81,0:13:28.64,Default,Rex,0,0,0,,David-dono has served the royal family \Nsince before Kurull was born.
+Dialogue: 0,0:13:28.64,0:13:32.03,Default,Rex,0,0,0,,I'm sure he sees her as family \Nand wants to be with her.
+Dialogue: 0,0:13:32.03,0:13:33.40,Default,Kagami,0,0,0,,Maybe so.
+Dialogue: 0,0:13:33.40,0:13:36.91,Default,Kagami,0,0,0,,But what if he has some other goal?
+Dialogue: 0,0:13:38.45,0:13:40.43,Default,Kagami,0,0,0,,In any case, just be careful.
+Dialogue: 0,0:13:40.43,0:13:43.35,Default,Kagami,0,0,0,,Especially around Alice and Menow.
+Dialogue: 0,0:13:47.09,0:13:53.10,place_label,sign,0,0,0,,{\c&H1F1E20&\pos(582.666,151)}Cave of\NTrials
+Dialogue: 0,0:13:48.38,0:13:53.10,place_label,sign,0,0,0,,{\fad(448,0)\c&H1F1E20&\pos(536.666,310)}2 Days to\NCasino Opening
+Dialogue: 0,0:13:50.71,0:13:53.10,Default,Rex,0,0,0,,{\an8}Kurull! Enhancement magic, please!
+Dialogue: 0,0:13:53.10,0:13:54.21,Default,Kurull,0,0,0,,Right!
+Dialogue: 0,0:13:58.85,0:14:00.81,sign_generic,sign,0,0,0,,{\fad(363,0)\fnArial Black\c&HEEEEEE&\pos(579.334,255.001)}Varsak\NMage
+Dialogue: 0,0:14:01.00,0:14:02.89,Default,Rex,0,0,0,,Take my fist!
+Dialogue: 0,0:14:02.89,0:14:06.69,Default,Rex,0,0,0,,A flurry of punches that \Nexceeds even a Monk's!
+Dialogue: 0,0:14:08.59,0:14:10.86,Default,Rex,0,0,0,,What are you doing, Master?!
+Dialogue: 0,0:14:10.86,0:14:12.36,Default,Kagami,0,0,0,,Try again.
+Dialogue: 0,0:14:12.36,0:14:15.23,Default,Kagami,0,0,0,,If you buff your stats first, \Nthere's no point.
+Dialogue: 0,0:14:15.23,0:14:18.97,Default,Rex,0,0,0,,But I'm level 91!
+Dialogue: 0,0:14:18.97,0:14:22.25,Default,Rex,0,0,0,,I'll still get experience \Nfor fighting a varsak mage!
+Dialogue: 0,0:14:22.25,0:14:26.38,Default,Kagami,0,0,0,,Yeah, but the bigger a \Ndisadvantage you're at,
+Dialogue: 0,0:14:26.38,0:14:29.89,Default,Kagami,0,0,0,,the bigger the experience bonus you get.
+Dialogue: 0,0:14:30.26,0:14:33.17,Default,Kagami,0,0,0,,First rule of levels and experience:
+Dialogue: 0,0:14:33.17,0:14:37.40,Default,Kagami,0,0,0,,your level goes up when you hit \Na certain amount of experience.
+Dialogue: 0,0:14:37.40,0:14:43.51,Default,Kagami,0,0,0,,Second rule: you get experience from \Ndefeating monsters higher level than you.
+Dialogue: 0,0:14:43.51,0:14:46.73,Default,Kagami,0,0,0,,Third rule: even if a monster \Nis a lower level than you,
+Dialogue: 0,0:14:46.73,0:14:49.28,Default,Kagami,0,0,0,,if your stats are worse than theirs,
+Dialogue: 0,0:14:49.28,0:14:52.54,Default,Kagami,0,0,0,,you'll still get experience \Nas if they were higher-level.
+Dialogue: 0,0:14:52.78,0:14:55.15,Default,Kagami,0,0,0,,Put simply, the bigger the \Ndifference in your abilities—
+Dialogue: 0,0:14:55.15,0:14:56.88,Default,Kagami,0,0,0,,the more of a disadvantage you're at—
+Dialogue: 0,0:14:56.88,0:15:00.96,Default,Kagami,0,0,0,,the more experience you'll get, \Nand the faster you'll level up.
+Dialogue: 0,0:15:00.96,0:15:04.20,Default,Rex,0,0,0,,I knew that, but I guess \NI hadn't internalized it.
+Dialogue: 0,0:15:04.20,0:15:07.67,Default,Kagami,0,0,0,,Just fight without relying on buffs.
+Dialogue: 0,0:15:07.67,0:15:09.84,Default,Kagami,0,0,0,,If you get in trouble, I'll save you,
+Dialogue: 0,0:15:09.84,0:15:12.81,Default,Kagami,0,0,0,,so get used to fighting at a \Ndisadvantage while you can.
+Dialogue: 0,0:15:12.81,0:15:13.97,Default,Rex,0,0,0,,Understood!
+Dialogue: 0,0:15:13.97,0:15:18.38,Default,Kagami,0,0,0,,I'm a Villager, so my innate\Ntalent for combat,
+Dialogue: 0,0:15:18.38,0:15:21.85,Default,Kagami,0,0,0,,that is, my base stats, \Nare incredibly low.
+Dialogue: 0,0:15:21.85,0:15:24.47,Default,Kagami,0,0,0,,But Rex, you're a Hero.
+Dialogue: 0,0:15:24.78,0:15:28.60,Default,Kagami,0,0,0,,Your base stats are higher \Nthan those of any other role.
+Dialogue: 0,0:15:28.60,0:15:31.21,Default,Kagami,0,0,0,,You'll be stronger than \Nanyone in the end.
+Dialogue: 0,0:15:31.21,0:15:33.06,Default,Rex,0,0,0,,I'm going to become strong!
+Dialogue: 0,0:15:36.12,0:15:37.19,Default,Rex,0,0,0,,How d'ya like that?!
+Dialogue: 0,0:15:40.85,0:15:43.04,Default,Rex,0,0,0,,Ow, ow, ow, ow!
+Dialogue: 0,0:15:42.42,0:15:43.80,top,Kurull,0,0,0,,Rex-san!
+Dialogue: 0,0:15:43.04,0:15:45.30,Default,Rex,0,0,0,,Help me!
+Dialogue: 0,0:15:46.92,0:15:49.72,Default,Alice,0,0,0,,Here, a potion! Hang in there!
+Dialogue: 0,0:15:49.72,0:15:51.13,Default,Rex,0,0,0,,Thanks...
+Dialogue: 0,0:15:51.13,0:15:53.81,Default,Kagami,0,0,0,,You're not gonna beat 'em in one hit.
+Dialogue: 0,0:15:53.81,0:15:57.67,Default,Kagami,0,0,0,,Keep your guard up and \Nkeep doing hit-and-runs.
+Dialogue: 0,0:16:01.16,0:16:02.37,Default,Rex,0,0,0,,All right!
+Dialogue: 0,0:16:08.70,0:16:11.81,Default,Rex,0,0,0,,Kurull... healing spell...
+Dialogue: 0,0:16:11.81,0:16:13.07,Default,Kurull,0,0,0,,Right!
+Dialogue: 0,0:16:18.66,0:16:23.41,Default,Kurull,0,0,0,,Um, you really just want \Nme focused on healing?
+Dialogue: 0,0:16:23.41,0:16:25.89,Default,Kagami,0,0,0,,You're not struggling \Nwith level-gaining yet,
+Dialogue: 0,0:16:25.89,0:16:28.00,Default,Kagami,0,0,0,,so it's okay for you \Nto gradually improve.
+Dialogue: 0,0:16:28.00,0:16:32.47,Default,Kurull,0,0,0,,I was level 42 when I \Nfirst left the capital.
+Dialogue: 0,0:16:32.47,0:16:36.39,Default,Kurull,0,0,0,,Now I'm 45. I've only \Ngained three levels!
+Dialogue: 0,0:16:36.39,0:16:37.73,Default,David,0,0,0,,Princess Kurull.
+Dialogue: 0,0:16:38.39,0:16:43.24,Default,David,0,0,0,,I believe that Kagami-sama \Nis worried about you.
+Dialogue: 0,0:16:43.85,0:16:47.06,Default,David,0,0,0,,Sage is not a role for the front lines.
+Dialogue: 0,0:16:47.06,0:16:51.03,Default,David,0,0,0,,Like Priest and Mage, they take \Ngreat damage from enemy attacks.
+Dialogue: 0,0:16:51.03,0:16:54.28,Default,David,0,0,0,,And from what Kagami-sama has said,
+Dialogue: 0,0:16:54.28,0:16:57.55,Default,David,0,0,0,,fighting monsters more powerful \Nthan you is quite dangerous.
+Dialogue: 0,0:16:57.55,0:17:00.84,Default,David,0,0,0,,It will bring you suffering \Nyou cannot avoid.
+Dialogue: 0,0:17:00.84,0:17:03.14,Default,Kagami,0,0,0,,I guess, since you're a girl,
+Dialogue: 0,0:17:03.14,0:17:07.76,Default,Kagami,0,0,0,,I don't wanna put you through pain \Nand scares you can't handle, y'know?
+Dialogue: 0,0:17:08.32,0:17:09.69,Default,Rex,0,0,0,,Master!
+Dialogue: 0,0:17:09.69,0:17:12.66,Default,Rex,0,0,0,,That's not how you treat me at all!
+Dialogue: 0,0:17:12.66,0:17:14.43,Default,Kagami,0,0,0,,'Cause you're a guy, I guess.
+Dialogue: 0,0:17:14.43,0:17:17.35,Default,Kurull,0,0,0,,My gender is irrelevant!
+Dialogue: 0,0:17:17.35,0:17:21.48,Default,Kurull,0,0,0,,I want you to help me to reach level 200!
+Dialogue: 0,0:17:21.48,0:17:23.05,Default,Kagami,0,0,0,,R-Right...
+Dialogue: 0,0:17:23.31,0:17:24.89,Default,Kurull,0,0,0,,Promise me!
+Dialogue: 0,0:17:24.89,0:17:28.03,Default,Kagami,0,0,0,,S-Sure. I promise.
+Dialogue: 0,0:17:29.19,0:17:32.65,Default,David,0,0,0,,Kagami-sama is an excellent \Ncombat teacher,
+Dialogue: 0,0:17:32.65,0:17:35.94,Default,David,0,0,0,,but he doesn't seem to know how \Nto manage the female heart.
+Dialogue: 0,0:17:36.29,0:17:38.36,Default,David,0,0,0,,Level 999...
+Dialogue: 0,0:17:38.36,0:17:42.57,Default,David,0,0,0,,It is impressive that you reached \Nsuch strength at your young age.
+Dialogue: 0,0:17:42.57,0:17:46.87,Default,David,0,0,0,,I am curious.\NHow did you become so strong?
+Dialogue: 0,0:17:46.87,0:17:49.85,Default,Kagami,0,0,0,,It's a long story,\Nso I'll spare you for now.
+Dialogue: 0,0:17:49.85,0:17:51.97,Default,Kagami,0,0,0,,Let's just say I have my reasons.
+Dialogue: 0,0:17:52.21,0:17:53.89,Default,David,0,0,0,,Do you, now?
+Dialogue: 0,0:17:53.89,0:17:57.34,Default,David,0,0,0,,At the very least, it doesn't \Nappear that you did it for money.
+Dialogue: 0,0:17:57.34,0:18:00.93,Default,David,0,0,0,,Under these circumstances, I feel I \Ncan trust Princess Kurull to you.
+Dialogue: 0,0:18:00.93,0:18:02.26,Default,David,0,0,0,,It is a relief.
+Dialogue: 0,0:18:02.26,0:18:05.71,Default,Kagami,0,0,0,,No Villager just gets \Nstrong for money, man.
+Dialogue: 0,0:18:05.71,0:18:07.49,Default,Kagami,0,0,0,,It's way too dangerous.
+Dialogue: 0,0:18:07.73,0:18:13.30,Default,David,0,0,0,,No, most of those who work hard to \Nraise their levels and become stronger
+Dialogue: 0,0:18:13.30,0:18:16.42,Default,David,0,0,0,,seek to defeat stronger \Nmonsters, earn more money,
+Dialogue: 0,0:18:16.42,0:18:17.99,Default,David,0,0,0,,and live an easy life.
+Dialogue: 0,0:18:17.99,0:18:23.67,Default,Alice,0,0,0,,So the stronger the monsters, \Nthe more money you can get?
+Dialogue: 0,0:18:23.67,0:18:27.74,Default,Kagami,0,0,0,,Yeah. The higher the level the \Nmonster, the more money it drops.
+Dialogue: 0,0:18:28.30,0:18:30.12,Default,Kagami,0,0,0,,Remember the hellcrows?
+Dialogue: 0,0:18:31.38,0:18:35.74,Default,Kagami,0,0,0,,There are some special rare monsters \Nthat drop more than you'd expect,
+Dialogue: 0,0:18:35.74,0:18:38.84,Default,Kagami,0,0,0,,but there's no info on \Nwhere you can find them.
+Dialogue: 0,0:18:41.33,0:18:43.54,italics,Alice,0,0,0,,I read in a book in the \NDemon King's castle
+Dialogue: 0,0:18:43.54,0:18:46.13,italics,Alice,0,0,0,,about the highest-level \Nmonster in the world,
+Dialogue: 0,0:18:46.13,0:18:49.50,italics,Alice,0,0,0,,which was as strong as the \NDemon King himself...
+Dialogue: 0,0:18:50.39,0:18:54.97,italics,Alice,0,0,0,,How much money would we \Nget for defeating it?
+Dialogue: 0,0:18:54.97,0:18:58.14,Default,Kagami,0,0,0,,Still, I'm genuinely grateful to you.
+Dialogue: 0,0:18:58.14,0:19:01.95,Default,Kagami,0,0,0,,Our casino's set to open in two days, and, \Nthanks to you, we're going to make it.
+Dialogue: 0,0:19:01.95,0:19:06.13,Default,David,0,0,0,,Not at all. It is the result of \NTakako-sama's tireless efforts.
+Dialogue: 0,0:19:06.36,0:19:08.67,Default,David,0,0,0,,To entrust that work not \Njust to one's staff,
+Dialogue: 0,0:19:08.67,0:19:12.62,Default,David,0,0,0,,but to show respect to all \Nby working tirelessly...
+Dialogue: 0,0:19:12.62,0:19:16.92,Default,David,0,0,0,,He is truly a man among men.
+Dialogue: 0,0:19:16.92,0:19:18.92,Default,Alice,0,0,0,,Takako-san's a woman, though!
+Dialogue: 0,0:19:21.79,0:19:23.09,Default,David,0,0,0,,A woman?
+Dialogue: 0,0:19:23.38,0:19:27.09,Default,David,0,0,0,,Then the way she casually touched \Nmy shoulder while we were working,
+Dialogue: 0,0:19:27.09,0:19:28.85,Default,David,0,0,0,,put her arms around my waist,
+Dialogue: 0,0:19:28.85,0:19:32.95,Default,David,0,0,0,,or patted my butt to motivate me...
+Dialogue: 0,0:19:32.95,0:19:35.31,Default,Kagami,0,0,0,,She was probably hitting on you, yeah.
+Dialogue: 0,0:19:37.06,0:19:42.83,Default,Kagami,0,0,0,,Yeah, being single does lead to \Nwomen getting fixated on you...
+Dialogue: 0,0:19:42.83,0:19:46.55,Default,Kagami,0,0,0,,Maybe I'd better find \Na wife of my own soon.
+Dialogue: 0,0:19:46.55,0:19:50.11,Default,Alice,0,0,0,,No worries there! You have me!
+Dialogue: 0,0:19:50.36,0:19:53.20,Default,Kagami,0,0,0,,If I'm single in ten years, maybe.
+Dialogue: 0,0:19:55.12,0:19:58.93,Default,Kurull,0,0,0,,If you're single in ten years, \Nyou'll marry Alice-chan?!
+Dialogue: 0,0:19:58.93,0:20:01.29,Default,Rex,0,0,0,,Kurull... healing...
+Dialogue: 0,0:20:01.29,0:20:03.92,Default,Kurull,0,0,0,,What are you thinking, Kagami-san?!
+Dialogue: 0,0:20:03.92,0:20:06.17,Default,Kagami,0,0,0,,Look, I said in ten years.
+Dialogue: 0,0:20:06.17,0:20:09.01,Default,Kagami,0,0,0,,And only if I {\i1}literally{\i0} \Ncan't find anyone else...
+Dialogue: 0,0:20:09.01,0:20:10.26,Default,Rex,0,0,0,,Kurull...
+Dialogue: 0,0:20:10.26,0:20:12.97,Default,Kurull,0,0,0,,You're in your twenties \Nright now, aren't you?
+Dialogue: 0,0:20:12.97,0:20:16.60,Default,Kurull,0,0,0,,In ten years, you'll be an \Nold man in your thirties!
+Dialogue: 0,0:20:16.60,0:20:19.46,Default,Kurull,0,0,0,,I could not allow poor \NAlice-chan to subject herself
+Dialogue: 0,0:20:19.46,0:20:23.07,Default,Kurull,0,0,0,,to such a self-serving \NMay-December romance!
+Dialogue: 0,0:20:23.07,0:20:24.32,Default,Kagami,0,0,0,,Wait, {\i1}that's{\i0} the problem?
+Dialogue: 0,0:20:24.32,0:20:26.58,Default,Alice,0,0,0,,I don't mind at all!
+Dialogue: 0,0:20:26.58,0:20:27.69,Default,Kurull,0,0,0,,It's unacceptable!
+Dialogue: 0,0:20:27.96,0:20:32.78,Default,Kurull,0,0,0,,Listen. There's an old saying. "Life \Nis short, so fall in love, maidens"...
+Dialogue: 0,0:20:40.59,0:20:43.13,Default,Rex,0,0,0,,I can't believe it was that hard.
+Dialogue: 0,0:20:43.96,0:20:46.26,Default,Rex,0,0,0,,You're amazing, Master.
+Dialogue: 0,0:20:46.26,0:20:48.58,Default,Rex,0,0,0,,This very nearly broke me.
+Dialogue: 0,0:20:48.58,0:20:52.73,Default,Kagami,0,0,0,,I think that particular issue \Nwas Kurull's fault, though...
+Dialogue: 0,0:20:52.73,0:20:54.43,Default,Kurull,0,0,0,,I'm so very sorry!
+Dialogue: 0,0:20:54.43,0:20:57.89,Default,Alice,0,0,0,,I wish I could use healing magic too.
+Dialogue: 0,0:20:57.89,0:20:59.49,Default,Alice,0,0,0,,I'm sorry, Rex-san.
+Dialogue: 0,0:20:59.49,0:21:00.98,Default,Rex,0,0,0,,Hey, it's no problem.
+Dialogue: 0,0:21:00.98,0:21:02.71,Default,Rex,0,0,0,,You gave me all those potions.
+Dialogue: 0,0:21:02.71,0:21:04.58,Default,Rex,0,0,0,,I really appreciate the help.
+Dialogue: 0,0:21:05.99,0:21:08.57,Default,Kagami,0,0,0,,So, how's your experience?
+Dialogue: 0,0:21:10.33,0:21:12.54,Default,Rex,0,0,0,,Amazing. I got so much!
+Dialogue: 0,0:21:12.54,0:21:16.55,Default,Rex,0,0,0,,Is that how you reached \Nyour current level?
+Dialogue: 0,0:21:16.55,0:21:21.15,Default,Kagami,0,0,0,,In my case, the first skill \NI got was Auto-Revive.
+Dialogue: 0,0:21:21.15,0:21:24.62,Default,Kurull,0,0,0,,You get skills every \Nhundred levels, right?
+Dialogue: 0,0:21:24.91,0:21:31.68,Default,Kurull,0,0,0,,The skills of yours we know of are \NAuto-Revive, Limit Breaker, and...
+Dialogue: 0,0:21:31.68,0:21:33.89,Default,Rex,0,0,0,,The One Who Challenges God.
+Dialogue: 0,0:21:34.38,0:21:36.68,Default,Rex,0,0,0,,What are your other seven skills?
+Dialogue: 0,0:21:36.68,0:21:39.60,Default,Kagami,0,0,0,,It's not like I'm actively hiding them...
+Dialogue: 0,0:21:39.60,0:21:41.64,Default,Kagami,0,0,0,,But they're not really worth sharing.
+Dialogue: 0,0:21:42.23,0:21:45.25,Default,Rex,0,0,0,,I understand. I am curious, though.
+Dialogue: 0,0:21:46.36,0:21:48.77,Default,Kagami,0,0,0,,Okay, if you insist.
+Dialogue: 0,0:21:56.92,0:22:00.27,Default,Kagami,0,0,0,,That represents five of \Nmy other seven skills.
+Dialogue: 0,0:22:01.08,0:22:04.09,Default,Rex,0,0,0,,How exactly was that a skill?
+Dialogue: 0,0:22:04.09,0:22:05.85,Default,Kagami,0,0,0,,I'll give you a hint.
+Dialogue: 0,0:22:12.46,0:22:14.27,Default,Rex,0,0,0,,I still don't follow.
+Dialogue: 0,0:22:18.39,0:22:25.90,poster,sign,0,0,0,,{\fnGeorgia\fs16\c&H425262&\move(317,60,317,-320,0,7510)}Skills\N\N\N\N\N\N\N\N\NAuto-Revive\N\N\N\N\NSuper Finger\N\N\N\N\NHyper Finger\N\N\N\N\N\NUltra Finger\N\N\N\N\NMiracle Finger\N\N\N\N\N\NPerfect Finger\N\N\N\N\N\NExotic Full Burst Act 5\N\N\N\N\N\NReverse\N\N\N\N\NLimit Breaker\N\N\N\N\N\NThe One Who Challenges God
+Dialogue: 1,0:22:18.40,0:22:21.75,Default,Alice,0,0,0,,Um... lots of "finger" skills there, huh?
+Dialogue: 1,0:22:21.75,0:22:24.01,Default,Kurull,0,0,0,,"Exotic Full Burst"?
+Dialogue: 1,0:22:24.01,0:22:25.90,Default,Kurull,0,0,0,,That sounds very impressive. \NWhat does it do?
+Dialogue: 0,0:22:25.90,0:22:29.36,Default,Kagami,0,0,0,,Hold your horses. I'll show \Nyou each one in turn.
+Dialogue: 0,0:22:29.90,0:22:31.36,role_label,sign,0,0,0,,{\fad(157,0)\pos(467.333,168.667)\c&H4F5F6E&}Super Finger\N\N\N{\b0\fs15}Increase the flicking power of fingers.
+Dialogue: 0,0:22:31.66,0:22:34.60,Default,Kurull,0,0,0,,How much stronger does it make them?
+Dialogue: 0,0:22:34.60,0:22:37.86,Default,Kagami,0,0,0,,I can flick one finger \Nwith the power of two.
+Dialogue: 0,0:22:38.89,0:22:40.74,Default,David,0,0,0,,Quite unimpressive.
+Dialogue: 0,0:22:41.10,0:22:49.68,role_label,sign,0,0,0,,{\c&H4F5F6E&\move(459.333,146,459.333,-20,0,8580)}Super Finger{\fs10}\N\N\N\N\N\N{\b0\fs12\t(381,510,\alpha&HFF&)}Increase the flicking power of fingers.
+Dialogue: 0,0:22:41.62,0:22:50.61,role_label,sign,0,0,0,,{\fad(157,0)\c&H4F5F6E&\move(465.333,188.001,465.333,13,0,8957)}Hyper Finger{\fs10}\N\N\N\N\N\N{\b0\fs12\t(2363,2492,\alpha&HFF&)}Further increases the flicking power of fingers.
+Dialogue: 0,0:22:44.13,0:22:50.61,role_label,sign,0,0,0,,{\fad(157,0)\c&H4F5F6E&\move(471.333,188.001,471.333,15,0,8957)}Ultra Finger{\fs10}\N\N\N\N\N\N{\b0\fs12\t(2356,2485,\alpha&HFF&)}Further increases the flicking power of fingers.
+Dialogue: 0,0:22:46.63,0:22:50.61,role_label,sign,0,0,0,,{\fad(157,0)\c&H4F5F6E&\move(482.333,193.001,482.333,18,0,8957)}Miracle Finger{\fs9.5}\N\N\N\N\N\N\N{\fs12\b0\t(2316,2446,\alpha&HFF&)}Fingers don't hurt when flicking.
+Dialogue: 0,0:22:49.09,0:22:50.61,role_label,sign,0,0,0,,{\fad(157,0)\c&H4F5F6E&\move(488.333,197.001,488.333,20,0,8957)}Perfect Finger{\fs9}\N\N\N\N\N\N\N{\fs12\b0}Never misses when flicking under any circumstances.
+Dialogue: 0,0:22:50.83,0:22:55.72,Default,Rex,0,0,0,,So that's why you flicked that pebble \Nat them while reclining on the ground?
+Dialogue: 0,0:22:55.72,0:22:57.33,Default,Kagami,0,0,0,,You see now, right?
+Dialogue: 0,0:22:57.33,0:23:00.44,Default,Kagami,0,0,0,,How I felt until I reached level 600...
+Dialogue: 0,0:23:00.44,0:23:05.05,Default,Alice,0,0,0,,But after that, you learned a \Nskill with a really cool name!
+Dialogue: 0,0:23:05.05,0:23:08.25,Default,Alice,0,0,0,,It must have made all your \Nwork feel worthwhile!
+Dialogue: 0,0:23:06.45,0:23:13.72,role_label,Sign,0,0,0,,{\c&H4F5F6E&\pos(478,21.667)}Miracle Finger
+Dialogue: 0,0:23:06.45,0:23:13.72,role_label,Sign,0,0,0,,{\c&H4F5F6E&\pos(486.667,74)}Perfect Finger{\fs9}\N\N\N\N\N\N\N{\fs12\b0\t(1557,1728,\alpha&HFF&)}Never misses when flicking under any circumstances.
+Dialogue: 0,0:23:08.16,0:23:13.72,role_label,Sign,0,0,0,,{\fad(157,0)\c&H4F5F6E&\pos(454.666,134.667)}Exotic Full Burst Act 5{\fs10}\N\N\N\N\N{\b0\fs12\t(2433,2479,\alpha&HFF&)}Has a cool name.
+Dialogue: 0,0:23:10.66,0:23:13.72,role_label,Sign,0,0,0,,{\fs24\fad(157,0)\c&H4F5F6E&\pos(379.999,178)}Reverse
+Dialogue: 0,0:23:10.66,0:23:13.72,role_label,Sign,0,0,0,,{\an1\fad(157,0)\c&H4F5F6E&\b0\fs9\pos(227.999,238.666)}The lower your level, the more techniques and spells you can use with no cost.\NThe higher your level gets, the fewer powerful techniques and spells you can use.
+Dialogue: 0,0:23:15.57,0:23:18.12,Default,Kagami,0,0,0,,At level 700, I fell into despair.
+Dialogue: 0,0:23:18.12,0:23:21.43,Default,Kagami,0,0,0,,At level 800, I thought it was all over.
+Dialogue: 0,0:23:21.43,0:23:24.35,Default,Rex,0,0,0,,I didn't know there were skills \Nthat made you weaker...
+Dialogue: 0,0:23:24.35,0:23:26.82,Default,Rex,0,0,0,,So that's why you always use Charge Blow?
+Dialogue: 0,0:23:26.82,0:23:30.09,Default,Rex,0,0,0,,And why you can't use any spells either?
+Dialogue: 0,0:23:30.31,0:23:33.06,Default,Kagami,0,0,0,,I had almost no mana \Nfrom the start anyway,
+Dialogue: 0,0:23:33.06,0:23:35.61,Default,Kagami,0,0,0,,so it was fine that I \Ncouldn't cast spells.
+Dialogue: 0,0:23:35.61,0:23:36.98,Default,Kagami,0,0,0,,But, you know...
+Dialogue: 0,0:23:37.96,0:23:41.35,Default,Kagami,0,0,0,,Rex, you have dreams.
+Dialogue: 0,0:23:41.35,0:23:43.10,Default,Kagami,0,0,0,,You have potential.
+Dialogue: 0,0:23:43.10,0:23:47.35,Default,Kagami,0,0,0,,I hope that, unlike me, you \Nget a skill you can use...
+Dialogue: 0,0:23:48.09,0:23:49.39,Default,Kagami,0,0,0,,without jumping through hoops.
+
