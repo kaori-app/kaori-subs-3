@@ -1,0 +1,545 @@
+[Script Info]
+Title: [Erai-raws]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,0
+Style: top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,10,10,18,0
+Style: italicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,10,10,18,0
+Style: sign_generic,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,10,10,10,1
+Style: stats,Verdana,20,&H00FDFFDE,&H000000FF,&H00C3D297,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.25,0:00:03.71,Default,Laide,0,0,0,,My king, it's time you made a decision!
+Dialogue: 0,0:00:03.71,0:00:05.67,Default,Laide,0,0,0,,Now is the time to use your might as a hero
+Dialogue: 0,0:00:05.92,0:00:08.88,Default,Laide,0,0,0,,to make those filthy winged cretins behave!
+Dialogue: 0,0:00:08.88,0:00:10.40,Default,Siegel,0,0,0,,We should exile them!
+Dialogue: 0,0:00:10.40,0:00:13.41,Default,Aides,0,0,0,,That's right, that's right!
+Dialogue: 0,0:00:10.96,0:00:13.41,top,Umeko,0,0,0,,This nation belongs to us!
+Dialogue: 0,0:00:13.41,0:00:19.09,italics,Merak,0,0,0,,I founded Gjallarhorn for the mixed-winged \Nwho had no other place to go.
+Dialogue: 0,0:00:20.38,0:00:24.50,italics,Merak,0,0,0,,But now the Twelve Heavenly Stars have robbed \Nthe white-winged of their homeland, Vanaheim,
+Dialogue: 0,0:00:24.50,0:00:26.70,italics,Merak,0,0,0,,and they too have lost their home.
+Dialogue: 0,0:00:27.02,0:00:31.56,italics,Merak,0,0,0,,That was why I reluctantly \Nwelcomed them into this nation,
+Dialogue: 0,0:00:31.56,0:00:35.14,italics,Merak,0,0,0,,but they ended up\Ninsisting on their special privileges
+Dialogue: 0,0:00:35.14,0:00:37.95,italics,Merak,0,0,0,,and persecuted the mixed-winged once again.
+Dialogue: 0,0:00:37.95,0:00:39.13,Default,Laide,0,0,0,,King Merak!
+Dialogue: 0,0:00:39.13,0:00:40.41,Default,Laide,0,0,0,,Please give us your answer!
+Dialogue: 0,0:00:40.41,0:00:42.89,italics,Merak,0,0,0,,They're the ones growing arrogant,
+Dialogue: 0,0:00:42.89,0:00:44.91,italics,Merak,0,0,0,,and the mixed-winged are the victims.
+Dialogue: 0,0:00:44.91,0:00:45.42,italics,Merak,0,0,0,,However...
+Dialogue: 0,0:00:45.92,0:00:48.91,italics,Merak,0,0,0,,I have white wings myself.
+Dialogue: 0,0:00:48.91,0:00:51.76,italics,Merak,0,0,0,,I want to respect their suggestions too.
+Dialogue: 0,0:00:52.10,0:00:56.10,italics,Merak,0,0,0,,It's left me unable to take a clear side,\Nresulting in the current situation.
+Dialogue: 0,0:00:56.90,0:00:57.76,italics,Merak,0,0,0,,I'm...
+Dialogue: 0,0:00:58.84,0:01:01.20,italics,Merak,0,0,0,,not fit to be king.
+Dialogue: 0,0:01:03.04,0:01:05.56,italics,Merak,0,0,0,,I was destined to become \Nking of the heaven-winged,
+Dialogue: 0,0:01:05.56,0:01:10.22,italics,Merak,0,0,0,,and I walked the path laid \Nout for me by my parents.
+Dialogue: 0,0:01:11.12,0:01:12.62,italics,Merak,0,0,0,,But she...
+Dialogue: 0,0:01:12.99,0:01:15.95,italics,Merak,0,0,0,,Lufas Maphaahl was different.
+Dialogue: 0,0:01:16.19,0:01:18.58,italics,Merak,0,0,0,,She bore those hated wings,
+Dialogue: 0,0:01:18.58,0:01:20.60,italics,Merak,0,0,0,,but no matter how much she was persecuted,
+Dialogue: 0,0:01:20.60,0:01:23.62,italics,Merak,0,0,0,,she used that as fuel to grow stronger.
+Dialogue: 0,0:01:24.00,0:01:29.12,italics,Merak,0,0,0,,Watching her live her life was dazzling.
+Dialogue: 0,0:01:29.77,0:01:31.52,italics,Merak,0,0,0,,Compared to her...
+Dialogue: 0,0:01:32.48,0:01:33.50,italics,Merak,0,0,0,,I'm...
+Dialogue: 0,0:01:34.34,0:01:35.56,italics,Merak,0,0,0,,incompetent!
+Dialogue: 0,0:01:36.54,0:01:39.10,Default,Lufas,0,0,0,,The best way to resolve this city's issues
+Dialogue: 0,0:01:39.10,0:01:41.95,Default,Lufas,0,0,0,,would be for Merak to take action, but...
+Dialogue: 0,0:01:41.95,0:01:44.85,Default,Lufas,0,0,0,,Well, how do I make contact?
+Dialogue: 0,0:01:45.37,0:01:48.24,Default,Lufas,0,0,0,,Do something, Sky King.
+Dialogue: 0,0:03:19.42,0:03:19.45,sign_generic,Sign,0,0,0,,{\shad1\bord0\an2\fnTimes New Roman\b1\4c&H453F67&\c&HC6C9D2&\pos(285.667,309)}Episode 8
+Dialogue: 0,0:03:19.42,0:03:19.45,sign_generic,Sign,0,0,0,,{\fs18\shad1\bord0\an1\fnTimes New Roman\b1\4c&H453F67&\c&HC6C9D2&\pos(346.333,308)}Hey! 5%?! Seriously?!
+Dialogue: 0,0:03:19.42,0:03:19.45,sign_generic,Sign,0,0,0,,{\shad1\bord0\4c&H564C4E&\c&H11CE1A&\an2\fnTimes New Roman\b1\3c&H0C4108&\pos(285.667,285)}Episode 8
+Dialogue: 0,0:03:19.42,0:03:19.45,sign_generic,Sign,0,0,0,,{\fs18\shad1\bord0\4c&H564C4E&\c&H11CE1A&\an1\fnTimes New Roman\b1\3c&H0C4108&\pos(346.333,284)}Hey! 5%?! Seriously?!
+Dialogue: 0,0:03:19.45,0:03:19.49,sign_generic,Sign,0,0,0,,{\c&HF7FDFD&\3c&H595C8B&\shad1\bord0\4c&H646F97&\an2\fnTimes New Roman\b1\pos(298,333)}Episode 8
+Dialogue: 0,0:03:19.45,0:03:19.49,sign_generic,Sign,0,0,0,,{\fs18\c&HF7FDFD&\3c&H595C8B&\shad1\bord0\4c&H646F97&\an1\fnTimes New Roman\b1\pos(354.666,331)}Hey! 5%?! Seriously?!
+Dialogue: 0,0:03:19.49,0:03:19.53,sign_generic,Sign,0,0,0,,{\c&HF7FDFD&\3c&H595C8B&\shad1\bord0\4c&H646F97&\an2\fnTimes New Roman\b1\pos(295.335,320.334)}Episode 8
+Dialogue: 0,0:03:19.49,0:03:19.53,sign_generic,Sign,0,0,0,,{\fs18\c&HF7FDFD&\3c&H595C8B&\shad1\bord0\4c&H646F97&\an1\fnTimes New Roman\b1\pos(351.667,318.667)}Hey! 5%?! Seriously?!
+Dialogue: 0,0:03:19.53,0:03:21.27,sign_generic,Sign,0,0,0,,{\c&HF7FDFD&\shad1\bord0\4c&H564C4E&\fnTimes New Roman\b1\pos(292.666,313.001)}Episode {\t(312,620,\c&H0600A9&)}8
+Dialogue: 0,0:03:19.53,0:03:21.27,sign_generic,Sign,0,0,0,,{\an1\fs18\c&HF7FDFD&\shad1\bord0\4c&H564C4E&\fnTimes New Roman\t(320,612,\c&H0600A9&)\b1\pos(350.666,310.334)}Hey! {\c&HF7FDFD&} 5%?! Seriously?!
+Dialogue: 0,0:03:20.73,0:03:24.41,top,Libra,0,0,0,,Skill selection, releasing limiter on right arm,
+Dialogue: 0,0:03:21.27,0:03:21.31,sign_generic,Sign,0,0,0,,{\clip(0,290,640,307)\shad1\bord0\4c&H564C4E&\c&H2717A3&\an1\fnTimes New Roman\b1\3c&H180E2D&\fs18)\pos(356.334,315)}Hey! {\c&HF7FDFD&} 5%?! Seriously?!
+Dialogue: 0,0:03:21.27,0:03:21.31,sign_generic,Sign,0,0,0,,{\iclip(0,290,640,307)\shad1\bord0\4c&H564C4E&\c&H2717A3&\an1\fnTimes New Roman\b1\3c&H180E2D&\i1\fs18)\pos(364.334,314)}Hey! {\c&HF7FDFD&} 5%?! Seriously?!
+Dialogue: 0,0:03:21.27,0:03:21.31,sign_generic,Sign,0,0,0,,{\clip(0,290,640,307)\shad1\bord0\4c&H564C4E&\c&HFFFEFE&\an2\fnTimes New Roman\b1\3c&H5A5455&\pos(298,314.667)}Episode {\c&H0600A9&)}8
+Dialogue: 0,0:03:21.27,0:03:21.31,sign_generic,Sign,0,0,0,,{\iclip(0,290,640,307)\shad1\bord0\4c&H564C4E&\c&HFFFEFE&\an2\fnTimes New Roman\b1\3c&H5A5455&\i1\pos(302,314.667)}Episode {\c&H0600A9&)}8
+Dialogue: 0,0:03:21.31,0:03:21.35,sign_generic,Sign,0,0,0,,{\clip(0,290,640,307)\shad1\bord0\4c&H564C4E&\c&H2717A3&\an1\fnTimes New Roman\b1\3c&H180E2D&\i1\fs18)\pos(356.667,315.667)}Hey! {\c&HF7FDFD&} 5%?! Seriously?!
+Dialogue: 0,0:03:21.31,0:03:21.35,sign_generic,Sign,0,0,0,,{\iclip(0,290,640,307)\shad1\bord0\4c&H564C4E&\c&H2717A3&\an1\fnTimes New Roman\b1\3c&H180E2D&\i1\fs18)\pos(354.667,314.667)}Hey! {\c&HF7FDFD&} 5%?! Seriously?!
+Dialogue: 0,0:03:21.31,0:03:21.35,sign_generic,Sign,0,0,0,,{\clip(0,290,640,307)\shad1\bord0\4c&H564C4E&\c&HFFFEFE&\an2\fnTimes New Roman\b1\3c&H5A5455&\i1\pos(302.333,316.667)}Episode {\c&H0600A9&)}8
+Dialogue: 0,0:03:21.31,0:03:21.35,sign_generic,Sign,0,0,0,,{\iclip(0,290,640,307)\shad1\bord0\4c&H564C4E&\c&HFFFEFE&\an2\fnTimes New Roman\b1\3c&H5A5455&\i1\pos(299.333,316.667)}Episode {\c&H0600A9&)}8
+Dialogue: 0,0:03:21.35,0:03:21.43,sign_generic,Sign,0,0,0,,{\clip(0,290,640,307)\shad1\bord0\4c&H564C4E&\c&H2717A3&\an1\fnTimes New Roman\b1\3c&H180E2D&\fs18)\pos(370.667,315)}Hey! {\c&HF7FDFD&} 5%?! Seriously?!
+Dialogue: 0,0:03:21.35,0:03:21.43,sign_generic,Sign,0,0,0,,{\iclip(0,290,640,307)\shad1\bord0\4c&H564C4E&\c&H2717A3&\an1\fnTimes New Roman\b1\3c&H180E2D&\i1\fs18)\pos(364.667,314)}Hey! {\c&HF7FDFD&} 5%?! Seriously?!
+Dialogue: 0,0:03:21.35,0:03:21.43,sign_generic,Sign,0,0,0,,{\clip(0,290,640,307)\shad1\bord0\4c&H564C4E&\c&HFFFEFE&\an2\fnTimes New Roman\b1\3c&H5A5455&\pos(316.667,315.333)}Episode {\c&H0600A9&)}8
+Dialogue: 0,0:03:21.35,0:03:21.43,sign_generic,Sign,0,0,0,,{\iclip(0,290,640,307)\shad1\bord0\4c&H564C4E&\c&HFFFEFE&\an2\fnTimes New Roman\b1\3c&H5A5455&\i1\pos(310.667,315.333)}Episode {\c&H0600A9&)}8
+Dialogue: 0,0:03:21.43,0:03:21.48,sign_generic,Sign,0,0,0,,{\clip(0,290,640,307)\shad1\bord0\4c&H564C4E&\c&H2717A3&\an1\fnTimes New Roman\b1\3c&H180E2D&\fs18)\pos(369.333,315.667)}Hey! {\c&HF7FDFD&} 5%?! Seriously?!
+Dialogue: 0,0:03:21.43,0:03:21.48,sign_generic,Sign,0,0,0,,{\iclip(0,290,640,307)\shad1\bord0\4c&H564C4E&\c&H2717A3&\an1\fnTimes New Roman\b1\3c&H180E2D&\i1\fs18)\pos(369.333,314.667)}Hey! {\c&HF7FDFD&} 5%?! Seriously?!
+Dialogue: 0,0:03:21.43,0:03:21.48,sign_generic,Sign,0,0,0,,{\clip(0,290,640,307)\shad1\bord0\4c&H564C4E&\c&HFFFEFE&\an2\fnTimes New Roman\b1\3c&H5A5455&\pos(316,316)}Episode {\c&H0600A9&)}8
+Dialogue: 0,0:03:21.43,0:03:21.48,sign_generic,Sign,0,0,0,,{\iclip(0,290,640,307)\shad1\bord0\4c&H564C4E&\c&HFFFEFE&\an2\fnTimes New Roman\b1\3c&H5A5455&\i1\pos(315,316)}Episode {\c&H0600A9&)}8
+Dialogue: 0,0:03:21.48,0:03:21.52,sign_generic,Sign,0,0,0,,{\clip(0,290,640,307)\shad1\bord0\4c&H564C4E&\c&H2717A3&\an1\fnTimes New Roman\b1\3c&H180E2D&\fs18)\pos(365.333,315.666)}Hey! {\c&HF7FDFD&} 5%?! Seriously?!
+Dialogue: 0,0:03:21.48,0:03:21.52,sign_generic,Sign,0,0,0,,{\iclip(0,290,640,307)\shad1\bord0\4c&H564C4E&\c&H2717A3&\an1\fnTimes New Roman\b1\3c&H180E2D&\i1\fs18)\pos(367.666,314.666)}Hey! {\c&HF7FDFD&} 5%?! Seriously?!
+Dialogue: 0,0:03:21.48,0:03:21.52,sign_generic,Sign,0,0,0,,{\clip(0,290,640,307)\shad1\bord0\4c&H564C4E&\c&HFFFEFE&\an2\fnTimes New Roman\b1\3c&H5A5455&\pos(313.332,315.333)}Episode {\c&H0600A9&)}8
+Dialogue: 0,0:03:21.48,0:03:21.52,sign_generic,Sign,0,0,0,,{\iclip(0,290,640,307)\shad1\bord0\4c&H564C4E&\c&HFFFEFE&\an2\fnTimes New Roman\b1\3c&H5A5455&\i1\pos(314.332,315.333)}Episode {\c&H0600A9&)}8
+Dialogue: 0,0:03:21.52,0:03:22.27,sign_generic,Sign,0,0,0,,{\shad1\bord0\4c&H564C4E&\c&H2717A3&\an1\fnTimes New Roman\b1\3c&H180E2D&\fs18)\pos(350.666,313.667)}Hey! {\c&HF7FDFD&} 5%?! Seriously?!
+Dialogue: 0,0:03:21.52,0:03:22.27,sign_generic,Sign,0,0,0,,{\shad1\bord0\4c&H564C4E&\c&HFFFEFE&\an2\fnTimes New Roman\b1\3c&H5A5455&\pos(292.666,314.667)}Episode {\c&H2717A3&\3c&H180E2D&}8
+Dialogue: 0,0:03:22.27,0:03:22.31,sign_generic,Sign,0,0,0,,{\clip(0,290,640,307)\shad1\bord0\4c&H564C4E&\c&H2717A3&\an1\fnTimes New Roman\b1\3c&H180E2D&\fs18\pos(370,315)}Hey! {\c&HF7FDFD&} 5%?! Seriously?!
+Dialogue: 0,0:03:22.27,0:03:22.31,sign_generic,Sign,0,0,0,,{\iclip(0,290,640,307)\shad1\bord0\4c&H564C4E&\c&H2717A3&\an1\fnTimes New Roman\b1\3c&H180E2D&\i1\fs18\pos(370,314)}Hey! {\c&HF7FDFD&} 5%?! Seriously?!
+Dialogue: 0,0:03:22.27,0:03:22.31,sign_generic,Sign,0,0,0,,{\clip(0,290,640,307)\shad1\bord0\4c&H564C4E&\c&HFFFEFE&\an2\fnTimes New Roman\b1\3c&H5A5455&\i1\pos(313.333,316)}Episode {\c&H2717A3&\3c&H180E2D&}8
+Dialogue: 0,0:03:22.27,0:03:22.31,sign_generic,Sign,0,0,0,,{\iclip(0,290,640,307)\shad1\bord0\4c&H564C4E&\c&HFFFEFE&\an2\fnTimes New Roman\b1\3c&H5A5455&\pos(313.333,316)}Episode {\c&H2717A3&\3c&H180E2D&}8
+Dialogue: 0,0:03:22.31,0:03:22.35,sign_generic,Sign,0,0,0,,{\clip(0,290,640,307)\shad1\bord0\4c&H564C4E&\c&H2717A3&\an1\fnTimes New Roman\b1\3c&H180E2D&\fs18\pos(360.667,315)}Hey! {\c&HF7FDFD&} 5%?! Seriously?!
+Dialogue: 0,0:03:22.31,0:03:22.35,sign_generic,Sign,0,0,0,,{\iclip(0,290,640,307)\shad1\bord0\4c&H564C4E&\c&H2717A3&\an1\fnTimes New Roman\b1\3c&H180E2D&\i1\fs18\pos(356.667,314)}Hey! {\c&HF7FDFD&} 5%?! Seriously?!
+Dialogue: 0,0:03:22.31,0:03:22.35,sign_generic,Sign,0,0,0,,{\clip(0,290,640,307)\shad1\bord0\4c&H564C4E&\c&HFFFEFE&\an2\fnTimes New Roman\b1\3c&H5A5455&\pos(306,316)}Episode {\c&H2717A3&\3c&H180E2D&}8
+Dialogue: 0,0:03:22.31,0:03:22.35,sign_generic,Sign,0,0,0,,{\iclip(0,290,640,307)\shad1\bord0\4c&H564C4E&\c&HFFFEFE&\an2\fnTimes New Roman\b1\3c&H5A5455&\i1\pos(302,316)}Episode {\c&H2717A3&\3c&H180E2D&}8
+Dialogue: 0,0:03:22.35,0:03:22.43,sign_generic,Sign,0,0,0,,{\clip(0,290,640,307)\shad1\bord0\4c&H564C4E&\c&H2717A3&\an1\fnTimes New Roman\b1\3c&H180E2D&\i1\fs18\pos(356.667,315)}Hey! {\c&HF7FDFD&} 5%?! Seriously?!
+Dialogue: 0,0:03:22.35,0:03:22.43,sign_generic,Sign,0,0,0,,{\iclip(0,290,640,307)\shad1\bord0\4c&H564C4E&\c&H2717A3&\an1\fnTimes New Roman\b1\3c&H180E2D&\fs18\pos(354.667,314)}Hey! {\c&HF7FDFD&} 5%?! Seriously?!
+Dialogue: 0,0:03:22.35,0:03:22.43,sign_generic,Sign,0,0,0,,{\clip(0,290,640,307)\shad1\bord0\4c&H564C4E&\c&HFFFEFE&\an2\fnTimes New Roman\b1\3c&H5A5455&\i1\pos(301.333,316.667)}Episode {\c&H2717A3&\3c&H180E2D&}8
+Dialogue: 0,0:03:22.35,0:03:22.43,sign_generic,Sign,0,0,0,,{\iclip(0,290,640,307)\shad1\bord0\4c&H564C4E&\c&HFFFEFE&\an2\fnTimes New Roman\b1\3c&H5A5455&\pos(299.333,316.667)}Episode {\c&H2717A3&\3c&H180E2D&}8
+Dialogue: 0,0:03:22.43,0:03:22.48,sign_generic,Sign,0,0,0,,{\clip(0,290,640,307)\shad1\bord0\4c&H564C4E&\c&H2717A3&\an1\fnTimes New Roman\b1\3c&H180E2D&\fs18\pos(369.333,314.333)}Hey! {\c&HF7FDFD&} 5%?! Seriously?!
+Dialogue: 0,0:03:22.43,0:03:22.48,sign_generic,Sign,0,0,0,,{\iclip(0,290,640,307)\shad1\bord0\4c&H564C4E&\c&H2717A3&\an1\fnTimes New Roman\b1\3c&H180E2D&\i1\fs18\pos(369.333,313.333)}Hey! {\c&HF7FDFD&} 5%?! Seriously?!
+Dialogue: 0,0:03:22.43,0:03:22.48,sign_generic,Sign,0,0,0,,{\clip(0,290,640,307)\shad1\bord0\4c&H564C4E&\c&HFFFEFE&\an2\fnTimes New Roman\b1\3c&H5A5455&\pos(304,315.333)}Episode {\c&H2717A3&\3c&H180E2D&}8
+Dialogue: 0,0:03:22.43,0:03:22.48,sign_generic,Sign,0,0,0,,{\iclip(0,290,640,307)\shad1\bord0\4c&H564C4E&\c&HFFFEFE&\an2\fnTimes New Roman\b1\3c&H5A5455&\i1\pos(304,315.333)}Episode {\c&H2717A3&\3c&H180E2D&}8
+Dialogue: 0,0:03:22.48,0:03:22.52,sign_generic,Sign,0,0,0,,{\clip(0,290,640,307)\shad1\bord0\4c&H564C4E&\c&H2717A3&\an1\fnTimes New Roman\b1\3c&H180E2D&\i1\fs18\pos(364.668,316.333)}Hey! {\c&HF7FDFD&} 5%?! Seriously?!
+Dialogue: 0,0:03:22.48,0:03:22.52,sign_generic,Sign,0,0,0,,{\iclip(0,290,640,307)\shad1\bord0\4c&H564C4E&\c&H2717A3&\an1\fnTimes New Roman\b1\3c&H180E2D&\fs18\pos(365.668,315.333)}Hey! {\c&HF7FDFD&} 5%?! Seriously?!
+Dialogue: 0,0:03:22.48,0:03:22.52,sign_generic,Sign,0,0,0,,{\clip(0,290,640,307)\shad1\bord0\4c&H564C4E&\c&HFFFEFE&\an2\fnTimes New Roman\b1\3c&H5A5455&\i1\pos(310.668,316.666)}Episode {\c&H2717A3&\3c&H180E2D&}8
+Dialogue: 0,0:03:22.48,0:03:22.52,sign_generic,Sign,0,0,0,,{\iclip(0,290,640,307)\shad1\bord0\4c&H564C4E&\c&HFFFEFE&\an2\fnTimes New Roman\b1\3c&H5A5455&\pos(311.668,316.666)}Episode {\c&H2717A3&\3c&H180E2D&}8
+Dialogue: 0,0:03:22.52,0:03:23.80,sign_generic,Sign,0,0,0,,{\fad(0,494)\shad1\bord0\4c&H564C4E&\c&H2717A3&\an1\fnTimes New Roman\b1\3c&H180E2D&\fs18)\pos(350.666,313.667)}Hey! {\c&HF7FDFD&} 5%?! Seriously?!
+Dialogue: 0,0:03:22.52,0:03:23.80,sign_generic,Sign,0,0,0,,{\fad(0,494)\shad1\bord0\4c&H564C4E&\c&HFFFEFE&\an2\fnTimes New Roman\b1\3c&H5A5455&\pos(292.666,314.667)}Episode {\c&H2717A3&\3c&H180E2D&}8
+Dialogue: 0,0:03:24.94,0:03:26.37,Default,Libra,0,0,0,,Zuben El Genubi!
+Dialogue: 0,0:03:27.11,0:03:28.33,Default,Libra,0,0,0,,Fire!
+Dialogue: 0,0:03:38.03,0:03:39.13,Default,Jupiter,0,0,0,,Got you!
+Dialogue: 0,0:03:41.80,0:03:42.75,Default,Libra,0,0,0,,I see.
+Dialogue: 0,0:03:44.01,0:03:46.05,Default,Libra,0,0,0,,You can freely manipulate wind
+Dialogue: 0,0:03:46.05,0:03:47.90,Default,Libra,0,0,0,,and slice through metal.
+Dialogue: 0,0:03:47.90,0:03:50.27,Default,Libra,0,0,0,,You're of the Wood Element, correct?
+Dialogue: 0,0:03:51.22,0:03:52.98,Default,Jupiter,0,0,0,,Good job figuring it out!
+Dialogue: 0,0:03:53.65,0:04:00.95,Default,Jupiter,0,0,0,,I am Jupiter, one of the devilfolk's Seven \NLuminaries, master at manipulating Wood!
+Dialogue: 0,0:04:00.95,0:04:02.63,Default,Jupiter,0,0,0,,Now identify yourself, puppet!
+Dialogue: 0,0:04:02.63,0:04:05.16,Default,Jupiter,0,0,0,,You're no ordinary foe either!
+Dialogue: 0,0:04:06.31,0:04:08.75,Default,Libra,0,0,0,,Nice to meet you, Sir Jupiter.
+Dialogue: 0,0:04:08.75,0:04:13.18,Default,Libra,0,0,0,,I am one of the Conquering Twelve \NHeavenly Stars, Libra of the Scales.
+Dialogue: 0,0:04:13.18,0:04:14.92,Default,Libra,0,0,0,,Pleased to make your acquaintance.
+Dialogue: 0,0:04:14.92,0:04:16.14,Default,Jupiter,0,0,0,,Oh?
+Dialogue: 0,0:04:16.14,0:04:20.75,Default,Jupiter,0,0,0,,The Scales, the one said to possess\Nthe greatest power of extermination?
+Dialogue: 0,0:04:21.06,0:04:23.89,Default,Jupiter,0,0,0,,I heard you were destroyed at\Nthe Grave of the King,
+Dialogue: 0,0:04:23.89,0:04:26.60,Default,Jupiter,0,0,0,,but I knew that had to be false!
+Dialogue: 0,0:04:27.26,0:04:31.06,Default,Libra,0,0,0,,Skill selection, releasing limiter on left arm,
+Dialogue: 0,0:04:31.33,0:04:32.69,Default,Libra,0,0,0,,Zuben Es Chamali.
+Dialogue: 0,0:04:36.70,0:04:37.78,Default,Libra,0,0,0,,I am coming.
+Dialogue: 0,0:04:40.21,0:04:41.61,italics,Aigokeros,0,0,0,,Aries.
+Dialogue: 0,0:04:42.18,0:04:44.00,italics,Aigokeros,0,0,0,,Come work with me
+Dialogue: 0,0:04:44.00,0:04:49.99,italics,Aigokeros,0,0,0,,to send those loathsome Seven \NHeroes to the Hel I herald from.
+Dialogue: 0,0:04:53.46,0:04:54.75,Default,Aries,0,0,0,,Aigokeros.
+Dialogue: 0,0:04:56.05,0:04:58.27,Default,Aries,0,0,0,,I won't accept your invitation.
+Dialogue: 0,0:04:59.26,0:05:00.63,Default,Aries,0,0,0,,My only master...
+Dialogue: 0,0:05:00.79,0:05:02.42,Default,Aries,0,0,0,,is Lady Lufas!
+Dialogue: 0,0:05:03.20,0:05:06.01,italics,Aigokeros,0,0,0,,The same holds true for me.
+Dialogue: 0,0:05:06.01,0:05:09.37,italics,Aigokeros,0,0,0,,I will not ask you to swear fealty.
+Dialogue: 0,0:05:09.37,0:05:12.07,italics,Aigokeros,0,0,0,,Simply think of it as using them.
+Dialogue: 0,0:05:12.07,0:05:13.69,Default,Aries,0,0,0,,Aigokeros, listen!
+Dialogue: 0,0:05:13.94,0:05:16.13,Default,Aries,0,0,0,,Our master has returned!
+Dialogue: 0,0:05:16.58,0:05:18.82,Default,Aries,0,0,0,,She wasn't actually dead!
+Dialogue: 0,0:05:20.17,0:05:22.70,italics,Aigokeros,0,0,0,,Then the one who\Nstruck down Mars really was—
+Dialogue: 0,0:05:22.70,0:05:24.95,Default,Aries,0,0,0,,Yes, it was Lady Lufas!
+Dialogue: 0,0:05:25.52,0:05:27.16,Default,Aries,0,0,0,,It's time to return to Lady Lufas once more
+Dialogue: 0,0:05:27.42,0:05:30.07,Default,Aries,0,0,0,,and reunite the Twelve Heavenly Stars!
+Dialogue: 0,0:05:30.07,0:05:32.12,Default,Aries,0,0,0,,Cut ties with the devilfolk at once,
+Dialogue: 0,0:05:32.12,0:05:34.06,Default,Aries,0,0,0,,and come with me,
+Dialogue: 0,0:05:34.06,0:05:34.96,Default,Aries,0,0,0,,Aigokeros!
+Dialogue: 0,0:05:42.67,0:05:44.16,italics,Aigokeros,0,0,0,,I cannot do that yet!
+Dialogue: 0,0:05:44.16,0:05:45.19,Default,Aries,0,0,0,,Why not?!
+Dialogue: 0,0:05:45.19,0:05:47.61,italics,Aigokeros,0,0,0,,Rejoining my master's side...
+Dialogue: 0,0:05:47.61,0:05:49.22,italics,Aigokeros,0,0,0,,that would be ideal.
+Dialogue: 0,0:05:49.57,0:05:51.51,italics,Aigokeros,0,0,0,,Yet unless I defeat her enemies,
+Dialogue: 0,0:05:51.51,0:05:54.94,italics,Aigokeros,0,0,0,,history will only repeat itself.
+Dialogue: 0,0:05:54.94,0:05:57.46,italics,Aigokeros,0,0,0,,I can only rejoin our master
+Dialogue: 0,0:05:57.46,0:06:02.13,italics,Aigokeros,0,0,0,,after I've sent all of those \Nloathsome heroes to Hel.
+Dialogue: 0,0:06:02.13,0:06:04.71,italics,Aigokeros,0,0,0,,Only then will the fog over my heart be lifted!
+Dialogue: 0,0:06:04.71,0:06:06.95,italics,Aigokeros,0,0,0,,I will claim Merak's head
+Dialogue: 0,0:06:07.25,0:06:10.45,italics,Aigokeros,0,0,0,,and plunge this nation into hellish chaos!
+Dialogue: 0,0:06:10.77,0:06:13.29,italics,Aigokeros,0,0,0,,Then I'll devour the devilfolk
+Dialogue: 0,0:06:13.29,0:06:15.88,italics,Aigokeros,0,0,0,,and offer them as sacrifices to our master!
+Dialogue: 0,0:06:15.88,0:06:17.07,Default,Aries,0,0,0,,Aigokeros, wait!
+Dialogue: 0,0:06:17.07,0:06:18.84,italics,Aigokeros,0,0,0,,Farewell, Aries!
+Dialogue: 0,0:06:19.15,0:06:23.28,italics,Aigokeros,0,0,0,,Enjoy the show alongside our great master!
+Dialogue: 0,0:06:23.28,0:06:26.30,italics,Aigokeros,0,0,0,,Watch as I drown this nation in blood!
+Dialogue: 0,0:06:26.30,0:06:27.68,Default,Aries,0,0,0,,Aigokeros!
+Dialogue: 0,0:06:33.92,0:06:35.02,Default,Aries,0,0,0,,It's true
+Dialogue: 0,0:06:35.02,0:06:39.23,Default,Aries,0,0,0,,that killing the Seven Heroes is the \Ngreatest wish of the Twelve Heavenly Stars.
+Dialogue: 0,0:06:39.46,0:06:42.50,Default,Aries,0,0,0,,I don't have any reason to stop him.
+Dialogue: 0,0:06:43.28,0:06:46.38,Default,Aries,0,0,0,,The issue is whether or not to tell Lady Lufas.
+Dialogue: 0,0:06:47.46,0:06:52.91,Default,Aries,0,0,0,,Though this white district is full of \Nthe scum that persecuted Lady Lufas.
+Dialogue: 0,0:06:54.89,0:06:56.47,Default,Aries,0,0,0,,I'll just watch for a bit longer.
+Dialogue: 0,0:06:56.47,0:06:59.46,Default,Aries,0,0,0,,If they're the same people
+Dialogue: 0,0:06:59.46,0:07:02.40,Default,Aries,0,0,0,,who treated her with such disgraceful racism,
+Dialogue: 0,0:07:03.67,0:07:04.94,Default,Aries,0,0,0,,then I'll...!
+Dialogue: 0,0:07:06.90,0:07:08.55,Default,Dina,0,0,0,,He's {\i1}so{\i0} late!
+Dialogue: 0,0:07:08.94,0:07:12.93,Default,Dina,0,0,0,,Honestly, what is wrong with him, \Nmaking a lady wait like this?
+Dialogue: 0,0:07:12.93,0:07:14.02,Default,Dina,0,0,0,,This is the problem with...
+Dialogue: 0,0:07:15.54,0:07:16.56,Default,Dina,0,0,0,,Who's that?
+Dialogue: 0,0:07:16.56,0:07:18.48,Default,Dina,0,0,0,,They're incredibly suspicious.
+Dialogue: 0,0:07:19.01,0:07:22.43,Default,Dina,0,0,0,,Maybe I'll get some unexpected intel.
+Dialogue: 0,0:07:28.97,0:07:30.37,Default,Kouta,0,0,0,,You're late, you know!
+Dialogue: 0,0:07:30.37,0:07:31.36,Default,Laide,0,0,0,,Sorry.
+Dialogue: 0,0:07:32.83,0:07:35.16,Default,Kouta,0,0,0,,So? What did the king say?
+Dialogue: 0,0:07:35.79,0:07:36.97,Default,Laide,0,0,0,,It's no use.
+Dialogue: 0,0:07:36.97,0:07:39.75,Default,Laide,0,0,0,,We can't rely on that fence-sitting king!
+Dialogue: 0,0:07:40.01,0:07:43.67,Default,Laide,0,0,0,,He wouldn't even lend an ear to our plea!
+Dialogue: 0,0:07:44.21,0:07:45.44,Default,Kouta,0,0,0,,Why not?!
+Dialogue: 0,0:07:45.44,0:07:49.84,Default,Rui,0,0,0,,Then we'll just have to crush those \Nfilthy-winged cretins ourselves!
+Dialogue: 0,0:07:49.84,0:07:50.58,Default,Laide,0,0,0,,Yes.
+Dialogue: 0,0:07:50.58,0:07:51.36,Default,Laide,0,0,0,,Of course,
+Dialogue: 0,0:07:51.36,0:07:53.61,Default,Laide,0,0,0,,this will mean soiling our hands...
+Dialogue: 0,0:07:53.61,0:07:56.85,Default,Laide,0,0,0,,But someone has to do it.
+Dialogue: 0,0:07:57.16,0:07:59.54,Default,Laide,0,0,0,,We can't defend what's right \Nwith just empty ideals!
+Dialogue: 0,0:07:59.54,0:08:00.56,Default,Fuuka,0,0,0,,Right!
+Dialogue: 0,0:08:00.56,0:08:01.74,Default,Dina,0,0,0,,What's right?
+Dialogue: 0,0:08:02.69,0:08:05.62,Default,Laide,0,0,0,,Plus, I've learned that \Nthey're preparing for war.
+Dialogue: 0,0:08:06.36,0:08:07.26,Default,Yuuto,0,0,0,,Is that true?!
+Dialogue: 0,0:08:07.26,0:08:09.15,Default,Laide,0,0,0,,It's information from Sir Jupiter.
+Dialogue: 0,0:08:09.58,0:08:10.66,Default,Laide,0,0,0,,So it's a fact.
+Dialogue: 0,0:08:11.15,0:08:14.16,Default,Laide,0,0,0,,I've already approached our colleagues with him
+Dialogue: 0,0:08:14.46,0:08:16.34,Default,Laide,0,0,0,,and recruited an army of volunteers!
+Dialogue: 0,0:08:16.34,0:08:17.91,Default,Kouta,0,0,0,,That's reassuring!
+Dialogue: 0,0:08:17.91,0:08:20.55,Default,Rui,0,0,0,,So where is this Sir Jupiter now?!
+Dialogue: 0,0:08:20.55,0:08:21.59,Default,Laide,0,0,0,,Well...
+Dialogue: 0,0:08:22.13,0:08:24.64,Default,Laide,0,0,0,,He never appeared when we were supposed to meet.
+Dialogue: 0,0:08:24.64,0:08:25.42,Default,Kouta,0,0,0,,Huh?
+Dialogue: 0,0:08:25.83,0:08:27.46,Default,Laide,0,0,0,,People without wings...
+Dialogue: 0,0:08:29.42,0:08:30.41,Default,Dina,0,0,0,,Hmm...
+Dialogue: 0,0:08:30.41,0:08:32.94,Default,Dina,0,0,0,,So this nation is already \Non the verge of civil war,
+Dialogue: 0,0:08:32.94,0:08:35.39,Default,Dina,0,0,0,,and the fuse on its destruction \Nhas already been lit.
+Dialogue: 0,0:08:35.76,0:08:41.01,Default,Dina,0,0,0,,So the name of the culprit trying to pour oil \Non those flames and accelerate it is Jupiter.
+Dialogue: 0,0:08:41.01,0:08:45.11,Default,Dina,0,0,0,,But then why didn't he\Nshow up for their meeting?
+Dialogue: 0,0:08:45.65,0:08:47.68,Default,Dina,0,0,0,,There must have been a reason he couldn't come.
+Dialogue: 0,0:08:48.99,0:08:49.82,Default,Dina,0,0,0,,Still...
+Dialogue: 0,0:08:50.14,0:08:53.71,Default,Dina,0,0,0,,Thanks to this, I have some good \Ninformation to share with Mistress Lufas.
+Dialogue: 0,0:08:54.24,0:08:58.06,Default,Dina,0,0,0,,This country will be in turmoil soon.
+Dialogue: 0,0:09:06.63,0:09:09.02,italics,Jupiter,0,0,0,,She makes herself as solid as steel,
+Dialogue: 0,0:09:09.02,0:09:12.46,italics,Jupiter,0,0,0,,yet her weight can't be blown away by\Nwind, so she's of the Metal Element!
+Dialogue: 0,0:09:12.58,0:09:15.43,Default,Jupiter,0,0,0,,That's the worst possible matchup\N against my Wood Element!
+Dialogue: 0,0:09:15.93,0:09:19.41,Default,Libra,0,0,0,,Enemy is specialized \Nin mobility and evasion skills.
+Dialogue: 0,0:09:19.41,0:09:21.64,Default,Libra,0,0,0,,My accuracy of predicting his movements is...
+Dialogue: 0,0:09:21.97,0:09:24.10,Default,Libra,0,0,0,,now reducing the margin of error.
+Dialogue: 0,0:09:25.27,0:09:27.77,Default,Jupiter,0,0,0,,She's learning my damn\N movement patterns!
+Dialogue: 0,0:09:27.77,0:09:29.26,Default,Jupiter,0,0,0,,I hate to do this,
+Dialogue: 0,0:09:29.26,0:09:30.74,Default,Jupiter,0,0,0,,but I'm retreating!
+Dialogue: 0,0:09:33.49,0:09:34.24,Default,Libra,0,0,0,,It is futile.
+Dialogue: 0,0:09:36.09,0:09:37.70,Default,Jupiter,0,0,0,,Unfortunately for you,
+Dialogue: 0,0:09:37.70,0:09:41.48,Default,Jupiter,0,0,0,,I know this city much better than you!
+Dialogue: 0,0:09:46.79,0:09:49.76,Default,Libra,0,0,0,,Further pursuit would be inefficient.
+Dialogue: 0,0:09:49.76,0:09:53.97,Default,Libra,0,0,0,,Analysis of the enemy's appearance \Nand fighting style complete.
+Dialogue: 0,0:09:54.32,0:09:55.88,Default,Libra,0,0,0,,The next time I make contact,
+Dialogue: 0,0:09:56.55,0:09:58.54,Default,Libra,0,0,0,,it will be the end of him.
+Dialogue: 0,0:10:00.46,0:10:02.60,Default,Dina,0,0,0,,So there you have it!
+Dialogue: 0,0:10:02.60,0:10:06.71,Default,Dina,0,0,0,,The white district is currently \Nmaking preparations for civil war!
+Dialogue: 0,0:10:06.71,0:10:08.64,Default,Dina,0,0,0,,It's safe to assume that\Nthis "Jupiter"
+Dialogue: 0,0:10:08.64,0:10:12.06,Default,Dina,0,0,0,,is inciting the white-winged people.
+Dialogue: 0,0:10:12.39,0:10:13.28,Default,Lufas,0,0,0,,That so?
+Dialogue: 0,0:10:13.28,0:10:14.49,Default,Libra,0,0,0,,I have a report.
+Dialogue: 0,0:10:14.49,0:10:19.33,Default,Libra,0,0,0,,I encountered and fought Jupiter, one \Nof the devilfolk's Seven Luminaries,
+Dialogue: 0,0:10:19.33,0:10:20.74,Default,Libra,0,0,0,,in the white district.
+Dialogue: 0,0:10:21.47,0:10:24.71,italics,Lufas,0,0,0,,Devilfolk are here in this country \Nwhen it's likely to perish on its own?
+Dialogue: 0,0:10:25.11,0:10:28.74,Default,Libra,0,0,0,,I request the preparation of guns \Nand alchemization of homing bullets
+Dialogue: 0,0:10:28.74,0:10:30.88,Default,Libra,0,0,0,,to ensure his elimination\Nduring our next encounter.
+Dialogue: 0,0:10:30.88,0:10:32.49,Default,Lufas,0,0,0,,You don't have any?
+Dialogue: 0,0:10:32.49,0:10:35.38,Default,Lufas,0,0,0,,We don't recall those being particularly rare.
+Dialogue: 0,0:10:35.38,0:10:39.60,Default,Libra,0,0,0,,I depleted my arsenal in defense of the grave.
+Dialogue: 0,0:10:40.57,0:10:41.73,Default,Lufas,0,0,0,,Very well.
+Dialogue: 0,0:10:41.73,0:10:43.65,Default,Lufas,0,0,0,,We shall alchemize some later.
+Dialogue: 0,0:10:44.01,0:10:45.35,Default,Libra,0,0,0,,I am grateful.
+Dialogue: 0,0:10:46.05,0:10:47.16,Default,Lufas,0,0,0,,Aries.
+Dialogue: 0,0:10:47.16,0:10:49.06,Default,Lufas,0,0,0,,Did anything happen on your end?
+Dialogue: 0,0:10:50.89,0:10:51.78,Default,Lufas,0,0,0,,Aries?
+Dialogue: 0,0:10:52.27,0:10:52.91,Default,Aries,0,0,0,,Oh!
+Dialogue: 0,0:10:52.91,0:10:55.07,Default,Aries,0,0,0,,No! Nothing on my end.
+Dialogue: 0,0:10:55.86,0:10:56.72,Default,Lufas,0,0,0,,Understood.
+Dialogue: 0,0:10:58.41,0:10:59.99,Default,Lufas,0,0,0,,As for the state of the black district...
+Dialogue: 0,0:10:59.99,0:11:02.95,Default,Lufas,0,0,0,,We felt bottomless hatred \Ntoward the white-winged.
+Dialogue: 0,0:11:03.42,0:11:06.12,Default,Lufas,0,0,0,,We're certain that this city is \Nmoments away from civil war.
+Dialogue: 0,0:11:06.44,0:11:07.65,Default,Lufas,0,0,0,,In addition
+Dialogue: 0,0:11:07.65,0:11:10.88,Default,Lufas,0,0,0,,they've erected a bronze statue \Nof us in the temple to worship.
+Dialogue: 0,0:11:10.88,0:11:11.62,Default,Dina,0,0,0,,My!
+Dialogue: 0,0:11:11.62,0:11:13.41,Default,Dina,0,0,0,,What a nice district then!
+Dialogue: 0,0:11:13.41,0:11:17.76,Default,Libra,0,0,0,,I propose we offer the black district our \Nfull backing in the event of civil war.
+Dialogue: 0,0:11:17.76,0:11:19.74,Default,Aries,0,0,0,,I think that's a good idea, too.
+Dialogue: 0,0:11:19.74,0:11:20.89,italics,Lufas,0,0,0,,Seriously, people?!
+Dialogue: 0,0:11:20.89,0:11:23.29,Default,Dina,0,0,0,,Well, jokes aside!
+Dialogue: 0,0:11:23.29,0:11:25.35,Default,Dina,0,0,0,,We can just leave things alone here, right?
+Dialogue: 0,0:11:25.35,0:11:28.73,Default,Dina,0,0,0,,Merak is the one who should be doing \Nsomething about this nation's issues,
+Dialogue: 0,0:11:28.73,0:11:31.32,Default,Dina,0,0,0,,so it's nothing for Mistress Lufas\Nto concern herself with.
+Dialogue: 0,0:11:31.32,0:11:32.32,Default,Libra,0,0,0,,Lady Dina.
+Dialogue: 0,0:11:32.32,0:11:33.58,Default,Libra,0,0,0,,If this nation falls,
+Dialogue: 0,0:11:33.58,0:11:36.49,Default,Libra,0,0,0,,then the stalemate founded on \Nthe three Heroes will collapse,
+Dialogue: 0,0:11:36.49,0:11:38.84,Default,Libra,0,0,0,,and the devilfolk will invade.
+Dialogue: 0,0:11:38.84,0:11:40.01,Default,Libra,0,0,0,,At the very least,
+Dialogue: 0,0:11:40.01,0:11:45.04,Default,Libra,0,0,0,,we need them to oppose the devilfolk long \Nenough for us to regain our former forces.
+Dialogue: 0,0:11:45.04,0:11:47.83,italics,Lufas,0,0,0,,Oh! That's a proper opinion from Libra.
+Dialogue: 0,0:11:47.83,0:11:49.08,Default,Libra,0,0,0,,Therefore,
+Dialogue: 0,0:11:49.08,0:11:51.68,Default,Libra,0,0,0,,I think we should ally with the black district
+Dialogue: 0,0:11:51.68,0:11:54.03,Default,Libra,0,0,0,,and I propose we eliminate \Nthe white-winged faction
+Dialogue: 0,0:11:54.03,0:11:56.11,Default,Libra,0,0,0,,to unify the will of this nation's people.
+Dialogue: 0,0:11:56.11,0:11:58.19,Default,Libra,0,0,0,,If we prevail, then Master Lufas
+Dialogue: 0,0:11:58.19,0:12:00.55,Default,Libra,0,0,0,,will be able to use Gjallarhorn as her pawn.
+Dialogue: 0,0:12:00.80,0:12:03.48,italics,Lufas,0,0,0,,She really is calculated, huh?
+Dialogue: 0,0:12:04.31,0:12:07.21,Default,Lufas,0,0,0,,We won't be taking either side here.
+Dialogue: 0,0:12:07.21,0:12:09.56,Default,Lufas,0,0,0,,For now, there's only one thing for us to do.
+Dialogue: 0,0:12:09.98,0:12:13.83,Default,Lufas,0,0,0,,We need to capture this devilfolk, Jupiter, \Nand this mysterious man, Jupiter.
+Dialogue: 0,0:12:14.67,0:12:18.24,Default,Lufas,0,0,0,,Wait, are those two the same person?
+Dialogue: 0,0:12:19.32,0:12:21.49,Default,Dina,0,0,0,,Well, one would think that, yes.
+Dialogue: 0,0:12:22.16,0:12:24.73,Default,Lufas,0,0,0,,If Libra hadn't stopped him,
+Dialogue: 0,0:12:24.73,0:12:27.75,Default,Lufas,0,0,0,,Jupiter was highly likely to run \Ninto Dina at the clock tower,
+Dialogue: 0,0:12:27.75,0:12:29.46,Default,Lufas,0,0,0,,given the direction he was going in.
+Dialogue: 0,0:12:29.46,0:12:34.17,Default,Lufas,0,0,0,,Then Dina also trailed a suspicious individual \Nin a white cloak who passed by the clock tower.
+Dialogue: 0,0:12:34.17,0:12:36.47,Default,Lufas,0,0,0,,There she uncovered one of \Nthe white-winged's hideouts
+Dialogue: 0,0:12:36.47,0:12:38.59,Default,Lufas,0,0,0,,and obtained information on Jupiter.
+Dialogue: 0,0:12:38.85,0:12:42.83,Default,Lufas,0,0,0,,That means that Jupiter was originally \Nheading for that hideout.
+Dialogue: 0,0:12:42.83,0:12:44.81,Default,Libra,0,0,0,,That is my deduction as well.
+Dialogue: 0,0:12:44.81,0:12:46.37,Default,Libra,0,0,0,,When I first discovered him,
+Dialogue: 0,0:12:46.37,0:12:49.07,Default,Libra,0,0,0,,Jupiter was disguised as a human.
+Dialogue: 0,0:12:49.07,0:12:49.96,Default,Lufas,0,0,0,,Understood.
+Dialogue: 0,0:12:49.96,0:12:53.20,Default,Lufas,0,0,0,,Then things here should improve \Nonce we capture Jupiter.
+Dialogue: 0,0:12:53.20,0:12:55.40,Default,Libra,0,0,0,,I am restricted from killing him?
+Dialogue: 0,0:12:55.40,0:12:57.83,Default,Lufas,0,0,0,,Please try to capture him alive.
+Dialogue: 0,0:12:58.21,0:13:01.03,Default,Lufas,0,0,0,,We want to drag him out before \Nthe public and make him testify.
+Dialogue: 0,0:13:01.33,0:13:02.62,Default,Libra,0,0,0,,Very well.
+Dialogue: 0,0:13:02.62,0:13:03.53,Default,Dina,0,0,0,,In short,
+Dialogue: 0,0:13:03.53,0:13:06.14,Default,Dina,0,0,0,,you want to prepare an \Neasily recognizable villain
+Dialogue: 0,0:13:06.14,0:13:08.25,Default,Dina,0,0,0,,and make him take all the blame!
+Dialogue: 0,0:13:08.25,0:13:09.45,Default,Dina,0,0,0,,Is that right?
+Dialogue: 0,0:13:09.45,0:13:10.28,Default,Lufas,0,0,0,,That's right.
+Dialogue: 0,0:13:10.75,0:13:11.96,Default,Lufas,0,0,0,,However.
+Dialogue: 0,0:13:11.96,0:13:14.41,Default,Lufas,0,0,0,,Your safety is the highest priority.
+Dialogue: 0,0:13:14.41,0:13:19.15,Default,Lufas,0,0,0,,Show us your skill by bringing \Nthis devilfolk before us without dying.
+Dialogue: 0,0:13:20.54,0:13:23.10,Default,Lufas,0,0,0,,We look forward to your results.
+Dialogue: 0,0:13:26.43,0:13:29.90,italics,Lufas,0,0,0,,This is turning into an odd state of affairs.
+Dialogue: 0,0:13:30.25,0:13:31.62,italics,Lufas,0,0,0,,All I wanted to do
+Dialogue: 0,0:13:31.62,0:13:33.50,italics,Lufas,0,0,0,,was to meet the Hero, Merak,
+Dialogue: 0,0:13:33.50,0:13:37.36,italics,Lufas,0,0,0,,and determine whether or not\Nhe's a player like me.
+Dialogue: 0,0:13:37.61,0:13:41.03,italics,Lufas,0,0,0,,Yet this nation is one step away from civil war,
+Dialogue: 0,0:13:41.03,0:13:43.06,italics,Lufas,0,0,0,,and if I stand idly by, \Nit'll destroy itself.
+Dialogue: 0,0:13:44.78,0:13:48.78,italics,Lufas,0,0,0,,I'm also half the reason for this civil war.
+Dialogue: 0,0:13:51.69,0:13:52.80,Default,Lufas,0,0,0,,At any rate,
+Dialogue: 0,0:13:53.26,0:13:55.54,Default,Lufas,0,0,0,,We need to do something about this.
+Dialogue: 0,0:13:56.25,0:13:57.58,Default,Jupiter,0,0,0,,Damn it!
+Dialogue: 0,0:13:58.63,0:14:00.89,Default,Jupiter,0,0,0,,This is an absolute pain in the ass!
+Dialogue: 0,0:14:00.89,0:14:03.57,Default,Jupiter,0,0,0,,If that preposterous golem is here,
+Dialogue: 0,0:14:03.57,0:14:05.58,Default,Jupiter,0,0,0,,then so is Lufas Maphaahl!
+Dialogue: 0,0:14:05.58,0:14:08.68,Default,Jupiter,0,0,0,,Why did she show up at this moment?!
+Dialogue: 0,0:14:08.68,0:14:12.42,Default,Venus,0,0,0,,Oh my, you were beaten awfully badly.
+Dialogue: 0,0:14:12.42,0:14:14.06,Default,Jupiter,0,0,0,,Why you!
+Dialogue: 0,0:14:14.06,0:14:17.22,Default,Jupiter,0,0,0,,What the hell are {\i1}you{\i0} doing \Nwaltzing out here?!
+Dialogue: 0,0:14:17.59,0:14:19.23,Default,Venus,0,0,0,,My, so scary.
+Dialogue: 0,0:14:19.23,0:14:20.82,Default,Venus,0,0,0,,Don't be so mad.
+Dialogue: 0,0:14:20.82,0:14:21.85,Default,Jupiter,0,0,0,,Shut up!
+Dialogue: 0,0:14:21.85,0:14:23.75,Default,Jupiter,0,0,0,,Why didn't you come back me up?!
+Dialogue: 0,0:14:26.14,0:14:27.13,Default,Venus,0,0,0,,Temper.
+Dialogue: 0,0:14:27.13,0:14:30.82,Default,Venus,0,0,0,,I was waiting for you at our \Nmeeting spot the whole time,
+Dialogue: 0,0:14:30.82,0:14:32.87,Default,Venus,0,0,0,,yet not only did you make a lady wait,
+Dialogue: 0,0:14:32.87,0:14:35.91,Default,Venus,0,0,0,,you blew off our date.
+Dialogue: 0,0:14:35.91,0:14:38.07,Default,Venus,0,0,0,,That's no way for a gentleman to act.
+Dialogue: 0,0:14:39.71,0:14:42.55,Default,Jupiter,0,0,0,,Then why did you lead them all into the city?!
+Dialogue: 0,0:14:42.55,0:14:47.39,Default,Venus,0,0,0,,There's no way someone like me \Ncould stop the Conqueror, right?
+Dialogue: 0,0:14:48.30,0:14:50.83,Default,Jupiter,0,0,0,,The plan was to incite those \Nidiots into civil war,
+Dialogue: 0,0:14:50.83,0:14:53.35,Default,Jupiter,0,0,0,,and crush Merak once his country was gone!
+Dialogue: 0,0:14:53.35,0:14:55.36,Default,Jupiter,0,0,0,,There was plenty of opportunity \Nfor it to succeed!
+Dialogue: 0,0:14:55.36,0:14:56.22,Default,Jupiter,0,0,0,,However!
+Dialogue: 0,0:14:56.22,0:14:59.19,Default,Jupiter,0,0,0,,Now that that golem's there, I \Ncan't even get close to the city!
+Dialogue: 0,0:15:01.69,0:15:05.95,Default,Venus,0,0,0,,I do feel guilty that I couldn't \Nbe of more assistance.
+Dialogue: 0,0:15:05.95,0:15:10.17,Default,Venus,0,0,0,,That's why I've come here to help you tonight.
+Dialogue: 0,0:15:10.17,0:15:11.46,Default,Jupiter,0,0,0,,{\i1}Help{\i0} me?!
+Dialogue: 0,0:15:11.46,0:15:12.37,Default,Venus,0,0,0,,Yes.
+Dialogue: 0,0:15:12.37,0:15:14.85,Default,Venus,0,0,0,,That golem is in the way of your plans, right?
+Dialogue: 0,0:15:14.85,0:15:18.75,Default,Venus,0,0,0,,I'll keep her in check for a little while.
+Dialogue: 0,0:15:20.00,0:15:21.80,Default,Jupiter,0,0,0,,How long?
+Dialogue: 0,0:15:21.80,0:15:23.88,Default,Venus,0,0,0,,I can manage twenty minutes.
+Dialogue: 0,0:15:28.13,0:15:29.09,Default,Lufas,0,0,0,,Libra,
+Dialogue: 0,0:15:29.09,0:15:30.72,Default,Lufas,0,0,0,,take whatever you'd like.
+Dialogue: 0,0:15:30.72,0:15:32.02,Default,Libra,0,0,0,,I am grateful.
+Dialogue: 0,0:15:36.66,0:15:37.62,Default,Lufas,0,0,0,,Huh?!
+Dialogue: 0,0:15:37.62,0:15:40.68,italics,Lufas,0,0,0,,What the?! How does a\Ndesign like that even work?!
+Dialogue: 0,0:15:41.07,0:15:44.78,Default,Libra,0,0,0,,The next time he sees me will be his last.
+Dialogue: 0,0:15:45.01,0:15:47.93,Default,Lufas,0,0,0,,Remember to try and capture him alive.
+Dialogue: 0,0:15:47.93,0:15:49.66,Default,Libra,0,0,0,,By the way, Master Lufas.
+Dialogue: 0,0:15:49.66,0:15:52.30,Default,Libra,0,0,0,,I have not seen Lady Dina\Naround for a while.
+Dialogue: 0,0:15:53.29,0:15:56.41,Default,Libra,0,0,0,,I am unable to detect her\Nwithin a 100km radius.
+Dialogue: 0,0:15:56.41,0:15:59.66,Default,Libra,0,0,0,,I must conclude that she is somewhere \Noutside of the country.
+Dialogue: 0,0:15:59.66,0:16:01.63,Default,Lufas,0,0,0,,You don't need to worry about that.
+Dialogue: 0,0:16:01.63,0:16:03.90,Default,Lufas,0,0,0,,She's able to use teleportation magic.
+Dialogue: 0,0:16:03.90,0:16:07.36,Default,Lufas,0,0,0,,She's probably back at our base right \Nnow raising money or something.
+Dialogue: 0,0:16:06.24,0:16:07.81,top,Libra,0,0,0,,Teleportation magic...
+Dialogue: 0,0:16:07.81,0:16:10.63,Default,Libra,0,0,0,,Are you referring to the spell, Exgate?
+Dialogue: 0,0:16:10.63,0:16:13.01,Default,Lufas,0,0,0,,Hmm? Well, we're not sure.
+Dialogue: 0,0:16:13.01,0:16:14.47,Default,Libra,0,0,0,,This is surprising.
+Dialogue: 0,0:16:14.47,0:16:18.52,Default,Libra,0,0,0,,Does any teleportation magic other \Nthan Exgate exist in this current age?
+Dialogue: 0,0:16:19.83,0:16:20.62,Default,Lufas,0,0,0,,Huh?
+Dialogue: 0,0:16:22.85,0:16:23.98,italics,Lufas,0,0,0,,What's going on?
+Dialogue: 0,0:16:23.98,0:16:25.75,italics,Lufas,0,0,0,,Why does something feel off?
+Dialogue: 0,0:16:26.62,0:16:29.20,italics,Lufas,0,0,0,,No, that doesn't matter right now.
+Dialogue: 0,0:16:29.20,0:16:32.16,italics,Lufas,0,0,0,,Though Libra does have a right to be surprised.
+Dialogue: 0,0:16:32.16,0:16:36.46,italics,Lufas,0,0,0,,After all, "Teleportation Magic" \Ndidn't exist two hundred years ago.
+Dialogue: 0,0:16:36.46,0:16:40.48,italics,Lufas,0,0,0,,There was never such a convenient \Nspell in Exgate Online.
+Dialogue: 0,0:16:41.86,0:16:46.27,italics,Lufas,0,0,0,,In the game, "Exgate" was just a term and\Npart of the setting: no one could learn it.
+Dialogue: 0,0:16:46.27,0:16:49.67,italics,Lufas,0,0,0,,So that means either Dina's \Nteleportation magic is Exgate,
+Dialogue: 0,0:16:49.67,0:16:53.34,italics,Lufas,0,0,0,,or some new kind of magic was \Ncreated in the past two hundred years.
+Dialogue: 0,0:16:53.34,0:16:56.31,italics,Lufas,0,0,0,,But if she can use that spell, \Nthen what does that make her?
+Dialogue: 0,0:16:56.31,0:16:57.51,italics,Lufas,0,0,0,,Still, why?
+Dialogue: 0,0:16:57.51,0:17:00.01,italics,Lufas,0,0,0,,Why am I suddenly remembering this right now?
+Dialogue: 0,0:17:00.01,0:17:04.02,italics,Lufas,0,0,0,,Why did I just accept it as \Na given up until this moment?
+Dialogue: 0,0:17:05.19,0:17:06.52,Default,Libra,0,0,0,,Master Lufas?
+Dialogue: 0,0:17:07.30,0:17:11.28,italics,Lufas,0,0,0,,It seems I'll need to have a long talk with her.
+Dialogue: 0,0:17:12.32,0:17:14.12,Default,Dina,0,0,0,,I'm back!
+Dialogue: 0,0:17:15.67,0:17:16.87,Default,Dina,0,0,0,,Huh?
+Dialogue: 0,0:17:16.87,0:17:18.99,Default,Dina,0,0,0,,Is everyone else out?
+Dialogue: 0,0:17:21.44,0:17:22.05,Default,Dina,0,0,0,,Huh?
+Dialogue: 0,0:17:22.05,0:17:22.96,Default,Dina,0,0,0,,Huh?!
+Dialogue: 0,0:17:22.96,0:17:26.67,Default,Lufas,0,0,0,,We shall now begin questioning the defendant.
+Dialogue: 0,0:17:26.67,0:17:30.24,Default,Libra,0,0,0,,Everything you say shall \Nbe recorded in my memory.
+Dialogue: 0,0:17:30.24,0:17:32.88,Default,Libra,0,0,0,,Please do not attempt any subversion!
+Dialogue: 0,0:17:32.88,0:17:34.34,italics,Dina,0,0,0,,W-What?
+Dialogue: 0,0:17:34.34,0:17:36.34,italics,Lufas,0,0,0,,Memory manipulation and teleportation magic.
+Dialogue: 0,0:17:36.34,0:17:39.80,italics,Lufas,0,0,0,,That's a suspicious amount of talent for \Nsomeone who was originally a background NPC.
+Dialogue: 0,0:17:39.80,0:17:44.31,italics,Lufas,0,0,0,,Seeing her now, it's hard to believe she \Nwas just fading into the background.
+Dialogue: 0,0:17:44.31,0:17:46.56,italics,Lufas,0,0,0,,In fact, she has {\i0}too{\i1} strong of a presence!
+Dialogue: 0,0:17:48.58,0:17:50.04,Default,Lufas,0,0,0,,Answer us, Dina.
+Dialogue: 0,0:17:50.43,0:17:52.59,Default,Lufas,0,0,0,,The teleportation magic you use.
+Dialogue: 0,0:17:52.59,0:17:54.53,Default,Lufas,0,0,0,,That's Exgate, isn't it?
+Dialogue: 0,0:17:54.53,0:18:00.75,Default,Libra,0,0,0,,There exists a restriction such that Exgate\Ncannot be used without the target's consent.
+Dialogue: 0,0:18:00.75,0:18:01.86,Default,Dina,0,0,0,,Oh, yes.
+Dialogue: 0,0:18:01.86,0:18:02.75,Default,Dina,0,0,0,,That's right.
+Dialogue: 0,0:18:03.41,0:18:05.62,italics,Lufas,0,0,0,,She just outright admitted it!
+Dialogue: 0,0:18:05.62,0:18:06.89,italics,Lufas,0,0,0,,Er, well...
+Dialogue: 0,0:18:06.89,0:18:09.69,italics,Lufas,0,0,0,,Thinking about it, she wasn't \Nreally hiding it either.
+Dialogue: 0,0:18:09.69,0:18:11.19,italics,Lufas,0,0,0,,It is a rare spell,
+Dialogue: 0,0:18:11.19,0:18:14.22,italics,Lufas,0,0,0,,but it's also how I was \Nsummoned into this world,
+Dialogue: 0,0:18:14.43,0:18:17.05,italics,Lufas,0,0,0,,and that older elf was able to use it too.
+Dialogue: 0,0:18:18.76,0:18:19.87,Default,Lufas,0,0,0,,Next.
+Dialogue: 0,0:18:19.87,0:18:22.47,Default,Lufas,0,0,0,,Who are you really?
+Dialogue: 0,0:18:22.47,0:18:26.09,Default,Lufas,0,0,0,,We barely have vague memories of \Nyou being around all those years ago,
+Dialogue: 0,0:18:26.09,0:18:28.39,Default,Lufas,0,0,0,,but you can't be human at the very least.
+Dialogue: 0,0:18:28.39,0:18:31.51,Default,Lufas,0,0,0,,Yet we don't see any of the unique \Ntraits of elves, heaven-winged,
+Dialogue: 0,0:18:31.51,0:18:32.82,Default,Lufas,0,0,0,,or vampires either.
+Dialogue: 0,0:18:32.82,0:18:35.11,Default,Dina,0,0,0,,I'm just an ordinary half-elf.
+Dialogue: 0,0:18:35.11,0:18:36.35,italics,Lufas,0,0,0,,Oh, right.
+Dialogue: 0,0:18:36.35,0:18:38.13,italics,Lufas,0,0,0,,Half-elves existed didn't they?
+Dialogue: 0,0:18:38.13,0:18:40.16,italics,Lufas,0,0,0,,Though they weren't in the game.
+Dialogue: 0,0:18:40.16,0:18:42.18,Default,Lufas,0,0,0,,What about your variety of abilities?
+Dialogue: 0,0:18:42.18,0:18:43.62,Default,Dina,0,0,0,,Two hundred years!
+Dialogue: 0,0:18:43.62,0:18:45.86,Default,Dina,0,0,0,,I worked hard training myself\Nfor two hundred years!
+Dialogue: 0,0:18:45.86,0:18:48.08,Default,Dina,0,0,0,,All so I wouldn't be part \Nof the background anymore!
+Dialogue: 0,0:18:48.08,0:18:50.09,Default,Dina,0,0,0,,So I wouldn't be part\Nof the background anymore!
+Dialogue: 0,0:18:50.55,0:18:54.00,italics,Lufas,0,0,0,,She said it twice to emphasize \Nits importance. I get it.
+Dialogue: 0,0:18:55.04,0:18:56.70,italics,Lufas,0,0,0,,Now then, what to do?
+Dialogue: 0,0:18:56.70,0:18:59.01,italics,Lufas,0,0,0,,I've run out of questions to ask her.
+Dialogue: 0,0:18:59.01,0:19:00.72,Default,Lufas,0,0,0,,Hmm...
+Dialogue: 0,0:19:02.32,0:19:03.43,italics,Lufas,0,0,0,,Nothing, huh?
+Dialogue: 0,0:19:03.43,0:19:04.34,italics,Lufas,0,0,0,,Oh!
+Dialogue: 0,0:19:04.34,0:19:06.44,italics,Lufas,0,0,0,,I can just use Observing Eye!
+Dialogue: 0,0:19:06.44,0:19:11.86,italics,Lufas,0,0,0,,I'm completely baffled as to why I never even \Nconsidered trying to use it on her before now.
+Dialogue: 1,0:19:12.00,0:19:17.84,stats,Sign,0,0,0,,{\fad(50,0)\frz270\fs18\pos(550,148.666)}Dina
+Dialogue: 0,0:19:12.00,0:19:17.84,sign_generic,Sign,0,0,0,,{\fad(50,0)\c&HFAFFAC&\t(0,259,\c&H58611D&)\an7\blur4\bord0\shad0\fscx100\fscy100\p1\pos(548.667,148.666)}m 0 -60 l 20 -60 20 60 0 60
+Dialogue: 1,0:19:12.17,0:19:17.84,stats,Sign,0,0,0,,{\an1\fad(50,0)\frz270\fs16\pos(474.667,115.332)}Level
+Dialogue: 0,0:19:12.17,0:19:17.84,Default,Sign,0,0,0,,{\fad(50,0)\c&HFAFFAC&\t(0,259,\c&H58611D&)\an7\blur4\bord0\shad0\fscx100\fscy100\p1\pos(474,141.333)}m 0 -30 l 20 -30 20 20 0 20
+Dialogue: 1,0:19:12.17,0:19:17.84,stats,Sign,0,0,0,,{\an1\fad(50,0)\frz270\fs16\pos(456.667,115.332)}Race
+Dialogue: 0,0:19:12.17,0:19:17.84,Default,Sign,0,0,0,,{\fad(50,0)\c&HFAFFAC&\t(0,259,\c&H58611D&)\an7\blur4\bord0\shad0\fscx100\fscy100\p1\pos(456,141.333)}m 0 -30 l 20 -30 20 10 0 10
+Dialogue: 1,0:19:12.17,0:19:17.84,stats,Sign,0,0,0,,{\an1\fad(50,0)\frz270\fs16\pos(456,187.998)}Half-Elf
+Dialogue: 0,0:19:12.17,0:19:17.84,Default,Sign,0,0,0,,{\fad(50,0)\c&HFAFFAC&\t(0,259,\c&H58611D&)\an7\blur4\bord0\shad0\fscx100\fscy100\p1\pos(455.333,212.666)}m 0 -60 l 20 -60 20 40 0 40
+Dialogue: 1,0:19:12.17,0:19:17.84,stats,Sign,0,0,0,,{\an1\fad(50,0)\frz270\fs14\pos(402.667,109.332)}Class Levels
+Dialogue: 0,0:19:12.17,0:19:17.84,Default,Sign,0,0,0,,{\fad(50,0)\c&HFAFFAC&\t(0,259,\c&H97A42C&)\an7\blur4\bord0\shad0\fscx100\fscy100\p1\pos(398.667,133.999)}m 0 -30 l 20 -30 20 60 0 60
+Dialogue: 1,0:19:12.21,0:19:17.84,stats,Sign,0,0,0,,{\an1\fad(50,0)\frz270\fs14\pos(358.667,105.332)}Acolyte
+Dialogue: 0,0:19:12.21,0:19:17.84,Default,Sign,0,0,0,,{\fad(50,0)\c&HFAFFAC&\t(0,259,\c&H97A42C&)\an7\blur4\bord0\shad0\fscx100\fscy100\p1\pos(354.667,127.332)}m 0 -30 l 20 -30 20 45 0 45
+Dialogue: 1,0:19:12.21,0:19:17.84,stats,Sign,0,0,0,,{\an1\fad(50,0)\frz270\fs14\pos(342.667,105.332)}Priest
+Dialogue: 0,0:19:12.21,0:19:17.84,Default,Sign,0,0,0,,{\fad(50,0)\c&HFAFFAC&\t(0,259,\c&H97A42C&)\an7\blur4\bord0\shad0\fscx100\fscy100\p1\pos(339.334,127.332)}m 0 -30 l 20 -30 20 40 0 40
+Dialogue: 1,0:19:12.21,0:19:17.84,stats,Sign,0,0,0,,{\an1\fad(50,0)\frz270\fs14\pos(327.667,105.332)}Mage
+Dialogue: 0,0:19:12.21,0:19:17.84,Default,Sign,0,0,0,,{\fad(50,0)\c&HFAFFAC&\t(0,259,\c&H97A42C&)\an7\blur4\bord0\shad0\fscx100\fscy100\p1\pos(324.667,130.665)}m 0 -30 l 20 -30 20 20 0 20
+Dialogue: 0,0:19:12.82,0:19:13.49,italics,Lufas,0,0,0,,What's this?
+Dialogue: 0,0:19:13.49,0:19:15.31,italics,Lufas,0,0,0,,She's pretty strong, isn't she?
+Dialogue: 0,0:19:15.31,0:19:18.43,italics,Lufas,0,0,0,,She could fight the Seven Luminaries\Non equal terms.
+Dialogue: 0,0:19:18.43,0:19:20.58,Default,Dina,0,0,0,,Are you satisfied now?
+Dialogue: 0,0:19:20.58,0:19:24.70,italics,Lufas,0,0,0,,I feel like I'm still missing \Nsomething decisive, but...
+Dialogue: 0,0:19:25.93,0:19:28.54,Default,Lufas,0,0,0,,For now, you're acquitted.
+Dialogue: 0,0:19:29.05,0:19:32.01,Default,Dina,0,0,0,,Please don't scare me like that!
+Dialogue: 0,0:19:32.01,0:19:33.00,Default,Lufas,0,0,0,,Sorry.
+Dialogue: 0,0:19:35.47,0:19:36.85,Default,Dina,0,0,0,,Oh, right!
+Dialogue: 0,0:19:36.85,0:19:38.93,Default,Dina,0,0,0,,I just thought of something.
+Dialogue: 0,0:19:38.93,0:19:43.18,Default,Dina,0,0,0,,I can take Lady Libra anywhere I want \Nto go with my teleportation magic.
+Dialogue: 0,0:19:43.18,0:19:46.53,Default,Lufas,0,0,0,,Hmm? You can't use it with me,\Nbut you can with Libra?
+Dialogue: 0,0:19:46.53,0:19:47.14,Default,Dina,0,0,0,,Yes!
+Dialogue: 0,0:19:47.14,0:19:51.38,Default,Dina,0,0,0,,The conditions for using Exgate don't \Napply to Items and inorganic objects.
+Dialogue: 0,0:19:51.38,0:19:53.22,Default,Dina,0,0,0,,Since Lady Libra's a golem,
+Dialogue: 0,0:19:53.22,0:19:55.98,Default,Dina,0,0,0,,I can ferry her around with Exgate.
+Dialogue: 0,0:19:55.98,0:19:58.23,Default,Dina,0,0,0,,I could even test it right now, if you'd like?
+Dialogue: 0,0:19:58.23,0:19:59.16,Default,Lufas,0,0,0,,Hmm...
+Dialogue: 0,0:19:59.16,0:20:01.23,Default,Lufas,0,0,0,,Libra, what do you think?
+Dialogue: 0,0:20:01.23,0:20:03.16,Default,Libra,0,0,0,,I have determined there will be no issue.
+Dialogue: 0,0:20:03.42,0:20:06.54,Default,Libra,0,0,0,,Jupiter still has not approached\Nthe surrounding area,
+Dialogue: 0,0:20:06.54,0:20:10.12,Default,Libra,0,0,0,,thus the chances of him seizing \Nthis opportunity are below 5%.
+Dialogue: 0,0:20:10.12,0:20:12.14,Default,Lufas,0,0,0,,There shouldn't be any problems then.
+Dialogue: 0,0:20:12.45,0:20:13.31,Default,Lufas,0,0,0,,Go ahead.
+Dialogue: 0,0:20:13.31,0:20:14.05,Default,Dina,0,0,0,,Right!
+Dialogue: 0,0:20:14.05,0:20:16.17,Default,Dina,0,0,0,,Oh, why don't we take this opportunity
+Dialogue: 0,0:20:16.17,0:20:19.83,Default,Dina,0,0,0,,to organize the equipment\Nwe retrieved the other day together?
+Dialogue: 0,0:20:19.83,0:20:21.43,Default,Libra,0,0,0,,Understood.
+Dialogue: 0,0:20:21.43,0:20:25.69,Default,Libra,0,0,0,,Master, I shall be gone for roughly \Nten minutes, if that is sufficient?
+Dialogue: 0,0:20:25.69,0:20:27.35,Default,Lufas,0,0,0,,Sure. We don't mind.
+Dialogue: 0,0:20:29.58,0:20:31.31,Default,Dina,0,0,0,,We'll be off then!
+Dialogue: 0,0:20:34.77,0:20:37.92,italics,Lufas,0,0,0,,Well, maybe I'm overthinking it with Dina?
+Dialogue: 0,0:20:39.49,0:20:42.92,italics,Lufas,0,0,0,,I'll need to talk with those two \Nabout what to do when they get back.
+Dialogue: 0,0:20:43.37,0:20:47.09,italics,Lufas,0,0,0,,There's no way Jupiter will \Nuse this time to attac—
+Dialogue: 0,0:20:47.09,0:20:48.04,italics,Lufas,0,0,0,,Huh?!
+Dialogue: 0,0:20:48.30,0:20:49.50,Default,Lufas,0,0,0,,Hey!
+Dialogue: 0,0:20:50.14,0:20:51.55,italics,Lufas,0,0,0,,Five percent?!
+Dialogue: 0,0:20:51.96,0:20:53.28,italics,Lufas,0,0,0,,Seriously?!
+Dialogue: 0,0:20:55.02,0:20:56.30,Default,Siegel,0,0,0,,Grave news!
+Dialogue: 0,0:20:56.30,0:20:59.01,Default,Siegel,0,0,0,,Someone has attacked the white district!
+Dialogue: 0,0:21:01.69,0:21:02.65,Default,White,0,0,0,,H-Help!
+Dialogue: 0,0:21:02.65,0:21:03.93,Default,White,0,0,0,,Somebody!
+Dialogue: 0,0:21:07.29,0:21:08.35,Default,Jupiter,0,0,0,,This is terrible!
+Dialogue: 0,0:21:09.10,0:21:12.81,Default,Jupiter,0,0,0,,Those damn black district cretins \Nhave launched an attack on us!
+Dialogue: 0,0:21:12.81,0:21:14.77,Default,Jupiter,0,0,0,,They're planning to kill us!
+Dialogue: 0,0:21:14.77,0:21:16.18,Default,White,0,0,0,,I knew it!
+Dialogue: 0,0:21:16.18,0:21:17.63,Default,White,0,0,0,,Those bastards!
+Dialogue: 0,0:21:20.02,0:21:22.45,Default,Jupiter,0,0,0,,Come on, I'm counting on you.
+Dialogue: 0,0:21:22.45,0:21:23.89,Default,White,0,0,0,,Hey, look!
+Dialogue: 0,0:21:23.89,0:21:25.16,Default,White,0,0,0,,What's that?!
+Dialogue: 0,0:21:26.18,0:21:27.53,italics,Aigokeros,0,0,0,,Kill them.
+Dialogue: 0,0:21:27.53,0:21:28.97,italics,Aigokeros,0,0,0,,Kill them.
+Dialogue: 0,0:21:28.97,0:21:31.09,italics,Aigokeros,0,0,0,,If you hate them, kill them.
+Dialogue: 0,0:21:31.09,0:21:32.48,italics,Aigokeros,0,0,0,,Kill them!
+Dialogue: 0,0:21:32.48,0:21:33.39,italics,Aigokeros,0,0,0,,Kill them!
+Dialogue: 0,0:21:33.39,0:21:34.41,Default,White,0,0,0,,Kill them.
+Dialogue: 0,0:21:34.41,0:21:35.40,Default,White,0,0,0,,Kill them.
+Dialogue: 0,0:21:34.74,0:21:36.34,italicstop,Aigokeros,0,0,0,,Kill them!
+Dialogue: 0,0:21:36.34,0:21:37.86,Default,White,0,0,0,,Kill them.
+Dialogue: 0,0:21:37.52,0:21:39.25,italicstop,Aigokeros,0,0,0,,If you hate them, kill them.
+Dialogue: 0,0:21:37.86,0:21:39.25,Default,White,0,0,0,,If you hate them, kill them!
+Dialogue: 0,0:21:39.25,0:21:39.94,Default,Aigokeros,0,0,0,,Kill them!
+Dialogue: 0,0:21:39.94,0:21:40.55,Default,White,0,0,0,,Kill them!
+Dialogue: 0,0:21:40.55,0:21:41.50,italicstop,Aigokeros,0,0,0,,Kill them!
+Dialogue: 0,0:21:40.78,0:21:43.15,Default,Black,0,0,0,,How could this happen?!
+Dialogue: 0,0:21:41.50,0:21:42.41,top,White,0,0,0,,Kill them!
+Dialogue: 0,0:21:42.41,0:21:43.15,italicstop,Aigokeros,0,0,0,,Kill them!
+Dialogue: 0,0:21:43.15,0:21:44.26,Default,White,0,0,0,,Kill them!
+Dialogue: 0,0:21:44.26,0:21:47.58,Default,Black,0,0,0,,The white district is attacking us!
+Dialogue: 0,0:21:47.58,0:21:49.23,Default,Black,0,0,0,,We need to arm ourselves!
+Dialogue: 0,0:21:49.23,0:21:50.41,Default,Black,0,0,0,,You're right!
+Dialogue: 0,0:21:50.41,0:21:51.54,italics,Aigokeros,0,0,0,,Kill them!
+Dialogue: 0,0:21:51.54,0:21:53.57,italics,Aigokeros,0,0,0,,If you hate them, kill them!
+Dialogue: 0,0:21:53.57,0:21:54.62,Default,Black,0,0,0,,Kill them!
+Dialogue: 0,0:21:54.62,0:21:56.67,Default,Black,0,0,0,,If you hate them, kill them!
+Dialogue: 0,0:21:56.67,0:21:58.64,Default,Black,0,0,0,,Kill them!
+Dialogue: 0,0:21:58.90,0:22:01.11,Default,White,0,0,0,,Kill them!
+Dialogue: 0,0:22:01.11,0:22:02.18,Default,Black,0,0,0,,Arm yourselves!
+Dialogue: 0,0:22:02.18,0:22:04.12,Default,Black,0,0,0,,Kill them!
+Dialogue: 0,0:22:03.02,0:22:05.07,top,Black,0,0,0,,If you hate them, kill them!
+Dialogue: 1,0:22:10.97,0:22:13.56,sign_generic,Credit,0,0,0,,{\an3\3c&HCA718A&\c&HFFCBDF&\bord1\fnTimes New Roman\blur0.5\fs10\b1\pos(470.667,135)}Translation:\NTimer:\NEditor:\NQuality Control:
+Dialogue: 0,0:22:10.97,0:22:13.56,sign_generic,Credit,0,0,0,,{\an3\3c&HFFFFFF&\c&HFFCBDF&\bord2.5\fnTimes New Roman\blur0.25\fs10\b1\pos(470.667,135}Translation:\NTimer:\NEditor:\NQuality Control:
+Dialogue: 1,0:22:10.97,0:22:13.56,sign_generic,Credit,0,0,0,,{\3c&HCA718A&\c&HFFCBDF&\fnTimes New Roman\blur0.5\fs10\bord1\b1\an1\pos(495,135)}John Pickett\NAndy Ellis\NGabriella Ramirez\NMeagan Smith
+Dialogue: 0,0:22:10.97,0:22:13.56,sign_generic,Credit,0,0,0,,{\3c&HFFFFFF&\c&HFFCBDF&\fnTimes New Roman\blur0.25\fs10\bord2.5\b1\an1\pos(495,135)}John Pickett\NAndy Ellis\NGabriella Ramirez\NMeagan Smith
+

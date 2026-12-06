@@ -1,0 +1,400 @@
+[Script Info]
+Title: Crunchyroll
+Original Script: bilibiliinc  [http://www.crunchyroll.com/user/bilibiliinc]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+LayoutResX: 640
+LayoutResY: 360
+YCbCr Matrix: TV.709
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,75,75,20,1
+Style: Flashback,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,75,75,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.99,0:00:05.83,Default,Sign,0,0,0,,{\an9\fnArial\shad0\fay-.2\fry-20\bord1\c&HC3CBB5&\b1\move(306.285,150.572,198.285,120.286,1,1450)\t(1,1450,\fs20)\3c&H8D9E7B&}Class Trip:\NTokyo
+Dialogue: 0,0:00:02.99,0:00:05.83,Default,Tobaru,0,0,0,,It's time to discuss our class trip.
+Dialogue: 0,0:00:08.57,0:00:11.00,Default,Tobaru,0,0,0,,You'll be forming groups of five,
+Dialogue: 0,0:00:11.33,0:00:15.59,Default,Tobaru,0,0,0,,and each group will plan for how\Nyou'll spend your free time.
+Dialogue: 0,0:00:15.86,0:00:18.30,Default,Raido,0,0,0,,{\i1}The class trip should be fun.
+Dialogue: 0,0:00:18.78,0:00:20.64,Default,Raido,0,0,0,,{\i1}Everyone's really excited.
+Dialogue: 0,0:00:20.65,0:00:22.13,Default,Raido,0,0,0,,{\i1}And Aharen-san is...
+Dialogue: 0,0:00:26.05,0:00:27.66,Default,Aharen,0,0,0,,This is going to be great.
+Dialogue: 0,0:00:27.66,0:00:28.93,Default,Raido,0,0,0,,It sure is.
+Dialogue: 0,0:00:29.88,0:00:32.92,Default,Raido,0,0,0,,{\i1}She's so pumped, she's dancing in place.
+Dialogue: 0,0:00:33.41,0:00:35.49,Default,Raido,0,0,0,,{\i1}And there's a good reason why.
+Dialogue: 0,0:00:36.39,0:00:40.30,Default,Raido,0,0,0,,{\i1}This class trip isn't just \Nany class trip to her.
+Dialogue: 0,0:00:40.71,0:00:42.94,Default,Raido,0,0,0,,{\i1}It's an escape from the the rat race!
+Dialogue: 0,0:00:43.38,0:00:49.41,Default,Raido,0,0,0,,{\i1}A rare opportunity to be free of the everyday\Ndoldrums of school, home, and relationships!
+Dialogue: 0,0:00:49.74,0:00:53.52,Default,Raido,0,0,0,,{\i1}For Aharen-san's sake, \NI want to make sure this goes well.
+Dialogue: 0,0:02:24.61,0:02:27.74,Default,Riku,0,0,0,,{\i1}The time has finally come...
+Dialogue: 0,0:02:28.20,0:02:30.03,Default,Riku,0,0,0,,{\i1}My judgment day!
+Dialogue: 0,0:02:30.04,0:02:33.15,Default,Riku,0,0,0,,{\i1}Deciding groups for the trip\N is a terrifying event
+Dialogue: 0,0:02:33.15,0:02:35.35,Default,Riku,0,0,0,,{\i1}where friendships take tangible form!
+Dialogue: 0,0:02:35.36,0:02:39.86,Default,Riku,0,0,0,,{\i1\an8}If you don't have enough friends or\N you're in a lot of one-sided friendships...
+Dialogue: 0,0:02:35.95,0:02:39.86,Default,Eptitle sign,0,0,0,,{\blur1\fad(480,478)\an3\fnComic Sans MS\fs16\shad0\c&HD19F95&\3c&HFBF7F4&\pos(612.533,314.667)\b0}Episode Seven   {\fs20}A Class Trip, Huh?
+Dialogue: 0,0:02:40.09,0:02:43.33,Default,Riku,0,0,0,,{\i1}then no one will pick you, \Nleaving you all alone.
+Dialogue: 0,0:02:43.97,0:02:47.76,Default,Riku,0,0,0,,{\i1}But I'll be fine! \NI'm tight with lots of people this year!
+Dialogue: 0,0:02:47.76,0:02:50.58,Default,Riku,0,0,0,,{\i1}Let's see. We're making groups of five, so...
+Dialogue: 0,0:02:50.58,0:02:56.27,Default,Riku,0,0,0,,{\i1}Oshiro-san, Aha-chan, Mr. Boyfriend, \NIshikawa-kun, and Sato-san...
+Dialogue: 0,0:02:58.38,0:02:59.55,Default,Riku,0,0,0,,{\i1}There's six of us.
+Dialogue: 0,0:03:00.64,0:03:02.55,Default,Riku,0,0,0,,{\i1}Somebody's gonna be left out!
+Dialogue: 0,0:03:02.97,0:03:06.84,Default,Riku,0,0,0,,{\i1}Oh no! I'm the new addition \Nto the friend circle!
+Dialogue: 0,0:03:07.28,0:03:08.82,Default,Riku,0,0,0,,{\i1}I'm bound for hell!
+Dialogue: 0,0:03:08.83,0:03:11.78,Default,Riku,0,0,0,,{\i1}A hell of a class trip with kids I don't know
+Dialogue: 0,0:03:11.78,0:03:14.16,Default,Riku,0,0,0,,{\i1}being half-heartedly considerate \Nwith each other.
+Dialogue: 0,0:03:14.57,0:03:18.69,Default,Riku,0,0,0,,{\i1}I might need to be prepared \Nto sabotage someone else in order to—
+Dialogue: 0,0:03:18.69,0:03:21.40,Default,Riku,0,0,0,,{\i1}No, I could never do something that mean!
+Dialogue: 0,0:03:21.71,0:03:24.51,Default,Raido,0,0,0,,So you're gonna be\Nin another group, Ishikawa?
+Dialogue: 0,0:03:24.52,0:03:25.86,Default,Ishikawa,0,0,0,,Yeah, sorry.
+Dialogue: 0,0:03:25.86,0:03:28.58,Default,Friend A,0,0,0,,Hey, Ishikawa! Hurry up!
+Dialogue: 0,0:03:28.59,0:03:30.07,Default,Ishikawa,0,0,0,,All right, I'm coming!
+Dialogue: 0,0:03:35.25,0:03:39.46,Default,Riku,0,0,0,,{\i1}Did Ishikawa-kun give up his spot for me?
+Dialogue: 0,0:03:39.46,0:03:42.81,Default,Riku,0,0,0,,{\i1}Are you an angel?! \NI won't let your death be in vain!
+Dialogue: 0,0:03:42.82,0:03:43.77,Default,Shirorin,0,0,0,,Shirorin!
+Dialogue: 0,0:03:43.78,0:03:46.71,Default,Raido,0,0,0,,Ishikawa got invited \Nby some of his other friends.
+Dialogue: 0,0:03:46.71,0:03:49.00,Default,Sato,0,0,0,,He has a lot, so I'm not surprised.
+Dialogue: 0,0:03:49.00,0:03:51.63,Default,Oshiro,0,0,0,,Riku-chan, come join our group!
+Dialogue: 0,0:03:51.63,0:03:52.57,Default,Riku,0,0,0,,Can I?!
+Dialogue: 0,0:03:52.58,0:03:53.76,Default,Oshiro,0,0,0,,Of course.
+Dialogue: 0,0:03:58.45,0:04:00.73,Default,Sato,0,0,0,,You sure you don't wanna be in our group?
+Dialogue: 0,0:04:01.23,0:04:05.96,Default,Ishikawa,0,0,0,,Yeah. Five people means \None of us gets left out anyway.
+Dialogue: 0,0:04:05.97,0:04:10.62,Default,Sato,0,0,0,,I know, but that doesn't mean \Nyou have to be the one to go...
+Dialogue: 0,0:04:10.87,0:04:13.57,Default,Ishikawa,0,0,0,,It's cool! I've got plenty of friends.
+Dialogue: 0,0:04:13.58,0:04:15.13,Default,Sato,0,0,0,,Yeah, yeah.
+Dialogue: 0,0:04:15.14,0:04:16.85,Default,Sato,0,0,0,,Did something happen?
+Dialogue: 0,0:04:16.85,0:04:20.43,Default,Sato,0,0,0,,You always joke around like this\Nwhen something's eating you.
+Dialogue: 0,0:04:21.30,0:04:24.57,Default,Ishikawa,0,0,0,,Yeah, I guess so. Well...
+Dialogue: 0,0:04:25.99,0:04:30.51,Flashback,Ishikawa,0,0,0,,Raido, you and Aharen-san had \Nbetter be happy together, okay?
+Dialogue: 0,0:04:30.84,0:04:34.02,Default,Ishikawa,0,0,0,,I mean, it's less that something happened
+Dialogue: 0,0:04:34.02,0:04:38.48,Default,Ishikawa,0,0,0,,and more that I figured it'd be better \Nif I wasn't around. For the two of them.
+Dialogue: 0,0:04:38.49,0:04:40.28,Default,Sato,0,0,0,,Ishikawa-kun...
+Dialogue: 0,0:04:40.29,0:04:41.45,Default,Ishikawa,0,0,0,,And so...
+Dialogue: 0,0:04:41.78,0:04:44.41,Default,Ishikawa,0,0,0,,I'm counting on you to look out for them.
+Dialogue: 0,0:04:46.19,0:04:49.37,Default,Sato,0,0,0,,So, is everyone okay \Nwith me being group leader?
+Dialogue: 0,0:04:49.37,0:04:50.72,Default,All,0,0,0,,Sure!
+Dialogue: 0,0:04:50.72,0:04:53.76,Default,Sato,0,0,0,,First, let's pick a destination \Nfor our free time.
+Dialogue: 0,0:04:53.76,0:04:54.93,Default,All,0,0,0,,Okay!
+Dialogue: 0,0:04:54.93,0:04:56.18,Default,Sato,0,0,0,,I've got a suggestion!
+Dialogue: 0,0:04:56.19,0:04:57.08,Default,Oshiro,0,0,0,,Go ahead.
+Dialogue: 0,0:04:57.09,0:05:00.98,Default,Sato,0,0,0,,It's kind of a cliché, but... \NYonrio Cuteland!
+Dialogue: 0,0:04:58.96,0:05:04.04,Default,Sign,0,0,0,,{\fad(400,1)\an8\pos(265.143,63.714)\fnARial Black\shad0\c&H9561BF&\3c&HF0EEEF&}Yonrio Cuteland
+Dialogue: 0,0:05:02.49,0:05:04.04,Default,Sato,0,0,0,,You next, Oshiro-san.
+Dialogue: 0,0:05:04.82,0:05:05.93,Default,Sato,0,0,0,,A magazine?
+Dialogue: 0,0:05:05.93,0:05:09.10,Default,Oshiro,0,0,0,,To be honest, there's a place I had in mind...
+Dialogue: 0,0:05:10.10,0:05:12.72,Default,Text,0,0,0,,{\fad(140,1)\an7\fs18\fnArial\b1\shad0\pos(58.857,139.714)\frz28.5\c&HC99EDA&\3c&HC4E1F6&}All you can eat
+Dialogue: 0,0:05:10.37,0:05:12.72,Default,Text,0,0,0,,{\an9\fs18\fnArial\b1\shad0\frz28.5\c&HC99EDA&\3c&HC4E1F6&\pos(502.286,48.285)}As delicious as\Nit is beautiful
+Dialogue: 0,0:05:10.52,0:05:12.72,Default,Riku,0,0,0,,Whoa, that looks so good!
+Dialogue: 0,0:05:12.72,0:05:15.07,Default,Sato,0,0,0,,Okay, you go next, Tamanaha-san.
+Dialogue: 0,0:05:16.15,0:05:20.39,Default,Riku,0,0,0,,{\i1}I was so worried about getting into \Na group, I didn't think of anything.
+Dialogue: 0,0:05:20.39,0:05:23.37,Default,Riku,0,0,0,,I-I'll pass for now.
+Dialogue: 0,0:05:23.37,0:05:24.85,Default,Sato,0,0,0,,Okay, then Aharen-san.
+Dialogue: 0,0:05:27.01,0:05:29.95,Default,Raido,0,0,0,,{\i1}I wonder where Aharen-san \Nwould like to visit.
+Dialogue: 0,0:05:33.82,0:05:35.91,Default,Raido,0,0,0,,{\i1}I'll follow you wherever you want to go.
+Dialogue: 0,0:05:36.44,0:05:39.33,Default,Aharen,0,0,0,,Where do you want to go, Raido-kun?
+Dialogue: 0,0:05:39.33,0:05:41.33,Default,Raido,0,0,0,,Me? I was thinking...
+Dialogue: 0,0:05:44.12,0:05:46.17,Default,Raido,0,0,0,,Tokyo DenisySea.
+Dialogue: 0,0:05:47.43,0:05:49.06,Default,Oshiro,0,0,0,,Another classic destination.
+Dialogue: 0,0:05:49.06,0:05:50.13,Default,Riku,0,0,0,,I like it!
+Dialogue: 0,0:05:50.14,0:05:53.33,Default,Sato,0,0,0,,I'm kinda surprised you'd suggest\N Denisy though, Raido-kun.
+Dialogue: 0,0:05:53.33,0:05:54.43,Default,Raido,0,0,0,,Well...
+Dialogue: 0,0:06:02.40,0:06:05.19,Flashback,Aharen,0,0,0,,It'd be nice to go there someday.
+Dialogue: 0,0:06:07.93,0:06:10.90,Default,Raido,0,0,0,,And it's been on my mind \Never since she said that.
+Dialogue: 0,0:06:14.08,0:06:17.94,Default,Aharen,0,0,0,,Y-You actually remembered that?
+Dialogue: 0,0:06:17.95,0:06:19.45,Default,Raido,0,0,0,,Of course.
+Dialogue: 0,0:06:19.46,0:06:22.19,Default,Sato,0,0,0,,I think that settles it, then!
+Dialogue: 0,0:06:23.68,0:06:26.88,Default,PA,0,0,0,,{\i1}Thank you for flying with us today.
+Dialogue: 0,0:06:27.18,0:06:30.09,Default,PA,0,0,0,,{\i1}Please store your carry-on bags\N in the overhead compartment
+Dialogue: 0,0:06:30.10,0:06:32.34,Default,PA,0,0,0,,{\i1}or under the seat in front of you.
+Dialogue: 0,0:06:33.29,0:06:34.92,Default,Ishikawa,0,0,0,,You two ever fly before?
+Dialogue: 0,0:06:34.92,0:06:35.91,Default,Aharen,0,0,0,,I have.
+Dialogue: 0,0:06:35.92,0:06:37.19,Default,Raido,0,0,0,,This is my first time.
+Dialogue: 0,0:06:37.20,0:06:38.25,Default,Ishikawa,0,0,0,,Same here!
+Dialogue: 0,0:06:38.25,0:06:39.89,Default,Ishikawa,0,0,0,,Kinda exciting, huh?
+Dialogue: 0,0:06:40.70,0:06:42.95,Default,Raido,0,0,0,,{\i1}An airplane is no less than...
+Dialogue: 0,0:06:42.95,0:06:46.49,Default,Raido,0,0,0,,{\i1}the safest form of transport—\Ntravel by flight!
+Dialogue: 0,0:06:47.26,0:06:51.68,Default,Raido,0,0,0,,{\i1}It has the lowest fatality rate of \Nall modern forms of transportation.
+Dialogue: 0,0:06:51.68,0:06:54.64,Default,Raido,0,0,0,,{\i1}It's been calculated at\N as low as one in a million.
+Dialogue: 0,0:06:55.00,0:06:58.64,Default,Raido,0,0,0,,{\i1}That's supposedly 1/2,000th the \Nchance of getting in a car accident!
+Dialogue: 0,0:07:00.19,0:07:02.72,Default,PA,0,0,0,,{\i1}We'll be taking off soon.
+Dialogue: 0,0:07:04.60,0:07:06.08,Default,Aharen,0,0,0,,You okay?
+Dialogue: 0,0:07:06.75,0:07:08.69,Default,Raido,0,0,0,,I-I'm fine.
+Dialogue: 0,0:07:11.09,0:07:14.47,Default,Aharen,0,0,0,,I get a little nervous...
+Dialogue: 0,0:07:14.85,0:07:17.91,Default,Aharen,0,0,0,,Is it okay if I hold your hand?
+Dialogue: 0,0:07:23.72,0:07:26.23,Default,Raido,0,0,0,,To be honest, I'm nervous, too.
+Dialogue: 0,0:07:26.68,0:07:29.31,Default,Raido,0,0,0,,I feel a little better now, though. Thanks.
+Dialogue: 0,0:07:32.59,0:07:36.22,Default,Aharen,0,0,0,,Me, too. Thanks.
+Dialogue: 0,0:07:37.45,0:07:39.66,Default,Miyahira,0,0,0,,Momo-chan?! Are you okay?!
+Dialogue: 0,0:07:39.67,0:07:42.71,Default,Tobaru,0,0,0,,Esteem at 800 kilometers per hour...
+Dialogue: 0,0:07:42.71,0:07:44.44,Default,Raido,0,0,0,,I think our teacher gets nervous, too.
+Dialogue: 0,0:07:53.26,0:07:55.11,Default,Raido,0,0,0,,So this is Tokyo, huh?
+Dialogue: 0,0:07:55.11,0:07:56.81,Default,Sato,0,0,0,,Everybody here?
+Dialogue: 0,0:07:56.82,0:07:58.47,Default,Raido,0,0,0,,Yeah. And with that...
+Dialogue: 0,0:07:58.81,0:08:01.30,Default,Raido,0,0,0,,Let's be off to Tokyo DenisySea!
+Dialogue: 0,0:08:01.30,0:08:03.51,Default,Sato,0,0,0,,That's not until our free time tomorrow!
+Dialogue: 0,0:08:04.36,0:08:05.87,Default,Raido,0,0,0,,Oh, that's right.
+Dialogue: 0,0:08:05.87,0:08:07.18,Default,Shirorin,0,0,0,,Shirorin!
+Dialogue: 0,0:08:07.19,0:08:11.41,Default,Bus PA,0,0,0,,{\i1}As we pass Sensoji-mae, \Nyou'll see directly in front of us...
+Dialogue: 0,0:08:12.30,0:08:14.61,Default,Bus PA,0,0,0,,{\i1}the Tokyo Bigguytree.
+Dialogue: 0,0:08:14.62,0:08:16.43,Default,Raido,0,0,0,,That's a famous landmark.
+Dialogue: 0,0:08:16.43,0:08:20.59,Default,Bus PA,0,0,0,,{\i1}And on your left, there's Tokyo Hightree.
+Dialogue: 0,0:08:20.59,0:08:23.99,Default,Bus PA,0,0,0,,{\i1}Across from it is the Tokyo Goesbytree.
+Dialogue: 0,0:08:24.00,0:08:27.31,Default,Bus PA,0,0,0,,{\i1}Near that, the Tokyo Closebytree.
+Dialogue: 0,0:08:27.32,0:08:29.38,Default,Bus PA,0,0,0,,{\i1}And the newly constructed Sprytree.
+Dialogue: 0,0:08:29.38,0:08:32.16,Default,Bus PA,0,0,0,,{\i1}The bright red one is the Tokyo Ruddytree.
+Dialogue: 0,0:08:32.59,0:08:36.24,Default,Raido,0,0,0,,{\i1}A lot of trees in Tokyo, huh?
+Dialogue: 0,0:08:36.24,0:08:38.23,Default,Bus PA,0,0,0,,{\i1}If you'll look at your pamphlets from earlier,
+Dialogue: 0,0:08:38.24,0:08:40.97,Default,Bus PA,0,0,0,,{\i1}there are details on a new tower\Nunder construction as well.
+Dialogue: 0,0:08:41.30,0:08:43.80,Default,Sign,0,0,0,,{\an1\fnArial Black\fs16\shad0\pos(82.285,80.286)\frz25.61\c&H8DECF8&\3c&H52515C&}Tokyo\NCrytree
+Dialogue: 0,0:08:41.30,0:08:43.80,Default,Sign,0,0,0,,{\pos(196,139.143)\fnArial\fs12\b1\shad1\bord1\frz26.63\frx8\fry350\c&H4F2ED6&\3c&H1D263F&\4c&H1D263F&}Cry
+Dialogue: 0,0:08:41.30,0:08:43.80,Default,Sign,0,0,0,,{\an3\shad0\fnTimes New Roman\fs12\b1\bord1.5\frz26.35\pos(382.285,58.571)\c&HDCE2FB&\3c&H6C94D9&}Tokyo Goldeneyetree
+Dialogue: 0,0:08:50.68,0:08:52.13,Default,Sato,0,0,0,,I win!
+Dialogue: 0,0:08:52.13,0:08:53.48,Default,Aharen,0,0,0,,I'm out, too.
+Dialogue: 0,0:08:53.48,0:08:55.07,Default,Riku,0,0,0,,Let's play again!
+Dialogue: 0,0:08:56.98,0:09:00.95,Default,Miyahira,0,0,0,,Okay, everyone! Ten minutes until lights out.
+Dialogue: 0,0:09:00.96,0:09:03.67,Default,Miyahira,0,0,0,,You can stay up if you want, \Nbut keep it down, okay?
+Dialogue: 0,0:09:03.68,0:09:05.92,Default,Miyahira,0,0,0,,And make sure to turn the lights out.
+Dialogue: 0,0:09:05.92,0:09:07.29,Default,Girls,0,0,0,,Okay!
+Dialogue: 0,0:09:07.30,0:09:10.65,Default,Sato,0,0,0,,We're gonna be walking a ton tomorrow, \Nso let's turn in early.
+Dialogue: 0,0:09:10.65,0:09:11.35,Default,Oshiro,0,0,0,,Yeah.
+Dialogue: 0,0:09:11.36,0:09:12.65,Default,Riku,0,0,0,,'Kay.
+Dialogue: 0,0:09:15.92,0:09:19.11,Default,Sato,0,0,0,,Today really flew by, huh?
+Dialogue: 0,0:09:19.79,0:09:21.09,Default,Oshiro,0,0,0,,It really did.
+Dialogue: 0,0:09:23.96,0:09:25.49,Default,Aharen,0,0,0,,Raido-kun?
+Dialogue: 0,0:09:25.49,0:09:26.91,Default,Raido,0,0,0,,{\i1}Hey. Good evening.
+Dialogue: 0,0:09:26.91,0:09:28.14,Default,Aharen,0,0,0,,What is it?
+Dialogue: 0,0:09:28.14,0:09:30.67,Default,Raido,0,0,0,,It's almost lights-out, and I was\Nwondering how you're doing.
+Dialogue: 0,0:09:30.68,0:09:32.65,Default,Raido,0,0,0,,Well? Having a good time?
+Dialogue: 0,0:09:32.65,0:09:35.20,Default,Aharen,0,0,0,,Yeah. It's been a lot of fun.
+Dialogue: 0,0:09:35.20,0:09:37.55,Default,Raido,0,0,0,,{\i1}That's good. I'm having a blast, too.
+Dialogue: 0,0:09:37.55,0:09:38.61,Default,Aharen,0,0,0,,I'm glad.
+Dialogue: 0,0:09:39.19,0:09:42.57,Default,Raido,0,0,0,,And I'm really looking forward to going\N to DenisySea with you tomorrow.
+Dialogue: 0,0:09:42.57,0:09:43.96,Default,aharen,0,0,0,,Yeah.
+Dialogue: 0,0:09:49.60,0:09:51.81,Default,Aharen,0,0,0,,Let's have lots of fun.
+Dialogue: 0,0:10:00.17,0:10:01.26,Default,Sato,0,0,0,,Let's go, everyone!
+Dialogue: 0,0:10:01.26,0:10:02.46,Default,All,0,0,0,,Yeah!
+Dialogue: 0,0:10:02.46,0:10:03.95,Default,Sato,0,0,0,,Have your tickets ready.
+Dialogue: 0,0:10:03.95,0:10:05.09,Default,All,0,0,0,,Right.
+Dialogue: 0,0:10:05.38,0:10:08.30,Default,Raido,0,0,0,,{\i1}I've got mine where it belongs!\NIn my ticket holder!
+Dialogue: 0,0:10:09.26,0:10:11.02,Default,Sign,0,0,0,,{\fad(270,490)\fnComic Sans MS\b1\shad0\bord1\pos(164.571,170)\c&H85697A&\3c&HCBE0F1&}Empty
+Dialogue: 0,0:10:15.81,0:10:17.56,Default,Sign,0,0,0,,{\fad(270,490)\fnComic Sans MS\b1\shad0\bord1\pos(164.571,170)\c&H85697A&\3c&HCBE0F1&}Empty
+Dialogue: 0,0:10:26.11,0:10:28.87,Default,Sign,0,0,0,,{\fad(270,490)\fnComic Sans MS\b1\shad0\bord1\pos(164.571,170)\c&H85697A&\3c&HCBE0F1&}Empty
+Dialogue: 0,0:10:32.29,0:10:34.57,Default,Raido,0,0,0,,{\i1}Oh no. Don't tell me...
+Dialogue: 0,0:10:35.50,0:10:38.11,Default,Raido,0,0,0,,{\i1}Did I forget my ticket?!
+Dialogue: 0,0:10:39.64,0:10:41.92,Default,Raido,0,0,0,,{\i1}I forgot my ticket!
+Dialogue: 0,0:10:42.89,0:10:44.96,Default,Sato,0,0,0,,Nobody forgot their ticket, right?
+Dialogue: 0,0:10:44.97,0:10:46.26,Default,All,0,0,0,,No!
+Dialogue: 0,0:10:48.02,0:10:48.68,Default,Raido,0,0,0,,Everyone, I—
+Dialogue: 0,0:10:48.68,0:10:52.69,Default,Riku,0,0,0,,Come on, no one's gonna forget! \NWe're not little kids!
+Dialogue: 0,0:10:52.69,0:10:55.69,Default,Riku,0,0,0,,Anyone who forgot would be in for a spanking!
+Dialogue: 0,0:10:56.05,0:10:58.33,Default,Riku,0,0,0,,Right, Mr. Boyfriend?
+Dialogue: 0,0:10:58.33,0:11:01.51,Default,Raido,0,0,0,,A... A spanking?
+Dialogue: 0,0:11:03.36,0:11:06.67,Default,Riku,0,0,0,,I-I-If I upset you somehow...
+Dialogue: 0,0:11:06.67,0:11:09.32,Default,Raido,0,0,0,,No, I've just been so foolish.
+Dialogue: 0,0:11:09.91,0:11:11.58,Default,Raido,0,0,0,,I'm sorry, you guys...
+Dialogue: 0,0:11:11.59,0:11:15.05,Default,Raido,0,0,0,,It seems I've forgotten my ticket.
+Dialogue: 0,0:11:16.05,0:11:18.12,Default,Riku,0,0,0,,O-Oh, I would never dream of actually...
+Dialogue: 0,0:11:18.48,0:11:21.09,Default,Sato,0,0,0,,You forgot it? At home?
+Dialogue: 0,0:11:21.10,0:11:24.28,Default,Raido,0,0,0,,No, I'm sure I put it in my luggage.
+Dialogue: 0,0:11:24.28,0:11:25.77,Default,Raido,0,0,0,,So it should be at the hotel.
+Dialogue: 0,0:11:25.78,0:11:27.93,Default,Oshiro,0,0,0,,In that case, can't you go back and grab it?
+Dialogue: 0,0:11:28.64,0:11:31.45,Default,Raido,0,0,0,,Yeah. Go ahead and get started without me.
+Dialogue: 0,0:11:34.80,0:11:37.48,Default,Raido,0,0,0,,Aharen-san, I'm really sorry.
+Dialogue: 0,0:11:37.48,0:11:40.31,Default,Raido,0,0,0,,I won't be able to watch \Nthe parade with you.
+Dialogue: 0,0:11:59.76,0:12:04.55,Default,Aharen,0,0,0,,Everyone makes mistakes. \NAnd what's done is done.
+Dialogue: 0,0:12:05.35,0:12:10.68,Default,Aharen,0,0,0,,You've always had my back \Nwhen I've made mistakes.
+Dialogue: 0,0:12:11.43,0:12:14.37,Default,Aharen,0,0,0,,So don't worry. I'll be waiting.
+Dialogue: 0,0:12:17.53,0:12:20.05,Default,Oshiro,0,0,0,,That's right! It happens to all of us.
+Dialogue: 0,0:12:20.05,0:12:22.99,Default,Riku,0,0,0,,Y-Yeah. All the time
+Dialogue: 0,0:12:22.99,0:12:24.48,Default,Sato,0,0,0,,Don't sweat it.
+Dialogue: 0,0:12:24.77,0:12:26.94,Default,Raido,0,0,0,,Thank you all so much.
+Dialogue: 0,0:12:27.36,0:12:30.25,Default,Raido,0,0,0,,Well, the sooner the better. I'm gonna go.
+Dialogue: 0,0:12:30.25,0:12:32.21,Default,Aharen,0,0,0,,Be careful.
+Dialogue: 0,0:12:36.22,0:12:37.16,Default,Raido,0,0,0,,{\i1}There it is!
+Dialogue: 0,0:12:37.71,0:12:41.44,Default,Raido,0,0,0,,{\i1}It fell out of the ticket holder\Nin my suitcase.
+Dialogue: 0,0:12:43.46,0:12:44.84,Default,Miyahira,0,0,0,,Did you find it?
+Dialogue: 0,0:12:44.85,0:12:48.10,Default,Raido,0,0,0,,I did. Sorry for the trouble, Sensei.
+Dialogue: 0,0:12:48.11,0:12:51.11,Default,Tobaru,0,0,0,,Raido-san, you were headed \Nto DenisySea, right?
+Dialogue: 0,0:12:51.11,0:12:52.42,Default,Raido,0,0,0,,Yes.
+Dialogue: 0,0:12:52.43,0:12:54.97,Default,Tobaru,0,0,0,,I'm afraid I have some bad news.
+Dialogue: 0,0:12:58.40,0:13:00.89,Default,Oshiro,0,0,0,,This would look good on you, Riku-chan.
+Dialogue: 0,0:13:03.37,0:13:05.19,Default,Riku,0,0,0,,W-Well, what do you think?
+Dialogue: 0,0:13:05.20,0:13:07.02,Default,Oshiro,0,0,0,,It's super cute!
+Dialogue: 0,0:13:09.80,0:13:12.13,Default,Sato,0,0,0,,I think I'll go with this.
+Dialogue: 0,0:13:15.58,0:13:16.93,Default,Sato,0,0,0,,Aharen-san.
+Dialogue: 0,0:13:18.12,0:13:21.08,Default,Sato,0,0,0,,Ta-da! Does it look okay?
+Dialogue: 0,0:13:21.08,0:13:22.87,Default,Aharen,0,0,0,,Sato-san...
+Dialogue: 0,0:13:23.92,0:13:26.80,Default,Aharen,0,0,0,,Yeah. It's really nice.
+Dialogue: 0,0:13:44.24,0:13:45.68,Default,Oshiro,0,0,0,,This is so much fun.
+Dialogue: 0,0:13:45.68,0:13:46.87,Default,Riku,0,0,0,,I know, right?
+Dialogue: 0,0:13:46.87,0:13:49.31,Default,Sato,0,0,0,,Hopefully Raido-kun won't be long.
+Dialogue: 0,0:13:49.83,0:13:51.32,Default,Sato,0,0,0,,Maybe he's headed back now.
+Dialogue: 0,0:13:51.86,0:13:54.70,Default,Sato,0,0,0,,Oh no! The train's out of service!
+Dialogue: 0,0:13:56.50,0:13:58.29,Default,Oshiro,0,0,0,,Wait, really?
+Dialogue: 0,0:13:58.29,0:14:01.63,Default,Sato,0,0,0,,Oh, but this says it'll be back up\N and running in an hour.
+Dialogue: 0,0:14:01.63,0:14:02.68,Default,Oshiro,0,0,0,,An hour, huh?
+Dialogue: 0,0:14:02.69,0:14:05.71,Default,Riku,0,0,0,,But if he has to wait, it's that \Nmuch longer before he gets here.
+Dialogue: 0,0:14:06.17,0:14:07.77,Default,Aharen,0,0,0,,{\i1}Raido-kun...
+Dialogue: 0,0:14:09.12,0:14:12.38,Default,Raido,0,0,0,,{\i1}There's an alternate route, \Nbut that'll take over an hour.
+Dialogue: 0,0:14:12.39,0:14:15.59,Default,Sign,0,0,0,,{\fnArial\fs8\shad0\an1\3c&HF3F8F5&\c&H89786C&\pos(252,67.143)}Destination: Tokyo DenisySea
+Dialogue: 0,0:14:12.39,0:14:15.59,Default,Sign,0,0,0,,{\fnArial\fs8\shad0\an1\3c&HF3F8F5&\c&H89786C&\pos(266.857,168.286)}Denisy Resort Line {\c&HADAAE0&}
+Dialogue: 0,0:14:12.39,0:14:15.59,Default,Sign,0,0,0,,{\fnArial\fs8\shad0\an1\3c&HF3F8F5&\c&H89786C&\pos(370.286,70.572)}End
+Dialogue: 1,0:14:12.75,0:14:15.59,Default,Raido,0,0,0,,{\i1}Then again, there's no guarantee\Nservice will be back by then.
+Dialogue: 0,0:14:16.11,0:14:18.52,Default,Raido,0,0,0,,{\i1}Should I wait? Or take a different train?
+Dialogue: 0,0:14:18.52,0:14:22.40,Default,Raido,0,0,0,,{\i1}Damn it! How could I let this happen?
+Dialogue: 0,0:14:22.40,0:14:23.81,Default,Raido,0,0,0,,{\i1}I'm so stupid!
+Dialogue: 0,0:14:23.81,0:14:25.21,Default,Tobaru,0,0,0,,Raido-san.
+Dialogue: 0,0:14:26.46,0:14:27.44,Default,Tobaru,0,0,0,,Get in.
+Dialogue: 0,0:14:27.45,0:14:29.19,Default,Raido,0,0,0,,A rental car?
+Dialogue: 0,0:14:29.19,0:14:32.46,Default,Miyahira,0,0,0,,We happened to be headed to Denisy ourselves.
+Dialogue: 0,0:14:32.46,0:14:33.65,Default,Miyahira,0,0,0,,We'll give you a lift.
+Dialogue: 0,0:14:33.96,0:14:36.36,Default,Raido,0,0,0,,You were going to the theme park, too?
+Dialogue: 0,0:14:36.37,0:14:37.70,Default,Tobaru,0,0,0,,For work.
+Dialogue: 0,0:14:37.70,0:14:41.20,Default,Tobaru,0,0,0,,On your free time day, \Nteachers are supposed to head to locations
+Dialogue: 0,0:14:41.20,0:14:45.64,Default,Tobaru,0,0,0,,likely to have a lot of students\Nin the event of any kind of trouble.
+Dialogue: 0,0:14:45.64,0:14:49.73,Default,Miyahira,0,0,0,,Or, at least, that's the pretense. \NWe were really just going to have fun.
+Dialogue: 0,0:14:49.74,0:14:52.21,Default,Tobaru,0,0,0,,We were going for work, Miyahira-sensei.
+Dialogue: 0,0:14:52.21,0:14:55.72,Default,Tobaru,0,0,0,,That being the case, are you coming or not?
+Dialogue: 0,0:14:55.72,0:14:57.25,Default,Raido,0,0,0,,Thank you so much!
+Dialogue: 0,0:14:59.78,0:15:01.56,Default,Miyahira,0,0,0,,All right, here we go!
+Dialogue: 0,0:15:08.36,0:15:10.56,Default,Raido,0,0,0,,{\i1}Wait for me, Aharen-san!
+Dialogue: 0,0:15:13.79,0:15:15.19,Default,Miyahira,0,0,0,,You want to be let out here?
+Dialogue: 0,0:15:15.57,0:15:18.14,Default,Raido,0,0,0,,You're both lifesavers.
+Dialogue: 0,0:15:18.15,0:15:20.01,Default,Miyahira,0,0,0,,Don't mention it. Now hurry along.
+Dialogue: 0,0:15:20.01,0:15:20.93,Default,Raido,0,0,0,,Okay!
+Dialogue: 0,0:15:23.33,0:15:25.88,Default,Miyahira,0,0,0,,Ah, to be young again!
+Dialogue: 0,0:15:25.89,0:15:26.95,Default,Tobaru,0,0,0,,Indeed.
+Dialogue: 0,0:15:29.59,0:15:30.79,Default,Aharen,0,0,0,,Raido-kun.
+Dialogue: 0,0:15:33.48,0:15:35.09,Default,Raido,0,0,0,,Sorry for taking so long.
+Dialogue: 0,0:15:35.09,0:15:36.50,Default,Oshiro,0,0,0,,That was fast!
+Dialogue: 0,0:15:36.51,0:15:38.56,Default,Sato,0,0,0,,But the train still isn't running...
+Dialogue: 0,0:15:38.56,0:15:41.62,Default,Raido,0,0,0,,The teachers gave me a lift in their car.
+Dialogue: 0,0:15:41.62,0:15:45.32,Default,Raido,0,0,0,,But I'm really sorry \NI didn't make it for the para—
+Dialogue: 0,0:15:46.75,0:15:47.76,Default,Aharen,0,0,0,,Come on!
+Dialogue: 0,0:15:48.19,0:15:49.73,Default,Raido,0,0,0,,Huh? What about the others?
+Dialogue: 0,0:15:49.74,0:15:51.15,Default,Aharen,0,0,0,,We're splitting up!
+Dialogue: 0,0:15:51.15,0:15:53.78,Default,Aharen,0,0,0,,We might've missed the parade,
+Dialogue: 0,0:15:53.78,0:15:57.21,Default,Aharen,0,0,0,,but in exchange, I want you to hear me out!
+Dialogue: 0,0:15:57.61,0:16:01.82,Default,Aharen,0,0,0,,I want to have so much fun \Nwith you, Raido-kun!
+Dialogue: 0,0:16:01.82,0:16:06.44,Default,Aharen,0,0,0,,So I thought up a route to have the most\N fun in the shortest amount of time.
+Dialogue: 0,0:16:06.79,0:16:11.79,Default,Aharen,0,0,0,,The others helped me. And they said \Nthey would rather take it easy.
+Dialogue: 0,0:16:11.79,0:16:13.00,Default,Aharen,0,0,0,,Do you mind?
+Dialogue: 0,0:16:15.25,0:16:18.55,Default,Raido,0,0,0,,Of course not.\N I want to have fun with you, too!
+Dialogue: 0,0:16:19.08,0:16:20.16,Default,Raido,0,0,0,,Thank you!
+Dialogue: 0,0:16:48.29,0:16:49.94,Default,Oshiro,0,0,0,,Ah, I had a great time.
+Dialogue: 0,0:16:49.95,0:16:51.15,Default,Sato,0,0,0,,I did, too.
+Dialogue: 0,0:16:51.15,0:16:53.46,Default,Riku,0,0,0,,I don't wanna go home...
+Dialogue: 0,0:16:53.47,0:16:54.65,Default,Oshiro,0,0,0,,I get that.
+Dialogue: 0,0:16:54.66,0:16:56.73,Default,Sato,0,0,0,,We're gonna have to change trains soon.
+Dialogue: 0,0:16:56.74,0:16:58.72,Default,Riku,0,0,0,,We're really headed back, huh?
+Dialogue: 0,0:16:58.72,0:17:00.20,Default,Sato,0,0,0,,What should we do?
+Dialogue: 0,0:17:01.19,0:17:04.68,Default,Oshiro,0,0,0,,I think they're tuckered out\Nfrom running around so much.
+Dialogue: 0,0:17:04.68,0:17:07.53,Default,Oshiro,0,0,0,,Let's let them rest a bit longer.
+Dialogue: 0,0:17:19.19,0:17:22.21,Default,Ishikawa,0,0,0,,Wow. All that happened at DenisySea?
+Dialogue: 0,0:17:22.22,0:17:23.04,Default,Sato,0,0,0,,Yeah.
+Dialogue: 0,0:17:30.15,0:17:33.00,Default,Ishikawa,0,0,0,,There really is no competing with Aharen-san.
+Dialogue: 0,0:17:40.58,0:17:42.72,Default,Ren,0,0,0,,Eru-neenee, Eru-neenee!
+Dialogue: 0,0:17:42.72,0:17:45.18,Default,Ren,0,0,0,,Fight me in {\i1}Smash Pros{\i0}!
+Dialogue: 0,0:17:45.19,0:17:48.20,Default,Ren,0,0,0,,Today'll be the day I finally beat you!
+Dialogue: 0,0:17:48.21,0:17:50.49,Default,Eru,0,0,0,,Okay. Challenge accepted.
+Dialogue: 0,0:17:53.73,0:17:55.00,Default,Announcer,0,0,0,,{\i1}Game set!
+Dialogue: 0,0:17:55.01,0:17:56.98,Default,Ren,0,0,0,,Ack, you got me!
+Dialogue: 0,0:17:56.98,0:18:00.52,Default,Ren,0,0,0,,I guess I can't beat you after all...
+Dialogue: 0,0:18:00.52,0:18:02.95,Default,Eru,0,0,0,,I just happened to win that one.
+Dialogue: 0,0:18:04.17,0:18:06.41,Default,Sign,0,0,0,,{\fad(260,1)\fax-.1\fnArial\fs8\shad0\frz352.4\pos(365.143,307.143)\c&H5B6163&\3c&HF6F7F4&\b1}Strategy Notes
+Dialogue: 0,0:18:06.71,0:18:08.74,Default,Eru,0,0,0,,But you did well for yourself.
+Dialogue: 0,0:18:08.74,0:18:09.72,Default,Ren,0,0,0,,Really?!
+Dialogue: 0,0:18:09.72,0:18:10.45,Default,Eru,0,0,0,,Yes.
+Dialogue: 0,0:18:10.46,0:18:13.67,Default,Ren,0,0,0,,Then let's play this one next! \NI just bought it!
+Dialogue: 0,0:18:13.67,0:18:16.47,Default,Eru,0,0,0,,I-I just need a little time...
+Dialogue: 0,0:18:18.12,0:18:20.14,Default,Ren,0,0,0,,Welcome back, Reina-neenee!
+Dialogue: 0,0:18:20.14,0:18:21.40,Default,Aharen,0,0,0,,I'm home.
+Dialogue: 0,0:18:21.41,0:18:22.67,Default,Shirorin,0,0,0,,Shirorin!
+Dialogue: 0,0:18:23.42,0:18:24.76,Default,Eru,0,0,0,,And these are...
+Dialogue: 0,0:18:24.76,0:18:26.56,Default,Ren,0,0,0,,Our souvenirs?
+Dialogue: 0,0:18:26.98,0:18:29.34,Default,Aharen,0,0,0,,I ended up buying some, too.
+Dialogue: 0,0:18:32.34,0:18:34.11,Default,Raido Sis,0,0,0,,Welcome home, Niichan!
+Dialogue: 0,0:18:34.11,0:18:35.48,Default,Raido,0,0,0,,Hey. I'm back.
+Dialogue: 0,0:18:35.48,0:18:38.56,Default,Raido Sis,0,0,0,,What's up? You wanna eat? \NMaybe a bath first?
+Dialogue: 0,0:18:38.57,0:18:41.28,Default,Raido Sis,0,0,0,,You must be tired! Let me get your stuff!
+Dialogue: 0,0:18:41.28,0:18:43.08,Default,Raido,0,0,0,,Oh, thanks.
+Dialogue: 0,0:18:45.82,0:18:47.62,Default,Raido Sis,0,0,0,,Sir, you're so tense!
+Dialogue: 0,0:18:48.24,0:18:50.85,Default,Raido Sis,0,0,0,,Niichan! Niichan!
+Dialogue: 0,0:18:54.04,0:18:56.59,Default,Raido Sis,0,0,0,,How's that? It doesn't hurt, does it?
+Dialogue: 0,0:18:56.60,0:18:58.25,Default,Raido,0,0,0,,Nah, you're good.
+Dialogue: 0,0:18:58.25,0:19:01.21,Default,Raido Sis,0,0,0,,{\i1}He's not coughing up my souvenir...
+Dialogue: 0,0:19:01.56,0:19:04.17,Default,Raido Sis,0,0,0,,{\i1}Maybe I'll need to ask directly.
+Dialogue: 0,0:19:04.17,0:19:06.98,Default,Raido Sis,0,0,0,,Hey, Niichan, I was wondering...
+Dialogue: 0,0:19:06.99,0:19:09.73,Default,Raido Sis,0,0,0,,Did you buy any souvenirs or anything?
+Dialogue: 0,0:19:09.73,0:19:11.13,Default,Raido,0,0,0,,Souvenirs?
+Dialogue: 0,0:19:11.52,0:19:13.10,Default,Raido,0,0,0,,Oh, sorry.
+Dialogue: 0,0:19:13.11,0:19:15.10,Default,Raido,0,0,0,,I completely forgot.
+Dialogue: 0,0:19:17.38,0:19:18.81,Default,Raido,0,0,0,,Here you go.
+Dialogue: 0,0:19:18.82,0:19:21.24,Default,Raido,0,0,0,,I got you something \Nbut forgot to give it to you.
+Dialogue: 0,0:19:21.24,0:19:22.78,Default,Raido,0,0,0,,Sorry about the delay.
+Dialogue: 0,0:19:23.53,0:19:26.03,Default,Raido Sis,0,0,0,,Oh, I see! So you really did remember.
+Dialogue: 0,0:19:26.03,0:19:27.11,Default,Raido Sis,0,0,0,,Thanks a bunch.
+Dialogue: 0,0:19:28.92,0:19:31.41,Default,Raido Sis,0,0,0,,{\i1}Well, game over.
+Dialogue: 0,0:19:31.41,0:19:33.10,Default,Raido,0,0,0,,Wait, no.
+Dialogue: 0,0:19:34.11,0:19:35.37,Default,Raido,0,0,0,,This one's yours.
+Dialogue: 0,0:19:37.39,0:19:39.82,Default,Raido,0,0,0,,I bought this for myself.
+Dialogue: 0,0:19:39.83,0:19:43.45,Default,Raido Sis,0,0,0,,The DenisySea-exclusive \Nstuffed Mucchi Moose...
+Dialogue: 0,0:19:43.45,0:19:46.71,Default,Raido Sis,0,0,0,,You remembered that I wanted this?
+Dialogue: 0,0:19:46.71,0:19:48.34,Default,Raido,0,0,0,,What are you talking about?
+Dialogue: 0,0:19:48.78,0:19:53.10,Default,Raido,0,0,0,,You've always loved the guy. \NHow could I forget that?
+Dialogue: 0,0:19:53.11,0:19:55.47,Default,Raido Sis,0,0,0,,I-I see...
+Dialogue: 0,0:19:56.81,0:19:59.77,Default,Raido Sis,0,0,0,,Well, now that I've got it, thanks! Bye-bye!
+Dialogue: 0,0:20:00.68,0:20:02.74,Default,Raido,0,0,0,,What gives? That was so cold. And abrupt.
+Dialogue: 0,0:20:04.76,0:20:06.86,Default,Raido Sis,0,0,0,,Thank you so much, Niichan!
+Dialogue: 0,0:20:10.41,0:20:12.57,Default,Raido,0,0,0,,{\i1}I bought it on a whim but...
+Dialogue: 0,0:20:10.42,0:20:15.04,Default,Penant sign,0,0,0,,{\fad(790,1)\fnArial\fs12\b1\shad0\an8\frz346.8\pos(452.572,119.714)\c&H82E2FD&\3c&H6C55B5&}DenisySea
+Dialogue: 0,0:20:12.57,0:20:14.47,Default,Raido,0,0,0,,{\i1}I don't know what it's for.
+Dialogue: 0,0:21:45.97,0:21:48.66,Default,Sato,0,0,0,,The class trip sure was fun, huh?
+Dialogue: 0,0:21:48.66,0:21:51.06,Default,Oshiro,0,0,0,,We took a lot of pictures, too.
+Dialogue: 0,0:21:52.98,0:21:57.43,Default,Riku,0,0,0,,{\i1}The class trip was fun,\Nbut I have one regret...
+Dialogue: 0,0:21:57.44,0:22:00.85,Flashback,Riku,0,0,0,,Anyone who forgot would be in for a spanking!
+Dialogue: 0,0:22:01.17,0:22:04.71,Flashback,Raido,0,0,0,,It seems I've forgotten my ticket.
+Dialogue: 0,0:22:07.82,0:22:11.29,Default,Riku,0,0,0,,{\i1}He's bound to be mad about all that.
+Dialogue: 0,0:22:11.64,0:22:15.30,Default,Riku,0,0,0,,{\i1}He's had this scary look\N on his face ever since.
+Dialogue: 0,0:22:16.22,0:22:19.45,Default,Riku,0,0,0,,{\i1}I have to apologize! I have to! I have to!
+Dialogue: 0,0:22:22.58,0:22:24.35,Default,Raido,0,0,0,,Tamanaha-san...
+Dialogue: 0,0:22:26.23,0:22:27.33,Default,Riku,0,0,0,,Gotta...
+Dialogue: 0,0:22:27.67,0:22:29.11,Default,Riku,0,0,0,,Gotta potty!
+Dialogue: 0,0:22:30.69,0:22:34.81,Default,Raido,0,0,0,,I was going to ask her to send\Nher pics from the class trip...
+Dialogue: 0,0:22:39.77,0:22:41.84,Default,Riku,0,0,0,,{\i1}I didn't apologize.
+Dialogue: 0,0:22:41.85,0:22:44.98,Default,Riku,0,0,0,,{\i1}I really am the absolute worst.\NTotal garbage. I suck.
+Dialogue: 0,0:22:44.98,0:22:47.08,Default,Oshiro,0,0,0,,You okay, Riku-chan?
+Dialogue: 0,0:22:48.04,0:22:49.58,Default,Riku,0,0,0,,Oshiro-san!
+Dialogue: 0,0:22:52.74,0:22:55.70,Default,Oshiro,0,0,0,,I don't think Raido-kun minded, but...
+Dialogue: 0,0:22:55.71,0:22:59.45,Default,Oshiro,0,0,0,,If you feel bad, you should just apologize.
+Dialogue: 0,0:23:03.50,0:23:04.76,Default,Raido,0,0,0,,Tamanaha-san, about before—
+Dialogue: 0,0:23:04.76,0:23:07.79,Default,Riku,0,0,0,,Mr. Boyfriend... I mean, Raido-kun.
+Dialogue: 0,0:23:17.62,0:23:19.57,Default,Raido,0,0,0,,What's wrong?! Are you okay?
+Dialogue: 0,0:23:19.57,0:23:21.06,Default,Riku,0,0,0,,I'm sorry.
+Dialogue: 0,0:23:21.06,0:23:25.90,Default,Riku,0,0,0,,I hurt your feelings... \Nand I've been meaning to apologize.
+Dialogue: 0,0:23:25.91,0:23:27.52,Default,Raido,0,0,0,,What are you talking about?
+Dialogue: 0,0:23:27.88,0:23:29.11,Default,Shirorin,0,0,0,,Shirorin!
+Dialogue: 0,0:23:29.11,0:23:31.48,Default,Raido,0,0,0,,Oh, that did happen, didn't it?
+Dialogue: 0,0:23:31.48,0:23:33.00,Default,Raido,0,0,0,,I'd forgotten all about it.
+Dialogue: 0,0:23:33.01,0:23:34.87,Default,Riku,0,0,0,,You did?!
+Dialogue: 0,0:23:36.18,0:23:37.65,Default,Riku,0,0,0,,{\i1}These people...
+Dialogue: 0,0:23:37.65,0:23:39.85,Default,Riku,0,0,0,,{\i1}It's an assembly of saints!
+Dialogue: 0,0:23:39.86,0:23:42.21,Default,Riku,0,0,0,,{\i1}I'm the only wicked one!
+Dialogue: 0,0:23:42.21,0:23:43.70,Default,Sato,0,0,0,,Are you okay?!
+Dialogue: 0,0:23:45.04,0:23:50.75,Default,Next eptitle Sign,0,0,0,,{\pos(320,80)\fnComic Sans MS\b1\c&H4978DB&\3c&HFCF9F6&\4c&H2F58C3&}Next Time
+Dialogue: 0,0:23:45.04,0:23:50.75,Default,Next eptitle Sign,0,0,0,,{\pos(320,200)\fnComic Sans MS\b1\c&H4978DB&\3c&HFCF9F6&\4c&H2F58C3&\an8}It's Christmas, Huh?
+
+

@@ -1,0 +1,399 @@
+[Script Info]
+Title: Crunchyroll
+Original Script: bilibiliinc  [http://www.crunchyroll.com/user/bilibiliinc]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+LayoutResX: 640
+LayoutResY: 360
+YCbCr Matrix: TV.709
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,75,75,20,1
+Style: Flashback,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,75,75,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.18,0:00:04.58,Default,Old Lady,0,0,0,,Than you for your hard work, Mr. Surveyor.
+Dialogue: 0,0:00:04.58,0:00:06.48,Default,Raido,0,0,0,,Good afternoon, ma'am.
+Dialogue: 0,0:00:07.04,0:00:09.21,Default,Raido,0,0,0,,I'm not a surveyor, though.
+Dialogue: 0,0:00:09.85,0:00:11.75,Default,Raido,0,0,0,,I'm a property inspector.
+Dialogue: 0,0:00:16.28,0:00:19.26,Default,Raido,0,0,0,,Th-That's... a boundary marker!
+Dialogue: 0,0:00:19.67,0:00:21.59,Default,Man,0,0,0,,Hey, surveyor!
+Dialogue: 0,0:00:21.60,0:00:25.81,Default,Sign,0,0,0,,{\pos(320,102)\fs8\shad0\c&H5B5764&\3c&H8EB7DC&}Greed
+Dialogue: 0,0:00:21.60,0:00:25.81,Default,Sign,0,0,0,,{\pos(320,50)\an8\fnArial\b1\fs20\shad1\c&H14EFE2&\3c&H20373A&\4c&H20373A&}Property Trouble Event!
+Dialogue: 0,0:00:21.60,0:00:25.81,Default,Man,0,0,0,,Who said you could drive \Nthis crap into my property?!
+Dialogue: 0,0:00:25.81,0:00:28.30,Default,Old Lady,0,0,0,,That's Tanaka-san from next door!
+Dialogue: 0,0:00:28.31,0:00:32.27,Default,Old Lady,0,0,0,,I thought the property you inherited \Nwas split into thirds, among your siblings.
+Dialogue: 0,0:00:33.20,0:00:34.23,Default,Raido,0,0,0,,Hold it.
+Dialogue: 0,0:00:34.24,0:00:38.48,Default,Man,0,0,0,,Shove a stake in it, surveyor! \NThis land's all mine!
+Dialogue: 0,0:00:38.48,0:00:40.07,Default,Raido,0,0,0,,I'm not a surveyor.
+Dialogue: 0,0:00:41.32,0:00:43.49,Default,Raido,0,0,0,,I'm a property inspector.
+Dialogue: 0,0:00:43.50,0:00:47.16,Default,Man,0,0,0,,Quit your yappin'!
+Dialogue: 0,0:00:51.47,0:00:53.22,Default,Sign,0,0,0,,{\fad(375,0)\pos(308,225)\fnTimes New Roman\b1\shad0\bord0\c&H564D53&}Land
+Dialogue: 0,0:00:52.01,0:00:53.21,Default,Raido,0,0,0,,That was an after-image.
+Dialogue: 0,0:00:53.87,0:00:56.67,Default,Man,0,0,0,,You... just who are you?!
+Dialogue: 0,0:00:56.99,0:01:01.38,Default,Raido,0,0,0,,Like I said... just your \Naverage property inspector!
+Dialogue: 0,0:01:02.54,0:01:03.34,Default,Man,0,0,0,,From above?!
+Dialogue: 0,0:01:04.74,0:01:07.51,Default,Raido,0,0,0,,Total station online! Commence inspection!
+Dialogue: 0,0:01:10.61,0:01:12.98,Default,Raido,0,0,0,,I see where your property line is now!
+Dialogue: 0,0:01:12.99,0:01:14.65,Default,Raido,0,0,0,,Permanent marker, set!
+Dialogue: 0,0:01:16.04,0:01:17.46,Default,Raido,0,0,0,,Boundary confirmed!
+Dialogue: 0,0:01:18.44,0:01:19.76,Default,Raido,0,0,0,,Bordered!
+Dialogue: 0,0:01:23.79,0:01:25.51,Default,Raido,0,0,0,,Registry... complete.
+Dialogue: 0,0:01:26.32,0:01:28.09,Default,Old Lady,0,0,0,,Mr. Surveyor!
+Dialogue: 0,0:01:28.09,0:01:31.79,Default,Old Lady,0,0,0,,Who in the world are you?
+Dialogue: 0,0:01:32.26,0:01:37.56,Default,Raido,0,0,0,,I'm just the kind of property \Ninspector you'd find anywhere.
+Dialogue: 0,0:01:41.77,0:01:45.56,Default,Eptitle sign,0,0,0,,{\blur1\fad(480,1)\an3\fnComic Sans MS\fs16\shad0\c&HD19F95&\3c&HFBF7F4&\pos(612.533,314.667)\b0}Episode Twelve   {\fs20}Seriously, Isn't This Too Close?
+Dialogue: 0,0:01:52.18,0:01:54.39,Default,Sign,0,0,0,,{\fay-.75\frx358\fry342\move(428,210,460,210)\shad0\fnTimes New Roman\b1\3c&H9EAAA4&\4c&H9EAAA4&\bord1\c&HFCFEF9&\yshad-1\xshad-.5}Atelier
+Dialogue: 0,0:01:53.16,0:01:54.39,Default,Madoka,0,0,0,,Grandma!
+Dialogue: 0,0:01:54.79,0:01:56.40,Default,Madoka,0,0,0,,Grandma!
+Dialogue: 0,0:01:57.68,0:01:59.11,Default,Madoka,0,0,0,,Hey, Grandma!
+Dialogue: 0,0:02:01.66,0:02:03.91,Default,Aharen,0,0,0,,What is it, Madoka?
+Dialogue: 0,0:02:03.92,0:02:05.32,Default,Madoka,0,0,0,,Look at this thing I found!
+Dialogue: 0,0:02:05.32,0:02:08.83,Default,Madoka,0,0,0,,It was in storage! What is it?!
+Dialogue: 0,0:02:09.18,0:02:10.29,Default,Aharen,0,0,0,,That...
+Dialogue: 0,0:02:13.04,0:02:16.71,Default,Aharen,0,0,0,,Really takes me back. \NI didn't realize I still had it.
+Dialogue: 0,0:02:17.17,0:02:21.13,Default,Aharen,0,0,0,,This is an exchange diary. \NWhen we were in high school,
+Dialogue: 0,0:02:21.14,0:02:24.84,Default,Aharen,0,0,0,,your Grandpa Raido and I would exchange it.
+Dialogue: 0,0:02:21.14,0:02:24.84,Default,Cover Sign,0,0,0,,{\pos(324,200)\an1\fs14\fnTimes New Roman\b1\shado\bord1.5\3c&H734E3D&}Property Inspection Zero\N{\c&H3DF3DD&\3c&H316355&}Raido
+Dialogue: 0,0:02:21.14,0:02:24.84,Default,Cover Sign,0,0,0,,{\pos(320,238.667)\an1\fs10\shad0\c&H223E43&\3c&HE1E9ED&\bord1\b1}Over a million copies in circulation\Nhe blockbuster hit {\c&H210BDB&}now in theaters!
+Dialogue: 0,0:02:24.84,0:02:28.30,Default,Madoka,0,0,0,,What's Grandpa Raido like?
+Dialogue: 0,0:02:29.07,0:02:30.93,Default,Aharen,0,0,0,,Well, your grandpa...
+Dialogue: 0,0:02:31.35,0:02:34.02,Default,Sign,0,0,0,,{\fad(425,0)\fs14\fnGeorgia\shad0\c&HB3B2BD&\3c&H6D6C70&\frx0\fry8\fay.085\pos(152.667,220.666)}Hakukaren Private High School
+Dialogue: 0,0:02:36.35,0:02:38.15,Default,Sign,0,0,0,,{\fnArial\b1\shad0\c&H827072&\3c&HE2E7E7&\fs16\fay.255\frx0\fry12\pos(307.333,210)}Faculty Office
+Dialogue: 0,0:02:39.57,0:02:42.16,Flashback,Principal,0,0,0,,Well, come on in.
+Dialogue: 0,0:02:43.10,0:02:44.10,Flashback,Raido,0,0,0,,Right.
+Dialogue: 0,0:02:46.95,0:02:48.83,Flashback,Raido,0,0,0,,Hello everyone.
+Dialogue: 0,0:02:49.21,0:02:52.62,Flashback,Raido,0,0,0,,My name is Raido, and I'm going to \Nbe a student teacher here.
+Dialogue: 0,0:02:52.62,0:02:54.54,Flashback,Raido,0,0,0,,Thanks for having me.
+Dialogue: 0,0:02:56.50,0:03:01.59,Flashback,Henzan,0,0,0,,{\i1}The ultimate esteem master, Raido-kun, \Nhas returned to the school...
+Dialogue: 0,0:03:02.04,0:03:04.64,Flashback,Raido,0,0,0,,It's nice to see you all again.
+Dialogue: 0,0:03:04.64,0:03:06.56,Flashback,Henzanm,0,0,0,,I-It's been a while.
+Dialogue: 0,0:03:06.56,0:03:09.31,Flashback,Miyahira,0,0,0,,Raido-kun, it's good to see you again.
+Dialogue: 0,0:03:09.32,0:03:12.07,Flashback,Tobaru,0,0,0,,You'll be observing \Na first-year class to start.
+Dialogue: 0,0:03:12.08,0:03:15.09,Flashback,Tobaru,0,0,0,,Make sure to pay close attention.
+Dialogue: 0,0:03:15.09,0:03:15.94,Flashback,Raido,0,0,0,,Right.
+Dialogue: 0,0:03:15.95,0:03:17.20,Flashback,Shirorin,0,0,0,,Shirorin!
+Dialogue: 0,0:03:18.02,0:03:20.18,Flashback,Tobaru,0,0,0,,Is everyone ready?
+Dialogue: 0,0:03:20.58,0:03:22.45,Flashback,Tobaru,0,0,0,,Then let's begin class.
+Dialogue: 0,0:03:23.31,0:03:25.15,Flashback,Futaba,0,0,0,,I forgot my notebook...
+Dialogue: 0,0:03:25.15,0:03:27.82,Flashback,Atsushi,0,0,0,,You forget your stuff or something, Futaba?
+Dialogue: 0,0:03:28.70,0:03:30.67,Flashback,Atsushi,0,0,0,,Here. Let's look at mine, together.
+Dialogue: 0,0:03:30.68,0:03:34.33,Flashback,Futaba,0,0,0,,Th-Thanks, Akkun...
+Dialogue: 0,0:03:35.30,0:03:37.06,Flashback,Tobaru,0,0,0,,{\i1}Here comes a new esteem challenger!
+Dialogue: 0,0:03:37.06,0:03:38.25,Flashback,Student,0,0,0,,Sensei?!
+Dialogue: 0,0:03:38.71,0:03:40.16,Flashback,Raido,0,0,0,,Are you all right?
+Dialogue: 0,0:03:40.16,0:03:41.86,Flashback,Tobaru,0,0,0,,I'm fine...
+Dialogue: 0,0:03:41.86,0:03:44.21,Flashback,Raido,0,0,0,,But that's so much blood.
+Dialogue: 0,0:03:44.21,0:03:48.49,Flashback,Tobaru,0,0,0,,It's not blood... it's just... esteem juice.
+Dialogue: 0,0:03:48.50,0:03:50.19,Flashback,Raido,0,0,0,,I see.
+Dialogue: 0,0:03:50.19,0:03:51.34,Flashback,Raido,0,0,0,,But...
+Dialogue: 0,0:03:51.77,0:03:56.18,Flashback,Tobaru,0,0,0,,Well, let the other teachers know. \NThis will be a study hall period.
+Dialogue: 0,0:03:56.18,0:03:57.14,Flashback,Raido,0,0,0,,Sensei,
+Dialogue: 0,0:03:58.26,0:04:00.48,Flashback,Raido,0,0,0,,would you allow me teach the lesson for you?
+Dialogue: 0,0:04:01.92,0:04:03.19,Flashback,Tobaru,0,0,0,,Are you sure?
+Dialogue: 0,0:04:03.20,0:04:06.11,Flashback,Raido,0,0,0,,Yes. I made sure to prepare.
+Dialogue: 0,0:04:06.11,0:04:08.15,Flashback,Tobaru,0,0,0,,Give it a try, then.
+Dialogue: 0,0:04:08.15,0:04:09.07,Flashback,Raido,0,0,0,,Right!
+Dialogue: 0,0:04:09.40,0:04:12.00,Flashback,Raido,0,0,0,,My name is Raido, \Nand I'm here as a student teacher.
+Dialogue: 0,0:04:12.00,0:04:15.01,Flashback,Raido,0,0,0,,I'll be teaching this lesson \Nin Tobaru-sensei's place.
+Dialogue: 0,0:04:15.02,0:04:16.62,Flashback,Raido,0,0,0,,It's a pleasure.
+Dialogue: 0,0:04:17.09,0:04:19.33,Default,Blackboard sign,0,0,0,,{\an7\fs14\shad0\3c&H9FBC8F&}Irregular Conjugation for the Ka column \NIrregular Conjugation for the Sa column\NIrregular Conjugation for the Na column
+Dialogue: 0,0:04:26.74,0:04:28.15,Flashback,Tobaru,0,0,0,,You were a huge help.
+Dialogue: 0,0:04:28.16,0:04:29.93,Flashback,Raido,0,0,0,,No, I appreciate the opportunity.
+Dialogue: 0,0:04:30.30,0:04:32.24,Flashback,Tobaru,0,0,0,,You did a good job, too.
+Dialogue: 0,0:04:32.25,0:04:33.87,Flashback,Raido,0,0,0,,Thank you.
+Dialogue: 0,0:04:34.27,0:04:36.35,Flashback,Raido,0,0,0,,But only because I had your support.
+Dialogue: 0,0:04:36.36,0:04:37.79,Flashback,Tobaru,0,0,0,,You're quite welcome.
+Dialogue: 0,0:04:37.79,0:04:39.64,Flashback,Henzan,0,0,0,,Tobaru-sensei!
+Dialogue: 0,0:04:39.94,0:04:43.67,Flashback,Henzan,0,0,0,,You okay? I heard you collapsed from esteem!
+Dialogue: 0,0:04:44.79,0:04:48.84,Flashback,Henzan,0,0,0,,You need to get clear! There's no telling \Nwhen you'll hit her with more esteem!
+Dialogue: 0,0:04:48.85,0:04:51.31,Flashback,Tobaru,0,0,0,,It wasn't him, Henzan-sensei.
+Dialogue: 0,0:04:51.31,0:04:52.70,Flashback,Henzan,0,0,0,,Senpai?
+Dialogue: 0,0:04:52.71,0:04:55.97,Flashback,Tobaru,0,0,0,,The esteem came from my students today.
+Dialogue: 0,0:04:56.38,0:04:59.04,Flashback,Tobaru,0,0,0,,Raido-san helped me.
+Dialogue: 0,0:04:59.04,0:05:01.30,Flashback,Henzan,0,0,0,,He did?
+Dialogue: 0,0:05:01.31,0:05:03.38,Flashback,Raido,0,0,0,,Well, I did what I could.
+Dialogue: 0,0:05:03.39,0:05:09.03,Flashback,Henzan,0,0,0,,Raido-kun... you've stopped blasting \Nyour esteem at random, haven't you?
+Dialogue: 0,0:05:09.43,0:05:11.22,Flashback,Henzan,0,0,0,,You've really grown up!
+Dialogue: 0,0:05:11.74,0:05:14.82,Flashback,Henzan,0,0,0,,I'm so proud!
+Dialogue: 0,0:05:15.63,0:05:16.76,Flashback,Tobaru,0,0,0,,There, there.
+Dialogue: 0,0:05:17.77,0:05:21.23,Flashback,Raido,0,0,0,,This is so strange. It's been five years...
+Dialogue: 0,0:05:21.23,0:05:24.73,Flashback,Raido,0,0,0,,But I feel like I'm back in high school.
+Dialogue: 0,0:05:26.82,0:05:30.89,Flashback,Raido,0,0,0,,I feel like Aharen-san \Ncould be right next to me.
+Dialogue: 0,0:05:31.87,0:05:35.99,Flashback,Raido,0,0,0,,And it feels that way \Nmore strongly than ever, today.
+Dialogue: 0,0:05:35.99,0:05:38.77,Flashback,Raido,0,0,0,,Like I could turn around \Nand she'd be right there...
+Dialogue: 0,0:05:43.67,0:05:47.38,Flashback,Aharen,0,0,0,,Good afternoon, Raido-kun.
+Dialogue: 0,0:05:48.08,0:05:49.36,Flashback,Raido,0,0,0,,This is...
+Dialogue: 0,0:05:51.76,0:05:57.51,Flashback,Aharen,0,0,0,,I'm going to be teaching art \Nat this school starting this year.
+Dialogue: 0,0:05:57.52,0:05:59.39,Flashback,Aharen,0,0,0,,My name is Aharen Reina.
+Dialogue: 0,0:05:59.98,0:06:03.89,Flashback,Aharen,0,0,0,,Raido-kun, you mentioned becoming \Na student teacher at our old school...
+Dialogue: 0,0:06:03.89,0:06:06.35,Flashback,Aharen,0,0,0,,I thought I'd surprise you.
+Dialogue: 0,0:06:06.36,0:06:10.32,Flashback,Aharen,0,0,0,,So, I didn't say anything. Sorry.
+Dialogue: 0,0:06:15.27,0:06:19.93,Flashback,Raido,0,0,0,,I wanted to hug you just like that, \Nbut since I'm working, I held myself back.
+Dialogue: 0,0:06:19.93,0:06:21.33,Flashback,Aharen,0,0,0,,Gosh...
+Dialogue: 0,0:06:21.71,0:06:25.75,Flashback,Raido,0,0,0,,I took a year off before getting a job,
+Dialogue: 0,0:06:26.34,0:06:29.74,Flashback,Raido,0,0,0,,but I'm so happy to see you here.
+Dialogue: 0,0:06:30.42,0:06:34.27,Flashback,Raido,0,0,0,,Thank you for the surprise. \NIt's really gonna help me stay motivated.
+Dialogue: 0,0:06:34.89,0:06:38.94,Flashback,Raido,0,0,0,,Since I can't do it now, after school, \NI'll make sure to hug you a lot.
+Dialogue: 0,0:06:40.92,0:06:44.73,Flashback,Aharen,0,0,0,,C-Come on, Raido-kun! \NYou can't say that kind of thing at school!
+Dialogue: 0,0:06:44.73,0:06:48.09,Flashback,Aharen,0,0,0,,Bad, bad, bad, bad, bad!
+Dialogue: 0,0:06:48.10,0:06:50.06,Flashback,Raido,0,0,0,,Sorry. It just slipped out.
+Dialogue: 0,0:06:48.10,0:06:50.06,Flashback,Raido,0,0,0,,Bad, bad, bad!
+Dialogue: 0,0:06:56.38,0:06:59.09,Default,Madoka,0,0,0,,And you hadn't seen him until then?!
+Dialogue: 0,0:06:59.10,0:06:59.87,Default,Aharen,0,0,0,,Yeah.
+Dialogue: 0,0:06:59.87,0:07:02.70,Default,Madoka,0,0,0,,Weren't you lonely, Grandma?
+Dialogue: 0,0:07:02.70,0:07:09.42,Default,Aharen,0,0,0,,I guess I was lonely... \Nbut we made a promise.
+Dialogue: 0,0:07:09.43,0:07:10.92,Default,Madoka,0,0,0,,What promise?
+Dialogue: 0,0:07:12.30,0:07:13.88,Flashback,Student A,0,0,0,,Hey, Raido-kun.
+Dialogue: 0,0:07:13.89,0:07:15.28,Flashback,Student B,0,0,0,,Aharen-san.
+Dialogue: 0,0:07:16.03,0:07:18.34,Flashback,Student A,0,0,0,,Can we take your picture?
+Dialogue: 0,0:07:18.35,0:07:20.07,Flashback,Raido,0,0,0,,Sure, that's fine.
+Dialogue: 0,0:07:20.07,0:07:22.05,Flashback,Student B,0,0,0,,Yes! Let's do it.
+Dialogue: 0,0:07:22.05,0:07:23.31,Flashback,Student A,0,0,0,,Me next!
+Dialogue: 0,0:07:27.64,0:07:31.42,Flashback,Raido,0,0,0,,But, I... am not worthy yet.
+Dialogue: 0,0:07:31.80,0:07:33.98,Flashback,Raido,0,0,0,,Could you wait for a bit?
+Dialogue: 0,0:07:33.99,0:07:35.49,Flashback,Student A,0,0,0,,Yeah, sure.
+Dialogue: 0,0:07:35.50,0:07:38.79,Flashback,Raido,0,0,0,,Aharen-san, I still have a lot to learn...
+Dialogue: 0,0:07:39.20,0:07:41.30,Flashback,Raido,0,0,0,,I need to improve as a person.
+Dialogue: 0,0:07:45.40,0:07:46.62,Flashback,Raido,0,0,0,,Aharen-san.
+Dialogue: 0,0:07:46.62,0:07:49.54,Flashback,Raido,0,0,0,,I wrote this letter. \NWould you please read it?
+Dialogue: 0,0:07:58.03,0:08:02.43,Flashback,Raido,0,0,0,,I tried to put my gratitude and \Nthe things I like about you into words.
+Dialogue: 0,0:08:02.43,0:08:05.90,Flashback,Aharen,0,0,0,,O-Okay... thanks.
+Dialogue: 0,0:08:06.49,0:08:07.69,Flashback,Raido,0,0,0,,What do you think?
+Dialogue: 0,0:08:09.10,0:08:10.85,Flashback,Aharen,0,0,0,,I'm really glad.
+Dialogue: 0,0:08:10.85,0:08:13.54,Flashback,Raido,0,0,0,,Good. Now, to keep at it.
+Dialogue: 0,0:08:16.65,0:08:18.85,Flashback,Aharen,0,0,0,,I wonder what got into him...
+Dialogue: 0,0:08:18.85,0:08:20.16,Flashback,Shirorin,0,0,0,,Shirorin!
+Dialogue: 0,0:08:20.17,0:08:21.33,Flashback,Raido,0,0,0,,Tamanaha-san.
+Dialogue: 0,0:08:22.00,0:08:23.71,Flashback,Riku,0,0,0,,Mr. Boyfriend?
+Dialogue: 0,0:08:24.01,0:08:25.19,Flashback,Raido,0,0,0,,This is for you.
+Dialogue: 0,0:08:25.20,0:08:26.67,Flashback,Riku,0,0,0,,What is it?
+Dialogue: 0,0:08:26.67,0:08:31.52,Flashback,Riku,0,0,0,,Scary... is it an invoice \Nfor all the trouble I've caused?!
+Dialogue: 0,0:08:32.24,0:08:35.93,Flashback,Raido,0,0,0,,Thank you for always hanging out \Nwith Aharen-san.
+Dialogue: 0,0:08:35.93,0:08:39.71,Flashback,Raido,0,0,0,,I wanted to let you know I'm grateful, \Nso I wrote that letter.
+Dialogue: 0,0:08:39.72,0:08:44.02,Flashback,Riku,0,0,0,,{\i1}He doesn't actually hate me!
+Dialogue: 0,0:08:44.02,0:08:46.48,Flashback,Raido,0,0,0,,You... you okay?
+Dialogue: 0,0:08:46.49,0:08:47.73,Flashback,Shirorin,0,0,0,,Shirorin!
+Dialogue: 0,0:08:50.36,0:08:51.63,Flashback,Tobaru,0,0,0,,{\i1}A straight shot...
+Dialogue: 0,0:08:51.63,0:08:53.23,Flashback,Tobaru,0,0,0,,{\i1}of super esteem!
+Dialogue: 0,0:08:53.23,0:08:54.45,Flashback,Shirorin,0,0,0,,Shirorin!
+Dialogue: 0,0:09:04.00,0:09:06.92,Flashback,Raido,0,0,0,,Okay. Now I'm ready.
+Dialogue: 0,0:09:07.63,0:09:11.87,Flashback,Aharen,0,0,0,,Raido-kun, what spurred you to\Nsuddenly write all those letters?
+Dialogue: 0,0:09:12.23,0:09:17.85,Flashback,Raido,0,0,0,,In terms of improving oneself, I think \Nthe inside matters as much as the exterior.
+Dialogue: 0,0:09:17.85,0:09:21.47,Flashback,Raido,0,0,0,,So I thought I should let \Npeople know I appreciate them,
+Dialogue: 0,0:09:21.48,0:09:24.30,Flashback,Raido,0,0,0,,and share my honest feelings.
+Dialogue: 0,0:09:24.68,0:09:29.27,Flashback,Aharen,0,0,0,,That's what you meant \Nabout improving yourself...
+Dialogue: 0,0:09:29.73,0:09:31.27,Flashback,Student A,0,0,0,,You ready now?
+Dialogue: 0,0:09:31.28,0:09:34.46,Flashback,Raido,0,0,0,,Yeah. Let those shutters fly!
+Dialogue: 0,0:09:35.48,0:09:36.77,Flashback,Unmarked AD,0,0,0,,{\an8}Nice pose!
+Dialogue: 0,0:09:36.78,0:09:39.56,Flashback,Unmarked AD,0,0,0,,{\an8}This is great! Look this way!
+Dialogue: 0,0:09:38.31,0:09:41.58,Flashback,Raido,0,0,0,,{\i1}I feel like I've grown a lot \Nthanks to those letters!
+Dialogue: 0,0:09:41.59,0:09:44.29,Flashback,Student A,0,0,0,,Okay, so next, take some of us!
+Dialogue: 0,0:09:44.30,0:09:46.77,Flashback,Raido,0,0,0,,Oh. They weren't specifically after my pics.
+Dialogue: 0,0:09:47.21,0:09:48.92,Flashback,Raido,0,0,0,,Yeah, okay.
+Dialogue: 0,0:09:51.34,0:09:53.33,Flashback,Aharen,0,0,0,,Let's take some of our own.
+Dialogue: 0,0:09:53.33,0:09:56.59,Flashback,Raido,0,0,0,,You wanted some pics too, huh, Aharen-san?
+Dialogue: 0,0:09:56.59,0:09:58.54,Flashback,Raido,0,0,0,,Okay.
+Dialogue: 0,0:10:05.39,0:10:09.10,Flashback,Raido,0,0,0,,Why is everyone wanting to take \Npictures all of a sudden, though...?
+Dialogue: 0,0:10:10.29,0:10:11.54,Flashback,Raido,0,0,0,,Oh, right.
+Dialogue: 0,0:10:13.12,0:10:16.13,Flashback,Raido,0,0,0,,Tomorrow's our graduation.
+Dialogue: 0,0:10:20.41,0:10:21.98,Flashback,Raido,0,0,0,,I'll miss this.
+Dialogue: 0,0:10:26.58,0:10:28.16,Flashback,Aharen,0,0,0,,And...
+Dialogue: 0,0:10:31.39,0:10:35.53,Flashback,Aharen,0,0,0,,Th-There's... something \NI wanted to give you, Raido-kun.
+Dialogue: 0,0:10:37.36,0:10:40.78,Flashback,Aharen,0,0,0,,Here. Please, read it.
+Dialogue: 0,0:10:44.13,0:10:47.51,Default,Sign,0,0,0,,{\fad(875,0)\an8\fnTimes New Roman\shad0\b1\c&H534D50&\3c&HFEFEFE&}62nd Graduating Class
+Dialogue: 0,0:10:47.52,0:10:50.22,Default,Sign,0,0,0,,{\an1\fay.1\frx2\fry6\fs18\move(25,205,141,205)\shad0\c&HDDEFE2&\3c&H8FAF93&\fax-.05}Congratulations!\N{\c&H57E5BE&}Class 3-1
+Dialogue: 0,0:10:52.43,0:10:54.31,Flashback,Ishikawa,0,0,0,,It's finally over.
+Dialogue: 0,0:10:54.31,0:10:55.98,Flashback,Oshiro,0,0,0,,It sure is.
+Dialogue: 0,0:10:55.98,0:10:59.45,Flashback,Sato,0,0,0,,Oshiro-san, you're leaving next week, right?
+Dialogue: 0,0:10:59.46,0:11:00.51,Flashback,Oshiro,0,0,0,,Yeah.
+Dialogue: 0,0:11:02.07,0:11:05.42,Flashback,Sato,0,0,0,,We're all... going our separate ways, huh?
+Dialogue: 0,0:11:05.42,0:11:08.36,Flashback,Riku,0,0,0,,Separate... separate....
+Dialogue: 0,0:11:09.13,0:11:10.88,Flashback,Oshiro,0,0,0,,It's okay.
+Dialogue: 0,0:11:11.69,0:11:12.91,Flashback,Raido,0,0,0,,Aharen-san.
+Dialogue: 0,0:11:17.16,0:11:20.97,Flashback,Raido,0,0,0,,About the letter you gave me... \NMay I ask you something?
+Dialogue: 0,0:11:25.48,0:11:28.93,Default,Sign,0,0,0,,{\pos(320,276)\fs22\shad0\c&H4E5050&\3c&HEEFAF8&}To Raido-kun
+Dialogue: 0,0:11:26.69,0:11:28.08,Flashback,Raido,0,0,0,,Could you please tell me...
+Dialogue: 0,0:11:29.43,0:11:34.64,Flashback,Raido,0,0,0,,Why you think we should break up?
+Dialogue: 0,0:11:35.40,0:11:36.58,Flashback,Oshiro,0,0,0,,But, why?!
+Dialogue: 0,0:11:36.58,0:11:37.50,Flashback,Sato,0,0,0,,Hang on!
+Dialogue: 0,0:11:42.32,0:11:45.28,Flashback,Aharen,0,0,0,,R-Raido-kun...
+Dialogue: 0,0:11:45.84,0:11:50.49,Flashback,Aharen,0,0,0,,You're so amazingly talented... \Nyou can do so many things.
+Dialogue: 0,0:11:51.05,0:11:55.20,Flashback,Aharen,0,0,0,,And I think there's no limit \Nto the things you could pursue...
+Dialogue: 0,0:11:55.20,0:12:02.42,Flashback,Aharen,0,0,0,,So... you're probably going to \Nmeet so many new people...
+Dialogue: 0,0:12:03.34,0:12:06.78,Flashback,Aharen,0,0,0,,A lot of who are probably \Nway better than me...
+Dialogue: 0,0:12:08.22,0:12:10.75,Flashback,Aharen,0,0,0,,But you're so nice...
+Dialogue: 0,0:12:12.62,0:12:15.06,Flashback,Aharen,0,0,0,,So, I thought, I had to say it...
+Dialogue: 0,0:12:16.12,0:12:20.32,Flashback,Aharen,0,0,0,,Since we're going to be... apart...
+Dialogue: 0,0:12:23.02,0:12:28.90,Flashback,Aharen,0,0,0,,If I'm going to be doing nothing... \Nfar away, and not with you...
+Dialogue: 0,0:12:29.68,0:12:34.83,Flashback,Aharen,0,0,0,,When it comes to your future or your goals... \NI don't want to hold you back...
+Dialogue: 0,0:12:35.36,0:12:37.98,Flashback,Aharen,0,0,0,,Th-That's why...
+Dialogue: 0,0:12:41.85,0:12:44.67,Flashback,Riku,0,0,0,,Y-Y'know...
+Dialogue: 0,0:12:44.99,0:12:52.03,Flashback,Riku,0,0,0,,I never thought I'd have the kind of \Nyouth they show on TV or in manga.
+Dialogue: 0,0:12:52.46,0:12:56.11,Flashback,Riku,0,0,0,,I thought I'd always just be \Nwatching from the outside...
+Dialogue: 0,0:12:56.12,0:13:00.38,Flashback,Riku,0,0,0,,So, the fact that I have \Nso many friends right now...
+Dialogue: 0,0:13:00.38,0:13:03.60,Flashback,Riku,0,0,0,,I can't believe it. I'm so happy.
+Dialogue: 0,0:13:04.08,0:13:07.93,Flashback,Riku,0,0,0,,And that's all thanks to you all, Aha-chan.
+Dialogue: 0,0:13:07.94,0:13:09.49,Flashback,Riku,0,0,0,,So...
+Dialogue: 0,0:13:09.49,0:13:13.91,Flashback,Riku,0,0,0,,Um... what was I trying to say? \NI'm not sure anymore.
+Dialogue: 0,0:13:14.93,0:13:17.79,Flashback,Riku,0,0,0,,But... my point is...
+Dialogue: 0,0:13:18.72,0:13:22.46,Flashback,Riku,0,0,0,,I want you two to be happy! Please!
+Dialogue: 0,0:13:25.63,0:13:28.71,Flashback,Ishikawa,0,0,0,,Raido. What do you wanna do?
+Dialogue: 0,0:13:28.71,0:13:32.72,Flashback,Ishikawa,0,0,0,,Are you convinced? \NWhat about your feelings?!
+Dialogue: 0,0:13:32.73,0:13:34.13,Flashback,Raido,0,0,0,,Ishikawa...
+Dialogue: 0,0:13:37.56,0:13:40.27,Default,Sign,0,0,0,,{\fs22\shad0\c&H4E5050&\3c&HEEFAF8&\pos(320,130)}To Raido-kun
+Dialogue: 0,0:13:43.35,0:13:47.19,Flashback,Raido,0,0,0,,Thank you for telling me \Nhow you feel, Aharen-san.
+Dialogue: 0,0:13:48.45,0:13:51.81,Flashback,Raido,0,0,0,,I'm going to tell you how I feel now.
+Dialogue: 0,0:13:51.81,0:13:54.69,Flashback,Raido,0,0,0,,It's selfish, and purely my perspective...
+Dialogue: 0,0:13:54.70,0:13:55.90,Flashback,Raido,0,0,0,,So, please, hear me out.
+Dialogue: 0,0:13:59.23,0:14:05.49,Flashback,Raido,0,0,0,,I... never thought of you as doing nothing.
+Dialogue: 0,0:14:06.39,0:14:12.80,Flashback,Raido,0,0,0,,After meeting you, over these last \Nthree years, I've received so much.
+Dialogue: 0,0:14:13.12,0:14:15.71,Flashback,Raido,0,0,0,,I'm sorry for not telling you sooner.
+Dialogue: 0,0:14:17.63,0:14:23.97,Flashback,Raido,0,0,0,,I always enjoy our time together, \Nand a guy like me has a lot of friends now.
+Dialogue: 0,0:14:24.92,0:14:29.50,Flashback,Raido,0,0,0,,Even my studies, without you, \NI wouldn't have tried as hard.
+Dialogue: 0,0:14:29.50,0:14:30.79,Flashback,Raido,0,0,0,,That's...
+Dialogue: 0,0:14:31.95,0:14:35.93,Flashback,Raido,0,0,0,,because I learned how to \Naggressively pursue the things I like,
+Dialogue: 0,0:14:35.93,0:14:38.37,Flashback,Raido,0,0,0,,and what I want, from you.
+Dialogue: 0,0:14:39.13,0:14:43.08,Flashback,Raido,0,0,0,,Your presence alone is enough to support me.
+Dialogue: 0,0:14:43.43,0:14:44.55,Flashback,Raido,0,0,0,,And...
+Dialogue: 0,0:14:46.76,0:14:49.25,Flashback,Raido,0,0,0,,I don't want to break up with you.
+Dialogue: 0,0:14:50.46,0:14:52.89,Flashback,Raido,0,0,0,,You said you don't want to hold me back,
+Dialogue: 0,0:14:53.22,0:14:55.34,Flashback,Raido,0,0,0,,but even if the future is set...
+Dialogue: 0,0:14:58.45,0:15:02.06,Flashback,Raido,0,0,0,,No matter what happens, \NI'll find a way to overcome it.
+Dialogue: 0,0:15:03.11,0:15:04.68,Flashback,Raido,0,0,0,,Which is why, Aharen-san...
+Dialogue: 0,0:15:06.09,0:15:10.97,Flashback,Raido,0,0,0,,when we meet again, if we still feel \Nthe same way about each other,
+Dialogue: 0,0:15:13.28,0:15:14.99,Flashback,Raido,0,0,0,,will you marry me?
+Dialogue: 0,0:15:27.61,0:15:28.81,Flashback,Aharen,0,0,0,,Yes.
+Dialogue: 0,0:15:30.29,0:15:32.49,Flashback,Raido,0,0,0,,I'm going to come for you.
+Dialogue: 0,0:15:33.85,0:15:37.14,Flashback,Raido,0,0,0,,No matter what the future has in store.
+Dialogue: 0,0:15:46.26,0:15:49.94,Flashback,Sato,0,0,0,,No, it's fine! It was our idea.
+Dialogue: 0,0:15:50.23,0:15:52.77,Flashback,Sato,0,0,0,,Look forward to it, okay, Aharen-san?
+Dialogue: 0,0:15:53.04,0:15:54.35,Flashback,Ishikawa,0,0,0,,Was that Aharen-san?
+Dialogue: 0,0:15:54.35,0:15:57.61,Flashback,Sato,0,0,0,,Yeah! She said she hadn't thanked us yet.
+Dialogue: 0,0:15:57.61,0:15:59.41,Flashback,Ishikawa,0,0,0,,That sounds like her, all right.
+Dialogue: 0,0:16:00.50,0:16:01.53,Flashback,Sato,0,0,0,,Okay!
+Dialogue: 0,0:16:01.83,0:16:05.87,Flashback,Sato,0,0,0,,The movie for the wedding \Nreception is all done!
+Dialogue: 0,0:16:05.87,0:16:07.33,Flashback,Both,0,0,0,,Cheers!
+Dialogue: 0,0:16:11.25,0:16:14.09,Flashback,Sato,0,0,0,,They're finally getting married, huh?
+Dialogue: 0,0:16:14.48,0:16:17.21,Flashback,Sato,0,0,0,,I wish I could!
+Dialogue: 0,0:16:20.89,0:16:23.92,Flashback,Ishikawa,0,0,0,,In that case, you wanna get married?
+Dialogue: 0,0:16:26.59,0:16:28.56,Flashback,Sato,0,0,0,,Don't joke like that.
+Dialogue: 0,0:16:28.98,0:16:31.14,Flashback,Sato,0,0,0,,I mean, you're...
+Dialogue: 0,0:16:31.82,0:16:35.48,Flashback,Sato,0,0,0,,Besides, even now, I...
+Dialogue: 0,0:16:42.41,0:16:44.40,Flashback,Ishikawa,0,0,0,,Sorry that it took so long.
+Dialogue: 0,0:16:45.26,0:16:47.91,Flashback,Sato,0,0,0,,Wh-Why...?
+Dialogue: 0,0:16:48.29,0:16:51.17,Flashback,Sato,0,0,0,,I thought the one you liked was...
+Dialogue: 0,0:16:51.17,0:16:54.67,Flashback,Sato,0,0,0,,Which'd mean... so, why...?!
+Dialogue: 0,0:16:54.68,0:16:58.43,Flashback,Ishikawa,0,0,0,,No one said it has to be one or the other.
+Dialogue: 0,0:16:58.90,0:17:01.60,Flashback,Ishikawa,0,0,0,,Thanks for keeping things normal until now.
+Dialogue: 0,0:17:01.60,0:17:05.27,Flashback,Ishikawa,0,0,0,,At some point... you became someone I needed.
+Dialogue: 0,0:17:05.28,0:17:07.43,Flashback,Ishikawa,0,0,0,,Someone who matters the most to me.
+Dialogue: 0,0:17:08.24,0:17:10.39,Flashback,Ishikawa,0,0,0,,Will you please marry me?
+Dialogue: 0,0:17:13.67,0:17:14.94,Flashback,Sato,0,0,0,,I will!
+Dialogue: 0,0:17:19.60,0:17:23.77,Flashback,Aharen,0,0,0,,I know you're busy with your salon. \NThanks for doing this, Oshiro-san.
+Dialogue: 0,0:17:23.77,0:17:25.99,Flashback,Oshiro,0,0,0,,It's okay.
+Dialogue: 0,0:17:26.00,0:17:29.70,Flashback,Oshiro,0,0,0,,It was my dream to do your hair \Nat your wedding.
+Dialogue: 0,0:17:30.09,0:17:32.37,Flashback,Oshiro,0,0,0,,Thank you for remembering.
+Dialogue: 0,0:17:33.68,0:17:35.69,Flashback,Oshiro,0,0,0,,There! All done.
+Dialogue: 0,0:17:36.14,0:17:40.34,Flashback,Oshiro,0,0,0,,Congratulations, Reina-chan. \NYou look really beautiful.
+Dialogue: 0,0:17:42.66,0:17:45.07,Flashback,Aharen,0,0,0,,Thank you for doing this, Oshiro-san.
+Dialogue: 0,0:18:07.31,0:18:09.75,Flashback,Aharen,0,0,0,,Thank you, Raido-kun.
+Dialogue: 0,0:18:10.88,0:18:13.59,Flashback,Aharen,0,0,0,,I'm so happy.
+Dialogue: 0,0:18:14.44,0:18:15.33,Flashback,Raido,0,0,0,,So am I.
+Dialogue: 0,0:18:16.51,0:18:19.75,Flashback,Raido,0,0,0,,So much has happened, huh?
+Dialogue: 0,0:18:20.50,0:18:23.22,Flashback,Raido,0,0,0,,I can only imagine what comes next.
+Dialogue: 0,0:18:31.33,0:18:33.75,Default,Aharen,0,0,0,,And that's the story.
+Dialogue: 0,0:18:34.19,0:18:37.48,Default,Madoka,0,0,0,,Aww! I wanna hear more!
+Dialogue: 0,0:18:37.48,0:18:40.40,Default,Aharen,0,0,0,,But it's already dark outside...
+Dialogue: 0,0:18:41.19,0:18:42.96,Default,Madoka,0,0,0,,Fine.
+Dialogue: 0,0:18:42.97,0:18:44.27,Default,Madoka,0,0,0,,In that case...
+Dialogue: 0,0:18:44.66,0:18:47.54,Default,Madoka,0,0,0,,Tell me more the next time \NI come over, okay?!
+Dialogue: 0,0:18:47.54,0:18:50.77,Default,Aharen,0,0,0,,Sure. Next time.
+Dialogue: 0,0:18:50.77,0:18:53.33,Default,Madoka,0,0,0,,My grandpa's pretty amazing, huh?
+Dialogue: 0,0:18:53.34,0:18:58.70,Default,Aharen,0,0,0,,Yep. He knows a lot... \Nand is capable of just as much.
+Dialogue: 0,0:18:59.37,0:19:02.88,Default,Aharen,0,0,0,,He has ideas no one else \Ncould conceive...
+Dialogue: 0,0:19:03.20,0:19:06.96,Default,Aharen,0,0,0,,And he'll do things \Nyou would never anticipate.
+Dialogue: 0,0:19:06.97,0:19:11.22,Default,Aharen,0,0,0,,But he always puts me first...
+Dialogue: 0,0:19:11.22,0:19:15.56,Default,Aharen,0,0,0,,Someone like me could \Nnever really decipher him.
+Dialogue: 0,0:19:15.57,0:19:17.93,Default,Madoka,0,0,0,,That's so awesome!
+Dialogue: 0,0:19:17.94,0:19:20.15,Default,Madoka,0,0,0,,So, where is he now?
+Dialogue: 0,0:19:22.72,0:19:24.63,Default,Madoka,0,0,0,,In the sky?
+Dialogue: 0,0:19:24.64,0:19:30.30,Default,Aharen,0,0,0,,He's watching over us from very far away.
+Dialogue: 0,0:19:37.33,0:19:42.35,Default,Astronaut,0,0,0,,With your participation, \Nthe mission is going smoothly, sir.
+Dialogue: 0,0:19:42.35,0:19:46.55,Default,Raido,0,0,0,,Oh, no. This has been an incredible \Nexperience for me, as well.
+Dialogue: 0,0:19:46.56,0:19:49.76,Default,Astronaut,0,0,0,,I read your latest book.
+Dialogue: 0,0:19:46.64,0:19:49.76,Default,Sign,0,0,0,,{\fad(625,0)\c&H1FD1EA&\3c&H103E8D&\shad0\b1\fs14\an1\pos(283.999,214)\frz338\bord1\blur2}The Martian\NMan\N{\c&HD8E942&\3c&H8F9118&}Part 1\N\N{\c&HE7EBE7&\3c&H5D6164&}Raido
+Dialogue: 0,0:19:50.11,0:19:52.05,Default,Raido,0,0,0,,Thank you.
+Dialogue: 0,0:19:52.05,0:19:55.82,Default,Astronaut,0,0,0,,I have to ask, what made a novelist \Nlike yourself want to join this mission
+Dialogue: 0,0:19:55.83,0:19:58.46,Default,Astronaut,0,0,0,,badly enough to go through all the training?
+Dialogue: 0,0:19:59.37,0:20:00.78,Default,Raido,0,0,0,,Well...
+Dialogue: 0,0:20:02.71,0:20:05.32,Flashback,Raido,0,0,0,,This is a project that will take a few years.
+Dialogue: 0,0:20:05.74,0:20:08.20,Flashback,Raido,0,0,0,,Are you sure you don't mind me going?
+Dialogue: 0,0:20:10.29,0:20:17.67,Flashback,Aharen,0,0,0,,You taught me that if you can \Nimagine something, it can happen.
+Dialogue: 0,0:20:18.23,0:20:20.06,Flashback,Aharen,0,0,0,,Which is why, this time...
+Dialogue: 0,0:20:21.89,0:20:25.72,Flashback,Aharen,0,0,0,,This time, I want you to \Nshow that to the world.
+Dialogue: 0,0:20:26.39,0:20:28.59,Flashback,Aharen,0,0,0,,And promise me you'll come back.
+Dialogue: 0,0:20:29.02,0:20:32.55,Flashback,Raido,0,0,0,,Thank you. And I will.
+Dialogue: 0,0:20:33.54,0:20:37.45,Flashback,Aharen,0,0,0,,I'll be waiting, Shota-kun.
+Dialogue: 0,0:20:39.24,0:20:42.49,Default,Aharen,0,0,0,,Okay, it's time to get you home.
+Dialogue: 0,0:20:42.49,0:20:45.20,Default,Madoka,0,0,0,,Can I ask one last thing?
+Dialogue: 0,0:20:45.21,0:20:48.45,Default,Aharen,0,0,0,,Fine... but just one.
+Dialogue: 0,0:20:48.45,0:20:53.17,Default,Madoka,0,0,0,,What is it that made you fall in love \Nwith my grandpa, Grandma?
+Dialogue: 0,0:20:54.60,0:20:57.18,Default,Aharen,0,0,0,,Gosh, what a question...
+Dialogue: 0,0:20:57.18,0:21:00.75,Default,Madoka,0,0,0,,Come on, it's fine! Tell me, tell me!
+Dialogue: 0,0:21:00.75,0:21:02.08,Default,Aharen,0,0,0,,Well...
+Dialogue: 0,0:21:02.97,0:21:06.51,Default,Poster sign,0,0,0,,{\fad(0,675)\move(105,110,92,100)\an7\fs20\c&H3E9DE8&\bord0\4a&HA0&\b1\shad1\t(\fs22)}Aharen-san wa\N{\c&HE03D88&}Hakarenai
+Dialogue: 0,0:21:02.97,0:21:06.51,Default,Poster sign,0,0,0,,{\fad(0,675)\move(100,230,90,235)\an1\fs12\b1\shad0\c&H8274D7&\3c&HE2E8FF&\bord1.5\t(\fs13)}The popular novel\NRaido's million-seller\NThe highly-anticipated theatrical adaption!
+Dialogue: 0,0:21:03.25,0:21:07.47,Default,Aharen,0,0,0,,I'll tell you about when we first met.
+Dialogue: 0,0:21:09.30,0:21:11.76,Default,Sign,0,0,0,,{\fad(450,0)\an8\fnTimes New Roman\b1\fs20\pos(340,20.4)\c&H674648&\3c&HE9E9F0&\4c&HE9E9F0&}Welcome, New Students
+Dialogue: 0,0:21:12.16,0:21:16.47,Flashback,Aharen,0,0,0,,I'm Aharen Reina. It's nice to meet you all.
+Dialogue: 0,0:21:18.67,0:21:21.19,Flashback,Miyahira,0,0,0,,Okay, thank you for that.
+Dialogue: 0,0:21:22.00,0:21:23.70,Flashback,Aharen,0,0,0,,{\i1}I'm so nervous.
+Dialogue: 0,0:21:25.21,0:21:30.36,Flashback,Aharen,0,0,0,,{\i1}Between my quiet voice and how I'm bad \Nat knowing how close to get...
+Dialogue: 0,0:21:30.36,0:21:33.65,Flashback,Aharen,0,0,0,,{\i1}I've had trouble making friends.
+Dialogue: 0,0:21:34.89,0:21:38.05,Flashback,Aharen,0,0,0,,{\i1}I doubt it'll change for high school.
+Dialogue: 0,0:21:39.16,0:21:41.70,Flashback,Aharen,0,0,0,,{\i1}And since I don't want a bad experience...
+Dialogue: 0,0:21:42.59,0:21:48.80,Flashback,Aharen,0,0,0,,{\i1}I'll probably just avoid people \Nand keep to myself.
+Dialogue: 0,0:21:49.32,0:21:51.76,Flashback,Raido,0,0,0,,Good morning, Aharen-san.
+Dialogue: 0,0:21:53.72,0:21:57.10,Flashback,Aharen,0,0,0,,{\i1}That big boy who sits next to me...
+Dialogue: 0,0:21:57.11,0:21:58.58,Flashback,Aharen,0,0,0,,{\i1}Raido-kun.
+Dialogue: 0,0:21:59.20,0:22:01.72,Flashback,Aharen,0,0,0,,Good morning, Raido-kun.
+Dialogue: 0,0:22:04.01,0:22:06.65,Flashback,Aharen,0,0,0,,{\i1}He didn't hear me, after all.
+Dialogue: 0,0:22:07.39,0:22:13.21,Flashback,Aharen,0,0,0,,{\i1}I bet he thinks I ignored him. \NThere's no way he talks to me again.
+Dialogue: 0,0:22:13.21,0:22:15.37,Flashback,Aharen,0,0,0,,{\i1\an8}That's probably for the best.
+Dialogue: 0,0:22:15.37,0:22:18.53,Flashback,Aharen,0,0,0,,{\i1\an8}He shouldn't get involved \Nwith someone like me...
+Dialogue: 0,0:22:18.91,0:22:21.37,Flashback,Raido,0,0,0,,Nice weather today, isn't it, Aharen-san?
+Dialogue: 0,0:22:27.68,0:22:29.50,Flashback,Raido,0,0,0,,The campus is pretty big, huh?
+Dialogue: 0,0:22:29.50,0:22:31.59,Flashback,Raido,0,0,0,,The bread at the school store \Nis supposed to be good.
+Dialogue: 0,0:22:31.59,0:22:33.80,Flashback,Raido,0,0,0,,Do you know what club you'll join?\N Isn't deciding hard?
+Dialogue: 0,0:22:34.23,0:22:38.30,Flashback,Aharen,0,0,0,,{\i1\an8}Why does he keep talking to me...?
+Dialogue: 0,0:22:38.31,0:22:41.58,Flashback,Aharen,0,0,0,,{\i1}I've never met someone like that before.
+Dialogue: 0,0:22:42.42,0:22:45.44,Flashback,Aharen,0,0,0,,R-Raido-kun...
+Dialogue: 0,0:22:47.95,0:22:52.66,Flashback,Aharen,0,0,0,,{\i1\an8}But he probably thinks I've been \Nignoring him the whole time...
+Dialogue: 0,0:22:52.66,0:22:56.58,Flashback,Aharen,0,0,0,,{\i1}He must hate me by now.
+Dialogue: 0,0:22:58.24,0:23:00.17,Flashback,Raido,0,0,0,,Here. You dropped this.
+Dialogue: 0,0:23:04.19,0:23:07.19,Flashback,Aharen,0,0,0,,{\i1}Does he not hate me yet?
+Dialogue: 0,0:23:07.63,0:23:10.88,Flashback,Aharen,0,0,0,,{\i1}But... at this rate...
+Dialogue: 0,0:23:12.51,0:23:14.61,Flashback,Aharen,0,0,0,,{\i1\an8}I need to say thank you.
+Dialogue: 0,0:23:15.09,0:23:19.90,Flashback,Aharen,0,0,0,,{\i1}I need to tell him... right now.
+Dialogue: 0,0:23:20.80,0:23:22.72,Flashback,Aharen,0,0,0,,{\i1\an8}I have to tell him.
+Dialogue: 0,0:23:24.03,0:23:28.31,Flashback,Aharen,0,0,0,,{\i1\an8}I'll get close, so he can hear me.
+Dialogue: 0,0:23:29.37,0:23:31.34,Flashback,Aharen,0,0,0,,{\i1}Closer.
+Dialogue: 0,0:23:36.58,0:23:39.35,Flashback,Aharen,0,0,0,,Thank you, Raido-kun.
+Dialogue: 0,0:23:39.35,0:23:40.58,Flashback,Aharen,0,0,0,,Listen...
+Dialogue: 0,0:23:45.00,0:23:50.00,Default,Sign,0,0,0,,{\blur1\fad(480,1)\an2\fnComic Sans MS\fs24\shad0\c&HD19F95&\3c&HFBF7F4&\b0\pos(320,300)\shad1\4c&HDFBFEA&}Thank you for watching!
+
+

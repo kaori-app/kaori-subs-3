@@ -1,0 +1,455 @@
+[Script Info]
+Title: Crunchyroll
+Original Script: bilibiliinc  [http://www.crunchyroll.com/user/bilibiliinc]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+LayoutResX: 640
+LayoutResY: 360
+YCbCr Matrix: TV.709
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,75,75,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:04.06,0:00:06.04,Default,Aharen,0,0,0,,Good morning, Tama-chan.
+Dialogue: 0,0:00:06.04,0:00:07.45,Default,Sato,0,0,0,,Morning!
+Dialogue: 0,0:00:07.95,0:00:09.75,Default,Riku,0,0,0,,G-Good morning.
+Dialogue: 0,0:00:14.64,0:00:17.04,Default,Aharen,0,0,0,,Those loose socks are cute.
+Dialogue: 0,0:00:17.05,0:00:19.38,Default,Riku,0,0,0,,Th-Thanks.
+Dialogue: 0,0:00:19.38,0:00:21.68,Default,Sato,0,0,0,,Gyaru fashion can be so cute.
+Dialogue: 0,0:00:21.68,0:00:23.85,Default,Aharen,0,0,0,,I wanna try wearing some.
+Dialogue: 0,0:00:24.84,0:00:27.17,Default,Riku,0,0,0,,I've got another pair...
+Dialogue: 0,0:00:27.17,0:00:28.23,Default,Riku,0,0,0,,New ones!
+Dialogue: 0,0:00:28.52,0:00:30.27,Default,Aharen,0,0,0,,Can I try them on?
+Dialogue: 0,0:00:30.27,0:00:31.73,Default,Riku,0,0,0,,You bet!
+Dialogue: 0,0:00:31.73,0:00:32.65,Default,Shirorin,0,0,0,,Shirorin!
+Dialogue: 0,0:00:32.65,0:00:34.57,Default,Sato,0,0,0,,Hey, I think they look good!
+Dialogue: 0,0:00:34.58,0:00:37.35,Default,Riku,0,0,0,,Yeah! You're adorbs, Aha-chan!
+Dialogue: 0,0:00:37.35,0:00:38.69,Default,Aharen,0,0,0,,Thanks.
+Dialogue: 0,0:00:39.68,0:00:41.75,Default,Oshiro,0,0,0,,Looking real nice, Reina-chan!
+Dialogue: 0,0:00:41.75,0:00:43.60,Default,Sato,0,0,0,,Good morning, Oshiro-san.
+Dialogue: 0,0:00:45.32,0:00:47.73,Default,Oshiro,0,0,0,,You borrowed a pair from Tamanaha-san, huh?
+Dialogue: 0,0:00:48.46,0:00:51.28,Default,Oshiro,0,0,0,,Kinda makes me wanna do your hair to match.
+Dialogue: 0,0:00:51.28,0:00:52.84,Default,Riku,0,0,0,,Good idea!
+Dialogue: 0,0:00:52.85,0:00:54.29,Default,Aharen,0,0,0,,Sounds like fun.
+Dialogue: 0,0:00:54.78,0:00:57.18,Default,Oshiro,0,0,0,,Shall we give it a go, then?
+Dialogue: 0,0:02:28.56,0:02:31.97,Default,sign,0,0,0,,{\blur1\fad(480,1)\an3\fnComic Sans MS\fs16\shad0\c&HD19F95&\3c&HFBF7F4&\pos(612.533,314.667)\b0}Episode Four   {\fs20}An Idol, Huh?
+Dialogue: 1,0:02:29.68,0:02:30.76,Default,Raido,0,0,0,,Morning.
+Dialogue: 0,0:02:39.28,0:02:41.48,Default,Aharen,0,0,0,,Good morning, Raido-kun.
+Dialogue: 0,0:02:41.91,0:02:45.24,Default,Raido,0,0,0,,{\i1}Aharen-san's gone gyaru!
+Dialogue: 0,0:02:45.53,0:02:48.22,Default,Raido,0,0,0,,{\i1}She's always been so modest fashion-wise.
+Dialogue: 0,0:02:48.22,0:02:49.95,Default,Raido,0,0,0,,{\i1}What brought this on?!
+Dialogue: 0,0:02:50.26,0:02:53.22,Default,Raido,0,0,0,,{\i1}Hang on. According to some, \Ngyaru fashion...
+Dialogue: 0,0:02:54.25,0:02:56.23,Default,Raido,0,0,0,,{\i1}is a way to express desire for independence.
+Dialogue: 0,0:02:56.60,0:03:00.65,Default,Raido,0,0,0,,{\i1}Smashing outdated conceptions\Nand yearning for transformation,
+Dialogue: 0,0:03:00.65,0:03:05.17,Default,Raido,0,0,0,,{\i1}all manifesting as radical fashion.\NOr so the theory goes.
+Dialogue: 0,0:03:05.56,0:03:07.07,Default,Raido,0,0,0,,{\i1}And so this must mean...
+Dialogue: 0,0:03:07.07,0:03:08.39,Default,Raido,0,0,0,,{\i1}personal growth!
+Dialogue: 0,0:03:09.10,0:03:12.61,Default,Raido,0,0,0,,{\i1}I need to encourage Aharen-san\Nas she continues on her journey.
+Dialogue: 0,0:03:12.91,0:03:15.69,Default,Raido,0,0,0,,Even trying a different look,\Nyou're as cute as ever.
+Dialogue: 0,0:03:17.35,0:03:18.78,Default,Aharen,0,0,0,,Thank you.
+Dialogue: 0,0:03:22.08,0:03:23.09,Default,Raido,0,0,0,,Huh?
+Dialogue: 0,0:03:23.62,0:03:24.71,Default,Raido,0,0,0,,Shoot.
+Dialogue: 0,0:03:24.71,0:03:26.92,Default,Raido,0,0,0,,I forgot the printout for this lesson.
+Dialogue: 0,0:03:26.92,0:03:29.53,Default,Aharen,0,0,0,,Do you want to look at mine?
+Dialogue: 0,0:03:29.86,0:03:32.24,Default,Raido,0,0,0,,Nice! That's real radical of you, Aharen-san!
+Dialogue: 0,0:03:33.30,0:03:35.86,Default,Raido,0,0,0,,{\i1}What did I just say?!
+Dialogue: 0,0:03:35.86,0:03:37.08,Default,Raido,0,0,0,,{\i1}Don't tell me...
+Dialogue: 0,0:03:37.36,0:03:40.83,Default,Raido,0,0,0,,{\i1}Is gyaru culture taking over my brain?!
+Dialogue: 0,0:03:38.83,0:03:38.99,Default,Sign,0,0,0,,{\fnImpact\shad0\fs20\bord1\an8\c&H944CEE&\3c&H703D86&}GYARU
+Dialogue: 0,0:03:39.00,0:03:39.12,Default,Sign,0,0,0,,{\fnImpact\shad0\fs20\bord1\an8\c&H944CEE&\3c&H703D86&}GYARU GYARU
+Dialogue: 0,0:03:39.12,0:03:39.29,Default,Sign,0,0,0,,{\fnImpact\shad0\fs20\bord1\an8\c&H944CEE&\3c&H703D86&}GYARU GYARU GYARU
+Dialogue: 0,0:03:39.30,0:03:39.45,Default,Sign,0,0,0,,{\fnImpact\shad0\fs20\bord1\an8\c&H944CEE&\3c&H703D86&}GYARU GYARU GYARU GYARU
+Dialogue: 0,0:03:39.45,0:03:39.66,Default,Sign,0,0,0,,{\fnImpact\shad0\fs20\bord1\an8\c&H944CEE&\3c&H703D86&}GYARU GYARU GYARU GYARU GYARU
+Dialogue: 0,0:03:39.66,0:03:39.79,Default,Sign,0,0,0,,{\fnImpact\shad0\fs20\bord1\an8\c&H944CEE&\3c&H703D86&}GYARU GYARU GYARU GYARU GYARU GYARU
+Dialogue: 0,0:03:39.80,0:03:39.95,Default,Sign,0,0,0,,{\fnImpact\shad0\fs20\bord1\an8\c&H944CEE&\3c&H703D86&}GYARU GYARU GYARU GYARU GYARU GYARU GYARU
+Dialogue: 0,0:03:39.95,0:03:40.16,Default,Sign,0,0,0,,{\fnImpact\shad0\fs20\bord1\an8\c&H944CEE&\3c&H703D86&}GYARU GYARU GYARU GYARU GYARU GYARU GYARU GYARU
+Dialogue: 0,0:03:40.17,0:03:40.29,Default,Sign,0,0,0,,{\fnImpact\shad0\fs20\bord1\an8\c&H944CEE&\3c&H703D86&}GYARU GYARU GYARU GYARU GYARU GYARU GYARU GYARU GYARU
+Dialogue: 0,0:03:40.29,0:03:40.41,Default,Sign,0,0,0,,{\fnImpact\shad0\fs20\bord1\an8\c&H944CEE&\3c&H703D86&}GYARU GYARU GYARU GYARU GYARU GYARU GYARU GYARU GYARU GYARU
+Dialogue: 0,0:03:40.42,0:03:40.58,Default,Sign,0,0,0,,{\fnImpact\shad0\fs20\bord1\an8\c&H944CEE&\3c&H703D86&}GYARU GYARU GYARU GYARU GYARU GYARU GYARU GYARU GYARU GYARU GYARU
+Dialogue: 0,0:03:40.58,0:03:40.79,Default,Sign,0,0,0,,{\fnImpact\shad0\fs20\bord1\an8\c&H944CEE&\3c&H703D86&}GYARU GYARU GYARU GYARU GYARU GYARU GYARU GYARU GYARU GYARU GYARU GYARU
+Dialogue: 0,0:03:40.80,0:03:40.95,Default,Sign,0,0,0,,{\fnImpact\shad0\fs20\bord1\an8\c&H944CEE&\3c&H703D86&}GYARU GYARU GYARU GYARU GYARU GYARU GYARU GYARU GYARU GYARU GYARU GYARU GYARU
+Dialogue: 0,0:03:40.95,0:03:41.29,Default,Sign,0,0,0,,{\fnImpact\shad0\fs20\bord1\an8\c&H944CEE&\3c&H703D86&}GYARU GYARU GYARU GYARU GYARU GYARU GYARU GYARU GYARU GYARU GYARU GYARU GYARU GYARU
+Dialogue: 0,0:03:41.76,0:03:47.51,Default,Raido,0,0,0,,{\i1}Has my subconscious desire\N to keep up with Aharen-san led to this?
+Dialogue: 0,0:03:47.91,0:03:51.26,Default,Raido,0,0,0,,{\i1}Not good. I need to hold on\N to my own individuality.
+Dialogue: 0,0:03:51.26,0:03:53.43,Default,Raido,0,0,0,,I'm gonna go wash my face real quick.
+Dialogue: 0,0:04:01.30,0:04:02.89,Default,Raido,0,0,0,,Back!
+Dialogue: 0,0:04:06.45,0:04:08.32,Default,Raido,0,0,0,,Yo, Reina-chan.
+Dialogue: 0,0:04:08.33,0:04:09.26,Default,Aharen,0,0,0,,Rei...!
+Dialogue: 0,0:04:09.26,0:04:12.41,Default,Raido,0,0,0,,Is it just me,\N or is first period an absolute drag?
+Dialogue: 0,0:04:13.18,0:04:15.38,Default,Aharen,0,0,0,,I am feeling kinda tired.
+Dialogue: 0,0:04:15.39,0:04:16.91,Default,Raido,0,0,0,,I know, right?
+Dialogue: 0,0:04:17.25,0:04:18.90,Default,Raido,0,0,0,,So, like, in that case...
+Dialogue: 0,0:04:18.91,0:04:24.04,Default,Raido,0,0,0,,There's a shot you're feeling sluggy \N'cause you're short on vitamin B1, y'hear?
+Dialogue: 0,0:04:24.04,0:04:27.65,Default,Raido,0,0,0,,Best medicine for that is brown rice, \Npork, and soy beans!
+Dialogue: 0,0:04:27.65,0:04:31.34,Default,Raido,0,0,0,,Last thing you want is to\Nditch class cuz you're wiped.
+Dialogue: 0,0:04:33.85,0:04:37.09,Default,Tobaru,0,0,0,,{\i1}I believe I'm developing a decent \Namount of esteem resistance.
+Dialogue: 0,0:04:37.09,0:04:41.19,Default,Tobaru,0,0,0,,{\i1}The two of them acting a bit close \Nisn't enough to get to me anymore.
+Dialogue: 0,0:04:42.37,0:04:43.78,Default,Tobaru,0,0,0,,Good morning.
+Dialogue: 0,0:04:43.78,0:04:45.37,Default,Raido,0,0,0,,Sup!
+Dialogue: 0,0:04:46.16,0:04:49.21,Default,Raido,0,0,0,,Yo, we got the number one \Nteacher in the house!
+Dialogue: 0,0:04:49.21,0:04:52.00,Default,Raido,0,0,0,,We're all set here, so kick it \Nwith the lesson whenever!
+Dialogue: 0,0:04:52.00,0:04:54.92,Default,Raido,0,0,0,,Counting on class in god mode, thanks much!
+Dialogue: 0,0:04:54.92,0:04:56.87,Default,Tobaru,0,0,0,,{\i1}{\i0}That{\i1} I did not see coming!
+Dialogue: 0,0:04:57.20,0:05:02.06,Default,Tobaru,0,0,0,,{\i1}This is bad! I sense life-threatening \Nlevels of Esteem Danger Syndrome...
+Dialogue: 0,0:05:02.47,0:05:04.18,Default,Tobaru,0,0,0,,Study amongst yourselves for now!
+Dialogue: 0,0:05:04.51,0:05:06.20,Default,Raido,0,0,0,,Oh, ya forget something?
+Dialogue: 0,0:05:06.20,0:05:09.66,Default,Raido,0,0,0,,Hey, it can happen to anyone. No biggie.
+Dialogue: 0,0:05:12.63,0:05:15.87,Default,Raido,0,0,0,,GG on another day of school!
+Dialogue: 0,0:05:15.87,0:05:18.06,Default,Raido,0,0,0,,How's about we head into town
+Dialogue: 0,0:05:18.07,0:05:21.03,Default,Raido,0,0,0,,and we... have ourselves a little fun?
+Dialogue: 0,0:05:21.03,0:05:22.12,Default,Aharen,0,0,0,,I wanna go.
+Dialogue: 0,0:05:22.12,0:05:23.60,Default,Raido,0,0,0,,All in!
+Dialogue: 0,0:05:23.60,0:05:25.69,Default,Raido,0,0,0,,Okay, let's-a-go!
+Dialogue: 0,0:05:27.08,0:05:31.03,Default,Sign,0,0,0,,{\fad(220,1)\fnTimes New Roman\fs12\shad0\frz358.1\pos(52.364,163.091)\3c&HE3F3FE&\c&H55748E&\b1}Donation Box
+Dialogue: 0,0:05:28.58,0:05:30.00,Default,Raido,0,0,0,,Thanks, my man!
+Dialogue: 0,0:05:30.04,0:05:31.03,Default,Sign,0,0,0,,{\fad(220,1)\fnTimes New Roman\fs12\shad0\frz358.1\3c&HE3F3FE&\c&H55748E&\b1\pos(445.819,156.546)}Donation Box
+Dialogue: 0,0:05:46.30,0:05:48.42,Default,Aharen,0,0,0,,Good morning, Raido-kun.
+Dialogue: 0,0:05:48.42,0:05:51.09,Default,Raido,0,0,0,,Yo, Reina-chan! Another day, \Nanother bae, am I right?
+Dialogue: 0,0:05:51.09,0:05:55.11,Default,Raido,0,0,0,,What've we got here?\NYou goin' for the OG look now?
+Dialogue: 0,0:05:55.12,0:05:57.27,Default,Raido,0,0,0,,What's up? You feel \Nlike something different?
+Dialogue: 0,0:05:57.28,0:05:58.94,Default,Raido,0,0,0,,You wanna rap about it?
+Dialogue: 0,0:05:58.94,0:06:03.66,Default,Aharen,0,0,0,,I let everyone dress me up \Nlike that yesterday.
+Dialogue: 0,0:06:03.66,0:06:05.90,Default,Aharen,0,0,0,,Gyaru fashion was fun.
+Dialogue: 0,0:06:06.65,0:06:11.58,Default,Raido,0,0,0,,Oh, cool, cool. \NSo just taking it for a test run?
+Dialogue: 0,0:06:12.87,0:06:15.94,Default,Raido,0,0,0,,Word, word. I hear that. Right on.
+Dialogue: 0,0:06:17.39,0:06:19.32,Default,Raido,0,0,0,,Welp, let's head to school.
+Dialogue: 0,0:06:25.10,0:06:27.00,Default,Raido,0,0,0,,{\i1}Another day done.
+Dialogue: 0,0:06:27.60,0:06:29.21,Default,Aharen,0,0,0,,Raido-kun.
+Dialogue: 0,0:06:29.51,0:06:32.68,Default,Raido,0,0,0,,As close as ever today, I see. What's up?
+Dialogue: 0,0:06:32.68,0:06:35.32,Default,Aharen,0,0,0,,Let's go to the arcade today.
+Dialogue: 0,0:06:35.32,0:06:36.90,Default,Raido,0,0,0,,Sure. Sounds good.
+Dialogue: 0,0:06:38.19,0:06:42.14,Default,Raido,0,0,0,,{\i1}Aharen-san doesn't ask me out much...
+Dialogue: 0,0:06:42.15,0:06:44.18,Default,Girls; unmarked AD,0,0,0,,I'm trying to get it to turn out right.
+Dialogue: 0,0:06:45.11,0:06:46.47,Default,Raido,0,0,0,,{\i1}This is...
+Dialogue: 0,0:06:47.61,0:06:51.48,Default,Raido,0,0,0,,{\i1}that popular game with a target audience \Nof young girls, {\i0}Primitive Planet{\i1}.
+Dialogue: 0,0:06:51.48,0:06:53.28,Default,Raido,0,0,0,,{\i1}Also known as {\i0}PriPla{\i1} for short.
+Dialogue: 0,0:06:53.28,0:06:54.08,Default,Scroll signs,0,0,0,,{\fnArial Black\an8\shad0\3c&H7E7B8A&\move(112,51.818,-85,51.818)}Lovely
+Dialogue: 0,0:06:53.28,0:06:54.08,Default,Scroll signs,0,0,0,,{\fnArial Black\shad0\3c&H7E7B8A&\move(175,270,-70,270)}Reina
+Dialogue: 0,0:06:53.28,0:06:54.08,Default,Scroll signs,0,0,0,,{\fnArial Black\an8\shad0\3c&H7E7B8A&\move(112,175,-105,175)}CUTE
+Dialogue: 0,0:06:53.28,0:06:55.46,Default,Scroll signs,0,0,0,,{\fnArial Black\an8\shad0\3c&H7E7B8A&\move(540,70,-85,70)}Nice
+Dialogue: 0,0:06:53.28,0:06:55.46,Default,Scroll signs,0,0,0,,{\fnArial Black\shad0\3c&H7E7B8A&\move(590,175,-85,175)}Good Ensemble
+Dialogue: 0,0:06:53.28,0:06:55.46,Default,Scroll signs,0,0,0,,{\fnArial Black\shad0\an8\3c&H7E7B8A&\move(550,230,-95,230)}cute
+Dialogue: 1,0:06:53.28,0:06:56.94,Default,Raido,0,0,0,,{\i1}It's an idol game where you\Nenjoy dressing up your character.
+Dialogue: 0,0:06:53.76,0:06:56.64,Default,Scroll signs,0,0,0,,{\fnArial Black\an8\shad0\3c&H7E7B8A&\move(800,30,-130,30)}I wanna try that outfit
+Dialogue: 0,0:06:55.18,0:06:57.38,Default,Scroll signs,0,0,0,,{\fnArial Black\shad0\3c&H7E7B8A&\move(780,160,80,160)}cute
+Dialogue: 0,0:06:56.35,0:06:57.38,Default,Scroll signs,0,0,0,,{\fnArial Black\shad0\an8\3c&H7E7B8A&\move(780,50,460,50)}CUTE!!!!
+Dialogue: 0,0:06:56.59,0:06:57.38,Default,Scroll signs,0,0,0,,{\fnArial Black\shad0\3c&H7E7B8A&\move(780,260,515,260)}Too cute
+Dialogue: 0,0:06:57.57,0:07:01.05,Default,Raido,0,0,0,,{\i1}Though it's been out for a good while,\Nit's kept up its popularity,
+Dialogue: 0,0:07:01.64,0:07:05.66,Default,Raido,0,0,0,,{\i1}with concerts, mobile games, \Nand a new anime series in the works.
+Dialogue: 0,0:07:05.66,0:07:07.47,Default,Raido,0,0,0,,{\i1}It's a major hit.
+Dialogue: 0,0:07:08.86,0:07:10.17,Default,Aharen,0,0,0,,I'm back.
+Dialogue: 0,0:07:10.43,0:07:12.17,Default,Aharen,0,0,0,,Sorry to make you wait.
+Dialogue: 0,0:07:12.17,0:07:14.71,Default,Raido,0,0,0,,I had fun watching, so no worries.
+Dialogue: 0,0:07:14.72,0:07:17.62,Default,Aharen,0,0,0,,I got into the game a while ago...
+Dialogue: 0,0:07:17.62,0:07:23.14,Default,Aharen,0,0,0,,After Oshiro-san's makeover yesterday, \NI got the urge to play it again.
+Dialogue: 0,0:07:23.14,0:07:25.56,Default,Raido,0,0,0,,Yeah, you can wear all the\Noutfits you want in a game.
+Dialogue: 0,0:07:26.88,0:07:29.10,Default,Aharen,0,0,0,,Care to give it a go, Raido-kun?
+Dialogue: 0,0:07:29.10,0:07:31.43,Default,Aharen,0,0,0,,You can have the outfits I got doubles of.
+Dialogue: 0,0:07:31.43,0:07:33.77,Default,Raido,0,0,0,,I mean, I...
+Dialogue: 0,0:07:35.01,0:07:36.46,Default,Raido,0,0,0,,Okay, sure.
+Dialogue: 0,0:07:36.46,0:07:37.69,Default,Shirorin,0,0,0,,Shirorin!
+Dialogue: 0,0:07:40.11,0:07:45.08,Default,Sign,0,0,0,,{\fnArial Black\an8\c&HEBAB5C&\3c&HF8FBF9&\4c&H957ADB&}Create your character to play
+Dialogue: 0,0:07:40.11,0:07:45.08,Default,Sign,0,0,0,,{\fnArial Black\fs20\c&HFDFDF9&\shad0\3c&H612E95&\4c&H957ADB&\move(315,280.182,315,275)}Okay
+Dialogue: 1,0:07:41.72,0:07:45.08,Default,Raido,0,0,0,,{\i1}Aharen-san wanted me to try this for myself.
+Dialogue: 0,0:07:45.40,0:07:48.29,Default,Raido,0,0,0,,{\i1}I've never played a game \Nlike this before, though.
+Dialogue: 0,0:07:48.29,0:07:52.00,Default,Sign,0,0,0,,{\fnArial Black\fs12\c&HFDFDF9&\shad0\3c&H612E95&\4c&H957ADB&\pos(512.727,328.182)}Go Back
+Dialogue: 0,0:07:48.29,0:07:52.00,Default,Sign,0,0,0,,{\fnArial Black\fs12\c&HFDFDF9&\shad0\3c&H612E95&\4c&H957ADB&\pos(583,328.182)}Confirm
+Dialogue: 1,0:07:48.57,0:07:50.94,Default,Aharen,0,0,0,,You start with character creation.
+Dialogue: 1,0:07:50.94,0:07:52.00,Default,Raido,0,0,0,,I see.
+Dialogue: 0,0:07:52.01,0:07:54.17,Default,Sign,0,0,0,,{\fnArial Black\fs20\c&H54D15C&\3c&HFAF9F2&\4c&H39A93C&\frz3.662\t(1350,1440,\fs24)\move(344,203.091,344.727,214.727,1350,1440)}Calm
+Dialogue: 0,0:07:52.01,0:07:54.97,Default,Sign,0,0,0,,{\fnArial Black\fs20\c&HA73ED4&\3c&HFAF9F2&\4c&H917ECC&\pos(344,275.818)\frz3.662}Choose your face type
+Dialogue: 0,0:07:52.01,0:07:54.97,Default,Sign,0,0,0,,{\fnArial Black\fs24\c&HCFCA54&\3c&HFAF9F2&\4c&H9D854C&\frz3.662\move(134.545,222.727,136,211.818,1230,1310)\t(1230,1310,\fs20)}Laid-back
+Dialogue: 0,0:07:52.01,0:07:54.97,Default,Sign,0,0,0,,{\fnArial Black\fs20\c&H738DDA&\3c&HFAF9F2&\4c&H3971AC&\frz3.662\t(2270,2350,\fs24)\frx2\fry10\move(530.909,195.091,530.909,206.818,2270,2350)}Gentle
+Dialogue: 0,0:07:53.01,0:07:54.96,Default,Raido,0,0,0,,{\i1}You get to choose your face?
+Dialogue: 0,0:07:54.18,0:07:54.97,Default,Sign,0,0,0,,{\fnArial Black\fs24\c&H54D15C&\3c&HFAF9F2&\4c&H39A93C&\frz3.662\t(1,180,\fs20)\move(344.727,214.727,344,203.091,1,180)}Calm
+Dialogue: 0,0:07:55.69,0:07:59.27,Default,Raido,0,0,0,,{\i1}How should I even make my character look?
+Dialogue: 0,0:08:00.73,0:08:02.51,Default,Raido,0,0,0,,{\i1}Let's go for majorly cute.
+Dialogue: 0,0:08:03.00,0:08:05.97,Default,Sign,0,0,0,,{\fad(116,1)\an8\fnComic Sans MS\fs48\b1\c&H46455C&\4c&H46455C&\3c&HF6F7F3&}Rai-chan
+Dialogue: 0,0:08:09.08,0:08:10.83,Default,Scrolling signs,0,0,0,,{\fad(910,1)\fnArial Black\shad0\3c&H6F6675&\move(518.545,305.636,-100,305.636)}Cutie
+Dialogue: 0,0:08:09.08,0:08:10.83,Default,Scrolling signs,0,0,0,,{\fad(910,1)\an8\fnArial Black\shad0\3c&H6F6675&\move(580,40,-40,40)}Rai-chan
+Dialogue: 0,0:08:09.95,0:08:12.70,Default,Scrolling signs,0,0,0,,{\fnArial Black\shad0\3c&H6F6675&\move(750,210,-150,210)}What a cute girl
+Dialogue: 0,0:08:10.09,0:08:12.71,Default,Scrolling signs,0,0,0,,{\fnArial Black\shad0\3c&H6F6675&\move(780,90,-140,90)}Super cute
+Dialogue: 0,0:08:10.96,0:08:13.79,Default,Scrolling signs,0,0,0,,{\fnArial Black\shad0\3c&H6F6675&\move(780,260,-220,260)}Looking good
+Dialogue: 0,0:08:11.37,0:08:14.00,Default,Scrolling signs,0,0,0,,{\an8\fnArial Black\shad0\3c&H6F6675&\move(780,80,20,80)}Rai-chan! Rai-chan!
+Dialogue: 1,0:08:11.69,0:08:13.20,Default,Raido,0,0,0,,{\i1}Something like this.
+Dialogue: 0,0:08:12.58,0:08:14.00,Default,Scrolling signs,0,0,0,,{\fnArial Black\shad0\3c&H6F6675&\move(780,280,320,280)}Cute
+Dialogue: 0,0:08:14.37,0:08:18.57,Default,Aharen,0,0,0,,Now use the outfits I have to dress her up.
+Dialogue: 0,0:08:18.57,0:08:19.55,Default,Raido,0,0,0,,Like so?
+Dialogue: 0,0:08:20.21,0:08:21.64,Default,Scrolling signs,0,0,0,,{\fnArial Black\shad0\3c&H6F6675&)\frz33\move(544.727,133.272,142.181,400.727)}So good
+Dialogue: 0,0:08:20.21,0:08:21.80,Default,Scrolling signs,0,0,0,,{\fnArial Black\shad0\3c&H6F6675&)\frz33\move(349.091,56.909,-56.242,322.242)}Wonderful
+Dialogue: 0,0:08:20.72,0:08:23.09,Default,Scrolling signs,0,0,0,,{\fnArial Black\shad0\3c&H6F6675&)\frz33\move(782.667,-94,-80,463.6)}The kind of cuteness that draws you in
+Dialogue: 0,0:08:21.01,0:08:23.17,Default,Scrolling signs,0,0,0,,{\fnArial Black\shad0\3c&H6F6675&)\frz33)\move(574.857,-61.429,25.364,273)}Stylish
+Dialogue: 1,0:08:21.45,0:08:22.84,Default,Raido,0,0,0,,{\i1}How cute.
+Dialogue: 0,0:08:22.18,0:08:23.16,Default,Scrolling signs,0,0,0,,{\fnArial Black\shad0\3c&H6F6675&)\frz33)\move(644.364,-63.611,396.364,99.818)}Cute
+Dialogue: 0,0:08:23.76,0:08:26.18,Default,Aharen,0,0,0,,Here comes the dance segment.
+Dialogue: 0,0:08:26.18,0:08:27.12,Default,Raido,0,0,0,,Right.
+Dialogue: 0,0:08:55.37,0:08:59.32,Default,Sign,0,0,0,,{\fad(390,1)\fnArial\b1\bord3\an8\c&H3BFFFA&\3c&H38596E&\4c&HFEFFFE&}Precious Performance
+Dialogue: 0,0:09:03.28,0:09:07.35,Default,Raido,0,0,0,,After that, you collect the outfit \Nand save card, and that's the game.
+Dialogue: 0,0:09:07.35,0:09:11.40,Default,Raido,0,0,0,,I get it. I think I see how \Nyou could get into this.
+Dialogue: 0,0:09:11.41,0:09:12.84,Default,Aharen,0,0,0,,I'm glad.
+Dialogue: 0,0:09:13.28,0:09:15.34,Default,Futaba,0,0,0,,Huh? Aharen Reina?
+Dialogue: 0,0:09:15.34,0:09:16.83,Default,Raido,0,0,0,,Futaba-chan.
+Dialogue: 0,0:09:16.83,0:09:19.31,Default,Aharen,0,0,0,,Do you play {\i1}PriPla{\i0} too, Futaba-chan?
+Dialogue: 0,0:09:19.32,0:09:21.43,Default,Futaba,0,0,0,,What? No way.
+Dialogue: 0,0:09:21.44,0:09:23.93,Default,Futaba,0,0,0,,I'm too old for that kind of thing.
+Dialogue: 0,0:09:23.93,0:09:24.90,Default,Futaba,0,0,0,,You two are—
+Dialogue: 0,0:09:24.90,0:09:26.82,Default,Atsushi,0,0,0,,It's King Aha!
+Dialogue: 0,0:09:27.40,0:09:30.18,Default,Atsushi,0,0,0,,Is that your character, King Aha?!
+Dialogue: 0,0:09:30.18,0:09:31.48,Default,Futoshi,0,0,0,,Awesome!
+Dialogue: 0,0:09:31.49,0:09:32.65,Default,Tadashi,0,0,0,,So cool!
+Dialogue: 0,0:09:32.65,0:09:34.79,Default,Atsushi,0,0,0,,I wanna try this game, too!
+Dialogue: 0,0:09:34.80,0:09:36.72,Default,Aharen,0,0,0,,You can have some of my extra outfits.
+Dialogue: 0,0:09:36.72,0:09:38.51,Default,Futoshi,0,0,0,,That's our king!
+Dialogue: 0,0:09:38.51,0:09:39.40,Default,Atsushi,0,0,0,,I wanna play!
+Dialogue: 0,0:09:39.40,0:09:40.65,Default,Tadashi,0,0,0,,Me, too! Me, too!
+Dialogue: 0,0:09:40.66,0:09:44.70,Default,Futaba,0,0,0,,I-I'm playing, too!
+Dialogue: 0,0:10:01.46,0:10:02.39,Default,Raido,0,0,0,,{\i1}All righty.
+Dialogue: 0,0:10:02.80,0:10:03.73,Default,Scrolling sign,0,0,0,,{\fnArial Black\shad0\3c&H6F6675&\move(190,250,-80,250)}OMG
+Dialogue: 0,0:10:02.80,0:10:04.61,Default,Scrolling sign,0,0,0,,{\fnArial Black\shad0\3c&H6F6675&\move(175,95,-105,95)}Rai-chan
+Dialogue: 0,0:10:02.80,0:10:05.15,Default,Scrolling sign,0,0,0,,{\fnArial Black\shad0\3c&H6F6675&\move(575,150,-80,160)}Wonderful
+Dialogue: 0,0:10:02.80,0:10:05.15,Default,Scrolling sign,0,0,0,,{\fnArial Black\shad0\3c&H6F6675&\move(575,230,-130,240)}Cute
+Dialogue: 0,0:10:02.80,0:10:06.19,Default,Scrolling sign,0,0,0,,{\an8\fnArial Black\shad0\3c&H6F6675&\move(595,50,-130,60)}That looks good on you
+Dialogue: 1,0:10:03.27,0:10:07.42,Default,Raido,0,0,0,,{\i1}This outfit I pulled an all-nighter \Nto come up with... It's coming together!
+Dialogue: 0,0:10:03.32,0:10:06.19,Default,Scrolling sign,0,0,0,,{\fnArial Black\shad0\3c&H6F6675&\move(750,275,-130,285)}What a nice outfit
+Dialogue: 0,0:10:04.74,0:10:07.62,Default,Scrolling sign,0,0,0,,{\fnArial Black\shad0\3c&H6F6675&\move(750,150,-120,160)}Cute
+Dialogue: 0,0:10:05.33,0:10:07.82,Default,Scrolling sign,0,0,0,,{\fnArial Black\shad0\an8\3c&H6F6675&\move(750,80,10,90)}Cute
+Dialogue: 0,0:10:05.58,0:10:07.82,Default,Scrolling sign,0,0,0,,{\fnArial Black\shad0\an8\3c&H6F6675&\move(790,160,330,170)}You're so cute, Rai-chan
+Dialogue: 0,0:10:06.94,0:10:07.82,Default,Scrolling sign,0,0,0,,{\fnArial Black\shad0\an8\3c&H6F6675&\move(720,250,480,260)}Cute
+Dialogue: 0,0:10:08.23,0:10:10.36,Default,Raido,0,0,0,,{\i1}I want to make her even cuter!
+Dialogue: 1,0:10:11.50,0:10:12.69,Default,Shirorin,0,0,0,,Shirorin!
+Dialogue: 0,0:10:11.93,0:10:16.19,Default,Sign,0,0,0,,{\fad(1,860)\shad0\an8\fnArial\fs10\frz3.43\c&H9955E2&\3c&HE7FAF9&\move(325.091,349.272,321.455,156.546)}Special Summer Issue\N{\fs14\b1\3c&H8DE1F9&}Siao\N{\i1\fs12\b0\3c&HE7FAF9&}PriPla{\i0\c&H62E290&} Anime In Production\N{\c&H3690E6&}Latest News
+Dialogue: 1,0:10:15.36,0:10:19.72,Default,Sign,0,0,0,,{\an8\shad0\fnArial\fs14\fad(890,920)\t(\fs10)\move(320,224.182,320,179.091)\3c&H434346&}Episode 1
+Dialogue: 0,0:10:18.79,0:10:23.07,Default,Sign,0,0,0,,{\fad(920,820)\fnArial\fs10\shad0\frz3.604\c&HE1DEE3&\3c&H7F6BA8&\move(386.182,220,440,220)}Live Show
+Dialogue: 0,0:10:25.78,0:10:29.66,Default,Sign,0,0,0,,{\fad(850,1)\fnArial\fs18\b1\an8\c&HA467EB&\3c&HFFFFF9&\4c&H838876&}Primitive Planet Live
+Dialogue: 0,0:10:36.22,0:10:39.61,Default,Raido,0,0,0,,{\i1}I'm thrilled to be enjoying \N{\i0}PriPla{\i1} every day, but...
+Dialogue: 0,0:10:39.62,0:10:42.46,Default,Raido,0,0,0,,{\i1}it's beginning to eat into my funds.
+Dialogue: 0,0:10:43.16,0:10:44.72,Default,Raido,0,0,0,,{\i1}I'd better start budgeting.
+Dialogue: 0,0:10:46.91,0:10:47.64,Default,Raido,0,0,0,,Huh?
+Dialogue: 0,0:10:50.58,0:10:52.08,Default,Raido,0,0,0,,Excuse me, miss.
+Dialogue: 0,0:10:52.09,0:10:53.05,Default,Arcade Worker,0,0,0,,Yes?
+Dialogue: 0,0:10:53.05,0:10:54.70,Default,Raido,0,0,0,,What happened to the {\i1}PriPla{\i0} machines?
+Dialogue: 0,0:10:54.71,0:10:56.14,Default,Arcade Worker,0,0,0,,The {\i1}PriPla{\i0} cabinets?
+Dialogue: 0,0:10:56.14,0:11:00.06,Default,Arcade Worker,0,0,0,,The game ended service yesterday,\Nso we removed them.
+Dialogue: 0,0:11:06.56,0:11:08.40,Default,Raido,0,0,0,,It's over?
+Dialogue: 0,0:11:09.23,0:11:10.56,Default,Raido,0,0,0,,{\i1}Oh no...
+Dialogue: 0,0:11:11.14,0:11:12.67,Default,Raido,0,0,0,,{\i1}That means...
+Dialogue: 0,0:11:14.51,0:11:17.92,Default,Raido,0,0,0,,{\i1}I'll never get to see Rai-chan again?
+Dialogue: 0,0:11:19.10,0:11:21.12,Default,Raido,0,0,0,,{\i1}What an abrupt farewell.
+Dialogue: 0,0:11:30.29,0:11:32.31,Default,Aharen,0,0,0,,Let's head to the arcade again today.
+Dialogue: 0,0:11:34.22,0:11:36.52,Default,Raido,0,0,0,,{\i1}An arcade without {\i0}PriPla{\i1}...
+Dialogue: 0,0:11:36.52,0:11:38.48,Default,Raido,0,0,0,,{\i1}I have a feeling this'll just make me sad.
+Dialogue: 0,0:11:40.94,0:11:42.14,Default,Raido,0,0,0,,That's...
+Dialogue: 0,0:11:42.91,0:11:46.03,Default,Sign,0,0,0,,{\fad(430,1)\fnImpact\pos(320.727,150.727)\c&HE429C3&\3c&HFFFAFE&\4c&H4C4347&}Gotcha! PriGachi
+Dialogue: 0,0:11:46.03,0:11:50.03,Default,Sign,0,0,0,,{\fad(180,1)\fnArial\fs8\b1\c&HE368D3&\3c&HEBF9FC&\4c&HD434AA&\pos(325.091,235.818)}I'm for real about this!
+Dialogue: 0,0:11:46.96,0:11:50.03,Default,Raido,0,0,0,,{\i1}The latest entry in the series, {\i0}PriGachi{\i1}!
+Dialogue: 0,0:11:50.34,0:11:52.38,Default,Aharen,0,0,0,,Let's play the new one.
+Dialogue: 0,0:11:53.29,0:11:56.83,Default,Raido,0,0,0,,{\i1}No, I couldn't bear being \Ntorn apart like that again.
+Dialogue: 0,0:12:04.07,0:12:06.87,Default,Raido,0,0,0,,{\i1}Never getting to see her again...
+Dialogue: 0,0:12:06.88,0:12:10.13,Default,Raido,0,0,0,,{\i1}I had no idea that a sudden goodbye \Ncould be so painful.
+Dialogue: 0,0:12:10.86,0:12:12.08,Default,Raido,0,0,0,,{\i1}Rai-chan...
+Dialogue: 0,0:12:15.51,0:12:20.66,Default,Raido,0,0,0,,{\i1}With {\i0}PriPla{\i1} ending service, \NI can never play it again!
+Dialogue: 0,0:12:25.86,0:12:27.34,Default,Aharen,0,0,0,,You okay?
+Dialogue: 0,0:12:27.35,0:12:29.47,Default,Raido,0,0,0,,Oh... yeah.
+Dialogue: 0,0:12:30.34,0:12:33.15,Default,Raido,0,0,0,,{\i1}I shouldn't make Aharen-san worry about me.
+Dialogue: 0,0:12:33.63,0:12:35.61,Default,Raido,0,0,0,,{\i1}The best way to recover...
+Dialogue: 0,0:12:39.47,0:12:42.39,Default,Raido,0,0,0,,{\i1}would be to play the new entry, {\i0}PriGachi{\i1}.
+Dialogue: 0,0:12:43.31,0:12:46.26,Default,Raido,0,0,0,,{\i1}If I make the character, \Nshe'll look like Rai-chan,
+Dialogue: 0,0:12:46.26,0:12:48.17,Default,Raido,0,0,0,,{\i1}so I'll use one of the premade characters.
+Dialogue: 0,0:12:46.26,0:12:48.97,Default,Sign,0,0,0,,{\fnArial Black\fs20\c&H33ADE5&\3c&HF7F8F4&\4c&H4BA8DD&\pos(208,35.091)\frz13.26}Choose your face
+Dialogue: 0,0:12:50.93,0:12:53.39,Default,Sign,0,0,0,,{\an8\fnComic Sans MS\fs48\b1\c&H46455C&\4c&H46455C&\3c&HF6F7F3&}Ido-chan
+Dialogue: 0,0:12:53.40,0:12:55.28,Default,Scrolling signs,0,0,0,,{\fs28\fad(140,1)\fnArial Black\shad0\3c&H6F6675&)\move(492.727,180.727,-60,180.727,140,1930)\t(1,140,\fs24)}For real
+Dialogue: 0,0:12:53.40,0:12:55.32,Default,Scrolling signs,0,0,0,,{\fs28\fad(140,1)\an8\fnArial Black\shad0\3c&H6F6675&)\move(472.727,66.727,-40,66.727,140,1930)\t(1,140,\fs24)}That face
+Dialogue: 1,0:12:53.40,0:12:55.41,Default,Scrolling signs,0,0,0,,{\fs28\fad(140,1)\\fnArial Black\shad0\3c&H6F6675&)\move(472.727,266,-60,266,140,1930)\t(1,140,\fs24)}Awesome
+Dialogue: 0,0:12:53.40,0:12:57.10,Default,Sign,0,0,0,,{\fad(180,1)\fnArial\fs14\b1\shad0\c&H5E596C&\3c&HFAF6F3&\pos(318.545,287.454)}Ido-chan
+Dialogue: 0,0:12:53.91,0:12:56.28,Default,Scrolling signs,0,0,0,,{\fnArial Black\shad0\3c&H6F6675&)\move(720,60,-100,60)}Look at that face
+Dialogue: 0,0:12:54.56,0:12:57.10,Default,Scrolling signs,0,0,0,,{\fnArial Black\shad0\3c&H6F6675&)\move(760,170,-16,170)}She's got a great figure
+Dialogue: 1,0:12:54.82,0:12:56.28,Default,Raido,0,0,0,,{\i1}This one looks good.
+Dialogue: 0,0:12:56.24,0:12:57.10,Default,Scrolling signs,0,0,0,,{\fnArial Black\shad0\3c&H6F6675&)\move(700,240,440,240)}Pretty
+Dialogue: 0,0:12:56.49,0:12:57.10,Default,Scrolling signs,0,0,0,,{\an8\fnArial Black\shad0\3c&H6F6675&)\move(700,50,510,50)}Those arms
+Dialogue: 0,0:12:57.57,0:12:58.40,Default,Raido,0,0,0,,{\i1}Wait.
+Dialogue: 0,0:12:58.73,0:12:59.48,Default,Scrolling text,0,0,0,,{\fnArial Black\shad0\3c&H6F6675&)\move(124,70,-80,70,25,734)}I wanna try that on
+Dialogue: 0,0:12:58.73,0:13:00.58,Default,Scrolling text,0,0,0,,{\fnArial Black\shad0\3c&H6F6675&)\move(450.273,180.545,-69.273,180.545)}For real
+Dialogue: 0,0:12:58.73,0:13:00.66,Default,Scrolling text,0,0,0,,{\fnArial Black\shad0\3c&H6F6675&)\move(154,335,-45,335,25,734)}OMG
+Dialogue: 0,0:12:58.73,0:13:00.66,Default,Scrolling text,0,0,0,,{\fnArial Black\shad0\3c&H6F6675&)\move(519.273,92.545,-99.273,92.545)}Ido-chan
+Dialogue: 0,0:12:58.73,0:13:00.87,Default,Scrolling text,0,0,0,,{\fnArial Black\shad0\3c&H6F6675&)\move(519.273,260,-109.273,260)}Cute
+Dialogue: 1,0:12:59.33,0:13:03.45,Default,Raido,0,0,0,,{\i1}The graphics are better than in {\i0}PriPla{\i1}, \Nand the animation is smoother.
+Dialogue: 0,0:12:59.58,0:13:02.37,Default,Scrolling text,0,0,0,,{\fnArial Black\shad0\an8\3c&H6F6675&\move(721.455,50,-90,50)}Cute
+Dialogue: 0,0:12:59.88,0:13:02.66,Default,Scrolling text,0,0,0,,{\fnArial Black\shad0\3c&H6F6675&\move(721.455,164.545,-120,164.545)}So cute
+Dialogue: 0,0:13:00.62,0:13:03.41,Default,Scrolling text,0,0,0,,{\fnArial Black\shad0\3c&H6F6675&\move(704.182,250,-90,250)}Go, go
+Dialogue: 0,0:13:01.04,0:13:03.83,Default,Scrolling text,0,0,0,,{\fnArial Black\shad0\an8\3c&H6F6675&\move(721.455,80,-90,80)}Nice figure
+Dialogue: 0,0:13:01.54,0:13:04.37,Default,Scrolling text,0,0,0,,{\fnArial Black\shad0\3c&H6F6675&\move(704.182,230,-90,230)}Pretty
+Dialogue: 1,0:13:01.83,0:13:04.62,Default,Scrolling text,0,0,0,,{\an8\fnArial Black\shad0\3c&H6F6675&\move(704.182,20,-120,20)}Awesome
+Dialogue: 0,0:13:02.00,0:13:04.79,Default,Scrolling text,0,0,0,,{\fnArial Black\shad0\3c&H6F6675&\move(714.182,180,-120,180)}Cute for real
+Dialogue: 0,0:13:02.08,0:13:04.87,Default,Scrolling text,0,0,0,,{\fnArial Black\shad0\3c&H6F6675&\move(704.182,90,-110,90)}Ido-chan
+Dialogue: 0,0:13:02.30,0:13:05.08,Default,Scrolling text,0,0,0,,{\fnArial Black\shad0\3c&H6F6675&\move(704.182,255,-100,255)}Slender
+Dialogue: 1,0:13:03.45,0:13:05.69,Default,Raido,0,0,0,,{\i1}You can tell it's the latest release.
+Dialogue: 0,0:13:03.80,0:13:05.69,Default,Scrolling text,0,0,0,,{\fnArial Black\shad0\an8\3c&H6F6675&\move(741.455,50,190,50)}Cute
+Dialogue: 0,0:13:04.09,0:13:05.69,Default,Scrolling text,0,0,0,,{\fnArial Black\shad0\3c&H6F6675&\move(741.455,164.545,300,164.545)}So cute
+Dialogue: 0,0:13:06.00,0:13:08.38,Default,Aharen,0,0,0,,Raido-kun, Raido-kun.
+Dialogue: 0,0:13:09.25,0:13:11.59,Default,Aharen,0,0,0,,You can have my extra outfits.
+Dialogue: 0,0:13:11.59,0:13:13.41,Default,Raido,0,0,0,,Sure. Thanks.
+Dialogue: 0,0:13:14.19,0:13:16.12,Default,Raido,0,0,0,,Okay, let's begin.
+Dialogue: 0,0:13:16.13,0:13:16.53,Default,Scrolling text,0,0,0,,{\fnArial Black\an8\shad0\3c&H6F6675&\move(61,105,-33,105,17,393)}For real
+Dialogue: 0,0:13:16.13,0:13:17.43,Default,Scrolling text,0,0,0,,{\fnArial Black\an8\shad0\3c&H6F6675&\move(502,70,-85,70)}So cool!
+Dialogue: 0,0:13:16.13,0:13:17.55,Default,Scrolling text,0,0,0,,{\fnArial Black\shad0\3c&H6F6675&\move(529.455,274,-85,274)}Picturesque
+Dialogue: 0,0:13:16.13,0:13:17.63,Default,Scrolling text,0,0,0,,{\fnArial Black\an8\shad0\3c&H6F6675&\move(592,210,-85,210)}Dreamy
+Dialogue: 0,0:13:16.23,0:13:18.93,Default,Scrolling text,0,0,0,,{\fnArial Black\shad0\3c&H6F6675&\move(700,215,-105,215)}Handsome for real
+Dialogue: 0,0:13:16.68,0:13:19.39,Default,Scrolling text,0,0,0,,{\an8\fnArial Black\shad0\3c&H6F6675&\move(730,30,-105,30)}The princely type!
+Dialogue: 0,0:13:17.60,0:13:20.26,Default,Scrolling text,0,0,0,,{\fnArial Black\shad0\3c&H6F6675&\move(730,250,-105,250)}More than for real!
+Dialogue: 0,0:13:19.80,0:13:20.59,Default,Scrolling text,0,0,0,,{\fnArial Black\shad0\3c&H6F6675&\clip(m 473 322 l 489 310 493 300 493 295 482 286 443 287 1 289 1 324)\move(494,315.5,166.5,315.5,18,769)}Dreamy
+Dialogue: 0,0:13:19.80,0:13:20.59,Default,Scrolling text,0,0,0,,{\fnArial Black\shad0\3c&H6F6675&\clip(m 446.5 171.5 l 426.5 219 124 220 122.5 172.5)\move(515,218,217.5,219,18,769)}Beautiful
+Dialogue: 0,0:13:20.09,0:13:20.59,Default,Scrolling text,0,0,0,,{\fnArial Black\shad0\3c&H6F6675&\move(680,89,471,89,18,479)\clip(m 419 91 l 555.5 94.5 548.5 62 578.5 91.5 640 91 640 64 544.5 49.5 423.5 46)}So cool!
+Dialogue: 0,0:13:20.59,0:13:23.40,Default,Girl,0,0,0,,Miss, can we trade?
+Dialogue: 0,0:13:23.40,0:13:24.18,Default,Aharen,0,0,0,,Sure.
+Dialogue: 0,0:13:26.34,0:13:31.26,Default,Raido,0,0,0,,{\i1}I see. Unlike {\i0}PriPla{\i1}, \Nthe {\i0}PriGachi{\i1} anime is still airing.
+Dialogue: 0,0:13:31.27,0:13:32.89,Default,Raido,0,0,0,,{\i1}Lots of kids are into it.
+Dialogue: 0,0:13:33.62,0:13:37.22,Default,Raido,0,0,0,,{\i1}{\i0}PriGachi{\i1} might be more fun than I thought.
+Dialogue: 0,0:13:38.32,0:13:42.25,Default,Raido,0,0,0,,{\i1}But still, I'll never forget Rai-chan...
+Dialogue: 0,0:13:43.36,0:13:46.19,Default,Sign,0,0,0,,{\fnArial\fs14\shad0\bord0\c&H7C7572&\pos(361.454,51.818)\frz12.46}Meccha PriGachi
+Dialogue: 0,0:13:43.36,0:13:46.19,Default,Sign,0,0,0,,{\fnArial\shad0\fs16\pos(346.182,208.182)\frz12.07\3c&H6EA719&}Install Complete
+Dialogue: 0,0:13:48.74,0:13:53.03,Default,Sign,0,0,0,,{\an8\shad0\fnArial\fs14\fad(890,920)\t(\fs10)\move(320,224.182,320,179.091)\3c&H434346&}Episode 1
+Dialogue: 0,0:13:55.74,0:13:59.70,Default,Sign,0,0,0,,{\fad(810,610)\shad0\fnArial\fs12\b1\an9\frz12.56\c&HDFE9FE&\3c&H6E6DA0&\move(395.273,117.636,457.091,116.909)}Official Fan Book
+Dialogue: 0,0:13:55.74,0:13:59.70,Default,Sign,0,0,0,,{\fad(810,610)\shad0\b1\an1\fnArial\fs8\frz13.05\c&H3F6384&\3c&HDBF5F8&\move(220.273,272.909,286.909,274.364)}Special Bonus\N{\fs10\c&HDBF5F8&\3c&HDAD292&}Random assortment of {\c&HAA7FD8&}five outfits
+Dialogue: 0,0:13:59.10,0:14:03.00,Default,Sign,0,0,0,,{\fad(850,1)\fnArial\fs18\b1\an8\c&HDA8ACB&\3c&HFFFFF9&\4c&H7F7B77&}Live Event\NMecchaGachi Live
+Dialogue: 0,0:14:09.22,0:14:13.42,Default,fan Sign,0,0,0,,{\shad0\fnArial\fs12\frz28.36\pos(191.273,181.273)\c&H4CC5F9&\3c&H2E3840&}Ido-chan\N{\fs10\c&H786AFA&}Look over here
+Dialogue: 0,0:14:10.41,0:14:13.42,Default,Aharen,0,0,0,,I think we might be playing this \Nmore than {\i1}PriPla{\i0}.
+Dialogue: 0,0:14:13.94,0:14:16.64,Default,Raido,0,0,0,,{\i1}Okay, time for more {\i0}PriGachi{\i1}!
+Dialogue: 0,0:14:17.78,0:14:18.85,Default,Raido,0,0,0,,What the...?
+Dialogue: 0,0:14:19.67,0:14:22.10,Default,Raido,0,0,0,,{\i1}PriPla{\i0}...?
+Dialogue: 0,0:14:23.32,0:14:26.56,Default,Aharen,0,0,0,,I think it's because they announced \Nthe sequel to {\i1}PriPla{\i0}.
+Dialogue: 0,0:14:26.56,0:14:29.40,Default,Aharen,0,0,0,,So they put the cabinets back in circulation.
+Dialogue: 0,0:14:30.94,0:14:34.21,Default,Raido,0,0,0,,{\i1}{\i0}PriPla{\i1}... Rai-chan...
+Dialogue: 0,0:14:37.12,0:14:38.32,Default,Raido,0,0,0,,Rai-chan...
+Dialogue: 0,0:14:40.03,0:14:41.91,Default,Ido,0,0,0,,Where do you think you're going?
+Dialogue: 0,0:14:41.91,0:14:45.92,Default,Ido,0,0,0,,You should forget all about your old girl.
+Dialogue: 0,0:14:45.93,0:14:47.61,Default,Rai,0,0,0,,Raido-kun!
+Dialogue: 0,0:14:48.18,0:14:52.92,Default,Rai,0,0,0,,Raido-kun, did you forget about me? \NThat's so mean!
+Dialogue: 0,0:14:52.93,0:14:56.01,Default,Rai,0,0,0,,You'll pick me, won't you, Raido-kun?
+Dialogue: 0,0:14:56.01,0:14:58.34,Default,Ido,0,0,0,,No, it could only be me.
+Dialogue: 0,0:14:58.72,0:15:00.71,Default,Rai/Ido,0,0,0,,Who will you choose?!
+Dialogue: 0,0:15:01.86,0:15:06.57,Default,Raido,0,0,0,,{\i1}Which one of them should I pick?!
+Dialogue: 0,0:15:07.02,0:15:09.68,Default,Raido,0,0,0,,{\i1}This isn't right. I...
+Dialogue: 0,0:15:10.75,0:15:12.96,Default,Raido,0,0,0,,{\i1}can't abandon either one of them.
+Dialogue: 0,0:15:13.53,0:15:15.33,Default,Raido,0,0,0,,{\i1}{\i0}PriPla{\i1} and {\i0}PriGachi{\i1}...
+Dialogue: 0,0:15:15.65,0:15:17.10,Default,Raido,0,0,0,,{\i1}I'll play both!
+Dialogue: 0,0:15:21.62,0:15:23.30,Default,Raido,0,0,0,,{\i1}Not enough money, huh?
+Dialogue: 0,0:15:24.35,0:15:27.63,Default,Rai,0,0,0,,All out of money? I guess \Nwe can't play anymore, then.
+Dialogue: 0,0:15:27.64,0:15:30.46,Default,Ido,0,0,0,,Ever so sorry, but I don't \Nhave time for the poor.
+Dialogue: 0,0:15:30.46,0:15:32.89,Default,Rai/Ido,0,0,0,,Bye-bye!
+Dialogue: 0,0:15:42.35,0:15:44.87,Default,Raido,0,0,0,,Supporting your idols is hard work...
+Dialogue: 0,0:15:47.12,0:15:48.26,Default,Shirorin,0,0,0,,Shirorin!
+Dialogue: 0,0:15:53.76,0:15:57.36,Default,Shirorin,0,0,0,,{\i1}Aharen-san is taking notes, \Neven though we're on break...
+Dialogue: 0,0:15:57.36,0:15:59.61,Default,Sign,0,0,0,,{\fnArial\fs20\shad0\bord3\an7\3c&HF9FDFD&\c&H71747A&}...softly so you won't notice\NFeelings hard to put into words
+Dialogue: 0,0:16:00.00,0:16:02.28,Default,Raido,0,0,0,,{\i1}Lyrics? I get it!
+Dialogue: 0,0:16:03.99,0:16:05.80,Default,Raido,0,0,0,,{\i1}Idol stuff!
+Dialogue: 0,0:16:05.81,0:16:08.57,Default,Raido,0,0,0,,{\i1}Aharen-san wants to be an idol!
+Dialogue: 0,0:16:09.46,0:16:11.51,Default,Raido,0,0,0,,{\i1}And idols need songs.
+Dialogue: 0,0:16:11.51,0:16:14.84,Default,Raido,0,0,0,,{\i1}That's why she's writing down\N lyrics in her notebook.
+Dialogue: 0,0:16:15.33,0:16:17.80,Default,Raido,0,0,0,,{\i1}An idol, huh?
+Dialogue: 0,0:16:26.07,0:16:30.17,Default,Raido,0,0,0,,{\i1}If that's what Aharen-san wants, \NI should overcome my sorrowful past
+Dialogue: 0,0:16:30.17,0:16:31.94,Default,Raido,0,0,0,,{\i1}and support her with all I've got.
+Dialogue: 0,0:16:32.60,0:16:34.60,Default,Raido,0,0,0,,{\i1}No. Hang on.
+Dialogue: 0,0:16:34.60,0:16:37.05,Default,Raido,0,0,0,,{\i1}I need to calm down \Nand seriously consider this.
+Dialogue: 0,0:16:37.05,0:16:41.18,Default,Raido,0,0,0,,{\i1}Getting ahead of myself generally \Nhasn't led me to the right answer...
+Dialogue: 0,0:16:41.18,0:16:42.78,Default,Raido,0,0,0,,{\i1}It's a bad habit of mine.
+Dialogue: 0,0:16:43.27,0:16:45.47,Default,Raido,0,0,0,,{\i1}But I'm more than capable of growing.
+Dialogue: 0,0:16:45.48,0:16:48.39,Default,Raido,0,0,0,,{\i1}I'll observe her closely\N and get to the bottom of this.
+Dialogue: 0,0:16:48.87,0:16:51.43,Default,Ishikawa,0,0,0,,It's been so humid lately.
+Dialogue: 0,0:16:51.44,0:16:53.33,Default,Sato,0,0,0,,You're telling me.
+Dialogue: 0,0:16:58.42,0:17:00.56,Default,Raido,0,0,0,,{\i1}Now she's making clothes.
+Dialogue: 0,0:17:01.48,0:17:03.66,Default,Raido,0,0,0,,{\i1}Aharen-san, could that be...
+Dialogue: 0,0:17:04.73,0:17:06.19,Default,Raido,0,0,0,,{\i1}your idol costume?!
+Dialogue: 0,0:17:06.56,0:17:12.41,Default,Raido,0,0,0,,{\i1}It's not unheard of for rookie idols \Nto make their own early on!
+Dialogue: 0,0:17:12.83,0:17:14.81,Default,Raido,0,0,0,,{\i1}As glamorous as the stage might be,
+Dialogue: 0,0:17:14.82,0:17:17.16,Default,Raido,0,0,0,,{\i1}there's real elbow grease behind the scenes!
+Dialogue: 0,0:17:17.16,0:17:20.83,Default,Raido,0,0,0,,{\i1}No, I'm doing it again. \NI can't jump to conclusions.
+Dialogue: 0,0:17:20.83,0:17:22.99,Default,Raido,0,0,0,,{\i1}Be patient and look for the facts.
+Dialogue: 0,0:17:23.00,0:17:26.01,Default,Riku,0,0,0,,Our music homework is such a pain, huh?
+Dialogue: 0,0:17:26.02,0:17:27.70,Default,Oshiro,0,0,0,,You think?
+Dialogue: 0,0:17:32.95,0:17:35.75,Default,Raido,0,0,0,,{\i1}Aharen-san is practicing with an instrument?
+Dialogue: 0,0:17:36.74,0:17:38.62,Default,Raido,0,0,0,,{\i1}Aharen-san, could you be...
+Dialogue: 0,0:17:39.57,0:17:41.05,Default,Raido,0,0,0,,{\i1}composing?!
+Dialogue: 0,0:17:41.34,0:17:46.32,Default,Raido,0,0,0,,{\i1}Is she aiming to be a singer-songwriter \Nidol who makes her own music?!
+Dialogue: 0,0:17:46.84,0:17:51.27,Default,Raido,0,0,0,,{\i1}She probably doesn't want to entrust \Nher songs, her very life, to others!
+Dialogue: 0,0:17:51.27,0:17:55.73,Default,Raido,0,0,0,,{\i1}Enough! It's like every little thing \Nis making me think about idols!
+Dialogue: 0,0:17:58.88,0:18:00.65,Default,Raido,0,0,0,,{\i1}Steady now, Raido.
+Dialogue: 0,0:18:00.66,0:18:04.19,Default,Raido,0,0,0,,{\i1}If you jump to conclusions, \Nthis'll turn out like it always does.
+Dialogue: 0,0:18:04.19,0:18:05.43,Default,Shirorin,0,0,0,,Shirorin!
+Dialogue: 0,0:18:12.55,0:18:15.00,Default,Sign,0,0,0,,{\fad(720,1)\pos(498.182,37.272)\fnArial\b1\shad0\fs20\c&H5761CA&\3c&H78FCF8&}Meet and Greet
+Dialogue: 0,0:18:13.47,0:18:15.00,Default,Aharen,0,0,0,,Thank you.
+Dialogue: 0,0:18:19.72,0:18:24.42,Default,Raido,0,0,0,,{\i1}I've been observing her for several days, \Nand all signs point to the same thing.
+Dialogue: 0,0:18:25.81,0:18:29.66,Default,Raido,0,0,0,,{\i1}Am I really so incapable of growth?!
+Dialogue: 0,0:18:30.14,0:18:33.64,Default,Sign,0,0,0,,{\shad0\fnArial\fs10\b1\pos(96,131.819)\c&H4C2FA3&\3c&H81A2D7&}Candied Apples
+Dialogue: 0,0:18:30.14,0:18:33.64,Default,Sign,0,0,0,,{\fnArial\fs12\b1\bord1\c&H2C283E&\3c&HACCBD5&\pos(490.182,108.546)\4c&H503ABB&}Takoyaki
+Dialogue: 0,0:18:30.14,0:18:33.64,Default,Sign,0,0,0,,{\shad0\an8\fnTimes New Roman\fax-.6\fs16\frz2.082\c&H776F6D&\3c&HE3F5F2&\b1\pos(333.091,29.636)}Neighborhood Association
+Dialogue: 0,0:18:35.44,0:18:38.13,Default,Raido,0,0,0,,{\i1}The shopping arcade's holding \Na festival today, huh?
+Dialogue: 0,0:18:46.73,0:18:50.58,Default,Raido Sis,0,0,0,,Thank you, everyone! See you again!
+Dialogue: 0,0:18:56.95,0:18:58.72,Default,Raido Sis,0,0,0,,That was nerve-racking!
+Dialogue: 0,0:18:58.72,0:19:00.72,Default,Friend A,0,0,0,,But it was fun!
+Dialogue: 0,0:19:01.53,0:19:03.41,Default,Raido,0,0,0,,What's this, Sis?
+Dialogue: 0,0:19:03.42,0:19:05.18,Default,Raido Sis,0,0,0,,What?! Nii-chan?!
+Dialogue: 0,0:19:05.18,0:19:07.70,Default,Raido Sis,0,0,0,,Hey! What're you doing here?!
+Dialogue: 0,0:19:07.70,0:19:10.51,Default,Raido,0,0,0,,Uh, I was just walking by, actually...
+Dialogue: 0,0:19:11.67,0:19:12.77,Default,Raido Sis,0,0,0,,Did you see?
+Dialogue: 0,0:19:12.77,0:19:13.81,Default,Raido,0,0,0,,See what?
+Dialogue: 0,0:19:16.08,0:19:21.25,Default,Raido Sis,0,0,0,,My friends invited me to perform with them \Nonstage for the neighborhood association.
+Dialogue: 0,0:19:21.25,0:19:23.44,Default,Raido Sis,0,0,0,,So I did...
+Dialogue: 0,0:19:23.44,0:19:25.03,Default,Friend A,0,0,0,,There, there.
+Dialogue: 0,0:19:25.04,0:19:26.77,Default,Friend B,0,0,0,,What's the harm?
+Dialogue: 0,0:19:26.77,0:19:28.89,Default,Ren,0,0,0,,Raido-niinii!
+Dialogue: 0,0:19:29.91,0:19:32.55,Default,Aharen,0,0,0,,R-Raido-kun...
+Dialogue: 0,0:19:34.71,0:19:36.33,Default,Raido,0,0,0,,Aharen-san?
+Dialogue: 0,0:19:36.33,0:19:39.66,Default,Raido,0,0,0,,Are the three of you going to be\N performing as an idol group?
+Dialogue: 0,0:19:41.64,0:19:44.77,Default,Ren,0,0,0,,Check it out! We're the Aharen Sisters!
+Dialogue: 0,0:19:44.77,0:19:46.42,Default,Raido,0,0,0,,{\i1}"Sisters"?
+Dialogue: 0,0:19:46.42,0:19:48.88,Default,Ren,0,0,0,,Reina-neenee's amazing!
+Dialogue: 0,0:19:48.88,0:19:52.17,Default,Ren,0,0,0,,She came up with our song and outfits!
+Dialogue: 0,0:19:53.41,0:19:59.19,Default,Aharen,0,0,0,,W-Well, Ren said he wanted to do \Nan idol act at the festival, so...
+Dialogue: 0,0:19:59.91,0:20:02.39,Default,Aharen,0,0,0,,I decided to go along with him.
+Dialogue: 0,0:20:03.67,0:20:06.57,Default,Raido,0,0,0,,{\i1}So it really was idol stuff.
+Dialogue: 0,0:20:06.87,0:20:08.63,Default,Aharen,0,0,0,,This is embarrassing.
+Dialogue: 0,0:20:08.63,0:20:10.10,Default,Raido,0,0,0,,It's okay.
+Dialogue: 0,0:20:11.21,0:20:13.74,Default,Raido,0,0,0,,You really should have more confidence.
+Dialogue: 0,0:20:14.21,0:20:16.62,Default,Raido,0,0,0,,I think you're incredible, Aharen-san.
+Dialogue: 0,0:20:19.93,0:20:21.23,Default,Aharen,0,0,0,,Thank you.
+Dialogue: 0,0:20:24.27,0:20:26.54,Default,Aharen,0,0,0,,Well, we're going on.
+Dialogue: 0,0:20:27.23,0:20:29.52,Default,Raido,0,0,0,,Break a leg, Aharen-san.
+Dialogue: 0,0:20:32.37,0:20:33.51,Default,Raido,0,0,0,,{\i1}That's right.
+Dialogue: 0,0:20:35.23,0:20:40.56,Default,Raido,0,0,0,,{\i1}I should have more confidence \Nin my intuition, too.
+Dialogue: 0,0:20:41.28,0:20:44.40,Default,Ren,0,0,0,,Everyone! We're here!
+Dialogue: 0,0:21:20.22,0:21:21.99,Default,Raido,0,0,0,,Good morning, Aharen-san.
+Dialogue: 0,0:21:24.66,0:21:27.23,Default,Aharen,0,0,0,,Good morning, Raido-kun.
+Dialogue: 0,0:21:27.62,0:21:30.11,Default,Raido,0,0,0,,{\i1}Aharen-san, that mask...
+Dialogue: 0,0:21:30.66,0:21:31.95,Default,Raido,0,0,0,,I know!
+Dialogue: 0,0:21:32.84,0:21:35.70,Default,Raido,0,0,0,,{\i1}She became an idol sensation overnight!
+Dialogue: 0,0:21:36.20,0:21:38.86,Default,Raido,0,0,0,,{\i1}And now she's forced to wear \Nthat mask to hide her identity!
+Dialogue: 0,0:21:40.70,0:21:52.42,Default,Sign,0,0,0,,{\fnImpact\frz10.14\fax-.1\shad0\c&HE7F0F8&\3c&H1A39E1&\t(\fs18)\move(221.818,61.273,247.273,94)}Weekly Real Scoops
+Dialogue: 0,0:21:40.70,0:21:52.42,Default,Sign,0,0,0,,{\shad0\b1\fnTimes New Roman\c&HE6F2F5&\3c&H1500B7&\frz12.89\move(407.273,209.636,384,205.272)\t(\fs16)}Candid {\c&H0B265B&\3c&H26C6E4&}Photos!
+Dialogue: 0,0:21:40.70,0:21:52.42,Default,Sign,0,0,0,,{\fs20\an9\fnArial Black\shad0\3c&HD73BE2&\frz10.72\c&HF2F1FB&\move(126.909,120.545,172,136.545)\t(\fs14)}Money-Saving \NTactics \Nof the {\c&H25DBEA&}Rich
+Dialogue: 0,0:21:41.30,0:21:45.11,Default,Raido,0,0,0,,{\i1}A video with a hundred million views! \NA packed crowd at the Budokan!
+Dialogue: 0,0:21:45.11,0:21:47.97,Default,Raido,0,0,0,,{\i1}Ten million followers on social media!
+Dialogue: 0,0:21:47.98,0:21:52.03,Default,Raido,0,0,0,,{\i1}Someone that famous can't be careless \Nabout being captured by the tabloids.
+Dialogue: 0,0:21:52.43,0:21:55.46,Default,Raido,0,0,0,,{\i1}In a single night,\N she's now way outta my league...
+Dialogue: 0,0:21:55.97,0:21:59.39,Default,Raido,0,0,0,,{\i1}But this is Aharen-san's dream, \Nand she's achieved it.
+Dialogue: 0,0:21:59.89,0:22:02.98,Default,Raido,0,0,0,,I'll support you in all you do moving forward.
+Dialogue: 0,0:22:03.52,0:22:06.41,Default,Aharen,0,0,0,,I hurt my throat with all that singing...
+Dialogue: 0,0:22:06.98,0:22:09.94,Default,Aharen,0,0,0,,But it's fine, since I'm not gonna sing anymore.
+Dialogue: 0,0:22:10.46,0:22:13.08,Default,Raido,0,0,0,,Oh. I see.
+Dialogue: 0,0:23:45.04,0:23:53.24,Default,Next eptitle sign,0,0,0,,{\pos(320,80)\fnComic Sans MS\b1\c&H4978DB&\3c&HFCF9F6&\4c&H2F58C3&}Next Time
+Dialogue: 0,0:23:45.04,0:23:53.24,Default,Next eptitle sign,0,0,0,,{\pos(320,200)\fnComic Sans MS\b1\c&H4978DB&\3c&HFCF9F6&\4c&H2F58C3&\an8}Going Swimming, Huh?
+
+

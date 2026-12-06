@@ -1,0 +1,412 @@
+[Script Info]
+Title: Crunchyroll
+Original Script: bilibiliinc  [http://www.crunchyroll.com/user/bilibiliinc]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+LayoutResX: 640
+LayoutResY: 360
+YCbCr Matrix: TV.709
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,75,75,20,1
+Style: Flashback,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,75,75,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:06.85,0:00:08.41,Default,Raido,0,0,0,,Looks like we're seatmates again.
+Dialogue: 0,0:00:09.61,0:00:11.75,Default,Raido,0,0,0,,Here's to a good third year.
+Dialogue: 0,0:00:11.76,0:00:13.38,Default,Aharen,0,0,0,,I agree.
+Dialogue: 0,0:00:13.38,0:00:16.67,Default,Riku,0,0,0,,Oshiro-san! Let's have a good third year!
+Dialogue: 0,0:00:16.67,0:00:18.92,Default,Ishikawa,0,0,0,,I wonder what our homeroom teacher is like.
+Dialogue: 0,0:00:18.93,0:00:20.14,Default,Raido,0,0,0,,Good question.
+Dialogue: 0,0:00:22.76,0:00:23.96,Default,Ishikawa,0,0,0,,Hey, here they come!
+Dialogue: 0,0:00:26.27,0:00:29.40,Default,Henzan,0,0,0,,{\i1}Homeroom's starting, and I'm right on time.
+Dialogue: 0,0:00:30.62,0:00:32.34,Default,Henzan,0,0,0,,It's nice to meet you all.
+Dialogue: 0,0:00:32.34,0:00:36.51,Default,Henzan,0,0,0,,My name is Henzan, and I'm going \Nto be class 3-1's homeroom teacher.
+Dialogue: 0,0:00:36.95,0:00:40.86,Default,Henzan,0,0,0,,{\i1}My first teaching job... \NMy first set of students...
+Dialogue: 0,0:00:40.86,0:00:43.45,Default,Henzan,0,0,0,,{\i1}This is pretty nerve-racking, but...
+Dialogue: 0,0:00:43.46,0:00:45.95,Flashback,Hotblooded Teacher,0,0,0,,{\i1}Your dreams belong to you!
+Dialogue: 0,0:00:43.46,0:00:49.20,Default,TV sign,0,0,0,,{\an9\fnArial\fs12\b1\pos(194,85.334)\shad0\frz1.112\c&HA5F1FE&\3c&H023A97&}Hot-{\c&H1407C3&\3c&H0A1693&}Blooded{\c&H1DB2F6&} Teacher
+Dialogue: 0,0:00:45.95,0:00:50.07,Default,Henzan,0,0,0,,{\i1}After dreaming of it my whole life, \NI'm finally a teacher!
+Dialogue: 0,0:00:50.52,0:00:51.80,Default,Henzan,0,0,0,,Everyone...
+Dialogue: 0,0:00:51.80,0:00:56.53,Default,Henzan,0,0,0,,It's my dream to make this\N a passionate class, full of love!
+Dialogue: 0,0:00:57.63,0:00:59.30,Default,Henzan,0,0,0,,It's a pleasure to have you all.
+Dialogue: 0,0:02:30.02,0:02:32.22,Default,Blackboard sign,0,0,0,,{\an9\fnArial\shad0\bord0\b1\c&HB6D4BF&\move(538,24,552,24)}Henzan
+Dialogue: 0,0:02:32.22,0:02:34.51,Default,Henzan,0,0,0,,{\i1}Raido-kun and Aharen-kun...
+Dialogue: 0,0:02:35.28,0:02:40.40,Default,Henzan,0,0,0,,{\i1}Tobaru-senpai warned me about you two.
+Dialogue: 0,0:02:40.41,0:02:43.21,Default,Henzan,0,0,0,,{\i1\an8}I hear you have really strong "esteem."
+Dialogue: 0,0:02:40.41,0:02:46.25,Default,Muscle sign,0,0,0,,{\fnComic Sans MS\b1\shad0\pos(314.667,214.667)\c&HA5FEFA&\3c&H47A5BA&\t(600,600,\c&HB1E6FB&\3c&H344A66&)\t(1220,1220,\c&HA5FEFA&\3c&H47A5BA&)\t(1852,1852,\c&HB1E6FB&\3c&H344A66&)\t(2480,2480,\c&HA5FEFA&\3c&H47A5BA&)\t(3100,3100,\c&HB1E6FB&\3c&H344A66&)\t(3730,3730,\c&HA5FEFA&\3c&H47A5BA&)\t(4350,4350,\c&HB1E6FB&\3c&H344A66&)\t(4980,4980,\c&HA5FEFA&\3c&H47A5BA&)\t(5600,5600,\c&HB1E6FB&\3c&H344A66&)}Esteem
+Dialogue: 0,0:02:40.99,0:02:44.90,Default,Eptitle sign,0,0,0,,{\blur1\fad(480,478)\an3\fnComic Sans MS\fs16\shad0\c&HD19F95&\3c&HFBF7F4&\pos(612.533,314.667)\b0}Episode Nine   {\fs20}It's a Battle, Huh?
+Dialogue: 0,0:02:43.70,0:02:46.24,Default,Henzan,0,0,0,,{\i1\an8}For me personally, I hold in high esteem...
+Dialogue: 0,0:02:47.02,0:02:47.99,Default,Henzan,0,0,0,,{\i1}a good body blow.
+Dialogue: 0,0:02:48.00,0:02:51.84,Default,Henzan,0,0,0,,{\i1}And their punch is apparently fierce enough \Nto leave Tobaru-senpai with chronic problems,
+Dialogue: 0,0:02:51.84,0:02:54.16,Default,Henzan,0,0,0,,{\i1}coughing up blood from time to time.
+Dialogue: 0,0:02:54.16,0:02:58.00,Default,Henzan,0,0,0,,{\i1}Getting violent with teachers... \NWhat rotten students!
+Dialogue: 0,0:02:58.00,0:03:02.12,Default,Henzan,0,0,0,,{\i1}This is why I made sure to stuff my shirt \Nwith books for protection.
+Dialogue: 0,0:03:02.12,0:03:04.72,Default,Henzan,0,0,0,,{\i1}But the worse the student,\Nthe better it is to guide them!
+Dialogue: 0,0:03:04.72,0:03:06.84,Default,Henzan,0,0,0,,{\i1}So let's get down to business!
+Dialogue: 0,0:03:07.71,0:03:10.18,Default,Henzan,0,0,0,,{\i1}Aharen-kun?! Raido-kun?!
+Dialogue: 0,0:03:10.19,0:03:13.64,Default,Henzan,0,0,0,,{\i1}Wh-What is this?! \NSome kind of class disruption?!
+Dialogue: 0,0:03:14.02,0:03:16.66,Default,Henzan,0,0,0,,{\i1}Trying to taunt me because I'm a rookie?
+Dialogue: 0,0:03:16.66,0:03:18.17,Default,Henzan,0,0,0,,{\i1}I know what this calls for...
+Dialogue: 0,0:03:18.18,0:03:20.44,Default,Henzan,0,0,0,,The curriculum guidelines!
+Dialogue: 0,0:03:19.23,0:03:20.44,Default,Sign,0,0,0,,{\an1\fnArial\fs10\shad0\bord0\c&H684330&\b1\frz326.1\pos(452,113.333)}High School
+Dialogue: 0,0:03:19.23,0:03:20.44,Default,Sign,0,0,0,,{\an7\fnArial\fs10\shad0\bord1\c&HDFE6E7&\b1\pos(422.667,158)\frz330\3c&H684330&}Curriculum Guidelines
+Dialogue: 0,0:03:20.71,0:03:24.40,Default,Henzan,0,0,0,,{\i1}It should tell me what to do \Nin a situation like this...
+Dialogue: 0,0:03:26.38,0:03:27.78,Default,Henzan,0,0,0,,It doesn't!
+Dialogue: 0,0:03:27.79,0:03:30.56,Default,Henzan,0,0,0,,{\i1}This can't be. Have I already hit a dead end?
+Dialogue: 0,0:03:30.56,0:03:32.90,Default,Henzan,0,0,0,,{\i1}I'm not cut out to be a teacher.
+Dialogue: 0,0:03:31.25,0:03:32.37,Default,Sign,0,0,0,,{\shad0\an8\fnArial Black\frz4.512\pos(304,17.333)\c&HDF8C51&\3c&HF2F6F8&}Failure
+Dialogue: 0,0:03:32.37,0:03:33.49,Default,Sign,0,0,0,,{\fs20\shad0\an8\fnArial Black\frz4.512\c&HE9CDC0&\3c&HFAFFFC&\pos(270.667,53.333)}Failure
+Dialogue: 0,0:03:33.49,0:03:36.23,Default,Ishikawa,0,0,0,,Sensei! I don't think Aharen-san \Ncan see the blackboard
+Dialogue: 0,0:03:36.24,0:03:38.36,Default,Ishikawa,0,0,0,,with Higa-kun sitting in front of her.
+Dialogue: 0,0:03:38.37,0:03:40.01,Default,Ishikawa,0,0,0,,Right, Raido?
+Dialogue: 0,0:03:40.01,0:03:40.96,Default,Raido,0,0,0,,Yeah.
+Dialogue: 0,0:03:41.86,0:03:45.92,Default,Henzan,0,0,0,,{\i1}Thanks so much, Ishikawa-kun! \NYou get 50,0000 points on the next test!
+Dialogue: 0,0:03:45.92,0:03:49.03,Default,Higa,0,0,0,,Sorry for the trouble.
+Dialogue: 0,0:03:49.04,0:03:52.39,Default,Higa,0,0,0,,I think it might be good \Nto redo the seating chart.
+Dialogue: 0,0:03:52.39,0:03:54.42,Default,Henzan,0,0,0,,That does seem like a good idea.
+Dialogue: 1,0:03:54.43,0:03:56.97,Default,Henzan,0,0,0,,All right, everyone, time to change seats.
+Dialogue: 0,0:03:56.22,0:03:57.35,Default,Sign,0,0,0,,{\fad(350,1)\fax.1\fnArial\b1\shad0\pos(379.333,256.666)\frz342.4\c&H6056CA&\3c&HDEEFF1&}Lots
+Dialogue: 0,0:03:57.30,0:03:58.39,Default,Shirorin,0,0,0,,Shirorin!
+Dialogue: 0,0:03:59.81,0:04:01.67,Default,Raido,0,0,0,,We're still seatmates, I see.
+Dialogue: 0,0:04:09.15,0:04:11.32,Default,Henzan,0,0,0,,My first day wiped me out.
+Dialogue: 0,0:04:11.32,0:04:13.49,Default,Miyahira,0,0,0,,I-I'm sure you did great.
+Dialogue: 0,0:04:14.67,0:04:18.26,Default,Henzan,0,0,0,,I'm not sure I can keep this up.
+Dialogue: 0,0:04:18.27,0:04:22.01,Default,Henzan,0,0,0,,If my students have to help me, \Nam I even fit to be a teacher?
+Dialogue: 0,0:04:22.01,0:04:23.46,Default,Tobaru,0,0,0,,I disagree with your approach.
+Dialogue: 0,0:04:24.38,0:04:27.13,Default,Tobaru,0,0,0,,Being an adult doesn't mean\Nnot relying on others.
+Dialogue: 0,0:04:27.13,0:04:29.84,Default,Tobaru,0,0,0,,It's about being able to do properly.
+Dialogue: 0,0:04:29.85,0:04:32.64,Default,Tobaru,0,0,0,,You can turn to me or the students \Nif you need help.
+Dialogue: 0,0:04:33.01,0:04:35.93,Default,Tobaru,0,0,0,,Besides, it wouldn't be a class \Nwithout student participation.
+Dialogue: 0,0:04:35.93,0:04:38.14,Default,Henzan,0,0,0,,S-Senpai!
+Dialogue: 0,0:04:38.15,0:04:40.63,Default,Tobaru,0,0,0,,S'what I think...
+Dialogue: 0,0:04:40.63,0:04:42.45,Default,Miyahira,0,0,0,,Aw, Momo-chan, you drank too much!
+Dialogue: 0,0:04:42.45,0:04:44.61,Default,Miyahira,0,0,0,,And you were really \Nmaking sense for a sec there.
+Dialogue: 0,0:04:44.62,0:04:50.07,Default,Henzan,0,0,0,,I still don't understand this "esteem" thing \Nabout Raido-kun and Aharen-kun either...
+Dialogue: 0,0:04:54.28,0:04:57.62,Default,Henzan,0,0,0,,Speak of the devil, there they are. \NAnd at this hour!
+Dialogue: 0,0:04:58.72,0:05:00.08,Default,Tobaru,0,0,0,,{\i1}It's them!
+Dialogue: 0,0:05:00.09,0:05:04.53,Default,Tobaru,0,0,0,,{\i1}High schoolers out this late\Ngives an impression of impropriety.
+Dialogue: 0,0:05:04.88,0:05:07.29,Default,Tobaru,0,0,0,,{\i1}An evening encounter unlike anything before...
+Dialogue: 0,0:05:07.94,0:05:10.66,Default,Tobaru,0,0,0,,{\i1}Immortal night rendezvous esteem!
+Dialogue: 0,0:05:10.67,0:05:12.09,Default,Miyahira,0,0,0,,No! Momo-chan!
+Dialogue: 0,0:05:12.09,0:05:13.82,Default,Miyahira,0,0,0,,A-Are you okay?!
+Dialogue: 0,0:05:13.82,0:05:16.55,Default,Henzan,0,0,0,,{\i1}Is this the esteem at work?
+Dialogue: 0,0:05:17.36,0:05:19.39,Default,Henzan,0,0,0,,{\i1}It's even affecting her at a distance?
+Dialogue: 0,0:05:19.39,0:05:22.12,Default,Miyahira,0,0,0,,This always happens with you, Momo-chan.
+Dialogue: 0,0:05:22.12,0:05:24.78,Default,Miyahira,0,0,0,,You're a lightweight, yet you love to drink.
+Dialogue: 0,0:05:25.84,0:05:28.11,Default,Miyahira,0,0,0,,Come on, lay down for a sec.
+Dialogue: 0,0:05:32.54,0:05:33.89,Default,Henzan,0,0,0,,{\i1}What is this?
+Dialogue: 0,0:05:33.89,0:05:37.24,Default,Henzan,0,0,0,,{\i1}I'm getting some kind of strange feeling.
+Dialogue: 0,0:05:38.04,0:05:41.72,Default,Henzan,0,0,0,,{\i1}It's like my chest is tight. Don't tell me...
+Dialogue: 0,0:05:41.72,0:05:43.16,Default,Henzan,0,0,0,,{\i1}Is this "esteem"?!
+Dialogue: 0,0:05:43.16,0:05:45.92,Default,Henzan,0,0,0,,{\i1}Am I being affected by it, too?!
+Dialogue: 0,0:05:45.93,0:05:48.81,Default,Henzan,0,0,0,,Esteem... is terrifying...
+Dialogue: 0,0:05:48.81,0:05:50.43,Default,Miyahira,0,0,0,,You too, Henzan-chan?!
+Dialogue: 0,0:05:52.51,0:05:54.79,Default,Student,0,0,0,,Good afternoon, Henzan-sensei.
+Dialogue: 0,0:05:54.79,0:05:56.25,Default,Henzan,0,0,0,,Good afternoon to you.
+Dialogue: 0,0:05:57.27,0:06:00.88,Default,Henzan,0,0,0,,{\i1}Being a teacher keeps me busy, \Nbut it's satisfying.
+Dialogue: 0,0:06:00.88,0:06:04.97,Default,Henzan,0,0,0,,{\i1}And my goal... is to be the kind \Nof teacher the kids depend on!
+Dialogue: 0,0:06:06.03,0:06:08.81,Default,Raido,0,0,0,,Sensei, I needed some help with something.
+Dialogue: 0,0:06:08.82,0:06:11.66,Default,Henzan,0,0,0,,Sure thing! What do you need?
+Dialogue: 0,0:06:11.66,0:06:13.49,Default,Sign,0,0,0,,{\fnImpact\fs36\an6\c&H5402B1&\3c&H1C0415&\4c&H8592F9&}B\NL\NO\NR\NB
+Dialogue: 0,0:06:13.50,0:06:16.46,Default,Henzan,0,0,0,,{\i1}Aharen-kun's a complete mess!
+Dialogue: 0,0:06:16.46,0:06:18.17,Default,Henzan,0,0,0,,{\i1}Wh-What's going on?!
+Dialogue: 0,0:06:18.17,0:06:21.74,Default,Henzan,0,0,0,,{\i1}Did she wind up like that \Ngoing too hard on the esteem practice?!
+Dialogue: 0,0:06:21.75,0:06:25.20,Default,Raido,0,0,0,,Aharen-san kinda got \Nall stuck while stretching.
+Dialogue: 0,0:06:25.20,0:06:26.88,Default,Raido,0,0,0,,What should we do?
+Dialogue: 0,0:06:27.37,0:06:30.71,Default,Aharen,0,0,0,,I've never been able to stretch\N my ribs so much before.
+Dialogue: 0,0:06:30.72,0:06:35.18,Default,Henzan,0,0,0,,I'm sure the student guidance guidelines\N contain an appropriate response!
+Dialogue: 0,0:06:34.01,0:06:35.18,Default,Sign,0,0,0,,{\an1\fnArial\fs10\shad0\bord0\c&H2A2569&\b1\frz326.1\pos(452,113.333)}High School
+Dialogue: 0,0:06:34.01,0:06:35.18,Default,Sign,0,0,0,,{\an7\fnArial\fs10\shad0\bord1\c&HDFE6E7&\b1\pos(422.667,158)\frz330\3c&H2A2569&}Student Guidance Guidelines
+Dialogue: 0,0:06:36.99,0:06:40.57,Default,Henzan,0,0,0,,No, it doesn't!
+Dialogue: 0,0:06:40.57,0:06:41.95,Default,Raido,0,0,0,,Oh, you're better.
+Dialogue: 0,0:06:42.33,0:06:44.71,Default,Aharen,0,0,0,,It felt good to stretch like that.
+Dialogue: 0,0:06:45.04,0:06:46.23,Default,Shirorin,0,0,0,,Shirorin!
+Dialogue: 0,0:06:48.07,0:06:51.01,Default,Henzan,0,0,0,,{\i1}I feel so useless...
+Dialogue: 0,0:06:51.01,0:06:52.38,Default,Tobaru,0,0,0,,Henzan-sensei.
+Dialogue: 0,0:06:53.28,0:06:54.98,Default,Henzan,0,0,0,,Tobaru-senpai?
+Dialogue: 0,0:07:02.19,0:07:05.84,Default,Tobaru,0,0,0,,It's important to move your body \Nfrom time to time.
+Dialogue: 0,0:07:05.85,0:07:07.33,Default,Henzan,0,0,0,,Right on, Senpai!
+Dialogue: 0,0:07:07.72,0:07:10.15,Default,Miyahira,0,0,0,,Why do I have to run, too?!
+Dialogue: 0,0:07:10.15,0:07:13.45,Default,Tobaru,0,0,0,,You could use some exercise too, Miya-chan.
+Dialogue: 0,0:07:13.45,0:07:16.01,Default,Miyahira,0,0,0,,But I'm already a PE teacher!
+Dialogue: 0,0:07:16.01,0:07:19.22,Default,Henzan,0,0,0,,Gotta say, this is rough!
+Dialogue: 0,0:07:19.63,0:07:21.68,Default,Tobaru,0,0,0,,At such times, it's best to put
+Dialogue: 0,0:07:21.68,0:07:24.34,Default,Tobaru,0,0,0,,one foot in front of the other \Nwithout thinking.
+Dialogue: 0,0:07:24.34,0:07:26.14,Default,Tobaru,0,0,0,,That will help you persevere.
+Dialogue: 0,0:07:26.14,0:07:29.20,Default,Tobaru,0,0,0,,You tend to overthink things, Henzan.
+Dialogue: 0,0:07:29.21,0:07:32.17,Default,Tobaru,0,0,0,,Sometimes it's better to just empty your mind.
+Dialogue: 0,0:07:32.62,0:07:33.92,Default,Henzan,0,0,0,,Got it!
+Dialogue: 0,0:07:34.37,0:07:39.69,Default,Miyahira,0,0,0,,I don't... normally think much... \Nso can I stop?!
+Dialogue: 0,0:07:39.69,0:07:40.98,Default,Tobaru,0,0,0,,No. Keep going.
+Dialogue: 0,0:07:40.98,0:07:42.96,Default,Miyahira,0,0,0,,Aw...!
+Dialogue: 0,0:07:42.96,0:07:44.16,Default,Shirorin,0,0,0,,Shirorin!
+Dialogue: 0,0:07:47.33,0:07:49.96,Default,Tobaru,0,0,0,,There, there. You did great.
+Dialogue: 0,0:07:51.99,0:07:53.05,Default,Tobaru,0,0,0,,Henzan.
+Dialogue: 0,0:07:54.24,0:07:57.05,Default,Tobaru,0,0,0,,It's great to think things \Nthrough, however...
+Dialogue: 0,0:07:57.30,0:07:59.20,Default,Tobaru,0,0,0,,it's bad to overthink them.
+Dialogue: 0,0:07:59.21,0:08:01.60,Default,Tobaru,0,0,0,,If you really get stuck, I'll lend a hand.
+Dialogue: 0,0:08:02.33,0:08:05.13,Default,Tobaru,0,0,0,,At times, the best move is \Nsimply to tackle students head-on.
+Dialogue: 0,0:08:07.15,0:08:09.70,Default,Henzan,0,0,0,,{\i1}I think I just felt some esteem!
+Dialogue: 0,0:08:10.19,0:08:12.26,Default,Oshiro,0,0,0,,Good afternoon, Sensei.
+Dialogue: 0,0:08:12.26,0:08:14.31,Default,Henzan,0,0,0,,Oshiro-kun? I didn't expect to see you here.
+Dialogue: 0,0:08:14.32,0:08:15.94,Default,Henzan,0,0,0,,Do you go to this gym, too?
+Dialogue: 0,0:08:15.94,0:08:18.22,Default,Oshiro,0,0,0,,Yes, I do.
+Dialogue: 0,0:08:18.22,0:08:19.29,Default,Tobaru,0,0,0,,How have you been?
+Dialogue: 0,0:08:19.30,0:08:22.06,Default,Tobaru,0,0,0,,Are your preparations \Nfor going abroad going well?
+Dialogue: 0,0:08:22.06,0:08:24.16,Default,Oshiro,0,0,0,,Well, yes...
+Dialogue: 0,0:08:25.91,0:08:27.41,Default,Tobaru,0,0,0,,Oshiro-san.
+Dialogue: 0,0:08:28.37,0:08:31.33,Default,Tobaru,0,0,0,,Could I trouble you for some sparring?
+Dialogue: 0,0:08:37.31,0:08:38.21,Default,Tobaru,0,0,0,,{\i1}She's fast!
+Dialogue: 0,0:08:38.22,0:08:39.55,Default,Henzan,0,0,0,,Senpai!
+Dialogue: 0,0:08:48.12,0:08:49.89,Default,Henzan,0,0,0,,She's amazing.
+Dialogue: 0,0:08:50.22,0:08:52.73,Default,Henzan,0,0,0,,Senpai's dodging all of those punches.
+Dialogue: 0,0:08:52.74,0:08:57.67,Default,Tobaru,0,0,0,,This is the result of my daily struggle\N to defend against esteem.
+Dialogue: 0,0:08:54.65,0:08:57.67,Flashback,Tobaru,0,0,0,,{\an8}Whoop. Whoop. Whoop. Whoop.
+Dialogue: 0,0:08:58.04,0:08:59.87,Default,Tobaru,0,0,0,,My esteem parry!
+Dialogue: 0,0:08:59.88,0:09:02.95,Default,Tobaru,0,0,0,,Oshiro-san, you still seem to have doubts.
+Dialogue: 0,0:09:02.95,0:09:06.66,Default,Tobaru,0,0,0,,If you can't even beat me, then \Nyou're far from ready to go overseas!
+Dialogue: 0,0:09:07.51,0:09:11.63,Default,Henzan,0,0,0,,I get it! This is what she meant \Nabout tackling students head-on.
+Dialogue: 0,0:09:16.15,0:09:18.30,Default,Henzan,0,0,0,,{\i1}She's wide open! Senpai's got this!
+Dialogue: 0,0:09:18.30,0:09:19.87,Default,Riku,0,0,0,,Oshiro-san!
+Dialogue: 0,0:09:20.70,0:09:22.06,Default,Tobaru,0,0,0,,{\i1}Tamanaha-san?!
+Dialogue: 0,0:09:22.74,0:09:26.38,Default,Tobaru,0,0,0,,{\i1}The two of them have been \Nawfully close lately.
+Dialogue: 0,0:09:27.87,0:09:33.42,Default,Tobaru,0,0,0,,{\i1}I see. Oshiro-san's having second \Nthoughts because of her friends.
+Dialogue: 0,0:09:34.20,0:09:37.14,Default,Tobaru,0,0,0,,{\i1}The idea of being separated\Nby such great distance...
+Dialogue: 0,0:09:37.61,0:09:40.86,Default,Tobaru,0,0,0,,{\i1}An esteem uppercut!
+Dialogue: 0,0:09:40.86,0:09:43.49,Default,Tobaru,0,0,0,,You win... Oshiro-san...
+Dialogue: 0,0:09:45.57,0:09:48.08,Default,Henzan,0,0,0,,You okay there, Senpai?
+Dialogue: 0,0:09:48.09,0:09:50.00,Default,Riku,0,0,0,,Oshiro-san!
+Dialogue: 0,0:09:50.00,0:09:53.25,Default,Riku,0,0,0,,I'm so glad you're not hurt!
+Dialogue: 0,0:09:54.84,0:09:58.05,Default,Henzan,0,0,0,,There goes my chest again! These two...
+Dialogue: 0,0:09:59.46,0:10:01.26,Default,Tobaru,0,0,0,,Hit by esteem while I was down...
+Dialogue: 0,0:10:01.26,0:10:02.17,Default,Henzan,0,0,0,,Senpai!
+Dialogue: 0,0:10:02.70,0:10:04.38,Default,Henzan,0,0,0,,{\i1}Was that esteem, too?!
+Dialogue: 0,0:10:04.39,0:10:07.29,Default,Henzan,0,0,0,,{\i1}That means it's a blow you can't see!
+Dialogue: 0,0:10:07.29,0:10:09.82,Default,Henzan,0,0,0,,{\i1}Coming from a blind spot,\Nyou don't notice until you're hit!
+Dialogue: 0,0:10:09.82,0:10:11.74,Default,Henzan,0,0,0,,{\i1}Almost like it's invisible!
+Dialogue: 0,0:10:11.75,0:10:14.35,Default,Henzan,0,0,0,,{\i1}I can't believe I let it get me as well!
+Dialogue: 0,0:10:14.35,0:10:16.87,Default,Henzan,0,0,0,,I didn't pack my shirt with books this time...
+Dialogue: 0,0:10:16.87,0:10:18.56,Default,Oshiro,0,0,0,,Henzan-sensei, too?!
+Dialogue: 0,0:10:20.58,0:10:22.53,Default,Sign,0,0,0,,{\fay-.2\an8\fnArial\shad0\bord0\b1\c&HCDDFD0&\pos(329.867,236.267)}Career Paths Discussion
+Dialogue: 0,0:10:25.07,0:10:27.07,Default,Henzan,0,0,0,,Come on in, please.
+Dialogue: 0,0:10:31.36,0:10:34.33,Default,Oshiro,0,0,0,,Th-Thanks for meeting me.
+Dialogue: 0,0:10:34.67,0:10:36.21,Default,Henzan,0,0,0,,I'm glad you're here.
+Dialogue: 0,0:10:36.21,0:10:40.42,Default,Henzan,0,0,0,,{\i1}Oshiro Mitsuki-kun. \NShe's another one I need to keep my eye on.
+Dialogue: 0,0:10:40.43,0:10:43.59,Default,Henzan,0,0,0,,{\i1}Perhaps even more so than \NRaido-kun and Aharen-kun...
+Dialogue: 0,0:10:47.76,0:10:49.35,Default,Henzan,0,0,0,,{\i1}Because she's more violent!
+Dialogue: 0,0:10:49.77,0:10:53.56,Default,Henzan,0,0,0,,{\i1}I stuffed double the amount \Nof books in my shirt today!
+Dialogue: 0,0:10:53.57,0:10:55.79,Default,Henzan,0,0,0,,{\i1}Now, let's do this!
+Dialogue: 0,0:10:55.79,0:10:57.52,Default,Henzan,0,0,0,,First, Oshiro-kun...
+Dialogue: 0,0:10:57.52,0:10:59.80,Default,Henzan,0,0,0,,About your goal after graduation.
+Dialogue: 0,0:10:59.80,0:11:03.48,Default,Henzan,0,0,0,,This says you want to attend \Na beauty school overseas.
+Dialogue: 0,0:11:04.43,0:11:05.63,Default,Oshiro,0,0,0,,Yes...
+Dialogue: 0,0:11:05.64,0:11:07.02,Default,Henzan,0,0,0,,I thought so.
+Dialogue: 0,0:11:07.71,0:11:09.73,Default,Henzan,0,0,0,,You seem nervous about it.
+Dialogue: 0,0:11:09.73,0:11:12.66,Default,Henzan,0,0,0,,If you have any worries, \NI'd be glad to lend an ear.
+Dialogue: 0,0:11:12.66,0:11:14.94,Default,Oshiro,0,0,0,,I wouldn't say it's a worry, but...
+Dialogue: 0,0:11:14.94,0:11:20.88,Default,Oshiro,0,0,0,,I just... wonder if I should be \Ngoing to a school for sports instead.
+Dialogue: 0,0:11:20.88,0:11:26.97,Default,Henzan,0,0,0,,You've certainly received offers \Nof scholarships in that regard.
+Dialogue: 0,0:11:26.98,0:11:29.33,Default,Henzan,0,0,0,,Attempts to scout you for athletic teams.
+Dialogue: 0,0:11:29.33,0:11:33.53,Default,Henzan,0,0,0,,You would do the school proud\N if you decide to take that path.
+Dialogue: 0,0:11:33.54,0:11:37.07,Default,Henzan,0,0,0,,That said, your dreams belong to you.
+Dialogue: 0,0:11:37.07,0:11:41.02,Default,Henzan,0,0,0,,You should really do whatever it \Nis you want most, Oshiro-kun.
+Dialogue: 0,0:11:41.36,0:11:44.64,Default,Oshiro,0,0,0,,What I want to do...?
+Dialogue: 0,0:11:52.91,0:11:56.16,Default,Henzan,0,0,0,,I see. So this is what you want.
+Dialogue: 0,0:11:56.16,0:11:59.37,Default,Oshiro,0,0,0,,Yes. It's what I want to do most.
+Dialogue: 0,0:12:00.05,0:12:01.58,Default,Henzan,0,0,0,,I understand.
+Dialogue: 0,0:12:01.92,0:12:05.80,Default,Henzan,0,0,0,,{\i1}She seemed pretty shy at first, \Nbut she's not afraid to express herself.
+Dialogue: 0,0:12:05.80,0:12:08.61,Default,Henzan,0,0,0,,{\i1}I wonder if that's thanks\Nto having good friends.
+Dialogue: 0,0:12:09.51,0:12:12.15,Default,Henzan,0,0,0,,I'm sure you'll be anxious \Nabout traveling so far,
+Dialogue: 0,0:12:12.15,0:12:14.38,Default,Henzan,0,0,0,,separated from your friends and family.
+Dialogue: 0,0:12:14.39,0:12:17.92,Default,Henzan,0,0,0,,But just because you'll be apart doesn't \Nmean you'll never be together again.
+Dialogue: 0,0:12:17.92,0:12:21.76,Default,Henzan,0,0,0,,Please, remember to look out for them, \Nno matter how far away you are.
+Dialogue: 0,0:12:24.13,0:12:25.41,Default,Henzan,0,0,0,,That's it from me.
+Dialogue: 0,0:12:25.41,0:12:28.11,Default,Oshiro,0,0,0,,Okay. Thank you so much.
+Dialogue: 0,0:12:30.67,0:12:33.99,Default,Henzan,0,0,0,,{\i1}Did I do that right, Tobaru-senpai?
+Dialogue: 0,0:12:40.59,0:12:45.75,Default,Henzan,0,0,0,,{\i1}Impossible! I should've been impenetrable\N to any physical attacks!
+Dialogue: 0,0:12:45.76,0:12:47.96,Default,Henzan,0,0,0,,{\i1}Wait! So {\i0}that's{\i1} what "esteem" is!
+Dialogue: 0,0:12:48.37,0:12:50.43,Default,Henzan,0,0,0,,{\i1}A slow-acting poison!
+Dialogue: 0,0:12:50.43,0:12:52.17,Default,Henzan,0,0,0,,{\i1}She slipped it in while I was unaware,
+Dialogue: 0,0:12:52.17,0:12:55.22,Default,Henzan,0,0,0,,{\i1}and by the time I noticed, it was too late!
+Dialogue: 0,0:12:55.57,0:12:59.05,Default,Henzan,0,0,0,,I thought she was all brawn,\Nbut her intellectual game is incredible!
+Dialogue: 0,0:12:59.06,0:13:02.28,Default,Henzan,0,0,0,,Still, I can't fall now!
+Dialogue: 0,0:13:02.28,0:13:05.49,Default,Sato,0,0,0,,Sensei, I'm next, right?
+Dialogue: 0,0:13:05.49,0:13:08.10,Default,Sato,0,0,0,,Sensei!
+Dialogue: 0,0:13:17.80,0:13:19.90,Default,Oshiro,0,0,0,,That's it for my run.
+Dialogue: 0,0:13:26.18,0:13:28.38,Default,Oshiro,0,0,0,,I'm headed out!
+Dialogue: 0,0:13:31.35,0:13:33.21,Default,Raido,0,0,0,,Good morning, Aharen-san.
+Dialogue: 0,0:13:37.44,0:13:38.78,Default,Aharen,0,0,0,,Good morning.
+Dialogue: 0,0:13:38.78,0:13:40.51,Default,Raido,0,0,0,,Yeah, good morning.
+Dialogue: 0,0:13:42.51,0:13:44.55,Default,Raido,0,0,0,,{\i1}What bloodlust!
+Dialogue: 0,0:13:44.95,0:13:46.77,Default,Raido,0,0,0,,{\i1}But from who?!
+Dialogue: 0,0:13:50.20,0:13:52.70,Default,Oshiro,0,0,0,,Reina-chan, Raido-kun, good morning!
+Dialogue: 0,0:13:52.70,0:13:55.10,Default,Raido,0,0,0,,G-Good morning, Oshiro-san...
+Dialogue: 0,0:13:55.10,0:13:56.33,Default,Aharen,0,0,0,,Good morning.
+Dialogue: 0,0:13:56.71,0:13:59.54,Default,Oshiro,0,0,0,,Come on, you don't need\N to be that scared, Raido-kun.
+Dialogue: 0,0:13:59.54,0:14:02.35,Default,Raido,0,0,0,,But I sensed incredible bloodlust...
+Dialogue: 0,0:14:02.36,0:14:05.59,Default,Oshiro,0,0,0,,Huh? I'm pretty sure it wasn't from me.
+Dialogue: 0,0:14:09.45,0:14:10.42,Default,Raido,0,0,0,,Oshiro-san?!
+Dialogue: 0,0:14:10.98,0:14:14.25,Default,Aragaki,0,0,0,,I was gonna stop short anyway. \NTalk about a slow reaction.
+Dialogue: 0,0:14:14.65,0:14:17.14,Default,Aragaki,0,0,0,,Have you gotten weaker or something?
+Dialogue: 0,0:14:17.48,0:14:19.06,Default,Oshiro,0,0,0,,It's you...
+Dialogue: 0,0:14:21.47,0:14:24.01,Flashback,Ref,0,0,0,,Point! The match is over!
+Dialogue: 0,0:14:24.91,0:14:28.55,Default,Oshiro,0,0,0,,I faced you in last year's \Nfinals, Aragaki-san.
+Dialogue: 0,0:14:28.55,0:14:29.87,Default,Aragaki,0,0,0,,That's right!
+Dialogue: 0,0:14:29.88,0:14:34.47,Default,Aragaki,0,0,0,,In the year since I lost to you, \NI've been working myself raw to improve!
+Dialogue: 0,0:14:34.47,0:14:39.03,Default,Aragaki,0,0,0,,And then you didn't enter this year's \Ntournament! Explain yourself!
+Dialogue: 0,0:14:39.30,0:14:41.86,Default,Aragaki,0,0,0,,Did you quit karate or something?!
+Dialogue: 0,0:14:41.86,0:14:43.90,Default,Oshiro,0,0,0,,Quit? No.
+Dialogue: 0,0:14:43.90,0:14:47.00,Default,Oshiro,0,0,0,,I just decided what I really want to do.
+Dialogue: 0,0:14:47.01,0:14:51.14,Default,Aragaki,0,0,0,,Wh-What you really want to do? \NAnd it's not karate?
+Dialogue: 0,0:14:51.14,0:14:54.17,Default,Aragaki,0,0,0,,Come to think of it, you were \Ntrying other sports, weren't you?
+Dialogue: 0,0:14:54.18,0:14:55.35,Default,Aragaki,0,0,0,,Well, what is it?
+Dialogue: 0,0:14:55.35,0:14:57.84,Default,Aragaki,0,0,0,,Boxing? Kendo?
+Dialogue: 0,0:14:58.26,0:14:59.93,Default,Aragaki,0,0,0,,Or is it swimming?!
+Dialogue: 0,0:14:59.93,0:15:02.64,Default,Oshiro,0,0,0,,No, it's not a sport.
+Dialogue: 0,0:15:02.64,0:15:05.02,Default,Aragaki,0,0,0,,It's not?!
+Dialogue: 0,0:15:05.02,0:15:06.97,Default,Aragaki,0,0,0,,What the hell?
+Dialogue: 0,0:15:06.97,0:15:12.71,Default,Aragaki,0,0,0,,You've got that build and all that talent,\Nyet you chose to do something else?
+Dialogue: 0,0:15:14.91,0:15:16.49,Default,Aragaki,0,0,0,,It's not fair.
+Dialogue: 0,0:15:16.49,0:15:20.36,Default,Aragaki,0,0,0,,You're so strong and you just... drop karate?
+Dialogue: 0,0:15:20.84,0:15:24.05,Default,Aragaki,0,0,0,,When it's everything to me, no less.
+Dialogue: 0,0:15:24.05,0:15:25.54,Default,Aragaki,0,0,0,,The thought of fighting you again...
+Dialogue: 0,0:15:25.55,0:15:28.79,Default,Aragaki,0,0,0,,You were my goal in karate, \Nand karate's all I have.
+Dialogue: 0,0:15:28.79,0:15:31.43,Default,Aragaki,0,0,0,,What happens to me now?
+Dialogue: 0,0:15:31.71,0:15:33.12,Default,Oshiro,0,0,0,,You...
+Dialogue: 0,0:15:33.12,0:15:34.38,Default,Aragaki,0,0,0,,Oshiro!
+Dialogue: 0,0:15:36.16,0:15:39.97,Default,Aragaki,0,0,0,,I was gonna stop short, but you \Ndefended against all of those.
+Dialogue: 0,0:15:39.97,0:15:43.22,Default,Aragaki,0,0,0,,You are truly strong, \Nso I refuse to accept this.
+Dialogue: 0,0:15:43.23,0:15:47.07,Default,Aragaki,0,0,0,,Fight me! If I win, you'll...
+Dialogue: 0,0:15:48.76,0:15:50.35,Default,Raido,0,0,0,,Hold it right there.
+Dialogue: 0,0:15:50.36,0:15:51.99,Default,Raido,0,0,0,,If you take this any further—
+Dialogue: 0,0:15:51.99,0:15:53.43,Default,Aragaki,0,0,0,,I didn't ask for a peanut gallery!
+Dialogue: 0,0:15:53.43,0:15:54.19,Default,Raido,0,0,0,,Right!
+Dialogue: 0,0:15:54.20,0:15:55.75,Default,Aragaki,0,0,0,,If I win...
+Dialogue: 0,0:15:55.76,0:15:59.62,Default,Aragaki,0,0,0,,Wait, if I win, that means I'm stronger.
+Dialogue: 0,0:15:59.63,0:16:04.01,Default,Aragaki,0,0,0,,Then I wouldn't have any business \Nwith you, since you'd be weaker. Uh...
+Dialogue: 0,0:16:04.01,0:16:06.05,Default,Aragaki,0,0,0,,I've got it. For this match...
+Dialogue: 0,0:16:06.05,0:16:09.54,Default,Aragaki,0,0,0,,If you win, then you have to keep doing karate!
+Dialogue: 0,0:16:10.91,0:16:12.68,Default,Raido,0,0,0,,Couldn't you just lose on purpose?
+Dialogue: 0,0:16:12.68,0:16:14.13,Default,Aragaki,0,0,0,,You hear me?!
+Dialogue: 0,0:16:14.14,0:16:17.64,Default,Oshiro,0,0,0,,I appreciate it, you two. But it's okay.
+Dialogue: 0,0:16:18.49,0:16:21.51,Default,Oshiro,0,0,0,,She scared and insulted you guys.
+Dialogue: 0,0:16:21.52,0:16:23.85,Default,Oshiro,0,0,0,,I cannot stand for that.
+Dialogue: 0,0:16:25.31,0:16:28.03,Default,Raido,0,0,0,,Looks like the lose-on-purpose \Nplan is out, huh?
+Dialogue: 0,0:16:28.04,0:16:29.07,Default,Shirorin,0,0,0,,Shirorin!
+Dialogue: 0,0:16:29.07,0:16:30.62,Default,Aharen,0,0,0,,Be careful.
+Dialogue: 0,0:16:30.63,0:16:32.52,Default,Oshiro,0,0,0,,Yeah. Thank you.
+Dialogue: 0,0:16:32.52,0:16:34.23,Default,Aragaki,0,0,0,,All right, let's go!
+Dialogue: 0,0:16:34.99,0:16:36.13,Default,Raido,0,0,0,,Begin!
+Dialogue: 0,0:16:39.95,0:16:41.16,Default,Raido,0,0,0,,Oshiro-san...
+Dialogue: 0,0:16:42.87,0:16:46.54,Default,Aragaki,0,0,0,,What's wrong, Oshiro? \NI know you're better than this!
+Dialogue: 0,0:16:46.54,0:16:50.50,Default,Aragaki,0,0,0,,I'm gonna win at this rate! \NYou okay with that?
+Dialogue: 0,0:16:50.51,0:16:55.75,Default,Aragaki,0,0,0,,Wait. If I win, you can quit karate \Nand do what you want...
+Dialogue: 0,0:16:55.75,0:16:58.36,Default,Aragaki,0,0,0,,Does that mean you're fine with losing?
+Dialogue: 0,0:16:58.36,0:17:01.54,Default,Aragaki,0,0,0,,I get it! You're trying to lose on purpose!
+Dialogue: 0,0:17:01.54,0:17:03.09,Default,Aragaki,0,0,0,,Well, you better not!
+Dialogue: 0,0:17:04.57,0:17:08.52,Default,Oshiro,0,0,0,,Don't worry. I'm not trying\N to lose on purpose.
+Dialogue: 0,0:17:08.53,0:17:10.83,Default,Oshiro,0,0,0,,You've gotten a lot stronger.
+Dialogue: 0,0:17:12.63,0:17:15.19,Default,Aragaki,0,0,0,,Oh yeah? Have I?
+Dialogue: 0,0:17:15.19,0:17:21.90,Default,Oshiro,0,0,0,,Yes. You're part of the reason \NI chose a different path in the first place.
+Dialogue: 0,0:17:22.50,0:17:24.01,Default,Aragaki,0,0,0,,What are you talking about?
+Dialogue: 0,0:17:24.01,0:17:26.20,Default,Oshiro,0,0,0,,When we fought last year,
+Dialogue: 0,0:17:26.89,0:17:32.47,Default,Oshiro,0,0,0,,I managed to win, but you've grown \Na lot stronger in the meantime.
+Dialogue: 0,0:17:32.47,0:17:38.92,Default,Oshiro,0,0,0,,Especially compared to me,\Nwho's plateaued no matter how hard I train.
+Dialogue: 0,0:17:38.92,0:17:43.18,Default,Oshiro,0,0,0,,I even tried other sports to see \Nif that would help me break through,
+Dialogue: 0,0:17:43.19,0:17:45.20,Default,Oshiro,0,0,0,,but it made no difference.
+Dialogue: 0,0:17:45.20,0:17:46.29,Default,Oshiro,0,0,0,,Which is how...
+Dialogue: 0,0:17:46.64,0:17:49.91,Default,Oshiro,0,0,0,,I knew I wouldn't be able to beat\Nsomeone with real potential like you
+Dialogue: 0,0:17:49.92,0:17:53.23,Default,Oshiro,0,0,0,,the next time we fought.
+Dialogue: 0,0:17:53.24,0:17:55.01,Default,Aragaki,0,0,0,,What the hell?!
+Dialogue: 0,0:17:55.01,0:17:57.70,Default,Aragaki,0,0,0,,You're making it sound like it's my fault.
+Dialogue: 0,0:17:57.71,0:18:02.19,Default,Aragaki,0,0,0,,You're just trying to run away!
+Dialogue: 0,0:18:02.19,0:18:03.67,Default,Oshiro,0,0,0,,I am not!
+Dialogue: 0,0:18:03.67,0:18:07.00,Default,Oshiro,0,0,0,,I just refuse to take my eyes\N off what I really want.
+Dialogue: 0,0:18:07.00,0:18:08.96,Default,Oshiro,0,0,0,,I've decided to follow my dream!
+Dialogue: 0,0:18:11.00,0:18:12.57,Default,Aragaki,0,0,0,,Your dream?
+Dialogue: 0,0:18:12.57,0:18:17.38,Default,Aragaki,0,0,0,,Well, {\i1}my{\i0} dream was fighting you \Nin the finals again!
+Dialogue: 0,0:18:17.38,0:18:22.09,Default,Aragaki,0,0,0,,It was having a rival like you \Nto compete against!
+Dialogue: 0,0:18:24.64,0:18:26.01,Default,Oshiro,0,0,0,,{\i1}Our dreams...
+Dialogue: 0,0:18:26.55,0:18:29.47,Flashback,Oshiro,0,0,0,,Aw, you need to be more careful.
+Dialogue: 0,0:18:29.47,0:18:33.39,Flashback,Oshiro,0,0,0,,You're cute, unlike me, \Nso you should try and look nice.
+Dialogue: 0,0:18:34.15,0:18:35.03,Flashback,Oshiro,0,0,0,,Here.
+Dialogue: 0,0:18:45.96,0:18:49.54,Flashback,Oshiro,0,0,0,,I think you're cute too, Oshiro-san.
+Dialogue: 0,0:18:52.49,0:18:55.00,Flashback,Oshiro Mom,0,0,0,,My, a friend gave that to you, did she?
+Dialogue: 0,0:18:55.00,0:18:58.33,Flashback,Oshiro,0,0,0,,A-And I want to pay her back, so...
+Dialogue: 0,0:18:58.34,0:19:02.67,Flashback,Oshiro,0,0,0,,Could you teach me how to do a hairstyle?
+Dialogue: 0,0:19:09.00,0:19:10.93,Flashback,Oshiro,0,0,0,,What happened, Reina-chan?!
+Dialogue: 0,0:19:11.35,0:19:14.39,Flashback,Reina,0,0,0,,I kind of... fell.
+Dialogue: 0,0:19:16.31,0:19:19.19,Flashback,Oshiro,0,0,0,,R-Reina-chan, listen...
+Dialogue: 0,0:19:19.19,0:19:22.15,Flashback,Oshiro,0,0,0,,Would you let me fix your hair?!
+Dialogue: 0,0:19:26.57,0:19:28.70,Flashback,Oshiro,0,0,0,,Wh-What do you think?
+Dialogue: 0,0:19:31.50,0:19:35.43,Flashback,Aharen,0,0,0,,Thank you, Oshiro-san. It's really cute.
+Dialogue: 0,0:19:36.71,0:19:40.17,Flashback,Oshiro,0,0,0,,Y-Y-Y-Y-You're very welcome!
+Dialogue: 0,0:19:40.17,0:19:42.25,Flashback,Friend A,0,0,0,,Oh, Reina-chan!
+Dialogue: 0,0:19:42.25,0:19:43.88,Flashback,Friend B,0,0,0,,Your hair looks so cute!
+Dialogue: 0,0:19:43.89,0:19:45.93,Flashback,Friend B,0,0,0,,Did Oshiro-san do it for you?
+Dialogue: 0,0:19:45.93,0:19:48.94,Flashback,Friend A,0,0,0,,Wow! I want her to do mine up cute, too!
+Dialogue: 0,0:19:48.95,0:19:49.84,Flashback,Friend C,0,0,0,,Me, too!
+Dialogue: 0,0:19:54.95,0:19:57.10,Flashback,Oshiro Mom,0,0,0,,I see. So that's how it went, huh?
+Dialogue: 0,0:19:57.10,0:20:01.31,Flashback,Oshiro,0,0,0,,Yeah! So, I think when I grow up...
+Dialogue: 0,0:20:02.43,0:20:04.90,Flashback,Oshiro Mom,0,0,0,,You're gonna be a beautician too, \NMitsuki-chan?
+Dialogue: 0,0:20:04.91,0:20:08.78,Flashback,Oshiro Mom,0,0,0,,I'm so glad to hear you've found a dream!
+Dialogue: 0,0:20:08.79,0:20:12.74,Flashback,Oshiro,0,0,0,,I-I'm not sure if I want to \Nbe a beautician yet, but...
+Dialogue: 0,0:20:12.74,0:20:14.82,Flashback,Oshiro Mom,0,0,0,,Even a seed of an idea is enough.
+Dialogue: 0,0:20:14.82,0:20:17.74,Flashback,Oshiro Mom,0,0,0,,But if you're going chase a dream...
+Dialogue: 0,0:20:17.75,0:20:19.17,Default,Aragaki,0,0,0,,You're finished!
+Dialogue: 0,0:20:21.89,0:20:24.67,Default,Oshiro,0,0,0,,You can't pin your dream on someone else.
+Dialogue: 0,0:20:28.72,0:20:31.89,Default,Oshiro,0,0,0,,You have to chase it for yourself!
+Dialogue: 0,0:20:36.11,0:20:38.57,Default,Aragaki,0,0,0,,I-I lose.
+Dialogue: 0,0:20:38.57,0:20:40.93,Default,Raido,0,0,0,,Oshiro-san won, huh?
+Dialogue: 0,0:20:42.83,0:20:45.12,Default,Aragaki,0,0,0,,You really are strong!
+Dialogue: 0,0:20:45.12,0:20:48.15,Default,Oshiro,0,0,0,,I won because you had doubts.
+Dialogue: 0,0:20:48.16,0:20:52.39,Default,Oshiro,0,0,0,,Besides, it's not like \NI intend on quitting karate.
+Dialogue: 0,0:20:52.40,0:20:54.38,Default,Oshiro,0,0,0,,I still like it.
+Dialogue: 0,0:20:54.38,0:20:56.17,Default,Aragaki,0,0,0,,R-Really?
+Dialogue: 0,0:20:56.18,0:20:59.58,Default,Oshiro,0,0,0,,Really. I'm going to keep training.
+Dialogue: 0,0:20:59.58,0:21:01.35,Default,Aragaki,0,0,0,,Awesome!
+Dialogue: 0,0:21:01.35,0:21:03.30,Default,Aragaki,0,0,0,,I shouldn't be wasting time. Gotta train!
+Dialogue: 0,0:21:03.31,0:21:05.03,Default,Aragaki,0,0,0,,Next time, I'll win!
+Dialogue: 0,0:21:05.45,0:21:06.80,Default,Oshiro,0,0,0,,Aragaki-san!
+Dialogue: 0,0:21:08.76,0:21:12.59,Default,Oshiro,0,0,0,,Thank you. You helped me clear my head.
+Dialogue: 0,0:21:12.59,0:21:14.51,Default,Aragaki,0,0,0,,Yeah! See you around.
+Dialogue: 0,0:21:24.44,0:21:27.05,Default,Aharen,0,0,0,,You did great, Oshiro-san.
+Dialogue: 0,0:21:27.05,0:21:28.90,Default,Aharen,0,0,0,,Let me fix your hair.
+Dialogue: 0,0:21:28.90,0:21:30.86,Default,Oshiro,0,0,0,,R-R-R-Reina-chan!
+Dialogue: 0,0:21:30.87,0:21:33.33,Default,Oshiro,0,0,0,,I can fix it myself...
+Dialogue: 0,0:21:34.74,0:21:37.37,Default,Oshiro,0,0,0,,If I make my dreams reality,
+Dialogue: 0,0:21:37.38,0:21:44.09,Default,Oshiro,0,0,0,,when you get married... \Nwill you let me do your hair?
+Dialogue: 0,0:21:47.39,0:21:49.95,Default,Aharen,0,0,0,,S-Sure. I'd love that.
+Dialogue: 0,0:21:51.89,0:21:53.96,Default,Oshiro,0,0,0,,Well, let's head back to class.
+Dialogue: 0,0:21:53.96,0:21:54.79,Default,Raido,0,0,0,,Good idea.
+Dialogue: 0,0:21:54.80,0:21:56.38,Default,Voice,0,0,0,,Hold it right there!
+Dialogue: 0,0:21:56.38,0:21:57.85,Default,Voice,0,0,0,,You're Oshiro Mitsuki, right?!
+Dialogue: 0,0:21:58.98,0:22:00.56,Default,Kendo,0,0,0,,I want my revenge for the tournament!
+Dialogue: 0,0:22:00.56,0:22:01.58,Default,Boxing,0,0,0,,Let's fight!
+Dialogue: 0,0:22:01.59,0:22:02.51,Default,Judo,0,0,0,,Me first!
+Dialogue: 0,0:22:02.52,0:22:03.55,Default,Swimmer,0,0,0,,I'm up first!
+Dialogue: 0,0:22:03.55,0:22:04.31,Default,Fencing,0,0,0,,No, me!
+Dialogue: 0,0:22:04.32,0:22:05.38,Default,Judo,0,0,0,,I challenge you!
+Dialogue: 0,0:22:05.38,0:22:06.23,Default,Boxing,0,0,0,,I did first!
+Dialogue: 0,0:22:06.23,0:22:06.75,Default,Kendo,0,0,0,,Me!
+Dialogue: 0,0:22:06.75,0:22:07.69,Default,Fencing,0,0,0,,No, me!
+Dialogue: 0,0:22:07.69,0:22:10.13,Default,Oshiro,0,0,0,,I just can't!
+Dialogue: 0,0:22:11.18,0:22:13.26,Default,Raido,0,0,0,,Oshiro-san sure is popular.
+Dialogue: 0,0:23:45.04,0:23:50.04,Default,Next eptitle sign,0,0,0,,{\pos(320,80)\fnComic Sans MS\b1\c&H4978DB&\3c&HFCF9F6&\4c&H2F58C3&}Next Time
+Dialogue: 0,0:23:45.04,0:23:50.04,Default,Next eptitle sign,0,0,0,,{\pos(320,200)\fnComic Sans MS\b1\c&H4978DB&\3c&HFCF9F6&\4c&H2F58C3&\an8}A Musical, Huh?
+
+
