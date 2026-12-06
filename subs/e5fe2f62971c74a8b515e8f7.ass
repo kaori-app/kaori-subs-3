@@ -1,0 +1,774 @@
+[Script Info]
+Title: English (US)
+Original Script: kadokawapictures  [http://www.crunchyroll.com/user/kadokawapictures]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+YCbCr Matrix: TV.709
+ScaledBorderAndShadow: yes
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,60,60,18,1
+Style: Flashback,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00013E12,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,60,60,18,1
+Style: Sloppy Map,Trebuchet MS,22,&H0057347D,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,2,0,7,491,0,320,1
+Style: Red Texting Sign Bubble,Trebuchet MS,24,&H001B1B0D,&H000000FF,&H00BBBDFC,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,10,10,20,1
+Style: White Texting Sign Bubble,Trebuchet MS,24,&H001B1B0D,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,10,10,20,1
+Style: Small Green Map Signs,Arial,14,&H005B8739,&H000000FF,&H00BAEEC2,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,8,389,199,14,1
+Style: White Text Bubble Signs,Trebuchet MS,23,&H00343733,&H000000FF,&H00FEFFFF,&H00000000,0,0,0,0,100,100,0,0,1,2,0,7,10,262,137,1
+Style: Location Prices,Trebuchet MS,10,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,2,100,98,34,1
+Style: Scene Name Signs,Times New Roman,24,&H00050806,&H000000FF,&H00FEFFFD,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,7,63,10,24,1
+Style: Small Dark Green Sign,Arial,14,&H00196E18,&H000000FF,&H00FFCBE7,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,8,397,125,49,1
+Style: Small Magenta Map Sign,Arial,14,&H0062447C,&H000000FF,&H00F2F1FC,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,8,6,500,5,1
+Style: Island Ocean Signs,Arial,14,&H006F5022,&H000000FF,&H00BAEEC2,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,8,251,259,140,1
+Style: Aqua Blue Map Signs,Arial,14,&H006F5022,&H000000FF,&H00FDFDD0,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,8,86,422,76,1
+Style: Small Dark Purple Signs,Arial,14,&H00D94D69,&H000000FF,&H00FFFAFD,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,8,58,490,48,1
+Style: Small Dark Red Sign,Arial,14,&H00433AB0,&H000000FF,&H00FFFAFD,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,8,100,344,85,1
+Style: Small Light Purple Sign,Arial,14,&H00E7878C,&H000000FF,&H00FAF3F4,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,8,398,120,334,1
+Style: sign_24405_328_Matsue_Shinjiko_,Arial,14,&H00D94D69,&H000000FF,&H00FFFAFD,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,8,0,423,48,1
+Style: sign_31458_408_Cancel,Arial,18,&H00E5C0A1,&H000000FF,&H00FEEBD8,&H00000000,0,0,0,0,100,100,0,0,3,2,0,2,240,338,119,1
+Style: sign_3790_88_Video_recording_,Arial,12,&H0024BDBF,&H000000FF,&H000B8045,&H00000000,0,0,0,0,100,100,0,1.366,3,2,0,2,411,11,330,1
+Style: sign_3790_89_Bus_timetable,Arial,24,&H00004863,&H000000FF,&H002BF8F9,&H00000000,0,0,0,0,100,100,0,0,3,2,0,2,446,34,70,1
+Style: sign_5127_121_Sogo_Taiikukan_M,Arial,14,&H00D94D69,&H000000FF,&H00FFFAFD,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,8,20,453,48,1
+Style: sign_6802_156_Kaisen_Goyosui,Arial,24,&H004A4040,&H000000FF,&H0096918E,&H00000000,0,0,0,0,100,100,0,0,3,2,0,8,228,228,20,1
+Style: sign_9952_188_Tokyo,Arial,14,&H000E9315,&H000000FF,&H00F8FCF8,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,8,518,78,161,1
+Style: sign_9952_189_Shizuoka,Arial,11,&H0034B035,&H000000FF,&H00F8FCF8,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,8,432,154,226,1
+Style: sign_11232_222_Western_Sea_Rout,Times New Roman,20,&H00303336,&H000000FF,&H0098A1A2,&H00000000,0,0,0,0,100,100,0,0,3,2,0,9,345,20,20,1
+Style: sign_19387_321_Mihonoseki_Light,Arial,24,&H007E7775,&H000000FF,&H00F4EEE8,&H00000000,-1,0,0,0,100,100,0,0,3,2,0,8,133,133,20,1
+Style: Manga Typesetting,Trebuchet MS,12,&H00AEAFAE,&H000000FF,&H00FEFFFD,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,258,344,190,1
+Style: Manga Typesetting 2 lines,Trebuchet MS,12,&H00515556,&H000000FF,&H00F5F5F5,&H00000000,0,0,0,0,100,100,0,18.98,1,2,0,8,93,421,115,1
+Style: Manga Title,Times New Roman,30,&H001D2427,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,146,140,181,1
+Style: sign_24620_420_The_Senpai_I_Can,Times New Roman,38,&H001D2427,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,98,94,181,1
+Style: Manga Volume Names and Titles,Arial,10,&H00EEF1EF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,3,2,0,2,376,0,347,1
+Style: Manga Typesetting Small,Trebuchet MS,10,&H0054545A,&H000000FF,&H00FEFFFD,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,563,0,258,1
+Style: sign_24881_440_And_then__the_ot,Trebuchet MS,10,&H0054545A,&H000000FF,&H00FEFFFD,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,405,107,116,1
+Style: sign_25053_446_Shimane__So__Izu,Trebuchet MS,12,&H001D2427,&H000000FF,&H00FEFFFD,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,500,12,130,1
+Style: Manga Sound Effects,Trebuchet MS,14,&H0091948E,&H000000FF,&H00FEFFFD,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,293,313,132,1
+Style: sign_25374_454_They_ve_got_this,Trebuchet MS,10,&H0054545A,&H000000FF,&H00FEFFFD,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,367,49,140,1
+Style: sign_26438_513_Well__let_s_have,Trebuchet MS,12,&H001D2427,&H000000FF,&H00FEFFFD,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,492,4,130,1
+Style: sign_26936_537_What_is_this_fee,Trebuchet MS,18,&H001D2427,&H000000FF,&H00FEFFFD,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0,458,300,1
+Style: sign_28373_577_Grabbing_someone,Trebuchet MS,12,&H001D2427,&H000000FF,&H00FEFFFD,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,410,82,287,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.02,0:00:04.00,Scene Name Signs,Sign,0,0,0,,{\bord1.75)\fs30\pos(183,78)}Previously on ZatsuTabi
+Dialogue: 0,0:00:04.00,0:00:05.50,Sloppy Map,Sign,0,0,0,,{\b1\fs26\pos(344,8)}Sloppy Map
+Dialogue: 0,0:00:04.00,0:00:05.50,Small Dark Purple Signs,Sign,0,0,0,,Izumo
+Dialogue: 0,0:00:04.00,0:00:05.50,Small Dark Purple Signs,Sign,0,0,0,,{\pos(49,115)}Shimane
+Dialogue: 0,0:00:04.00,0:00:05.50,Small Dark Red Sign,Sign,0,0,0,,{\pos(227,131)}The train's current location
+Dialogue: 0,0:00:04.00,0:00:05.50,Small Dark Purple Signs,Sign,0,0,0,,{\pos(230,166)}Okayama
+Dialogue: 0,0:00:04.00,0:00:05.50,Small Dark Purple Signs,Sign,0,0,0,,{\pos(175,256)\c&HCA7576&}Takamatsu
+Dialogue: 0,0:00:04.00,0:00:05.50,Small Magenta Map Sign,Sign,0,0,0,,{\pos(427,187)}About 800 km
+Dialogue: 0,0:00:04.69,0:00:08.50,Default,Narrator,0,0,0,,{\i1}Suzugamori-san headed for \NIzumo in Shimane with Fuyu-nee
+Dialogue: 0,0:00:05.50,0:00:07.00,Sloppy Map,Sign,0,0,0,,{\b1\fs26\pos(142,7)}Sloppy Map
+Dialogue: 0,0:00:05.50,0:00:07.00,Island Ocean Signs,Sign,0,0,0,,{\c&HDE8B88&\3c&HFBEEDA&\pos(531,68)}Lake Shinji
+Dialogue: 0,0:00:05.50,0:00:07.00,Small Dark Red Sign,Sign,0,0,0,,{\fs12\frz16.43\move(537,120,299,199,26,1986)}Sunrise Izumo
+Dialogue: 0,0:00:05.50,0:00:07.00,Small Dark Red Sign,Sign,0,0,0,,{\frz12.18\c&H433496&\3c&HF1E5FA&\pos(431,234)}San-In Main Line
+Dialogue: 0,0:00:05.50,0:00:07.00,Small Dark Purple Signs,Sign,0,0,0,,{\fs22\bord2\pos(352,280)\b0\c&HB5274D&\3c&HFFF5F5&}Shimane
+Dialogue: 0,0:00:05.50,0:00:07.00,Island Ocean Signs,Sign,0,0,0,,{\pos(68,175)\c&HC0673E&\3c&HFFE7C4&}Sea of Japan
+Dialogue: 0,0:00:05.50,0:00:07.00,Island Ocean Signs,Sign,0,0,0,,{\c&HD18887&\3c&HFBE3E4&\frz20.85\pos(545,320)}Kisuki Line
+Dialogue: 0,0:00:07.00,0:00:08.50,Scene Name Signs,Sign,0,0,0,,{\an9\bord1.75\pos(553,15)}Sleeper Limited Express
+Dialogue: 0,0:00:07.00,0:00:08.50,Scene Name Signs,Sign,0,0,0,,{\an9\bord1.75\pos(518,49)}Sunrise Seto/Izumo
+Dialogue: 0,0:00:08.50,0:00:12.07,Default,Narrator,0,0,0,,{\i1}on the sleeper limited \Nexpress Sunrise Izumo.
+Dialogue: 0,0:00:11.50,0:00:13.01,Scene Name Signs,Sign,0,0,0,,{\bord1.75\pos(262,21)\3c&HF8F9F8&}Izumo-Taisha (Worship Hall)
+Dialogue: 0,0:00:13.02,0:00:16.65,Default,Narrator,0,0,0,,{\i1}Fuyu-nee isn't her cheerful self as she's \Nin a middle of a fight with Riri-san.
+Dialogue: 0,0:00:17.49,0:00:22.58,Default,Narrator,0,0,0,,{\i1}She expresses her feelings, hoping to make \Nup by making a manga and sending it to her.
+Dialogue: 0,0:00:23.98,0:00:28.49,Flashback,Fuyune,0,0,0,,I packed all of my feelings \Ninto a draft of 24 pages.
+Dialogue: 0,0:00:29.25,0:00:32.26,Flashback,Chika,0,0,0,,{\i1}A 24-page draft in one night?!
+Dialogue: 0,0:00:32.73,0:00:34.74,Sloppy Map,Sign,0,0,0,,{\b1\fs24\pos(154,3)}Sloppy Map
+Dialogue: 0,0:00:32.73,0:00:34.74,Small Dark Red Sign,Sign,0,0,0,,{\pos(184,122)\frz32.26}About 1.5 hours by bus
+Dialogue: 0,0:00:32.73,0:00:34.74,Small Dark Red Sign,Sign,0,0,0,,{\pos(512,21)\c&H3424C9&}Mihonoseki\Nis around here
+Dialogue: 0,0:00:32.73,0:00:34.74,Small Dark Green Sign,Sign,0,0,0,,{\c&H4EAA57&\3c&HD8F5D8&\pos(437,154)}Tottori
+Dialogue: 0,0:00:32.73,0:00:34.74,Aqua Blue Map Signs,Sign,0,0,0,,{\c&HF3A27A&\3c&HFFF1DB&\pos(389,298)}Nakaumi
+Dialogue: 0,0:00:32.73,0:00:34.74,Small Light Purple Sign,Sign,0,0,0,,{\fs13\pos(59,318)}Lake Shinji
+Dialogue: 0,0:00:32.73,0:00:34.74,sign_24405_328_Matsue_Shinjiko_,Sign,0,0,0,,{\pos(203,310)\c&HD23F74&}Matsue Station
+Dialogue: 0,0:00:32.73,0:00:34.74,sign_24405_328_Matsue_Shinjiko_,Sign,0,0,0,,{\c&HD23F74&\pos(148,257)}Matsue\NCastle
+Dialogue: 0,0:00:32.73,0:00:34.74,Small Dark Red Sign,Sign,0,0,0,,{\pos(61,209)}Current\Nlocation
+Dialogue: 1,0:00:33.20,0:00:36.25,Default,Narrator,0,0,0,,{\i1}As the two waited for Riri-san's response,
+Dialogue: 0,0:00:36.25,0:00:41.93,Default,Narrator,0,0,0,,{\i1}they decided to head to the easternmost \Nedge of Shimane, Mihonoseki, by bus.
+Dialogue: 0,0:00:42.69,0:00:46.66,Flashback,Woman on Bus,0,0,0,,Mihonoseki... Matsue Station?
+Dialogue: 0,0:00:47.07,0:00:50.60,Flashback,Woman on Bus,0,0,0,,This bus doesn't go to \NMatsue Station, you know.
+Dialogue: 0,0:00:51.68,0:00:52.42,Flashback,Chika/Fuyune,0,0,0,,What?
+Dialogue: 1,0:00:55.67,0:00:58.88,Default,Narrator,0,0,0,,{\i1}However, they realized that \Nthey had gotten on the wrong bus.
+Dialogue: 0,0:00:57.34,0:01:01.22,Sloppy Map,Sign,0,0,0,,{\b1\fs24\pos(523,11)}Sloppy Map
+Dialogue: 0,0:00:57.34,0:01:01.22,Default,Sign,0,0,0,,{\fnArial\shad0\c&HF2EFFF&\3c&H8143F5&\pos(322,38)}Could not obtain
+Dialogue: 0,0:00:57.34,0:01:01.22,Default,Sign,0,0,0,,{\fnArial\shad0\c&HF2EFFF&\3c&H8143F5&\pos(321,120)}current location!
+Dialogue: 0,0:00:57.34,0:01:01.22,Default,Sign,0,0,0,,{\fs18\shad0\fnArial\c&H72634E&\3c&HFFFAF2&\pos(308,143)}Somewhere
+Dialogue: 0,0:00:57.34,0:01:01.22,Default,Sign,0,0,0,,{\fs18\shad0\fnArial\c&H72634E&\3c&HFFFAF2&\pos(313,187)}in Matsue...
+Dialogue: 1,0:00:57.34,0:01:01.22,sign_31458_408_Cancel,Sign,0,0,0,,{\bord2\pos(274,233)}Cancel
+Dialogue: 0,0:00:57.34,0:01:01.22,sign_31458_408_Cancel,Sign,0,0,0,,{\bord5\blur5\pos(273,232)}Cancel
+Dialogue: 1,0:00:57.34,0:01:01.22,sign_31458_408_Cancel,Sign,0,0,0,,{\pos(365,233)\c&HD8F2FF&\3c&H95BCFA&}Proceed
+Dialogue: 0,0:00:57.34,0:01:01.22,sign_31458_408_Cancel,Sign,0,0,0,,{\bord5\blur5\pos(364,232)\3c&H95BCFA&}Proceed
+Dialogue: 0,0:00:57.34,0:01:01.22,Small Light Purple Sign,Sign,0,0,0,,{\pos(359,343)}Matsue Station
+Dialogue: 0,0:00:57.34,0:01:01.22,Small Light Purple Sign,Sign,0,0,0,,{\pos(104,19)}Matsue Castle
+Dialogue: 0,0:00:57.34,0:01:01.22,Small Light Purple Sign,Sign,0,0,0,,{\pos(124,330)}Lake Shinji
+Dialogue: 1,0:00:58.88,0:01:00.60,Default,Narrator,0,0,0,,{\i1}This isn't good!
+Dialogue: 0,0:01:05.31,0:01:07.98,Default,Sign,0,0,0,,{\an7\fad(446,1)\shad0\fs16\pos(48,14)\fnArial\c&H28A7E8&\3c&HC2E3FA&\bord1.5}Journey 12: {\c&H3EA6F8&\3c&HC2E3FA&}That's Journey
+Dialogue: 0,0:01:05.67,0:01:08.48,Default,Chika,0,0,0,,I'm sorry. There are several \Nbus routes in the city,
+Dialogue: 0,0:01:08.48,0:01:13.84,Default,Chika,0,0,0,,{\an8}so it seems we got on a different bus \Nthat was departing around the same time.
+Dialogue: 0,0:01:09.02,0:01:13.94,Location Prices,Sign,0,0,0,,{\fad(439,435)}Locations, prices, and names that appear in this work may not reflect current information.
+Dialogue: 0,0:01:14.24,0:01:17.13,Default,Fuyune,0,0,0,,We jumped on at the last minute...
+Dialogue: 0,0:01:17.13,0:01:21.30,Default,Fuyune,0,0,0,,We should've double-checked at the bus stop.
+Dialogue: 0,0:01:21.69,0:01:26.20,Default,Chika,0,0,0,,She said we'll end up totally off-course \Nif we stay on this bus, so...
+Dialogue: 0,0:01:27.53,0:01:29.14,Default,Chika,0,0,0,,{\i1}That could be exciting!
+Dialogue: 0,0:01:29.14,0:01:31.69,Default,Narrator,0,0,0,,{\i1}She welcomes spontaneity.
+Dialogue: 0,0:01:32.27,0:01:34.15,Default,Fuyune,0,0,0,,Chi-chan, are you smiling again?
+Dialogue: 0,0:01:34.15,0:01:35.31,Default,Fuyune,0,0,0,,Are you smiling?
+Dialogue: 0,0:01:35.31,0:01:36.97,Default,Fuyune,0,0,0,,Of course you are.
+Dialogue: 0,0:01:38.38,0:01:39.72,Default,Chika,0,0,0,,No, let's not.
+Dialogue: 0,0:01:39.72,0:01:41.88,Default,Chika,0,0,0,,Let's aim for our original destination.
+Dialogue: 0,0:01:41.88,0:01:47.64,Default,Chika,0,0,0,,It's just... The bus that goes to Mihonoseki \NStation only stops once every hour
+Dialogue: 0,0:01:47.64,0:01:51.47,Default,Chika,0,0,0,,at Matsue Station, so even if we \Ngot on the one an hour later...
+Dialogue: 0,0:01:51.48,0:02:00.95,Small Dark Red Sign,Sign,0,0,0,,{\bord1.75\pos(277,175)}About 800 kilometers, 7.5 hours by train
+Dialogue: 0,0:01:51.48,0:02:00.95,Small Dark Green Sign,Sign,0,0,0,,{\pos(95,270)\c&H399736&\3c&HC6F2CA&}Mihonoseki
+Dialogue: 0,0:01:51.48,0:02:00.95,Small Dark Green Sign,Sign,0,0,0,,{\c&H399736&\3c&HFAFAFA&\pos(533,158)\bord1.65}Tokyo
+Dialogue: 0,0:01:51.95,0:01:54.72,Default,Chika,0,0,0,,Considering we're heading \Nback to Tokyo today,
+Dialogue: 0,0:01:54.72,0:01:57.23,Default,Chika,0,0,0,,we may not have enough time to explore...
+Dialogue: 0,0:01:57.23,0:02:00.96,Default,Fuyune,0,0,0,,Since it's far, the last train comes early.
+Dialogue: 0,0:02:00.96,0:02:06.08,Default,Fuyune,0,0,0,,If I don't get back today, it's going \Nto be tough to make my deadline.
+Dialogue: 0,0:02:06.08,0:02:07.97,Default,Chika,0,0,0,,I bet.
+Dialogue: 0,0:02:07.97,0:02:10.47,Default,Chika,0,0,0,,We should probably change \Nour destination, right?
+Dialogue: 0,0:02:10.96,0:02:12.91,Default,Fuyune,0,0,0,,I think so.
+Dialogue: 0,0:02:15.36,0:02:20.00,Default,Woman on Bus,0,0,0,,Um... Hold on a minute.
+Dialogue: 0,0:02:20.00,0:02:25.09,Default,Woman on Bus,0,0,0,,I'm pretty sure if you get off at \Nthe next stop and walk a little...
+Dialogue: 0,0:02:25.47,0:02:28.36,Default,Woman on Bus,0,0,0,,You can get on a bus bound for Mihonoseki.
+Dialogue: 0,0:02:28.36,0:02:29.22,Default,Chika/Fuyune,0,0,0,,What?!
+Dialogue: 0,0:02:29.22,0:02:31.93,Default,Woman on Bus,0,0,0,,Even if there isn't one bound for Mihonoseki,
+Dialogue: 0,0:02:31.93,0:02:34.35,Default,Woman on Bus,0,0,0,,there's definitely one \Nbound for Matsue Station.
+Dialogue: 0,0:02:34.35,0:02:37.01,Default,Woman on Bus,0,0,0,,Would that help at all?
+Dialogue: 0,0:02:37.01,0:02:39.08,Default,Chika,0,0,0,,Th-Thank you very much!
+Dialogue: 0,0:02:39.07,0:02:44.56,Default,Sign,0,0,0,,{\fs14\shad0\c&H725D5C&\3c&HF9F6F3&\pos(282,272)}Please pay with DOCCA to receive your senior discount.
+Dialogue: 0,0:02:39.07,0:02:46.03,Default,Sign,0,0,0,,{\pos(254,54)\blur2\shad0\bord2\c&HFFFFFF&\3c&H484842&\fs25\fnArial}Sogo Taiikukan Mae
+Dialogue: 0,0:02:39.07,0:02:46.03,sign_3790_88_Video_recording_,Sign,0,0,0,,{\fs13\pos(522,33)\3c&H09733E&}Video recording in progress for safety
+Dialogue: 0,0:02:39.07,0:02:46.03,sign_3790_89_Bus_timetable,Sign,0,0,0,,{\3c&H37E6E9&}Bus Timetable
+Dialogue: 0,0:02:39.69,0:02:42.40,Default,Bus Announcement,0,0,0,,{\i1}The next stop is Sogo Taiikukan Mae.
+Dialogue: 0,0:02:42.40,0:02:44.94,Default,Woman on Bus,0,0,0,,You have to get on the bus \Non the opposite side.
+Dialogue: 0,0:02:44.94,0:02:46.04,Default,Chika/Fuyune,0,0,0,,Okay!
+Dialogue: 0,0:02:50.43,0:02:52.98,Default,Chika,0,0,0,,Thank you again very much.
+Dialogue: 0,0:02:52.98,0:02:54.47,Default,Fuyune,0,0,0,,Thank you very much.
+Dialogue: 0,0:02:55.45,0:02:57.46,Default,Woman on Bus,0,0,0,,Enjoy the rest of your journey.
+Dialogue: 0,0:02:59.67,0:03:02.93,Default,Sign,0,0,0,,{\an8\c&HB7B7B7&\3c&H3A374F&\shad0}Sogo Taiikukan Mae\N{\fs18}(This is Gakuen Minami 1-chome)
+Dialogue: 0,0:03:01.53,0:03:02.92,Default,Chika,0,0,0,,Here it is.
+Dialogue: 0,0:03:02.93,0:03:05.43,Default,Sign,0,0,0,,{\fs12\shad0\fnArial\c&H6F7370&\3c&HFCFEFC&\pos(321,170)}Mihonoseki Terminal
+Dialogue: 0,0:03:02.93,0:03:05.43,Default,Sign,0,0,0,,{\fs8\shad0\fnArial\c&H6F7370&\3c&HFCFEFC&\pos(406,193)}Matsue Station / Kencho-mae
+Dialogue: 0,0:03:03.20,0:03:05.42,Default,Chika,0,0,0,,It goes to Mihonoseki Terminal!
+Dialogue: 0,0:03:05.68,0:03:07.47,Default,Chika/Fuyune,0,0,0,,All right!
+Dialogue: 0,0:03:07.47,0:03:11.45,Default,Chika,0,0,0,,It says "via Matsue Station," so we can \Nget on without actually going to the station!
+Dialogue: 0,0:03:11.45,0:03:14.04,Default,Fuyune,0,0,0,,I assumed the first stop was Matsue Station.
+Dialogue: 0,0:03:14.04,0:03:15.70,Default,Fuyune,0,0,0,,I'm glad there's a stop before it.
+Dialogue: 0,0:03:16.23,0:03:17.40,Default,Fuyune,0,0,0,,Wait.
+Dialogue: 0,0:03:17.40,0:03:20.86,Default,Sign,0,0,0,,{\fs16\shad0\fnArial\c&H6F7370&\3c&HFCFEFC&\pos(222,133)}Mihonoseki Terminal
+Dialogue: 0,0:03:17.40,0:03:20.86,Default,Sign,0,0,0,,{\fs10\shad0\fnArial\c&H6F7370&\3c&HFCFEFC&\pos(360,133)}Matsue Station / Kencho-mae
+Dialogue: 0,0:03:17.75,0:03:20.86,Default,Fuyune,0,0,0,,It also says "Kencho-mae"...
+Dialogue: 1,0:03:21.25,0:03:24.27,Default,Fuyune,0,0,0,,The stop where we jumped on the bus...
+Dialogue: 0,0:03:21.40,0:03:29.41,Default,Sign,0,0,0,,{\an8\fnArial\c&H3F3D47&\3c&HFAFBFF&\shad0\frz10.09\fs18\move(311,243,616,244,195,5033)}The stop where they jumped on the bus ->
+Dialogue: 0,0:03:24.16,0:03:29.41,Default,Sign,0,0,0,,{\an8\fnArial\c&H3F3D47&\3c&HFAFBFF&\shad0\frz10.09\fs18\move(297,7,454,7,21,2231)}Matsue Castle
+Dialogue: 1,0:03:24.27,0:03:26.56,Default,Fuyune,0,0,0,,There was the Shimane \NKencho Prefectural Office
+Dialogue: 0,0:03:25.91,0:03:29.41,Default,Sign,0,0,0,,{\an8\fnArial\c&H3F3D47&\3c&HFAFBFF&\shad0\fs18\frz14\move(283,3,295,1,23,440)}Shimane Kencho\NPrefectural Office
+Dialogue: 1,0:03:26.56,0:03:28.92,Default,Fuyune,0,0,0,,right next to Matsue Castle \Nat the bus stop we got on...
+Dialogue: 0,0:03:28.92,0:03:31.47,Default,Fuyune,0,0,0,,And the name of the stop was...
+Dialogue: 0,0:03:29.41,0:03:31.87,Default,Sign,0,0,0,,{\an8\c&HFCF5F5&\shad0\3c&H967C64&}Kokuho Matsuejo Kencho-mae
+Dialogue: 1,0:03:29.41,0:03:31.87,Default,Sign,0,0,0,,{\an8\c&HFCF5F5&\shad0\3c&HE9D591&\pos(320,20)\clip(178,34,460,46)}Kokuho Matsuejo Kencho-mae
+Dialogue: 0,0:03:31.87,0:03:34.83,Scene Name Signs,Sign,0,0,0,,{\b1\bord4\fs30\c&HFFFFFF&\3c&H000000&\pos(141,89)}Kokuho Matsuejo Kencho-mae
+Dialogue: 0,0:03:33.37,0:03:34.84,Default,Chika,0,0,0,,So that means...
+Dialogue: 0,0:03:34.83,0:03:40.07,Small Dark Purple Signs,Sign,0,0,0,,{\fs17\c&HD9385E&\3c&HFDECFC&\bord1.75\move(95,15,95,-36)}Matsue \NCastle
+Dialogue: 0,0:03:34.83,0:03:40.78,Small Dark Purple Signs,Sign,0,0,0,,{\move(326,20,326,-40)\frz18.23}Mihonoseki \Nbound
+Dialogue: 0,0:03:34.83,0:03:48.05,sign_5127_121_Sogo_Taiikukan_M,Sign,0,0,0,,{\fs17\move(460,150,458,20)\c&HD9385E&\3c&HFDECFC&\bord1.75}Sogo Taiikukan Mae
+Dialogue: 0,0:03:34.83,0:03:48.05,sign_5127_121_Sogo_Taiikukan_M,Sign,0,0,0,,{\fs17\c&HD9385E&\3c&HFDECFC&\bord1.75\move(84,258,84,132)}Kencho-mae
+Dialogue: 1,0:03:35.34,0:03:39.37,Default,Chika,0,0,0,,{\i1}The bus to Mihonoseki went through \NMatsue Station from somewhere
+Dialogue: 1,0:03:39.37,0:03:42.48,Default,Chika,0,0,0,,{\i1}and even passed in front of the castle.
+Dialogue: 0,0:03:42.07,0:03:48.05,sign_5127_121_Sogo_Taiikukan_M,Sign,0,0,0,,{\fs17\c&HD9385E&\3c&HFDECFC&\bord1.75\move(233,345,231,276,0,5968)}Matsue Station
+Dialogue: 1,0:03:42.48,0:03:44.84,Default,Chika,0,0,0,,{\i1}So we didn't need to run.\NWe could've taken our time
+Dialogue: 1,0:03:44.84,0:03:47.18,Default,Chika,0,0,0,,{\i1}leaving Matsue Castle and \Nwaited at the bus stop.
+Dialogue: 0,0:03:48.90,0:03:51.76,Default,Chika,0,0,0,,{\i1}All that rushing up until \Nnow was for nothing...
+Dialogue: 0,0:03:52.41,0:03:54.15,Default,Woman on Bus,0,0,0,,Don't worry about it.
+Dialogue: 0,0:03:56.06,0:04:00.24,Default,Chika,0,0,0,,You know, I wonder how far off-course we \Nwould've ended up if we'd stayed on that bus.
+Dialogue: 0,0:04:00.24,0:04:03.64,Default,Fuyune,0,0,0,,Who knows? Your guess is as good as mine.
+Dialogue: 1,0:04:03.64,0:04:04.74,Default,Narrator,0,0,0,,{\i1}Here's some advice!
+Dialogue: 0,0:04:03.74,0:04:10.45,Default,Sign,0,0,0,,{\an4\shad0\fnArial\pos(55,333)\c&H777857&\3c&HF8F8DE&}Advice
+Dialogue: 1,0:04:04.74,0:04:07.73,Default,Narrator,0,0,0,,{\i1}In hindsight, from now on, make \Nsure to properly check the routes
+Dialogue: 1,0:04:07.73,0:04:09.97,Default,Narrator,0,0,0,,{\i1}when taking an unfamiliar \Nbus while traveling.
+Dialogue: 0,0:04:10.45,0:04:11.52,sign_5127_121_Sogo_Taiikukan_M,Sign,0,0,0,,{\fs14\c&HD9385E&\3c&HFDECFC&\bord1.75\move(237,306,222,360,27,986)}Matsue Station
+Dialogue: 0,0:04:10.45,0:04:14.81,sign_5127_121_Sogo_Taiikukan_M,Sign,0,0,0,,{\fs14\c&HD9385E&\3c&HFDECFC&\bord1.75\move(367,104,307,339,27,4323)}Sogo Taiikukan Mae
+Dialogue: 0,0:04:10.45,0:04:15.23,sign_5127_121_Sogo_Taiikukan_M,Sign,0,0,0,,{\fs14\c&HD9385E&\3c&HFDECFC&\bord1.75\move(175,104,91,356,27,4740)}Matsue Castle (Kencho-mae)
+Dialogue: 1,0:04:11.11,0:04:15.21,Default,Narrator,0,0,0,,{\i1}They rode the bus for about an hour \Nfrom the Sogo Taiikukan Mae stop,
+Dialogue: 1,0:04:15.21,0:04:19.42,Default,Narrator,0,0,0,,{\i1}passing through Matsue Station and \Nthe Matsue Castle Kencho-mae stop.
+Dialogue: 0,0:04:15.50,0:04:19.42,Sloppy Map,Sign,0,0,0,,{\b1\fs30\move(271,15,250,149,24,3194)}Sloppy Map
+Dialogue: 0,0:04:19.42,0:04:22.13,Default,Sign,0,0,0,,{\an8\shad2\fnArial\c&HF3F4F1&\3c&HA8A7A7&\4c&H6F706D&}Mihonoseki Bus Terminal
+Dialogue: 0,0:04:21.79,0:04:23.80,Default,Chika,0,0,0,,I got a little motion sick.
+Dialogue: 0,0:04:23.80,0:04:25.38,Default,Fuyune,0,0,0,,We're almost there.
+Dialogue: 0,0:04:25.38,0:04:27.37,Sloppy Map,Sign,0,0,0,,{\b1\fs30\move(132,130,-100,130)}Sloppy
+Dialogue: 0,0:04:25.38,0:04:27.91,sign_5127_121_Sogo_Taiikukan_M,Sign,0,0,0,,{\fs15.5\c&HD9385E&\3c&HFFDBE6&\bord1.75\move(243,197,-75,196,29,2489)}Mihonoseki Terminal
+Dialogue: 0,0:04:25.38,0:04:30.71,Small Green Map Signs,Sign,0,0,0,,{\fs15.5\c&H80CD87&\3c&HC6F2CA&\bord1.75\move(663,264,-30,264,29,5326)}Tottori
+Dialogue: 0,0:04:25.95,0:04:28.73,Default,Narrator,0,0,0,,{\i1}Then they transferred to another \Nbus at Mihonoseki Terminal
+Dialogue: 0,0:04:28.62,0:04:31.60,Sloppy Map,Sign,0,0,0,,{\b1\fs30\move(707,205,386,205,0,2961)}Map
+Dialogue: 0,0:04:28.73,0:04:31.01,Default,Narrator,0,0,0,,{\i1}and rode on it for another twenty minutes.
+Dialogue: 0,0:04:35.45,0:04:37.33,Default,Fuyune,0,0,0,,How lovely!
+Dialogue: 0,0:04:39.22,0:04:41.45,Default,Chika,0,0,0,,It's so pleasant.
+Dialogue: 0,0:04:42.45,0:04:44.07,Default,Fuyune,0,0,0,,Yeah.
+Dialogue: 0,0:04:44.69,0:04:47.20,sign_6802_156_Kaisen_Goyosui,Sign,0,0,0,,Kaisen Goyosui
+Dialogue: 0,0:04:47.20,0:04:53.41,sign_6802_156_Kaisen_Goyosui,Sign,0,0,0,,{\c&H303531&\3c&HC0C1C2&\b1}Miho Shrine
+Dialogue: 0,0:04:49.36,0:04:51.28,Default,Fuyune,0,0,0,,It's Miho Shrine!
+Dialogue: 0,0:04:51.28,0:04:53.41,Default,Chika,0,0,0,,What a beautiful name.
+Dialogue: 0,0:05:03.05,0:05:15.02,Scene Name Signs,Sign,0,0,0,,{\bord1.75\pos(486,29)}Miho Shrine
+Dialogue: 0,0:05:03.70,0:05:05.11,Default,Narrator,0,0,0,,{\i1}Miho Shrine.
+Dialogue: 0,0:05:05.54,0:05:09.50,Default,Narrator,0,0,0,,{\i1}It's an ancient shrine deeply \Nconnected to Izumo-Taisha,
+Dialogue: 0,0:05:09.50,0:05:14.29,Default,Narrator,0,0,0,,{\i1}enshrining the consort and son of \NOkuninushi, the deity of Izumo-Taisha.
+Dialogue: 0,0:05:15.36,0:05:19.02,Default,Narrator,0,0,0,,{\i1}The son deity is called Kotoshironushi, \Nand he is commonly known
+Dialogue: 0,0:05:19.02,0:05:22.73,Default,Narrator,0,0,0,,{\i1}and affectionately worshiped as Ebisu-sama.
+Dialogue: 0,0:05:25.61,0:05:27.20,Default,Chika,0,0,0,,{\i1}Come to think of it...
+Dialogue: 0,0:05:27.69,0:05:32.54,Default,Chika,0,0,0,,{\i1}The bus fiasco distracted me, \Nbut I wonder if Riri-san ever responded.
+Dialogue: 0,0:05:36.61,0:05:38.87,Flashback,Fuyune,0,0,0,,I'll be patient and wait.
+Dialogue: 0,0:05:39.89,0:05:42.72,Default,Chika,0,0,0,,{\i1}Come on, Riri-san. What are you doing?
+Dialogue: 0,0:05:43.47,0:05:48.71,Default,Chika,0,0,0,,{\i1}If these two ended up having a falling-out, \Nthat would be really sad.
+Dialogue: 0,0:06:00.97,0:06:03.97,Default,Chika,0,0,0,,{\i1}I underestimated their \Nfight over whether it's okay
+Dialogue: 0,0:06:03.97,0:06:06.82,Default,Chika,0,0,0,,{\i1}to pour cream stew over rice or not...
+Dialogue: 0,0:06:06.82,0:06:08.82,Scene Name Signs,Sign,0,0,0,,{\fs20\bord1.75\pos(86,273)}An auspicious place where water springs from the mountains
+Dialogue: 0,0:06:09.47,0:06:13.65,Default,Chika,0,0,0,,{\i1}Maybe it's actually a much more \Nserious issue than I thought.
+Dialogue: 0,0:06:15.07,0:06:17.03,Default,Fuyune,0,0,0,,Wait up, Chi-chan!
+Dialogue: 0,0:06:25.67,0:06:27.13,Default,Chika,0,0,0,,Riri-san?!
+Dialogue: 0,0:06:25.67,0:06:27.13,Default,Fuyune,0,0,0,,Riri-chan?!
+Dialogue: 0,0:06:27.45,0:06:30.89,Default,Riri,0,0,0,,Hey... Keep it down, you two.
+Dialogue: 0,0:06:30.89,0:06:32.33,Default,Riri,0,0,0,,We're at a shrine.
+Dialogue: 0,0:06:35.82,0:06:38.06,Default,Chika,0,0,0,,You surprised me.
+Dialogue: 0,0:06:38.06,0:06:39.92,Default,Chika,0,0,0,,But why?! Why are you here?
+Dialogue: 0,0:06:40.49,0:06:42.62,Default,Riri,0,0,0,,What do you mean?
+Dialogue: 0,0:06:43.53,0:06:45.44,Default,Riri,0,0,0,,I read Fuyune's manga, of course.
+Dialogue: 0,0:06:46.86,0:06:49.72,Default,Riri,0,0,0,,I couldn't stay put. I had to come.
+Dialogue: 0,0:06:53.36,0:06:55.56,Default,Riri,0,0,0,,I wanted to surprise you...
+Dialogue: 0,0:06:56.08,0:07:24.13,sign_9952_189_Shizuoka,Sign,0,0,0,,{\pos(168,271)}Sakaiminato
+Dialogue: 0,0:06:56.08,0:07:24.13,Default,Sign,0,0,0,,{\shad0\c&H4F2B5F&\3c&HFFFFFF&\fs20\bord1.75\pos(138,307)}Rush
+Dialogue: 0,0:06:56.08,0:07:27.57,sign_9952_189_Shizuoka,Sign,0,0,0,,{\pos(216,250)}Okayama
+Dialogue: 0,0:06:56.08,0:07:27.57,sign_9952_189_Shizuoka,Sign,0,0,0,,{\pos(203,204)}Yonago
+Dialogue: 0,0:06:56.08,0:07:27.57,Default,Sign,0,0,0,,{\shad0\c&H4F2B5F&\3c&HFFFFFF&\fs20\bord1.75\pos(231,307)}Rush
+Dialogue: 0,0:06:56.08,0:07:27.57,Default,Sign,0,0,0,,{\shad0\c&H4F2B5F&\3c&HFFFFFF&\fs20\bord1.75\pos(346,296)}Rush
+Dialogue: 0,0:06:56.08,0:07:27.57,Default,Sign,0,0,0,,{\shad0\c&H4F2B5F&\3c&HFFFFFF&\fs20\bord1.75\pos(429,306)}Rush
+Dialogue: 0,0:06:56.08,0:07:27.57,Default,Sign,0,0,0,,{\shad0\c&H4F2B5F&\3c&HFFFFFF&\fs20\bord1.75\pos(498,296)}Rush
+Dialogue: 0,0:06:56.08,0:07:27.57,sign_9952_188_Tokyo,Sign,0,0,0,,{\pos(571,178)}Tokyo
+Dialogue: 0,0:06:56.08,0:07:27.57,sign_9952_189_Shizuoka,Sign,0,0,0,,Shizuoka
+Dialogue: 0,0:06:56.08,0:07:27.57,sign_9952_189_Shizuoka,Sign,0,0,0,,{\pos(436,272)}Hamamatsu
+Dialogue: 0,0:06:56.08,0:07:27.57,sign_9952_189_Shizuoka,Sign,0,0,0,,{\pos(401,221)}Nagoya
+Dialogue: 0,0:06:56.08,0:07:27.57,sign_9952_189_Shizuoka,Sign,0,0,0,,{\pos(290,250)}Kobe
+Dialogue: 0,0:06:56.80,0:06:59.54,Default,Riri,0,0,0,,{\an8}So I got on the first Shinkansen.
+Dialogue: 0,0:06:59.54,0:07:01.67,Default,Riri,0,0,0,,{\an8}This was the fastest I could make it here.
+Dialogue: 0,0:07:01.67,0:07:04.71,Default,Narrator,0,0,0,,{\i1\an8}Departed Tokyo Station at 6:33 AM
+Dialogue: 0,0:07:04.71,0:07:08.09,Default,Narrator,0,0,0,,{\i1\an8}on the Nozomi No. 5 Tokaido\NShinkansen bound for Hakata.
+Dialogue: 0,0:07:08.65,0:07:10.47,Default,Narrator,0,0,0,,{\i1\an8}Arrived at Okayama Station at 9:46 AM,
+Dialogue: 0,0:07:10.47,0:07:11.98,Default,Narrator,0,0,0,,{\i1\an8}departed same station at 10:13 AM \Non the Yakumo No. 7 Limited Express
+Dialogue: 0,0:07:11.98,0:07:12.96,Default,Narrator,0,0,0,,{\i1\an8}on the Hakubi Line bound for Izumo.
+Dialogue: 0,0:07:12.96,0:07:13.84,Default,Narrator,0,0,0,,{\i1\an8}Arrived at Yonago Station at 12:25 PM, \Ndeparted Yonago at 12:37 PM
+Dialogue: 0,0:07:13.84,0:07:14.73,Default,Narrator,0,0,0,,{\i1\an8}on the Sakaiminato Line local \Ntrain bound for Sakaiminato.
+Dialogue: 0,0:07:14.73,0:07:15.61,Default,Narrator,0,0,0,,{\i1\an8}Arrived at Sakaiminato Station at 1:24 PM  \Nand took a taxi from the station taxi stand
+Dialogue: 0,0:07:15.61,0:07:15.96,Default,Narrator,0,0,0,,{\i1\an8}departing at 1:30 PM. Arrived \Nat Miho Shrine at 1:56 PM.
+Dialogue: 0,0:07:15.96,0:07:18.03,Default,Narrator,0,0,0,,{\i1\an8}It is now 2:06 PM.
+Dialogue: 0,0:07:18.03,0:07:20.83,Default,Narrator,0,0,0,,{\i1\an8}Total travel distance is \Nabout 800 kilometers.
+Dialogue: 0,0:07:20.83,0:07:23.86,Default,Narrator,0,0,0,,{\i1\an8}Total travel time is \Napproximately 7.5 hours.
+Dialogue: 0,0:07:24.42,0:07:27.22,Default,Chika,0,0,0,,{\an8}You really couldn't stay put!
+Dialogue: 0,0:07:27.94,0:07:31.44,Default,Chika,0,0,0,,But how did you figure \Nout that we were here?
+Dialogue: 0,0:07:31.44,0:07:36.11,Default,Riri,0,0,0,,I read in Fuyune's manga that you \Ntwo went to Izumo-Taisha yesterday.
+Dialogue: 0,0:07:36.68,0:07:38.72,Default,Riri,0,0,0,,I knew it was a long shot.
+Dialogue: 0,0:07:39.32,0:07:44.25,Default,Riri,0,0,0,,But you know how they say, "Visiting only \NIzumo-Taisha would be a one-sided pilgrimage"?
+Dialogue: 0,0:07:45.50,0:07:46.95,Scene Name Signs,Sign,0,0,0,,{\bord1.75)\3c&HC3B5B9&\pos(32,83)}Blush
+Dialogue: 0,0:07:45.50,0:07:46.95,Scene Name Signs,Sign,0,0,0,,{\bord1.75)\3c&HC3B5B9&\pos(466,84)}Blush
+Dialogue: 0,0:07:48.11,0:07:48.89,Default,Riri,0,0,0,,What?
+Dialogue: 0,0:07:49.46,0:07:52.63,sign_11232_222_Western_Sea_Rout,Sign,0,0,0,,Western Sea Route Mihonoseki\N{\fs27}Aoishidatami Street
+Dialogue: 0,0:07:53.42,0:07:56.64,Default,Sign,0,0,0,,{\an9\bord2\shad0\b1\fnTimes New Roman\fs18\pos(557,31)\c&H25323C&\3c&HA6B1C1&}The soft patter\NBlue stone pavement\NIn autumn rain\N-Musei
+Dialogue: 0,0:07:53.42,0:07:56.64,Default,Sign,0,0,0,,{\an9\bord2\shad0\b1\fnTimes New Roman\fs18\c&H25323C&\3c&HA6B1C1&\pos(386,31)}The first shower of fall\NSuddenly colors them blue\NThe pavement of stone\N-Unknown
+Dialogue: 0,0:07:54.60,0:07:56.63,Default,Riri,0,0,0,,When you visit both Miho \NShrine and Izumo-Taisha,
+Dialogue: 0,0:07:57.08,0:08:01.11,Default,Riri,0,0,0,,it brings even greater blessings. \NDid you come here not knowing that?
+Dialogue: 0,0:08:01.11,0:08:04.35,Default,Chika,0,0,0,,Well... I just wanted to explore \Nthe edge of the prefecture.
+Dialogue: 0,0:08:03.37,0:08:04.35,Default,Fuyune,0,0,0,,{\an8}Yup, yup.
+Dialogue: 0,0:08:05.85,0:08:08.07,Default,Riri,0,0,0,,That sounds like your kind \Nof journey, Chika-chan.
+Dialogue: 0,0:08:11.25,0:08:15.25,Default,Chika,0,0,0,,And you know what?! We almost \Ndidn't even make it here!
+Dialogue: 0,0:08:15.24,0:08:21.95,Default,Sign,0,0,0,,{\b1\fnTimes New Roman\shad0\fs16\frz356.6\pos(235,127)\c&H47443F&\3c&HD4CAC6&}Sake
+Dialogue: 0,0:08:15.74,0:08:20.16,Default,Chika,0,0,0,,We got on the wrong bus, \Nand a very nice lady helped us out!
+Dialogue: 0,0:08:20.53,0:08:21.95,Default,Riri,0,0,0,,Really?
+Dialogue: 0,0:08:22.42,0:08:25.45,Default,Riri,0,0,0,,Then it's a bit of a miracle that \Nwe ran into each other here.
+Dialogue: 0,0:08:25.80,0:08:30.45,Default,Riri,0,0,0,,I wonder if that lady was guided by \Nthe gods to bring us together here.
+Dialogue: 0,0:08:30.91,0:08:32.53,Default,Chika,0,0,0,,By the gods...
+Dialogue: 0,0:08:33.84,0:08:35.19,Default,Fuyune,0,0,0,,Riri-chan...
+Dialogue: 0,0:08:38.94,0:08:40.09,Default,Chika,0,0,0,,Kitty!
+Dialogue: 0,0:08:43.22,0:08:45.36,Default,Chika,0,0,0,,There, there.
+Dialogue: 0,0:08:46.02,0:08:47.80,Default,Chika,0,0,0,,You're such a good kitty.
+Dialogue: 0,0:08:57.40,0:08:59.02,Default,Riri,0,0,0,,I was feeling the same way.
+Dialogue: 0,0:09:00.73,0:09:04.83,Default,Riri,0,0,0,,I wasn't thinking clearly, \Nfighting over whether it's okay
+Dialogue: 0,0:09:04.83,0:09:06.84,Default,Riri,0,0,0,,to pour cream stew over rice or not.
+Dialogue: 0,0:09:09.76,0:09:11.28,Default,Chika,0,0,0,,{\i1}Last night...
+Dialogue: 0,0:09:12.01,0:09:15.05,Flashback,Fuyune,0,0,0,,Yeah, because that time...
+Dialogue: 0,0:09:16.24,0:09:18.52,Flashback,Chika,0,0,0,,{\i1}Fuyu-nee's on a roll.
+Dialogue: 0,0:09:18.01,0:09:20.97,Default,Sign,0,0,0,,{\an7\shad0\c&H616562&\3c&HFEFFFD&}Yeah...
+Dialogue: 0,0:09:18.52,0:09:19.83,Flashback,Fuyune,0,0,0,,You said...
+Dialogue: 0,0:09:19.83,0:09:20.73,Flashback,Fuyune,0,0,0,,That... Yeah.
+Dialogue: 0,0:09:21.63,0:09:24.94,Flashback,Fuyune,0,0,0,,I wasn't thinking clearly...
+Dialogue: 0,0:09:25.88,0:09:27.22,Flashback,Fuyune,0,0,0,,But...
+Dialogue: 0,0:09:28.18,0:09:31.03,Default,Riri,0,0,0,,But I can say this now.
+Dialogue: 0,0:09:31.58,0:09:32.86,Default,Fuyune,0,0,0,,Riri-chan...
+Dialogue: 0,0:09:33.30,0:09:34.53,Default,Riri,0,0,0,,Fuyune...
+Dialogue: 0,0:09:35.32,0:09:37.44,Default,Fuyune/Riri,0,0,0,,As long as I can be with you...
+Dialogue: 0,0:09:39.10,0:09:40.86,Default,Fuyune/Riri,0,0,0,,Either is fine.
+Dialogue: 0,0:09:58.84,0:10:01.22,Default,Riri,0,0,0,,Thank you so much for your manga.
+Dialogue: 0,0:10:01.67,0:10:03.91,Default,Fuyune,0,0,0,,Really, it's fine.
+Dialogue: 0,0:10:03.91,0:10:05.40,Default,Riri,0,0,0,,Don't cry.
+Dialogue: 0,0:10:08.52,0:10:11.91,Default,Chika,0,0,0,,It really did bring a greater blessing...
+Dialogue: 0,0:10:11.91,0:10:14.35,Default,Chika,0,0,0,,I'm totally third-wheeling it right now.
+Dialogue: 0,0:10:14.68,0:10:16.93,Default,Riri,0,0,0,,That sounded like something \Nan old man would say.
+Dialogue: 0,0:10:16.93,0:10:17.89,Default,Fuyune,0,0,0,,Yeah.
+Dialogue: 0,0:10:17.89,0:10:19.07,Default,Chika,0,0,0,,What?!
+Dialogue: 0,0:10:19.99,0:10:21.25,Default,Chika,0,0,0,,Then...
+Dialogue: 0,0:10:21.25,0:10:24.75,Default,Chika,0,0,0,,Let me join in, too!
+Dialogue: 0,0:10:32.84,0:10:34.81,Default,Riri,0,0,0,,It's really hard to walk like this.
+Dialogue: 0,0:10:34.81,0:10:37.16,Default,Chika,0,0,0,,Come on, just this once.
+Dialogue: 0,0:10:37.16,0:10:39.20,Default,Fuyune,0,0,0,,It's just fine.
+Dialogue: 0,0:10:40.01,0:10:41.92,Default,Riri,0,0,0,,Now I can fully enjoy my sake.
+Dialogue: 0,0:10:41.92,0:10:42.80,Default,Fuyune,0,0,0,,What?
+Dialogue: 0,0:10:42.80,0:10:44.67,Default,Chika,0,0,0,,You haven't had a drink yet?
+Dialogue: 0,0:10:44.67,0:10:46.94,Default,Riri,0,0,0,,Well, I guess it's kinda \Nlike a hopeful gesture.
+Dialogue: 0,0:10:46.94,0:10:49.76,Default,Riri,0,0,0,,With the situation with Fuyune, you know...
+Dialogue: 0,0:10:49.76,0:10:54.68,Default,Chika,0,0,0,,Riri-san, you love romantic things \Nlike being guided by gods,
+Dialogue: 0,0:10:54.68,0:10:56.64,Default,Chika,0,0,0,,hopeful gestures, and surprises.
+Dialogue: 0,0:10:56.64,0:10:58.80,Default,Chika,0,0,0,,You joined that Ise journey for me, too.
+Dialogue: 0,0:11:00.94,0:11:02.40,Default,Riri,0,0,0,,That's not true.
+Dialogue: 0,0:11:02.74,0:11:04.36,Default,Chika,0,0,0,,Oh... huh?
+Dialogue: 0,0:11:04.36,0:11:07.36,Default,Chika,0,0,0,,{\i1}Shoot. Did I just tick her off?
+Dialogue: 0,0:11:07.36,0:11:09.83,Default,Fuyune,0,0,0,,Chi-chan, don't worry.
+Dialogue: 0,0:11:10.21,0:11:12.42,Default,Fuyune,0,0,0,,She's just really embarrassed right now.
+Dialogue: 0,0:11:12.42,0:11:13.82,Default,Chika,0,0,0,,She is?!
+Dialogue: 0,0:11:14.31,0:11:15.80,Default,Riri,0,0,0,,I let my guard down.
+Dialogue: 0,0:11:16.24,0:11:19.16,Default,Fuyune,0,0,0,,When we got close as friends,
+Dialogue: 0,0:11:19.16,0:11:25.59,Default,Fuyune,0,0,0,,she said things like, "Maybe this was \Nmeant to be," and I was like, "Oh!"
+Dialogue: 0,0:11:25.59,0:11:28.75,Default,Fuyune,0,0,0,,She loves romantic stuff.
+Dialogue: 0,0:11:28.75,0:11:30.89,Default,Chika,0,0,0,,Of course! She's a shojo manga artist!
+Dialogue: 0,0:11:29.97,0:11:31.74,Default,Riri,0,0,0,,Come on, let's get going!
+Dialogue: 0,0:11:31.74,0:11:33.48,Default,Riri,0,0,0,,I can hear you, you know!
+Dialogue: 0,0:11:33.48,0:11:34.77,Default,Chika,0,0,0,,Okay!
+Dialogue: 0,0:11:39.69,0:11:43.15,Default,Sign,0,0,0,,{\an8\fnArial\shad0\b1\c&HDBDBDB&\3c&H7A7C7C&}Mihonoseki Lighthouse{\b0}\N{\c&H564545&\3c&HFAF9F4&}Mihonoseki Lighthouse Buffet
+Dialogue: 0,0:11:40.73,0:11:42.73,Default,Chika,0,0,0,,{\i1}We finally made it!
+Dialogue: 0,0:11:44.53,0:11:46.57,Default,Chika,0,0,0,,{\i1}The easternmost edge of Shimane!
+Dialogue: 0,0:11:53.49,0:11:54.83,Default,Chika,0,0,0,,We're here!
+Dialogue: 0,0:11:55.29,0:11:57.04,Default,Fuyune,0,0,0,,Yup, we're here!
+Dialogue: 0,0:11:57.04,0:11:58.64,Default,Fuyune,0,0,0,,Yeah, it's coming!
+Dialogue: 0,0:11:58.64,0:12:00.68,Default,Fuyune,0,0,0,,Something's coming to me!
+Dialogue: 0,0:12:08.88,0:12:11.47,Default,Fuyune,0,0,0,,Something like that could be good!
+Dialogue: 0,0:12:11.47,0:12:13.36,Default,Chika,0,0,0,,Fuyu-nee's back in the groove!
+Dialogue: 0,0:12:13.74,0:12:15.06,Default,Riri,0,0,0,,Oh, come on.
+Dialogue: 0,0:12:15.56,0:12:19.29,Default,Riri,0,0,0,,It's fine to let your imagination run \Nwild, but don't mess up your hair.
+Dialogue: 0,0:12:19.29,0:12:20.51,Default,Fuyune,0,0,0,,Huh?
+Dialogue: 0,0:12:20.51,0:12:21.85,Default,Riri,0,0,0,,Come over here.
+Dialogue: 0,0:12:22.27,0:12:23.27,Default,Fuyune,0,0,0,,Help me.
+Dialogue: 0,0:12:24.94,0:12:27.24,Default,Riri,0,0,0,,If you don't take care of your \Nhair, it'll get damaged.
+Dialogue: 0,0:12:27.75,0:12:32.15,Default,Fuyune,0,0,0,,Riri-chan, that's the comb I got you \Nas a souvenir from Kyoto, right?
+Dialogue: 0,0:12:32.15,0:12:35.19,Default,Riri,0,0,0,,It's pretty much your comb now.
+Dialogue: 0,0:12:36.05,0:12:39.42,Default,Chika,0,0,0,,{\i1}I'm so glad they were able to make up.
+Dialogue: 0,0:12:51.63,0:12:55.27,Default,Chika,0,0,0,,{\i1}I want to incorporate this \Nfeeling into the one-off.
+Dialogue: 0,0:12:56.27,0:12:59.81,Default,Chika,0,0,0,,{\i1}Two good friends fight \Nover something small...
+Dialogue: 0,0:12:59.81,0:13:02.99,Default,Chika,0,0,0,,{\i1}Then they take a trip \Nas a way to reconcile...
+Dialogue: 0,0:13:03.90,0:13:08.09,Default,Chika,0,0,0,,{\i1}If I can portray more genuine \Nemotions from relatable characters,
+Dialogue: 0,0:13:08.09,0:13:11.39,Default,Chika,0,0,0,,{\i1}readers might be able to \Nconnect with them better!
+Dialogue: 0,0:13:14.67,0:13:17.77,Default,Riri,0,0,0,,They say the god went fishing \Non that island right there.
+Dialogue: 0,0:13:17.77,0:13:19.81,Default,Fuyune,0,0,0,,What can you catch?
+Dialogue: 0,0:13:19.81,0:13:22.58,Default,Riri,0,0,0,,{\an8}Since it's Ebisu-sama, maybe sea bream?
+Dialogue: 0,0:13:21.65,0:13:24.91,Default,Chika,0,0,0,,{\i1}Oh, it's hitting me all of a sudden.
+Dialogue: 0,0:13:24.91,0:13:26.13,Default,Chika,0,0,0,,{\i1}I'm feeling that sensation!
+Dialogue: 0,0:13:26.93,0:13:29.30,Default,Chika,0,0,0,,{\i1}I can't wait to work on my manga!
+Dialogue: 0,0:13:29.59,0:13:32.10,sign_19387_321_Mihonoseki_Light,Sign,0,0,0,,{\3c&HFDFCFB&}Mihonoseki Lighthouse Buffet
+Dialogue: 0,0:13:33.22,0:13:35.55,Default,Riri,0,0,0,,The view from here is nice, too.
+Dialogue: 0,0:13:36.56,0:13:39.77,Scene Name Signs,Sign,0,0,0,,{\bord1.75)\pos(235,249)}Mihonoseki Curry
+Dialogue: 0,0:13:37.50,0:13:39.76,Default,Chika/Fuyune/Riri,0,0,0,,{\an8}Let's eat!
+Dialogue: 0,0:13:42.20,0:13:44.13,Default,Riri,0,0,0,,This curry's delicious.
+Dialogue: 0,0:13:44.13,0:13:47.26,Default,Fuyune,0,0,0,,Yeah, it's so good.
+Dialogue: 0,0:13:47.26,0:13:50.25,Default,Riri,0,0,0,,So after this, I'm planning \Non visiting Izumo-Taisha.
+Dialogue: 0,0:13:50.73,0:13:53.17,Default,Riri,0,0,0,,I want to complete my pilgrimage, too.
+Dialogue: 0,0:13:53.17,0:13:55.01,Default,Fuyune,0,0,0,,Okay.
+Dialogue: 0,0:13:55.01,0:13:56.72,Default,Fuyune,0,0,0,,Oh, yeah.
+Dialogue: 0,0:13:56.72,0:14:03.46,Default,Fuyune,0,0,0,,The nodoguro at Izumo-Taisha \Nmade me go like this.
+Dialogue: 0,0:14:01.94,0:14:03.46,Default,Riri,0,0,0,,{\an8}Give me the short version.
+Dialogue: 0,0:14:03.46,0:14:06.89,Default,Chika,0,0,0,,{\i1}I wonder if Fuyu-nee's joining her, too.
+Dialogue: 0,0:14:04.16,0:14:07.16,Default,Fuyune,0,0,0,,{\an8}Um, the Sea of Japan was like...
+Dialogue: 0,0:14:07.78,0:14:10.86,Default,Chika,0,0,0,,{\i1}They were finally able to reconcile...
+Dialogue: 0,0:14:10.86,0:14:12.31,Default,Chika,0,0,0,,{\i1}But...
+Dialogue: 0,0:14:13.13,0:14:14.21,Default,Chika,0,0,0,,{\i1}What should I do?
+Dialogue: 0,0:14:14.21,0:14:16.50,Default,Chika,0,0,0,,{\i1}I want to work on my manga,
+Dialogue: 0,0:14:16.50,0:14:20.97,Default,Chika,0,0,0,,{\i1}but I don't want to disrupt the \Npeace by leaving without them...
+Dialogue: 0,0:14:20.97,0:14:24.28,Default,Fuyune,0,0,0,,Well, I'll head back home with Chi-chan, then.
+Dialogue: 0,0:14:24.28,0:14:25.06,Default,Chika,0,0,0,,What?!
+Dialogue: 0,0:14:25.06,0:14:26.86,Default,Riri,0,0,0,,Yeah, that sounds good.
+Dialogue: 0,0:14:26.86,0:14:28.27,Default,Chika,0,0,0,,Fuyu-nee...
+Dialogue: 0,0:14:28.27,0:14:28.99,Default,Fuyune,0,0,0,,Chi-chan.
+Dialogue: 0,0:14:29.56,0:14:32.48,Default,Fuyune,0,0,0,,You were just in your \Nimaginary world, right?
+Dialogue: 0,0:14:32.48,0:14:37.90,Default,Fuyune,0,0,0,,I bet you want to work on your manga now \Nthat you've fully recharged on this trip.
+Dialogue: 0,0:14:37.90,0:14:39.13,Default,Chika,0,0,0,,Am I that easy to read?!
+Dialogue: 0,0:14:39.92,0:14:42.06,Default,Fuyune,0,0,0,,It's a good thing.
+Dialogue: 0,0:14:42.06,0:14:45.09,Default,Fuyune,0,0,0,,Going on a journey gives you that \Nstimulation you need, right?
+Dialogue: 0,0:14:45.09,0:14:48.82,Default,Chika,0,0,0,,Yes! I'm suddenly filled \Nwith the urge to create!
+Dialogue: 0,0:14:49.21,0:14:54.66,Default,Riri,0,0,0,,You looked just like Fuyune when you \Nwere letting your imagination run wild.
+Dialogue: 0,0:14:55.10,0:14:56.27,Default,Fuyune,0,0,0,,What?
+Dialogue: 0,0:14:56.27,0:14:58.23,Default,Fuyune,0,0,0,,I thought she looked just \Nlike you, Riri-chan,
+Dialogue: 0,0:14:58.23,0:15:01.49,Default,Fuyune,0,0,0,,when she was brainstorming and \Ndrawing in her sketchbook.
+Dialogue: 0,0:15:01.71,0:15:04.49,Default,Riri,0,0,0,,No, no. What are you saying, Kojiya-sensei?
+Dialogue: 0,0:15:04.49,0:15:06.65,Default,Fuyune,0,0,0,,I'm telling you, Tenkubashi-sensei.
+Dialogue: 0,0:15:07.57,0:15:13.22,Default,Riri,0,0,0,,Well, I fulfilled my deadline \Nyesterday, so I'm gonna take my time.
+Dialogue: 0,0:15:13.22,0:15:15.58,Default,Fuyune,0,0,0,,Hey! No fair!
+Dialogue: 0,0:15:27.27,0:15:30.92,Default,Chika,0,0,0,,Riri-san, you have to visit this \None place close to Izumo-Taisha!
+Dialogue: 0,0:15:30.92,0:15:32.93,Default,Riri,0,0,0,,Oh, what is it? A sake brewery?
+Dialogue: 0,0:15:32.93,0:15:35.17,Default,Chika,0,0,0,,No! It's ice cream!
+Dialogue: 0,0:15:35.17,0:15:37.93,Default,Fuyune,0,0,0,,Gosh, Riri-chan. That's all you think about.
+Dialogue: 0,0:15:42.49,0:15:44.36,Default,Chika,0,0,0,,I'm home!
+Dialogue: 0,0:15:46.32,0:15:47.50,Default,Chika,0,0,0,,All right.
+Dialogue: 0,0:15:51.24,0:15:56.85,Default,Chika,0,0,0,,"I couldn't relax today, either..."
+Dialogue: 0,0:15:58.63,0:16:02.43,Default,Chika,0,0,0,,"Maybe I can ask her now..."
+Dialogue: 0,0:16:05.08,0:16:07.54,Default,Sign,0,0,0,,{\frz22.61\fs12\pos(261,93)\shad0\fnArial\bord0\c&HE8E9E5&}Call from
+Dialogue: 0,0:16:05.08,0:16:07.54,Default,Sign,0,0,0,,{\fs12\shad0\fnArial\bord0\c&HE8E9E5&\pos(274,120)\frz22.95}Maoh Editor
+Dialogue: 0,0:16:05.08,0:16:07.54,Default,Sign,0,0,0,,{\fs12\shad0\fnArial\bord0\c&HE8E9E5&\pos(297,168)\b1\frz23.13}Yoshimoto-san
+Dialogue: 0,0:16:05.44,0:16:06.97,Default,Chika,0,0,0,,It's Yoshimoto-san.
+Dialogue: 0,0:16:08.52,0:16:10.00,Default,Chika,0,0,0,,Hello?
+Dialogue: 0,0:16:10.00,0:16:13.42,Default,Yoshimoto,0,0,0,,Hey, Suzugamori-kun. How are you?
+Dialogue: 0,0:16:13.42,0:16:16.59,Default,Yoshimoto,0,0,0,,So, I've got a rush project you might like...
+Dialogue: 0,0:16:16.59,0:16:17.35,Default,Chika,0,0,0,,{\i1}Huh?
+Dialogue: 0,0:16:17.59,0:16:22.46,Default,Yoshimoto,0,0,0,,{\i1}The artist who does the travel manga for the \Nmain {\i0}Maoh{\i1} magazine couldn't go on a research trip,
+Dialogue: 0,0:16:22.46,0:16:25.43,Default,Yoshimoto,0,0,0,,{\i1}so the series will likely be on \Nbreak for next month's issue.
+Dialogue: 0,0:16:26.20,0:16:31.08,Default,Yoshimoto,0,0,0,,So, since there's gonna be an opening, \NI was thinking about your one-off.
+Dialogue: 0,0:16:31.74,0:16:33.34,Default,Yoshimoto,0,0,0,,{\i1}Can you do all the revisions now?
+Dialogue: 0,0:16:34.75,0:16:36.22,Default,Chika,0,0,0,,What?!
+Dialogue: 0,0:16:43.12,0:16:45.62,Default,Sign,0,0,0,,{\an8\fs40\fnTahoma\shad0\c&H3F423F&\3c&HFEFFFD&}Special One-Off
+Dialogue: 0,0:16:45.62,0:16:47.24,Manga Typesetting,Sign,0,0,0,,{\frz17.2\3c&HFBFCFB&}Sigh...
+Dialogue: 0,0:16:45.62,0:16:47.24,Manga Typesetting,Sign,0,0,0,,{\c&H515556&\pos(172,238)\frz21.01}At the \Nlibrary \Nafter \Nschool.
+Dialogue: 0,0:16:49.20,0:16:51.09,Manga Typesetting,Sign,0,0,0,,{\fad(1203,1)\frz18.98\pos(417,74)\c&H515556&\3c&HF5F5F5&}Passing \Nthe \Ntime
+Dialogue: 0,0:16:49.20,0:16:51.09,Manga Typesetting 2 lines,Sign,0,0,0,,{\fad(1203,1)\pos(186,122)\frz19.33\3c&HFDFEFE&}quietly reading books\Nby myself...
+Dialogue: 0,0:16:49.20,0:16:51.09,Manga Typesetting,Sign,0,0,0,,{\fad(1203,1)\c&H515556&\3c&HF5F5F5&\pos(430,204)\frz25.87}Tap
+Dialogue: 0,0:16:49.20,0:16:51.09,Manga Typesetting,Sign,0,0,0,,{\fad(1203,1)\c&H515556&\3c&HF5F5F5&\pos(401,267)\frz31.74}Tap
+Dialogue: 0,0:16:49.20,0:16:51.09,Manga Typesetting,Sign,0,0,0,,{\fad(1203,1)\c&H515556&\3c&HF5F5F5&\frz20.47\pos(202,203)}Slam
+Dialogue: 0,0:16:49.20,0:16:51.09,Manga Typesetting 2 lines,Sign,0,0,0,,{\fad(1203,1)\c&H515556&\3c&HF5F5F5&\fs10\pos(251,262)\frz350.4}Takahashi
+Dialogue: 0,0:16:49.20,0:16:51.09,Manga Typesetting 2 lines,Sign,0,0,0,,{\fad(1203,1)\c&H515556&\3c&HF5F5F5&\frz16\an8\pos(491,198)}...used\Nto be
+Dialogue: 0,0:16:49.20,0:16:51.09,Manga Typesetting 2 lines,Sign,0,0,0,,{\fad(1203,1)\c&H515556&\3c&HFDFEFE&\pos(338,240)\frz17.31}my favorite\Nthing to do.
+Dialogue: 0,0:16:49.20,0:16:51.09,Manga Typesetting 2 lines,Sign,0,0,0,,{\fad(1203,1)\frz18.98\c&H515556&\3c&HFDFEFE&\pos(162,313)}Yo!
+Dialogue: 0,0:16:51.09,0:16:54.16,Manga Typesetting,Sign,0,0,0,,{\3c&HFBFCFB&\pos(327,76)}Sigh...
+Dialogue: 0,0:16:51.09,0:16:54.16,Manga Typesetting,Sign,0,0,0,,{\c&H515556&\pos(189,111)}At the \Nlibrary \Nafter \Nschool.
+Dialogue: 0,0:16:51.09,0:16:54.16,Manga Typesetting,Sign,0,0,0,,{\3c&HFBFCFB&\pos(169,243)}Flip
+Dialogue: 0,0:16:52.89,0:16:54.71,Default,Sakamoto,0,0,0,,{\i1}At the library after school...
+Dialogue: 0,0:16:55.12,0:17:00.34,Default,Sakamoto,0,0,0,,{\i1}Passing the time quietly reading books by \Nmyself used to be my favorite thing to do.
+Dialogue: 0,0:17:00.34,0:17:01.34,Default,Takahashi,0,0,0,,Yo!
+Dialogue: 0,0:17:00.37,0:17:01.31,Manga Typesetting,Sign,0,0,0,,{\c&H515556&\3c&HF5F5F5&\pos(475,79)}Passing \Nthe \Ntime
+Dialogue: 0,0:17:00.37,0:17:01.31,Manga Typesetting 2 lines,Sign,0,0,0,,{\3c&HFDFEFE&\frz0\pos(192,48)}quietly reading books\Nby myself...
+Dialogue: 0,0:17:00.37,0:17:01.31,Manga Typesetting,Sign,0,0,0,,{\c&H515556&\3c&HF5F5F5&\frz25.87\pos(443,228)}Tap
+Dialogue: 0,0:17:00.37,0:17:01.31,Manga Typesetting,Sign,0,0,0,,{\c&H515556&\3c&HF5F5F5&\pos(393,295)\frz28.71}Tap
+Dialogue: 0,0:17:00.37,0:17:01.31,Manga Typesetting,Sign,0,0,0,,{\c&H515556&\3c&HF5F5F5&\pos(212,200)\frz24.67}Slam
+Dialogue: 0,0:17:00.37,0:17:01.31,Manga Typesetting 2 lines,Sign,0,0,0,,{\c&H515556&\3c&HF5F5F5&\fs10\pos(219,253)\frz329.5}Takahashi
+Dialogue: 0,0:17:00.37,0:17:01.31,Manga Typesetting 2 lines,Sign,0,0,0,,{\c&H515556&\3c&HF5F5F5&\an8\frz0\pos(484,182)}...used\Nto be
+Dialogue: 0,0:17:00.37,0:17:01.31,Manga Typesetting 2 lines,Sign,0,0,0,,{\c&H515556&\3c&HFDFEFE&\frz0\pos(301,164)}my favorite\Nthing to do.
+Dialogue: 0,0:17:00.37,0:17:01.31,Manga Typesetting 2 lines,Sign,0,0,0,,{\frz0\c&H515556&\3c&HFDFEFE&\pos(97,261)}Yo!
+Dialogue: 0,0:17:01.31,0:17:05.38,Manga Typesetting 2 lines,Sign,0,0,0,,{\frz0\pos(473,100)\fad(187,1)\3c&HFDFEFE&}Is Sakamoto\Nhere?
+Dialogue: 0,0:17:01.31,0:17:05.38,Manga Typesetting 2 lines,Sign,0,0,0,,{\fad(187,1)\3c&HFDFEFE&\frz358.9\pos(471,184)}Look
+Dialogue: 0,0:17:01.31,0:17:05.38,Manga Typesetting 2 lines,Sign,0,0,0,,{\fad(187,1)\3c&HFDFEFE&\frz358.9\pos(331,284)}Look
+Dialogue: 0,0:17:01.31,0:17:05.38,Manga Typesetting 2 lines,Sign,0,0,0,,{\frz0\pos(362,12)\3c&HEAEAEA&\fad(187,1)}Takahashi-senpai.
+Dialogue: 0,0:17:01.31,0:17:05.38,Manga Typesetting 2 lines,Sign,0,0,0,,{\fad(187,1)\3c&HECEEEF&\frz358.9\pos(278,124)}Sigh...
+Dialogue: 0,0:17:01.31,0:17:05.38,Manga Typesetting 2 lines,Sign,0,0,0,,{\frz0\fad(187,1)\3c&HFDFEFE&\pos(277,26)}Nope.
+Dialogue: 0,0:17:01.31,0:17:05.38,Manga Typesetting 2 lines,Sign,0,0,0,,{\frz0\3c&HEAEAEA&\pos(186,56)\fad(187,1)}She's loud.
+Dialogue: 0,0:17:01.45,0:17:05.38,Manga Typesetting 2 lines,Sign,0,0,0,,{\frz0\fad(187,1)\3c&HFDFEFE&\pos(145,287)}Why did you\Njust lie?
+Dialogue: 0,0:17:01.68,0:17:02.85,Default,Takahashi,0,0,0,,Is Sakamoto here?
+Dialogue: 0,0:17:02.85,0:17:03.97,Default,Sakamoto,0,0,0,,Nope.
+Dialogue: 0,0:17:03.97,0:17:06.58,Default,Takahashi,0,0,0,,Why did you just lie?
+Dialogue: 0,0:17:07.71,0:17:10.27,sign_24620_420_The_Senpai_I_Can,Sign,0,0,0,,The Senpai I Can't Stand
+Dialogue: 0,0:17:07.71,0:17:10.27,Manga Title,Sign,0,0,0,,{\fs11.5\i1\pos(232,304)}Maoh{\i0}'s rising star manga artist makes her debut with a one-off!
+Dialogue: 0,0:17:07.71,0:17:10.27,Manga Title,Sign,0,0,0,,{\fs20\pos(486,311)}Suzugamori Chika
+Dialogue: 0,0:17:07.71,0:17:10.27,Manga Title,Sign,0,0,0,,{\fs18\pos(548,107)}I honestly
+Dialogue: 0,0:17:07.71,0:17:10.27,Manga Title,Sign,0,0,0,,{\fs18\pos(83,113)}can't\Nstand her
+Dialogue: 0,0:17:13.74,0:17:16.89,Default,Chika,0,0,0,,I-It... really got published!
+Dialogue: 0,0:17:16.89,0:17:18.45,Default,Chika,0,0,0,,This is crazy!
+Dialogue: 0,0:17:18.74,0:17:25.91,Manga Volume Names and Titles,Sign,0,0,0,,{\fad(734,1)\pos(518,13)}ZatsuTabi {\c&H606361&\3c&HFEFFFF&}Ishizaka Kenta {\c&H000000&\3c&HDBDDDA&}Now available! Highly acclaimed!
+Dialogue: 0,0:17:18.74,0:17:25.91,Manga Typesetting Small,Sign,0,0,0,,{\fad(734,1)\pos(605,102)}Know\Nabout\Nthis?
+Dialogue: 0,0:17:18.74,0:17:25.91,Manga Typesetting Small,Sign,0,0,0,,{\fad(734,1)\pos(514,96)}I\Ndon't\Ncare.
+Dialogue: 0,0:17:18.74,0:17:25.91,Manga Typesetting Small,Sign,0,0,0,,{\fad(734,1)\fs8\pos(464,41)}Come on... You make \Na heart like this \Nand take a pic.
+Dialogue: 0,0:17:18.74,0:17:25.91,Manga Typesetting Small,Sign,0,0,0,,{\fad(734,1)\pos(586,131)\3c&HE8E9E5&}Why does she...
+Dialogue: 0,0:17:18.74,0:17:25.91,Manga Typesetting Small,Sign,0,0,0,,{\fad(734,1)\pos(515,133)}So I said\Nto her...
+Dialogue: 0,0:17:18.74,0:17:25.91,Manga Typesetting Small,Sign,0,0,0,,{\fad(734,1)\pos(434,131)}I'm okay, but \NMikacchi insisted.
+Dialogue: 0,0:17:18.74,0:17:25.91,Manga Typesetting Small,Sign,0,0,0,,{\fad(734,1)\pos(465,153)\c&HB5B6B4&}Blah blah
+Dialogue: 0,0:17:18.74,0:17:25.91,Manga Typesetting Small,Sign,0,0,0,,{\fad(734,1)\c&HB5B6B4&\pos(411,214)}Blah
+Dialogue: 0,0:17:18.74,0:17:25.91,Manga Typesetting Small,Sign,0,0,0,,{\fad(734,1)\3c&HE8E9E5&\pos(581,296)}Why does she keep \Ntalking to me?
+Dialogue: 0,0:17:18.74,0:17:25.91,Manga Typesetting Small,Sign,0,0,0,,{\fad(734,1)\pos(571,329)}I\Ndon't\Nknow.
+Dialogue: 0,0:17:18.74,0:17:25.91,Manga Typesetting Small,Sign,0,0,0,,{\fad(734,1)\pos(553,236)}Oh, okay.
+Dialogue: 0,0:17:18.74,0:17:25.91,sign_24881_440_And_then__the_ot,Sign,0,0,0,,{\fad(734,1)\pos(472,236)}And then, the other day...
+Dialogue: 0,0:17:18.74,0:17:25.91,Manga Typesetting Small,Sign,0,0,0,,{\fad(734,1)\pos(458,260)}Return\Nyour books
+Dialogue: 0,0:17:19.94,0:17:22.52,Default,Takahashi,0,0,0,,And then, the other day...
+Dialogue: 0,0:17:22.52,0:17:25.13,Default,Takahashi,0,0,0,,I went on a trip to Shimane.
+Dialogue: 0,0:17:22.74,0:17:25.91,sign_24881_440_And_then__the_ot,Sign,0,0,0,,{\fad(654,1)\fs12\pos(331,122)}I went on a\Ntrip to Shimane.
+Dialogue: 0,0:17:22.74,0:17:25.91,Manga Sound Effects,Sign,0,0,0,,{\fad(654,1)}Blink
+Dialogue: 0,0:17:25.91,0:17:30.66,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\pos(556,218)}Shimane?\NSo, Izumo-Taisha...
+Dialogue: 0,0:17:25.91,0:17:30.66,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\pos(360,133)}...and places \Nlike that, right?
+Dialogue: 0,0:17:25.91,0:17:30.66,Manga Sound Effects,Sign,0,0,0,,{\pos(498,104)}Fwip
+Dialogue: 0,0:17:26.45,0:17:30.25,Default,Sakamoto,0,0,0,,Shimane? So, Izumo-Taisha \Nand places like that, right?
+Dialogue: 0,0:17:30.25,0:17:32.31,Default,Takahashi,0,0,0,,That's right. Izumo-Taisha.
+Dialogue: 0,0:17:32.31,0:17:34.43,Default,Takahashi,0,0,0,,They've got this crazy huge shimenawa there.
+Dialogue: 0,0:17:34.43,0:17:36.32,Default,Takahashi,0,0,0,,Do you know about the deity enshrined there?
+Dialogue: 0,0:17:36.32,0:17:38.76,Default,Sakamoto,0,0,0,,Okuninushi, right?
+Dialogue: 0,0:17:38.76,0:17:44.20,Default,Takahashi,0,0,0,,Correct! So I had to go \Nvisit the shrine, right?
+Dialogue: 0,0:17:39.32,0:17:43.51,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\pos(572,117)}That's right. \NIzumo-Taisha.
+Dialogue: 0,0:17:39.32,0:17:43.51,sign_25374_454_They_ve_got_this,Sign,0,0,0,,{\pos(482,61)\fs12}They've got this crazy\Nhuge shimenawa there.\NDo you know about\Nthe deity enshrined there?
+Dialogue: 0,0:17:39.32,0:17:43.51,sign_25374_454_They_ve_got_this,Sign,0,0,0,,{\fs12\pos(303,47)}Okuninushi, right?
+Dialogue: 0,0:17:39.32,0:17:43.51,sign_25374_454_They_ve_got_this,Sign,0,0,0,,{\fs12\pos(95,66)}Correct! So I had to\Ngo visit the shrine, right?\NAnd after that...
+Dialogue: 0,0:17:43.51,0:17:46.80,Manga Volume Names and Titles,Sign,0,0,0,,{\an9\shad0\b1\fs16\move(541,15,560,15)}This Art Club Has a Problem! Vol 1-12
+Dialogue: 0,0:17:47.05,0:17:50.50,Default,Takahashi,0,0,0,,{\an8}Oh, yeah, here's the souvenir \Nyou've been waiting for.
+Dialogue: 0,0:17:47.88,0:17:51.72,Manga Volume Names and Titles,Sign,0,0,0,,{\move(450,349,450,319,0,3834)}A story about a slightly disappointing, yet lovable art club!
+Dialogue: 0,0:17:47.88,0:17:51.72,Manga Volume Names and Titles,Sign,0,0,0,,{\c&H606361&\3c&HFEFFFF&\move(478,363,478,333,0,3834)}Imigimuru {\c&H000000&\3c&HDBDDDA&}Now available! Highly acclaimed!
+Dialogue: 0,0:17:47.88,0:17:51.72,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\move(509,115,507,80,0,3834)}All those coincidences \Nfelt like fate!
+Dialogue: 0,0:17:47.88,0:17:51.72,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\move(86,71,87,36,39,3834)}S-Sure...
+Dialogue: 0,0:17:47.88,0:17:51.72,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\move(373,159,373,124,39,3834)}Oh, yeah, here's the \Nsouvenir you've been \Nwaiting for.
+Dialogue: 0,0:17:47.88,0:17:51.72,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\fs14\move(406,326,406,294,39,3834)}Tap
+Dialogue: 0,0:17:47.88,0:17:51.72,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\fs18\move(221,144,221,108,39,3834)}Hariko no Tora
+Dialogue: 0,0:17:47.88,0:17:51.72,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\move(79,231,79,197,39,3834)}I wasn't \Nwaiting at all.
+Dialogue: 0,0:17:50.50,0:17:51.82,Default,Sakamoto,0,0,0,,{\an8}I wasn't waiting at all.
+Dialogue: 0,0:17:51.73,0:17:55.59,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\pos(378,91)}Sigh... I couldn't relax \Ntoday, either...
+Dialogue: 0,0:17:51.73,0:17:55.59,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\pos(323,323)}Here's your souvenir \Nfrom Aizu!
+Dialogue: 0,0:17:51.73,0:17:55.59,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\pos(148,324)}Look! This is \NOyster Girl!
+Dialogue: 0,0:17:53.46,0:17:55.79,Default,Sakamoto,0,0,0,,{\an8}I couldn't relax today, either...
+Dialogue: 0,0:17:56.49,0:18:01.78,Default,Sakamoto,0,0,0,,Well, I don't mind hearing her travel \Nstories since they're entertaining...
+Dialogue: 0,0:18:00.43,0:18:02.20,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\pos(569,91)}Well...
+Dialogue: 0,0:18:00.43,0:18:02.20,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\pos(415,101)}I don't mind hearing \Nher travel stories
+Dialogue: 0,0:18:00.43,0:18:02.20,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\pos(318,101)}since they're \Nentertaining...
+Dialogue: 0,0:18:00.43,0:18:02.20,Manga Sound Effects,Sign,0,0,0,,{\pos(245,216)}Poke
+Dialogue: 0,0:18:02.20,0:18:04.70,Default,Sign,0,0,0,,{\an8\fs20\shad0\c&H626663&\3c&HFAFDFB&\pos(395,1)}Dengeki M{\c&H000000&}ao{\c&H626663&}h {\fs8}(On sale the 27th of every month)
+Dialogue: 0,0:18:02.20,0:18:04.70,Default,Sign,0,0,0,,{\an8\fnArial\shad0\fs20\fax-0.25\frz14.9\pos(280,40)\c&H4D4F4F&\3c&HFEFFFF&}Street Corner
+Dialogue: 0,0:18:02.20,0:18:04.70,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\pos(285,200)}Um...
+Dialogue: 0,0:18:04.70,0:18:07.06,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\move(392,93,486,33,0,2321)}Shoot! Shimada-sensei's \Nbook is out.
+Dialogue: 0,0:18:04.70,0:18:07.06,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\move(61,84,156,21,27,2321)}Oh, no. I'm\Ntight on funds \Nthis month.
+Dialogue: 0,0:18:04.70,0:18:07.06,Manga Sound Effects,Sign,0,0,0,,{\c&H4D4F4F&\move(151,209,241,140,27,2321)}It's volume 10!
+Dialogue: 0,0:18:04.88,0:18:06.24,Default,Sakamoto,0,0,0,,Um...
+Dialogue: 0,0:18:06.24,0:18:08.49,Default,Takahashi,0,0,0,,Oh, there it is.
+Dialogue: 0,0:18:07.14,0:18:07.91,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\pos(492,87)}I'll just add it to \Nthe book list.
+Dialogue: 0,0:18:07.14,0:18:07.91,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\pos(376,107)}But I overdid that \Nlast month and got \Nwarned about it. \NAnd Shimada-sensei's book \Nis right in front of me...
+Dialogue: 0,0:18:07.14,0:18:07.91,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\fs16\pos(107,164)}Oh, there it is.
+Dialogue: 0,0:18:07.91,0:18:09.37,Manga Sound Effects,Sign,0,0,0,,{\pos(452,107)}Huh?
+Dialogue: 0,0:18:07.91,0:18:09.37,Manga Sound Effects,Sign,0,0,0,,{\pos(154,107)}Huh?
+Dialogue: 0,0:18:08.49,0:18:09.43,Default,Sakamoto/Takahashi,0,0,0,,Huh?
+Dialogue: 0,0:18:09.37,0:18:11.86,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\b1\fs16\pos(559,110)}Senpai?!
+Dialogue: 0,0:18:09.37,0:18:11.86,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\b1\fs16\pos(71,102)}Gah!
+Dialogue: 0,0:18:09.37,0:18:11.86,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\b1\fs16\pos(84,230)}Sakamoto?!
+Dialogue: 0,0:18:09.43,0:18:10.26,Default,Sakamoto,0,0,0,,Senpai?!
+Dialogue: 0,0:18:10.26,0:18:11.63,Default,Takahashi,0,0,0,,Gah! Sakamoto?!
+Dialogue: 0,0:18:11.91,0:18:18.20,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\fad(783,1)\move(566,346,566,-4)}Um,\Nthat book...
+Dialogue: 0,0:18:11.91,0:18:18.23,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\fad(783,1)\move(335,278,335,-4)}I just went ahead \Nand bought them.\NI'm so into it now.
+Dialogue: 0,0:18:11.91,0:18:18.33,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\fad(783,1)\move(517,342,517,-2)}"Gah"?
+Dialogue: 0,0:18:11.91,0:18:18.33,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\fad(783,1)\move(439,259,439,-4)}Oh, it's the \Nfirst series you \Nrecommended to me.
+Dialogue: 0,0:18:11.91,0:18:19.12,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\fad(783,1)\move(71,307,71,-4)}What a great series.
+Dialogue: 0,0:18:12.14,0:18:13.68,Default,Sakamoto,0,0,0,,Um, that book...
+Dialogue: 1,0:18:13.68,0:18:17.47,Default,Takahashi,0,0,0,,Oh, it's the first series \Nyou recommended to me.
+Dialogue: 0,0:18:15.57,0:18:19.47,Default,Sign,0,0,0,,{\an7\fs16\shad0\c&H2D2D2D&\3c&HFFFFFF&\frz351.4\move(338,318,337,131,1,3880)}Akari and the Bond\NShimada Kyo - New Volume
+Dialogue: 1,0:18:17.47,0:18:19.65,Default,Takahashi,0,0,0,,What a great series.
+Dialogue: 0,0:18:19.47,0:18:23.68,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\move(313,7,391,170,22,4193)}She's...
+Dialogue: 0,0:18:19.47,0:18:23.68,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\move(212,-17,287,118,22,4193)}...really reading it.
+Dialogue: 0,0:18:19.47,0:18:23.68,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\move(36,-14,95,131,22,4193)}I wanted to show off\Nto you by reading\Nall the volumes so far,\Nbut you caught me.
+Dialogue: 1,0:18:20.04,0:18:24.44,Default,Takahashi,0,0,0,,{\an8}I wanted to show off to you by \Nreading all the volumes so far...
+Dialogue: 1,0:18:20.58,0:18:23.33,Default,Sakamoto,0,0,0,,{\i1}She's... really reading it.
+Dialogue: 0,0:18:23.68,0:18:26.79,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\move(165,103,165,-11,24,3069)}Huh? \NOh, no...
+Dialogue: 0,0:18:23.68,0:18:29.14,sign_26438_513_Well__let_s_have,Sign,0,0,0,,{\move(423,239,425,4,24,5447)}Well, let's have a book\Ndiscussion about it when\Nwe finish reading it.\NYou're buying it, right?
+Dialogue: 0,0:18:23.68,0:18:29.14,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\move(583,316,583,117,24,5447)}This is weird...
+Dialogue: 0,0:18:23.68,0:18:29.14,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\move(349,315,349,119,24,5447)}Okay, I have\Nto go now.
+Dialogue: 0,0:18:23.68,0:18:29.14,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\move(70,320,70,123,24,5447)}I need to leave right now.
+Dialogue: 0,0:18:24.44,0:18:25.27,Default,Sakamoto,0,0,0,,{\i1}Huh?
+Dialogue: 0,0:18:25.27,0:18:27.11,Default,Sakamoto,0,0,0,,{\i1}This is weird...
+Dialogue: 0,0:18:27.11,0:18:29.01,Default,Sakamoto,0,0,0,,Okay, I have to go now.
+Dialogue: 0,0:18:29.14,0:18:31.10,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\pos(508,142)}What's with you?
+Dialogue: 0,0:18:29.50,0:18:30.87,Default,Takahashi,0,0,0,,What's with you?
+Dialogue: 0,0:18:32.81,0:18:35.53,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\move(241,55,254,54,29,2698)}We bumped into each \Nother on our day off.
+Dialogue: 0,0:18:32.81,0:18:35.53,Manga Sound Effects,Sign,0,0,0,,{\move(73,136,83,137,29,2698)}Grip
+Dialogue: 0,0:18:33.10,0:18:35.52,Default,Takahashi,0,0,0,,We bumped into each other on our day off.
+Dialogue: 0,0:18:35.52,0:18:36.78,Default,Takahashi,0,0,0,,Let's hang out more—
+Dialogue: 0,0:18:36.01,0:18:37.74,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\move(525,51,550,51,40,1708)}Let's hang out more—
+Dialogue: 0,0:18:36.01,0:18:37.74,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\b1\fs18\move(116,65,140,65,40,1708)}Let go of me!
+Dialogue: 0,0:18:36.01,0:18:37.74,Manga Sound Effects,Sign,0,0,0,,{\move(314,34,340,35,40,1708)}Smack
+Dialogue: 0,0:18:36.03,0:18:37.16,Default,Sakamoto,0,0,0,,Let go of me!
+Dialogue: 0,0:18:39.95,0:18:41.91,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\pos(567,205)}Sakamoto...
+Dialogue: 0,0:18:39.95,0:18:41.91,Manga Sound Effects,Sign,0,0,0,,{\pos(318,223)}Grind...
+Dialogue: 0,0:18:40.55,0:18:41.91,Default,Takahashi,0,0,0,,Sakamoto...
+Dialogue: 0,0:18:41.91,0:18:43.10,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\pos(545,111)\fad(313,1)}Hey!
+Dialogue: 0,0:18:41.91,0:18:43.10,Manga Sound Effects,Sign,0,0,0,,{\fad(313,1)\pos(402,73)}Dash
+Dialogue: 0,0:18:42.82,0:18:44.21,Default,Sakamoto,0,0,0,,{\i1}What is this?
+Dialogue: 0,0:18:44.21,0:18:45.86,Default,Sakamoto,0,0,0,,{\i1}What is this feeling?
+Dialogue: 0,0:18:44.47,0:18:45.87,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\b1\fs18\pos(264,56)}What is this?
+Dialogue: 0,0:18:44.47,0:18:45.87,sign_26936_537_What_is_this_fee,Sign,0,0,0,,{\pos(129,56)}What is this feeling?
+Dialogue: 0,0:18:45.87,0:18:48.58,sign_26936_537_What_is_this_fee,Sign,0,0,0,,{\frz28.41\pos(459,132)}I don't know...!
+Dialogue: 0,0:18:46.57,0:18:48.13,Default,Sakamoto,0,0,0,,{\i1}I don't know!
+Dialogue: 0,0:18:54.79,0:18:56.75,sign_25374_454_They_ve_got_this,Sign,0,0,0,,{\frz10.66\fs13\pos(118,192)\c&HFFFFFF&\3c&HA7ABA4&}Library Assistant\NSakamoto
+Dialogue: 0,0:18:56.75,0:18:58.33,sign_25374_454_They_ve_got_this,Sign,0,0,0,,{\fs9\c&HFFFFFF&\3c&HA7ABA4&\frz1.727\bord0\pos(492,113)}Library Assistant\NSakamoto
+Dialogue: 0,0:18:56.75,0:18:58.33,Default,Sign,0,0,0,,{\an8\fs20\shad0\c&H626663&\3c&HFAFDFB&\pos(405,6)}Dengeki M{\c&H000000&}ao{\c&H626663&}h {\fs8}(On sale the 27th of every month)
+Dialogue: 0,0:18:56.75,0:18:58.33,Manga Volume Names and Titles,Sign,0,0,0,,{\an9\shad0\b1\fs16\pos(200,334)}Trap Girl Vol 1-5
+Dialogue: 0,0:18:56.75,0:18:58.33,sign_25374_454_They_ve_got_this,Sign,0,0,0,,{\pos(163,49)}Senpai didn't come today...
+Dialogue: 0,0:18:56.75,0:18:58.33,sign_25374_454_They_ve_got_this,Sign,0,0,0,,{\pos(498,242)}I don't know how to\Nact around her anyway.
+Dialogue: 0,0:18:56.75,0:18:58.33,sign_25374_454_They_ve_got_this,Sign,0,0,0,,{\pos(122,245)}I guess it\Nworked out.
+Dialogue: 0,0:18:59.43,0:19:02.73,Default,Sakamoto,0,0,0,,{\i1\an8}Senpai didn't come today...
+Dialogue: 0,0:19:01.24,0:19:04.72,Manga Volume Names and Titles,Sign,0,0,0,,{\an7\pos(90,311)}A high school girl trapper brings you the real world of pest control—with a cute twist!
+Dialogue: 0,0:19:01.24,0:19:04.72,Manga Volume Names and Titles,Sign,0,0,0,,{\c&H606361&\3c&HFEFFFF&\pos(199,344)}Midoriyama Nobuhiro {\c&H000000&\3c&HDBDDDA&}Now available! Highly acclaimed!
+Dialogue: 0,0:19:04.72,0:19:07.55,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\pos(125,79)}Sigh...
+Dialogue: 0,0:19:07.27,0:19:09.92,Default,Sakamoto,0,0,0,,{\i1}I didn't want to make her feel bad...
+Dialogue: 0,0:19:10.62,0:19:13.74,Default,Sakamoto,0,0,0,,{\i1}What do I want to do?
+Dialogue: 0,0:19:12.37,0:19:14.61,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\pos(128,41)}I didn't want to make \Nher feel bad...
+Dialogue: 0,0:19:12.37,0:19:14.61,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\pos(496,178)}What do I...
+Dialogue: 0,0:19:12.37,0:19:14.61,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\pos(116,178)}...want to do?
+Dialogue: 0,0:19:15.73,0:19:19.18,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\fad(1862,1)\b1\pos(449,100)}I'm going on\Na journey.
+Dialogue: 0,0:19:15.73,0:19:23.57,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\move(467,276,467,47,3488,6908)\fad(1862,1)}Far away! Way beyond \Nthe world of the book.
+Dialogue: 0,0:19:17.51,0:19:19.22,Default,Takahashi,0,0,0,,I'm going on a journey.
+Dialogue: 0,0:19:19.22,0:19:23.25,Default,Takahashi,0,0,0,,Far away! Way beyond the world of the book.
+Dialogue: 0,0:19:23.57,0:19:28.90,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\pos(458,98)}I don't think I'll come \Nback here.
+Dialogue: 0,0:19:23.57,0:19:28.90,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\pos(130,277)}Well, just chill and \Nhang out, okay?
+Dialogue: 0,0:19:24.23,0:19:26.85,Default,Takahashi,0,0,0,,I don't think I'll come back here.
+Dialogue: 0,0:19:27.32,0:19:30.06,Default,Takahashi,0,0,0,,Well, just chill and hang out, okay?
+Dialogue: 0,0:19:30.47,0:19:33.80,Default,Sakamoto,0,0,0,,{\i1}Senpai... Take me with you!
+Dialogue: 0,0:19:31.86,0:19:33.79,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\pos(477,51)}Gasp...
+Dialogue: 0,0:19:31.86,0:19:33.79,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\pos(315,108)}Senpai...\NTake me...
+Dialogue: 0,0:19:31.86,0:19:33.79,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\pos(114,250)}Take me\Nwith you!
+Dialogue: 0,0:19:36.34,0:19:37.05,Default,Sakamoto,0,0,0,,Huh?
+Dialogue: 0,0:19:37.50,0:19:41.17,Default,Takahashi,0,0,0,,Oh, hey. M-Morning...
+Dialogue: 0,0:19:39.20,0:19:44.39,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\pos(371,126)}Huh?
+Dialogue: 0,0:19:39.20,0:19:44.39,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\pos(309,23)}Oh, hey.\NM-Morning...
+Dialogue: 0,0:19:39.20,0:19:44.39,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\pos(521,204)}Senpai...?
+Dialogue: 0,0:19:39.20,0:19:44.39,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\pos(125,207)}Wow, I had\Nno idea...
+Dialogue: 0,0:19:41.81,0:19:43.80,Default,Sakamoto,0,0,0,,Senpai?
+Dialogue: 0,0:19:44.39,0:19:49.21,sign_28373_577_Grabbing_someone,Sign,0,0,0,,{\pos(484,74)}Having someone suddenly \Ngrab your hand makes \Nyou kinda nervous, huh?
+Dialogue: 0,0:19:44.39,0:19:49.21,Manga Sound Effects,Sign,0,0,0,,{\pos(160,77)}Phew
+Dialogue: 0,0:19:44.77,0:19:48.79,Default,Takahashi,0,0,0,,Having someone suddenly grab your \Nhand makes you kinda nervous, huh?
+Dialogue: 0,0:19:49.39,0:19:54.16,Default,Takahashi,0,0,0,,So, what I'm trying to say is... Sorry.
+Dialogue: 0,0:19:54.09,0:20:02.07,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\pos(467,77)}So, what I'm trying \Nto say is... Sorry.
+Dialogue: 0,0:19:54.09,0:20:02.07,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\pos(194,92)}No, it's\Nnot that.
+Dialogue: 0,0:19:54.09,0:20:02.07,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\pos(129,87)}I did it at\Nthe bookstore\Non top of that...
+Dialogue: 0,0:19:54.09,0:20:02.07,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\pos(477,191)}I even had\Nthat dream...
+Dialogue: 0,0:19:54.09,0:20:02.07,Manga Sound Effects,Sign,0,0,0,,{\pos(481,292)}Tears
+Dialogue: 0,0:19:54.09,0:20:02.07,Manga Sound Effects,Sign,0,0,0,,{\pos(387,262)}Sob...
+Dialogue: 0,0:19:54.09,0:20:02.07,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\pos(342,194)}Being with you, Senpai...
+Dialogue: 0,0:19:54.09,0:20:02.07,Manga Sound Effects,Sign,0,0,0,,{\pos(288,209)}Sob...
+Dialogue: 0,0:19:54.09,0:20:02.07,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\pos(196,233)}Whoa!\NSakamoto?!
+Dialogue: 0,0:19:54.16,0:19:55.69,Default,Sakamoto,0,0,0,,{\i1}No, it's not that.
+Dialogue: 0,0:19:56.08,0:19:59.52,Default,Sakamoto,0,0,0,,{\i1}I... even had that dream...
+Dialogue: 0,0:19:58.47,0:20:00.18,Default,Takahashi,0,0,0,,{\an8}Whoa! Sakamoto?!
+Dialogue: 0,0:19:59.52,0:20:01.21,Default,Sakamoto,0,0,0,,{\i1}Being with you, Senpai...
+Dialogue: 0,0:20:02.07,0:20:04.53,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\pos(533,251)}Yeah, that place called \NMiyazu in Kyoto.
+Dialogue: 0,0:20:02.07,0:20:04.53,Manga Sound Effects,Sign,0,0,0,,{\pos(367,252)}Comb
+Dialogue: 0,0:20:02.07,0:20:04.53,Manga Sound Effects,Sign,0,0,0,,{\pos(289,245)}Comb
+Dialogue: 0,0:20:02.07,0:20:04.53,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\pos(65,270)}It was so nice, I stayed \Nthere longer.
+Dialogue: 0,0:20:04.53,0:20:06.89,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\move(539,218,537,35)}So here's\Nyour souvenir.\NNice, huh?
+Dialogue: 0,0:20:04.53,0:20:07.24,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\move(479,216,479,0)}It's a\Ncomb
+Dialogue: 0,0:20:04.53,0:20:07.24,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\move(415,218,415,0)}Thank you\Nvery much.
+Dialogue: 0,0:20:04.53,0:20:07.24,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\move(324,252,324,48)}So Amanohashidate is\Nthe place with a long,\Ndragon-like beach\Nsprawled out in the sea.
+Dialogue: 0,0:20:04.53,0:20:07.30,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\move(102,273,102,58)}It's lined with pine trees, \Nand it felt like an \Nadventure, like I was \Nwalking on the back \Nof a dragon!
+Dialogue: 0,0:20:04.53,0:20:09.84,Default,Sakamoto,0,0,0,,Senpai, I... like them.
+Dialogue: 0,0:20:06.62,0:20:11.00,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\fad(980,1)\move(526,280,526,75,104,3357)}Senpai
+Dialogue: 0,0:20:08.83,0:20:11.00,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\fad(1022,1)\b1\fs18\pos(414,51)}I
+Dialogue: 0,0:20:08.83,0:20:11.00,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\fad(1022,1)\b1\fs18\pos(88,49)}like
+Dialogue: 0,0:20:08.83,0:20:11.00,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\fad(1022,1)\b1\fs18\pos(84,158)}them
+Dialogue: 0,0:20:11.00,0:20:19.21,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\pos(494,153)}Your travel\Nstories...
+Dialogue: 0,0:20:11.00,0:20:19.21,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\pos(160,152)}...really make me \Nwant to travel, too.
+Dialogue: 0,0:20:11.35,0:20:18.90,Default,Sakamoto,0,0,0,,Your travel stories... really \Nmake me want to travel, too.
+Dialogue: 0,0:20:19.21,0:20:23.17,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\pos(539,61)}I love them.
+Dialogue: 0,0:20:19.21,0:20:23.17,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\pos(296,52)}Cool!
+Dialogue: 0,0:20:19.21,0:20:23.17,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\pos(71,207)}Oh...
+Dialogue: 0,0:20:19.38,0:20:20.63,Default,Sakamoto,0,0,0,,I love them.
+Dialogue: 0,0:20:21.23,0:20:22.17,Default,Takahashi,0,0,0,,Cool!
+Dialogue: 0,0:20:23.17,0:20:30.00,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\b1\fs18\move(467,217,531,216,29,6827)}I was avoiding \Nseeing her,
+Dialogue: 0,0:20:24.09,0:20:27.99,Default,Takahashi,0,0,0,,{\i1}I was avoiding seeing her, so it \Nended up being a long journey...
+Dialogue: 0,0:20:27.99,0:20:30.28,Default,Takahashi,0,0,0,,{\i1}But I'm glad I came back.
+Dialogue: 0,0:20:30.85,0:20:38.36,Default,Takahashi,0,0,0,,{\i1}Well, since that moment half a year ago, \Ncoming back here was bound to happen.
+Dialogue: 0,0:20:32.41,0:20:33.38,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\fs14\pos(104,217)}Well, since \Nthat moment...
+Dialogue: 0,0:20:33.41,0:20:36.17,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\pos(204,82)}...half a year ago...
+Dialogue: 0,0:20:38.90,0:20:43.36,Default,Takahashi,0,0,0,,{\i1}And I was scared that she'd reject \Nme if I asked her this question.
+Dialogue: 0,0:20:41.30,0:20:43.36,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\b1\move(414,123,414,98,1,1001)}Coming back here...
+Dialogue: 0,0:20:41.30,0:20:43.36,Manga Sound Effects,Sign,0,0,0,,{\move(320,89,320,66,1,1001)}Ba-dump
+Dialogue: 0,0:20:41.30,0:20:43.36,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\move(474,271,474,247,0,1085)}...was bound\Nto happen!
+Dialogue: 0,0:20:41.30,0:20:43.36,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\move(416,163,416,139,0,1168)}Did you\Nsay something?
+Dialogue: 0,0:20:41.30,0:20:43.36,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\move(278,161,278,142,0,1085)}No?
+Dialogue: 0,0:20:41.30,0:20:43.36,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\move(209,182,209,157,0,1126)}And I was scared\Nthat she'd reject me\Nif I asked her
+Dialogue: 0,0:20:41.30,0:20:43.36,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\move(136,216,136,191,0,1043)}this\Nquestion.
+Dialogue: 0,0:20:43.36,0:20:46.32,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\pos(585,96)}Maybe...
+Dialogue: 0,0:20:43.36,0:20:46.32,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\pos(55,109)}Now's the\Ntime.
+Dialogue: 0,0:20:44.53,0:20:45.77,Default,Sakamoto,0,0,0,,{\i1\an8}Maybe...
+Dialogue: 0,0:20:44.53,0:20:45.77,Default,Takahashi,0,0,0,,{\i1}Now's the time.
+Dialogue: 0,0:20:46.32,0:20:46.85,Default,Sign,0,0,0,,{\b1\shad0\c&H383B3A&\3c&HFEFFFD&\move(315,319,315,354,27,527)}The End
+Dialogue: 0,0:20:46.32,0:20:48.49,Default,Sign,0,0,0,,{\fnTimes New Roman\shad0\an7\frz3.971\fs22\c&H656567&\3c&HFDFDFD&\blur2\bord5\move(375,136,360,286,0,2154)}Something stirs in me.\NBut strangely,\NI don't mind this feeling.
+Dialogue: 0,0:20:46.32,0:20:54.58,Manga Sound Effects,Sign,0,0,0,,{\fad(3948,1)\pos(154,330)}Yes?
+Dialogue: 0,0:20:47.50,0:20:48.96,Default,Sakamoto/Takahashi,0,0,0,,{\i1\an8}I can ask her now.
+Dialogue: 0,0:20:47.74,0:20:54.58,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\fad(3153,1)\pos(434,190)}Sakamoto...\NSo...
+Dialogue: 0,0:20:47.74,0:20:54.58,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\b1\fs15\pos(116,245)\fad(2653,1)}Let's go on \Na journey \Ntogether.
+Dialogue: 0,0:20:48.31,0:20:54.58,sign_25053_446_Shimane__So__Izu,Sign,0,0,0,,{\b1\fs15\pos(492,195)\fad(2365,1)}I can ask\Nher now.
+Dialogue: 0,0:20:49.63,0:20:52.02,Default,Sakamoto/Takahashi,0,0,0,,{\i1\an8}Let's go on a journey together.
+Dialogue: 0,0:21:06.60,0:21:10.08,Default,Chika,0,0,0,,Oh, I wanna redo this angle!
+Dialogue: 0,0:21:10.08,0:21:12.33,Default,Chika,0,0,0,,Her expression's a bit stiff.
+Dialogue: 0,0:21:12.33,0:21:14.97,Default,Chika,0,0,0,,I could've shortened this line.
+Dialogue: 0,0:21:14.97,0:21:16.60,Default,Chika,0,0,0,,I've still got a ways to go.
+Dialogue: 1,0:21:21.60,0:21:23.51,White Texting Sign Bubble,Koyomi,0,0,0,,You did it, Suzu-chin!
+Dialogue: 0,0:21:21.61,0:21:25.76,White Texting Sign Bubble,Sign,0,0,0,,{\an7\fs12\frz346\pos(250,117)}You did it, Suzu-chin!\NI read it! I was so good!
+Dialogue: 0,0:21:21.61,0:21:25.76,White Texting Sign Bubble,Sign,0,0,0,,{\an7\fs12\frz346\pos(212,260)}Senpai!\NYou're amazing!\NIt was so heartwarming! \NCongratulations!
+Dialogue: 0,0:21:21.61,0:21:25.77,Default,Sign,0,0,0,,{\an8\frz345.9\fs12\shad0\c&HE4FEFF&\3c&H7D82F3&\bord0\b1\pos(350,71)}Hasunuma Koyomi, Unoki Yui, Suzugamori Chika
+Dialogue: 0,0:21:21.61,0:21:25.77,Default,Sign,0,0,0,,{\an8\frz345.9\fs12\shad0\c&HE4FEFF&\3c&H7D82F3&\bord2\b1\pos(347,112)}Today
+Dialogue: 1,0:21:23.51,0:21:25.70,White Texting Sign Bubble,Koyomi,0,0,0,,I read it! I was so good!
+Dialogue: 0,0:21:25.70,0:21:27.51,White Texting Sign Bubble,Yui,0,0,0,,Senpai! You're amazing!
+Dialogue: 0,0:21:27.51,0:21:29.86,White Texting Sign Bubble,Yui,0,0,0,,It was so heartwarming!\NCongratulations!
+Dialogue: 0,0:21:27.74,0:21:29.85,Default,Sign,0,0,0,,{\an8\frz345.9\fs12\shad0\c&HE4FEFF&\3c&H7D82F3&\bord0\b1\pos(351,40)}Hasunuma Koyomi, Unoki Yui, Suzugamori Chika
+Dialogue: 0,0:21:27.74,0:21:29.85,Default,Sign,0,0,0,,{\an8\frz345.9\fs12\shad0\c&HE4FEFF&\3c&H7D82F3&\bord2\b1\pos(347,80)}Today
+Dialogue: 0,0:21:27.74,0:21:29.85,White Texting Sign Bubble,Sign,0,0,0,,{\an7\fs12\frz346\pos(250,88)}You did it, Suzu-chin!\NI read it! I was so good!
+Dialogue: 0,0:21:27.74,0:21:29.85,White Texting Sign Bubble,Sign,0,0,0,,{\an7\fs12\frz346\pos(214,230)}Senpai!\NYou're amazing!\NIt was so heartwarming! \NCongratulations!
+Dialogue: 0,0:21:30.26,0:21:32.40,Red Texting Sign Bubble,Chika,0,0,0,,Aw, thanks!
+Dialogue: 0,0:21:32.40,0:21:35.15,Red Texting Sign Bubble,Chika,0,0,0,,I'm happy, but there's lots \Nof improvements needed...
+Dialogue: 0,0:21:35.15,0:21:38.66,White Texting Sign Bubble,Koyomi,0,0,0,,No way! It was seriously really good!
+Dialogue: 0,0:21:38.66,0:21:42.53,White Texting Sign Bubble,Yui,0,0,0,,Agreed! The last scene made \Nme feel all fuzzy inside.
+Dialogue: 0,0:21:42.53,0:21:44.13,White Texting Sign Bubble,Yui,0,0,0,,I was moved!
+Dialogue: 0,0:21:44.64,0:21:45.95,Red Texting Sign Bubble,Chika,0,0,0,,Really?
+Dialogue: 0,0:21:45.95,0:21:50.18,White Texting Sign Bubble,Koyomi,0,0,0,,Yup! So let's all go to \NShibuya again next week!
+Dialogue: 0,0:21:50.18,0:21:54.79,White Texting Sign Bubble,Koyomi,0,0,0,,We'll celebrate Yui's university acceptance\Nand Suzu-chin's magazine debut!
+Dialogue: 0,0:21:54.79,0:21:56.84,White Texting Sign Bubble,Yui,0,0,0,,Wow! I'd love that!
+Dialogue: 0,0:21:56.84,0:21:57.59,White Texting Sign Bubble,Koyomi,0,0,0,,{\c&H55564C&\bord0\shad2\4c&HDCDDD6&\pos(225,349)}Yeah!
+Dialogue: 0,0:21:58.85,0:21:59.99,Default,Chika,0,0,0,,Thanks.
+Dialogue: 0,0:22:01.56,0:22:10.81,Default,Sign,0,0,0,,{\p1\bord0\an8\shad0\c&HFFFFFF&\frz352.2\fscx73\fscy16\pos(288.5,98)\clip(205,86,384,137)}m 0 0 l 230 0 l 230 215 l 0 215
+Dialogue: 1,0:22:01.56,0:22:10.81,White Text Bubble Signs,Sign,0,0,0,,{\an7\fs14\fax0.26\pos(213,89)\frz353.7}Chi-chan,\Nthat trip really came to life.
+Dialogue: 0,0:22:01.56,0:22:10.81,White Texting Sign Bubble,Sign,0,0,0,,{\p1\bord0\an8\shad0\c&HFFFFFF&\pos(309.5,163)\frz352.2\clip(227,158,338,214)\fscx75\fscy24}m 0 0 l 230 0 l 230 215 l 0 215
+Dialogue: 1,0:22:01.56,0:22:10.81,White Texting Sign Bubble,Sign,0,0,0,,{\an1\fs13\fax0.26\frz355.9\pos(226,203)}It was a good manga.\NThat's one step forward\Nas a manga artist.
+Dialogue: 0,0:22:02.03,0:22:05.68,White Texting Sign Bubble,Fuyune,0,0,0,,Chi-chan, that trip\Nreally came to life.
+Dialogue: 0,0:22:06.04,0:22:07.75,White Texting Sign Bubble,Riri,0,0,0,,It was a good manga.
+Dialogue: 0,0:22:07.75,0:22:10.59,White Texting Sign Bubble,Riri,0,0,0,,That's one step forward\Nas a manga artist.
+Dialogue: 0,0:22:10.59,0:22:12.41,White Texting Sign Bubble,Fuyune,0,0,0,,Hooray!
+Dialogue: 0,0:22:10.70,0:22:10.81,White Texting Sign Bubble,Sign,0,0,0,,{\p1\bord0\an8\shad0\c&HFFFFFF&\\frz358.9\fscx35\fscy11\pos(291.5,241)\clip(256,245,327,264)}m 0 0 l 230 0 l 230 215 l 0 215
+Dialogue: 1,0:22:10.70,0:22:10.81,White Texting Sign Bubble,Sign,0,0,0,,{\an7\fs14\fax0.25\frz359.3\pos(262,246)}Hooray!
+Dialogue: 0,0:22:10.81,0:22:12.40,Default,Sign,0,0,0,,{\p1\bord0\an8\shad0\c&HFFFFFF&\frz352.2\fscx73\fscy16\clip(189,59,384,137)\move(287.5,95,272,70,38,1122)}m 0 0 l 230 0 l 230 215 l 0 215
+Dialogue: 1,0:22:10.81,0:22:12.40,White Text Bubble Signs,Sign,0,0,0,,{\an7\fs14\fax0.26\frz353.7\move(217.5,92,202,65,38,1122)}Chi-chan,\Nthat trip really came to life.
+Dialogue: 0,0:22:10.81,0:22:12.40,White Texting Sign Bubble,Sign,0,0,0,,{\p1\bord0\an8\shad0\c&HFFFFFF&\fscx56\fscy27\move(288.5,161,269,135,38,1122)\clip(224,132,324,212)\frz354.1}m 0 0 l 230 0 l 230 215 l 0 215
+Dialogue: 1,0:22:10.81,0:22:12.40,White Texting Sign Bubble,Sign,0,0,0,,{\an1\fs13\fax0.26\frz355.9\bord5\move(226,203,206,173,38,1122)}It was a good manga.\NThat's one step forward\Nas a manga artist.
+Dialogue: 1,0:22:10.81,0:22:12.40,White Texting Sign Bubble,Sign,0,0,0,,{\an7\fs14\fax0.25\frz359.3\bord4\move(262,246,246,219,38,1081)}Hooray!
+Dialogue: 0,0:22:10.81,0:22:12.40,White Texting Sign Bubble,Sign,0,0,0,,{\p1\bord0\an8\shad0\c&HFFFFFF&\frz358.9\fscx35\fscy11\move(262,246,260,218,38,1289)\clip(230,206,303,239)}m 0 0 l 230 0 l 230 215 l 0 215
+Dialogue: 0,0:22:12.41,0:22:14.12,Red Texting Sign Bubble,Chika,0,0,0,,Thank you very much.
+Dialogue: 0,0:22:14.12,0:22:16.29,Red Texting Sign Bubble,Chika,0,0,0,,It's all thanks to you, Master and Riri-san.
+Dialogue: 0,0:22:16.83,0:22:21.22,Red Texting Sign Bubble,Chika,0,0,0,,I want to keep following in your \Nfootsteps and keep doing my best.
+Dialogue: 0,0:22:21.67,0:22:26.05,White Texting Sign Bubble,Fuyune,0,0,0,,Yup, that's right! Let's journey into \Nthe world of imagination together!
+Dialogue: 0,0:22:26.05,0:22:28.10,White Texting Sign Bubble,Riri,0,0,0,,The world of sake is waiting, too.
+Dialogue: 0,0:22:28.57,0:22:30.04,Red Texting Sign Bubble,Chika,0,0,0,,Yes, I'll do my best.
+Dialogue: 0,0:22:30.05,0:22:33.01,White Text Bubble Signs,Sign,0,0,0,,{\fs9\pos(210,-16)\fax0.26\frz352.9}Yup, that's right! Let's journey into \Nthe world of imagination together!
+Dialogue: 0,0:22:30.05,0:22:33.01,Red Texting Sign Bubble,Sign,0,0,0,,{\fax0.25\fs9\frz353.1\pos(270,54)\3c&HFFFFFF&}The world of sake is waiting, too.
+Dialogue: 0,0:22:30.05,0:22:33.01,Red Texting Sign Bubble,Sign,0,0,0,,{\fax0.25\fs13\frz353.1\pos(404,99)}Yes, I'll do my best.
+Dialogue: 0,0:22:30.05,0:22:33.01,White Texting Sign Bubble,Sign,0,0,0,,{\c&H55564C&\bord0\shad0\4c&HDCDDD6&\fs12\pos(333,200)\frx10\fry8}Thank\Nyou\Nvery\Nmuch!
+Dialogue: 0,0:22:31.00,0:22:32.99,Red Texting Sign Bubble,Chika,0,0,0,,Thank you very much!
+Dialogue: 0,0:22:37.85,0:22:39.63,Default,Chika,0,0,0,,A lot's happened...
+Dialogue: 0,0:22:40.60,0:22:43.89,Default,Chika,0,0,0,,But I feel like I've made \Na little bit of progress.
+Dialogue: 0,0:22:44.85,0:22:46.61,Default,Chika,0,0,0,,And now...
+Dialogue: 0,0:22:48.21,0:22:50.40,Default,Chika,0,0,0,,I'll have a bigger budget for trips!
+Dialogue: 0,0:22:50.36,0:22:53.74,Default,Sign,0,0,0,,{\fad(486,1)\shad3\an7\fad(446,345)\fs13\fnArial\3c&HD6F3FF&\c&H128DC0&\bord1.5\4c&H182D43&\pos(30,77)}Prize money remaining after the last Shimane trip:\NAbout 300,000 yen (started with 1 million yen)
+Dialogue: 0,0:22:50.36,0:22:53.74,Default,Sign,0,0,0,,{\fad(486,1)\shad3\an7\fad(446,345)\fs13\fnArial\3c&HD6F3FF&\c&H128DC0&\bord1.5\4c&H182D43&\pos(70,148)}Anthology project payment:
+Dialogue: 0,0:22:50.36,0:22:53.74,Default,Sign,0,0,0,,{\fad(486,1)\shad3\an7\fad(446,345)\fs13\fnArial\3c&HD6F3FF&\c&H128DC0&\bord1.5\4c&H182D43&\pos(72,188)}About                       60,000 yen
+Dialogue: 0,0:22:50.36,0:22:53.74,Default,Sign,0,0,0,,{\fad(486,1)\shad3\an7\fad(446,345)\fs13\fnArial\3c&HD6F3FF&\c&H128DC0&\bord1.5\4c&H182D43&\pos(50,204)}One-shot manga payment (this time):
+Dialogue: 0,0:22:50.36,0:22:53.74,Default,Sign,0,0,0,,{\fad(486,1)\shad3\an7\fad(446,345)\fs13\fnArial\3c&HD6F3FF&\c&H128DC0&\bord1.5\4c&H182D43&\pos(67,245)}About                         200,000 yen
+Dialogue: 0,0:22:50.36,0:22:53.74,Default,Sign,0,0,0,,{\fad(486,1)\shad3\an7\fad(446,345)\fs13\fnArial\3c&HD6F3FF&\c&H128DC0&\bord1.5\4c&H182D43&\pos(97,259)}Travel fund total:
+Dialogue: 0,0:22:50.36,0:22:53.74,Default,Sign,0,0,0,,{\fad(486,1)\shad3\an7\fad(446,345)\fs13\fnArial\3c&HD6F3FF&\c&H128DC0&\bord1.5\4c&H182D43&\pos(105,290)}560,000 yen!
+Dialogue: 0,0:22:51.82,0:22:53.75,Default,Chika,0,0,0,,All right!
+Dialogue: 0,0:22:54.43,0:22:56.09,Default,Chika,0,0,0,,I'm gonna go...
+Dialogue: 0,0:22:57.01,0:23:00.38,Default,Chika,0,0,0,,on another journey!
+Dialogue: 0,0:23:03.82,0:23:05.83,Default,Narrator,0,0,0,,{\i1}Good luck, Suzugamori-san.
+Dialogue: 0,0:23:06.31,0:23:10.25,Default,Narrator,0,0,0,,{\i1}I'm looking forward to going \Non another journey with you.
+Dialogue: 0,0:23:13.08,0:23:15.63,Default,Narrator,0,0,0,,{\i1}"That's Journey!"
+Dialogue: 0,0:23:33.87,0:23:34.98,Default,Chika,0,0,0,,Let's go!
+Dialogue: 0,0:23:36.28,0:23:40.95,Default,Sign,0,0,0,,{\an8\b1\fs35\bord3\shad0\c&H3346F6&\3c&HFFFFFF&\pos(321,70)\fad(946,1)}ZatsuTabi
+

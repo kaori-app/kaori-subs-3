@@ -1,0 +1,541 @@
+[Script Info]
+Title: English (US)
+Original Script: kadokawapictures  [http://www.crunchyroll.com/user/kadokawapictures]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+YCbCr Matrix: TV.709
+ScaledBorderAndShadow: yes
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,60,60,18,1
+Style: SNS Name Sign,Trebuchet MS,14,&H00232824,&H000000FF,&H00FEFFFD,&H00000000,-1,0,0,0,100,100,0,18.41,1,2,0,7,42,473,29,1
+Style: SNS Message,Trebuchet MS,12,&H00787978,&H000000FF,&H00FEFFFD,&H00000000,0,0,0,0,100,100,0,19.54,1,2,0,7,218,130,168,1
+Style: SNS Following,Arial,14,&H00A4A7A3,&H000000FF,&H00FEFFFD,&H00000000,0,0,0,0,100,100,0,18.41,1,2,0,7,71,384,105,1
+Style: Sloppy Map,Trebuchet MS,22,&H0057347D,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,2,0,7,491,0,320,1
+Style: On Screen B/W Signs,Trebuchet MS,24,&H001B1B0D,&H000000FF,&H00F1F1F0,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,10,10,20,1
+Style: Red Texting Sign Bubble,Trebuchet MS,24,&H001B1B0D,&H000000FF,&H00BBBDFC,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,10,10,20,1
+Style: Small Green Map Signs,Arial,14,&H005B8739,&H000000FF,&H00BAEEC2,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,8,389,199,14,1
+Style: Small Purple Map Signs,Arial,14,&H00732697,&H000000FF,&H00F2F1FC,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,8,158,302,264,1
+Style: Dark Green Map Signs,Arial,14,&H00507A32,&H000000FF,&H00FDCCE6,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,8,478,76,1,1
+Style: Location Prices,Trebuchet MS,10,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,2,100,98,34,1
+Style: Scene Name Signs,Times New Roman,24,&H00050806,&H000000FF,&H00FEFFFD,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,7,63,10,24,1
+Style: Temple Blue Sign,Times New Roman,15,&H00AFA0C5,&H000000FF,&H00FDF9EF,&H00000000,-1,0,0,0,100,100,0,0,3,2,0,8,10,10,20,1
+Style: Small Dark Green Sign,Arial,14,&H00196E18,&H000000FF,&H00FFCBE7,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,8,397,125,49,1
+Style: Small Dark Blue Sign,Arial,14,&H009B7C4E,&H000000FF,&H00F8D9AC,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,8,289,255,110,1
+Style: Small Magenta Map Sign,Arial,14,&H0062447C,&H000000FF,&H00F2F1FC,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,8,6,500,5,1
+Style: sign_4020_48_Unazuki_Hot_Spri,Times New Roman,15,&H001493A2,&H000000FF,&H003DE3EE,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,130,368,75,1
+Style: sign_4215_51_Kama_meshi_Resta,Arial,14,&H006D64A5,&H000000FF,&H00F2F7F7,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,162,20,5,1
+Style: Bold Food Signs,Times New Roman,24,&H00050806,&H000000FF,&H00FEFFFD,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,7,63,293,24,1
+Style: sign_4687_58_Hotel_Kurobe,Arial,24,&H00505550,&H000000FF,&H009CC4C3,&H00000000,-1,0,0,0,100,100,0,0,3,2,0,9,456,20,20,1
+Style: sign_6429_75_Next_Day,Trebuchet MS,24,&H001B1B0D,&H000000FF,&H00F1F1F0,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,265,265,325,1
+Style: sign_6439_76__Day_of_Research,Trebuchet MS,24,&H001B1B0D,&H000000FF,&H00F1F1F0,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,85,93,185,1
+Style: sign_6538_80_Unazukionsen_Sta,Arial,14,&H00493374,&H000000FF,&H00FFCBE7,&H00000000,-1,0,0,0,100,100,0,346.9,1,1,0,8,101,379,24,1
+Style: sign_6603_84_Kurobe_Gorge_Rai,Arial,14,&H00888888,&H000000FF,&H00EFF8FC,&H007A8789,-1,0,0,0,100,100,0,349.7,1,1,2,8,176,182,79,1
+Style: sign_11614_177_Tokai_Region_20_,Trebuchet MS,12,&H00787978,&H000000FF,&H00E4E0DD,&H00000000,0,0,0,0,100,100,0,0,3,2,0,7,404,138,88,1
+Style: sign_13589_213_Seto_Inland_Sea,Arial,14,&H0097481F,&H000000FF,&H00FAD296,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,8,9,517,256,1
+Style: Island Ocean Signs,Arial,14,&H006F5022,&H000000FF,&H00BAEEC2,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,8,251,259,140,1
+Style: Aqua Blue Map Signs,Arial,14,&H006F5022,&H000000FF,&H00FDFDD0,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,8,86,422,76,1
+Style: sign_15302_248_Kotoden_Yakuri_S,Trebuchet MS,24,&H00A2937A,&H000000FF,&H00E4E0D9,&H00000000,0,0,0,0,100,100,0,0,3,2,0,2,234,244,298,1
+Style: sign_15408_249_Historic_Site_of,Times New Roman,24,&H00848280,&H000000FF,&H00BFBFBF,&H00000000,0,0,0,0,100,100,0,0,3,2,0,8,174,174,20,1
+Style: sign_15408_250_Susakiji_Temple_,Times New Roman,24,&H00535150,&H000000FF,&H00BFBFBF,&H00000000,0,0,0,0,100,100,0,0,3,2,0,7,21,229,262,1
+Style: sign_20859_338_Yakuri_Cable_Yak,Verdana,24,&H00AE90EB,&H000000FF,&H00F0F1E9,&H00000000,-1,0,0,0,100,100,0,0,3,2,0,8,164,190,22,1
+Style: Pink Texting Sign,Trebuchet MS,24,&H001B1B0D,&H000000FF,&H00F7EFFD,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,127,127,20,1
+Style: sign_25948_415_Historical_Landm,Times New Roman,18,&H00252322,&H000000FF,&H00817A6E,&H00000000,0,0,0,0,100,100,0,0,3,3,0,8,144,144,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:08.00,0:00:13.07,Default,Koyomi,0,0,0,,Well, it's past 6 PM, and we \Nmanaged to find a hotel.
+Dialogue: 0,0:00:13.07,0:00:15.27,Default,Koyomi,0,0,0,,Tell us how you feel right \Nnow, Suzugamori-san!
+Dialogue: 0,0:00:15.27,0:00:16.73,Default,Chika,0,0,0,,I'm sleepy...
+Dialogue: 0,0:00:16.73,0:00:20.21,Default,Koyomi,0,0,0,,You're not allowed to sleep until after we \Nsoak in the hot spring, Suzugamori-san!
+Dialogue: 0,0:00:20.21,0:00:22.43,Default,Koyomi,0,0,0,,{\an8}So you'd like to sleep, huh?
+Dialogue: 0,0:00:20.21,0:00:22.43,Default,Chika,0,0,0,,{\i1}I get that you're excited, \Nbut could you please shut it?
+Dialogue: 0,0:00:22.43,0:00:25.18,Default,Koyomi,0,0,0,,Hey, you just told me to shut \Nit in your head, didn't you?
+Dialogue: 0,0:00:25.18,0:00:27.61,Default,Chika,0,0,0,,No, I didn't.
+Dialogue: 0,0:00:25.51,0:00:28.06,Default,Koyomi,0,0,0,,{\an8}Huh? You so did! Didn't you?
+Dialogue: 1,0:00:28.06,0:00:30.98,Default,Koyomi,0,0,0,,You sure? Come on.
+Dialogue: 0,0:00:28.06,0:00:32.03,Sloppy Map,Sign,0,0,0,,{\pos(525,9)}Sloppy Map
+Dialogue: 0,0:00:28.06,0:00:32.03,Small Magenta Map Sign,Sign,0,0,0,,North
+Dialogue: 0,0:00:28.06,0:00:32.03,Small Purple Map Signs,Sign,0,0,0,,{\c&H62447C&\pos(74,126)}South
+Dialogue: 0,0:00:28.06,0:00:32.03,Small Purple Map Signs,Sign,0,0,0,,{\c&H62447C&\pos(108,42)}East
+Dialogue: 0,0:00:28.06,0:00:32.03,Small Purple Map Signs,Sign,0,0,0,,{\c&H62447C&\pos(39,42)}West
+Dialogue: 0,0:00:28.06,0:00:32.03,Small Purple Map Signs,Sign,0,0,0,,{\frz37.11\pos(221,39)\fs13}Ainokaze Toyama Railway
+Dialogue: 0,0:00:28.06,0:00:32.03,Small Purple Map Signs,Sign,0,0,0,,{\frz43.76\fs12\pos(305,48)}Hokuriku Shinkansen
+Dialogue: 0,0:00:28.06,0:00:32.03,Small Dark Green Sign,Sign,0,0,0,,Itoigawa Station
+Dialogue: 0,0:00:28.06,0:00:32.03,Small Dark Blue Sign,Sign,0,0,0,,{\frz343.7\pos(345,127)}Kurobe River
+Dialogue: 0,0:00:28.06,0:00:32.03,Dark Green Map Signs,Sign,0,0,0,,{\c&HBB622E&\3c&HF5D098&\pos(64,154)\1a&H00&}Toyama Bay
+Dialogue: 0,0:00:28.06,0:00:32.03,Small Purple Map Signs,Sign,0,0,0,,{\pos(206,211)}Ikuji\NStation
+Dialogue: 0,0:00:28.06,0:00:32.03,Small Magenta Map Sign,Sign,0,0,0,,{\pos(212,334)}Kurobe Station
+Dialogue: 0,0:00:28.06,0:00:32.03,Small Magenta Map Sign,Sign,0,0,0,,{\pos(341,172)\c&H6E378C&}Kurobe-Unazukionsen Station
+Dialogue: 0,0:00:28.06,0:00:32.03,Small Magenta Map Sign,Sign,0,0,0,,{\pos(340,234)\c&H552072&}Shin-Kurobe Station
+Dialogue: 0,0:00:28.06,0:00:32.03,Small Dark Green Sign,Sign,0,0,0,,{\pos(293,328)}Toyama\NStation
+Dialogue: 0,0:00:28.06,0:00:32.03,Small Magenta Map Sign,Sign,0,0,0,,{\pos(54,263)}Toyama \NChiho \NRailway \NMain Line
+Dialogue: 1,0:00:30.27,0:00:30.98,Default,Chika,0,0,0,,Shut it.
+Dialogue: 1,0:00:30.98,0:00:32.03,Default,Koyomi,0,0,0,,You just said it!
+Dialogue: 0,0:00:33.36,0:00:37.13,Default,Train Station Announcer,0,0,0,,{\i1}The next stop is Unazukionsen. \NThis is the final stop.
+Dialogue: 0,0:00:39.11,0:00:40.66,Default,Chika,0,0,0,,Look who's sleeping!
+Dialogue: 0,0:00:51.59,0:00:59.05,Default,Sign,0,0,0,,{\an8\b1\fs35\bord0\shad0\c&H3346F6&\3c&HFAF9FB&\pos(321,70)\fad(946,1015)}ZatsuTabi
+Dialogue: 0,0:02:11.12,0:02:15.42,Default,Sign,0,0,0,,{\an7\fad(446,1)\shad0\fs16\pos(53,14)\fnArial\c&H28A7E8&\3c&HC2E3FA&\bord1.5}Journey 3: {\c&H3EA6F8&\3c&HC2E3FA&}Perfect the Way It Is
+Dialogue: 0,0:02:14.60,0:02:18.32,Default,Koyomi,0,0,0,,So here we are... at Unazukionsen!
+Dialogue: 0,0:02:18.67,0:02:23.59,Location Prices,Sign,0,0,0,,{\fad(439,345)}Locations, prices, and names that appear in this work may not reflect current information.
+Dialogue: 0,0:02:18.95,0:02:23.22,Default,Narrator,0,0,0,,{\i1\an8}Unazukionsen Station is a hot \Nspring resort that opened in 1923
+Dialogue: 0,0:02:20.54,0:02:22.03,Default,Koyomi,0,0,0,,{\an8}That's hot.
+Dialogue: 0,0:02:23.22,0:02:26.42,Default,Narrator,0,0,0,,{\i1\an8}along with the power plant \Ndevelopment on the Kurobe River.
+Dialogue: 0,0:02:25.30,0:02:28.31,Default,Sign,0,0,0,,{\an3\b1\shad0\fnTimes New Roman\c&H22291F&\3c&H81867E&}Unazukionsen\NHot Spring Fountain
+Dialogue: 0,0:02:26.42,0:02:29.75,Default,Narrator,0,0,0,,{\i1\an8}It is the largest hot \Nspring resort in Toyama.
+Dialogue: 0,0:02:30.74,0:02:33.52,Default,Chika,0,0,0,,I guess we'll be riding the \Ntrolley train tomorrow.
+Dialogue: 0,0:02:33.60,0:02:35.06,Default,Sign,0,0,0,,{\fad(272,1)\c&H06250A&\3c&H98D378&\shad0\fs15\b1\pos(206,209)}Mountain
+Dialogue: 0,0:02:33.60,0:02:35.06,Default,Sign,0,0,0,,{\fad(272,1)\c&H06250A&\3c&H78DB86&\shad0\fs15\b1\pos(425,209)}Mountain
+Dialogue: 0,0:02:35.23,0:02:36.90,Default,Koyomi,0,0,0,,Yeah.
+Dialogue: 0,0:02:36.90,0:02:38.78,Default,Koyomi,0,0,0,,I'm starving.
+Dialogue: 0,0:02:38.78,0:02:42.10,Default,Chika,0,0,0,,Meals aren't included with the hotel, \Nso we'll have to eat something now.
+Dialogue: 0,0:02:42.10,0:02:43.99,Default,Chika,0,0,0,,I wonder what's around.
+Dialogue: 0,0:02:43.99,0:02:46.70,Default,Sign,0,0,0,,{\an8\blur3\shad0\bord3\fnArial\c&HB48A61&\3c&HE7E8CE&}Omokage Street
+Dialogue: 0,0:02:48.66,0:02:50.62,sign_4020_48_Unazuki_Hot_Spri,Sign,0,0,0,,Unazuki Hot Spring\NPublic Bath
+Dialogue: 0,0:02:48.66,0:02:50.62,Temple Blue Sign,Sign,0,0,0,,{\pos(385,83)\c&HB1FDFD&\3c&H63A4B1&}Visitor Center
+Dialogue: 0,0:02:48.66,0:02:50.62,Small Dark Green Sign,Sign,0,0,0,,{\pos(459,110)\c&H89BAF2&\3c&H2662D4&\bord2}Almost\N100 Years
+Dialogue: 0,0:02:56.79,0:02:59.01,sign_4215_51_Kama_meshi_Resta,Sign,0,0,0,,{\fay.22}Kama-meshi Oden Restaurant
+Dialogue: 0,0:02:56.79,0:02:59.01,sign_4215_51_Kama_meshi_Resta,Sign,0,0,0,,{\fay.15\pos(450,80)\fs15\c&H545755&}Kajika
+Dialogue: 0,0:02:59.01,0:03:01.76,Bold Food Signs,Sign,0,0,0,,{\pos(204,268)}Firefly Squid Kama-meshi
+Dialogue: 0,0:03:07.43,0:03:08.72,Default,Chika/Koyomi,0,0,0,,{\i1}Jackpot!
+Dialogue: 0,0:03:09.17,0:03:12.39,Default,Chika,0,0,0,,The saltiness of the innards is addictive!
+Dialogue: 0,0:03:12.39,0:03:15.89,Default,Koyomi,0,0,0,,Thank you, Sea of Japan. \NThank you, Toyama Bay!
+Dialogue: 0,0:03:16.48,0:03:19.23,sign_4687_58_Hotel_Kurobe,Sign,0,0,0,,Hotel Kurobe
+Dialogue: 0,0:03:19.23,0:03:21.19,Default,Sign,0,0,0,,{\an8\fnArial\c&H4C719A&\3c&H9DB8E2&}Hotel Kurobe
+Dialogue: 0,0:03:22.70,0:03:24.20,sign_4020_48_Unazuki_Hot_Spri,Sign,0,0,0,,{\fs12\c&HA6C3D3&\3c&H4F69B1&\pos(238,24)}Women's\NBath
+Dialogue: 0,0:03:22.70,0:03:24.20,Default,Sign,0,0,0,,{\fs16\pos(172,222)\shad0\c&H9AA9B0&\3c&HEFF7FD&}Kinsen
+Dialogue: 0,0:03:32.93,0:03:35.55,Default,Koyomi,0,0,0,,You can faintly see the mountains from here.
+Dialogue: 0,0:03:35.55,0:03:37.27,Default,Chika,0,0,0,,Yup.
+Dialogue: 0,0:03:39.52,0:03:45.31,Default,Koyomi,0,0,0,,But man, there's nothing like \Na good soak in a hot spring.
+Dialogue: 0,0:03:45.31,0:03:46.81,Default,Chika,0,0,0,,Yup.
+Dialogue: 0,0:03:47.16,0:03:50.79,Default,Koyomi,0,0,0,,We walked a lot, so my body's loving it.
+Dialogue: 0,0:03:51.22,0:03:53.39,Default,Chika,0,0,0,,Yup.
+Dialogue: 0,0:03:53.39,0:03:56.38,Default,Koyomi,0,0,0,,Going on a trip with a friend is nice, huh?
+Dialogue: 0,0:03:57.83,0:04:01.83,Default,Koyomi,0,0,0,,Hey! You're supposed to say, \N"Yup," or else I'm gonna cry.
+Dialogue: 0,0:04:03.59,0:04:04.53,Default,Chika,0,0,0,,I'm excited.
+Dialogue: 0,0:04:06.75,0:04:09.91,Default,Chika,0,0,0,,I'm excited for tomorrow's \Ntrolley train ride. Aren't you?
+Dialogue: 0,0:04:11.56,0:04:12.72,Default,Koyomi,0,0,0,,Yup.
+Dialogue: 0,0:04:19.25,0:04:23.28,Default,Chika,0,0,0,,{\i1}At that moment, we still didn't know...
+Dialogue: 0,0:04:23.87,0:04:28.71,Default,Chika,0,0,0,,{\i1}that we had made a huge mistake.
+Dialogue: 0,0:04:29.14,0:04:33.68,sign_6429_75_Next_Day,Sign,0,0,0,,{\bord1.25\fad(273,1)\pos(323,35)}Next Day
+Dialogue: 0,0:04:29.55,0:04:33.68,sign_6439_76__Day_of_Research,Sign,0,0,0,,{\fad(1948,1)\bord1.25\pos(316,103)}(Day of Research March 29th 9:48 AM)
+Dialogue: 0,0:04:31.64,0:04:33.68,sign_6439_76__Day_of_Research,Sign,0,0,0,,{\fad(734,1)\bord1.25\pos(327,180)}Kurobe Gorge Railway
+Dialogue: 0,0:04:32.52,0:04:33.68,sign_6439_76__Day_of_Research,Sign,0,0,0,,{\fad(480,1)\bord1.25\pos(325,259)}Unazuki Station
+Dialogue: 0,0:04:33.68,0:04:36.39,Sloppy Map,Sign,0,0,0,,{\fs30\pos(401,243)}Sloppy Map
+Dialogue: 0,0:04:33.68,0:04:36.39,sign_6538_80_Unazukionsen_Sta,Sign,0,0,0,,{\pos(181,34)}Unazukionsen Station
+Dialogue: 0,0:04:33.68,0:04:36.39,sign_6538_80_Unazukionsen_Sta,Sign,0,0,0,,{\pos(436,94)\frz343.9}Unazuki Station
+Dialogue: 0,0:04:33.68,0:04:36.39,sign_6538_80_Unazukionsen_Sta,Sign,0,0,0,,{\fs24\frz349.3\pos(249,263)\c&H1616B3&\3c&HFFFFFF&}About 220m\N3-minute Walk
+Dialogue: 0,0:04:33.68,0:04:36.39,sign_6538_80_Unazukionsen_Sta,Sign,0,0,0,,{\frz332.7\pos(529,57)\3c&HFFEBCD&}Kurobe River
+Dialogue: 0,0:04:36.39,0:04:38.60,sign_6603_84_Kurobe_Gorge_Rai,Sign,0,0,0,,{\pos(363,93)\fax0.15\frz348.6}Kurobe Gorge Railway      Unazuki Station
+Dialogue: 0,0:04:36.39,0:04:38.60,Small Dark Green Sign,Sign,0,0,0,,{\fs10\frz357.8\c&H4FA050&\3c&HEFF8FC&\bord1.5\pos(342,242)}Kurobe Gorge Trolley Train
+Dialogue: 0,0:04:38.61,0:04:40.42,Default,Narrator,0,0,0,,{\i1}The Kurobe Gorge Trolley Train.
+Dialogue: 0,0:04:40.42,0:04:44.24,Default,Narrator,0,0,0,,{\i1}It all began as a means to transport \Nconstruction materials and workers
+Dialogue: 0,0:04:44.24,0:04:46.83,Default,Narrator,0,0,0,,{\i1}for the power plant on the Kurobe River.
+Dialogue: 0,0:04:46.46,0:04:48.53,Default,Koyomi,0,0,0,,{\an8}That's hilarious!
+Dialogue: 0,0:04:46.83,0:04:48.10,Default,Narrator,0,0,0,,{\i1}So they say.
+Dialogue: 0,0:04:48.81,0:04:54.35,Default,Narrator,0,0,0,,{\i1}The trolley weaves through the Kurobe \NGorge, Japan's deepest V-shaped canyon.
+Dialogue: 0,0:04:54.35,0:04:55.20,Default,Narrator,0,0,0,,{\i1}So they say.
+Dialogue: 0,0:04:55.20,0:04:59.42,sign_6603_84_Kurobe_Gorge_Rai,Sign,0,0,0,,{\frz0.06616\fs8\pos(364,139)\c&HDEE5EA&\3c&H4D5D6F&\shad0}Yamabiko Observatory
+Dialogue: 0,0:04:56.07,0:05:00.93,Default,Narrator,0,0,0,,{\i1}The gorge's views, which change colors with \Neach season, are a truly breathtaking sight.
+Dialogue: 0,0:05:00.93,0:05:01.95,Default,Narrator,0,0,0,,{\i1}So they say.
+Dialogue: 0,0:05:02.33,0:05:03.18,Default,Narrator,0,0,0,,{\i1}However...
+Dialogue: 0,0:05:05.51,0:05:07.96,Default,Koyomi,0,0,0,,The Gorge Trolley Train!
+Dialogue: 0,0:05:07.96,0:05:11.01,Default,Koyomi,0,0,0,,Isn't running!
+Dialogue: 0,0:05:11.01,0:05:12.87,Default,Koyomi,0,0,0,,{\fs22}Isn't running!
+Dialogue: 0,0:05:12.87,0:05:14.77,Default,Koyomi,0,0,0,,{\fs20}Isn't running!
+Dialogue: 0,0:05:14.78,0:05:16.94,Default,Koyomi,0,0,0,,{\fs18}Isn't running!
+Dialogue: 0,0:05:16.94,0:05:19.55,Default,Koyomi,0,0,0,,{\fs16}Isn't running!
+Dialogue: 0,0:05:19.80,0:05:22.37,Default,Chika,0,0,0,,Nice yell, partner!
+Dialogue: 0,0:05:22.65,0:05:27.11,Default,Sign,0,0,0,,{\fs15\fnArial\shad0\c&H4A4E4A&\3c&HFEFFFD&\b1\move(325,36,325,0)\fs14}Notice Regarding Commencement\Nof Commercial Operations
+Dialogue: 0,0:05:22.65,0:05:27.11,Default,Sign,0,0,0,,{\fs12\fnArial\shad0\c&H979A97&\3c&HFEFFFD\fs14\an7\move(130,69,130,40)}We are pleased to inform you that the start of commercial operations\Nhas been decided as follows.
+Dialogue: 0,0:05:22.65,0:05:27.11,Default,Sign,0,0,0,,{\fs12\fnArial\shad0\c&H979A97&\3c&HFEFFFD\fs14\an7\move(140,177,140,145)}1. Period and Section of Commercial Operation
+Dialogue: 0,0:05:22.65,0:05:27.11,Default,Sign,0,0,0,,{\fs12\fnArial\shad0\c&H979A97&\3c&HFEFFFD\fs14\an7\move(187,205,187,175)}Period
+Dialogue: 0,0:05:22.65,0:05:27.11,Default,Sign,0,0,0,,{\fs12\fnArial\shad0\c&H979A97&\3c&HFEFFFD\fs14\an7\move(362,205,362,175)}Section
+Dialogue: 0,0:05:22.65,0:05:27.11,Default,Sign,0,0,0,,{\fs9.75\fnArial\shad0\c&H979A97&\3c&HFEFFFD\move(113.5,242,113.5,215)}April 20 (Th) ~ April 28 (F)
+Dialogue: 0,0:05:22.65,0:05:27.11,Default,Sign,0,0,0,,{\fs9.75\fnArial\shad0\c&H979A97&\3c&HFEFFFD\move(551.5,247,551.5,217)}Unazuki - Sasadaira\N(partial operation)
+Dialogue: 0,0:05:22.65,0:05:27.11,Default,Sign,0,0,0,,{\fs9.75\fnArial\shad0\c&H979A97&\3c&HFEFFFD\move(113.5,277,113.5,247)}April 29 (Sat) ~ May 5 (F)
+Dialogue: 0,0:05:22.65,0:05:27.11,Default,Sign,0,0,0,,{\fs9.75\fnArial\shad0\c&H979A97&\3c&HFEFFFD\move(548.5,283,548.5,252)}Unazuki - Kanetsuri\N(partial operation)
+Dialogue: 0,0:05:22.65,0:05:27.11,Default,Sign,0,0,0,,{\fs8.25\fnArial\shad0\c&H979A97&\3c&HFEFFFD\move(115.5,313,115.5,283)}May 9 (Sat) ~ November 30 (Th)
+Dialogue: 0,0:05:22.65,0:05:27.11,Default,Sign,0,0,0,,{\fs9.75\fnArial\shad0\c&H979A97&\3c&HFEFFFD\move(548.5,317,548.5,287)}Unazuki ~ Bodaira \N(full operation)
+Dialogue: 0,0:05:22.65,0:05:27.11,Default,Sign,0,0,0,,{\fs12\fnArial\shad0\c&H979A97&\3c&HFEFFFD\fs14\an7\move(142,330,142,300)}2. Timetable, Fares, and Other Details\NAs per the attached sheet
+Dialogue: 1,0:05:23.04,0:05:27.12,Default,Narrator,0,0,0,,{\i1}It doesn't operate during the snowy \Nseason from December to April.
+Dialogue: 0,0:05:27.11,0:05:29.57,sign_6603_84_Kurobe_Gorge_Rai,Sign,0,0,0,,{\pos(363,93)\fax0.15\frz348.6}Kurobe Gorge Railway      Unazuki Station
+Dialogue: 0,0:05:27.11,0:05:29.57,Small Dark Green Sign,Sign,0,0,0,,{\fs10\frz357.8\c&H4FA050&\3c&HEFF8FC&\bord1.5\pos(342,242)}Kurobe Gorge Trolley Train
+Dialogue: 0,0:05:32.97,0:05:36.17,On Screen B/W Signs,Chika,0,0,0,,The trolley train wasn't running.
+Dialogue: 0,0:05:36.17,0:05:37.94,On Screen B/W Signs,Chika,0,0,0,,It was hilarious.
+Dialogue: 0,0:05:37.94,0:05:41.63,On Screen B/W Signs,Chika,0,0,0,,I know it's all impromptu, \Nbut I should've done more research.
+Dialogue: 0,0:05:41.63,0:05:45.17,On Screen B/W Signs,Chika,0,0,0,,If it was running, it would've been like this!
+Dialogue: 0,0:05:45.67,0:05:47.50,On Screen B/W Signs,Chika,0,0,0,,I'll ride the trolley someday!
+Dialogue: 0,0:06:01.41,0:06:05.47,Default,Chika,0,0,0,,My assistant work is done, now it's \Ntime to work on my own draft...
+Dialogue: 0,0:06:04.30,0:06:05.47,Default,Yui,0,0,0,,{\an8}Senpai!
+Dialogue: 0,0:06:06.25,0:06:08.61,Default,Chika,0,0,0,,Hey, it's Yui!
+Dialogue: 0,0:06:08.61,0:06:11.22,Default,Chika,0,0,0,,It's been, what, six months \Nsince I saw you in person?
+Dialogue: 0,0:06:11.22,0:06:12.86,Default,Chika,0,0,0,,How are you, Unoki Yui-kun?
+Dialogue: 0,0:06:12.86,0:06:15.16,Default,Chika,0,0,0,,How's your advisor, Ehara-sensei, doing?
+Dialogue: 0,0:06:13.98,0:06:15.16,Default,Yui,0,0,0,,Senpai.
+Dialogue: 0,0:06:16.25,0:06:17.69,Default,Yui,0,0,0,,Please...
+Dialogue: 0,0:06:18.43,0:06:20.67,Default,Yui,0,0,0,,Please take me on a journey!
+Dialogue: 0,0:06:21.93,0:06:22.69,Default,Chika,0,0,0,,Huh?
+Dialogue: 0,0:06:25.06,0:06:25.95,Default,Yui,0,0,0,,Because...
+Dialogue: 0,0:06:26.26,0:06:29.93,Default,Yui,0,0,0,,You and Koyomi-san went on \Na trip together last time, right?
+Dialogue: 0,0:06:29.93,0:06:31.25,Default,Yui,0,0,0,,It's not fair!
+Dialogue: 0,0:06:31.25,0:06:33.17,Default,Chika,0,0,0,,How is it not fair?
+Dialogue: 0,0:06:33.17,0:06:35.89,Default,Yui,0,0,0,,Koyomi-san's really pushing my buttons.
+Dialogue: 0,0:06:35.89,0:06:39.58,Red Texting Sign Bubble,Koyomi,0,0,0,,{\3c&HF7F1FF&}My trip with Suzu-chin was so fun!
+Dialogue: 0,0:06:39.58,0:06:42.63,Red Texting Sign Bubble,Koyomi,0,0,0,,{\3c&HF7F1FF&}The Gorge Railway was the real deal!
+Dialogue: 0,0:06:42.63,0:06:44.35,Default,Chika,0,0,0,,{\i1}We didn't even ride it, though.
+Dialogue: 0,0:06:44.35,0:06:47.20,Default,Chika,0,0,0,,{\i1}Hassu loves teasing Yui.
+Dialogue: 0,0:06:46.14,0:06:48.07,Default,Yui,0,0,0,,{\an8}I'm really mad!
+Dialogue: 0,0:06:48.07,0:06:50.18,Default,Chika,0,0,0,,{\i1}I don't blame her. \NShe's cute when she's angry.
+Dialogue: 0,0:06:50.18,0:06:55.16,Default,Yui,0,0,0,,I got permission from my parents and have \Nsome money from my part-time job, so...
+Dialogue: 0,0:06:57.55,0:07:01.63,Default,Chika,0,0,0,,{\i1}I learned that it's fun to travel with a \Nfriend after the trip with Hassu last time...
+Dialogue: 0,0:07:01.63,0:07:05.11,Default,Chika,0,0,0,,{\i1}And it's rare for Yui to beg \Nfor something like this.
+Dialogue: 0,0:07:05.56,0:07:07.22,Default,Chika,0,0,0,,Sure, let's go.
+Dialogue: 0,0:07:07.80,0:07:10.24,Default,Chika,0,0,0,,It's perfect timing since \Nit's almost Golden Week.
+Dialogue: 0,0:07:10.24,0:07:11.56,Default,Yui,0,0,0,,Really?
+Dialogue: 0,0:07:11.56,0:07:13.76,Default,Yui,0,0,0,,Yes! I get to go on a trip with Senpai!
+Dialogue: 0,0:07:14.45,0:07:16.09,Default,Chika,0,0,0,,You're so sweet.
+Dialogue: 0,0:07:16.09,0:07:19.09,Default,Chika,0,0,0,,We'll decide on our destination \Nwith a Dabetter poll.
+Dialogue: 0,0:07:19.09,0:07:21.17,Default,Yui,0,0,0,,{\i1}I did it! Now...
+Dialogue: 0,0:07:19.09,0:07:22.55,Default,Chika,0,0,0,,{\an8}I've been visiting the upper part a lot.
+Dialogue: 0,0:07:22.55,0:07:24.47,Default,Chika,0,0,0,,{\an8}Maybe I'll focus on the left side.
+Dialogue: 0,0:07:24.88,0:07:28.22,Default,Chika,0,0,0,,{\an8}How about the Tokai, Kansai, \NChugoku, and Shikoku regions?
+Dialogue: 0,0:07:28.52,0:07:30.37,Default,Yui,0,0,0,,Um, it's nothing!
+Dialogue: 0,0:07:30.37,0:07:31.66,Default,Yui,0,0,0,,I can't wait!
+Dialogue: 0,0:07:33.43,0:07:34.97,Default,Chika,0,0,0,,Same here.
+Dialogue: 0,0:07:39.23,0:07:42.25,Default,Chika,0,0,0,,Wow, it's so busy.
+Dialogue: 0,0:07:42.25,0:07:44.13,Default,Chika,0,0,0,,The reserved seats are all taken.
+Dialogue: 0,0:07:44.13,0:07:45.93,Default,Yui,0,0,0,,If it hadn't been the first train station,
+Dialogue: 0,0:07:45.93,0:07:48.42,Default,Yui,0,0,0,,the unreserved seats \Nwould've been full, too.
+Dialogue: 0,0:07:48.42,0:07:49.34,Default,Chika,0,0,0,,Yeah.
+Dialogue: 0,0:07:49.34,0:07:52.01,Default,Chika,0,0,0,,Golden Week traffic is real.
+Dialogue: 0,0:07:52.62,0:07:56.82,Default,Chika,0,0,0,,Now, the longest trip in my entire history \Nof sloppy journeys is about to begin!
+Dialogue: 0,0:07:56.82,0:07:58.27,Default,Yui,0,0,0,,Hooray!
+Dialogue: 0,0:07:58.58,0:08:00.98,Default,Yui,0,0,0,,The udon shops will probably be packed, too.
+Dialogue: 0,0:08:00.98,0:08:02.55,Default,Chika,0,0,0,,I hope it won't be too bad.
+Dialogue: 0,0:08:05.06,0:08:07.25,Default,Narrator,0,0,0,,{\i1}Chose to go this far.
+Dialogue: 0,0:08:05.42,0:08:07.69,Default,Sign,0,0,0,,{\p1\bord0\an8\shad0\c&HFFFFFF&\fscx95\fscy103\pos(503.5,20)}m 0 0 l 230 0 l 230 215 l 0 215
+Dialogue: 0,0:08:05.42,0:08:07.69,SNS Name Sign,Sign,0,0,0,,{\frz0\pos(404,25)}Suzugamori Chika
+Dialogue: 0,0:08:05.42,0:08:07.69,SNS Message,Sign,0,0,0,,{\frz0\pos(404,44)}To search for ideas to write manga, I'm off\Non a Golden Week journey.\NWhere should I go from Tokyo?
+Dialogue: 0,0:08:05.42,0:08:07.69,sign_11614_177_Tokai_Region_20_,Sign,0,0,0,,Tokai Region 20%
+Dialogue: 0,0:08:05.42,0:08:07.69,sign_11614_177_Tokai_Region_20_,Sign,0,0,0,,{\pos(404,110)}Kansai Region 18%
+Dialogue: 0,0:08:05.42,0:08:07.69,sign_11614_177_Tokai_Region_20_,Sign,0,0,0,,{\pos(404,132)}Chugoku Region 18%
+Dialogue: 0,0:08:05.42,0:08:07.69,sign_11614_177_Tokai_Region_20_,Sign,0,0,0,,{\pos(404,154)\3c&HE2898D&\c&H000000&}Shikoku Region 43%
+Dialogue: 0,0:08:05.42,0:08:07.69,SNS Following,Sign,0,0,0,,{\frz0\pos(404,173)\fs12}1,265 Votes - Final Results
+Dialogue: 0,0:08:05.42,0:08:07.69,SNS Name Sign,Sign,0,0,0,,{\frz0\pos(404,191)}Suzugamori Chika
+Dialogue: 0,0:08:05.42,0:08:07.69,SNS Message,Sign,0,0,0,,{\frz0\pos(404,209)}As expected, the Shikoku Region\Nhad the most votes.
+Dialogue: 0,0:08:05.42,0:08:07.69,Sloppy Map,Sign,0,0,0,,{\b1\pos(431,305)\c&H0E0FAC&}Chose to go this far!
+Dialogue: 0,0:08:14.13,0:08:17.57,Default,Yui,0,0,0,,Senpai, how is college going?
+Dialogue: 0,0:08:17.57,0:08:20.63,Default,Chika,0,0,0,,How is it? Well...
+Dialogue: 0,0:08:20.63,0:08:23.82,Default,Chika,0,0,0,,I have a lot more freedom than I \Nexpected, so I've been writing manga,
+Dialogue: 0,0:08:23.82,0:08:27.58,Default,Chika,0,0,0,,working as an assistant, \Nand going on trips like this.
+Dialogue: 0,0:08:27.58,0:08:29.71,Default,Chika,0,0,0,,It's pretty nice.
+Dialogue: 0,0:08:29.71,0:08:31.29,Default,Yui,0,0,0,,Doesn't it make you tired?
+Dialogue: 0,0:08:31.51,0:08:34.63,Default,Chika,0,0,0,,Sure, I guess, but it's fun.
+Dialogue: 0,0:08:36.21,0:08:38.73,Default,Chika,0,0,0,,Speaking of college!
+Dialogue: 0,0:08:38.73,0:08:44.11,Default,Chika,0,0,0,,I'm taking a Japanese history class out \Nof curiosity, but it's really tough.
+Dialogue: 0,0:08:44.11,0:08:46.19,Default,Chika,0,0,0,,You like history, right?
+Dialogue: 0,0:08:46.19,0:08:48.68,Default,Chika,0,0,0,,Do you have any advice on \Nhow to memorize things?
+Dialogue: 0,0:08:50.05,0:08:51.14,Default,Yui,0,0,0,,That would be love.
+Dialogue: 0,0:08:52.35,0:08:54.07,Default,Yui,0,0,0,,You have to love it!
+Dialogue: 0,0:08:54.07,0:08:57.78,Default,Yui,0,0,0,,For example, in Takamatsu, where we're \Ngoing today, there's Takamatsu Castle.
+Dialogue: 0,0:08:55.78,0:08:57.78,Default,Sign,0,0,0,,{\an8\bord2\shad0\c&HFEFFE9&\3c&H2C2317&}Marine Liner
+Dialogue: 0,0:08:57.78,0:09:02.23,Default,Yui,0,0,0,,This castle is a rare one that used \Nto have direct access to the ocean,
+Dialogue: 0,0:09:02.23,0:09:04.91,Default,Yui,0,0,0,,and it's considered one of Japan's \Nthree great water castles.
+Dialogue: 0,0:09:04.91,0:09:06.73,Default,Yui,0,0,0,,See, doesn't that get you excited?
+Dialogue: 0,0:09:06.73,0:09:07.91,Default,Chika,0,0,0,,S-Sure.
+Dialogue: 0,0:09:07.91,0:09:13.11,Default,Yui,0,0,0,,This castle has a history of over 400 years—\Nwell, it's actually a ruin of a castle—
+Dialogue: 0,0:09:13.11,0:09:15.91,Default,Yui,0,0,0,,but the stone walls and their \Nconstruction styles vary by era,
+Dialogue: 0,0:09:15.91,0:09:18.70,Default,Yui,0,0,0,,and just thinking about seeing \Nthat up close is really exciting!
+Dialogue: 0,0:09:17.14,0:09:18.70,Default,Chika,0,0,0,,{\an8}A-All right!
+Dialogue: 0,0:09:18.70,0:09:20.73,Default,Chika,0,0,0,,Let's definitely go there after we eat udon.
+Dialogue: 0,0:09:20.73,0:09:21.58,Default,Yui,0,0,0,,Yes!
+Dialogue: 0,0:09:27.77,0:09:30.48,Sloppy Map,Sign,0,0,0,,{\b1\an8\pos(560,292)}Sloppy\NMap
+Dialogue: 0,0:09:27.77,0:09:30.48,Small Green Map Signs,Sign,0,0,0,,{\pos(315,15)\c&H6F5022&}Okayama
+Dialogue: 0,0:09:27.77,0:09:30.48,Island Ocean Signs,Sign,0,0,0,,Great Seto Bridge
+Dialogue: 0,0:09:27.77,0:09:30.48,sign_13589_213_Seto_Inland_Sea,Sign,0,0,0,,{\pos(70,256)}Seto Inland Sea
+Dialogue: 0,0:09:27.77,0:09:30.48,Small Green Map Signs,Sign,0,0,0,,{\pos(47,81)\c&H67973E&}Hiroshima
+Dialogue: 0,0:09:30.48,0:09:32.48,Default,Sign,0,0,0,,{\fnTimes New Roman\shad0\fs16\c&H5A5953&\3c&HC7C3B9&\pos(102,334)}Udon Prefecture
+Dialogue: 0,0:09:30.48,0:09:32.48,Default,Sign,0,0,0,,{\fnTimes New Roman\shad0\fs16\c&H5A5953&\3c&HC7C3B9&\pos(320,297)}Sanuki Udon Station
+Dialogue: 0,0:09:30.48,0:09:32.48,Default,Sign,0,0,0,,{\fnTimes New Roman\shad0\fs16\c&H5A5953&\3c&HC7C3B9&\pos(531,298)}Takamatsu City
+Dialogue: 0,0:09:32.47,0:09:35.00,Default,Chika,0,0,0,,We're here in Kagawa, the udon prefecture!
+Dialogue: 0,0:09:35.00,0:09:36.21,Default,Yui,0,0,0,,We've arrived!
+Dialogue: 0,0:09:36.21,0:09:39.74,Default,Chika,0,0,0,,We left Tokyo at 6:30, and now it's past 11:00.
+Dialogue: 0,0:09:40.05,0:09:42.60,Default,Chika,0,0,0,,A one-way ticket was 18,000 yen.
+Dialogue: 0,0:09:42.60,0:09:45.37,Default,Chika,0,0,0,,It took lots of time and money to get here.
+Dialogue: 0,0:09:45.37,0:09:48.70,Default,Yui,0,0,0,,I had a sandwich for breakfast, \Nbut I'm already hungry.
+Dialogue: 0,0:09:48.70,0:09:50.75,Default,Chika,0,0,0,,Me, too! But...
+Dialogue: 0,0:09:51.70,0:09:54.68,Default,Chika,0,0,0,,I want to check out the udon \Nshop that was featured on TV,
+Dialogue: 0,0:09:54.68,0:09:56.17,Default,Chika,0,0,0,,so hang on just a bit more, okay?
+Dialogue: 0,0:09:56.17,0:09:57.74,Default,TV Personality A,0,0,0,,The udon's delicious.
+Dialogue: 0,0:09:57.74,0:09:59.31,Default,Yui,0,0,0,,Yeah, no prob—
+Dialogue: 0,0:10:08.64,0:10:11.10,Default,Sign,0,0,0,,{\pos(268,87)\shad2\c&HF8FED2&\3c&HECECEC&\4c&H8D9178&\bord.175}Kotoden
+Dialogue: 0,0:10:11.74,0:10:15.41,Default,Yui,0,0,0,,Wow, Senpai, this is amazing! Look at \Nthe stone walls behind the platform!
+Dialogue: 0,0:10:15.71,0:10:18.04,Default,Yui,0,0,0,,This must've been constructed \Nwith the uchikomi-hagi method.
+Dialogue: 0,0:10:18.04,0:10:20.36,Default,Yui,0,0,0,,It doesn't look like the nozura-zumi method.
+Dialogue: 0,0:10:21.02,0:10:23.95,Default,Chika,0,0,0,,Sorry. You lost me there.
+Dialogue: 0,0:10:24.61,0:10:26.77,Default,Chika,0,0,0,,Is that the place you were talking about?
+Dialogue: 0,0:10:26.77,0:10:29.15,Default,Yui,0,0,0,,Yes! Let's go there tomorrow!
+Dialogue: 0,0:10:32.48,0:10:34.44,Default,Chika,0,0,0,,The train is so cute.
+Dialogue: 0,0:10:34.96,0:10:39.22,Sloppy Map,Sign,0,0,0,,{\b1\fs25\pos(237,1)}Sloppy Map
+Dialogue: 0,0:10:34.96,0:10:39.22,Island Ocean Signs,Sign,0,0,0,,{\pos(51,47)\3c&HFEEBBA&}Takamatsu
+Dialogue: 0,0:10:34.96,0:10:39.22,Aqua Blue Map Signs,Sign,0,0,0,,Takamatsu-chikko
+Dialogue: 0,0:10:34.96,0:10:39.22,Aqua Blue Map Signs,Sign,0,0,0,,{\pos(140,206)}Kawaramachi
+Dialogue: 0,0:10:34.96,0:10:39.22,Aqua Blue Map Signs,Sign,0,0,0,,{\pos(235,233)}Kotoden Shido Line
+Dialogue: 0,0:10:34.96,0:10:39.22,Aqua Blue Map Signs,Sign,0,0,0,,{\pos(100,305)}Kotoden Kotohira Line
+Dialogue: 0,0:10:34.96,0:10:39.22,Aqua Blue Map Signs,Sign,0,0,0,,{\pos(256,307)}Kotoden Nagao Line
+Dialogue: 0,0:10:34.96,0:10:39.22,Aqua Blue Map Signs,Sign,0,0,0,,{\pos(421,288)}Kotoku Line
+Dialogue: 0,0:10:34.96,0:10:39.22,Aqua Blue Map Signs,Sign,0,0,0,,{\pos(537,325)\c&H517D2F&}Tokushima
+Dialogue: 0,0:10:34.96,0:10:39.22,Aqua Blue Map Signs,Sign,0,0,0,,{\pos(385,125)\c&H517D2F&}Aquarium
+Dialogue: 1,0:10:35.94,0:10:38.23,Default,Narrator,0,0,0,,{\i1}They transferred at Kawaramachi Station.
+Dialogue: 0,0:10:39.22,0:10:41.68,sign_15302_248_Kotoden_Yakuri_S,Sign,0,0,0,,{\pos(322,57)}Kotoden\N{\c&HEDE9DB&\3c&HC6AB98&}Yakuri Station
+Dialogue: 0,0:10:43.64,0:10:46.10,sign_15408_249_Historic_Site_of,Sign,0,0,0,,{\3c&HB4B4B4&\c&H535150&\pos(320,20)}Historic Site of Genpei War
+Dialogue: 0,0:10:43.64,0:10:46.10,sign_15408_250_Susakiji_Temple_,Sign,0,0,0,,{\fs20\pos(9,27)}Susakiji Temple 400m\NYoshitsune's Drifting Bow Site 300m
+Dialogue: 0,0:10:43.64,0:10:46.10,sign_15408_250_Susakiji_Temple_,Sign,0,0,0,,{\fs20\pos(516,24)}Iochibata 80m
+Dialogue: 0,0:10:44.93,0:10:47.59,Default,Chika,0,0,0,,So the Genpei War happened here.
+Dialogue: 0,0:10:46.10,0:10:49.06,sign_15408_249_Historic_Site_of,Sign,0,0,0,,{\fs20\c&H3A4F64&\3c&HA1B1C3&}Genpei War Main Gate Monument
+Dialogue: 0,0:10:47.59,0:10:49.05,Default,Yui,0,0,0,,That's right.
+Dialogue: 0,0:10:49.41,0:10:52.10,Default,Chika,0,0,0,,That mountain's shaped weird.
+Dialogue: 0,0:10:52.10,0:10:53.46,Default,Yui,0,0,0,,You're right!
+Dialogue: 0,0:10:55.73,0:10:57.57,sign_15408_249_Historic_Site_of,Sign,0,0,0,,{\an7\fs18\c&H3A3930&\b1\3c&HB5C3BD&\pos(13,26)}Udon Honjin\NYamadaya
+Dialogue: 0,0:11:00.03,0:11:01.74,Default,Sign,0,0,0,,{\an8\shad0\b1\fs18\c&HD9CFD0&\3c&H7660BC&}Main Branch\N{\fs22\c&H8F817A&\3c&HF9F1EB&}Udon Honjin Yamadaya
+Dialogue: 0,0:11:01.74,0:11:03.70,Default,Sign,0,0,0,,{\fsp10\bord2\shad0\b1\pos(278,121)\frz353.5\c&H8E908E&\3c&H22251F&}Yamada
+Dialogue: 0,0:11:01.74,0:11:03.70,Default,Sign,0,0,0,,{\b1\shad0\fs18\frz355.5\pos(128,112)\c&H312C24&\3c&HCEC1BD&}Udon
+Dialogue: 0,0:11:01.74,0:11:03.70,Default,Sign,0,0,0,,{\b1\shad0\fs12\c&H312C24&\3c&HE5E5E4&\frz353.5\pos(567,154)}Handmade Udon
+Dialogue: 0,0:11:01.74,0:11:03.70,Default,Sign,0,0,0,,{\b1\shad0\fs10\frz355.5\c&HEEECF6&\3c&H99969D&\pos(428,209)}Open
+Dialogue: 0,0:11:03.69,0:11:05.82,Default,Udon Shop Worker,0,0,0,,It'll be about an hour wait.
+Dialogue: 0,0:11:06.78,0:11:11.32,Default,Chika,0,0,0,,I didn't except such a long wait \Nto get into this udon shop.
+Dialogue: 0,0:11:09.95,0:11:13.21,Default,Sign,0,0,0,,{\fs14\shad0\fax0.15\c&H737673&\3c&HFEFFFD&\b1\frz2.085\pos(305,105)}In hiragana
+Dialogue: 0,0:11:09.95,0:11:13.21,Default,Sign,0,0,0,,{\fnArial\shad0\fs18\fax0.15\pos(290,178)\frz3.47\c&H9F7E43&\3c&HFFFFFF&}Suzugamori
+Dialogue: 0,0:11:09.95,0:11:13.21,Default,Sign,0,0,0,,{\fs14\shad0\fax0.15\c&H737673&\3c&HFEFFFD&\b1\pos(454,99)\frz3.125}In hiragana
+Dialogue: 0,0:11:09.95,0:11:13.21,Default,Sign,0,0,0,,{\fnArial\shad0\fs18\fax0.15\frz3.47\c&H9F7E43&\3c&HFFFFFF&\pos(443,169)}Chika
+Dialogue: 0,0:11:11.32,0:11:13.22,Default,Yui,0,0,0,,It's really popular.
+Dialogue: 0,0:11:13.22,0:11:15.74,Default,Chika,0,0,0,,But we've come this far. We're waiting.
+Dialogue: 0,0:11:15.74,0:11:16.98,Default,Yui,0,0,0,,Of course!
+Dialogue: 0,0:11:17.52,0:11:19.42,Default,Chika,0,0,0,,Still...
+Dialogue: 0,0:11:19.42,0:11:21.38,Default,Sign,0,0,0,,{\b1\shad0\fs24\frz0\c&H353232&\3c&HD8DBDF&\pos(320,40)}Yamadaya
+Dialogue: 0,0:11:26.22,0:11:27.92,Default,Chika,0,0,0,,It's so nice.
+Dialogue: 0,0:11:30.21,0:11:32.05,Default,Yui,0,0,0,,Um... Senpai.
+Dialogue: 0,0:11:32.05,0:11:32.93,Default,Chika,0,0,0,,Yeah?
+Dialogue: 0,0:11:32.93,0:11:35.68,Default,Yui,0,0,0,,I'm a third-year in high school now.
+Dialogue: 0,0:11:35.68,0:11:38.54,Default,Chika,0,0,0,,Wow, time flies.
+Dialogue: 0,0:11:38.54,0:11:42.09,Default,Yui,0,0,0,,So... I wanted to ask you about something.
+Dialogue: 0,0:11:42.09,0:11:43.79,Default,Chika,0,0,0,,What's up? I'm here.
+Dialogue: 0,0:11:44.28,0:11:46.19,Default,Yui,0,0,0,,When I was a first-year...
+Dialogue: 0,0:11:46.95,0:11:50.42,Default,Yui,0,0,0,,You were a third-year who \Nwas totally fired up.
+Dialogue: 0,0:11:50.42,0:11:53.47,Default,Yui,0,0,0,,As if you embodied the spirit \Nof Lord Shingen's words:
+Dialogue: 0,0:11:53.47,0:11:58.00,Default,Yui,0,0,0,,"If you try, you will succeed; if you \Ndon't, you won't—those who give up
+Dialogue: 0,0:11:58.00,0:12:00.61,Default,Yui,0,0,0,,on what can be done are truly fleeting."
+Dialogue: 0,0:12:00.61,0:12:02.91,Default,Chika,0,0,0,,What does that mean again?
+Dialogue: 0,0:12:02.91,0:12:04.93,Default,Yui,0,0,0,,You were in a club, \Nstudying for entrance exams,
+Dialogue: 0,0:12:04.93,0:12:08.02,Default,Yui,0,0,0,,working as an assistant, \Nand working on your own manga.
+Dialogue: 0,0:12:08.31,0:12:12.71,Default,Yui,0,0,0,,I'm worried that I won't be \Nable to work as hard as you.
+Dialogue: 0,0:12:14.01,0:12:16.11,Default,Chika,0,0,0,,Was I really like that?
+Dialogue: 0,0:12:16.11,0:12:17.48,Default,Chika,0,0,0,,It wasn't a big deal...
+Dialogue: 0,0:12:23.51,0:12:25.07,Default,Chika,0,0,0,,I...
+Dialogue: 0,0:12:27.32,0:12:28.72,Default,Chika,0,0,0,,I don't know.
+Dialogue: 0,0:12:29.78,0:12:30.99,Default,Chika,0,0,0,,It's just...
+Dialogue: 0,0:12:32.22,0:12:36.79,Default,Chika,0,0,0,,I just don't like the feeling of \Nwishing I'd done things differently.
+Dialogue: 0,0:12:38.20,0:12:40.01,Default,Chika,0,0,0,,And that's still true.
+Dialogue: 0,0:12:40.73,0:12:44.34,Default,Chika,0,0,0,,On one of my trips, \NI encountered a long stairway.
+Dialogue: 0,0:12:44.34,0:12:46.55,Default,Chika,0,0,0,,It was 1,225 steps!
+Dialogue: 0,0:12:46.55,0:12:51.47,Default,Chika,0,0,0,,That's when the thought hit me:\N"I'll regret it if I don't climb these stairs."
+Dialogue: 0,0:12:49.93,0:12:52.02,Default,Sign,0,0,0,,{\b1\shad0\fnTimes New Roman\fs24\c&H717687&\3c&H454750&\an8\frz357.8\pos(337,14)\fad(1276,1)}Mount\NHaguro
+Dialogue: 0,0:12:52.02,0:12:54.24,Default,Chika,0,0,0,,I'm not sure how to express this,
+Dialogue: 0,0:12:54.24,0:12:58.27,Default,Chika,0,0,0,,but maybe the key is to listen to \Nthose feelings when they come up.
+Dialogue: 0,0:13:01.53,0:13:02.71,Default,Chika,0,0,0,,Just saying.
+Dialogue: 0,0:13:05.76,0:13:06.70,Default,Yui,0,0,0,,Okay!
+Dialogue: 0,0:13:08.27,0:13:10.39,Default,Chika,0,0,0,,Am I fulfilling my senpai duties okay?
+Dialogue: 0,0:13:11.16,0:13:13.69,Default,Chika,0,0,0,,Hey! I just remembered!
+Dialogue: 0,0:13:13.69,0:13:16.12,Default,Chika,0,0,0,,I've never won a match against you.
+Dialogue: 0,0:13:16.12,0:13:18.43,Default,Chika,0,0,0,,I should've practiced more!
+Dialogue: 0,0:13:18.43,0:13:20.47,Default,Yui,0,0,0,,Then we should have a kendo match.
+Dialogue: 0,0:13:20.47,0:13:24.00,Default,Chika,0,0,0,,What? I haven't picked up \Na shinai for over a year.
+Dialogue: 0,0:13:22.71,0:13:24.55,Default,Udon Shop Worker A,0,0,0,,{\an8}Suzugamori-san!
+Dialogue: 0,0:13:25.22,0:13:26.55,Default,Chika,0,0,0,,Yes!
+Dialogue: 0,0:13:29.08,0:13:30.70,Default,Narrator,0,0,0,,{\i1\an8}Bukkake udon.
+Dialogue: 0,0:13:29.09,0:13:34.81,Bold Food Signs,Sign,0,0,0,,{\pos(252,243)}Bukkake Udon!
+Dialogue: 0,0:13:30.70,0:13:34.81,Default,Narrator,0,0,0,,{\i1\an8}It's Sanuki udon enjoyed by pouring \Nrich broth over the noodles.
+Dialogue: 0,0:13:34.81,0:13:37.42,Default,Chika,0,0,0,,Wow, so this is it!
+Dialogue: 0,0:13:37.42,0:13:39.53,Default,Yui,0,0,0,,It's shining beautifully!
+Dialogue: 0,0:13:39.53,0:13:42.73,Default,Chika,0,0,0,,Now, let's enjoy the udon of Kagawa!
+Dialogue: 0,0:13:50.91,0:13:52.77,Default,Chika,0,0,0,,{\i1}The texture's soft on the tongue,
+Dialogue: 0,0:13:52.77,0:13:55.09,Default,Chika,0,0,0,,{\i1}yet it has a firm consistency that \Nyou can't cut through in one go.
+Dialogue: 0,0:13:55.09,0:13:58.78,Default,Chika,0,0,0,,{\i1}The more you chew, the more the flavor \Nof the udon fills your mouth.
+Dialogue: 0,0:13:58.78,0:14:00.01,Default,Chika,0,0,0,,{\i1}So this is...
+Dialogue: 0,0:14:00.37,0:14:02.14,Default,Chika,0,0,0,,{\i1}The udon of the udon prefecture!
+Dialogue: 0,0:14:00.42,0:14:04.59,Default,Sign,0,0,0,,{\fad(439,1)\fs18\shad0\c&H005A02&\3c&H57A05E&\b1\pos(309,119)}Udon Prefecture\N(Kagawa)
+Dialogue: 0,0:14:00.42,0:14:04.59,Default,Sign,0,0,0,,{\fs30\shad0\fnArial\b1\pos(320,222)\c&H554ED2&\bord1.75}UDON
+Dialogue: 0,0:14:02.14,0:14:03.49,Default,Yui,0,0,0,,{\i1}It's delicious!
+Dialogue: 0,0:14:06.73,0:14:10.89,Default,Yui,0,0,0,,I'm going to brag about eating udon \Nwith you in Kagawa to Koyomi-san.
+Dialogue: 0,0:14:10.89,0:14:13.18,Default,Yui,0,0,0,,I'll regret it if I don't do it now.
+Dialogue: 0,0:14:13.18,0:14:15.52,Default,Chika,0,0,0,,Nice. Do it, do it!
+Dialogue: 0,0:14:15.52,0:14:19.48,Default,Sign,0,0,0,,{\fsp10\bord2\shad0\b1\pos(278,121)\frz353.5\c&H8E908E&\3c&H22251F&}Yamada
+Dialogue: 0,0:14:15.52,0:14:19.48,Default,Sign,0,0,0,,{\b1\shad0\fs18\frz355.5\pos(128,112)\c&H312C24&\3c&HCEC1BD&}Udon
+Dialogue: 0,0:14:15.52,0:14:19.48,Default,Sign,0,0,0,,{\b1\shad0\fs12\c&H312C24&\3c&HE5E5E4&\frz353.5\pos(567,154)}Handmade Udon
+Dialogue: 0,0:14:15.52,0:14:19.48,Default,Sign,0,0,0,,{\b1\shad0\fs10\frz355.5\c&HEEECF6&\3c&H99969D&\pos(428,209)}Open
+Dialogue: 0,0:14:19.48,0:14:21.48,Default,Sign,0,0,0,,{\an8\shad0\fnArial\fs20\pos(245,29)\frz1.298\c&HD5B370&\3c&HEBECE4&}85th Pilgrimage Site
+Dialogue: 0,0:14:30.99,0:14:32.99,sign_20859_338_Yakuri_Cable_Yak,Sign,0,0,0,,Yakuri Cable\N{\fs18\c&H8B8165&}Yakuri Sanjo Station
+Dialogue: 0,0:14:39.62,0:14:53.59,Scene Name Signs,Sign,0,0,0,,{\bord2\pos(463,16)}Yakuriji Temple
+Dialogue: 0,0:14:40.31,0:14:45.50,Default,Narrator,0,0,0,,{\i1}Yakuriji Temple is the 85th stop on \Nthe Shikoku 88 Temple Pilgrimage,
+Dialogue: 0,0:14:45.50,0:14:51.16,Default,Narrator,0,0,0,,{\i1}and it's said to have been \Nfounded by Kukai in the year 829.
+Dialogue: 0,0:14:51.16,0:14:54.07,Default,Narrator,0,0,0,,{\i1}It's located halfway up Mount Goken, \Nwhich has a uniquely shaped silhouette,
+Dialogue: 0,0:14:54.07,0:14:56.56,Default,Narrator,0,0,0,,{\i1}even among Shikoku's mountains.
+Dialogue: 0,0:14:56.56,0:14:59.77,Default,Chika,0,0,0,,{\i1}The mountain's presence is \Nso strong as I get closer.
+Dialogue: 0,0:14:59.77,0:15:02.98,Default,Sign,0,0,0,,{\an8\shad0\fnArial\c&H3B454A&\3c&H798088&}Offering
+Dialogue: 0,0:15:00.11,0:15:01.42,Default,Chika,0,0,0,,{\i1}I feel grateful.
+Dialogue: 0,0:15:04.80,0:15:06.66,Default,Yui,0,0,0,,Senpai, look over there!
+Dialogue: 0,0:15:08.30,0:15:09.65,Default,Chika,0,0,0,,I see.
+Dialogue: 0,0:15:10.31,0:15:12.97,Default,Yui,0,0,0,,A-All right. I'm gonna do it.
+Dialogue: 0,0:15:12.97,0:15:13.73,Default,Chika,0,0,0,,Okay.
+Dialogue: 0,0:15:14.63,0:15:17.67,Default,Yui,0,0,0,,Here I go!
+Dialogue: 0,0:15:30.59,0:15:31.63,Default,Yui,0,0,0,,Senpai!
+Dialogue: 0,0:15:32.57,0:15:34.15,Default,Yui,0,0,0,,Senpai, it's your turn.
+Dialogue: 0,0:15:42.35,0:15:45.78,Default,Chika,0,0,0,,W-Was it too loud? Sorry.
+Dialogue: 0,0:15:53.83,0:15:55.59,Default,Yui,0,0,0,,It's amazing.
+Dialogue: 0,0:15:55.59,0:15:58.44,Default,Chika,0,0,0,,Yeah. My heart feels purified.
+Dialogue: 0,0:16:00.99,0:16:03.92,Default,Chika,0,0,0,,So, it's time to secure \Na place to stay tonight.
+Dialogue: 0,0:16:04.33,0:16:08.13,Default,Chika,0,0,0,,There seems to be nothing around here, \Nso let's head back to Takamatsu Station.
+Dialogue: 0,0:16:08.13,0:16:09.11,Default,Yui,0,0,0,,Okay.
+Dialogue: 0,0:16:10.65,0:16:11.92,Default,Yui,0,0,0,,Senpai.
+Dialogue: 0,0:16:11.92,0:16:12.39,Default,Chika,0,0,0,,Yeah?
+Dialogue: 0,0:16:12.38,0:16:13.55,Red Texting Sign Bubble,Sign,0,0,0,,{\pos(442,81)\fad(1,142)\3c&HD8C1ED&}Eating udon in Kagawa.
+Dialogue: 0,0:16:13.21,0:16:18.24,Red Texting Sign Bubble,Koyomi,0,0,0,,{\fs30\b1\3c&HF7EFFD&}What?!{\b0}\N{\fs24}How could you be doing that while I'm at work?!
+Dialogue: 0,0:16:18.24,0:16:20.88,Pink Texting Sign,Koyomi,0,0,0,,It's fine! I'll go to Double O Udon!
+Dialogue: 0,0:16:20.89,0:16:21.60,Default,Sign,0,0,0,,{\an8\b1\fnVerdana\shad0\pos(263,14)\frz7.501\c&H3770AD&\3c&H96DDFF&}Double O Udon
+Dialogue: 0,0:16:21.79,0:16:23.42,Default,Chika,0,0,0,,She's jealous.
+Dialogue: 0,0:16:24.81,0:16:26.77,Default,Sign,0,0,0,,{\pos(268,87)\shad2\c&H3A361D&\3c&H3C352B&\bord.175}Kotoden
+Dialogue: 0,0:16:31.70,0:16:33.49,Default,Hotel Receptionist A,0,0,0,,We are fully booked today.
+Dialogue: 0,0:16:33.49,0:16:34.49,Default,Hotel Receptionist B,0,0,0,,There aren't any rooms.
+Dialogue: 0,0:16:34.49,0:16:36.45,Default,Hotel Receptionist C,0,0,0,,We're booked out today. I'm sorry.
+Dialogue: 0,0:16:36.45,0:16:38.41,Default,Chika,0,0,0,,This isn't good.
+Dialogue: 0,0:16:38.41,0:16:41.83,Default,Chika,0,0,0,,Sorry, I completely \Nunderestimated Golden Week.
+Dialogue: 0,0:16:41.83,0:16:43.75,Default,Chika,0,0,0,,I've never had trouble finding a place before.
+Dialogue: 0,0:16:43.75,0:16:45.33,Default,Yui,0,0,0,,It's all right.
+Dialogue: 0,0:16:45.91,0:16:50.77,Default,Yui,0,0,0,,As long as I'm with you, I'm happy \Nto be walking all night long.
+Dialogue: 0,0:16:50.77,0:16:53.59,Default,Chika,0,0,0,,{\i1}Yui's so considerate.
+Dialogue: 0,0:16:53.94,0:16:57.29,Default,Chika,0,0,0,,{\i1}But I can't let down a junior \Nwho looks up to me!
+Dialogue: 0,0:16:58.56,0:17:02.06,Default,Chika,0,0,0,,No, let's keep looking. \NThere might be cancellations.
+Dialogue: 0,0:17:03.00,0:17:04.24,Default,Yui,0,0,0,,True!
+Dialogue: 0,0:17:04.27,0:17:06.23,Default,Sign,0,0,0,,{\p1\bord0\an8\shad0\c&H76E652&\pos(514.5,14)\fscx100\fscy78}m 0 0 l 230 0 l 230 215 l 0 215
+Dialogue: 1,0:17:04.27,0:17:06.23,Default,Sign,0,0,0,,{\p1\bord0\an8\shad0\c&HF0F4EC&\pos(514.5,93)\fscx100\fscy43}m 0 0 l 230 0 l 230 215 l 0 215
+Dialogue: 0,0:17:04.27,0:17:06.23,Default,Sign,0,0,0,,{\fs35\an9\shad0\b1\pos(616,19)\bord0}Business Hotel\NHappiness
+Dialogue: 2,0:17:04.27,0:17:06.23,Default,Sign,0,0,0,,{\an8\c&H8F8584&\3c&HF0F4EC&\shad0\fs20\pos(515,100)\fnTimes New Roman}Rates\NSingle   5,250 ~ 5,755\NDouble  7,350 ~ 8,400\N{\fs12}• {\c&H8F8584&}Bath/Toilet • {\c&H8F8584&}Parking Available (tax included)
+Dialogue: 0,0:17:06.23,0:17:09.73,Default,Sign,0,0,0,,{\fs13\shad0\frz2.291\pos(191,210)\c&H5D6E78&\3c&HBAC4D5&}Front Desk
+Dialogue: 0,0:17:06.45,0:17:09.72,Default,Chika,0,0,0,,Um, do you have any rooms open tonight?
+Dialogue: 0,0:17:11.20,0:17:13.41,Default,Chika,0,0,0,,{\i1}That seems like a no.
+Dialogue: 0,0:17:14.57,0:17:15.53,Default,Hotel Receptionist D,0,0,0,,We do.
+Dialogue: 0,0:17:15.53,0:17:17.28,Default,Sign,0,0,0,,{\fs13\shad0\frz2.291\pos(191,210)\c&H5D6E78&\3c&HBAC4D5&}Front Desk
+Dialogue: 0,0:17:15.85,0:17:17.64,Default,Chika,0,0,0,,I understand. Sorry for—
+Dialogue: 0,0:17:17.64,0:17:18.25,Default,Chika/Yui,0,0,0,,What?!
+Dialogue: 0,0:17:18.24,0:17:27.21,Default,Sign,0,0,0,,{\fs11\shad0\c&H5D6E78&\3c&HBAC4D5&\pos(354,240)\frx348\fry332\fax0.15\frz346.3}Front Desk
+Dialogue: 0,0:17:18.25,0:17:22.07,Default,Hotel Receptionist D,0,0,0,,Staying with us? Then fill this \Nout. It's the guest register.
+Dialogue: 0,0:17:22.49,0:17:25.94,Default,Chika,0,0,0,,{\i1}It totally felt like she was gonna say no.
+Dialogue: 0,0:17:25.94,0:17:26.97,Default,Chika,0,0,0,,{\i1}But...
+Dialogue: 0,0:17:27.21,0:17:29.01,Default,Chika,0,0,0,,All right!
+Dialogue: 0,0:17:27.21,0:17:29.01,Default,Yui,0,0,0,,{\an8}Hooray!
+Dialogue: 0,0:17:27.21,0:17:29.46,Default,Sign,0,0,0,,{\p1\bord0\an8\shad0\c&H76E652&\pos(514.5,14)\fscx100\fscy78}m 0 0 l 230 0 l 230 215 l 0 215
+Dialogue: 1,0:17:27.21,0:17:29.46,Default,Sign,0,0,0,,{\p1\bord0\an8\shad0\c&HF0F4EC&\pos(514.5,93)\fscx100\fscy43}m 0 0 l 230 0 l 230 215 l 0 215
+Dialogue: 0,0:17:27.21,0:17:29.46,Default,Sign,0,0,0,,{\fs35\an9\shad0\b1\pos(616,19)\bord0}Business Hotel\NHappiness
+Dialogue: 2,0:17:27.21,0:17:29.46,Default,Sign,0,0,0,,{\an8\c&H8F8584&\3c&HF0F4EC&\shad0\fs20\pos(515,100)\fnTimes New Roman}Rates\NSingle   5,250 ~ 5,755\NDouble  7,350 ~ 8,400\N{\fs12}• {\c&H8F8584&}Bath/Toilet • {\c&H8F8584&}Parking Available (tax included)
+Dialogue: 0,0:17:29.99,0:17:33.29,Default,Chika,0,0,0,,I'm so glad we didn't give up.
+Dialogue: 0,0:17:33.29,0:17:34.08,Default,Yui,0,0,0,,Yeah!
+Dialogue: 0,0:17:34.08,0:17:37.23,Default,Yui,0,0,0,,I'm a little sad that we're \Nin separate rooms, though.
+Dialogue: 0,0:17:37.23,0:17:39.63,Default,Chika,0,0,0,,We'll see each other again tomorrow!
+Dialogue: 0,0:17:39.85,0:17:40.96,Default,Yui,0,0,0,,Yeah!
+Dialogue: 0,0:17:40.96,0:17:44.65,Default,Yui,0,0,0,,The Takamatsu Castle ruins \Nare maintained in a park.
+Dialogue: 0,0:17:44.65,0:17:47.89,Default,Yui,0,0,0,,I'm excited to have a leisurely \Nstroll with you, Senpai.
+Dialogue: 0,0:17:48.18,0:17:49.62,Default,Chika,0,0,0,,Sounds nice.
+Dialogue: 0,0:17:49.62,0:17:51.66,Default,Chika,0,0,0,,Well, let's get some good rest tonight.
+Dialogue: 0,0:17:51.66,0:17:53.22,Default,Chika,0,0,0,,Goodnight.
+Dialogue: 0,0:17:53.22,0:17:55.26,Default,Yui,0,0,0,,Goodnight, Senpai.
+Dialogue: 0,0:18:01.03,0:18:03.25,Default,Yui,0,0,0,,The stone walls are incredible!
+Dialogue: 0,0:18:03.24,0:18:05.20,sign_25948_415_Historical_Landm,Sign,0,0,0,,Historical Landmark{\fs26}\NTakamatsu Castle Ruins
+Dialogue: 0,0:18:05.20,0:18:07.85,Default,Yui,0,0,0,,The structure here is different!
+Dialogue: 0,0:18:09.00,0:18:10.33,Default,Yui,0,0,0,,{\an8}This is amazing!
+Dialogue: 0,0:18:09.00,0:18:11.00,Default,Chika,0,0,0,,A leisurely stroll, huh?
+Dialogue: 0,0:18:10.33,0:18:11.62,Default,Yui,0,0,0,,{\an8}Check this out!
+Dialogue: 0,0:18:11.63,0:18:13.34,Default,Sign,0,0,0,,{\an9\shad0\fnArial\fs18\pos(279,27)\frz1.189\c&HA792D5&\3c&HDFD6D1&}Sea Bream
+Dialogue: 0,0:18:13.65,0:18:15.83,Default,Yui,0,0,0,,We can feed the sea bream here?
+Dialogue: 0,0:18:26.16,0:18:27.82,Default,Boy A,0,0,0,,It's a sea bream party!
+Dialogue: 0,0:18:28.30,0:18:30.00,Default,Chika,0,0,0,,A party, huh?
+Dialogue: 0,0:18:31.64,0:18:33.43,Default,Yui,0,0,0,,Look right here, Senpai.
+Dialogue: 0,0:18:33.43,0:18:35.67,Default,Yui,0,0,0,,The way it's stacked is \Ntotally different, right?
+Dialogue: 0,0:18:35.67,0:18:36.96,Default,Chika,0,0,0,,You're right.
+Dialogue: 0,0:18:36.96,0:18:38.76,Default,Chika,0,0,0,,I didn't know it could be so different.
+Dialogue: 0,0:18:38.76,0:18:40.60,Default,Chika,0,0,0,,I never really paid attention to it.
+Dialogue: 0,0:18:40.60,0:18:42.53,Default,Yui,0,0,0,,Are you getting interested?
+Dialogue: 0,0:18:42.53,0:18:45.41,Default,Yui,0,0,0,,Then I recommend the\NKanazawa Castle ruins, too.
+Dialogue: 0,0:18:45.41,0:18:48.77,Default,Yui,0,0,0,,You can see stone walls from \Ndifferent eras all in one place.
+Dialogue: 0,0:18:48.77,0:18:50.62,Default,Chika,0,0,0,,You really like this stuff, huh?
+Dialogue: 0,0:18:50.62,0:18:52.59,Default,Yui,0,0,0,,It's the Mizutegomon Gate!
+Dialogue: 0,0:18:52.59,0:18:55.17,Default,Yui,0,0,0,,Back in the day, the ocean\Ncame right up to the castle,
+Dialogue: 0,0:18:55.17,0:18:57.58,Default,Yui,0,0,0,,so they used to board boats from here.
+Dialogue: 0,0:19:01.48,0:19:05.90,Default,Yui,0,0,0,,It's been a while since we spent \Ntime together like this, Senpai.
+Dialogue: 0,0:19:05.90,0:19:06.52,Default,Chika,0,0,0,,{\an8}What's this?
+Dialogue: 0,0:19:05.90,0:19:09.23,Default,Yui,0,0,0,,It takes me back to the days we \Nwalked home together after club.
+Dialogue: 0,0:19:07.23,0:19:08.65,Default,Yui,0,0,0,,{\an8}It's a chozubachi!
+Dialogue: 0,0:19:09.75,0:19:11.44,Default,Chika,0,0,0,,You're right.
+Dialogue: 0,0:19:13.54,0:19:16.19,Default,Yui,0,0,0,,Journeys... are nice.
+Dialogue: 0,0:19:16.67,0:19:18.18,Default,Chika,0,0,0,,Right?
+Dialogue: 0,0:19:18.18,0:19:21.45,Default,Yui,0,0,0,,I was actually a little worried.
+Dialogue: 0,0:19:21.90,0:19:22.67,Default,Chika,0,0,0,,Huh?
+Dialogue: 0,0:19:22.67,0:19:25.07,Default,Yui,0,0,0,,Because the whole journey \Nidea was so abrupt.
+Dialogue: 0,0:19:25.07,0:19:27.83,Default,Yui,0,0,0,,You're not the type to ever complain,
+Dialogue: 0,0:19:27.83,0:19:30.97,Default,Yui,0,0,0,,so I thought maybe you had \Nexploded or something.
+Dialogue: 0,0:19:30.97,0:19:33.92,Default,Chika,0,0,0,,I don't complain publicly, that's all.
+Dialogue: 0,0:19:33.92,0:19:35.82,Default,Chika,0,0,0,,I'm always groaning at home.
+Dialogue: 0,0:19:35.82,0:19:39.20,Default,Chika,0,0,0,,I lay on my bed and just let it out.
+Dialogue: 0,0:19:39.20,0:19:43.85,Default,Yui,0,0,0,,{\i1}Being able to do that \Nis an incredible thing.
+Dialogue: 0,0:19:44.37,0:19:48.64,Default,Yui,0,0,0,,{\i1}I was worried, but Senpai's just... \NSenpai. I'm glad for that.
+Dialogue: 0,0:19:51.37,0:19:56.44,Default,Yui,0,0,0,,{\i1}Chika-senpai, you show a bit of \Nvulnerability to Koyomi-san.
+Dialogue: 0,0:19:58.04,0:20:02.20,Default,Yui,0,0,0,,{\i1}I hate to admit it, but I can't \Nbe in that position for you.
+Dialogue: 0,0:20:03.01,0:20:08.41,Default,Yui,0,0,0,,{\i1}So at the very least, as your \Njunior, I want to keep...
+Dialogue: 0,0:20:08.41,0:20:09.28,Default,Chika,0,0,0,,Oh, yeah, Yui...
+Dialogue: 0,0:20:09.28,0:20:11.60,Default,Yui,0,0,0,,W-Watching your b-back...
+Dialogue: 0,0:20:12.70,0:20:15.53,Default,Yui,0,0,0,,I-It's against the rules to turn \Nback abruptly like that!
+Dialogue: 0,0:20:15.53,0:20:17.41,Default,Chika,0,0,0,,Oh... Sorry.
+Dialogue: 0,0:20:17.41,0:20:20.04,Default,Yui,0,0,0,,{\i1}I was deep in thought.
+Dialogue: 0,0:20:20.04,0:20:21.16,Default,Chika,0,0,0,,I just wanted to say...
+Dialogue: 0,0:20:23.12,0:20:25.58,Default,Chika,0,0,0,,Let's go on another journey together.
+Dialogue: 0,0:20:28.27,0:20:29.29,Default,Yui,0,0,0,,Yes!
+Dialogue: 0,0:20:36.08,0:20:39.62,Default,Chika,0,0,0,,Let's go to a quieter place next time.
+Dialogue: 0,0:20:39.62,0:20:41.06,Default,Yui,0,0,0,,Well, you know...
+Dialogue: 0,0:20:42.28,0:20:44.20,Default,Yui,0,0,0,,It is Golden Week.
+Dialogue: 0,0:20:46.81,0:20:51.30,Default,Chika,0,0,0,,{\an8}I went on a Shikoku region journey to \NTakamatsu in Kagawa, the Udon prefecture.
+Dialogue: 0,0:20:51.30,0:20:55.81,Default,Chika,0,0,0,,{\an8}To be honest, one night wasn't enough \Nto see all the historical landmarks
+Dialogue: 0,0:20:55.81,0:20:58.45,Default,Chika,0,0,0,,{\an8}inside and outside the city.
+Dialogue: 0,0:20:58.45,0:21:02.38,Default,Chika,0,0,0,,{\an8}I did get to go to the udon shop \NI wanted, so that's a win.
+Dialogue: 0,0:21:02.38,0:21:05.79,On Screen B/W Signs,Chika,0,0,0,,I think I ate the most udon \Nin my life the past two days.
+Dialogue: 0,0:21:05.79,0:21:07.55,On Screen B/W Signs,Chika,0,0,0,,Thank you for the delicious food.
+Dialogue: 0,0:21:08.92,0:21:13.35,Default,Fuyune,0,0,0,,Aw, Chi-chan had fun in Takamatsu.
+Dialogue: 0,0:21:13.88,0:21:18.88,Default,Fuyune,0,0,0,,So, Riri-chan, why didn't \Nyou go on the trip this time?
+Dialogue: 0,0:21:18.88,0:21:21.07,Default,Riri,0,0,0,,I had a deadline to make.
+Dialogue: 0,0:21:21.42,0:21:24.52,Default,Fuyune,0,0,0,,You should get Chi-chan to help you.
+Dialogue: 0,0:21:24.52,0:21:26.63,Default,Fuyune,0,0,0,,She said she wanted more assistant gigs
+Dialogue: 0,0:21:26.63,0:21:29.45,Default,Fuyune,0,0,0,,because she's been spending \Nmoney on her trips.
+Dialogue: 0,0:21:32.11,0:21:35.92,Default,Fuyune,0,0,0,,Kagawa's udon, huh? Looks delicious.
+Dialogue: 0,0:21:35.92,0:21:39.13,Default,Fuyune,0,0,0,,Speaking of Shikoku, I heard \NTokushima's ramen is great, too.
+Dialogue: 0,0:21:39.13,0:21:41.78,Default,Fuyune,0,0,0,,They put a raw egg in it!
+Dialogue: 0,0:21:42.74,0:21:43.72,Default,Riri,0,0,0,,Fuyune.
+Dialogue: 0,0:21:44.47,0:21:48.67,Default,Riri,0,0,0,,What's important in a journey is the \Nlocal food and the people you meet.
+Dialogue: 0,0:21:48.95,0:21:51.68,Default,Riri,0,0,0,,But the most important thing is...
+Dialogue: 0,0:21:51.93,0:21:53.19,Default,Fuyune,0,0,0,,Is what?
+Dialogue: 0,0:21:58.59,0:21:59.77,Default,Riri,0,0,0,,The sake.
+Dialogue: 0,0:21:59.77,0:22:03.03,Default,Fuyune,0,0,0,,I swear, Riri-chan, that's all you think about!
+Dialogue: 0,0:23:36.03,0:23:41.03,Default,Sign,0,0,0,,{\an8\b1\shad0\c&H136FBE&\3c&H99CAEC&\bord1.5\pos(322.5,110)}Next Time
+Dialogue: 0,0:23:36.03,0:23:41.03,Default,Sign,0,0,0,,{\an8\b1\shad0\c&H136FBE&\3c&H99CAEC&\bord1.5\pos(321,228)}Smile by the Sea
+
