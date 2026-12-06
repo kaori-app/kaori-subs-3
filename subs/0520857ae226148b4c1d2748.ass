@@ -1,0 +1,462 @@
+[Script Info]
+Title: English (US)
+Original Script: mappaco  [http://www.crunchyroll.com/user/mappaco]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+YCbCr Matrix: TV.709
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Default-Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: DefaultLow,Trebuchet MS,24,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,2,0020,0020,0010,0
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics-Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback_Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Title,Verdana,12,&H000D1C30,&H000000FF,&H1DFDFFFD,&H00000000,-1,0,0,0,110,100,0,0,1,2,0,1,0165,0010,0045,1
+Style: Ep Title,Verdana,18,&H0026C2F8,&H0000FFFF,&H3FF8F8F8,&H7F404040,-1,0,0,0,100,110,0,0,1,1,0,3,0038,0037,0047,0
+Style: Seconds,Verdana,20,&H00080B41,&H0000FFFF,&H33E9E9E9,&H7F6E7B8C,-1,0,0,0,100,110,0,0,1,2,2,8,0040,0040,0135,0
+Style: Menu-7-BOX,Times New Roman,12,&H2C382F1E,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,100,110,0,0,3,4,0,7,0020,0020,0020,0
+Style: Menu-7,Times New Roman,12,&H00E9C092,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,100,110,0,0,1,0,0,7,0030,0030,0030,0
+Style: Menu-1-BOX,Times New Roman,12,&H2C382F1E,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,100,110,0,0,3,4,0,1,0020,0020,0060,0
+Style: Menu-1,Times New Roman,12,&H00B98B75,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,100,110,0,0,1,0,0,1,0030,0030,0060,0
+Style: Menu-close up,Times New Roman,25,&H00C88059,&H0000FFFF,&H2B4B321D,&H7F4B321D,-1,0,0,0,100,110,1,0,1,1,1,7,0030,0030,0030,0
+Style: Menu-close up white,Arial,20,&H00F9F8FF,&H0000FFFF,&H0030211B,&H0030211B,0,0,0,0,100,100,0,0,1,0,2,8,0020,0080,0021,0
+Style: grocery7,Arial,12,&H00B000C6,&H0000FFFF,&H00FFFFFF,&H7F404040,0,0,0,0,100,110,0,0,1,4,0,7,0020,0020,0020,0
+Style: grocery8,Arial,16,&H00FFFFFF,&H0000FFFF,&H00B000C6,&H7F404040,-1,0,0,0,100,110,0,0,1,4,0,8,0030,0020,0021,0
+Style: grocery5-gray,Arial,10,&H00555057,&H0000FFFF,&H00FFFFFF,&H7F404040,-1,0,0,0,100,110,0,0,1,0,0,5,0030,0020,0021,0
+Style: grocery5-pink,Arial,10,&H00B000C6,&H0000FFFF,&H00FFFFFF,&H7F404040,-1,0,0,0,100,110,0,0,1,0,0,5,0030,0020,0021,0
+Style: grocery-box,Arial,10,&H006E68A8,&H0000FFFF,&H0069BCCF,&H7F404040,0,0,0,0,100,110,0,0,1,0,0,8,0020,0020,0020,0
+Style: Generic Signoutline,Georgia,18,&H00212D3C,&H0000FFFF,&H009F9F9F,&H00524F3D,0,0,0,0,90,110,0,0,1,0,0,9,0020,0081,0020,0
+Style: Generic Sign,Georgia,18,&H00FFFFFF,&H0000FFFF,&H009F9F9F,&H00212D3C,0,0,0,0,90,110,0,0,1,0,2,9,0020,0080,0021,0
+Style: Generic Signoutline2,Georgia,18,&H00212D3C,&H0000FFFF,&H009F9F9F,&H00212D3C,0,0,0,0,90,110,0,0,1,0,1,9,0020,0080,0021,0
+Style: Dish-right,Arial,11,&H00203348,&H0000FFFF,&H007FC6D9,&H7F404040,-1,0,0,0,100,100,0,0,1,2,0,2,0360,0020,0095,0
+Style: Dish-left,Arial,11,&H00203348,&H0000FFFF,&H0083C9DE,&H7F404040,-1,0,0,0,100,100,0,0,1,2,0,2,0020,0390,0085,0
+Style: various-blank,Arial,13,&H00000000,&H0000FFFF,&H00C9D1D9,&H7F404040,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,0
+Style: doub,Arial,18,&H00302B1D,&H0000FFFF,&H00DFE3EE,&H002839DB,-1,0,0,0,100,100,0,0,1,2,1,5,0020,0020,0020,0
+Style: Shampoo,Times New Roman,17,&H00FDFFFD,&H0000FFFF,&H00353D42,&H00485153,0,0,0,0,100,100,0,-1,1,3,0,5,0020,0020,0100,0
+Style: Conditioner,Times New Roman,16,&H00353D42,&H0000FFFF,&H00FDFFFD,&H00485153,0,0,0,0,100,100,0,0,1,3,0,5,0020,0020,0100,0
+Style: steak,Arial,17,&H0061AAE9,&H0000FFFF,&H00237094,&H7F5C95A7,-1,0,0,0,100,100,0,0,1,1,0,2,0030,0020,0020,0
+Style: sauce-small,Trebuchet MS,9,&H000C2851,&H0000FFFF,&H00D3ECFA,&H7F404040,-1,0,0,0,100,100,0,0,1,0,0,5,0020,0020,0100,0
+Style: sauxe,Times New Roman,17,&H0017252E,&H0000FFFF,&H00D2EEEC,&H7F1E1B38,-1,0,0,0,100,100,0,-13,1,3,0,5,0020,0050,0020,0
+Style: chat,Arial,14,&H004F728E,&H0000FFFF,&H00C4DFF4,&H7F404040,-1,0,0,0,100,100,0,0,1,2,0,8,0030,0020,0090,0
+Style: white-box,Arial,15,&H00030603,&H0000FFFF,&H00FDFFFD,&H7F404040,0,0,0,0,100,110,0,0,3,3,0,5,0030,0020,0021,0
+Style: blessing-top,Arial,17,&H002C3332,&H0000FFFF,&H00D6FCFD,&H7F404040,-1,0,0,0,100,110,0,0,3,3,0,8,0020,0020,0020,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:06.98,0:00:08.90,Default,Mukohda,0000,0000,0000,,That must be Dolan!
+Dialogue: 0,0:00:09.75,0:00:12.34,Default,Mukohda,0000,0000,0000,,It's a pretty large city!
+Dialogue: 0,0:00:12.34,0:00:14.31,Default,Fel,0000,0000,0000,,Since it claims to be a dungeon city,
+Dialogue: 0,0:00:14.31,0:00:16.84,Default,Fel,0000,0000,0000,,there must be something worth conquering.
+Dialogue: 0,0:00:16.84,0:00:17.68,Default,Fel,0000,0000,0000,,I look forward to it.
+Dialogue: 0,0:00:18.33,0:00:22.43,Default,Sui,0000,0000,0000,,Sui wants to go pew pew in the dungeon, too.
+Dialogue: 0,0:00:22.43,0:00:23.88,Default,Mukohda,0000,0000,0000,,Is that so?
+Dialogue: 0,0:00:23.88,0:00:27.31,Default,Mukohda,0000,0000,0000,,Your master thinks we don't need \Nto enter the dungeon at all.
+Dialogue: 0,0:00:27.31,0:00:28.75,Default,Dora-chan,0000,0000,0000,,Don't worry about the dungeon.
+Dialogue: 0,0:00:28.75,0:00:31.11,Default,Dora-chan,0000,0000,0000,,Aren't you getting the earth \Ndragon processed first?
+Dialogue: 0,0:00:31.11,0:00:33.32,Default,Fel,0000,0000,0000,,We shall finally be able to eat that meat.
+Dialogue: 0,0:00:33.62,0:00:35.43,Default,Fel,0000,0000,0000,,All right, let's hurry!
+Dialogue: 0,0:00:35.43,0:00:36.24,Default,Dora-chan,0000,0000,0000,,Yeah!
+Dialogue: 0,0:00:48.00,0:00:49.50,Default,Dora-chan,0000,0000,0000,,What's the line for?
+Dialogue: 0,0:00:50.02,0:00:54.57,Default,Mukohda,0000,0000,0000,,You need to line up like that \Nand show them your guild card
+Dialogue: 0,0:00:54.57,0:00:57.51,Default,Mukohda,0000,0000,0000,,or pay money to enter the city.
+Dialogue: 0,0:00:57.51,0:00:59.70,Default,Dora-chan,0000,0000,0000,,Do we need to line up, too?
+Dialogue: 0,0:00:59.70,0:01:01.35,Default,Mukohda,0000,0000,0000,,It can't be helped.
+Dialogue: 0,0:01:02.64,0:01:06.08,Default,Fel,0000,0000,0000,,Isn't it faster to leap over the walls?
+Dialogue: 0,0:01:06.08,0:01:08.92,Default,Mukohda,0000,0000,0000,,No. We'll be imprisoned if \Nwe do something like that.
+Dialogue: 0,0:01:08.92,0:01:11.68,Default,Mukohda,0000,0000,0000,,If we can't get into the city, we \Nwon't be able to process the meat.
+Dialogue: 0,0:01:13.07,0:01:15.06,Default,Fel,0000,0000,0000,,Troublesome, but it cannot be helped.
+Dialogue: 0,0:01:22.10,0:01:23.85,Default,Mukohda,0000,0000,0000,,Sorry for troubling all of you!
+Dialogue: 0,0:01:23.85,0:01:26.87,Default,Mukohda,0000,0000,0000,,These are all my familiars! \NPlease don't worry!
+Dialogue: 0,0:01:26.87,0:01:27.88,Default,Adventurer A,0000,0000,0000,,Familiars...
+Dialogue: 0,0:01:27.88,0:01:29.87,Default,Adventurer B,0000,0000,0000,,Something that big and the flying one, too?
+Dialogue: 0,0:01:29.87,0:01:32.88,Default,Adventurer C,0000,0000,0000,,A great wolf and a little dragon?
+Dialogue: 0,0:01:32.88,0:01:34.38,Default,Guard A,0000,0000,0000,,Hey! Adventurers over there!
+Dialogue: 0,0:01:35.17,0:01:36.67,Default,Guard A,0000,0000,0000,,What's all the fuss about?!
+Dialogue: 0,0:01:39.97,0:01:41.10,Default,Guard B,0000,0000,0000,,Who are you?!
+Dialogue: 0,0:01:41.10,0:01:46.02,Default,Mukohda,0000,0000,0000,,Oh, I heard there was a famous \Nguildmaster in this city.
+Dialogue: 0,0:01:46.02,0:01:50.02,Default,Mukohda,0000,0000,0000,,Here. I'm properly registered \Nwith the Adventurer's Guild.
+Dialogue: 0,0:01:51.27,0:01:53.52,Default,Guard B,0000,0000,0000,,It doesn't look fake...
+Dialogue: 0,0:01:53.90,0:01:55.28,Default,Elrand,0000,0000,0000,,Please wait.
+Dialogue: 0,0:01:58.90,0:02:02.38,Default,Elrand,0000,0000,0000,,I believe that gentleman is my guest.
+Dialogue: 0,0:02:02.78,0:02:06.70,Default,Elrand,0000,0000,0000,,I'm positive since he has \Nrare familiars by his side.
+Dialogue: 0,0:02:06.70,0:02:09.42,Default,Mukohda,0000,0000,0000,,Um... Are you Elrand?
+Dialogue: 0,0:02:09.67,0:02:10.68,Default,Elrand,0000,0000,0000,,In the flesh.
+Dialogue: 0,0:02:11.14,0:02:14.34,Default,Elrand,0000,0000,0000,,I'm the guildmaster of Dolan City.
+Dialogue: 0,0:02:14.92,0:02:16.92,Default,Elrand,0000,0000,0000,,I'm honored to...
+Dialogue: 0,0:02:35.32,0:02:37.53,Title,Text,0000,0000,0000,,{\fad(300,1)}Campfire Cooking in Another World with My Absurd Skill
+Dialogue: 0,0:03:53.56,0:03:58.52,Ep Title,Text,0000,0000,0000,,{\fad(500,500)}Episode 14 {\c&H0A2547&}"I Will Process the Earth Dragon"
+Dialogue: 0,0:03:54.32,0:03:57.48,Default-Top,Elrand,0000,0000,0000,,Rodolfo has already informed \Nme of the situation.
+Dialogue: 0,0:03:57.48,0:03:59.62,Default-Top,Mukohda,0000,0000,0000,,That makes things easier.
+Dialogue: 0,0:04:00.35,0:04:02.82,Default,Elrand,0000,0000,0000,,Now, now. Please sit here.
+Dialogue: 0,0:04:02.82,0:04:04.70,Default,Mukohda,0000,0000,0000,,Um, what's this?
+Dialogue: 0,0:04:04.70,0:04:07.41,Default,Elrand,0000,0000,0000,,This perch is made of wood imbued with mana.
+Dialogue: 0,0:04:07.41,0:04:10.20,Default,Elrand,0000,0000,0000,,I heard pixie dragons only \Nperch on this type of tree...
+Dialogue: 0,0:04:11.70,0:04:15.70,Default,Elrand,0000,0000,0000,,Huh?! Oh, I guess that's possible, too!
+Dialogue: 0,0:04:15.70,0:04:17.59,Default,Elrand,0000,0000,0000,,What rare and valuable data...
+Dialogue: 0,0:04:18.81,0:04:20.59,Default,Elrand,0000,0000,0000,,Please have some tea.
+Dialogue: 0,0:04:20.59,0:04:23.38,Default,Elrand,0000,0000,0000,,This mana-infused flower nectar is for you.
+Dialogue: 0,0:04:29.14,0:04:31.63,Default,Elrand,0000,0000,0000,,I'm sure the documents in \Nthe Royal Library said that
+Dialogue: 0,0:04:31.63,0:04:34.27,Default,Elrand,0000,0000,0000,,their main diet consisted of \Nmana and flower nectar!
+Dialogue: 0,0:04:34.27,0:04:36.06,Italics,Mukohda; Internal,0000,0000,0000,,What's up with this guy?
+Dialogue: 0,0:04:36.86,0:04:39.06,Default,Elrand,0000,0000,0000,,So, where's the earth dragon?
+Dialogue: 0,0:04:39.06,0:04:41.44,Default,Elrand,0000,0000,0000,,Will it be delivered by cart later?
+Dialogue: 0,0:04:41.44,0:04:44.92,Default,Mukohda,0000,0000,0000,,U-Um, I have an Item Box...
+Dialogue: 0,0:04:44.92,0:04:45.82,Default,Elrand,0000,0000,0000,,I see.
+Dialogue: 0,0:04:45.82,0:04:49.83,Default,Elrand,0000,0000,0000,,Then, let's go to the warehouse and \Nbegin the processing immediately!
+Dialogue: 0,0:04:58.27,0:05:00.09,Default,Elrand,0000,0000,0000,,U-Ugor?
+Dialogue: 0,0:05:00.49,0:05:04.96,Default,Ugor,0000,0000,0000,,Guildmaster, you have a meeting with \Nthe Merchant's Guild this afternoon.
+Dialogue: 0,0:05:04.96,0:05:07.33,Default,Elrand,0000,0000,0000,,We can just cancel the meet...
+Dialogue: 0,0:05:12.35,0:05:16.72,Default,Elrand,0000,0000,0000,,Ugor should be a little more \Nconsiderate of my time...
+Dialogue: 0,0:05:16.72,0:05:17.64,Default,Mukohda,0000,0000,0000,,No, no.
+Dialogue: 0,0:05:17.64,0:05:20.69,Default,Mukohda,0000,0000,0000,,Thank you for adjusting the \Nmeeting time for my sake...
+Dialogue: 0,0:05:20.69,0:05:21.93,Default,Elrand,0000,0000,0000,,No need to worry.
+Dialogue: 0,0:05:21.93,0:05:24.77,Default,Elrand,0000,0000,0000,,He's a very dependable deputy guildmaster!
+Dialogue: 0,0:05:26.40,0:05:29.65,Default,Elrand,0000,0000,0000,,Please let me see the specimen first.
+Dialogue: 0,0:05:30.52,0:05:33.32,Default,Elrand,0000,0000,0000,,I'll never forget! It was 238 years ago.
+Dialogue: 0,0:05:33.32,0:05:35.53,Default,Elrand,0000,0000,0000,,A dragon subjugation squad was formed,
+Dialogue: 0,0:05:35.53,0:05:38.98,Default,Elrand,0000,0000,0000,,but I was unable to join as a mere \NB-rank adventurer at the time.
+Dialogue: 0,0:05:38.98,0:05:43.11,Default,Elrand,0000,0000,0000,,I begged them to at least allow me to \Nprocess the creature, but I was denied!
+Dialogue: 0,0:05:43.11,0:05:46.55,Default,Elrand,0000,0000,0000,,That's why I gave it my all to \Nbecome an S-rank adventurer,
+Dialogue: 0,0:05:46.55,0:05:50.57,Default,Elrand,0000,0000,0000,,but no dragon subjugation teams \Nwere formed since that day.
+Dialogue: 0,0:05:50.57,0:05:52.93,Default,Elrand,0000,0000,0000,,Even so, I didn't give up!
+Dialogue: 0,0:05:52.93,0:05:55.71,Default-Top,Elrand,0000,0000,0000,,I retired from being an adventurer and took \Nup the position of guildmaster all in the hope
+Dialogue: 0,0:05:53.34,0:05:55.71,Default,Mukohda,0000,0000,0000,,I'll bring out the earth dragon now.
+Dialogue: 0,0:05:55.71,0:05:57.71,Default,Elrand,0000,0000,0000,,that I would get my hands \Non a dragon one day...
+Dialogue: 0,0:06:01.94,0:06:05.22,Default,Elrand,0000,0000,0000,,Th-This is an earth dragon!
+Dialogue: 0,0:06:05.22,0:06:08.70,Default,Elrand,0000,0000,0000,,How exquisite! Truly a giant \Nreminiscent of earth itself!
+Dialogue: 0,0:06:08.70,0:06:10.93,Default,Elrand,0000,0000,0000,,Its scales are as hard as rock!
+Dialogue: 0,0:06:10.93,0:06:15.68,Default,Elrand,0000,0000,0000,,I can't believe I can explore the \Ninsides of this dragon to the fullest!
+Dialogue: 0,0:06:17.16,0:06:19.88,Default,Elrand,0000,0000,0000,,No matter how much research is done \Nthrough valuable pieces of literature,
+Dialogue: 0,0:06:19.88,0:06:22.00,Default,Elrand,0000,0000,0000,,it can never replace actual experience!
+Dialogue: 0,0:06:23.43,0:06:26.42,Default,Elrand,0000,0000,0000,,First, we must leave a complete \Nrecord of this endeavor.
+Dialogue: 0,0:06:26.42,0:06:29.10,Default,Elrand,0000,0000,0000,,Body length, internal organs, \Nnumber of fangs, alignment of bite,
+Dialogue: 0,0:06:29.10,0:06:31.43,Default,Elrand,0000,0000,0000,,shape of claws, and their \Ncondition of wear...
+Dialogue: 0,0:06:31.43,0:06:34.88,Default-Top,Elrand,0000,0000,0000,,This information will become a great \Ntreasure for future generations.
+Dialogue: 0,0:06:32.32,0:06:34.88,Default,Fel,0000,0000,0000,,Hurry up and process it.
+Dialogue: 0,0:06:34.88,0:06:36.38,Default,Mukohda,0000,0000,0000,,Don't be mean.
+Dialogue: 0,0:06:36.38,0:06:37.38,Default,Elrand,0000,0000,0000,,Mukohda!
+Dialogue: 0,0:06:37.38,0:06:39.44,Default,Mukohda,0000,0000,0000,,Oh! Y-Yes?
+Dialogue: 0,0:06:39.44,0:06:41.29,Default,Elrand,0000,0000,0000,,The pixie dragon by your side.
+Dialogue: 0,0:06:41.29,0:06:44.34,Default,Elrand,0000,0000,0000,,Now I know that its primary \Ndiet isn't flower nectar.
+Dialogue: 0,0:06:44.34,0:06:47.07,Default,Elrand,0000,0000,0000,,What does it normally eat?
+Dialogue: 0,0:06:47.07,0:06:49.10,Default,Mukohda,0000,0000,0000,,Huh? Dora-chan?
+Dialogue: 0,0:06:49.10,0:06:50.36,Default,Elrand,0000,0000,0000,,Dora-chan!
+Dialogue: 0,0:06:50.36,0:06:53.87,Default,Elrand,0000,0000,0000,,Is that your dragon's name?
+Dialogue: 0,0:06:54.43,0:06:58.12,Default,Mukohda,0000,0000,0000,,He's a pixie dragon and he's small,\Nso I named him Dora-chan.
+Dialogue: 0,0:06:58.12,0:06:59.62,Default,Mukohda,0000,0000,0000,,His diet...
+Dialogue: 0,0:06:59.62,0:07:03.54,Default,Mukohda,0000,0000,0000,,Hmm, since we eat together, \Nhe eats all sorts of things.
+Dialogue: 0,0:07:03.54,0:07:06.21,Default,Mukohda,0000,0000,0000,,I don't think he has any \Nparticular food limitations.
+Dialogue: 0,0:07:06.21,0:07:07.02,Default,Elrand,0000,0000,0000,,Huh?
+Dialogue: 0,0:07:07.44,0:07:10.27,Default,Mukohda,0000,0000,0000,,We all eat the food I make.
+Dialogue: 0,0:07:10.27,0:07:12.58,Default,Mukohda,0000,0000,0000,,Things like meat and vegetables.
+Dialogue: 0,0:07:12.58,0:07:16.68,Default,Elrand,0000,0000,0000,,Fenrir is known to be carnivorous \Nand slimes are omnivorous.
+Dialogue: 0,0:07:16.68,0:07:18.73,Default,Elrand,0000,0000,0000,,But it's impossible that pixie dragons...
+Dialogue: 0,0:07:18.73,0:07:22.26,Italics,Dora-chan; Telepathy,0000,0000,0000,,I've never heard of us eating flower nectar.
+Dialogue: 0,0:07:22.26,0:07:24.19,Default,Mukohda,0000,0000,0000,,Oh, really?
+Dialogue: 0,0:07:25.90,0:07:30.05,Default,Dora-chan,0000,0000,0000,,We can pretty much eat anything. \NWell, we like meat the best.
+Dialogue: 0,0:07:30.05,0:07:31.36,Default,Mukohda,0000,0000,0000,,That's what I thought.
+Dialogue: 0,0:07:31.70,0:07:37.03,Default,Mukohda,0000,0000,0000,,Dora-chan says they can eat anything, \Nbut they like meat the best.
+Dialogue: 0,0:07:37.03,0:07:41.04,Default,Elrand,0000,0000,0000,,Huh? What do you mean by "Dora-chan says"?
+Dialogue: 0,0:07:41.04,0:07:43.54,Default,Mukohda,0000,0000,0000,,He normally speaks to me through telepathy.
+Dialogue: 0,0:07:44.18,0:07:47.00,Default,Elrand,0000,0000,0000,,Speaks to you through telepathy?
+Dialogue: 0,0:07:48.05,0:07:51.05,Default,Elrand,0000,0000,0000,,M-M-Mukohda! You can speak with dragons?!
+Dialogue: 0,0:07:51.05,0:07:55.47,Default,Elrand,0000,0000,0000,,This is the first time I've ever heard \Nof telepathy in my long elven life!
+Dialogue: 0,0:07:55.47,0:07:58.97,Default,Elrand,0000,0000,0000,,L-Let me hear the details about all of this!
+Dialogue: 0,0:07:57.46,0:07:58.97,Default-Top,Ugor,0000,0000,0000,,Excuse me.
+Dialogue: 0,0:07:58.97,0:08:04.73,Default,Ugor,0000,0000,0000,,Our guildmaster may act like this, \Nbut I can guarantee his skills.
+Dialogue: 0,0:07:58.97,0:08:04.73,Default-Top,Elrand,0000,0000,0000,,H-Hey, are you listening to me?! Please \Ntell me the details! I'm begging you!
+Dialogue: 0,0:08:04.73,0:08:06.72,Default,Ugor,0000,0000,0000,,But it will take some time...
+Dialogue: 0,0:08:06.72,0:08:08.12,Default,Mukohda,0000,0000,0000,,That's no problem.
+Dialogue: 0,0:08:08.12,0:08:14.11,Default,Fel,0000,0000,0000,,Hey, make sure to hand over all \Nthe meat after processing it.
+Dialogue: 0,0:08:14.52,0:08:16.74,Default,Elrand,0000,0000,0000,,Just the meat?
+Dialogue: 0,0:08:16.74,0:08:21.87,Default,Elrand,0000,0000,0000,,Dragon parts like the skin and blood are precious \Nmaterials everyone is dying to get their hands on.
+Dialogue: 0,0:08:21.87,0:08:23.89,Default,Fel,0000,0000,0000,,I have no interest in such things.
+Dialogue: 0,0:08:23.89,0:08:26.12,Default,Fel,0000,0000,0000,,They are worthless compared to \Nthe deliciousness of dragon meat.
+Dialogue: 0,0:08:26.12,0:08:28.62,Default,Elrand,0000,0000,0000,,You're going to eat the earth dragon?!
+Dialogue: 0,0:08:28.62,0:08:31.77,Default,Elrand,0000,0000,0000,,If Lord Fenrir is eating it, that means...
+Dialogue: 0,0:08:31.77,0:08:34.13,Default,Mukohda,0000,0000,0000,,We're all planning on eating it together.
+Dialogue: 0,0:08:34.13,0:08:35.30,Default,Elrand,0000,0000,0000,,Please!
+Dialogue: 0,0:08:35.30,0:08:39.03,Default,Elrand,0000,0000,0000,,Please allow me to taste \Nthe earth dragon, too!
+Dialogue: 0,0:08:39.03,0:08:43.81,Default,Elrand,0000,0000,0000,,I don't mind handing over all \Nof my life savings! Please!
+Dialogue: 0,0:08:43.81,0:08:45.76,Default,Mukohda,0000,0000,0000,,Well, that's up to Fel...
+Dialogue: 0,0:08:45.76,0:08:47.52,Default,Fel,0000,0000,0000,,Elrand, was it?
+Dialogue: 0,0:08:47.52,0:08:49.99,Default,Fel,0000,0000,0000,,If you manage to properly \Nprocess the dragon,
+Dialogue: 0,0:08:49.99,0:08:52.36,Default,Fel,0000,0000,0000,,I do not mind sharing a small portion.
+Dialogue: 0,0:08:52.36,0:08:56.11,Default,Elrand,0000,0000,0000,,Really?! Thank you very much!
+Dialogue: 0,0:08:56.11,0:08:59.27,Default,Elrand,0000,0000,0000,,Thank you so much!
+Dialogue: 0,0:09:00.03,0:09:02.12,Generic Signoutline2,Text,0000,0000,0000,,{\fad(200,1)}"Dungeon City Inn"
+Dialogue: 1,0:09:00.03,0:09:02.12,Generic Sign,Text,0000,0000,0000,,{\fad(200,1)}"Dungeon City Inn"
+Dialogue: 0,0:09:04.56,0:09:06.12,Default,Mukohda,0000,0000,0000,,That was exhausting...
+Dialogue: 0,0:09:06.57,0:09:10.38,Default,Fel,0000,0000,0000,,I shouldn't have agreed \Nso easily with that elf...
+Dialogue: 0,0:09:10.54,0:09:13.49,Flashback,Elrand,0000,0000,0000,,Mukohda, what kind of dragons \Nhave you encountered before?
+Dialogue: 0,0:09:13.49,0:09:16.06,Flashback,Elrand,0000,0000,0000,,When did you meet the earth dragon? \NWhat was your first impression?
+Dialogue: 0,0:09:16.06,0:09:18.93,Flashback,Elrand,0000,0000,0000,,How did you attack it, Lord Fel? How long \Nwas the battle? What's your opinion about it?
+Dialogue: 0,0:09:18.93,0:09:21.64,Flashback,Elrand,0000,0000,0000,,What does the earth dragon \Nmean to you, Lord Fel?
+Dialogue: 0,0:09:21.64,0:09:24.39,Default,Mukohda,0000,0000,0000,,We worked hard, both you and I.
+Dialogue: 0,0:09:24.39,0:09:27.02,Default,Fel,0000,0000,0000,,And in the end he tells us \Nwe can't eat it today...
+Dialogue: 0,0:09:27.02,0:09:30.20,Default,Dora-chan,0000,0000,0000,,I'm so hungry I'm gonna die...
+Dialogue: 0,0:09:30.20,0:09:33.03,Default,Sui,0000,0000,0000,,So hungry, Master.
+Dialogue: 0,0:09:33.03,0:09:35.03,Default,Mukohda,0000,0000,0000,,As expected.
+Dialogue: 0,0:09:36.17,0:09:40.03,Default,Mukohda,0000,0000,0000,,I'm too tired to make anything today.
+Dialogue: 0,0:09:41.22,0:09:43.44,Default,Mukohda,0000,0000,0000,,Well, it's fine to take it easy sometimes.
+Dialogue: 0,0:09:43.44,0:09:45.96,Default,Mukohda,0000,0000,0000,,Let's just grab something \Nfrom Online Grocery.
+Dialogue: 0,0:09:45.96,0:09:48.54,Default,Dora-chan,0000,0000,0000,,Online Grocery? What's that?
+Dialogue: 0,0:09:48.54,0:09:51.63,Default,Fel,0000,0000,0000,,What?! Is there any wagyu?
+Dialogue: 0,0:09:51.63,0:09:53.71,grocery7,Text,0000,0000,0000,,{\bord2\an8\c&HB7593E&\b1\pos(320,86)}Delicious to eat! Just like you're on vacation!
+Dialogue: 0,0:09:51.63,0:09:53.71,grocery5-gray,Text,0000,0000,0000,,{\an7\pos(141,296)\c&H717F84&\1a&H00&}1kg Matsuo Genghis Khan        Hokkaido Salmon & Salmon   Hokkaido Grilled               Potato Mochi 6 pieces\NSeasoned Premium Lamb         Roe Rice Bowl                          Corn 1 ea
+Dialogue: 1,0:09:51.63,0:09:53.71,Default,Mukohda,0000,0000,0000,,Oh, they're doing a Hokkaido fair.
+Dialogue: 0,0:09:54.06,0:09:56.18,Default,Sui,0000,0000,0000,,What's Hokkaido?
+Dialogue: 0,0:09:56.18,0:10:00.24,Default,Mukohda,0000,0000,0000,,It's a place in my world that \Nhas especially delicious food.
+Dialogue: 0,0:10:00.24,0:10:02.10,Default,Mukohda,0000,0000,0000,,We're going to get stuff from there today.
+Dialogue: 0,0:10:02.45,0:10:05.85,Default,Mukohda,0000,0000,0000,,We definitely need to have some Genghis Khan.
+Dialogue: 0,0:10:04.48,0:10:08.10,grocery5-pink,Text,0000,0000,0000,,{\an7\fs17\move(433,117,220,117,930,1353)}3 Silver Coins & \N4 Copper Coins
+Dialogue: 0,0:10:04.48,0:10:08.10,grocery8,Text,0000,0000,0000,,{\move(540,228,327,228,930,1353)}Add to Cart
+Dialogue: 0,0:10:05.85,0:10:08.10,Default,Mukohda,0000,0000,0000,,Definitely meat that's \Nalready been marinated!
+Dialogue: 0,0:10:08.39,0:10:10.83,Default,Mukohda,0000,0000,0000,,Oh, they have a set that comes with the pot!
+Dialogue: 0,0:10:10.83,0:10:12.83,Default,Mukohda,0000,0000,0000,,Let's grab some pre-cut vegetables.
+Dialogue: 0,0:10:12.83,0:10:14.86,Default,Mukohda,0000,0000,0000,,We might as well add that souvenir, too!
+Dialogue: 0,0:10:19.32,0:10:20.24,Default,Fel,0000,0000,0000,,It's meat!
+Dialogue: 0,0:10:20.24,0:10:21.70,Default,Dora-chan,0000,0000,0000,,I wanna eat meat!
+Dialogue: 0,0:10:21.70,0:10:23.78,Default,Sui,0000,0000,0000,,Sui wants meat, too!
+Dialogue: 0,0:10:23.78,0:10:26.45,Default,Mukohda,0000,0000,0000,,Yeah, yeah. Hold on a bit.
+Dialogue: 0,0:10:27.02,0:10:29.33,Default,Mukohda,0000,0000,0000,,An iron Genghis Khan pot, huh?
+Dialogue: 0,0:10:29.33,0:10:31.25,Default,Mukohda,0000,0000,0000,,I can't believe they even \Nsell stuff like this.
+Dialogue: 0,0:10:31.25,0:10:32.58,Default,Fel,0000,0000,0000,,What is that?
+Dialogue: 0,0:10:32.58,0:10:34.76,Default,Sui,0000,0000,0000,,It's a funny shape.
+Dialogue: 0,0:10:34.76,0:10:38.01,Default,Mukohda,0000,0000,0000,,Vegetables taste even \Nbetter when you use this.
+Dialogue: 0,0:10:38.01,0:10:39.14,Default,Fel,0000,0000,0000,,Leaves again?!
+Dialogue: 0,0:10:39.14,0:10:41.18,Default,Fel,0000,0000,0000,,I told you to give me meat!
+Dialogue: 0,0:10:41.18,0:10:45.01,Default,Mukohda,0000,0000,0000,,You just don't know the deliciousness \Nof vegetables in Genghis Khan.
+Dialogue: 0,0:10:45.01,0:10:46.56,Default,Mukohda,0000,0000,0000,,Just watch.
+Dialogue: 0,0:10:48.31,0:10:51.19,Default,Mukohda,0000,0000,0000,,First, heat up the pot without any oil.
+Dialogue: 0,0:10:51.62,0:10:54.56,Default,Mukohda,0000,0000,0000,,Fill the edges up with vegetables.
+Dialogue: 0,0:10:54.56,0:10:57.04,Default,Mukohda,0000,0000,0000,,Then, finally add the meat.
+Dialogue: 0,0:10:58.18,0:11:00.82,Default,Mukohda,0000,0000,0000,,You add the meat in the center of the pot,
+Dialogue: 0,0:11:00.82,0:11:03.82,Default,Mukohda,0000,0000,0000,,drizzle the sauce around \Nit and let it simmer.
+Dialogue: 0,0:11:03.82,0:11:06.83,Default,Mukohda,0000,0000,0000,,Flip the meat when you see \Nthe sauce start bubbling.
+Dialogue: 0,0:11:07.42,0:11:09.52,Default-Top,Dora-chan,0000,0000,0000,,Whoa! It looks so good!
+Dialogue: 0,0:11:07.42,0:11:10.59,Default,Mukohda,0000,0000,0000,,Lamb and mutton are the most delicious \Nwhen you don't overcook it.
+Dialogue: 0,0:11:09.52,0:11:11.86,Default-Top,Sui,0000,0000,0000,,Hurry! Hurry!
+Dialogue: 0,0:11:11.86,0:11:13.33,Default,Mukohda,0000,0000,0000,,Okay. Okay.
+Dialogue: 0,0:11:13.80,0:11:17.84,Dish-right,Text,0000,0000,0000,,{\fad(1400,1)\pos(523,91)}Otherworldly Lamb and\NMutton Genghis Khan
+Dialogue: 0,0:11:14.50,0:11:16.95,Default,Mukohda,0000,0000,0000,,Lamb and Mutton Genghis Khan!
+Dialogue: 0,0:11:17.84,0:11:21.27,Default,Fel,0000,0000,0000,,What? The meat only takes \Nup half of the plate.
+Dialogue: 0,0:11:21.27,0:11:25.60,Default,Mukohda,0000,0000,0000,,Just try it. The meat is delicious, \Nbut the vegetables are super delicious.
+Dialogue: 0,0:11:26.67,0:11:29.03,Default,Fel,0000,0000,0000,,I only need the meat...
+Dialogue: 0,0:11:33.68,0:11:36.69,Default,Fel,0000,0000,0000,,The flavor of the meat is \Nso strong! So much depth!
+Dialogue: 0,0:11:36.69,0:11:41.07,Italics,Dora-chan,0000,0000,0000,,Whoa, this meat is so tender! I've never \Neaten something this delicious before!
+Dialogue: 0,0:11:41.43,0:11:45.91,Default,Sui,0000,0000,0000,,The veggies are rich and delicious, too.
+Dialogue: 0,0:11:45.91,0:11:46.93,Default,Mukohda,0000,0000,0000,,Right?
+Dialogue: 0,0:11:46.93,0:11:49.87,Default,Mukohda,0000,0000,0000,,Vegetables that've absorbed all the \Noil from the meat are the best!
+Dialogue: 0,0:11:51.07,0:11:53.12,Default,Fel,0000,0000,0000,,Well, they aren't impossible to eat.
+Dialogue: 0,0:11:53.54,0:11:55.42,Default,Fel/Dora-chan/Sui,0000,0000,0000,,Another serving!
+Dialogue: 0,0:11:55.42,0:11:56.80,Default,Mukohda,0000,0000,0000,,Okay. Okay.
+Dialogue: 0,0:12:01.49,0:12:06.12,Default,Mukohda,0000,0000,0000,,The day was intense, but it \Nall worked out in the end.
+Dialogue: 0,0:12:06.12,0:12:08.80,Default,Mukohda,0000,0000,0000,,The Online Grocery saved my butt today.
+Dialogue: 0,0:12:06.93,0:12:07.93,grocery5-gray,Text,0000,0000,0000,,{\pos(333,112)\frz-24\fax-0.2}Butter Sandwich
+Dialogue: 0,0:12:09.68,0:12:11.88,Default,Mukohda,0000,0000,0000,,I've gotten them as souvenir gifts before,
+Dialogue: 0,0:12:11.88,0:12:14.21,Default,Mukohda,0000,0000,0000,,but I've never bought them on my own.
+Dialogue: 0,0:12:14.21,0:12:16.15,Default,Sui,0000,0000,0000,,What's that?
+Dialogue: 0,0:12:16.15,0:12:18.18,Default,Mukohda,0000,0000,0000,,An after dinner dessert.
+Dialogue: 0,0:12:18.18,0:12:19.95,Default,Mukohda,0000,0000,0000,,I always want to eat something
+Dialogue: 0,0:12:19.95,0:12:22.82,Default,Mukohda,0000,0000,0000,,a little sweet after eating\N something with really strong flavors.
+Dialogue: 0,0:12:25.30,0:12:26.34,Default,Mukohda,0000,0000,0000,,Here you go.
+Dialogue: 0,0:12:27.82,0:12:31.62,Default,Sui,0000,0000,0000,,It's delicious, Master!
+Dialogue: 0,0:12:34.06,0:12:36.31,Default,Fel,0000,0000,0000,,Is it truly that delicious?
+Dialogue: 0,0:12:36.31,0:12:37.71,Default,Dora-chan,0000,0000,0000,,I want one, too!
+Dialogue: 0,0:12:37.71,0:12:39.29,Default,Mukohda,0000,0000,0000,,What?
+Dialogue: 0,0:12:39.29,0:12:41.21,Default,Mukohda,0000,0000,0000,,Well, I guess.
+Dialogue: 0,0:12:41.48,0:12:42.20,Default,Mukohda,0000,0000,0000,,Here.
+Dialogue: 0,0:12:43.22,0:12:44.35,Default,Mukohda,0000,0000,0000,,Here you go.
+Dialogue: 0,0:12:46.20,0:12:50.22,Default,Fel,0000,0000,0000,,It's crispy when you bite into it, \Nbut then it melts in your mouth!
+Dialogue: 0,0:12:51.20,0:12:54.43,Italics,Dora-chan,0000,0000,0000,,Its fragrance and sweetness \Njust expands in your mouth!
+Dialogue: 0,0:12:54.43,0:12:56.92,Default,Fel,0000,0000,0000,,No, it was too small to really tell.
+Dialogue: 0,0:12:56.92,0:12:58.18,Default,Fel,0000,0000,0000,,Hand me another.
+Dialogue: 0,0:12:58.18,0:13:00.34,Default,Sui,0000,0000,0000,,Sui, too!
+Dialogue: 0,0:13:00.34,0:13:02.47,Default,Dora-chan,0000,0000,0000,,Me, too! Me, too!
+Dialogue: 0,0:13:02.47,0:13:05.37,Default,Mukohda,0000,0000,0000,,This was something for me to quietly enjoy...
+Dialogue: 0,0:13:05.37,0:13:07.42,Default,Fel,0000,0000,0000,,Is the master trying to rebel \Nagainst the familiars?!
+Dialogue: 0,0:13:07.42,0:13:10.55,Default,Mukohda,0000,0000,0000,,Huh?! It's the other way around! Other way!
+Dialogue: 0,0:13:15.01,0:13:17.83,Italics,Mukohda; Internal,0000,0000,0000,,These guys just wouldn't go to sleep.
+Dialogue: 0,0:13:17.83,0:13:19.54,Italics,Mukohda; Internal,0000,0000,0000,,Are they little kids that drank some coffee?
+Dialogue: 0,0:13:19.54,0:13:21.84,Default,Ugor,0000,0000,0000,,Mukohda, good morning.
+Dialogue: 0,0:13:21.84,0:13:26.30,Default,Mukohda,0000,0000,0000,,Good morning. How is Elrand \Ndoing with the earth dragon?
+Dialogue: 0,0:13:29.30,0:13:30.68,Default,Elrand,0000,0000,0000,,Mukohda!
+Dialogue: 0,0:13:30.68,0:13:33.45,Default,Elrand,0000,0000,0000,,I am incredibly moved right now!
+Dialogue: 0,0:13:33.45,0:13:37.22,Default,Elrand,0000,0000,0000,,I've spent the whole day and night measuring, \Nanalyzing, and considering all aspects!
+Dialogue: 0,0:13:37.22,0:13:41.06,Default,Elrand,0000,0000,0000,,I've never had such a meaningful \Nday in my elven life!
+Dialogue: 0,0:13:41.06,0:13:43.39,Default,Mukohda,0000,0000,0000,,That's great to hear.
+Dialogue: 0,0:13:43.39,0:13:45.90,Italics,Mukohda; Internal,0000,0000,0000,,So he still hasn't even \Nstarted to process it...
+Dialogue: 0,0:13:45.90,0:13:49.16,Default,Elrand,0000,0000,0000,,Let's begin the processing!
+Dialogue: 0,0:13:49.16,0:13:51.36,Default,Elrand,0000,0000,0000,,First, I'll need to drain the blood.
+Dialogue: 0,0:13:51.36,0:13:54.66,Default,Elrand,0000,0000,0000,,I'll need to do it quickly, while trying to \Navoid damaging its surface as much as possible.
+Dialogue: 0,0:13:54.66,0:13:57.83,Default,Elrand,0000,0000,0000,,Since the skin of an earth\Ndragon is incredibly tough,
+Dialogue: 0,0:13:57.83,0:13:59.92,Default,Elrand,0000,0000,0000,,I'll need to use a special knife.
+Dialogue: 0,0:13:59.92,0:14:06.42,Default,Elrand,0000,0000,0000,,That's why I've brought out the treasured \Nmithril knife of our adventurer's guild.
+Dialogue: 0,0:14:09.05,0:14:10.18,Default,Elrand,0000,0000,0000,,Begin!
+Dialogue: 0,0:14:21.15,0:14:23.82,Default,Elrand,0000,0000,0000,,The guild's knife! Our treasure!
+Dialogue: 0,0:14:23.82,0:14:27.32,Default,Elrand,0000,0000,0000,,According to the records, mithril should \Nbe able to easily cut through its skin...
+Dialogue: 0,0:14:27.32,0:14:31.49,Default,Elrand,0000,0000,0000,,On one hand, the toughness of this \Nearth dragon's skin is incredible!
+Dialogue: 0,0:14:31.49,0:14:34.83,Default,Elrand,0000,0000,0000,,Wonderful! Ah, but the processing!
+Dialogue: 0,0:14:34.83,0:14:37.15,Default,Dora-chan,0000,0000,0000,,Whoa! It snapped right in two.
+Dialogue: 0,0:14:37.15,0:14:40.71,Default,Fel,0000,0000,0000,,More importantly, what will happen \Nto the processing? The meat?!
+Dialogue: 0,0:14:40.71,0:14:44.84,Default,Elrand,0000,0000,0000,,At the very least, a blade stronger \Nthan mithril will need to be prepared.
+Dialogue: 0,0:14:44.84,0:14:45.92,Default,Dora-chan,0000,0000,0000,,That means...
+Dialogue: 0,0:14:45.92,0:14:47.92,Default,Fel,0000,0000,0000,,The dragon meat...
+Dialogue: 0,0:14:47.92,0:14:49.82,Default,Mukohda,0000,0000,0000,,can't be processed for a while...
+Dialogue: 0,0:14:49.82,0:14:51.22,Default,Fel,0000,0000,0000,,What?!
+Dialogue: 0,0:14:57.47,0:15:03.23,Default,Fel,0000,0000,0000,,We came all this way to \Nfeast on dragon meat...
+Dialogue: 0,0:15:04.57,0:15:08.15,Default,Ugor,0000,0000,0000,,Our guild does not have \Nany other mithril knives.
+Dialogue: 0,0:15:08.15,0:15:10.26,Default,Mukohda,0000,0000,0000,,Huh? Then, what should we do...
+Dialogue: 0,0:15:10.26,0:15:13.37,Default,Ugor,0000,0000,0000,,You may be able to obtain some \Nmithril ore from the dungeon...
+Dialogue: 0,0:15:13.37,0:15:16.73,Default,Fel,0000,0000,0000,,We just need to collect \Nsome ore from the dungeon?
+Dialogue: 0,0:15:16.73,0:15:19.08,Default,Fel,0000,0000,0000,,It will be a perfect chance \Nto vent this frustration!
+Dialogue: 0,0:15:19.33,0:15:21.25,Default,Mukohda,0000,0000,0000,,Wait! Wait! Wait!
+Dialogue: 0,0:15:21.92,0:15:25.25,Default,Mukohda,0000,0000,0000,,Elrand looks pretty tired today.
+Dialogue: 0,0:15:25.25,0:15:28.18,Default,Mukohda,0000,0000,0000,,Let's get some rest first \Nand think of a plan.
+Dialogue: 0,0:15:28.18,0:15:28.87,Default,Mukohda,0000,0000,0000,,Okay?
+Dialogue: 0,0:15:31.47,0:15:34.27,Default,Fel,0000,0000,0000,,There's no need for you to accompany me.
+Dialogue: 0,0:15:34.27,0:15:36.51,Default,Fel,0000,0000,0000,,I can fetch some quickly on my own.
+Dialogue: 0,0:15:36.51,0:15:38.03,Default,Mukohda,0000,0000,0000,,No! No! No!
+Dialogue: 0,0:15:38.03,0:15:41.39,Default,Mukohda,0000,0000,0000,,You'll definitely stand out \Nif you go wild in the dungeon!
+Dialogue: 0,0:15:41.39,0:15:44.20,Default,Mukohda,0000,0000,0000,,If you stand out too much,
+Dialogue: 0,0:15:44.20,0:15:47.75,Default,Mukohda,0000,0000,0000,,we won't be able to travel and eat \Ndelicious food as freely as we are now!
+Dialogue: 0,0:15:48.65,0:15:50.48,Default,Dora-chan,0000,0000,0000,,That'd be a problem.
+Dialogue: 0,0:15:50.48,0:15:51.95,Default,Mukohda,0000,0000,0000,,Right? Right?
+Dialogue: 0,0:15:51.95,0:15:56.03,Default,Sui,0000,0000,0000,,What? But Sui wants to go pew pew...
+Dialogue: 0,0:15:56.03,0:15:58.22,Default,Mukohda,0000,0000,0000,,We can do that next time.
+Dialogue: 0,0:15:58.22,0:16:00.54,Default,Mukohda,0000,0000,0000,,That's right! It's almost time to eat!
+Dialogue: 0,0:16:00.54,0:16:02.00,Default,Mukohda,0000,0000,0000,,Let's eat!
+Dialogue: 0,0:16:03.04,0:16:05.54,various-blank,Text,0000,0000,0000,,{\move(99,125,99,187)\3c&HCFF2F4&}Garlic Paste
+Dialogue: 0,0:16:03.04,0:16:05.54,various-blank,Text,0000,0000,0000,,{\move(183,190,183,252)\c&H52D7E8&\3c&H000000&}Kimchi\NHotpot Base
+Dialogue: 0,0:16:03.04,0:16:05.54,various-blank,Text,0000,0000,0000,,{\move(285,207,285,269)\3c&H22B0CE&}Sesame Oil
+Dialogue: 1,0:16:03.35,0:16:09.96,Default,Mukohda,0000,0000,0000,,Something easy to make and quick to serve \Nthat's delicious and packed with nutrients.
+Dialogue: 0,0:16:10.28,0:16:14.92,Default,Mukohda,0000,0000,0000,,First, let's pan fry some thinly sliced \Norc meat and add some vegetables.
+Dialogue: 0,0:16:15.97,0:16:20.85,Default,Mukohda,0000,0000,0000,,We can use up the vegetables we didn't use \Nfor the Genghis Khan. Two birds, one stone!
+Dialogue: 0,0:16:22.77,0:16:24.40,Default,Mukohda,0000,0000,0000,,Then, we add this!
+Dialogue: 0,0:16:25.70,0:16:28.76,Default,Mukohda,0000,0000,0000,,Normally, it's better if you marinate \Nit in the sauce for a while,
+Dialogue: 0,0:16:28.76,0:16:30.69,Default,Mukohda,0000,0000,0000,,but we're going for the quick version today.
+Dialogue: 0,0:16:30.98,0:16:35.57,Default,Mukohda,0000,0000,0000,,Then, add some garlic paste for some \Ndepth, as well as some sesame oil.
+Dialogue: 0,0:16:36.43,0:16:39.90,Default,Fel,0000,0000,0000,,It smells pretty good considering \Nthe amount of leaves in it.
+Dialogue: 0,0:16:39.90,0:16:42.84,Default,Mukohda,0000,0000,0000,,Garlic and sesame oil are \Ningredients of justice!
+Dialogue: 1,0:16:42.84,0:16:49.41,Default,Mukohda,0000,0000,0000,,Pile it all on a bowl of rice and \Nthe orc pork kimchi bowl is done!
+Dialogue: 0,0:16:46.92,0:16:50.17,Dish-left,Text,0000,0000,0000,,{\fad(1100,1)\pos(114,295)}Orc Pork Kimchi Bowl
+Dialogue: 0,0:16:53.85,0:16:58.46,Default,Mukohda,0000,0000,0000,,I'll add a soft-boiled egg as a bonus!
+Dialogue: 0,0:17:01.92,0:17:02.93,Default,Mukohda,0000,0000,0000,,Well, then.
+Dialogue: 0,0:17:03.45,0:17:05.44,Default,Mukohda,0000,0000,0000,,Thank you for the meal!
+Dialogue: 0,0:17:06.66,0:17:09.23,Default,Fel,0000,0000,0000,,Yes! It smells and tastes great!
+Dialogue: 0,0:17:09.23,0:17:13.11,Default,Sui,0000,0000,0000,,This melty egg is so yummy!
+Dialogue: 0,0:17:13.11,0:17:16.70,Default,Dora-chan,0000,0000,0000,,It's amazing with this stuff called rice!
+Dialogue: 0,0:17:18.87,0:17:21.73,Italics,Mukohda; Internal,0000,0000,0000,,I managed to distract them \Nfrom exploring the dungeon.
+Dialogue: 0,0:17:21.73,0:17:25.08,Italics,Mukohda; Internal,0000,0000,0000,,Even so, we need to do something \Nabout the processing...
+Dialogue: 0,0:17:27.58,0:17:29.79,Default,Ninrir,0000,0000,0000,,I can no longer stand this!
+Dialogue: 0,0:17:29.79,0:17:32.54,Default,Agni,0000,0000,0000,,But it'll be pointless \Nif the others find out.
+Dialogue: 0,0:17:32.54,0:17:35.10,Default,Kisharle,0000,0000,0000,,I understand how you both feel, but...
+Dialogue: 0,0:17:35.10,0:17:36.42,Default,Ruka,0000,0000,0000,,Calm down, everyone.
+Dialogue: 0,0:17:36.42,0:17:39.17,Default,Ninrir,0000,0000,0000,,The main problem is the lack of offerings!
+Dialogue: 0,0:17:39.17,0:17:42.64,Default,Ninrir,0000,0000,0000,,Goodness! This otherworlder!
+Dialogue: 0,0:17:42.64,0:17:43.99,Default,Hephaestos,0000,0000,0000,,Thought so.
+Dialogue: 0,0:17:43.99,0:17:46.31,Default,Vahagn,0000,0000,0000,,So that's how it is.
+Dialogue: 0,0:17:47.83,0:17:49.81,Default,Ninrir,0000,0000,0000,,Wh-Why are you here?!
+Dialogue: 0,0:17:50.18,0:17:53.01,Default,Hephaestos,0000,0000,0000,,You thought you could leave us in the dark?
+Dialogue: 0,0:17:53.01,0:17:56.44,Default,Vahagn,0000,0000,0000,,You're forcing others to give you offerings?
+Dialogue: 0,0:17:56.44,0:17:58.84,Default,Kisharle,0000,0000,0000,,How rude. He's thanking us \Nfor giving him our blessings.
+Dialogue: 0,0:17:58.84,0:18:02.10,Default,Agni,0000,0000,0000,,Don't make it sound like we're bad people.
+Dialogue: 0,0:18:02.10,0:18:03.95,Default,Ruka,0000,0000,0000,,We're not people. Deities.
+Dialogue: 0,0:18:06.10,0:18:08.87,Default,Mukohda,0000,0000,0000,,Um, gods and goddesses?
+Dialogue: 0,0:18:08.87,0:18:12.43,Default,Mukohda,0000,0000,0000,,Please keep your infighting on your side...
+Dialogue: 0,0:18:12.43,0:18:14.38,Default,Hephaestos,0000,0000,0000,,Well, hold on.
+Dialogue: 0,0:18:14.38,0:18:18.01,Default,Hephaestos,0000,0000,0000,,I am the God of Blacksmithing, Hephaestos!
+Dialogue: 0,0:18:18.01,0:18:21.66,Default,Vahagn,0000,0000,0000,,And I am the God of War, Vahagn!
+Dialogue: 0,0:18:22.50,0:18:26.45,Default,Mukohda,0000,0000,0000,,The gods of blacksmithing and \Nwar, huh? Sounds rugged...
+Dialogue: 0,0:18:28.31,0:18:30.66,Default,Mukohda,0000,0000,0000,,Um, there's something I'd like to ask...
+Dialogue: 0,0:18:30.66,0:18:32.80,Default,Hephaestos,0000,0000,0000,,About the mithril knife?
+Dialogue: 0,0:18:32.80,0:18:35.30,Default,Mukohda,0000,0000,0000,,That's right. This makes things easier!
+Dialogue: 0,0:18:35.30,0:18:38.19,Default,Mukohda,0000,0000,0000,,Is there any knowledge or \Nadvice you could impart to me?
+Dialogue: 0,0:18:39.18,0:18:42.12,Default,Hephaestos,0000,0000,0000,,With my blessing, I who govern blacksmithing,
+Dialogue: 0,0:18:42.12,0:18:47.49,Default,Hephaestos,0000,0000,0000,,you could make a knife of higher \Nquality from the same mithril ore.
+Dialogue: 0,0:18:47.49,0:18:49.86,Default,Mukohda,0000,0000,0000,,As expected of the God of Blacksmithing!
+Dialogue: 0,0:18:49.86,0:18:53.54,Default,Hephaestos,0000,0000,0000,,However, if I were to grant a blessing...
+Dialogue: 0,0:18:53.54,0:18:58.13,Default,Hephaestos,0000,0000,0000,,Well, I'd like a pot or two \Nof alcohol as offerings.
+Dialogue: 0,0:18:59.45,0:19:04.57,Default,Vahagn,0000,0000,0000,,I hear you can obtain \Nitems from another world.
+Dialogue: 0,0:19:05.95,0:19:09.14,Italics,Mukohda; Internal,0000,0000,0000,,Looks like that was their \Ngoal from the beginning.
+Dialogue: 0,0:19:09.14,0:19:12.04,Default,Ninrir,0000,0000,0000,,Requesting trades even though you're gods?!
+Dialogue: 0,0:19:12.04,0:19:15.19,Default,Kisharle,0000,0000,0000,,You're one to talk, Ninrir.
+Dialogue: 0,0:19:15.19,0:19:17.86,Default,Hephaestos,0000,0000,0000,,Let me give you my blessing now.
+Dialogue: 0,0:19:17.86,0:19:24.37,Default,Hephaestos,0000,0000,0000,,Hm? Looks like you don't have \Nmuch talent as a blacksmith.
+Dialogue: 0,0:19:24.37,0:19:27.19,Default,Hephaestos,0000,0000,0000,,The one next to you is more...
+Dialogue: 0,0:19:27.19,0:19:29.01,Default,Mukohda,0000,0000,0000,,Next to me? Oh.
+Dialogue: 0,0:19:30.46,0:19:33.37,Default,Hephaestos,0000,0000,0000,,Looks like this one has a lot of potential.
+Dialogue: 0,0:19:33.37,0:19:38.63,Default,Vahagn,0000,0000,0000,,Don't forget me! I'll give \Nyou my blessing instead.
+Dialogue: 0,0:19:38.63,0:19:42.22,Default,Mukohda,0000,0000,0000,,No, no. I don't need any talent in war!
+Dialogue: 0,0:19:42.22,0:19:45.13,Default,Vahagn,0000,0000,0000,,Aren't you going into a dungeon?
+Dialogue: 0,0:19:46.03,0:19:47.93,Default,Mukohda,0000,0000,0000,,Well, that's...
+Dialogue: 0,0:19:47.93,0:19:51.43,Default,Vahagn,0000,0000,0000,,Hey, now. Then, who should \NI give my blessing to?
+Dialogue: 0,0:19:52.26,0:19:54.68,Default,Mukohda,0000,0000,0000,,Uh, um...
+Dialogue: 0,0:19:54.68,0:19:55.45,Default,Mukohda,0000,0000,0000,,Oh!
+Dialogue: 0,0:19:57.94,0:20:00.10,Default,Mukohda,0000,0000,0000,,Please give your blessings \Nto Fel and Dora-chan!
+Dialogue: 0,0:20:00.10,0:20:01.11,Default,Hephaestos/Vahagn,0000,0000,0000,,Fine.
+Dialogue: 0,0:20:01.11,0:20:06.12,Default,Hephaestos/Vahagn,0000,0000,0000,,Now, accept our blessings!
+Dialogue: 0,0:20:10.62,0:20:12.80,Default,Ninrir,0000,0000,0000,,I haven't had anpan in a while!
+Dialogue: 0,0:20:12.80,0:20:15.11,Default,Kisharle,0000,0000,0000,,He said this shampoo is a new item!
+Dialogue: 0,0:20:15.11,0:20:16.88,Default,Agni,0000,0000,0000,,Booze! Booze!
+Dialogue: 0,0:20:16.88,0:20:18.13,Default,Ruka,0000,0000,0000,,So happy.
+Dialogue: 0,0:20:18.13,0:20:19.20,Default,Ninrir,0000,0000,0000,,Oh!
+Dialogue: 0,0:20:19.20,0:20:22.35,Default,Ninrir,0000,0000,0000,,You forgot about giving offerings \Nfor a while, did you not?
+Dialogue: 0,0:20:22.35,0:20:25.26,Default,Ninrir,0000,0000,0000,,Make sure that doesn't happen again!
+Dialogue: 0,0:20:25.26,0:20:28.12,Default,Mukohda,0000,0000,0000,,Yes, yes. I'm very sorry.
+Dialogue: 0,0:20:29.74,0:20:32.02,Default,Mukohda,0000,0000,0000,,We got more blessings.
+Dialogue: 0,0:20:32.02,0:20:34.52,Default,Mukohda,0000,0000,0000,,For Fel, Sui, and Dora-chan, anyway.
+Dialogue: 0,0:20:36.31,0:20:40.53,Default,Mukohda,0000,0000,0000,,Now that some male gods have appeared,\NI guess I'll need to increase the offerings.
+Dialogue: 0,0:20:40.53,0:20:44.53,Menu-7-BOX,Text,0000,0000,0000,,{\fad(200,1)\bord0\p1}m 0 0 l 220 0 220 190 0 190
+Dialogue: 1,0:20:40.53,0:20:44.53,Menu-7,Text,0000,0000,0000,,{\fad(200,1)\1a&H17&)}[Name]      {\c&HD2D2D2&}Sui\N\N{\c&HE9C092&}[Age]         {\c&HD2D2D2&}2 Months\N{\c&HE9C092&}[Race]       {\c&HD2D2D2&}Big Slime\N\N{\c&HE9C092&}[Level]      {\c&HD2D2D2&}16        {\c&HE9C092&}[Strength]      {\c&HD2D2D2&}989\N{\c&HE9C092&}[Magic]    {\c&HD2D2D2&} 980\N{\c&HE9C092&}[Attack]    {\c&HD2D2D2&}964      {\c&HE9C092&}[Defense]        {\c&HD2D2D2&}973\N{\c&HE9C092&}[Agility]    {\c&HD2D2D2&}985\N\N{\c&HE9C092&} [Skill]       {\c&HD2D2D2&}Acid Bullet, Healing Potion\N{\1a&HFF&}______..__{\cHD2D2D2&\1a&H17&}Creation, Proliferate, \N{\1a&HFF&}______..__{\cHD2D2D2&\1a&H17&}Water Magic, Blacksmithing\N{\c&HE9C092&} [Blessing]  {\c&HD2D2D2&}Goddess of Water, Rusalka's\N{\1a&HFF&}______..__{\cHD2D2D2&\1a&H17&}Blessing; God of Blacksmithing, \N{\1a&HFF&}______..__{\cHD2D2D2&\1a&H17&}Hephaestos' Blessing
+Dialogue: 0,0:20:41.39,0:20:44.53,Default,Mukohda,0000,0000,0000,,Oh, looks like Sui has a \Nblacksmithing skill now.
+Dialogue: 0,0:20:44.53,0:20:47.97,Default,Mukohda,0000,0000,0000,,We should give it a try when \Nwe get some mithril ore.
+Dialogue: 0,0:20:47.97,0:20:50.32,Default,Fel,0000,0000,0000,,You've completely forgotten.
+Dialogue: 0,0:20:50.32,0:20:51.29,Default,Mukohda,0000,0000,0000,,Huh?
+Dialogue: 0,0:20:51.73,0:20:55.87,Default,Fel,0000,0000,0000,,We have ore from the mithril \Nlizard we hunted in the past.
+Dialogue: 0,0:20:56.36,0:20:57.13,Default,Mukohda,0000,0000,0000,,Oh!
+Dialogue: 0,0:21:00.16,0:21:01.34,Default,Mukohda,0000,0000,0000,,Hold on!
+Dialogue: 0,0:21:01.64,0:21:03.42,Default,Mukohda,0000,0000,0000,,What's going on, Fel?
+Dialogue: 0,0:21:03.42,0:21:07.30,Default,Mukohda,0000,0000,0000,,You knew we already had ore, but you \Nstill tried to enter the dungeon?
+Dialogue: 0,0:21:07.30,0:21:09.35,Default,Fel,0000,0000,0000,,They are different matters.
+Dialogue: 0,0:21:09.80,0:21:12.60,Default,Mukohda,0000,0000,0000,,Don't talk like someone who has \Na separate stomach for dessert!
+Dialogue: 0,0:21:13.33,0:21:18.86,Default,Mukohda,0000,0000,0000,,Sui, can you turn this into the \Nsame kind of knife Elrand broke?
+Dialogue: 0,0:21:18.86,0:21:22.57,Default,Sui,0000,0000,0000,,Hmm, Sui'll try!
+Dialogue: 0,0:21:36.25,0:21:38.01,Default,Sui,0000,0000,0000,,Ta-da.
+Dialogue: 0,0:21:39.88,0:21:42.25,Default,Mukohda,0000,0000,0000,,Sui, you're amazing!
+Dialogue: 0,0:21:42.47,0:21:46.13,Menu-7,Text,0000,0000,0000,,{\fad(180,1)\pos(109,228)\frz-15\c&HFFFFFF&}Mithril Knife +
+Dialogue: 0,0:21:42.47,0:21:46.13,Menu-7,Text,0000,0000,0000,,{\fad(180,1)\frz-15\c&HFFFFFF&\pos(65,276)}A well-made mithril knife.
+Dialogue: 0,0:21:43.18,0:21:46.13,Default,Mukohda,0000,0000,0000,,It's a mithril knife plus!
+Dialogue: 0,0:21:46.13,0:21:48.22,Default,Mukohda,0000,0000,0000,,Now we don't have to enter the dungeon!
+Dialogue: 0,0:21:48.22,0:21:51.01,Default,Fel,0000,0000,0000,,What?! That's a different matter!
+Dialogue: 0,0:21:51.01,0:21:53.44,Default,Mukohda,0000,0000,0000,,If I say we're not going, we're not going!
+Dialogue: 0,0:21:53.44,0:21:54.82,Default,Fel,0000,0000,0000,,If I say we go, we go!
+Dialogue: 0,0:21:54.82,0:21:56.08,Default,Mukohda,0000,0000,0000,,We're not going!
+Dialogue: 0,0:23:26.98,0:23:30.99,Seconds,Text,0000,0000,0000,,{\an9\fad(1,500)\pos(608,56)}Another World {\c&H0588EF&}Theater: {\c&H080B41&}Second Serving
+Dialogue: 0,0:23:27.57,0:23:30.99,Default-Top,Dora-chan,0000,0000,0000,,Whoa. That's amazing!
+Dialogue: 0,0:23:27.57,0:23:30.99,Default,Mukohda,0000,0000,0000,,I understand the blessing that Sui received,
+Dialogue: 0,0:23:31.69,0:23:34.99,Default,Mukohda,0000,0000,0000,,but what kind of blessing \Ndid Fel and Dora-chan get?
+Dialogue: 0,0:23:35.29,0:23:38.41,Default,Mukohda,0000,0000,0000,,Um, Battle Reinforcement?
+Dialogue: 0,0:23:39.16,0:23:42.25,Default,Mukohda,0000,0000,0000,,Stats during battle increases by 50%
+Dialogue: 0,0:23:42.25,0:23:45.15,Default,Mukohda,0000,0000,0000,,and character becomes \Nslightly more aggressive?
+Dialogue: 0,0:23:47.25,0:23:49.22,Default,Mukohda,0000,0000,0000,,They're already so strong.
+Dialogue: 0,0:23:49.22,0:23:52.21,Default,Mukohda,0000,0000,0000,,What's the point of getting stronger?!
+

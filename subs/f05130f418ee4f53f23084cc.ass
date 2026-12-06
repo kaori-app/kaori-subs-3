@@ -1,0 +1,459 @@
+[Script Info]
+Title: English (US)
+Original Script: mappaco  [http://www.crunchyroll.com/user/mappaco]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+YCbCr Matrix: TV.709
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Default-Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: DefaultLow,Trebuchet MS,24,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,2,0020,0020,0010,0
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics-Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback_Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Title,Verdana,12,&H000D1C30,&H000000FF,&H1DFDFFFD,&H00000000,-1,0,0,0,110,100,0,0,1,2,0,1,0165,0010,0045,1
+Style: Ep Title,Verdana,18,&H0026C2F8,&H0000FFFF,&H3FF8F8F8,&H7F404040,-1,0,0,0,100,110,0,0,1,1,0,3,0038,0037,0047,0
+Style: Seconds,Verdana,20,&H00080B41,&H0000FFFF,&H73E9E9E9,&H7F6E7B8C,-1,0,0,0,100,110,0,0,1,2,2,1,0034,0040,0060,0
+Style: Menu-7-BOX,Times New Roman,12,&H2C382F1E,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,100,110,0,0,3,4,0,7,0020,0020,0020,0
+Style: Menu-7,Times New Roman,12,&H00E9C092,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,100,110,0,0,1,0,0,7,0030,0030,0030,0
+Style: Menu-1-BOX,Times New Roman,12,&H2C382F1E,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,100,110,0,0,3,4,0,1,0020,0020,0060,0
+Style: Menu-1,Times New Roman,12,&H00B98B75,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,100,110,0,0,1,0,0,1,0030,0030,0060,0
+Style: Menu-close up,Times New Roman,25,&H00C88059,&H0000FFFF,&H2B4B321D,&H7F4B321D,-1,0,0,0,100,110,1,0,1,1,1,7,0030,0030,0030,0
+Style: Menu-close up white,Arial,20,&H00F9F8FF,&H0000FFFF,&H0030211B,&H0030211B,0,0,0,0,100,100,0,0,1,0,2,8,0020,0080,0021,0
+Style: grocery7,Arial,12,&H00B000C6,&H0000FFFF,&H00FFFFFF,&H7F404040,0,0,0,0,100,110,0,0,1,4,0,7,0020,0020,0020,0
+Style: grocery8,Arial,16,&H00FFFFFF,&H0000FFFF,&H00B000C6,&H7F404040,-1,0,0,0,100,110,0,0,1,4,0,8,0030,0020,0021,0
+Style: grocery5-gray,Arial,10,&H00555057,&H0000FFFF,&H00FFFFFF,&H7F404040,-1,0,0,0,100,110,0,0,1,0,0,5,0030,0020,0021,0
+Style: grocery5-pink,Arial,10,&H00B000C6,&H0000FFFF,&H00FFFFFF,&H7F404040,-1,0,0,0,100,110,0,0,1,0,0,5,0030,0020,0021,0
+Style: grocery-box,Arial,10,&H006E68A8,&H0000FFFF,&H0069BCCF,&H7F404040,0,0,0,0,100,110,0,0,1,0,0,8,0020,0020,0020,0
+Style: Generic Signoutline,Georgia,18,&H00212D3C,&H0000FFFF,&H009F9F9F,&H00524F3D,0,0,0,0,90,110,0,0,1,0,0,9,0020,0081,0020,0
+Style: Generic Sign,Georgia,18,&H00FFFFFF,&H0000FFFF,&H009F9F9F,&H00212D3C,0,0,0,0,90,110,0,0,1,0,2,9,0020,0080,0021,0
+Style: Generic Signoutline2,Georgia,18,&H00212D3C,&H0000FFFF,&H009F9F9F,&H00212D3C,0,0,0,0,90,110,0,0,1,0,1,9,0020,0080,0021,0
+Style: Dish-right,Arial,11,&H00203348,&H0000FFFF,&H007FC6D9,&H7F404040,-1,0,0,0,100,100,0,0,1,2,0,2,0360,0020,0095,0
+Style: Dish-left,Arial,11,&H002D343D,&H0000FFFF,&H0083C9DE,&H7F404040,-1,0,0,0,100,100,0,0,1,2,0,2,0020,0390,0085,0
+Style: various-blank,Arial,13,&H00000000,&H0000FFFF,&H00C9D1D9,&H7F404040,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,0
+Style: doub,Arial,18,&H00302B1D,&H0000FFFF,&H00DFE3EE,&H002839DB,-1,0,0,0,100,100,0,0,1,2,1,5,0020,0020,0020,0
+Style: Shampoo,Times New Roman,17,&H00FDFFFD,&H0000FFFF,&H00353D42,&H00485153,0,0,0,0,100,100,0,-1,1,3,0,5,0020,0020,0100,0
+Style: Conditioner,Times New Roman,16,&H00353D42,&H0000FFFF,&H00FDFFFD,&H00485153,0,0,0,0,100,100,0,0,1,3,0,5,0020,0020,0100,0
+Style: steak,Arial,17,&H0061AAE9,&H0000FFFF,&H00237094,&H7F5C95A7,-1,0,0,0,100,100,0,0,1,1,0,2,0030,0020,0020,0
+Style: sauce-small,Trebuchet MS,9,&H000C2851,&H0000FFFF,&H00D3ECFA,&H7F404040,-1,0,0,0,100,100,0,0,1,0,0,5,0020,0020,0100,0
+Style: sauxe,Times New Roman,17,&H0017252E,&H0000FFFF,&H00D2EEEC,&H7F1E1B38,-1,0,0,0,100,100,0,-13,1,3,0,5,0020,0050,0020,0
+Style: chat,Arial,14,&H004F728E,&H0000FFFF,&H00C4DFF4,&H7F404040,-1,0,0,0,100,100,0,0,1,2,0,8,0030,0020,0090,0
+Style: white-box,Arial,15,&H00030603,&H0000FFFF,&H00FDFFFD,&H7F404040,0,0,0,0,100,110,0,0,3,3,0,5,0030,0020,0021,0
+Style: blessing-top,Arial,17,&H002C3332,&H0000FFFF,&H00D6FCFD,&H7F404040,-1,0,0,0,100,110,0,0,3,3,0,8,0020,0020,0020,0
+Style: Dish-center,Arial,11,&H00203348,&H0000FFFF,&H007FC6D9,&H7F404040,-1,0,0,0,100,100,0,0,1,2,0,2,0020,0020,0020,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:02.29,0:00:05.35,Default,Mukohda,0000,0000,0000,,Is the boss area around here?
+Dialogue: 0,0:00:05.35,0:00:07.59,Default,Fel,0000,0000,0000,,Yes. I sense its presence close by.
+Dialogue: 0,0:00:07.59,0:00:10.25,Default,Dora-chan,0000,0000,0000,,I can't wait to see what \Nkind of monster it is.
+Dialogue: 0,0:00:10.25,0:00:11.84,Default,Sui,0000,0000,0000,,Sui, too.
+Dialogue: 0,0:00:13.34,0:00:15.35,Default,Fel,0000,0000,0000,,Oh, how rare...
+Dialogue: 0,0:00:16.26,0:00:17.34,Default,Mukohda,0000,0000,0000,,Hey, hey, hey!
+Dialogue: 0,0:00:18.01,0:00:20.10,Default,Mukohda,0000,0000,0000,,That's not any monster, \Nit's a freaking beast!
+Dialogue: 0,0:00:22.61,0:00:27.56,Menu-close up white,Text,0000,0000,0000,,{\fad(100,1)\bord0\shad0\fs15\frz-10\frx14\fry36\pos(180,234)}Vasuki
+Dialogue: 0,0:00:22.61,0:00:27.56,Menu-close up white,Text,0000,0000,0000,,{\fad(100,1)\bord0\shad0\fs12\frz-7\frx14\fry36\pos(182,276)}S-rank Monster
+Dialogue: 0,0:00:24.22,0:00:25.51,Default,Mukohda,0000,0000,0000,,S-rank...
+Dialogue: 0,0:00:25.51,0:00:29.85,Default,Fel,0000,0000,0000,,I've only fought against a \Nvasuki thrice in my life.
+Dialogue: 0,0:00:31.79,0:00:32.90,Default,Mukohda,0000,0000,0000,,What?
+Dialogue: 0,0:00:33.70,0:00:36.70,Menu-1-BOX,Text,0000,0000,0000,,{\an7\bord0\p1\pos(20,20)}m 0 0 l 300 0 300 90 0 90
+Dialogue: 1,0:00:33.70,0:00:36.70,Menu-1,Text,0000,0000,0000,,{\an7\fs20\pos(24,22)\c&HFFFFFF&}Vasuki's Poison Fog\N{\fs15}A deadly poison that can be absorbed not only\Nthrough the respiratory system, but also through\Nthe skin. You will die in about five seconds\Nif inhaled. Also has a corrosive effect.
+Dialogue: 0,0:00:34.12,0:00:35.28,Default,Mukohda,0000,0000,0000,,Poison fog?
+Dialogue: 0,0:00:35.79,0:00:36.70,Default,Mukohda,0000,0000,0000,,Die?!
+Dialogue: 0,0:00:36.70,0:00:39.10,Default,Mukohda,0000,0000,0000,,You fought against something \Nlike that before?!
+Dialogue: 0,0:00:39.10,0:00:41.30,Default,Fel,0000,0000,0000,,I am blessed with divine protection.
+Dialogue: 0,0:00:41.30,0:00:46.65,Default,Fel,0000,0000,0000,,As long as I avoid its bites and constriction,\N there will not be any problems.
+Dialogue: 0,0:00:46.65,0:00:50.03,Default,Dora-chan,0000,0000,0000,,Finally, a worthy opponent!
+Dialogue: 0,0:00:50.03,0:00:52.81,Default,Sui,0000,0000,0000,,Sui will do their best, too!
+Dialogue: 0,0:00:54.97,0:00:58.35,Default,Mukohda,0000,0000,0000,,I'll be waiting over here. Go and have fun!
+Dialogue: 0,0:00:58.35,0:01:00.72,Default,Fel,0000,0000,0000,,Don't you have the Perfect Defense skill?!
+Dialogue: 0,0:01:01.37,0:01:03.22,Default,Mukohda,0000,0000,0000,,That thing is still scary!
+Dialogue: 0,0:01:03.62,0:01:04.91,Default,Fel,0000,0000,0000,,Good grief...
+Dialogue: 0,0:01:05.46,0:01:07.23,Default,Fel,0000,0000,0000,,Sui. Dora. Let's go!
+Dialogue: 0,0:01:07.23,0:01:08.01,Default,Sui,0000,0000,0000,,Yay!
+Dialogue: 0,0:01:08.01,0:01:09.19,Default,Dora-chan,0000,0000,0000,,Let's do this!
+Dialogue: 0,0:01:14.07,0:01:16.70,Default,Mukohda,0000,0000,0000,,The blessing of the gods is really amazing...
+Dialogue: 0,0:01:31.02,0:01:34.48,Default,Sui,0000,0000,0000,,We defeated the big snake!
+Dialogue: 0,0:01:35.07,0:01:36.38,Default,Dora-chan,0000,0000,0000,,We did it!
+Dialogue: 0,0:01:54.32,0:01:56.52,Title,Text,0000,0000,0000,,{\fad(300,1)}Campfire Cooking in Another World with My Absurd Skill
+Dialogue: 0,0:03:15.19,0:03:17.86,Default,Fel,0000,0000,0000,,If you channel your magical power into this, \Nwe will be able to enter the next floor.
+Dialogue: 0,0:03:18.11,0:03:22.07,Ep Title,Text,0000,0000,0000,,{\fad(200,200)}Episode 17 {\c&H0A2547&}"Is the Enemy Monsters or Hunger?"
+Dialogue: 0,0:03:18.18,0:03:22.48,Default-Top,Fel,0000,0000,0000,,However, if we aren't all touching it at the \Nsame time, someone could be left behind.
+Dialogue: 0,0:03:22.48,0:03:23.41,Default,Mukohda,0000,0000,0000,,Really?
+Dialogue: 0,0:03:23.41,0:03:24.98,Default,Dora-chan,0000,0000,0000,,This works, right?
+Dialogue: 0,0:03:24.98,0:03:26.65,Default,Sui,0000,0000,0000,,Sui, too!
+Dialogue: 0,0:03:26.65,0:03:27.74,Default,Mukohda,0000,0000,0000,,Okay, go ahead.
+Dialogue: 0,0:03:38.89,0:03:41.69,Default,Mukohda,0000,0000,0000,,It's become dungeon-like again, but...
+Dialogue: 0,0:03:42.29,0:03:44.92,Default,Mukohda,0000,0000,0000,,Isn't it kinda huge?
+Dialogue: 0,0:03:46.51,0:03:48.58,Default,Fel,0000,0000,0000,,The area opens up ahead.
+Dialogue: 0,0:03:50.42,0:03:51.33,Default,Mukohda,0000,0000,0000,,Over there?
+Dialogue: 0,0:03:51.33,0:03:52.73,Default,Dora-chan,0000,0000,0000,,Let's see!
+Dialogue: 0,0:03:55.69,0:03:56.15,Default,Mukohda,0000,0000,0000,,Huh?
+Dialogue: 0,0:03:59.50,0:04:03.45,Default,Fel,0000,0000,0000,,This floor seems to be specifically \Nformed for giant monsters.
+Dialogue: 0,0:04:03.45,0:04:05.81,Default,Mukohda,0000,0000,0000,,Oh, that's why the corridors are so big...
+Dialogue: 0,0:04:05.81,0:04:10.78,Default,Dora-chan,0000,0000,0000,,Leave it to me! I'll get rid \Nof these hulks real quick!
+Dialogue: 0,0:04:09.50,0:04:10.78,Default-Top,Mukohda,0000,0000,0000,,Dora-chan!
+Dialogue: 0,0:04:11.59,0:04:12.41,Default,Mukohda,0000,0000,0000,,Sui!
+Dialogue: 0,0:04:19.39,0:04:23.30,Default,Mukohda,0000,0000,0000,,We've walked pretty far. The corridors \Naren't just huge, they're pretty long.
+Dialogue: 0,0:04:23.62,0:04:25.80,Default,Fel,0000,0000,0000,,Hey, I've grown hungry.
+Dialogue: 0,0:04:25.80,0:04:26.98,Default,Sui,0000,0000,0000,,Sui, too.
+Dialogue: 0,0:04:26.98,0:04:28.15,Default,Dora-chan,0000,0000,0000,,Me, too.
+Dialogue: 0,0:04:28.15,0:04:30.21,Default,Mukohda,0000,0000,0000,,You've all been working hard.
+Dialogue: 0,0:04:34.13,0:04:36.11,Default,Mukohda,0000,0000,0000,,Is this another safe area?
+Dialogue: 0,0:04:36.11,0:04:38.77,Default,Fel,0000,0000,0000,,There are no monsters nearby.
+Dialogue: 0,0:04:39.11,0:04:41.24,Default,Mukohda,0000,0000,0000,,Okay! Let's eat here!
+Dialogue: 0,0:04:41.24,0:04:42.79,Default,Dora-chan,0000,0000,0000,,Food! Food!
+Dialogue: 0,0:04:42.79,0:04:44.65,Default,Sui,0000,0000,0000,,Yay!
+Dialogue: 0,0:04:58.25,0:04:59.83,Default,Mukohda,0000,0000,0000,,Here you go.
+Dialogue: 0,0:04:58.71,0:05:02.55,Dish-left,Text,0000,0000,0000,,{\fad(900,1)\pos(70.607,74.639)}Pork Soup
+Dialogue: 0,0:04:58.71,0:05:02.55,Dish-left,Text,0000,0000,0000,,{\fad(900,1)\pos(579.287,227.585)}Japanese Style \NHamburg Sandwiches
+Dialogue: 0,0:04:58.71,0:05:02.55,Dish-left,Text,0000,0000,0000,,{\fad(900,1)\pos(399.626,294.679)}Japanese Style Steak Sandwiches
+Dialogue: 0,0:05:00.64,0:05:02.55,Default,Dora-chan,0000,0000,0000,,That looks so good!
+Dialogue: 0,0:05:05.06,0:05:07.97,Default,Fel,0000,0000,0000,,Yes, food after exercise is delicious!
+Dialogue: 0,0:05:09.13,0:05:13.24,Default,Dora-chan,0000,0000,0000,,It's the same meat, but the \Nmouth feel is totally different!
+Dialogue: 0,0:05:13.24,0:05:15.35,Default,Dora-chan,0000,0000,0000,,The salty sauce really goes well with it!
+Dialogue: 0,0:05:15.35,0:05:19.61,Default,Sui,0000,0000,0000,,The vegetable and meat soup is yummy!
+Dialogue: 0,0:05:19.61,0:05:21.31,Default,Mukohda,0000,0000,0000,,I see. I see.
+Dialogue: 0,0:05:22.91,0:05:24.05,Default,Mukohda,0000,0000,0000,,It's so comforting.
+Dialogue: 0,0:05:24.05,0:05:25.53,Default,Sui/Fel,0000,0000,0000,,Another serving.
+Dialogue: 0,0:05:25.53,0:05:26.66,Default,Mukohda,0000,0000,0000,,Yes, yes.
+Dialogue: 0,0:05:26.66,0:05:27.61,Default,Mukohda,0000,0000,0000,,What about you, Dora-chan?
+Dialogue: 0,0:05:27.61,0:05:30.48,Default,Dora-chan,0000,0000,0000,,I'm full...
+Dialogue: 0,0:05:37.57,0:05:40.13,Default,Mukohda,0000,0000,0000,,Hey, Fel. I'm pretty tired myself.
+Dialogue: 0,0:05:40.13,0:05:41.80,Default,Mukohda,0000,0000,0000,,Why don't we turn in for the night?
+Dialogue: 0,0:05:41.80,0:05:46.38,Default,Fel,0000,0000,0000,,Yes. Outside the dungeon, \Nit should be time to sleep as well.
+Dialogue: 0,0:05:46.38,0:05:50.37,Default,Mukohda,0000,0000,0000,,Dora-chan. Sui. Looks like \Nwe're finished up for...
+Dialogue: 0,0:05:49.32,0:05:51.26,Default-Top,Jerome,0000,0000,0000,,Just get into the safe area!
+Dialogue: 0,0:05:51.26,0:05:53.11,Default,Cyril,0000,0000,0000,,Hurry! Hurry up!
+Dialogue: 0,0:05:53.11,0:05:54.79,Default,Vira,0000,0000,0000,,Damian! Hang in there!
+Dialogue: 0,0:05:54.79,0:05:56.49,Default,Julio,0000,0000,0000,,We're safe now!
+Dialogue: 0,0:05:56.49,0:05:57.77,Default,Jerome,0000,0000,0000,,Okay, let's stop the bleeding.
+Dialogue: 0,0:05:59.43,0:06:00.32,Default,Jerome,0000,0000,0000,,The potions?
+Dialogue: 0,0:06:00.32,0:06:01.27,Default,Francisca,0000,0000,0000,,We're out!
+Dialogue: 0,0:06:06.44,0:06:07.24,Default,Jerome,0000,0000,0000,,Hey, you there!
+Dialogue: 0,0:06:07.68,0:06:10.11,Default,Jerome,0000,0000,0000,,Do you have any potions?! We'll pay!
+Dialogue: 0,0:06:10.11,0:06:12.04,Default,Mukohda,0000,0000,0000,,I-I do!
+Dialogue: 0,0:06:16.03,0:06:18.02,Default,Jerome,0000,0000,0000,,Damian! Hang in there!
+Dialogue: 0,0:06:19.43,0:06:21.54,Default,Jerome,0000,0000,0000,,Wh-What in the world?!
+Dialogue: 0,0:06:21.54,0:06:22.98,Default,Jerome,0000,0000,0000,,Is this a special-grade potion?
+Dialogue: 0,0:06:22.98,0:06:25.13,Default,Francisca,0000,0000,0000,,There's no way an individual \Ncould have something like that!
+Dialogue: 0,0:06:28.04,0:06:29.43,Default,Mukohda,0000,0000,0000,,A-About that.
+Dialogue: 0,0:06:29.43,0:06:32.29,Default,Mukohda,0000,0000,0000,,This is a high-grade potion, but...
+Dialogue: 0,0:06:32.29,0:06:33.81,Default,Mukohda,0000,0000,0000,,How do I say this...
+Dialogue: 0,0:06:34.38,0:06:36.71,Default,Mukohda,0000,0000,0000,,It works better than a regular one!
+Dialogue: 0,0:06:37.51,0:06:39.40,Default,Jerome,0000,0000,0000,,Is that so?
+Dialogue: 0,0:06:41.60,0:06:43.11,Default,Mukohda,0000,0000,0000,,Um, how is he doing?
+Dialogue: 0,0:06:44.57,0:06:47.28,Default,Jerome,0000,0000,0000,,He's still unconscious,\Nbut his wound has closed up.
+Dialogue: 0,0:06:47.28,0:06:49.11,Default,Jerome,0000,0000,0000,,His breathing has stabilized, too.
+Dialogue: 0,0:06:51.33,0:06:53.41,Default,Vira,0000,0000,0000,,I thought he wouldn't make it...
+Dialogue: 0,0:06:59.42,0:07:03.63,Default,Jerome,0000,0000,0000,,We're an A-rank adventurer \Nparty called Tempest.
+Dialogue: 0,0:07:03.63,0:07:06.25,Default,Jerome,0000,0000,0000,,Your potion saved us. Thank you.
+Dialogue: 0,0:07:06.51,0:07:08.07,Default,Mukohda,0000,0000,0000,,Please don't worry about it.
+Dialogue: 0,0:07:08.07,0:07:10.86,Default,Mukohda,0000,0000,0000,,I just happened to have the potion on me.
+Dialogue: 0,0:07:10.86,0:07:13.74,Default,Jerome,0000,0000,0000,,Is 15 gold coins enough?
+Dialogue: 0,0:07:13.74,0:07:18.52,Default,Mukohda,0000,0000,0000,,That much? Isn't a regular high-grade \Npotion about 10 gold coins?
+Dialogue: 0,0:07:18.78,0:07:21.93,Default,Jerome,0000,0000,0000,,It's more effective than a regular \None and we're also in a dungeon.
+Dialogue: 0,0:07:21.93,0:07:23.76,Default,Jerome,0000,0000,0000,,I should pay at least this much.
+Dialogue: 0,0:07:23.76,0:07:24.72,Default,Mukohda,0000,0000,0000,,Then...
+Dialogue: 0,0:07:26.54,0:07:27.74,Default,Mukohda,0000,0000,0000,,I'll throw these in, too.
+Dialogue: 0,0:07:27.74,0:07:30.78,Default,Mukohda,0000,0000,0000,,Since they're low-grade potions, \Nthey don't work quite as well.
+Dialogue: 0,0:07:30.78,0:07:32.17,Default,Jerome,0000,0000,0000,,Are you sure?
+Dialogue: 0,0:07:32.17,0:07:36.73,Default,Mukohda,0000,0000,0000,,In exchange, can you tell me what happened?
+Dialogue: 0,0:07:38.53,0:07:43.17,Default,Jerome,0000,0000,0000,,Actually, there were three spriggans \Nin the boss room on this floor...
+Dialogue: 0,0:07:43.63,0:07:46.70,Italics,Mukohda; Telepathy,0000,0000,0000,,Fel, are spriggans really dangerous?
+Dialogue: 0,0:07:46.70,0:07:49.23,Italics,Fel; Telepathy,0000,0000,0000,,They're larger than minotaurs.
+Dialogue: 0,0:07:49.23,0:07:50.42,Italics,Mukohda; Telepathy,0000,0000,0000,,Seriously?
+Dialogue: 0,0:07:50.67,0:07:53.63,Default,Jerome,0000,0000,0000,,This is our second time \Nentering this dungeon.
+Dialogue: 0,0:07:53.63,0:07:57.10,Default,Jerome,0000,0000,0000,,The first time we were here, \Nwe confirmed there was only one spriggan.
+Dialogue: 0,0:07:57.10,0:08:00.93,Default,Jerome,0000,0000,0000,,We returned to the surface after that \Nto plan our attack strategy, but...
+Dialogue: 0,0:08:00.93,0:08:02.81,Default,Mukohda,0000,0000,0000,,Now, there are three...
+Dialogue: 0,0:08:04.44,0:08:08.11,Default,Jerome,0000,0000,0000,,Even though dungeons change by the \Nday, we were caught by surprise...
+Dialogue: 0,0:08:08.79,0:08:11.69,Default,Jerome,0000,0000,0000,,Well, I'm sure you'll be fine against them.
+Dialogue: 0,0:08:11.96,0:08:15.76,Default,Jerome,0000,0000,0000,,Looks like the rumors I heard\Nabout an adventurer contracting
+Dialogue: 0,0:08:15.76,0:08:17.54,Default,Jerome,0000,0000,0000,,a Fenrir as a familiar were true.
+Dialogue: 0,0:08:17.54,0:08:19.08,Default,Mukohda,0000,0000,0000,,Well, yes...
+Dialogue: 0,0:08:19.55,0:08:21.30,Default,Jerome,0000,0000,0000,,You don't have to be wary of us.
+Dialogue: 0,0:08:21.30,0:08:23.21,Default,Jerome,0000,0000,0000,,We won't ask about the details.
+Dialogue: 0,0:08:23.21,0:08:26.88,Default,Jerome,0000,0000,0000,,Anyways, we're going to head back to \Nthe surface after getting some sleep.
+Dialogue: 0,0:08:26.88,0:08:28.55,Default,Mukohda,0000,0000,0000,,Is that so?
+Dialogue: 0,0:08:28.55,0:08:30.59,Italics,Fel; Telepathy,0000,0000,0000,,No need to worry.
+Dialogue: 0,0:08:30.59,0:08:34.67,Italics,Fel,0000,0000,0000,,No matter how many spriggans there \Nare, they are no match for me.
+Dialogue: 0,0:08:34.67,0:08:36.10,Italics,Fel,0000,0000,0000,,Go to sleep.
+Dialogue: 0,0:08:36.10,0:08:39.10,Italics,Fel,0000,0000,0000,,We will continue descending tomorrow.
+Dialogue: 0,0:08:40.84,0:08:42.32,Italics,Mukohda,0000,0000,0000,,Got it.
+Dialogue: 0,0:08:47.40,0:08:50.83,Default,Mukohda,0000,0000,0000,,The people from Tempest \Nwill get out safely, right?
+Dialogue: 0,0:08:50.83,0:08:52.11,Default,Fel,0000,0000,0000,,There should be no problems.
+Dialogue: 0,0:08:53.05,0:08:56.31,Default,Fel,0000,0000,0000,,Their wounds have healed and \Nthey've recovered their mana.
+Dialogue: 0,0:08:57.57,0:09:00.08,Dish-left,Text,0000,0000,0000,,{\fad(750,1)\pos(525.172,40.731)}Orc Meat Morning Pork Chop Sandwiches
+Dialogue: 0,0:09:00.77,0:09:03.51,Default,Dora-chan,0000,0000,0000,,Oh! That's gotta be the boss room!
+Dialogue: 0,0:09:10.47,0:09:12.05,Default,Mukohda,0000,0000,0000,,I don't want to go in...
+Dialogue: 0,0:09:12.05,0:09:13.53,Default,Fel,0000,0000,0000,,Let's take care of them quickly!
+Dialogue: 0,0:09:13.53,0:09:14.12,Default,Dora-chan,0000,0000,0000,,Yeah!
+Dialogue: 0,0:09:14.12,0:09:15.82,Default,Sui,0000,0000,0000,,Got it.
+Dialogue: 0,0:09:20.83,0:09:23.49,Default,Mukohda,0000,0000,0000,,They're so dependable...
+Dialogue: 0,0:09:30.49,0:09:34.23,Menu-1-BOX,Text,0000,0000,0000,,{\an8\bord0\p1\pos(471.459,14.95)}m 0 0 l 300 0 300 80 0 80
+Dialogue: 1,0:09:30.49,0:09:34.23,Menu-1,Text,0000,0000,0000,,{\an8\fs20\c&HFFFFFF&\pos(471.459,16.95)}Magic Bag (Medium)\N{\fs15}A magic bag large enough to hold twenty burlap\Nsacks worth of items. Time passes for items\Nplaced inside just as it does in real life.
+Dialogue: 0,0:09:31.03,0:09:32.70,Default,Mukohda,0000,0000,0000,,Magic bag?
+Dialogue: 0,0:09:32.70,0:09:35.69,Default,Mukohda,0000,0000,0000,,I already have Item Box, but it \Ndoesn't hurt to hold onto it.
+Dialogue: 0,0:09:41.06,0:09:43.76,Default,Mukohda,0000,0000,0000,,Since I didn't do any of the fighting,
+Dialogue: 0,0:09:43.76,0:09:46.50,Default,Mukohda,0000,0000,0000,,I'm starting to feel like \Nan opportunistic thief...
+Dialogue: 0,0:09:47.86,0:09:50.75,Default,Fel,0000,0000,0000,,It looks like the next few floors \Nare filled with giant monsters.
+Dialogue: 0,0:09:51.03,0:09:52.66,Default,Fel,0000,0000,0000,,Let's take care of them quickly.
+Dialogue: 0,0:09:52.66,0:09:55.60,Default,Mukohda,0000,0000,0000,,I'll try fighting next time.
+Dialogue: 0,0:09:55.60,0:09:58.71,Default,Mukohda,0000,0000,0000,,I have the Perfect Defense \Nskill, after all...
+Dialogue: 0,0:10:00.59,0:10:02.32,Default,Mukohda,0000,0000,0000,,Help!
+Dialogue: 0,0:10:05.25,0:10:06.20,Default,Fel,0000,0000,0000,,Hopeless.
+Dialogue: 0,0:10:06.20,0:10:07.94,Default,Dora-chan,0000,0000,0000,,In a way, he's pretty amazing.
+Dialogue: 0,0:10:07.94,0:10:10.10,Default,Sui,0000,0000,0000,,Do your best, Master!
+Dialogue: 0,0:10:10.10,0:10:12.53,Default,Dora-chan,0000,0000,0000,,Can't be helped! Here!
+Dialogue: 0,0:10:12.36,0:10:17.28,Dish-center,Text,0000,0000,0000,,{\an8}Twenty-Fifth Floor
+Dialogue: 0,0:10:15.40,0:10:20.78,Dish-center,Text,0000,0000,0000,,Twenty-Sixth Floor
+Dialogue: 0,0:10:20.07,0:10:25.37,Dish-center,Text,0000,0000,0000,,{\an8}Twenty-Seventh Floor
+Dialogue: 0,0:10:22.37,0:10:26.83,Dish-center,Text,0000,0000,0000,,Twenty-Eighth Floor
+Dialogue: 0,0:10:31.69,0:10:34.44,Default,Mukohda,0000,0000,0000,,We're already about to enter \Nthe twenty-ninth floor?
+Dialogue: 0,0:10:35.80,0:10:38.01,Default,Mukohda,0000,0000,0000,,That means we're already entering \Nthe second to last floor!
+Dialogue: 0,0:10:41.28,0:10:42.19,Default,Mukohda,0000,0000,0000,,Wha...
+Dialogue: 0,0:10:46.24,0:10:48.97,Default,Mukohda,0000,0000,0000,,What the heck?!
+Dialogue: 0,0:10:52.31,0:10:54.36,Default,Mukohda,0000,0000,0000,,We get a desert after \Ngoing through the swamps?
+Dialogue: 0,0:10:54.36,0:10:57.51,Default,Dora-chan,0000,0000,0000,,Whoa! It's huge!
+Dialogue: 0,0:10:56.37,0:10:58.74,Default-Top,Sui,0000,0000,0000,,So much sand!
+Dialogue: 0,0:10:58.74,0:11:02.46,Default,Fel,0000,0000,0000,,This dungeon is truly interestingly designed.
+Dialogue: 0,0:11:04.09,0:11:05.87,Default,Mukohda,0000,0000,0000,,How can there be a sun here?
+Dialogue: 0,0:11:06.26,0:11:09.35,Default,Fel,0000,0000,0000,,Don't fret over the details. \NLet us move forward!
+Dialogue: 0,0:11:09.35,0:11:11.11,Default,Mukohda,0000,0000,0000,,You sure look like you're having fun...
+Dialogue: 0,0:11:20.57,0:11:21.63,Default,Fel,0000,0000,0000,,It's hot...
+Dialogue: 0,0:11:21.63,0:11:23.31,Default,Dora-chan,0000,0000,0000,,Hot.
+Dialogue: 0,0:11:23.31,0:11:25.41,Default,Sui,0000,0000,0000,,It's hot, Master.
+Dialogue: 0,0:11:25.41,0:11:26.66,Default,Mukohda,0000,0000,0000,,I agree.
+Dialogue: 0,0:11:26.66,0:11:28.54,Default,Mukohda,0000,0000,0000,,Wait, Sui?! Are you okay?
+Dialogue: 0,0:11:28.54,0:11:31.02,Default,Sui,0000,0000,0000,,Huh? What?
+Dialogue: 0,0:11:31.02,0:11:33.60,Default,Mukohda,0000,0000,0000,,H-H-H-H-H-Hold on! Get in the bag!
+Dialogue: 0,0:11:33.60,0:11:36.44,Default,Sui,0000,0000,0000,,Got it...
+Dialogue: 0,0:11:36.44,0:11:38.94,Default,Dora-chan,0000,0000,0000,,Hey! There's shade over there!
+Dialogue: 0,0:11:42.07,0:11:44.30,Default,Mukohda,0000,0000,0000,,So hot!
+Dialogue: 0,0:11:44.78,0:11:48.47,Default,Fel,0000,0000,0000,,It cannot be helped.\N I'll cast a wider barrier.
+Dialogue: 0,0:11:49.67,0:11:51.41,Default,Fel,0000,0000,0000,,I cannot stop the sunlight,
+Dialogue: 0,0:11:51.41,0:11:54.10,Default,Fel,0000,0000,0000,,but I can mitigate much of the heat.
+Dialogue: 0,0:11:56.35,0:11:58.02,Default,Mukohda,0000,0000,0000,,You're right! It's better!
+Dialogue: 0,0:11:58.02,0:12:02.58,Default,Fel,0000,0000,0000,,Even I cannot keep this barrier up forever.
+Dialogue: 0,0:12:02.58,0:12:04.30,Default,Fel,0000,0000,0000,,I can, at most, for a few days.
+Dialogue: 0,0:12:05.01,0:12:09.81,Default,Fel,0000,0000,0000,,These kinds of open floors \Nare often quite vast.
+Dialogue: 0,0:12:09.81,0:12:13.74,Default,Fel,0000,0000,0000,,We must cross before the barrier \Ncompletely depletes my mana.
+Dialogue: 0,0:12:13.74,0:12:14.81,Default,Mukohda,0000,0000,0000,,I see.
+Dialogue: 0,0:12:14.81,0:12:19.11,Default,Mukohda,0000,0000,0000,,Then we should try our best to deal with the \Nheat in a way that doesn't depend on magic.
+Dialogue: 0,0:12:22.07,0:12:26.07,Dish-right,Text,0000,0000,0000,,{\fad(1200,1)\pos(518.215,273.341)}Sun Hoodie
+Dialogue: 0,0:12:22.44,0:12:24.19,Default,Mukohda,0000,0000,0000,,How about this?
+Dialogue: 0,0:12:23.78,0:12:26.07,Dish-left,Text,0000,0000,0000,,{\fad(1200,1)\pos(121.372,103.802)}Sunglasses
+Dialogue: 0,0:12:23.78,0:12:26.07,Dish-left,Text,0000,0000,0000,,{\fad(1200,1)\pos(89.625,240.154)}Electrolyte Drinks
+Dialogue: 0,0:12:24.89,0:12:27.13,Default,Mukohda,0000,0000,0000,,And we have to stay hydrated.
+Dialogue: 0,0:12:28.67,0:12:30.45,Default,Dora-chan,0000,0000,0000,,It's easy to chug this stuff down.
+Dialogue: 0,0:12:34.84,0:12:37.21,Default,Sui,0000,0000,0000,,Sui feels more energetic.
+Dialogue: 0,0:12:37.84,0:12:40.16,Default,Mukohda,0000,0000,0000,,Oh! Sui's back to normal!
+Dialogue: 0,0:12:43.67,0:12:47.84,Default,Mukohda,0000,0000,0000,,Now that we're properly hydrated, \Nwe should have some of this next!
+Dialogue: 0,0:12:47.93,0:12:49.10,grocery5-pink,Text,0000,0000,0000,,{\fad(300,1)\pos(328,150)\c&H5F288E&}At Home |^| AEON
+Dialogue: 0,0:12:47.93,0:12:49.10,grocery5-pink,Text,0000,0000,0000,,{\fad(300,1)\pos(328,220)\fs17\c&H3A1452&}AEON Online Grocery
+Dialogue: 0,0:12:49.77,0:12:51.97,Default,Mukohda,0000,0000,0000,,Large-size ice cream!
+Dialogue: 0,0:12:54.40,0:12:57.48,Dish-right,Text,0000,0000,0000,,{\fad(1186,309)\pos(499.684,257.078)}Extra-Large Serving of Ice Cream
+Dialogue: 0,0:12:59.07,0:13:01.90,Default,Fel,0000,0000,0000,,It's sweet and rich, unlike normal ice!
+Dialogue: 0,0:13:05.01,0:13:06.95,Default,Dora-chan,0000,0000,0000,,This totally brings me back to life!
+Dialogue: 0,0:13:06.95,0:13:10.70,Default,Sui,0000,0000,0000,,It's cold and sweet and yummy!
+Dialogue: 0,0:13:15.81,0:13:19.58,Default,Mukohda,0000,0000,0000,,It's so luxurious to eat ice cream \Nin the middle of a desert...
+Dialogue: 0,0:13:19.58,0:13:21.71,Default,Mukohda,0000,0000,0000,,But it's still freaking hot!
+Dialogue: 0,0:13:28.72,0:13:31.72,Default,Mukohda,0000,0000,0000,,Sand. Sand. Sand. As far \Nas the eyes can see...
+Dialogue: 0,0:13:32.00,0:13:34.42,Default,Mukohda,0000,0000,0000,,Do you even know which way to go?
+Dialogue: 0,0:13:34.42,0:13:36.88,Default,Fel,0000,0000,0000,,I will just follow the presence of the boss.
+Dialogue: 0,0:13:36.88,0:13:38.25,Default,Fel,0000,0000,0000,,However, the drastic changes in temperature
+Dialogue: 0,0:13:38.25,0:13:41.02,Default,Fel,0000,0000,0000,,between the day and night in this kind \Nof environment will be difficult.
+Dialogue: 0,0:13:41.02,0:13:44.28,Default,Mukohda,0000,0000,0000,,Huh? Wait! Will night fall \Ninside of a dungeon like this?
+Dialogue: 0,0:13:44.28,0:13:49.36,Default,Fel,0000,0000,0000,,We should cover as much distance as we can \Nbefore the sun sets. We must move forward.
+Dialogue: 0,0:14:04.83,0:14:07.91,Default,Mukohda,0000,0000,0000,,I really can't believe we're \Nin a dungeon right now...
+Dialogue: 0,0:14:08.38,0:14:09.61,Default,Mukohda,0000,0000,0000,,It's so cold!
+Dialogue: 0,0:14:09.61,0:14:14.04,Default,Fel,0000,0000,0000,,This is still better than the terrifying \Ncold outside of my barrier.
+Dialogue: 0,0:14:14.04,0:14:15.76,Default,Mukohda,0000,0000,0000,,Seriously?
+Dialogue: 0,0:14:15.76,0:14:20.44,Default,Mukohda,0000,0000,0000,,Looks like we need to depend \Non Online Grocery again!
+Dialogue: 0,0:14:20.44,0:14:22.06,Default,Mukohda,0000,0000,0000,,This, this, this, and this!
+Dialogue: 0,0:14:23.07,0:14:25.61,Dish-right,Text,0000,0000,0000,,{\fad(300,1)\move(565,197,565,2)}Stick-On Heating Pads
+Dialogue: 0,0:14:23.95,0:14:25.82,Dish-left,Text,0000,0000,0000,,{\fad(300,1)\move(300,285,300,135)}Thick Sweatshirt
+Dialogue: 0,0:14:26.14,0:14:27.76,Default,Mukohda,0000,0000,0000,,To top it off...
+Dialogue: 0,0:14:27.76,0:14:29.86,Default,Mukohda,0000,0000,0000,,We should eat something warm to warm us up!
+Dialogue: 0,0:14:31.32,0:14:33.87,Default,Fel,0000,0000,0000,,I was just about to demand some food!
+Dialogue: 0,0:14:33.87,0:14:34.97,Default,Dora-chan,0000,0000,0000,,Sounds good!
+Dialogue: 0,0:14:34.97,0:14:37.25,Default,Sui,0000,0000,0000,,Yay! Yay!
+Dialogue: 0,0:14:37.25,0:14:39.29,Default,Mukohda,0000,0000,0000,,Okay! Let's get started!
+Dialogue: 0,0:14:39.29,0:14:45.19,Default,Mukohda,0000,0000,0000,,First, add some soy sauce, mirin, \Nsalt, soup stock granules, mushrooms,
+Dialogue: 0,0:14:45.19,0:14:49.67,Default,Mukohda,0000,0000,0000,,and finely chopped rock bird meat into a \Nclay pot filled with water and bring it to a boil.
+Dialogue: 0,0:14:50.19,0:14:54.68,Default,Mukohda,0000,0000,0000,,After it starts boiling, \Nadd some udon and cover it again.
+Dialogue: 0,0:14:57.93,0:14:59.70,Default,Mukohda,0000,0000,0000,,It's starting to look pretty good!
+Dialogue: 0,0:14:59.70,0:15:01.31,Default,Fel,0000,0000,0000,,What?! Hey!
+Dialogue: 0,0:15:01.31,0:15:05.07,Default,Mukohda,0000,0000,0000,,Then add some fishcake, green onions, \Nand pre-made shrimp tempura.
+Dialogue: 0,0:15:05.07,0:15:08.38,Default,Mukohda,0000,0000,0000,,Crack an egg and let it simmer further!
+Dialogue: 0,0:15:08.38,0:15:10.14,Default,Dora-chan,0000,0000,0000,,So cold.
+Dialogue: 0,0:15:10.14,0:15:12.32,Default,Mukohda,0000,0000,0000,,You'll warm right up after eating this.
+Dialogue: 0,0:15:12.32,0:15:17.77,Default-Top,Mukohda,0000,0000,0000,,All right! It's finished! \NRock Bird Nabeyaki Udon!
+Dialogue: 0,0:15:14.32,0:15:18.20,Dish-right,Text,0000,0000,0000,,{\fad(1200,1)\pos(505,276)}Rock Bird Nabeyaki Udon
+Dialogue: 0,0:15:29.57,0:15:31.88,Default,Fel,0000,0000,0000,,This kind of meal is also nice on occasion.
+Dialogue: 0,0:15:31.88,0:15:33.54,Default,Dora-chan,0000,0000,0000,,It's warming me up!
+Dialogue: 0,0:15:33.54,0:15:36.01,Default,Sui,0000,0000,0000,,It's so smooth and yummy!
+Dialogue: 0,0:15:38.96,0:15:42.39,Default,Mukohda,0000,0000,0000,,The tempura soaked with broth is so good!
+Dialogue: 0,0:15:45.89,0:15:51.06,Default,Mukohda,0000,0000,0000,,The udon also soaked up the \Nsoup and warms me right up!
+Dialogue: 0,0:15:51.06,0:15:52.41,Default,Fel/Sui/Dora-chan,0000,0000,0000,,Another serving!
+Dialogue: 0,0:15:52.41,0:15:53.91,Default,Mukohda,0000,0000,0000,,Yeah, yeah.
+Dialogue: 0,0:15:54.74,0:15:57.91,Default,Fel,0000,0000,0000,,We've gotten a lot closer \Nto the presence I sense.
+Dialogue: 0,0:15:58.31,0:16:01.09,Default,Fel,0000,0000,0000,,We are finally close to \Nthe boss of this floor.
+Dialogue: 0,0:16:01.86,0:16:04.29,Default,Mukohda,0000,0000,0000,,Then, we need to save our \Nenergy as much as we can!
+Dialogue: 0,0:16:04.62,0:16:06.64,Default,Mukohda,0000,0000,0000,,Let's sleep before we get too cold.
+Dialogue: 0,0:16:06.64,0:16:09.03,Default,Mukohda,0000,0000,0000,,Oh, right! Let's pull \Nout the bedding tonight!
+Dialogue: 0,0:16:09.03,0:16:12.05,Default,Sui,0000,0000,0000,,Yay! Bedding!
+Dialogue: 0,0:16:28.50,0:16:30.75,Default,Mukohda,0000,0000,0000,,This is the end of the floor?
+Dialogue: 0,0:16:30.75,0:16:32.95,Default,Fel,0000,0000,0000,,It seems so. Look.
+Dialogue: 0,0:16:35.31,0:16:37.18,Default,Mukohda,0000,0000,0000,,We're finally entering the final floor...
+Dialogue: 0,0:16:37.18,0:16:39.30,Default,Fel,0000,0000,0000,,Is everyone prepared?
+Dialogue: 0,0:16:39.30,0:16:40.62,Default,Dora-chan,0000,0000,0000,,I can go anytime!
+Dialogue: 0,0:16:40.62,0:16:42.19,Default,Sui,0000,0000,0000,,Let's go. Let's go.
+Dialogue: 0,0:16:42.19,0:16:43.16,Default,Fel,0000,0000,0000,,Then, here we go.
+Dialogue: 0,0:16:47.71,0:16:49.44,Default,Mukohda,0000,0000,0000,,Ow, ow, ow...
+Dialogue: 0,0:16:50.09,0:16:51.21,Default,Mukohda,0000,0000,0000,,What the heck is that?!
+Dialogue: 0,0:16:51.21,0:16:53.69,Default,Fel,0000,0000,0000,,Hoh. A behemoth.
+Dialogue: 0,0:16:53.69,0:16:55.72,Default,Fel,0000,0000,0000,,So, this is the boss of the final floor.
+Dialogue: 0,0:16:55.72,0:16:58.28,Default,Mukohda,0000,0000,0000,,What? We're immediately fighting the boss?
+Dialogue: 0,0:16:58.28,0:17:00.47,Default,Mukohda,0000,0000,0000,,I didn't have time to strengthen \Nour stats with Online Grocery!
+Dialogue: 0,0:17:00.73,0:17:03.47,Default,Dora-chan,0000,0000,0000,,Who cares?! Let's do this!
+Dialogue: 0,0:17:03.47,0:17:05.31,Default,Sui,0000,0000,0000,,Let's defeat it!
+Dialogue: 0,0:17:05.31,0:17:07.31,Default,Dora-chan,0000,0000,0000,,Whoever strikes first wins!
+Dialogue: 0,0:17:07.31,0:17:08.69,Default-Top,Sui,0000,0000,0000,,Go!
+Dialogue: 0,0:17:07.31,0:17:08.69,Default,Mukohda,0000,0000,0000,,Hey!
+Dialogue: 0,0:17:08.69,0:17:10.11,Default,Fel,0000,0000,0000,,So impatient...
+Dialogue: 0,0:17:21.33,0:17:23.16,Default,Mukohda,0000,0000,0000,,Dora-chan! Sui!
+Dialogue: 0,0:17:23.94,0:17:25.96,Default,Dora-chan,0000,0000,0000,,So hard!
+Dialogue: 0,0:17:25.96,0:17:27.27,Default,Mukohda,0000,0000,0000,,Are you two okay?!
+Dialogue: 0,0:17:27.27,0:17:29.08,Default,Sui,0000,0000,0000,,Sui bounced off.
+Dialogue: 0,0:17:29.08,0:17:31.63,Default,Dora-chan,0000,0000,0000,,We didn't even scratch it!
+Dialogue: 0,0:17:31.63,0:17:34.74,Default,Sui,0000,0000,0000,,Sui's pew pew didn't work, either.
+Dialogue: 0,0:17:34.74,0:17:40.07,Default,Fel,0000,0000,0000,,Behemoth is resistant to physical \Nattacks and magical attacks.
+Dialogue: 0,0:17:40.07,0:17:40.93,Default,Mukohda,0000,0000,0000,,What?!
+Dialogue: 0,0:17:40.93,0:17:43.35,Default,Fel,0000,0000,0000,,However, they are not completely ineffective.
+Dialogue: 0,0:17:49.35,0:17:51.93,Default,Fel,0000,0000,0000,,You just need to attack with something \Npowerful enough to overcome their defense.
+Dialogue: 0,0:17:51.93,0:17:53.69,Default,Fel,0000,0000,0000,,Just attack at full force!
+Dialogue: 0,0:17:54.69,0:17:56.19,Default,Sui,0000,0000,0000,,Got it.
+Dialogue: 0,0:17:56.19,0:17:57.24,Default,Dora-chan,0000,0000,0000,,Sure thing!
+Dialogue: 0,0:17:59.74,0:18:01.62,Italics,Mukohda; Telepathy,0000,0000,0000,,It looks completely fine?
+Dialogue: 0,0:18:01.62,0:18:04.23,Italics,Fel; Telepathy,0000,0000,0000,,The damage will definitely accumulate.
+Dialogue: 0,0:18:04.23,0:18:07.43,Italics,Fel; Telepathy,0000,0000,0000,,Dora! Sui! A large amount\Nof your magic may be deflected,
+Dialogue: 0,0:18:07.43,0:18:09.00,Italics,Fel; Telepathy,0000,0000,0000,,but don't slow down your attacks!
+Dialogue: 0,0:18:09.00,0:18:10.00,Default-Top,Dora-chan,0000,0000,0000,,Yeah!
+Dialogue: 0,0:18:09.00,0:18:10.00,Default,Sui,0000,0000,0000,,Okay!
+Dialogue: 0,0:18:12.69,0:18:13.76,Default,Dora-chan,0000,0000,0000,,Take that!
+Dialogue: 0,0:18:31.23,0:18:32.77,Default,Mukohda,0000,0000,0000,,Th-The attack went through!
+Dialogue: 0,0:18:33.05,0:18:34.24,Default,Sui,0000,0000,0000,,We did it!
+Dialogue: 0,0:18:34.24,0:18:37.19,Default,Dora-chan,0000,0000,0000,,All right! Let's keep it up!
+Dialogue: 0,0:18:38.53,0:18:40.07,Default,Mukohda,0000,0000,0000,,Hey! Hey! Hey! Hey! Hey! Hey!
+Dialogue: 0,0:18:56.46,0:18:57.53,Default,Mukohda,0000,0000,0000,,Fel!
+Dialogue: 0,0:18:59.05,0:19:00.83,Default,Fel,0000,0000,0000,,A pretty good attack.
+Dialogue: 0,0:19:02.19,0:19:05.22,Default,Fel,0000,0000,0000,,It seems attacks penetrate better \Nthrough areas covered in acid.
+Dialogue: 0,0:19:05.55,0:19:08.22,Default,Fel,0000,0000,0000,,Sui! Cover it with plenty of acid!
+Dialogue: 0,0:19:08.22,0:19:10.02,Default,Sui,0000,0000,0000,,Okay!
+Dialogue: 0,0:19:19.90,0:19:22.11,Default,Dora-chan,0000,0000,0000,,There! There! There!
+Dialogue: 0,0:19:24.49,0:19:26.83,Default,Fel,0000,0000,0000,,Sui. Dora. Step back.
+Dialogue: 0,0:19:27.55,0:19:29.33,Default,Fel,0000,0000,0000,,This will finish it.
+Dialogue: 0,0:19:47.57,0:19:50.14,Default,Mukohda,0000,0000,0000,,W-We defeated it?
+Dialogue: 0,0:19:53.94,0:19:56.76,Default,Mukohda,0000,0000,0000,,W-We did it!
+Dialogue: 0,0:19:56.76,0:19:58.80,Default,Mukohda,0000,0000,0000,,We hunted the behemoth!
+Dialogue: 0,0:19:58.80,0:20:00.50,Default,Fel,0000,0000,0000,,A matter of course.
+Dialogue: 0,0:20:00.50,0:20:02.50,Default,Sui,0000,0000,0000,,We defeated it!
+Dialogue: 0,0:20:02.50,0:20:04.24,Default,Mukohda,0000,0000,0000,,You guys were all amazing!
+Dialogue: 0,0:20:05.67,0:20:06.81,Default,Mukohda,0000,0000,0000,,A sword?
+Dialogue: 0,0:20:06.81,0:20:09.25,Default,Mukohda,0000,0000,0000,,Looks like something crazy dropped.
+Dialogue: 0,0:20:09.54,0:20:12.05,Default,Sui,0000,0000,0000,,It looks cool.
+Dialogue: 0,0:20:12.05,0:20:14.87,Default,Mukohda,0000,0000,0000,,Whoa! It's pretty heavy.
+Dialogue: 0,0:20:14.88,0:20:19.75,Menu-1-BOX,Text,0000,0000,0000,,{\an7\bord0\p1)\pos(23,87)}m 0 0 l 275 0 275 65 0 65
+Dialogue: 1,0:20:14.88,0:20:19.75,Menu-1,Text,0000,0000,0000,,{\an8\fs20\c&HFFFFFF&\pos(160,93)}Magic Sword Caladbolg\N{\fs15}A magic sword imbued with Lightning magic.\NMade of adamantite.
+Dialogue: 0,0:20:15.45,0:20:16.69,Default,Mukohda,0000,0000,0000,,Magic Sword?!
+Dialogue: 0,0:20:16.69,0:20:19.12,Default,Mukohda,0000,0000,0000,,Won't this cause a huge stir if \Nthe public finds out about it?
+Dialogue: 0,0:20:20.71,0:20:22.63,Default,Mukohda,0000,0000,0000,,Let's put it away for now.
+Dialogue: 0,0:20:22.99,0:20:26.34,Default,Fel,0000,0000,0000,,Now that we have defeated the dungeon boss,
+Dialogue: 0,0:20:26.34,0:20:28.69,Default,Fel,0000,0000,0000,,I have grown quite hungry.
+Dialogue: 0,0:20:28.69,0:20:32.93,Default,Mukohda,0000,0000,0000,,What? I get that, but \Nlet's head home first...
+Dialogue: 0,0:20:32.93,0:20:36.14,Default,Fel,0000,0000,0000,,Now that the behemoth has been \Ndefeated, there's no danger.
+Dialogue: 0,0:20:36.14,0:20:38.07,Default,Fel,0000,0000,0000,,So, we should eat first.
+Dialogue: 0,0:20:38.07,0:20:40.26,Default,Dora-chan,0000,0000,0000,,I'm hungry, too.
+Dialogue: 0,0:20:40.26,0:20:42.02,Default,Sui,0000,0000,0000,,Sui, too.
+Dialogue: 0,0:20:45.20,0:20:46.74,Default,Mukohda,0000,0000,0000,,Okay, let's do this!
+Dialogue: 0,0:20:48.12,0:20:50.37,Default,Fel,0000,0000,0000,,You've prepared a lot.
+Dialogue: 0,0:20:50.70,0:20:53.52,Default,Mukohda,0000,0000,0000,,It's to celebrate the \Ncompletion of the dungeon.
+Dialogue: 0,0:20:53.52,0:20:55.08,Default,Mukohda,0000,0000,0000,,We're going to have everyone's favorite...
+Dialogue: 0,0:20:55.08,0:20:57.37,Default,Mukohda,0000,0000,0000,,Fried food party!
+Dialogue: 0,0:20:57.37,0:20:59.54,Default,Sui,0000,0000,0000,,Yay!
+Dialogue: 0,0:20:57.37,0:20:59.54,Default-Top,Dora-chan,0000,0000,0000,,All right!
+Dialogue: 0,0:21:02.70,0:21:09.47,Default,Mukohda,0000,0000,0000,,First up is rock bird fried chicken with \Nyangnyeom, honey mustard, and tartar sauce!
+Dialogue: 0,0:21:03.34,0:21:09.47,Dish-right,Text,0000,0000,0000,,{\fad(1200,1)\pos(491,267)}Rock Bird Fried Chicken\Nwith Three Dipping Sauces
+Dialogue: 0,0:21:05.26,0:21:09.47,Dish-left,Text,0000,0000,0000,,{\fad(200,1)\pos(73.493,81.854)}Yangnyeom
+Dialogue: 0,0:21:06.26,0:21:09.47,Dish-left,Text,0000,0000,0000,,{\fad(200,1)\pos(557.641,100.611)}Honey Mustard
+Dialogue: 0,0:21:07.59,0:21:09.47,Dish-left,Text,0000,0000,0000,,{\fad(200,1)\pos(72.05,195.842)}Tartar
+Dialogue: 0,0:21:10.45,0:21:13.08,Default,Fel,0000,0000,0000,,This red sauce is not as spicy as it looks,
+Dialogue: 0,0:21:13.08,0:21:15.48,Default,Fel,0000,0000,0000,,but adds a lot of depth \Nto the flavor of the meat.
+Dialogue: 0,0:21:15.48,0:21:19.23,Default,Dora-chan,0000,0000,0000,,This yellow sauce is \Ndeliciously sweet and spicy!
+Dialogue: 0,0:21:19.23,0:21:22.11,Default,Sui,0000,0000,0000,,Sui likes this white one!
+Dialogue: 0,0:21:25.36,0:21:30.36,Default-Top,Mukohda,0000,0000,0000,,Next up is deep-fried skewers of \Ningredients that conquer worlds.
+Dialogue: 0,0:21:26.65,0:21:30.87,Dish-left,Text,0000,0000,0000,,{\fad(600,1)\pos(103,281.693)}Deep-Fried Skewers of Ingredients That Conquer Worlds
+Dialogue: 0,0:21:30.87,0:21:33.64,Default,Mukohda,0000,0000,0000,,I'll need to pull out the \Nskewers for Fel's plate.
+Dialogue: 0,0:21:34.37,0:21:37.19,Default-Top,Fel,0000,0000,0000,,I am fine with only meat,
+Dialogue: 0,0:21:37.19,0:21:40.63,Default-Top,Fel,0000,0000,0000,,but it is interesting to taste \Nall these different textures.
+Dialogue: 0,0:21:40.63,0:21:43.76,Default,Dora-chan,0000,0000,0000,,This green thing is both \Ntasty and interesting!
+Dialogue: 0,0:21:43.76,0:21:47.76,Default,Sui,0000,0000,0000,,Sui likes both meat and veggies!
+Dialogue: 0,0:21:47.76,0:21:50.27,Default,Mukohda,0000,0000,0000,,I'm so proud of you, Sui.
+Dialogue: 0,0:21:50.95,0:21:54.38,Default,Mukohda,0000,0000,0000,,But this time, we're still not done!
+Dialogue: 0,0:21:54.38,0:21:56.27,Default-Top,Fel,0000,0000,0000,,What?!
+Dialogue: 0,0:21:54.38,0:21:56.27,Default,Sui,0000,0000,0000,,Yay!
+Dialogue: 0,0:21:54.38,0:21:56.27,Default,Dora-chan,0000,0000,0000,,Awesome!
+Dialogue: 0,0:21:56.56,0:22:01.07,Default,Mukohda,0000,0000,0000,,Add some milk, eggs, and \Nsalt to some hot cake mix
+Dialogue: 0,0:22:01.07,0:22:03.92,Default,Mukohda,0000,0000,0000,,and toss the remaining \Ncoarsely ground sausages.
+Dialogue: 0,0:22:04.53,0:22:07.26,Default-Top,Mukohda,0000,0000,0000,,Heat the oil to around 160 C!
+Dialogue: 0,0:22:07.93,0:22:11.02,Default-Top,Mukohda,0000,0000,0000,,Then, fry!
+Dialogue: 0,0:22:12.95,0:22:15.35,Default-Top,Mukohda,0000,0000,0000,,The finishing blow: American corn dogs!
+Dialogue: 0,0:22:13.20,0:22:16.16,Dish-left,Text,0000,0000,0000,,{\fad(1000,1)\pos(115,280)}The Finishing Blow:\NAmerican Corn dogs
+Dialogue: 0,0:22:17.35,0:22:20.79,Default,Fel,0000,0000,0000,,The fluffy batter and meat inside \Nis an irresistible combination!
+Dialogue: 0,0:22:20.79,0:22:23.50,Default,Dora-chan,0000,0000,0000,,The red and yellow sauces are tasty, too!
+Dialogue: 0,0:22:23.50,0:22:26.88,Default,Sui,0000,0000,0000,,It's soft and sizzly and yummy!
+Dialogue: 0,0:22:31.46,0:22:33.63,Default,Mukohda,0000,0000,0000,,Today is special...
+Dialogue: 0,0:22:33.63,0:22:36.65,Default,Mukohda,0000,0000,0000,,I can't indulge you guys \Nlike this again for a while!
+Dialogue: 0,0:22:36.65,0:22:38.24,Default,Mukohda,0000,0000,0000,,They're not even listening!
+Dialogue: 0,0:22:48.62,0:22:50.21,Default,Mukohda,0000,0000,0000,,Well, I guess that's fine!
+Dialogue: 0,0:22:51.49,0:22:54.58,Seconds,Text,0000,0000,0000,,{\fad(1,450)}Another World {\c&H0588EF&}Theater: {\c&H080B41&}Second Serving
+Dialogue: 0,0:22:51.78,0:22:53.75,Default-Top,Iron Will Members,0000,0000,0000,,Cheers!
+Dialogue: 0,0:22:57.23,0:22:59.73,Default,Werner,0000,0000,0000,,We made it to the twelfth floor this time,
+Dialogue: 0,0:22:59.73,0:23:01.62,Default,Werner,0000,0000,0000,,so we got a pretty good haul.
+Dialogue: 0,0:23:01.62,0:23:05.71,Default,Vincent,0000,0000,0000,,Well, the best part was reuniting \Nwith Mukohda and his familiars!
+Dialogue: 0,0:23:05.71,0:23:07.45,Default,Rita,0000,0000,0000,,He's already C-rank!
+Dialogue: 0,0:23:07.45,0:23:10.96,Default,Rita,0000,0000,0000,,He wasn't even registered as an \Nadventurer when we first met him!
+Dialogue: 0,0:23:10.96,0:23:12.51,Default,Ramon,0000,0000,0000,,He has more familiars now, too.
+Dialogue: 0,0:23:12.51,0:23:13.30,Default,Rita,0000,0000,0000,,Yeah.
+Dialogue: 0,0:23:13.30,0:23:16.87,Default,Werner,0000,0000,0000,,Anyone would want to become his \Nfamiliar if they could eat that food.
+Dialogue: 0,0:23:16.87,0:23:20.37,Default,Vincent,0000,0000,0000,,Mukohda's food was just as \Ndelicious as I remembered.
+Dialogue: 0,0:23:21.56,0:23:25.00,Default,Franka,0000,0000,0000,,I wonder if we could join his party.
+Dialogue: 0,0:23:25.00,0:23:27.57,Default,Franka,0000,0000,0000,,Then we could always eat his food...
+Dialogue: 0,0:23:29.78,0:23:32.07,Default,Everyone Else,0000,0000,0000,,No. No. No. No. No.
+Dialogue: 0,0:23:39.52,0:23:40.50,Default,Everyone,0000,0000,0000,,No! No! No!
+Dialogue: 0,0:23:41.04,0:23:42.50,Default,Mukohda,0000,0000,0000,,Great job, everyone!
+Dialogue: 0,0:23:42.93,0:23:44.50,Default,Mukohda,0000,0000,0000,,The food is ready!
+Dialogue: 0,0:23:44.97,0:23:46.50,Default,Mukohda,0000,0000,0000,,Have some soup, too!
+Dialogue: 0,0:23:47.04,0:23:48.50,Default,Mukohda,0000,0000,0000,,Do you want me to massage your shoulders?
+Dialogue: 0,0:23:48.98,0:23:50.51,Default,Mukohda,0000,0000,0000,,There's plenty, if you want another serving!
+Dialogue: 0,0:23:51.47,0:23:54.93,Default,Everyone,0000,0000,0000,,No! No! No! No! No! No! No! No! No!
+
