@@ -1,0 +1,469 @@
+[Script Info]
+Title: English (US)
+ScaledBorderAndShadow: yes
+Original Script: kodansha  [http://www.crunchyroll.com/user/kodansha]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, Strikeout, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,0
+Style: top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,10,10,18,0
+Style: italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,0
+Style: italicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,10,10,18,0
+Style: flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: flashback italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: flashbacktop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,20,20,18,0
+Style: flashbackitalicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,10,10,18,0
+Style: overlap,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,0
+Style: overlaptop,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,10,10,18,0
+Style: overlap italics,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,0
+Style: Title,Times New Roman,25,&H00000000,&H0000FFFF,&H00D8E6F6,&H006896D5,0,0,0,0,100,100,0,0,1,0,0,7,23,315,17,0
+Style: Next_Ep_Title,Arial,30,&H00EAEAEA,&H0000FFFF,&H00696969,&H006896D5,-1,0,0,0,100,100,0,0,1,2,0,2,18,18,111,0
+Style: sign_7327_65_BL_Books_,Arial Black,30,&H00F4FE8F,&H000000FF,&H00000000,&H00EACDFF,0,0,0,0,100,100,0,14.13,1,0,2,8,258,236,34,0
+Style: sign_7648_70_Main_Character_D,Arial Black,40,&H00554F54,&H000000FF,&H00F4F8FA,&H00000000,0,0,0,0,100,100,0,0,1,2,0,7,201,15,5,0
+Style: sign_8349_81_Several_Minutes_,Times New Roman,18,&H000B3B35,&H000000FF,&H00F4F8FA,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,7,201,223,5,0
+Style: sign_14972_145_Midorigaoka_High,Verdana,15,&H00323A39,&H000000FF,&H00E6E7E8,&H00000000,0,0,0,0,100,100,0,2.724,1,2,0,2,174,148,120,0
+Style: sign_15054_147_Midorigaoka_High,Arial Black,25,&H00131138,&H000000FF,&H00C2C2C7,&H00000000,0,0,0,0,100,100,0,0,1,3,0,8,69,69,18,0
+Style: sign_15906_156_Second_Year_Film,Arial,18,&H0093612A,&H000000FF,&H00DECCA4,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,24,345,9,0
+Style: sign_15906_157_3rd_Years__and_1,Arial,18,&H001B126B,&H000000FF,&H00C9CECE,&H00000000,-1,0,0,0,100,100,0,357,1,2,0,8,34,364,287,0
+Style: sign_19505_202_Gas_Station,Arial Narrow,18,&H00284434,&H000000FF,&H00CDD19C,&H00000000,-1,0,0,0,100,100,0,0.1783,1,2,0,8,18,18,216,0
+Style: sign_19640_206_Moving_with_Kind,Arial Narrow,9,&H00877A3A,&H000000FF,&H00CDD19C,&H00000000,-1,0,0,0,100,100,0,357.8,1,0,0,8,209,315,161,0
+Style: sign_20793_223_Dead_Fish,Arial Black,25,&H00231DFF,&H000000FF,&H00CDD19C,&H00000000,-1,0,0,0,100,100,0,22.3,1,0,0,8,18,18,265,0
+Style: sign_21777_239_Independently_Pr,Verdana,15,&H00747675,&H000000FF,&H00F8F8F8,&H00000000,0,0,0,0,100,100,0,13.37,1,3,0,1,139,39,120,0
+Style: sign_27003_312_You_and_the_Seas,Times New Roman,15,&H00F7FFFE,&H000000FF,&H00F8F8F8,&H00000000,-1,0,0,0,100,100,0,7.796,1,0,0,1,65,384,126,0
+Style: sign_29823_348_comments,Arial,12,&H009F9F9F,&H000000FF,&H00E8EBE8,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,1,18,18,126,0
+Style: sign_30111_363_Super_hot_angle,Arial,20,&H004B4B4B,&H000000FF,&H00E8EBE8,&H00000000,0,0,0,0,100,100,0,0,1,0,0,1,18,18,294,0
+Style: sign_30702_374_We_want_him_as_a,Arial,18,&H00717171,&H000000FF,&H00E8EBE8,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,1,127,18,304,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.29,0:00:03.63,italics,Shion,0,0,0,,I've gotten used to nights in the dorm.
+Dialogue: 0,0:00:04.23,0:00:06.63,Default,Shion,0,0,0,,There are still a lot of lights on.
+Dialogue: 0,0:00:07.25,0:00:10.26,Default,Shion,0,0,0,,What's everyone still doing \Nafter lights out?
+Dialogue: 0,0:00:10.26,0:00:11.76,Default,Rei,0,0,0,,All sorts of stuff.
+Dialogue: 0,0:00:12.40,0:00:17.39,Default,Rei,0,0,0,,Watching movies, playing games, \Nmeeting up, chilling alone.
+Dialogue: 0,0:00:17.67,0:00:18.92,Default,Shion,0,0,0,,I guess so.
+Dialogue: 0,0:00:18.92,0:00:22.90,Default,Shion,0,0,0,,Oh, someone's going out. \NConvenience store, maybe.
+Dialogue: 0,0:00:23.36,0:00:27.42,italics,Shion,0,0,0,,At first, when I could hear \Nthings like people whispering,
+Dialogue: 0,0:00:28.38,0:00:33.14,italics,Shion,0,0,0,,when I could tell someone was awake, \Nthat sort of noise really bothered me,
+Dialogue: 0,0:00:33.14,0:00:36.91,italics,Shion,0,0,0,,but now I'm so used to it, I almost enjoy it.
+Dialogue: 0,0:00:37.37,0:00:39.40,Default,Rei,0,0,0,,Wanna go to the store later?
+Dialogue: 0,0:00:40.27,0:00:43.14,Default,Shion,0,0,0,,I've never broken curfew \Nand gone out at night.
+Dialogue: 0,0:00:43.14,0:00:45.17,Default,Rei,0,0,0,,Seriously? You're such a pure first-year.
+Dialogue: 0,0:00:45.17,0:00:48.71,Default,Shion,0,0,0,,Oh, be quiet. I'm a good person \Nfor following the rules.
+Dialogue: 0,0:00:48.71,0:00:52.01,Default,Shion,0,0,0,,But if a bad senpai wanted to take me, \NI wouldn't mind going.
+Dialogue: 0,0:00:52.01,0:00:54.75,Default,Rei,0,0,0,,Hi, I'm a bad senpai.
+Dialogue: 0,0:00:56.53,0:00:59.77,italics,Shion,0,0,0,,I hope he finishes his work soon.
+Dialogue: 0,0:01:00.28,0:01:02.06,italics,Shion,0,0,0,,I don't actually care about the store.
+Dialogue: 0,0:01:02.70,0:01:06.51,italics,Shion,0,0,0,,I just want him to say, "Come over here" \Nbefore I get too tired.
+Dialogue: 0,0:01:06.95,0:01:09.15,italics,Shion,0,0,0,,That's how my evening's going, anyway.
+Dialogue: 0,0:01:09.15,0:01:12.01,italics,Shion,0,0,0,,I wonder how everyone else \Nis spending their night.
+Dialogue: 0,0:01:31.01,0:01:36.68,Title,text,0,0,0,,{\fad(1800,1)\blur4\t(1,2000,\fs30\blur0)}Twilight Out of Focus
+Dialogue: 1,0:01:33.67,0:01:36.68,Title,text,0,0,0,,{\fs30\1a&HFF&\blur1.5\fad(850,1)\c&H8E8E8E&}Tw{\1a&H00&}i{\1a&HFF&}light {\1a&H00&}O{\1a&HFF&}u{\1a&H00&}t{\1a&HFF&} of Focu{\1a&H00&}s
+Dialogue: 0,0:02:46.25,0:02:50.42,Default,Drama Club Member,0,0,0,,You there, Otomo? There's a change \Nin the script we gave you today.
+Dialogue: 0,0:02:52.88,0:02:57.66,italics,Mao,0,0,0,,The drama club seems busy recently. \NThey keep coming to talk to Hisashi.
+Dialogue: 0,0:02:59.47,0:03:02.68,Default,Hisashi,0,0,0,,I hate it when they show \Nup here, to be honest.
+Dialogue: 0,0:03:02.68,0:03:05.27,Default,Hisashi,0,0,0,,If something's up, they should just email me.
+Dialogue: 0,0:03:05.27,0:03:09.20,Default,Hisashi,0,0,0,,When they ask me out to eat and stuff \Nit's kind of... not my thing.
+Dialogue: 0,0:03:10.45,0:03:13.23,Default,Mao,0,0,0,,You're never going to avoid that in a dorm!
+Dialogue: 0,0:03:13.23,0:03:14.82,Default,Mao,0,0,0,,You never eat with your club?
+Dialogue: 0,0:03:14.82,0:03:19.86,Default,Hisashi,0,0,0,,Not like the film club did. The senpai \Nkept inviting you to eat with them.
+Dialogue: 0,0:03:19.86,0:03:22.33,Default,Hisashi,0,0,0,,They were always calling, "Mao, Mao."
+Dialogue: 0,0:03:22.79,0:03:27.07,Default,Mao,0,0,0,,That's because there was another Tsuchiya \Nin third year. It didn't mean anything.
+Dialogue: 0,0:03:27.07,0:03:28.83,Default,Hisashi,0,0,0,,That may be true,
+Dialogue: 0,0:03:28.83,0:03:33.84,Default,Hisashi,0,0,0,,but when I think back on it, \Nit made me a little jealous. Maybe.
+Dialogue: 0,0:03:34.14,0:03:35.13,Default,Mao,0,0,0,,Huh?
+Dialogue: 0,0:03:35.13,0:03:40.04,italics,Mao,0,0,0,,Oh, yeah. It was right around\N then in my first year when...
+Dialogue: 0,0:03:40.04,0:03:41.17,flashback,Mao,0,0,0,,Otomo.
+Dialogue: 0,0:03:42.31,0:03:42.97,flashback,Hisashi,0,0,0,,Huh?
+Dialogue: 0,0:03:43.25,0:03:48.23,flashback,Mao,0,0,0,,My film club senpai are taking me out \Nfor yakiniku. Wanna come with?
+Dialogue: 0,0:03:48.23,0:03:51.23,flashback,Hisashi,0,0,0,,Nah, I'm good.
+Dialogue: 0,0:03:51.23,0:03:53.73,flashback,Mao,0,0,0,,Oh, okay. See you later then.
+Dialogue: 0,0:03:55.44,0:03:56.45,flashback,Hisashi,0,0,0,,Mao.
+Dialogue: 0,0:03:59.54,0:04:03.58,flashback italics,Mao,0,0,0,,Did he just call me "Mao"?
+Dialogue: 0,0:04:05.08,0:04:06.25,flashback,Hisashi,0,0,0,,See you later.
+Dialogue: 0,0:04:06.96,0:04:08.98,flashback italics,Mao,0,0,0,,It sounded like he wanted me to stay.
+Dialogue: 0,0:04:10.25,0:04:13.34,flashback,Mao,0,0,0,,I-I'll try to come back early, okay?
+Dialogue: 0,0:04:14.37,0:04:15.75,flashback,Mao,0,0,0,,Hisashi.
+Dialogue: 0,0:04:16.46,0:04:19.44,italics,Mao,0,0,0,,That's when we started \Nusing our given names.
+Dialogue: 0,0:04:22.40,0:04:27.50,italics,Mao,0,0,0,,But I couldn't get over "Hisashi." I kept\N imagining a lost dog stuck in the rain.
+Dialogue: 0,0:04:27.50,0:04:29.16,Default,Hisashi,0,0,0,,Mao, what's up?
+Dialogue: 0,0:04:29.16,0:04:33.76,Default,Mao,0,0,0,,Nothing. I'm just glad you're \Na happy, dry dog now.
+Dialogue: 0,0:04:33.76,0:04:35.94,Default,Hisashi,0,0,0,,A dry dog?
+Dialogue: 0,0:04:36.76,0:04:38.59,Default,Hisashi,0,0,0,,Oh, come on, Mao.
+Dialogue: 0,0:04:39.45,0:04:41.62,Default,Hisashi,0,0,0,,That's gotta mean something weird.
+Dialogue: 0,0:04:42.07,0:04:44.29,Default,Mao,0,0,0,,It doesn't mean anything, Hisashi.
+Dialogue: 0,0:04:44.29,0:04:47.63,italics,Mao,0,0,0,,Anyway, I'll call your name, \Nso please look at me and smile.
+Dialogue: 0,0:04:48.08,0:04:51.72,italics,Mao,0,0,0,,You can call my name, too. Forever and ever.
+Dialogue: 0,0:04:54.60,0:04:55.71,Default,Jin,0,0,0,,Giichi.
+Dialogue: 0,0:04:57.91,0:04:59.21,Default,Giichi,0,0,0,,Yo.
+Dialogue: 0,0:04:59.21,0:05:01.79,Default,Jin,0,0,0,,Waiting long? Where's your bike?
+Dialogue: 0,0:05:01.79,0:05:03.38,Default,Giichi,0,0,0,,I left it at the park.
+Dialogue: 0,0:05:03.80,0:05:08.01,Default,Giichi,0,0,0,,Here. I brought the BL manga you asked for.
+Dialogue: 0,0:05:05.60,0:05:09.22,sign_7327_65_BL_Books_,text,0,0,0,,{\fscy120\fad(267,1)\pos(185.547,4.182)\frz14.2}BL Books
+Dialogue: 0,0:05:08.01,0:05:10.90,Default,Jin,0,0,0,,Thanks. I could use a break.
+Dialogue: 0,0:05:11.73,0:05:17.12,Default,Giichi,0,0,0,,Hold it! If you read these, \Nyou might start to despise me.
+Dialogue: 0,0:05:17.12,0:05:18.23,Default,Jin,0,0,0,,Why?
+Dialogue: 0,0:05:18.98,0:05:21.74,Default,Giichi,0,0,0,,Because they include MCD.
+Dialogue: 0,0:05:18.98,0:05:21.74,sign_7648_70_Main_Character_D,text,0,0,0,,{\fad(525,1)}M{\fs25}ain {\fs40}C{\fs25}haracter {\fs40}D{\fs25}eath
+Dialogue: 0,0:05:21.74,0:05:23.24,Default,Jin,0,0,0,,M-C-D?
+Dialogue: 0,0:05:23.24,0:05:27.78,Default,Giichi,0,0,0,,You might come complaining to me saying, \N"How could you force me to read this?"
+Dialogue: 0,0:05:27.78,0:05:30.12,Default,Giichi,0,0,0,,But nay, hear me now!
+Dialogue: 0,0:05:30.12,0:05:34.05,Default,Giichi,0,0,0,,This manga is a masterpiece among \Nmasterpieces, overflowing with realism!
+Dialogue: 0,0:05:34.05,0:05:37.47,Default,Giichi,0,0,0,,All of the characters' lives\N are full of suffering.
+Dialogue: 0,0:05:37.47,0:05:42.69,Default,Giichi,0,0,0,,Yes, you may fall into the depths of despair, \Nand you will end the story in tears,
+Dialogue: 0,0:05:42.69,0:05:45.64,Default,Giichi,0,0,0,,but you will nonetheless feel fulfilled! \NYou will have a new appreciation for—
+Dialogue: 0,0:05:45.64,0:05:47.26,italics,song,0,0,0,,Kikumaru's...
+Dialogue: 0,0:05:47.26,0:05:48.05,italics,piggies,0,0,0,,Yummy!
+Dialogue: 0,0:05:48.05,0:05:49.80,italics,song,0,0,0,,...gyoza!
+Dialogue: 0,0:05:48.22,0:05:50.64,sign_8349_81_Several_Minutes_,text,0,0,0,,{\move(605,42,240.363,42,0,2400)}Several Minutes Later
+Dialogue: 0,0:05:51.64,0:05:54.71,Default,Giichi,0,0,0,,Okay, I'm heading home. \NGood luck studying for exams.
+Dialogue: 0,0:05:54.71,0:05:57.65,Default,Jin,0,0,0,,Huh? Hey, wait a second!
+Dialogue: 0,0:05:58.02,0:05:59.95,Default,Giichi,0,0,0,,What? I did what you asked.
+Dialogue: 0,0:05:59.95,0:06:03.41,Default,Jin,0,0,0,,Yeah, I know! I did ask you \Nto bring me the BL manga.
+Dialogue: 0,0:06:03.94,0:06:08.28,Default,Jin,0,0,0,,But that was just an excuse. Obviously, \NI did that because I wanted to see you.
+Dialogue: 0,0:06:10.16,0:06:15.86,Default,Giichi,0,0,0,,Well, I did, too. With exams coming up, \NI've been trying to keep my distance.
+Dialogue: 0,0:06:17.63,0:06:19.92,Default,Giichi,0,0,0,,But I want to see you as much as I can.
+Dialogue: 0,0:06:25.88,0:06:26.91,Default,Jin,0,0,0,,Giichi.
+Dialogue: 0,0:06:34.01,0:06:36.93,Default,Jin,0,0,0,,I wish I could take you \Nto my room right now.
+Dialogue: 0,0:06:37.86,0:06:41.74,Default,Giichi,0,0,0,,We'd better not. \NI don't want to distract you.
+Dialogue: 0,0:06:41.74,0:06:45.53,Default,Giichi,0,0,0,,And I don't want anyone from the club \Nto see me. Especially the younger guys.
+Dialogue: 0,0:06:45.53,0:06:49.52,Default,Jin,0,0,0,,I guess you're right, Mister President. \NThat wouldn't set a very good example.
+Dialogue: 0,0:06:49.52,0:06:50.58,Default,Jin,0,0,0,,I can understand.
+Dialogue: 0,0:06:55.22,0:06:56.89,Default,Jin,0,0,0,,I'll walk you to the park.
+Dialogue: 0,0:06:57.73,0:06:58.73,Default,Giichi,0,0,0,,Mm-hmm.
+Dialogue: 0,0:07:03.34,0:07:06.69,Default,Jin,0,0,0,,Thanks for coming, though. Are you cold?
+Dialogue: 0,0:07:06.69,0:07:07.92,Default,Giichi,0,0,0,,I'm fine.
+Dialogue: 0,0:07:07.92,0:07:12.06,Default,Giichi,0,0,0,,But Jin, call me anytime. \NI'll come running to see you.
+Dialogue: 0,0:07:13.87,0:07:14.89,Default,Rei,0,0,0,,Shion.
+Dialogue: 0,0:07:16.44,0:07:17.60,Default,Rei,0,0,0,,Shion.
+Dialogue: 0,0:07:22.11,0:07:25.21,Default,Shion,0,0,0,,What's up? Did you finish your work?
+Dialogue: 0,0:07:25.21,0:07:27.83,Default,Rei,0,0,0,,Yeah. Wanna go to the store?
+Dialogue: 0,0:07:29.30,0:07:31.12,Default,Shion,0,0,0,,No, I'm good.
+Dialogue: 0,0:07:35.25,0:07:38.12,Default,Rei,0,0,0,,I must really bore you.
+Dialogue: 0,0:07:38.55,0:07:39.63,Default,Shion,0,0,0,,Huh?
+Dialogue: 0,0:07:40.27,0:07:44.55,Default,Rei,0,0,0,,All I do is work. I'm sorry, okay?
+Dialogue: 0,0:07:47.93,0:07:50.99,italics,Shion,0,0,0,,Oh, wow. He's worried about that?
+Dialogue: 0,0:07:50.99,0:07:54.64,italics,Shion,0,0,0,,"I'm sorry, okay?" How adorable.
+Dialogue: 0,0:07:55.24,0:08:00.30,italics,Shion,0,0,0,,But has he started caring more... \Nbecause we're together now?
+Dialogue: 0,0:08:02.52,0:08:06.53,Default,Shion,0,0,0,,Rei-senpai, I've never once \Nthought you were boring.
+Dialogue: 0,0:08:07.18,0:08:10.55,Default,Shion,0,0,0,,I actually like watching you work.
+Dialogue: 0,0:08:11.78,0:08:16.04,Default,Rei,0,0,0,,Thanks. I appreciate you \Ntelling me that, Shion.
+Dialogue: 0,0:08:16.77,0:08:19.54,Default,Shion,0,0,0,,Senpai, turn this way.
+Dialogue: 0,0:08:21.90,0:08:25.39,italics,Shion,0,0,0,,I wonder how is everyone else \Nspending their night.
+Dialogue: 0,0:08:27.22,0:08:29.84,italics,Shion,0,0,0,,I hope it's a night overflowing with love.
+Dialogue: 0,0:08:31.50,0:08:32.82,italics,Shion,0,0,0,,Silly as that sounds.
+Dialogue: 0,0:08:38.03,0:08:39.77,Default,Hisashi,0,0,0,,You're always filming, huh?
+Dialogue: 0,0:08:39.77,0:08:44.27,Default,Mao,0,0,0,,Yeah. I don't really use them for anything, \Nthough. A record of things?
+Dialogue: 0,0:08:44.69,0:08:46.74,Default,Hisashi,0,0,0,,Oh, is that...?
+Dialogue: 0,0:08:51.29,0:08:52.92,Default,Mao,0,0,0,,We made a promise.
+Dialogue: 0,0:08:52.92,0:08:56.95,Default,Hisashi,0,0,0,,We sure did. But we did \Na lot of stuff after that.
+Dialogue: 0,0:08:57.52,0:08:59.98,Default,Hisashi,0,0,0,,What was the most \Nunforgettable part for you, Mao?
+Dialogue: 0,0:08:59.98,0:09:01.98,Default,Mao,0,0,0,,Huh? Hmm...
+Dialogue: 0,0:09:02.54,0:09:06.14,Default,Mao,0,0,0,,There's a lot of stuff. Maybe the beach?
+Dialogue: 0,0:09:07.30,0:09:08.49,Default,Hisashi,0,0,0,,Same here.
+Dialogue: 0,0:09:09.14,0:09:10.94,Default,Mao,0,0,0,,I've got the video from then.
+Dialogue: 0,0:09:22.04,0:09:24.31,Default,Hisashi,0,0,0,,Mao...
+Dialogue: 0,0:09:24.67,0:09:28.32,Default,Mao,0,0,0,,Hisashi... Sorry, did I wake you up?
+Dialogue: 0,0:09:29.88,0:09:33.32,Default,Hisashi,0,0,0,,It's too early. It isn't even six.
+Dialogue: 0,0:09:33.32,0:09:35.14,Default,Hisashi,0,0,0,,Come back to bed.
+Dialogue: 0,0:09:35.69,0:09:36.69,Default,Mao,0,0,0,,Mm-hmm.
+Dialogue: 0,0:09:38.05,0:09:39.65,Default,Hisashi,0,0,0,,What were you doing?
+Dialogue: 0,0:09:40.59,0:09:45.11,Default,Mao,0,0,0,,Updating the film club channel. \NI was uploading the completed films.
+Dialogue: 0,0:09:45.11,0:09:48.49,Default,Hisashi,0,0,0,,We have one of those? \NYou upload my movie, too?
+Dialogue: 0,0:09:48.49,0:09:52.84,Default,Mao,0,0,0,,Yeah. I was just uploading \N{\i1}You and the Seasons, etc...{\i0}
+Dialogue: 0,0:09:52.84,0:09:56.41,Default,Mao,0,0,0,,Hisashi... hey! Where is your hand going?
+Dialogue: 0,0:09:56.41,0:09:59.28,Default,Mao,0,0,0,,A-Ah! Hisashi! Hisashi, stop!
+Dialogue: 0,0:10:01.86,0:10:04.42,Default,Hisashi,0,0,0,,Don't want to? Not in the mood?
+Dialogue: 0,0:10:04.85,0:10:07.36,Default,Mao,0,0,0,,That's not it...
+Dialogue: 0,0:10:09.63,0:10:12.47,Default,Mao,0,0,0,,But we did it so much last night.
+Dialogue: 0,0:10:15.86,0:10:20.87,Default,Hisashi,0,0,0,,Well, when you make a face \Nlike that, I can't help myself.
+Dialogue: 0,0:10:20.87,0:10:24.15,top,Mao,0,0,0,,Wha— Hey, wait!
+Dialogue: 1,0:10:20.87,0:10:25.53,italics,Mao,0,0,0,,I've been dating Hisashi for about three\N months. A lot's happened in that time,
+Dialogue: 0,0:10:24.46,0:10:27.88,sign_14972_145_Midorigaoka_High,text,0,0,0,,{\frz3.614\fax-0.08\fad(430,1)\move(338,288,338,134)}Midorigaoka High School Culture Festival
+Dialogue: 0,0:10:25.89,0:10:27.88,italics,Mao,0,0,0,,including the festival competition.
+Dialogue: 0,0:10:27.88,0:10:34.88,sign_15054_147_Midorigaoka_High,text,0,0,0,,{\fscx90\fsp1}Midorigaoka High School Culture Festival
+Dialogue: 0,0:10:28.23,0:10:29.81,flashback italics,MC,0,0,0,,Now for the results.
+Dialogue: 0,0:10:29.81,0:10:34.88,flashback italics,MC,0,0,0,,The second-years' movie, {\i1}You and \Nthe Seasons, etc.{\i0}, received 214 votes.
+Dialogue: 0,0:10:34.88,0:10:38.47,flashback italics,MC,0,0,0,,The third-years' movie, \N{\i1}The Messenger from Outer Space{\i0}—
+Dialogue: 0,0:10:38.47,0:10:44.39,flashback italics,MC,0,0,0,,{\i1}The End of the World: An Extremely \NDangerous Lifeform{\i0}, received 423 votes.
+Dialogue: 0,0:10:44.39,0:10:46.40,sign_15054_147_Midorigaoka_High,text,0,0,0,,{\fad(357,1)\fs20\fsp1\3c&HD3D3DA&\c&H4E4D58&\pos(320,72.545)}Midorigaoka High School Culture Festival
+Dialogue: 0,0:10:44.78,0:10:47.10,flashback italics,MC,0,0,0,,The third-years have won!
+Dialogue: 0,0:10:56.65,0:10:59.41,italics,Mao,0,0,0,,Ichikawa looked really disappointed.
+Dialogue: 0,0:10:59.88,0:11:02.42,italics,Mao,0,0,0,,But I was definitely disappointed, too.
+Dialogue: 0,0:11:03.41,0:11:05.41,sign_15906_156_Second_Year_Film,text,0,0,0,,Second-Year Film Club\N{\b1\fnArial Black\fsp1\fs22\bord1.5\c&HDECCA4&\3c&H93612A&}Wrap Party\N{\fnArial\fs18\c&H1B126B&\3c&HC9CECE&\bord2}Pity Party\N\N{\fs12\fsp0\c&H313F34&\3c&HB0C5B1&\blur2}Location: Film Club Room\NTime: After the Competition
+Dialogue: 0,0:11:03.41,0:11:05.41,sign_15906_157_3rd_Years__and_1,text,0,0,0,,{\pos(331,273.909)}3rd-Years {\fs12}(and 1st-Years)\N{\fs18}Strictly Prohibited
+Dialogue: 1,0:11:04.04,0:11:05.41,flashback,Giichi,0,0,0,,Well,
+Dialogue: 0,0:11:05.41,0:11:10.42,flashback,Giichi,0,0,0,,as of the screening at the school festival, \Nour movie is now completed.
+Dialogue: 0,0:11:10.42,0:11:16.47,flashback,Giichi,0,0,0,,Unfortunately, our film failed because the \Nviewers were blind as bats and just as dumb.
+Dialogue: 0,0:11:16.93,0:11:20.80,flashback,Giichi,0,0,0,,But I refuse to believe that we lost. \NThere's no way we could lose!
+Dialogue: 0,0:11:21.30,0:11:23.79,flashback,Runa,0,0,0,,Can't you just give a simple toast?
+Dialogue: 0,0:11:24.35,0:11:27.81,flashback,Giichi,0,0,0,,Wake the hell up! Quit acting \Nlike you're at a funeral!
+Dialogue: 0,0:11:27.81,0:11:30.97,flashback,Yukitaka,0,0,0,,There, there. Now please cheer up, everyone.
+Dialogue: 0,0:11:30.97,0:11:33.82,flashback,Yukitaka,0,0,0,,This doesn't change the fact \Nthat we made a very fine film.
+Dialogue: 0,0:11:34.38,0:11:36.44,flashback,Yukitaka,0,0,0,,It's not whether you win or lose.
+Dialogue: 0,0:11:37.34,0:11:39.79,flashback,Member 1,0,0,0,,I feel so graced by Honjo's presence!
+Dialogue: 0,0:11:39.79,0:11:41.83,flashback,Member 2,0,0,0,,You're right! I feel redeemed!
+Dialogue: 0,0:11:42.55,0:11:44.52,flashback,Yukitaka,0,0,0,,What do you think, Otomo-kun?
+Dialogue: 0,0:11:44.52,0:11:47.83,flashback,Hisashi,0,0,0,,Huh? Oh. Well...
+Dialogue: 0,0:11:48.18,0:11:52.96,flashback,Hisashi,0,0,0,,I thought people would laugh at us. \NI thought they'd make fun of it being BL.
+Dialogue: 0,0:11:52.96,0:11:55.69,flashback,Hisashi,0,0,0,,But everyone watched it really intently.
+Dialogue: 0,0:11:56.12,0:11:59.19,flashback,Hisashi,0,0,0,,I don't think anyone laughed \Nduring the kiss scene.
+Dialogue: 0,0:11:59.19,0:12:01.85,flashback,Hisashi,0,0,0,,I guess that means our \Nclub did a killer job.
+Dialogue: 0,0:12:01.85,0:12:04.35,flashback,Mao,0,0,0,,Hisashi never talks like this.
+Dialogue: 0,0:12:04.35,0:12:08.50,flashback,Hisashi,0,0,0,,So next time, let's give it \Nour best shot... I guess?
+Dialogue: 0,0:12:08.50,0:12:10.35,flashback,Yukitaka,0,0,0,,Is that a question?
+Dialogue: 0,0:12:11.49,0:12:14.36,flashback,Giichi,0,0,0,,Thank you, Otomo. But you know what?
+Dialogue: 0,0:12:14.36,0:12:19.36,flashback,Giichi,0,0,0,,I absolutely did not want to \Nlose to the third-years!
+Dialogue: 0,0:12:19.36,0:12:21.74,flashback,Giichi,0,0,0,,No, I refuse to accept that we lost!
+Dialogue: 0,0:12:21.74,0:12:26.41,flashback,Runa,0,0,0,,Shut up! Take it like a man and \Nget to work on the next movie!
+Dialogue: 0,0:12:26.87,0:12:29.36,flashback,Runa,0,0,0,,No more summer vacation for you!
+Dialogue: 0,0:12:30.22,0:12:33.88,italics,Mao,0,0,0,,Seeing Hisashi getting along \Nwith everyone, laughing and stuff...
+Dialogue: 0,0:12:34.27,0:12:36.78,italics,Mao,0,0,0,,I never could have imagined that before.
+Dialogue: 0,0:12:38.41,0:12:42.01,Default,Mao,0,0,0,,Ah! We're gonna be late! \NAnd we haven't eaten breakfast.
+Dialogue: 0,0:12:42.01,0:12:46.01,Default,Mao,0,0,0,,Hisashi, you ready yet? \NDon't you have morning practice?
+Dialogue: 0,0:12:46.46,0:12:49.32,Default,Hisashi,0,0,0,,Hmm? I'll make it if I run.
+Dialogue: 0,0:12:49.32,0:12:53.15,Default,Hisashi,0,0,0,,Is the film club meeting in the morning? \NEven though we just got back from vacation?
+Dialogue: 0,0:12:53.47,0:12:55.59,Default,Hisashi,0,0,0,,Didn't you have a meeting yesterday, too?
+Dialogue: 0,0:12:55.59,0:12:57.65,Default,Mao,0,0,0,,We just checked in yesterday.
+Dialogue: 0,0:12:57.65,0:13:00.54,Default,Mao,0,0,0,,I have to go this morning to check the gear.
+Dialogue: 0,0:13:00.54,0:13:02.93,Default,Mao,0,0,0,,Let's go. Get running.
+Dialogue: 0,0:13:02.93,0:13:04.16,Default,Hisashi,0,0,0,,Oh. Hold on, Mao.
+Dialogue: 0,0:13:09.11,0:13:11.81,Default,Hisashi,0,0,0,,Suddenly I don't feel like going.
+Dialogue: 0,0:13:12.72,0:13:15.79,Default,Hisashi,0,0,0,,I'd rather skip and \Nscrew around with you here.
+Dialogue: 0,0:13:15.79,0:13:17.44,Default,Mao,0,0,0,,No skipping!
+Dialogue: 0,0:13:17.44,0:13:21.84,Default,Mao,0,0,0,,Regular classes start today, and we have \Nto begin work on our new movie.
+Dialogue: 0,0:13:21.84,0:13:23.93,Default,Mao,0,0,0,,Snap out of it. Vacation is over.
+Dialogue: 0,0:13:24.26,0:13:27.76,Default,Hisashi,0,0,0,,Fine. I guess I'll be a good boy \Nand go to club.
+Dialogue: 0,0:13:27.76,0:13:30.11,Default,Mao,0,0,0,,Run, Hisashi! You'll be late!
+Dialogue: 0,0:13:30.11,0:13:32.89,italics,Mao,0,0,0,,Summer is starting to turn into fall.
+Dialogue: 0,0:13:33.52,0:13:35.27,sign_19505_202_Gas_Station,text,0,0,0,,{\fad(146,300)\fsp1}Gas Station
+Dialogue: 0,0:13:35.27,0:13:37.27,sign_19505_202_Gas_Station,text,0,0,0,,{\fad(189,300)\3c&H66A46B&\c&HCAFFFA&}Handing Out Flyers
+Dialogue: 0,0:13:37.27,0:13:39.28,sign_19505_202_Gas_Station,text,0,0,0,,{\fad(189,300)\3c&H7D6899&\c&H292929&\fnTimes New Roman\fscx90}Club Activities
+Dialogue: 0,0:13:37.81,0:13:42.05,italics,Mao,0,0,0,,Summer vacation gave us a full course \Nof part-time work and club activities,
+Dialogue: 0,0:13:39.15,0:13:41.19,sign_19640_206_Moving_with_Kind,text,0,0,0,,{\fad(180,300)\fax0.1\fs9.5\pos(263,163.8)}With Kindness & Trust
+Dialogue: 1,0:13:39.15,0:13:41.19,sign_19640_206_Moving_with_Kind,text,0,0,0,,{\fad(180,300)\fs25\fax0.08\fnImpact\fsp3\fscx105\pos(264.092,169)}Attack
+Dialogue: 0,0:13:39.15,0:13:41.19,sign_19640_206_Moving_with_Kind,text,0,0,0,,{\fad(180,300)\fsArial\fax0.1\fsp1.5\fs11\pos(264.727,189.818)}Moving Center
+Dialogue: 0,0:13:39.28,0:13:41.28,sign_19505_202_Gas_Station,text,0,0,0,,{\fad(180,300)\fs15\fsp1\3c&H99784B&\c&HCAFFFA&\pos(320,214.546)}Moving Company Employee
+Dialogue: 0,0:13:41.28,0:13:43.28,sign_19505_202_Gas_Station,text,0,0,0,,{\fad(180,300)\pos(376.727,216)\3c&HBC80B4&\c&H8CF8FF&}Cafe Worker
+Dialogue: 0,0:13:42.41,0:13:44.95,italics,Mao,0,0,0,,but that all melted \Nand evaporated in an instant.
+Dialogue: 0,0:13:43.28,0:13:44.95,sign_19505_202_Gas_Station,text,0,0,0,,{\fad(189,1)\3c&H7D6899&\c&H292929&\fnTimes New Roman\fscx90}Club Activities
+Dialogue: 0,0:13:45.27,0:13:47.58,italics,Mao,0,0,0,,We did go on a few dates, though.
+Dialogue: 0,0:13:50.98,0:13:52.83,flashback,Hisashi,0,0,0,,Mao, you going home for Obon?
+Dialogue: 0,0:13:53.12,0:13:57.72,flashback,Mao,0,0,0,,Yeah, just for Obon. My parents \Nkeep telling me to come visit.
+Dialogue: 0,0:13:57.72,0:13:58.46,flashback,Mao,0,0,0,,You, Hisashi?
+Dialogue: 0,0:14:02.40,0:14:05.22,flashback italics,Mao,0,0,0,,I really like Hisashi. \NI like him more and more.
+Dialogue: 0,0:14:06.79,0:14:10.22,flashback,Hisashi,0,0,0,,Mao, what's wrong? Want another?
+Dialogue: 0,0:14:10.22,0:14:14.05,flashback italics,Mao,0,0,0,,I'm so happy when we're together. \NHe makes my heart tingle.
+Dialogue: 0,0:14:14.05,0:14:15.78,flashback italics,Mao,0,0,0,,I'd do anything for him.
+Dialogue: 0,0:14:16.23,0:14:20.53,flashback italics,Mao,0,0,0,,No, wait... isn't he doing everything for me?
+Dialogue: 0,0:14:20.53,0:14:25.24,flashback italics,Mao,0,0,0,,Holding hands, kissing, having sex... \Ndoesn't Hisashi initiate everything?
+Dialogue: 0,0:14:26.96,0:14:29.22,flashback italics,Mao,0,0,0,,Don't I let Hisashi do \Nabsolutely everything?
+Dialogue: 0,0:14:27.11,0:14:27.49,sign_20793_223_Dead_Fish,text,0,0,0,,{\pos(415.455,185)\fs50\frz327.7\t(0,234,\fs25\frz25.31)}Dead Fish
+Dialogue: 0,0:14:27.49,0:14:32.00,sign_20793_223_Dead_Fish,text,0,0,0,,{\fad(1,1000)\frz26\shad1.5\move(425,200,407,205,0,3500)\t(1815,2399,\frz11\fs22)}Dead Fish
+Dialogue: 0,0:14:29.57,0:14:31.38,flashback italics,Mao,0,0,0,,Do I do anything at all?!
+Dialogue: 0,0:14:32.51,0:14:38.13,italics,Mao,0,0,0,,This morning, I surrendered to Hisashi's \Ndesires again and almost ended up late.
+Dialogue: 0,0:14:38.49,0:14:43.99,italics,Mao,0,0,0,,It might be because I'm still new to this \Nand Hisashi is used to it...
+Dialogue: 0,0:14:43.99,0:14:45.74,italics,Mao,0,0,0,,but I don't like it.
+Dialogue: 0,0:14:46.13,0:14:51.47,italics,Mao,0,0,0,,Even I sometimes want to take the lead \Nand, you know, do naughty stuff to him!
+Dialogue: 0,0:14:51.47,0:14:52.97,italics,Mao,0,0,0,,Just leave this one to me.
+Dialogue: 0,0:14:52.97,0:14:54.18,Default,Runa,0,0,0,,Morning.
+Dialogue: 0,0:14:54.18,0:14:54.77,Default,Mao,0,0,0,,Huh?
+Dialogue: 0,0:14:54.77,0:14:58.77,Default,Runa,0,0,0,,Mao, what are you daydreaming \Nabout? Something naughty?
+Dialogue: 0,0:14:58.77,0:15:01.29,Default,Mao,0,0,0,,N-No! I'm not thinking about anything!
+Dialogue: 0,0:15:01.29,0:15:02.78,Default,Runa,0,0,0,,Whoa, take it easy.
+Dialogue: 0,0:15:03.22,0:15:04.51,Default,Giichi,0,0,0,,Oh, Mao.
+Dialogue: 0,0:15:04.51,0:15:08.28,Default,Giichi,0,0,0,,I checked the videos you uploaded. \NThanks for your help.
+Dialogue: 1,0:15:08.28,0:15:11.81,top,Giichi,0,0,0,,I know we'll get more views now. \NBehold, humankind!
+Dialogue: 0,0:15:08.28,0:15:16.79,sign_21777_239_Independently_Pr,text,0,0,0,,{\move(142,238,142,134.7)\fax-0.02}Indie Film "You and the Seasons, etc..."\NMidorigaoka High School Second-Year Film Club
+Dialogue: 0,0:15:08.28,0:15:16.79,sign_21777_239_Independently_Pr,text,0,0,0,,{\fax-0.02\bord0\c&HB1B1B1&\move(162,331.333,162,225.366,0,8489)\frz12.7}52 Views           2 Hours Ago
+Dialogue: 0,0:15:08.28,0:15:16.79,sign_21777_239_Independently_Pr,text,0,0,0,,{\fax-0.02\3c&HF3F3F3&\frz13.8\move(172,420,172,312)}Midorigaoka High School Second-Year Film Club\N{\c&H8A8C8B&}Subscribe to Channel
+Dialogue: 1,0:15:11.81,0:15:16.21,top,Runa,0,0,0,,Not a chance if we don't advertise. \NWait, we've already got over 50 views?
+Dialogue: 0,0:15:17.12,0:15:19.91,Default,Mao,0,0,0,,They're probably all from Ichikawa \Nwatching it over and over.
+Dialogue: 0,0:15:20.79,0:15:22.05,Default,Runa,0,0,0,,Likely.
+Dialogue: 0,0:15:22.05,0:15:24.30,Default,Giichi,0,0,0,,Shut up. I've only watched it about 20 times.
+Dialogue: 0,0:15:24.70,0:15:25.80,Default,Mao,0,0,0,,Oh.
+Dialogue: 0,0:15:26.90,0:15:28.18,Default,Mao,0,0,0,,Go ahead without me.
+Dialogue: 0,0:15:28.18,0:15:30.67,Default,Mao,0,0,0,,I have to go to the teachers' lounge \Nand turn in my career path plan.
+Dialogue: 0,0:15:30.67,0:15:33.54,Default,Runa,0,0,0,,Weren't you supposed to turn \Nthat in before vacation?
+Dialogue: 0,0:15:33.54,0:15:37.21,Default,Mao,0,0,0,,Yeah, but my parents were overseas \Nand I couldn't get them to stamp it.
+Dialogue: 0,0:15:37.21,0:15:39.56,Default,Runa,0,0,0,,Oh, makes sense. See ya later.
+Dialogue: 0,0:15:40.34,0:15:43.44,Default,Mao,0,0,0,,My career path. This still \Ndoesn't really feel real.
+Dialogue: 0,0:15:45.07,0:15:49.91,italics,Mao,0,0,0,,After the school festival, where we lost, \Nthe third-years retired from the club.
+Dialogue: 0,0:15:49.91,0:15:54.11,italics,Mao,0,0,0,,Ichikawa became president. \NVacation went by in a flash.
+Dialogue: 0,0:15:54.11,0:15:59.35,italics,Mao,0,0,0,,Soon, we'll change uniforms for fall. \NMy third year is staring me right in the face.
+Dialogue: 0,0:16:00.08,0:16:04.33,italics,Mao,0,0,0,,Then what comes next for me? \NAnd for Hisashi?
+Dialogue: 0,0:16:09.55,0:16:10.59,Default,Mao,0,0,0,,Oh, Hisashi!
+Dialogue: 0,0:16:11.01,0:16:11.84,Default,Hisashi,0,0,0,,Mao!
+Dialogue: 0,0:16:11.84,0:16:13.52,Default,Yukitaka,0,0,0,,Hi there, Tsuchiya-kun.
+Dialogue: 0,0:16:13.52,0:16:16.60,Default,Mao,0,0,0,,Oh, hi. Are you both going to \Nmorning practice now?
+Dialogue: 0,0:16:16.60,0:16:21.64,Default,Hisashi,0,0,0,,Yeah. We just did a lap around the school \Nand are headed to the gym for rehearsal.
+Dialogue: 0,0:16:21.64,0:16:23.61,Default,Hisashi,0,0,0,,And you, Mao? Off to club?
+Dialogue: 0,0:16:23.61,0:16:25.98,Default,Mao,0,0,0,,I have to stop by the teachers' lounge first.
+Dialogue: 0,0:16:25.98,0:16:28.24,Default,Mao,0,0,0,,Got to give the homeroom teacher my plan.
+Dialogue: 0,0:16:28.58,0:16:31.74,Default,Hisashi,0,0,0,,For your career path? \NYou never told me about that.
+Dialogue: 0,0:16:32.12,0:16:37.27,Default,Mao,0,0,0,,Oh, I didn't? I want to go to \Na college with a film program.
+Dialogue: 0,0:16:37.27,0:16:40.20,Default,Mao,0,0,0,,I decided to try for the same \Nplace as Ichikawa and the guys.
+Dialogue: 0,0:16:40.20,0:16:42.20,Default,Hisashi,0,0,0,,So you're all taking the same entrance exam.
+Dialogue: 0,0:16:42.20,0:16:43.25,Default,Mao,0,0,0,,Y-Yeah.
+Dialogue: 0,0:16:43.25,0:16:45.89,Default,Yukitaka,0,0,0,,You two seem quite close.
+Dialogue: 0,0:16:46.39,0:16:49.79,Default,Hisashi,0,0,0,,Yeah, of course we're close. \NWe're roommates.
+Dialogue: 0,0:16:49.79,0:16:50.68,Default,Mao,0,0,0,,Ho—!
+Dialogue: 0,0:16:50.68,0:16:52.26,Default,Yukitaka,0,0,0,,My, oh my.
+Dialogue: 0,0:16:52.73,0:16:54.01,Default,Hisashi,0,0,0,,Right, Mao?
+Dialogue: 0,0:16:54.42,0:16:57.52,italics,Mao,0,0,0,,It'll be worse for you \Nif we get caught, Hisashi!
+Dialogue: 0,0:16:57.86,0:16:59.27,Default,Yukitaka,0,0,0,,You do seem...
+Dialogue: 0,0:16:59.27,0:17:02.51,Default,Yukitaka,0,0,0,,like a very intimate couple, so...
+Dialogue: 0,0:17:01.02,0:17:02.51,top,Mao,0,0,0,,Yeah, we're roommates!
+Dialogue: 0,0:17:02.51,0:17:05.98,Default,Mao,0,0,0,,When you live with someone, \Nyou get pretty close!
+Dialogue: 0,0:17:05.98,0:17:07.15,Default,Yukitaka,0,0,0,,Hmm.
+Dialogue: 0,0:17:07.73,0:17:10.15,Default,Yukitaka,0,0,0,,Well then, I'd better get going.
+Dialogue: 0,0:17:10.48,0:17:13.71,Default,Mao,0,0,0,,Hisashi, get a move on. \NYou'll get in trouble.
+Dialogue: 0,0:17:13.71,0:17:14.53,Default,Hisashi,0,0,0,,Huh?
+Dialogue: 0,0:17:14.53,0:17:19.46,Default,Hisashi,0,0,0,,Mao, gimme a piggyback ride. I'm exhausted.
+Dialogue: 0,0:17:19.46,0:17:25.17,italics,Mao,0,0,0,,I'm just figuring this out, but Hisashi \Ngets clingy like this when he's lonely,
+Dialogue: 0,0:17:25.17,0:17:27.55,italics,Mao,0,0,0,,and when it seems like \Nhe's been pushing too hard.
+Dialogue: 0,0:17:27.55,0:17:28.91,Default,Mao,0,0,0,,Hisashi...
+Dialogue: 0,0:17:28.91,0:17:31.53,Default,Hisashi,0,0,0,,Kidding, kidding. I'll get going.
+Dialogue: 0,0:17:31.53,0:17:34.05,Default,Hisashi,0,0,0,,It's pretty close. The third-years \Nare gonna kill me.
+Dialogue: 0,0:17:34.05,0:17:36.81,italics,Mao,0,0,0,,Or maybe I'm the one who's lonely.
+Dialogue: 0,0:17:36.81,0:17:39.06,Default,Hisashi,0,0,0,,Okay, see you later.
+Dialogue: 0,0:17:39.06,0:17:41.06,Default,Mao,0,0,0,,Yeah, see you.
+Dialogue: 0,0:17:41.06,0:17:43.94,italics,Mao,0,0,0,,It feels like the drama club \Ncaptured Hisashi.
+Dialogue: 0,0:17:43.94,0:17:46.56,italics,Mao,0,0,0,,He's becoming closer friends with Honjo.
+Dialogue: 0,0:17:46.56,0:17:52.05,italics,Mao,0,0,0,,I am glad he's opening himself to the world \Na little. I want him to expand his horizons.
+Dialogue: 0,0:17:52.05,0:17:53.94,italics,Mao,0,0,0,,I want him to keep going forward.
+Dialogue: 0,0:17:55.07,0:18:00.47,italics,Mao,0,0,0,,But right now, all I want is \Nfor him to turn around.
+Dialogue: 0,0:18:00.47,0:18:02.58,italics,Mao,0,0,0,,And that doesn't feel right.
+Dialogue: 0,0:18:05.13,0:18:06.08,Default,Mao,0,0,0,,Hmm?
+Dialogue: 0,0:18:09.59,0:18:11.15,Default,Mao,0,0,0,,Uh, wh-what's wrong?
+Dialogue: 0,0:18:11.91,0:18:15.09,Default,Hisashi,0,0,0,,Sorry. Let me recharge a little?
+Dialogue: 0,0:18:16.54,0:18:20.99,italics,Mao,0,0,0,,And again, Hisashi gives me what I want \Nbefore I know I want it.
+Dialogue: 0,0:18:21.52,0:18:22.60,Default,Mao,0,0,0,,H-Hisashi.
+Dialogue: 0,0:18:24.03,0:18:25.14,Default,Hisashi,0,0,0,,Hmm?
+Dialogue: 0,0:18:25.14,0:18:26.60,Default,Mao,0,0,0,,Good luck today!
+Dialogue: 0,0:18:27.19,0:18:28.35,Default,Hisashi,0,0,0,,You too, Mao.
+Dialogue: 0,0:18:28.35,0:18:32.26,italics,Mao,0,0,0,,If only I could make him happy too,
+Dialogue: 0,0:18:32.70,0:18:37.24,italics,Mao,0,0,0,,with words or actions or things, \Nin my own way,
+Dialogue: 0,0:18:37.54,0:18:41.46,italics,Mao,0,0,0,,then maybe I'd be able to show him \Nhow much I really like him.
+Dialogue: 0,0:18:42.25,0:18:45.35,italics,Mao,0,0,0,,I wish I could find a way \Nto be more like Hisashi.
+Dialogue: 0,0:18:46.25,0:18:48.75,sign_27003_312_You_and_the_Seas,text,0,0,0,,{\fax-0.2\fscx80\fs13\move(68,231,59.334,244.333)\t(\fs14)}You and the Seasons, etc...
+Dialogue: 0,0:18:46.50,0:18:48.31,italics,Mao,0,0,0,,One way or another.
+Dialogue: 0,0:18:48.75,0:18:52.43,Default,Giichi,0,0,0,,All right, fellas. Let's do it on three.
+Dialogue: 0,0:18:52.43,0:18:53.83,top,Member 1,0,0,0,,How lame.
+Dialogue: 0,0:18:52.43,0:18:55.99,Default,Giichi,0,0,0,,A one, and a two, \Nand a "President Ichikawa"!
+Dialogue: 0,0:18:53.83,0:18:55.22,top,Member 2,0,0,0,,He's so full of himself.
+Dialogue: 0,0:18:55.22,0:18:56.86,top,Member 3,0,0,0,,Nah, hell no.
+Dialogue: 0,0:18:59.71,0:19:01.76,italics,Mao,0,0,0,,First, I've got to man up.
+Dialogue: 0,0:19:02.07,0:19:03.43,Default,Mao,0,0,0,,I'm ready to go!
+Dialogue: 0,0:19:03.43,0:19:05.99,Default,Giichi,0,0,0,,Oh. Mao's all fired up.
+Dialogue: 0,0:19:05.99,0:19:09.29,Default,Runa,0,0,0,,He's got a crazy look in his eyes. \NWhat happened to him?
+Dialogue: 0,0:19:09.92,0:19:11.48,italics,Mao,0,0,0,,Step by step,
+Dialogue: 0,0:19:11.48,0:19:17.37,italics,Mao,0,0,0,,or even if I take three steps forward and \Ntwo back, I need to move ahead every day.
+Dialogue: 0,0:19:17.72,0:19:21.07,italics,Mao,0,0,0,,You can't usually take a \Ngiant leap forward all at once.
+Dialogue: 0,0:19:21.89,0:19:26.68,italics,Mao,0,0,0,,Even though I'm actually not positive \Nwhich way is forward, I've got to try.
+Dialogue: 0,0:19:52.63,0:19:54.32,Default,Runa,0,0,0,,Hey, hey, hey, hey, hey!
+Dialogue: 0,0:19:55.10,0:19:56.32,Default,Runa,0,0,0,,Hey, guys!
+Dialogue: 0,0:19:57.41,0:19:58.90,Default,Runa,0,0,0,,We're going viral!
+Dialogue: 0,0:19:59.82,0:20:02.83,Default,Runa,0,0,0,,{\i1}You and the Seasons, etc...{\i0}! It's going viral!
+Dialogue: 0,0:20:03.54,0:20:04.55,Default,Mao,0,0,0,,Huh?
+Dialogue: 0,0:20:03.54,0:20:04.55,overlap,Hisashi,0,0,0,,Huh?
+Dialogue: 0,0:20:03.54,0:20:04.55,top,Giichi,0,0,0,,Huh?
+Dialogue: 0,0:20:05.33,0:20:08.13,Default,Giichi,0,0,0,,Yeah, it's going viral.
+Dialogue: 0,0:20:05.33,0:20:09.33,sign_21777_239_Independently_Pr,text,0,0,0,,{\fs45\an8\bord0\c&HBDC1BE&\frz15.48\move(306,225,342,191.333)\t(\fs55)}378,224 Views
+Dialogue: 0,0:20:08.13,0:20:09.33,Default,Runa,0,0,0,,Right?
+Dialogue: 0,0:20:09.84,0:20:11.33,Default,Member 1,0,0,0,,The view count's going way up.
+Dialogue: 0,0:20:11.81,0:20:14.34,Default,Member 2,0,0,0,,But why? Did it get boosted somewhere?
+Dialogue: 0,0:20:14.85,0:20:17.83,Default,Giichi,0,0,0,,M-My time has finally come!
+Dialogue: 0,0:20:17.83,0:20:21.35,Default,Runa,0,0,0,,Well, it's a lot less than \Nmost things that really go viral.
+Dialogue: 0,0:20:22.64,0:20:28.24,Default,Runa,0,0,0,,But y'know, when most Midorigaoka High Film \NClub channel vids don't even hit 1,000 views,
+Dialogue: 0,0:20:28.24,0:20:30.85,Default,Runa,0,0,0,,these numbers are really impressive!
+Dialogue: 0,0:20:30.85,0:20:32.76,Default,Yukitaka,0,0,0,,Would you look at that.
+Dialogue: 0,0:20:32.76,0:20:35.11,Default,Hisashi,0,0,0,,Is this why they called us here?
+Dialogue: 0,0:20:35.48,0:20:39.02,Default,Mao,0,0,0,,Whoa. I can see the view count \Ngo up in real time.
+Dialogue: 0,0:20:39.02,0:20:40.61,Default,Mao,0,0,0,,What could have happened?
+Dialogue: 0,0:20:41.01,0:20:43.87,Default,Runa,0,0,0,,Look. This post seems \Nto be the epicenter.
+Dialogue: 0,0:20:43.87,0:20:48.87,sign_29823_348_comments,text,0,0,0,,{\pos(-14.667,66.667)}this movie I found lol
+Dialogue: 1,0:20:44.20,0:20:47.80,Default,Runa,0,0,0,,A female BL fan shared it with her friends, \Nand they got excited because
+Dialogue: 0,0:20:44.37,0:20:55.88,sign_29823_348_comments,text,0,0,0,,{\pos(1.333,223.334)}really nice
+Dialogue: 0,0:20:44.87,0:20:49.39,sign_29823_348_comments,text,0,0,0,,{\fs10\pos(78,351.333)\bord2}How'd they make a BL
+Dialogue: 0,0:20:45.37,0:20:48.87,sign_29823_348_comments,text,0,0,0,,{\fs10\pos(210,55.334)}Otomo's face is
+Dialogue: 0,0:20:46.12,0:20:50.37,sign_29823_348_comments,text,0,0,0,,{\pos(361.334,185.333)}looks too much like him (>_<);
+Dialogue: 0,0:20:46.87,0:20:53.14,sign_29823_348_comments,text,0,0,0,,{\pos(486,317.334)}such a good story I cried TT
+Dialogue: 1,0:20:47.80,0:20:53.66,Default,Runa,0,0,0,,Otomo looks like some idol or actor \Nor something, that spread everywhere,
+Dialogue: 0,0:20:47.87,0:20:49.87,sign_29823_348_comments,text,0,0,0,,{\fs9\an9\pos(639.333,96.667)}If Otomo-kun\Nand if they\Nthen maybe
+Dialogue: 0,0:20:48.12,0:20:53.13,sign_29823_348_comments,text,0,0,0,,{\fs10\pos(115.999,193.999)}Huh? Wait... this totally looks\N like my fave but????
+Dialogue: 0,0:20:48.87,0:20:55.88,sign_29823_348_comments,text,0,0,0,,{\fs10\pos(33.334,96.667)}The leads' expressions are so gr8
+Dialogue: 0,0:20:49.37,0:20:53.27,sign_29823_348_comments,text,0,0,0,,{\pos(0,319.333)}want them to be happy
+Dialogue: 0,0:20:49.87,0:20:53.14,sign_29823_348_comments,text,0,0,0,,{\pos(379.333,120.001)}This movie made me so happy~
+Dialogue: 0,0:20:50.37,0:20:55.88,sign_29823_348_comments,text,0,0,0,,{\pos(416,224.666)}...hit it out of the park!!
+Dialogue: 1,0:20:54.00,0:20:55.88,Default,Runa,0,0,0,,and now it has 20,000 likes!
+Dialogue: 0,0:20:55.88,0:20:59.43,Default,Mao,0,0,0,,They're sharing his picture online? \NIs that okay?
+Dialogue: 0,0:20:55.88,0:21:01.18,sign_30111_363_Super_hot_angle,text,0,0,0,,{\fad(1,235)\pos(166,66)}Super hot angle
+Dialogue: 0,0:20:59.43,0:21:01.64,Default,Hisashi,0,0,0,,Hmm. Not much we can do.
+Dialogue: 0,0:21:01.22,0:21:06.14,sign_30111_363_Super_hot_angle,text,0,0,0,,{\fad(685,235)\pos(167.333,56.667)}Lead actor of a BL film shot by high schoolers...
+Dialogue: 0,0:21:01.64,0:21:03.85,Default,Hisashi,0,0,0,,It's on the drama club homepage, anyway.
+Dialogue: 0,0:21:03.85,0:21:06.82,Default,Yukitaka,0,0,0,,It's standard practice to put up \Nheadshots with real names.
+Dialogue: 0,0:21:06.18,0:21:10.27,sign_30111_363_Super_hot_angle,text,0,0,0,,{\fad(730,1)\pos(164.666,62.667)}This image is a confirmed keeper. A treasure~
+Dialogue: 0,0:21:06.82,0:21:10.27,Default,Yukitaka,0,0,0,,I guess it's the same thing \Nthey do for sports events.
+Dialogue: 0,0:21:10.27,0:21:11.72,Default,Mao,0,0,0,,Oh, no kidding.
+Dialogue: 0,0:21:11.72,0:21:17.40,Default,Runa,0,0,0,,So, here's the main issue. We got \Nseveral inquiries about the movie.
+Dialogue: 0,0:21:17.74,0:21:20.40,Default,Giichi,0,0,0,,What's that? \NLike invitations to film festivals?
+Dialogue: 0,0:21:20.53,0:21:25.83,sign_30702_374_We_want_him_as_a,text,0,0,0,,{\fad(394,360)}We want him as a salesboy for our doujin circle.
+Dialogue: 0,0:21:20.82,0:21:23.40,Default,Runa,0,0,0,,"We want him as a salesboy \Nfor our doujin club."
+Dialogue: 0,0:21:23.40,0:21:25.94,Default,Giichi,0,0,0,,Nothing to do with the film. Turn it down.
+Dialogue: 1,0:21:25.58,0:21:32.83,sign_30702_374_We_want_him_as_a,text,0,0,0,,{\fad(394,360)\fs14\pos(145.666,52)}My name is N and I run a BL research blog.\N I want to interview you.
+Dialogue: 0,0:21:25.94,0:21:30.07,Default,Runa,0,0,0,,"My name is N and I run a BL research blog. \NI want to interview you."
+Dialogue: 0,0:21:30.07,0:21:32.92,Default,Giichi,0,0,0,,Also irrelevant. Turn them down. Next.
+Dialogue: 0,0:21:32.62,0:21:34.67,sign_30702_374_We_want_him_as_a,text,0,0,0,,{\fad(394,360)\pos(201.333,77.333)}I want you to pose for a painting.
+Dialogue: 0,0:21:32.92,0:21:34.69,Default,Runa,0,0,0,,"I want you to pose for a painting."
+Dialogue: 1,0:21:34.46,0:21:36.42,sign_30702_374_We_want_him_as_a,text,0,0,0,,{\fad(394,360)\pos(195.667,80.667)}Would you like to be a hair model?
+Dialogue: 0,0:21:34.69,0:21:36.38,Default,Runa,0,0,0,,"Would you like to be a hair model?"
+Dialogue: 0,0:21:36.21,0:21:41.92,sign_30702_374_We_want_him_as_a,text,0,0,0,,{\fad(394,1)\pos(206.334,80.667)}Do you want a job at my store?
+Dialogue: 0,0:21:36.38,0:21:38.16,Default,Runa,0,0,0,,"Do you want a job at my store?"
+Dialogue: 0,0:21:38.16,0:21:40.27,Default,Mao,0,0,0,,They're all for Hisashi, aren't they?
+Dialogue: 0,0:21:40.27,0:21:41.92,Default,Hisashi,0,0,0,,I'm not interested at all.
+Dialogue: 0,0:21:41.92,0:21:44.73,Default,Giichi,0,0,0,,What the hell?! They're all about Otomo!
+Dialogue: 0,0:21:44.73,0:21:46.59,Default,Giichi,0,0,0,,Is that it? No reviews?
+Dialogue: 0,0:21:46.59,0:21:50.93,Default,Runa,0,0,0,,There's one message left. This one's a \Nvideo letter, so let's watch it together.
+Dialogue: 0,0:21:52.46,0:21:55.94,italics,Student 1,0,0,0,,Midorigaoka High School Film \NClub members, nice to meet you.
+Dialogue: 0,0:21:55.94,0:21:59.28,italics,Student 1,0,0,0,,We're from the Tarumae \NUniversity pop music club.
+Dialogue: 0,0:21:59.28,0:22:01.45,italics,Student 1,0,0,0,,We're in a band called Blue Frame Out.
+Dialogue: 0,0:22:01.45,0:22:02.96,italics,Members,0,0,0,,Yeah!
+Dialogue: 0,0:22:04.00,0:22:08.00,italics,Student 1,0,0,0,,We watched your movie. \NIt was very good. Right?
+Dialogue: 0,0:22:08.00,0:22:10.47,italics,Student 2,0,0,0,,Yeah. Romantic and melancholy.
+Dialogue: 0,0:22:10.47,0:22:14.07,italics,Student 2,0,0,0,,The story was great. \NAnd the lighting was impressive.
+Dialogue: 0,0:22:14.07,0:22:17.21,italics,Student 3,0,0,0,,Yeah, yeah. That sunset scene \Nwas really memorable.
+Dialogue: 0,0:22:17.71,0:22:21.53,italics,Student 1,0,0,0,,We were very impressed that \Nhigh school students made this,
+Dialogue: 0,0:22:21.53,0:22:25.72,italics,Student 1,0,0,0,,so we decided to ask if you'd be \Nwilling to shoot our music video.
+Dialogue: 0,0:22:26.09,0:22:28.52,italics,Student 1,0,0,0,,Especially because of your actor Otomo-san.
+Dialogue: 0,0:22:28.52,0:22:31.04,italics,Student 1,0,0,0,,He fits the image of one \Nof our songs perfectly.
+Dialogue: 0,0:22:31.04,0:22:32.72,italics,Student 1,0,0,0,,We'd be thrilled if he acted for us.
+Dialogue: 0,0:22:33.21,0:22:35.52,italics,Student 2,0,0,0,,If you don't mind, please take a listen.
+Dialogue: 0,0:22:39.39,0:22:41.91,Default,Giichi,0,0,0,,Kagari, go get permission from our advisor.
+Dialogue: 0,0:22:41.91,0:22:43.07,Default,Runa,0,0,0,,Roger!
+Dialogue: 0,0:22:43.07,0:22:44.99,Default,Giichi,0,0,0,,Mao, get the camera crew ready.
+Dialogue: 0,0:22:45.37,0:22:47.63,Default,Giichi,0,0,0,,Use as few people as you can.
+Dialogue: 0,0:22:47.63,0:22:48.99,Default,Mao,0,0,0,,Got it.
+Dialogue: 0,0:22:50.75,0:22:54.00,Default,Giichi,0,0,0,,Well then, I guess this is your second offer.
+Dialogue: 0,0:22:54.00,0:22:59.51,Default,Giichi,0,0,0,,Otomo, would you be willing to act in \Nmy movie? This time as the sole lead.
+Dialogue: 0,0:23:00.38,0:23:06.91,Default,Giichi,0,0,0,,Those guys really want you, but I was also \Nhoping for another chance to work with you.
+Dialogue: 0,0:23:07.41,0:23:09.05,Default,Giichi,0,0,0,,What do you think?
+Dialogue: 0,0:23:09.05,0:23:15.02,Default,Hisashi,0,0,0,,I don't think I'm up to it yet. \NHonjo would do a way better job.
+Dialogue: 0,0:23:22.02,0:23:24.53,Next_Ep_Title,text,0,0,0,,{\blur2}Next Episode Preview
+Dialogue: 0,0:23:34.54,0:23:37.54,Next_Ep_Title,text,0,0,0,,{\blur2}A Red Thread
+Dialogue: 0,0:23:35.34,0:23:36.80,italics,Mao,0,0,0,,"A Red Thread."
+

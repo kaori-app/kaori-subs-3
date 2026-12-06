@@ -1,0 +1,523 @@
+[Script Info]
+Title: [Erai-raws] English (US)
+ScaledBorderAndShadow: yes
+ScriptType: v4.00+
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: italicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashbacktop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0018,0
+Style: sign_generic,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,0020,0020,0014,1
+Style: Uchinaaguchi_dark_blue,Arial,20,&H00FC7140,&H00FFFEFB,&H00FFFCFA,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: Title,Impact,40,&H005A2B21,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0010,1
+Style: memo,Impact,36,&H00010100,&H000000FF,&H00FEFEFE,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,0010,0010,0010,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.45,0:00:02.71,Default,Sign,0000,0000,0000,,{\c&HF8F9FF&\bord0\fnTimes New Roman\b1\fs36\pos(402,170)}Okinawa Memo 23
+Dialogue: 0,0:00:02.71,0:00:10.00,sign_generic,Sign,0000,0000,0000,,{\c&HF8FCF9&\bord0\fnTimes New Roman\b1\fs36\pos(320,95)}Kyuubon (Old Obon)
+Dialogue: 0,0:00:03.63,0:00:07.86,italics,Narrator,0000,0000,0000,,In Obon, Okinawa is held according \Nto the old Japanese calendar.
+Dialogue: 0,0:00:07.86,0:00:10.00,italics,Narrator,0000,0000,0000,,It lasts for three days...
+Dialogue: 0,0:00:10.00,0:00:14.51,sign_generic,Sign,0000,0000,0000,,{\c&H0F0F0F&\b1\bord0\fnComic Sans MS\fs28\an1\pos(258,147)}2023's Kyuubon was 8/28, 29, 30
+Dialogue: 0,0:00:10.00,0:00:14.51,sign_generic,Sign,0000,0000,0000,,{\c&H0F0F0F&\b1\bord0\fnComic Sans MS\fs28\an1\pos(299,256)}2024's Kyuubon is 8/16, 17, 18
+Dialogue: 0,0:00:10.25,0:00:14.51,Default,Shisa,0000,0000,0000,,And every year it's on a different day!
+Dialogue: 0,0:00:14.51,0:00:16.76,sign_generic,Sign,0000,0000,0000,,{\c&H000401&\3c&HFCFFFF&\4c&H767B7A&\b1\fnTimes New Roman\fs40\bord1.5\shad2\pos(241,181)\frz22.78}Day 1: Unkei
+Dialogue: 0,0:00:15.03,0:00:17.42,italics,Narrator,0000,0000,0000,,The first day is called Unkei,
+Dialogue: 0,0:00:16.76,0:00:19.26,sign_generic,Sign,0000,0000,0000,,{\c&H000401&\3c&HFCFFFF&\4c&H767B7A&\b1\fnTimes New Roman\fs40\bord1.5\shad2\pos(303,143)}Day 2: Nakanuhi
+Dialogue: 0,0:00:17.42,0:00:19.27,italics,Narrator,0000,0000,0000,,the second day is called Nakanuhi,
+Dialogue: 1,0:00:19.26,0:00:29.04,sign_generic,Sign,0000,0000,0000,,{\c&H0F0F0F&\3c&HC7E2DD&\b1\bord2\fnComic Sans MS\fs15\an1\fade(0,950)\pos(13.8,136.6)}Day 1: Unkei\NUnkei = Welcoming\NWelcoming your ancestors to the household altar. \NDay 2: Nakanuhi\NNakanuhi = Middle day\NYou visit your relatives with gifts.\NDay 3: Uukui\NUukui = Sending\NThe day you see your ancestors off to the afterlife.
+Dialogue: 0,0:00:19.26,0:00:29.04,sign_generic,Sign,0000,0000,0000,,{\an1\bord0\p1\fscy220\alpha&H10&\cHC7E2DD\fade(0,950)\pos(6.6,145)}m 0 0 l 290 0 290 100 0 100
+Dialogue: 0,0:00:19.56,0:00:23.18,italics,Narrator,0000,0000,0000,,and the last day is called Uukui.
+Dialogue: 0,0:00:23.18,0:00:27.72,Default,Shisa,0000,0000,0000,,It's no exaggeration to say Kyuubon \Nis the biggest holiday in Okinawa!
+Dialogue: 0,0:00:29.52,0:00:31.03,sign_generic,Sign,0000,0000,0000,,{\c&H161003&\b1\fnTimes New Roman\fs32\blur0.5\bord0\pos(292,74)}Higa
+Dialogue: 0,0:00:29.69,0:00:31.03,top,Kyan,0000,0000,0000,,Hello there!
+Dialogue: 0,0:00:29.90,0:00:31.03,Uchinaaguchi_dark_blue,Sign,0000,0000,0000,,{\fs36\pos(320,240)}Chaabirasai!
+Dialogue: 0,0:00:32.28,0:00:33.27,Default,Higa,0000,0000,0000,,Welcome.
+Dialogue: 0,0:00:33.68,0:00:34.68,Default,Higa,0000,0000,0000,,Come in.
+Dialogue: 0,0:00:35.52,0:00:37.01,italics,Teru,0000,0000,0000,,Today is Uukui.
+Dialogue: 0,0:00:37.57,0:00:42.44,italics,Teru,0000,0000,0000,,Kyan-san was going to visit Higa-san's \Nhouse, and she invited me along.
+Dialogue: 0,0:00:42.83,0:00:44.29,Default,Teru,0000,0000,0000,,Hello!
+Dialogue: 0,0:00:43.29,0:00:44.29,sign_generic,Sign,0000,0000,0000,,{\c&H000401&\3c&HFCFFFF&\4c&H767B7A&\b1\fnTimes New Roman\fs40\bord2.5\shad2.5\pos(320,206)}Day 3: Uukui
+Dialogue: 0,0:00:44.29,0:00:45.11,italics,Teru,0000,0000,0000,,Wait...
+Dialogue: 1,0:01:06.02,0:01:07.81,sign_generic,EpTitle,0000,0000,0000,,{\an1\c&H71D4E7&\3c&H836545&\fs32\bord3\b1\fade(500,0)\pos(213.2,130)}Muuchi\N{\c&HFEAD62&}"{\c&H6E88E4&}I Want to {\c&HFEAD62&}Cry\N{\c&H52F0E1&}'Okinawa {\c&HFEAD62&}Soba'!"
+Dialogue: 0,0:01:06.02,0:01:07.81,sign_generic,EpTitle,0000,0000,0000,,{\an1\c&HFEAD62&\3c&HFDFEFB&\4c&H828286&\fs32\bord5\shad3\b1\fade(500,0)\pos(213.2,130)}Muuchi\N{\c&HFEAD62&}"{\c&H6E88E4&}I Want to {\c&HFEAD62&}Cry\N{\c&H52F0E1&}'Okinawa {\c&HFEAD62&}Soba'!"
+Dialogue: 0,0:02:12.21,0:02:13.77,Title,Title,0000,0000,0000,,{\c&H5A2B21&\3c&HFFFFFD&\fnImpact\fs40\t(0,830,\fs39)\t(270,370,\c&H655221&)\t(930,1060,\c&H5A2B21&)\move(590.667,314.334,534,288.666,20,1522)}OkiTsura
+Dialogue: 0,0:02:15.25,0:02:17.51,Title,Title,0000,0000,0000,,{\c&H5A2B21&\3c&HFFFFFD&\fnImpact\fs40\t(0,2270,\fs38)\t(850,980,\c&H26130F&)\t(850,980,\3c&HCAC6C0&)\t(1480,1580,\c&H5A2B21&)\t(1480,1580,\3c&HFFFFFD&)\move(456,269.667,407.333,248,0,2270)}OkiTsura
+Dialogue: 0,0:02:20.01,0:02:22.01,sign_generic,Sign,0000,0000,0000,,{\c&H00060D&\b1\fnTimes New Roman\fs15\blur0.5\bord0\frx0\fry26\frz356.7\pos(456,207.6)}Higa
+Dialogue: 0,0:02:22.19,0:02:24.78,Default,Relative A,0000,0000,0000,,Ai Kaanaa! Welcome back!
+Dialogue: 0,0:02:24.78,0:02:27.39,Default,Relative B,0000,0000,0000,,Ai! You're Hiinaa, Sachiko-san's daughter?
+Dialogue: 0,0:02:27.61,0:02:29.41,Default,Relative B,0000,0000,0000,,Is she doing well?
+Dialogue: 0,0:02:29.39,0:02:31.27,Uchinaaguchi_dark_blue,Sign,0000,0000,0000,,{\fs36\pos(320,240)}Chaaganjuuyo!
+Dialogue: 0,0:02:29.55,0:02:31.26,top,Kyan,0000,0000,0000,,She's doing great!
+Dialogue: 0,0:02:31.75,0:02:33.85,Default,Relative A,0000,0000,0000,,Huh? What about you?
+Dialogue: 0,0:02:33.85,0:02:35.65,Default,Higa,0000,0000,0000,,He's staying for Jikata.
+Dialogue: 0,0:02:35.94,0:02:37.36,Default,Relative C,0000,0000,0000,,Whose grandson are you?
+Dialogue: 0,0:02:37.36,0:02:38.68,Default,Teru,0000,0000,0000,,Oh, uh...
+Dialogue: 0,0:02:39.57,0:02:41.22,italics,Teru,0000,0000,0000,,It's so lively here.
+Dialogue: 0,0:02:41.55,0:02:42.53,Default,Higa,0000,0000,0000,,Teeruu.
+Dialogue: 0,0:02:45.83,0:02:47.75,Default,Kyan,0000,0000,0000,,We're gonna do an Uutootoo!
+Dialogue: 0,0:02:47.75,0:02:50.12,Default,Kyan,0000,0000,0000,,We thought you might want to join us.
+Dialogue: 0,0:02:50.12,0:02:52.80,Default,Teru,0000,0000,0000,,Oh, okay... Sure.
+Dialogue: 0,0:02:53.42,0:02:54.82,italics,Teru,0000,0000,0000,,Uutoo...
+Dialogue: 0,0:02:54.82,0:02:55.92,Default,Higa,0000,0000,0000,,Okay, Teeruu.
+Dialogue: 0,0:02:56.63,0:02:58.93,Default,Higa,0000,0000,0000,,Get on your knees.
+Dialogue: 0,0:03:01.67,0:03:04.17,italics,Teru,0000,0000,0000,,Did you just tell me to...
+Dialogue: 0,0:03:04.17,0:03:06.80,italics,Teru,0000,0000,0000,,get on my knees?
+Dialogue: 1,0:03:06.81,0:03:09.81,sign_generic,Sign,0000,0000,0000,,{\c&HE5894C&\3c&HB67543&\fs40\bord0.5\frz24.09\pos(86,164)}Like
+Dialogue: 0,0:03:06.81,0:03:09.81,sign_generic,Sign,0000,0000,0000,,{\c&HE5894C&\3c&HFFFFF6&\bord2.5\fs40\frz24.09\pos(86,164)}Like
+Dialogue: 1,0:03:06.81,0:03:09.81,sign_generic,Sign,0000,0000,0000,,{\c&HE5894C&\3c&HB67543&\fs40\bord0.5\pos(332,177)\frz323.7}this?
+Dialogue: 0,0:03:06.81,0:03:09.81,sign_generic,Sign,0000,0000,0000,,{\c&HE5894C&\3c&HFFFFF6&\bord2.5\fs40\pos(332,177)\frz323.7}this?
+Dialogue: 0,0:03:07.32,0:03:09.45,italics,Teru,0000,0000,0000,,I'm kneeling?
+Dialogue: 0,0:03:09.81,0:03:10.84,Default,Kyan,0000,0000,0000,,Teeruu?
+Dialogue: 0,0:03:10.84,0:03:13.31,Default,Teru,0000,0000,0000,,Ah, Kyan-san. Uh...
+Dialogue: 0,0:03:13.51,0:03:16.24,Default,Teru,0000,0000,0000,,You can't get on your knees?
+Dialogue: 0,0:03:16.32,0:03:17.69,memo,Sign,0000,0000,0000,,{\fs40\frz17\pos(300,132)}Okinawa Memo 24
+Dialogue: 0,0:03:17.97,0:03:22.38,italics,Narrator,0000,0000,0000,,In Okinawa, getting on your knees \Nrefers to sitting in the seiza position.
+Dialogue: 0,0:03:22.38,0:03:26.21,italics,Narrator,0000,0000,0000,,This is one of the things Okinawans \Ndon't realize is a local word.
+Dialogue: 0,0:03:26.82,0:03:29.12,Default,Shisa,0000,0000,0000,,Get on your knees!
+Dialogue: 0,0:03:29.12,0:03:30.70,Default,Shisa,0000,0000,0000,,I did something bad...
+Dialogue: 0,0:03:31.12,0:03:35.44,Default,Teru,0000,0000,0000,,Um, I've never done this before...
+Dialogue: 0,0:03:36.77,0:03:38.72,Default,Teru,0000,0000,0000,,L-Like this?
+Dialogue: 0,0:03:39.07,0:03:41.47,sign_generic,Sign,0000,0000,0000,,{\c&H54FFFD&\3c&H1F7085&\bord1\fnTimes New Roman\fs32\an8\clip(432,12,445,38)\t(0,1170,\clip(197,12,445,38))}Mademoiselle-nchu!
+Dialogue: 0,0:03:39.07,0:03:41.47,italics,Higa; Kyan; SFX,0000,0000,0000,,Mademoiselle-nchu!
+Dialogue: 0,0:03:41.81,0:03:44.48,top,Grandma,0000,0000,0000,,Aiaiai! Are you getting married?
+Dialogue: 0,0:03:43.01,0:03:44.47,Uchinaaguchi_dark_blue,Sign,0000,0000,0000,,{\fs36\pos(320,240)}Niibichi suru noo?
+Dialogue: 0,0:03:44.77,0:03:45.95,Default,Teru,0000,0000,0000,,Niibichi?
+Dialogue: 0,0:03:45.95,0:03:48.69,Default,Higa,0000,0000,0000,,Teeruu! I meant sit seiza-style!
+Dialogue: 0,0:03:48.69,0:03:51.72,Default,Kyan,0000,0000,0000,,I thought you couldn't do it \Nbecause your knees would hurt!
+Dialogue: 0,0:03:52.51,0:03:53.98,Default,Teru,0000,0000,0000,,Still...
+Dialogue: 0,0:03:53.98,0:03:59.23,Default,Teru,0000,0000,0000,,You put fruit on Okinawan altars. \NThat feels really tropical.
+Dialogue: 0,0:03:59.86,0:04:02.61,Default,Teru,0000,0000,0000,,What's this... tree?
+Dialogue: 0,0:04:02.61,0:04:04.68,Default,Higa,0000,0000,0000,,That's sugar cane.
+Dialogue: 0,0:04:04.36,0:04:06.05,top,Grandpa,0000,0000,0000,,I'm heading home!
+Dialogue: 0,0:04:04.68,0:04:06.61,Default,Higa,0000,0000,0000,,You always offer two.
+Dialogue: 0,0:04:06.61,0:04:10.05,Default,Higa,0000,0000,0000,,One of them you use to carry your gifts home,
+Dialogue: 0,0:04:10.05,0:04:14.25,Default,Higa,0000,0000,0000,,and the other as a walking \Nstick on your way home.
+Dialogue: 0,0:04:15.62,0:04:20.19,Default,Higa,0000,0000,0000,,And you carry stuff back on your head \Nwith what's called a ganshinaa.
+Dialogue: 0,0:04:18.48,0:04:19.61,top,Ganshinaa Lady,0000,0000,0000,,Bye-bye!
+Dialogue: 0,0:04:19.04,0:04:20.53,sign_generic,Sign,0000,0000,0000,,{\c&H050B0C&\bord0\b1\move(-18.4,134.4,36.8,134.4,0,1448)}This
+Dialogue: 0,0:04:21.99,0:04:25.34,top,Grandpa,0000,0000,0000,,Nakijin watermelons sure are big.
+Dialogue: 0,0:04:22.09,0:04:25.30,Uchinaaguchi_dark_blue,Sign,0000,0000,0000,,{\fs36\pos(320,240)}Nakijin no suika wa magiidoo!
+Dialogue: 0,0:04:25.34,0:04:28.27,italics,Teru,0000,0000,0000,,That sounds pretty hard!
+Dialogue: 0,0:04:28.55,0:04:31.68,Default,Teru,0000,0000,0000,,On the mainland, they say \Nthat your ancestors
+Dialogue: 0,0:04:31.68,0:04:34.35,Default,Teru,0000,0000,0000,,ride the eggplants back to \Nthe afterlife, like horses.
+Dialogue: 1,0:04:33.81,0:04:39.40,sign_generic,Sign,0000,0000,0000,,{\c&HC7B883&\3c&H7E664F&\fs36\bord1\b1\fade(230,0)\t(0,5590,\fs24)\move(82.667,166,174.222,123.556,0,5572)}Spirit Horse
+Dialogue: 0,0:04:33.81,0:04:39.40,sign_generic,Sign,0000,0000,0000,,{\c&HC7B883&\3c&HFEEFF7&\fs36\bord2.5\b1\fade(230,0)\t(0,5590,\fs24)\move(82.667,166,174.222,123.556,0,5572)}Spirit Horse
+Dialogue: 0,0:04:35.54,0:04:39.39,Default,Kyan,0000,0000,0000,,People on the mainland really \Ncare about their ancestors, huh?
+Dialogue: 0,0:04:39.39,0:04:43.54,Default,Kyan,0000,0000,0000,,Maybe next year we can do that with goya!
+Dialogue: 0,0:04:43.54,0:04:46.54,italics,Teru; Higa,0000,0000,0000,,All the bumps would make it \Nuncomfortable to ride...
+Dialogue: 0,0:04:46.53,0:04:50.16,sign_generic,Sign,0000,0000,0000,,{\c&H1F211F&\bord0\fnTimes New Roman\\pos(230.222,272.667)\frx344\fry44\frz31.76}Ochugen
+Dialogue: 0,0:04:46.53,0:04:50.16,sign_generic,Sign,0000,0000,0000,,{\c&H0F1B19&\3c&HE5E0E1&\4c&H6E8A88&\b1\fnTimes New Roman\bord1\shad1\pos(430.223,75.334)\frx352\fry30\frz21.92}Hoshikirari
+Dialogue: 0,0:04:46.54,0:04:49.90,Default,Grandma,0000,0000,0000,,Okay, let's say bye to Grandpa.
+Dialogue: 0,0:04:54.03,0:04:57.99,Default,Grandma,0000,0000,0000,,Now, let's all give him money.
+Dialogue: 0,0:04:58.60,0:05:00.26,Default,Teru,0000,0000,0000,,Do I have any money on me?
+Dialogue: 0,0:05:00.26,0:05:02.06,Default,Higa,0000,0000,0000,,Teeruu, that's not what she means.
+Dialogue: 0,0:05:02.72,0:05:03.92,Default,Kyan,0000,0000,0000,,Aranyoo!
+Dialogue: 0,0:05:03.92,0:05:10.70,sign_generic,Sign,0000,0000,0000,,{\c&H0F1B19&\3c&HE5E0E1&\4c&H6E8A88&\b1\fnTimes New Roman\bord1.5\shad0\fade(0,1225)\frz8.913\move(321.779,192.667,219.556,270.222,0,6660)}Uchikabi
+Dialogue: 0,0:05:04.66,0:05:07.51,Default,Higa,0000,0000,0000,,You give them Uchikabi.
+Dialogue: 0,0:05:07.51,0:05:09.25,top,Higa,0000,0000,0000,,It's the money you use in Gusoo.
+Dialogue: 0,0:05:07.76,0:05:09.18,Uchinaaguchi_dark_blue,Sign,0000,0000,0000,,{\fs36\pos(320,240)}Gusoo no okane saa
+Dialogue: 0,0:05:11.14,0:05:16.34,Default,Higa,0000,0000,0000,,You burn one for every relative, \Nand they can use it as money in the next life.
+Dialogue: 0,0:05:16.76,0:05:19.83,Default,Higa,0000,0000,0000,,We burn one for every person that comes.
+Dialogue: 0,0:05:21.36,0:05:24.52,Default,Grandma,0000,0000,0000,,See you next year, Grandpa.
+Dialogue: 0,0:05:25.54,0:05:27.05,Default,Grandma,0000,0000,0000,,So much smoke!
+Dialogue: 0,0:05:28.28,0:05:32.15,italics,Narrator,0000,0000,0000,,When you burn a lot, the room gets smoky.
+Dialogue: 0,0:05:28.28,0:05:32.16,sign_generic,Sign,0000,0000,0000,,{\c&H010A12&\3c&HAFCDD4&\b1\fnTimes New Roman\fs18\pos(422.223,186.444)}When you burn a lot,\Nthe room gets smoky.
+Dialogue: 0,0:05:32.15,0:05:33.93,Default,Teru,0000,0000,0000,,I'll open the window...
+Dialogue: 0,0:05:50.68,0:05:54.37,Default,Teru,0000,0000,0000,,They're doing an Eisaa in a \Nresidential area like this...
+Dialogue: 0,0:05:54.37,0:05:57.34,Default,Higa,0000,0000,0000,,We're in high school, so they \Nsent us home before it got late.
+Dialogue: 0,0:05:57.69,0:06:01.69,Default,Higa,0000,0000,0000,,But Hiinaa and I were doing \Nstreet junee just a bit ago.
+Dialogue: 0,0:06:01.94,0:06:03.36,Default,Teru,0000,0000,0000,,Street junee?
+Dialogue: 0,0:06:03.36,0:06:07.20,Default,Higa,0000,0000,0000,,It means you go around the streets of \Nyour village doing an Eisaa during Obon.
+Dialogue: 0,0:06:08.86,0:06:09.96,Default,Kyan,0000,0000,0000,,Yasa!
+Dialogue: 0,0:06:09.96,0:06:14.43,Default,Kyan,0000,0000,0000,,Right now, you can hear the \NEisaa all over Okinawa.
+Dialogue: 0,0:06:17.01,0:06:21.16,Default,Teru,0000,0000,0000,,Okinawan Obon is kind of like a festival, huh?
+Dialogue: 0,0:06:22.82,0:06:26.25,Default,Kyan,0000,0000,0000,,I bet my grandpa is doing a fiifii \Nin the afterlife right now!
+Dialogue: 0,0:06:27.74,0:06:31.87,Default,Teru,0000,0000,0000,,But would he be okay with me being here?
+Dialogue: 0,0:06:32.73,0:06:37.14,Default,Teru,0000,0000,0000,,Didn't it make him a little uneasy,\Nhaving a stranger in his house?
+Dialogue: 0,0:06:38.48,0:06:41.67,Default,Kyan,0000,0000,0000,,I'm sure he was happy you came, Teeruu.
+Dialogue: 0,0:06:41.67,0:06:43.30,Default,Kyan,0000,0000,0000,,Right, Kaanaa?
+Dialogue: 0,0:06:43.77,0:06:45.86,Default,Teru,0000,0000,0000,,You... You think?
+Dialogue: 0,0:06:46.13,0:06:49.48,italics,Teru,0000,0000,0000,,Is it because Okinawans are \Nreally friendly, maybe?
+Dialogue: 0,0:06:49.48,0:06:53.23,Default,Kyan,0000,0000,0000,,Thanks to you, we burned extra Uchikabi,
+Dialogue: 0,0:06:53.23,0:06:57.37,top,Kyan,0000,0000,0000,,and it's worth a total of\N120 million yen in the afterlife!
+Dialogue: 0,0:06:53.24,0:06:58.75,sign_generic,Sign,0000,0000,0000,,{\c&H010B0E&\3c&H60E5D6&\b1\fs15\pos(358.223,301.111)}Uchikabi 5 Yen per Bill\N(*Tax Not Included)
+Dialogue: 0,0:06:57.37,0:06:58.76,italicstop,Teru,0000,0000,0000,,That's a lot!
+Dialogue: 0,0:06:58.76,0:07:01.63,Default,Higa,0000,0000,0000,,Huh? It's 48 million yen, right?
+Dialogue: 0,0:07:01.63,0:07:03.66,Default,Women,0000,0000,0000,,I read online that it's one million yen.
+Dialogue: 0,0:07:03.66,0:07:05.33,Default,Women,0000,0000,0000,,One hundred million yen!
+Dialogue: 0,0:07:05.33,0:07:06.61,italics,Teru,0000,0000,0000,,Oh, I get it...
+Dialogue: 0,0:07:06.98,0:07:10.86,italics,Teru,0000,0000,0000,,Yeah, I'm sure he's happy, then.
+Dialogue: 0,0:07:10.86,0:07:15.88,italics,Grandpa,0000,0000,0000,,Teeruu! Come back next year and \Nburn another Uchikabi for me!
+Dialogue: 0,0:07:17.51,0:07:20.98,Title,Midepisode Eyecatch,0000,0000,0000,,{\fs24\bord1.5\pos(368.6,226.4)\fade(0,1772)}OkiTsura
+Dialogue: 0,0:07:17.77,0:07:19.18,Default,All,0000,0000,0000,,OkiTsura!
+Dialogue: 0,0:07:22.06,0:07:25.02,sign_generic,Sign,0000,0000,0000,,{\c&H262725&\4c&H72695C&\b1\fnTimes New Roman\bord0\blur0.5\fs40\shad1\fade(235,0)\pos(320,125.111)}The Year 1976
+Dialogue: 0,0:07:22.94,0:07:25.01,italics,Narrator,0000,0000,0000,,A long time ago, or not that long ago...
+Dialogue: 0,0:07:25.35,0:07:29.39,italics,Narrator,0000,0000,0000,,There was an Okinawa soba \Nshop run by sisters.
+Dialogue: 0,0:07:29.40,0:07:31.03,sign_generic,Sign,0000,0000,0000,,{\c&H4A4245&\b1\fnGeorgia\fs32\bord0\blur0.5\frx0\fry30\pos(288.001,172.222)}Okinawa Soba Yamauchi
+Dialogue: 0,0:07:30.26,0:07:34.71,italics,Narrator,0000,0000,0000,,Then, one day, a man \Ncame from the mainland...
+Dialogue: 0,0:07:34.71,0:07:36.92,Default,Teru,0000,0000,0000,,Oh! Okinawa soba?
+Dialogue: 0,0:07:36.92,0:07:39.26,italics,Higa,0000,0000,0000,,He's so handsome!
+Dialogue: 0,0:07:39.54,0:07:42.83,sign_generic,Sign,0000,0000,0000,,{\c&HFCFDFC&\3c&H9175B9&\fnTimes New Roman\fs32\bord1\shad0.25\pos(329.778,86)\clip(146,56,160,86)\t(0,1190,\clip(146,56,515,86))\fade(0,1725)}Loves {\c&HEDD5BF&\3c&H7F6A95&}Uchinaa {\c&HE2ADFD&}Subamunugatai
+Dialogue: 0,0:07:50.36,0:07:53.67,Default,Teru,0000,0000,0000,,This Okinawa soba is so good!
+Dialogue: 0,0:07:53.67,0:07:58.16,Default,Teru,0000,0000,0000,,A light broth and three \Nslices of delicious meat...
+Dialogue: 0,0:08:01.61,0:08:03.68,italics,Narrator,0000,0000,0000,,Yes, this is...
+Dialogue: 0,0:08:04.48,0:08:09.21,italics,Narrator,0000,0000,0000,,a story of love and Okinawa soba!
+Dialogue: 0,0:08:11.36,0:08:12.36,Default,Teru,0000,0000,0000,,But...
+Dialogue: 0,0:08:13.71,0:08:16.18,Default,Teru,0000,0000,0000,,This isn't soba!
+Dialogue: 0,0:08:16.18,0:08:17.68,italics,Narrator,0000,0000,0000,,Except it's not.
+Dialogue: 0,0:08:18.57,0:08:20.40,top,Kyan,0000,0000,0000,,This is soba!
+Dialogue: 0,0:08:18.58,0:08:20.37,Uchinaaguchi_dark_blue,Sign,0000,0000,0000,,{\fs36\pos(320,240)}Kureesubadoo?
+Dialogue: 0,0:08:18.58,0:08:24.83,sign_generic,Sign,0000,0000,0000,,{\c&HFCFDFC&\3c&H9175B9&\b1\fnTimes New Roman\fs32\frz337.3\t(0,6235,\fs24)\move(318.222,76.223,125.222,68.444,21,6235)\frx18\fry12}Loves
+Dialogue: 0,0:08:18.58,0:08:24.83,sign_generic,Sign,0000,0000,0000,,{\c&HFDF3BA&\3c&H957B36&\b1\fnTimes New Roman\fs32\frz337.3\frx30\fry6\t(0,6235,\fs24)\move(408,168.667,177.778,159.111,0,6235)}Uchinaa {\c&H110A07&\3c&HFBECD7&}Subamunugatai
+Dialogue: 0,0:08:20.40,0:08:24.83,Default,Higa,0000,0000,0000,,The "love" in the title is flying away!
+Dialogue: 0,0:08:24.83,0:08:25.97,Default,Teru,0000,0000,0000,,Listen to me.
+Dialogue: 0,0:08:25.97,0:08:32.61,Default,Teru,0000,0000,0000,,You cannot call something "soba" unless \Nit contains at least 30% buckwheat flour!
+Dialogue: 0,0:08:32.61,0:08:36.90,Default,Teru,0000,0000,0000,,And this "Okinawa soba" \Ncontains not 30%, but...
+Dialogue: 0,0:08:37.49,0:08:39.11,Default,Teru,0000,0000,0000,,Zero percent!
+Dialogue: 0,0:08:40.59,0:08:44.60,Default,Teru,0000,0000,0000,,So you can no longer call it Okinawa soba!
+Dialogue: 0,0:08:44.60,0:08:46.60,Default,Kyan,0000,0000,0000,,Agijabyoi!
+Dialogue: 1,0:08:44.73,0:08:46.60,sign_generic,Sign,0000,0000,0000,,{\c&H65C1F2&\3c&H124C98&\b1\fs28\frz4.545\frx358\fry22\pos(233.777,244.222)\fade(270,0)}Agijabyoi!
+Dialogue: 0,0:08:44.73,0:08:46.60,sign_generic,Sign,0000,0000,0000,,{\c&H65C1F2&\3c&HD8E6F2&\bord4\b1\fs28\frz4.545\frx358\fry22\pos(233.777,244.222)\fade(270,0)}Agijabyoi!
+Dialogue: 0,0:08:46.60,0:08:52.04,italics,Narrator,0000,0000,0000,,And so the Fair Trade Committee \Nbanned the name "Okinawa soba,"
+Dialogue: 0,0:08:46.60,0:08:52.36,sign_generic,Sign,0000,0000,0000,,{\an1\c&H6908EB&\3c&HFAE2FD&\shad0.5\bord1.5\b1\fnTimes New Roman\pos(27.556,134)}Question:\NWhat is this?
+Dialogue: 0,0:08:49.61,0:08:52.36,sign_generic,Sign,0000,0000,0000,,{\an1\c&HC8AD43&\3c&HFEFEEF&\shad0.5\bord1.5\b1\fnTimes New Roman\pos(493.334,259.333)}Answer:\NOkinawa Soba
+Dialogue: 0,0:08:52.04,0:08:55.74,italics,Narrator,0000,0000,0000,,because it was almost 100% flour.
+Dialogue: 0,0:08:52.36,0:08:55.86,sign_generic,Sign,0000,0000,0000,,{\an1\c&HD8AC37&\3c&HFEFEEF&\shad0.5\bord1.5\b1\fnTimes New Roman\fs40\pos(208.001,90.444)}Answer:\NOkinawa Soba
+Dialogue: 0,0:08:55.86,0:08:58.62,sign_generic,Sign,0000,0000,0000,,{\an1\c&H7B22F4&\3c&HFEFEEF&\shad0.5\bord1.5\b1\fnTimes New Roman\fs18\pos(280.89,80.667)}The right answer {\c&H000000&}is "A {\c&H47D4E9&}yellow {\cH000000}Okinawan\Nnoodle dish made from flour that's been\Nrolled out and thinly sliced."
+Dialogue: 0,0:08:58.83,0:09:03.62,italics,Narrator,0000,0000,0000,,But then, the Okinawa Noodle Union rose up!
+Dialogue: 0,0:09:01.62,0:09:03.62,sign_generic,Sign,0000,0000,0000,,{\c&HF0B407&\b1\pos(320,32.667)\fade(942,0)}Let Okinawa Soba Live On!!
+Dialogue: 0,0:09:03.62,0:09:09.00,italics,Narrator,0000,0000,0000,,They tirelessly spread the\Nword that Okinawa soba
+Dialogue: 0,0:09:08.63,0:09:11.13,sign_generic,Sign,0000,0000,0000,,{\an1\c&HDEF9E0&\bord0\fnComic Sans MS\fs15\pos(380.445,53.111)}Okinawa Soba is\NSOUL FOOD
+Dialogue: 0,0:09:09.00,0:09:11.12,italics,Narrator,0000,0000,0000,,is a historic part of Okinawan food culture!
+Dialogue: 0,0:09:14.62,0:09:19.26,italics,Narrator,0000,0000,0000,,And on October 17, 1978,
+Dialogue: 0,0:09:14.63,0:09:19.26,sign_generic,Sign,0000,0000,0000,,{\c&HF8F9FF&\bord0\fnTimes New Roman\b1\fs36\pos(320,204)}October 17, 1978
+Dialogue: 0,0:09:19.26,0:09:23.93,italics,Narrator,0000,0000,0000,,use of the phrase "Real Okinawa Soba"\Nbecame permitted!
+Dialogue: 0,0:09:23.93,0:09:27.51,italics,Shisa,0000,0000,0000,,October 17th is Okinawa soba day!
+Dialogue: 0,0:09:23.97,0:09:27.52,sign_generic,Sign,0000,0000,0000,,{\c&H4D89F6&\bord1\shad0.25\b1\pos(320,228.222)\clip(305,207,320,232)\t(0,1323,\clip(168,207,478,232))}October 17th is {\c&H6CDDEB&}Okinawa soba day!
+Dialogue: 0,0:09:27.52,0:09:30.65,sign_generic,Sign,0000,0000,0000,,{\c&H2A2627&\3c&HE3F3F2&\b1\fnTimes New Roman\bord1.5\pos(278.222,143.777)\frz352.4\frx14\fry6}Gushina Soba Ai-chan
+Dialogue: 0,0:09:29.04,0:09:33.97,Default,Teru,0000,0000,0000,,So it's possible the name "Okinawa \Nsoba" might've disappeared, huh?
+Dialogue: 0,0:09:33.97,0:09:35.27,Default,Kyan,0000,0000,0000,,Yasayasa!
+Dialogue: 0,0:09:35.27,0:09:41.20,Default,Kyan,0000,0000,0000,,The name "Okinawa soba" carries \Na lot of meaning to Okinawans!
+Dialogue: 0,0:09:42.68,0:09:45.61,Default,Teru,0000,0000,0000,,I didn't know there was such \Ndrama behind Okinawa soba.
+Dialogue: 0,0:09:46.10,0:09:49.03,Default,Higa,0000,0000,0000,,Teeruu, want some kooreeguusu?
+Dialogue: 0,0:09:49.03,0:09:50.89,Default,Teru,0000,0000,0000,,Kooreeguusu?
+Dialogue: 0,0:09:51.49,0:09:55.05,Default,Kyan,0000,0000,0000,,It's a flavoring you always \Nput in Okinawa soba!
+Dialogue: 0,0:09:55.05,0:09:56.80,Default,Kyan,0000,0000,0000,,I love it!
+Dialogue: 0,0:09:58.50,0:10:00.51,italics,Teru,0000,0000,0000,,So Kyan-san likes it, too?
+Dialogue: 0,0:10:01.70,0:10:03.79,Default,Teru,0000,0000,0000,,Okay, I'll put some on, too!
+Dialogue: 1,0:10:02.26,0:10:02.64,sign_generic,Sign,0000,0000,0000,,{\c&H1B42D4&\3c&HFFFFFF&\bord1\b1\fnImpact\fs32\pos(151.2,313.911)}Pour
+Dialogue: 0,0:10:02.26,0:10:02.64,sign_generic,Sign,0000,0000,0000,,{\c&H1B42D4&\3c&H1606D8&\b1\bord3\fnImpact\fs32\pos(151.2,313.911)}Pour
+Dialogue: 1,0:10:02.64,0:10:02.97,sign_generic,Sign,0000,0000,0000,,{\c&H1B42D4&\3c&HFFFFFF&\bord1\b1\fnImpact\fs32\pos(505.6,297.911)}Pour
+Dialogue: 0,0:10:02.64,0:10:02.97,sign_generic,Sign,0000,0000,0000,,{\c&H1B42D4&\3c&H1606D8&\b1\bord3\fnImpact\fs32\pos(505.6,297.911)}Pour
+Dialogue: 1,0:10:02.97,0:10:03.31,sign_generic,Sign,0000,0000,0000,,{\c&H1B42D4&\3c&HFFFFFF&\bord1\b1\fnImpact\fs32\pos(158.4,313.911)}Pour
+Dialogue: 0,0:10:02.97,0:10:03.31,sign_generic,Sign,0000,0000,0000,,{\c&H1B42D4&\3c&H1606D8&\b1\bord3\fnImpact\fs32\pos(158.4,313.911)}Pour
+Dialogue: 1,0:10:03.31,0:10:03.68,sign_generic,Sign,0000,0000,0000,,{\c&H1B42D4&\3c&HFFFFFF&\bord1\b1\fnImpact\fs32\pos(490.4,297.111)}Pour
+Dialogue: 0,0:10:03.31,0:10:03.68,sign_generic,Sign,0000,0000,0000,,{\c&H1B42D4&\3c&H1606D8&\b1\bord3\fnImpact\fs32\pos(490.4,297.111)}Pour
+Dialogue: 1,0:10:03.68,0:10:04.06,sign_generic,Sign,0000,0000,0000,,{\c&H1B42D4&\3c&HFFFFFF&\bord1\b1\fnImpact\fs32\pos(165.6,310.711)}Pour
+Dialogue: 0,0:10:03.68,0:10:04.06,sign_generic,Sign,0000,0000,0000,,{\c&H1B42D4&\3c&H1606D8&\b1\bord3\fnImpact\fs32\pos(165.6,310.711)}Pour
+Dialogue: 0,0:10:05.80,0:10:09.17,Default,Teru,0000,0000,0000,,Wow! This is addicting!
+Dialogue: 0,0:10:10.58,0:10:12.30,Default,Teru,0000,0000,0000,,I'll put some more on!
+Dialogue: 0,0:10:12.30,0:10:14.47,Default,Higa,0000,0000,0000,,It'll get spicy if you put too much on.
+Dialogue: 0,0:10:14.47,0:10:16.06,Default,Teru,0000,0000,0000,,It's fine! It's fine!
+Dialogue: 0,0:10:16.06,0:10:18.41,Default,Teru,0000,0000,0000,,I always get the red spicy chicken wings!
+Dialogue: 0,0:10:20.02,0:10:22.58,Default,Teru,0000,0000,0000,,It's spicy! But it's good!
+Dialogue: 0,0:10:22.58,0:10:23.76,Default,Shimoji,0000,0000,0000,,Want some, Tetsu-san?
+Dialogue: 0,0:10:23.76,0:10:25.48,Default,Tetsu,0000,0000,0000,,No, I'm...
+Dialogue: 0,0:10:25.48,0:10:27.08,Default,Shimoji,0000,0000,0000,,Oh, right.
+Dialogue: 0,0:10:27.59,0:10:29.58,Default,Teru,0000,0000,0000,,That was so good...
+Dialogue: 0,0:10:29.82,0:10:31.56,Default,Kyan,0000,0000,0000,,Teeruu, mijinumee!
+Dialogue: 0,0:10:31.56,0:10:32.38,Default,Kyan,0000,0000,0000,,Uri!
+Dialogue: 0,0:10:32.75,0:10:33.83,Default,Teru,0000,0000,0000,,Thanks...
+Dialogue: 0,0:10:35.63,0:10:37.51,Default,Teru,0000,0000,0000,,Kyan-san...
+Dialogue: 0,0:10:40.31,0:10:43.74,Default,Teru,0000,0000,0000,,Thank you... for everything...
+Dialogue: 0,0:10:46.72,0:10:47.78,Default,Tetsu,0000,0000,0000,,He's...
+Dialogue: 0,0:10:49.03,0:10:50.73,Default,Tetsu,0000,0000,0000,,totally drunk.
+Dialogue: 0,0:10:55.11,0:10:56.98,memo,Sign,0000,0000,0000,,{\c&HF8FCF9&\bord0\fs40\pos(320,144)}Okinawa Memo 25
+Dialogue: 0,0:10:56.98,0:11:01.61,sign_generic,Sign,0000,0000,0000,,{\c&HEEEFE7&\bord0\move(119.112,288.667,119.111,-45,0,4630)}Island Chili Peppers
+Dialogue: 0,0:10:56.98,0:11:01.61,sign_generic,Sign,0000,0000,0000,,{\c&HEEEFE7&\bord0\move(500.445,352.667,500.445,20,0,4630)}Awamori (Minimum 60 Proof)
+Dialogue: 0,0:10:57.27,0:11:01.98,italics,Narrator,0000,0000,0000,,Kooreeguusu is made by soaking \Nisland chili peppers in Awamori.
+Dialogue: 0,0:10:59.82,0:11:01.99,sign_generic,Sign,0000,0000,0000,,{\c&HEEEFE7&\bord0\move(109.334,414.889,109.334,260,0,2170)}Let sit for 2-3 weeks,\Nready to use when\Npeppers turn amber
+Dialogue: 0,0:11:02.26,0:11:05.80,italics,Narrator,0000,0000,0000,,It varies from person to person, \Nbut more than two tablespoons
+Dialogue: 0,0:11:05.80,0:11:08.13,italics,Narrator,0000,0000,0000,,can make you fail a breathalyzer.
+Dialogue: 0,0:11:08.34,0:11:10.84,Default,Shisa,0000,0000,0000,,A small amount is fine!
+Dialogue: 0,0:11:10.84,0:11:13.93,Default,Tetsu,0000,0000,0000,,I came by car, so I'm not having any...
+Dialogue: 0,0:11:13.93,0:11:15.38,Default,Tetsu,0000,0000,0000,,Just in case.
+Dialogue: 0,0:11:15.38,0:11:19.31,top,Teru,0000,0000,0000,,Wonderful... That's so wonderful...
+Dialogue: 0,0:11:15.83,0:11:18.26,Default,Uema,0000,0000,0000,,Does that mean Teeruu is a weepy drunk?
+Dialogue: 0,0:11:18.26,0:11:20.60,Default,Uema,0000,0000,0000,,And he's also a lightweight?!
+Dialogue: 0,0:11:21.55,0:11:22.76,Default,Teru,0000,0000,0000,,Kyan-san!
+Dialogue: 0,0:11:23.54,0:11:28.31,Default,Teru,0000,0000,0000,,Thank you for always \Ntelling me about Okinawa!
+Dialogue: 0,0:11:28.31,0:11:30.90,top,Kyan,0000,0000,0000,,You're a little tipsy, huh?
+Dialogue: 0,0:11:28.81,0:11:30.81,Uchinaaguchi_dark_blue,Sign,0000,0000,0000,,{\fs36\pos(320,240)}Teeruu saa fuufuu shiteru nee!
+Dialogue: 0,0:11:30.90,0:11:33.77,Default,Kyan,0000,0000,0000,,You're making me blush!
+Dialogue: 0,0:11:33.77,0:11:36.19,Default,Teru,0000,0000,0000,,You're wonderful, Kyan-san!
+Dialogue: 0,0:11:36.19,0:11:40.17,Default,Teru,0000,0000,0000,,You're so kind, and your \NUchinaaguchi is so beautiful!
+Dialogue: 0,0:11:45.14,0:11:46.53,Default,Tetsu; Shimoji,0000,0000,0000,,She's legit blushing.
+Dialogue: 0,0:11:52.09,0:11:53.27,Default,Agena,0000,0000,0000,,Teeruu.
+Dialogue: 0,0:11:53.27,0:11:54.04,Default,Teru,0000,0000,0000,,Yes?
+Dialogue: 0,0:11:54.32,0:11:58.65,Default,Agena,0000,0000,0000,,And who is it who's always \Nteaching you that Uchinaaguchi?
+Dialogue: 0,0:11:57.84,0:11:59.05,sign_generic,Sign,0000,0000,0000,,{\c&HF3ED44&\3c&HBC8431&\b1\fnImpact\pos(376,47.778)\fade(63,0)}Twitch
+Dialogue: 0,0:11:59.27,0:12:00.50,Default,Higa,0000,0000,0000,,What are you—
+Dialogue: 0,0:12:00.50,0:12:03.76,Default,Agena,0000,0000,0000,,Shouldn't you thank her, too?
+Dialogue: 0,0:12:02.74,0:12:04.18,Default,Higa,0000,0000,0000,,Hey!
+Dialogue: 0,0:12:04.39,0:12:05.43,Default,Teru,0000,0000,0000,,Higa-san!
+Dialogue: 0,0:12:07.44,0:12:09.34,Default,Teru,0000,0000,0000,,Thank you for everything!
+Dialogue: 0,0:12:10.57,0:12:11.44,Default,Higa,0000,0000,0000,,Teeruu...
+Dialogue: 0,0:12:11.74,0:12:15.22,Default,Teru,0000,0000,0000,,You're always looking out for me...
+Dialogue: 0,0:12:15.97,0:12:17.81,Default,Higa,0000,0000,0000,,You're welcome...
+Dialogue: 0,0:12:17.81,0:12:21.80,Default,Teru,0000,0000,0000,,You're so wonderful, Higa-san!
+Dialogue: 0,0:12:22.17,0:12:23.80,Default,Higa,0000,0000,0000,,Calm down...
+Dialogue: 0,0:12:22.99,0:12:27.09,Default,Teru,0000,0000,0000,,Higa-san! Higa-san! Higa-san!
+Dialogue: 0,0:12:27.16,0:12:30.45,sign_generic,Sign,0000,0000,0000,,{\c&H0E0F0A&\3c&HF3F4F3&\b1\fs40\bord3\move(117.333,392.666,117.333,0,0,3290)}Hyaaah
+Dialogue: 0,0:12:27.52,0:12:31.94,italics,Narrator,0000,0000,0000,,The next day, Teeruu remembered nothing.
+Dialogue: 0,0:12:38.55,0:12:42.09,italics,Narrator,0000,0000,0000,,The hottest part of summer break...
+Dialogue: 0,0:12:44.37,0:12:47.30,italics,Narrator,0000,0000,0000,,Going to school in Okinawa \Nthese days is hell.
+Dialogue: 0,0:12:47.30,0:12:52.19,Default,Teru,0000,0000,0000,,On days like today, you want to \Nget a nice tan in your swimsuit.
+Dialogue: 0,0:12:52.19,0:12:53.05,Default,Kyan,0000,0000,0000,,Teeruu.
+Dialogue: 0,0:12:53.69,0:12:55.94,Default,Kyan,0000,0000,0000,,Uchinaa no teida...
+Dialogue: 0,0:12:55.94,0:12:58.69,Default,Kyan,0000,0000,0000,,Namiinee deeji sundoo!
+Dialogue: 0,0:12:58.56,0:13:02.07,sign_generic,Sign,0000,0000,0000,,{\c&H5918F4&\3c&HF0F8F4&\b1\fs36\bord3\blur1\pos(538.666,70.889)\frz317.5\fade(363,0)}Kwan!
+Dialogue: 0,0:12:59.19,0:13:02.07,italics,Teru,0000,0000,0000,,She's mad about something, \Nbut I don't know what she's saying!
+Dialogue: 0,0:13:02.46,0:13:04.74,italics,Teru,0000,0000,0000,,And what's with the sunglasses?
+Dialogue: 0,0:13:04.74,0:13:09.00,Default,Higa,0000,0000,0000,,"If you underestimate the Okinawan \Nsun, you'll get burnt," she says.
+Dialogue: 0,0:13:08.62,0:13:10.28,sign_generic,Sign,0000,0000,0000,,{\c&H57CBF3&\3c&H101D5A&\fnImpact\b1\fs40\bord3\pos(206.222,201.556)\fade(188,346)}Pop!
+Dialogue: 0,0:13:09.87,0:13:11.08,Default,Kyan,0000,0000,0000,,Nifee...
+Dialogue: 0,0:13:11.31,0:13:13.30,Default,Teru,0000,0000,0000,,Th-Thanks.
+Dialogue: 0,0:13:13.30,0:13:15.32,italics,Teru,0000,0000,0000,,She was worried about me, huh?
+Dialogue: 0,0:13:15.62,0:13:21.89,Default,Kyan,0000,0000,0000,,Teeruu, every year during the \Nhottest day of summer break,
+Dialogue: 0,0:13:21.89,0:13:24.59,Default,Kyan,0000,0000,0000,,tourists end up in the hospital.
+Dialogue: 0,0:13:24.87,0:13:27.70,Default,Teru,0000,0000,0000,,Oh, from sunstroke, right?
+Dialogue: 0,0:13:27.70,0:13:28.60,Default,Kyan,0000,0000,0000,,Yasaa.
+Dialogue: 0,0:13:28.60,0:13:30.72,Default,Kyan,0000,0000,0000,,Sunstroke and...
+Dialogue: 0,0:13:31.01,0:13:32.02,Default,Kyan,0000,0000,0000,,sunburn.
+Dialogue: 0,0:13:32.02,0:13:33.22,Default,Teru,0000,0000,0000,,Sunburn?!
+Dialogue: 0,0:13:33.22,0:13:34.98,sign_generic,Sign,0000,0000,0000,,{\c&HFFBDF9&\bord0.5\b1\fnImpact\fs36\pos(264,144.667)\frx350\fry352\frz15.81}O{\c&H895AEF&}ki{\c&H5251F5&}na{\c&H479DF4&}wa {\c&H40FFFA&}M{\c&H43FFCC&}e{\c&HE15E19&}m{\c&HD6019F&}o {\c&H40FFFA&}2{\c&H43FFCC&}6
+Dialogue: 0,0:13:34.98,0:13:42.98,sign_generic,Sign,0000,0000,0000,,{\c&HF1F4EC&\bord0\fade(271,0)\move(300.444,19.333,305.778,45.333,0,7987)}UV Index
+Dialogue: 0,0:13:34.98,0:13:42.98,sign_generic,Sign,0000,0000,0000,,{\c&HF1F4EC&\bord0\fade(271,0)\move(348.444,67.333,341.334,85.333,729,7987)}Naha
+Dialogue: 0,0:13:34.98,0:13:42.98,sign_generic,Sign,0000,0000,0000,,{\c&HE2A1E9&\bord0\fade(271,0)\move(340,110.333,338,125.333,729,7987)}Sapporo
+Dialogue: 0,0:13:34.98,0:13:42.98,sign_generic,Sign,0000,0000,0000,,{\c&HF1F4EC&\bord0\fade(271,0)\move(161.777,318,184.89,299.555,0,7987)}Month
+Dialogue: 0,0:13:34.98,0:13:42.98,sign_generic,Sign,0000,0000,0000,,{\an1\c&HF1F4EC&\bord0\fs15\fade(271,0)\move(436.444,353.556,435.557,332,0,7987)}Meteorological Bureau Data\NAverage Values from 2019–2023
+Dialogue: 1,0:13:35.31,0:13:39.86,italics,Narrator,0000,0000,0000,,Okinawa's UV index is about \Ntwice that of Sapporo.
+Dialogue: 0,0:13:39.86,0:13:42.98,italics,Narrator,0000,0000,0000,,At the beach, especially, \Nthe water reflects the sunlight,
+Dialogue: 0,0:13:42.98,0:13:47.99,sign_generic,Sign,0000,0000,0000,,{\c&H282B28&\bord0\frx0\fry340\frz356.5\move(385.777,72,353.778,72,0,4992)}Burn
+Dialogue: 0,0:13:42.98,0:13:47.99,sign_generic,Sign,0000,0000,0000,,{\c&H282B28&\bord0\frx0\fry340\frz356.5\move(485.333,81,455.111,81,0,4992)\s1}Sunburn{\s0}
+Dialogue: 0,0:13:43.27,0:13:47.98,italics,Narrator,0000,0000,0000,,and tourists end up in the hospital \Nnot for sunburns, but actual burns.
+Dialogue: 0,0:13:48.34,0:13:51.49,Default,Shisa,0000,0000,0000,,Protect your eyes with sunglasses!
+Dialogue: 0,0:13:51.75,0:13:55.50,Default,Higa,0000,0000,0000,,You've gotten a bit of a tan \Ncompared to when you first arrived.
+Dialogue: 0,0:13:55.50,0:13:57.24,Default,Teru,0000,0000,0000,,Huh? Really?
+Dialogue: 0,0:13:57.48,0:14:01.25,Default,Teru,0000,0000,0000,,Maybe soon I'll look like a real Okinawan!
+Dialogue: 0,0:14:02.58,0:14:04.13,top,Kyan,0000,0000,0000,,Right?
+Dialogue: 0,0:14:02.92,0:14:04.13,Uchinaaguchi_dark_blue,Sign,0000,0000,0000,,{\fs36\pos(320,240)}Yaruhajiyaa!
+Dialogue: 0,0:14:04.13,0:14:05.88,Default,Kyan,0000,0000,0000,,Yashiga Teeruu...
+Dialogue: 0,0:14:05.88,0:14:09.01,Default,Kyan,0000,0000,0000,,If you're an Okinawan who lives near the sea...
+Dialogue: 0,0:14:09.51,0:14:11.25,Default,Teru,0000,0000,0000,,Kyan-san, what are you...
+Dialogue: 0,0:14:11.25,0:14:13.65,Default,Kyan,0000,0000,0000,,You need to get shimazori tan lines!
+Dialogue: 0,0:14:16.76,0:14:18.94,Default,Teru,0000,0000,0000,,Hey, I can see...
+Dialogue: 1,0:14:16.77,0:14:19.52,sign_generic,Sign,0000,0000,0000,,{\c&H9DF6FB&\3c&H4CD6F7&\b1\fnImpact\fs40\bord3.5\move(148.445,126,241.778,126,0,2733)}Shine
+Dialogue: 0,0:14:16.77,0:14:19.52,sign_generic,Sign,0000,0000,0000,,{\c&H9DF6FB&\3c&HF3FFFE&\b1\fnImpact\fs40\bord8.5\move(148.445,126,241.778,126,0,2733)}Shine
+Dialogue: 0,0:14:19.52,0:14:22.52,sign_generic,Sign,0000,0000,0000,,{\c&HC762F5&\3c&H4C299C&\bord1\b1\fs24\pos(324.444,249.556)}Happy Smile as She Shows Off Her Tan
+Dialogue: 0,0:14:22.52,0:14:23.19,sign_generic,Sign,0000,0000,0000,,{\c&HFFFFFF&\3c&HFF83FE&\b1\fnTimes New Roman\fs40\bord3\frz10.66\frx2\fry340\pos(450.666,77.112)\fade(445,225)}Lust
+Dialogue: 0,0:14:22.52,0:14:23.19,sign_generic,Sign,0000,0000,0000,,{\c&HFFFFFF&\3c&HFF83FE&\b1\fnTimes New Roman\fs40\bord3\frz10.66\fade(445,225)\pos(47.999,127.779)\frx356\fry324}Lust
+Dialogue: 0,0:14:27.44,0:14:30.26,Default,Teru,0000,0000,0000,,Wow, you can really see the line!
+Dialogue: 0,0:14:30.26,0:14:31.53,Default,Kyan,0000,0000,0000,,Right?
+Dialogue: 0,0:14:31.53,0:14:33.03,memo,Sign,0000,0000,0000,,{\pos(320,75)}Okinawa Memo 27
+Dialogue: 0,0:14:31.53,0:14:33.03,memo,Sign,0000,0000,0000,,{\pos(320,192)}Shimazori
+Dialogue: 0,0:14:33.31,0:14:37.05,italics,Narrator,0000,0000,0000,,Okinawans' preferred footwear is shimazori.
+Dialogue: 0,0:14:37.04,0:14:42.29,sign_generic,Sign,0000,0000,0000,,{\c&H0B0F0F&\bord0\fnComic Sans MS\b1\fs24\move(233.778,92.222,124.444,119.111,0,5236)}Hard (White)
+Dialogue: 0,0:14:37.04,0:14:42.29,sign_generic,Sign,0000,0000,0000,,{\c&H0B0F0F&\bord0\fnComic Sans MS\b1\fs24\move(231.111,187.333,118.222,234.667,22,5236)}Soft (Colored)
+Dialogue: 0,0:14:37.36,0:14:42.29,italics,Narrator,0000,0000,0000,,They're basically beach sandals, \Nbut made from two parts.
+Dialogue: 0,0:14:42.29,0:14:46.05,italics,Narrator,0000,0000,0000,,On the top part, you can \Ncut out little designs.
+Dialogue: 0,0:14:42.29,0:14:46.05,sign_generic,Sign,0000,0000,0000,,{\c&H161016&\3c&HFFFEFF&\an7\b1\fnTimes New Roman\bord3.5\fs24}Make it with a cutter knife!
+Dialogue: 0,0:14:46.42,0:14:50.11,Default,Uena,0000,0000,0000,,Hiinaa, only kids get shimazori tan lines.
+Dialogue: 0,0:14:50.57,0:14:53.17,Default,Kyan,0000,0000,0000,,You mean you all don't have any?!
+Dialogue: 0,0:14:53.17,0:14:56.86,Default,Shimoji,0000,0000,0000,,We all wear our uniforms \Non weekdays, so no way.
+Dialogue: 0,0:14:56.86,0:14:58.06,top,Kyan,0000,0000,0000,,For real?!
+Dialogue: 0,0:14:56.95,0:14:58.06,Uchinaaguchi_dark_blue,Kyan,0000,0000,0000,,{\fs36\pos(320,240)}Yukushii?!
+Dialogue: 0,0:14:58.06,0:15:00.05,Default,Kyan,0000,0000,0000,,You have them, right, Kaanaa?!
+Dialogue: 0,0:14:59.81,0:15:02.06,sign_generic,Sign,0000,0000,0000,,{\c&H2AD2CE&\3c&H17393D&\b1\fnImpact\fs32\bord3\pos(158.222,68.222)\frz345.1\fade(150,0)}Freeze
+Dialogue: 0,0:15:00.42,0:15:02.05,Default,Higa,0000,0000,0000,,Um...
+Dialogue: 0,0:15:02.05,0:15:04.35,flashbacktop,Kyan (Young),0000,0000,0000,,My tan lines are better!
+Dialogue: 0,0:15:02.05,0:15:05.19,Default,Kyan,0000,0000,0000,,We used to get into arguments \Nover them when we were kids!
+Dialogue: 0,0:15:04.35,0:15:06.07,flashbacktop,Kyan,0000,0000,0000,,No, mine are better!
+Dialogue: 0,0:15:05.19,0:15:06.69,Default,Both,0000,0000,0000,,That's so dumb!
+Dialogue: 0,0:15:06.69,0:15:09.09,Default,Kyan,0000,0000,0000,,Kaanaa! Take your shoes off!
+Dialogue: 0,0:15:09.09,0:15:10.70,Default,Higa,0000,0000,0000,,Hiinaa!
+Dialogue: 0,0:15:10.70,0:15:13.28,Default,Kyan,0000,0000,0000,,Daadaadaa! Come on, show me!
+Dialogue: 0,0:15:13.28,0:15:14.75,Default,Higa,0000,0000,0000,,Why?!
+Dialogue: 0,0:15:16.72,0:15:18.46,Default,Higa,0000,0000,0000,,Hiinaa! Come on!
+Dialogue: 0,0:15:19.74,0:15:21.95,Default,Kyan,0000,0000,0000,,K-K...
+Dialogue: 0,0:15:23.24,0:15:27.46,Default,Kyan,0000,0000,0000,,Kaanaa's a grown-up now!
+Dialogue: 0,0:15:26.82,0:15:28.79,Default,Classmate A,0000,0000,0000,,Kaanaa's a grown-up?
+Dialogue: 0,0:15:28.79,0:15:31.09,Default,Classmate B,0000,0000,0000,,What happened over summer break?
+Dialogue: 0,0:15:32.04,0:15:35.34,italics,Narrator,0000,0000,0000,,When you grow up, you have fewer \Nopportunities to go barefoot,
+Dialogue: 0,0:15:35.34,0:15:37.91,italics,Narrator,0000,0000,0000,,so you wear shimazori less.
+Dialogue: 0,0:15:38.35,0:15:40.76,Default,Shisa,0000,0000,0000,,Kinda makes you sad...
+Dialogue: 0,0:15:38.60,0:15:40.60,sign_generic,Sign,0000,0000,0000,,{\c&H21242A&\bord0\blur0.5\fs15\fade(316,391)\frz17.61\move(53.2,92.4,96.8,72.8,0,1942)}Kinda makes\Nyou sad...
+Dialogue: 0,0:15:41.74,0:15:44.61,italics,Higa,0000,0000,0000,,Well, even if you try to block out the sun...
+Dialogue: 0,0:15:44.61,0:15:50.63,sign_generic,Sign,0000,0000,0000,,{\an1\4c&H9E909E&\b1\bord0\shad1.5\fs20\move(392.889,313.556,184,206.222,0,2898)}UV\NBlocker
+Dialogue: 0,0:15:44.61,0:15:50.63,sign_generic,Sign,0000,0000,0000,,{\an1\4c&H9E909E&\b1\bord0\shad1.5\fs20\move(198.222,336.667,53.333,219.555,20,2898)}Sunscreen
+Dialogue: 1,0:15:45.04,0:15:48.35,italics,Higa,0000,0000,0000,,Some people still get a tan.
+Dialogue: 0,0:15:47.65,0:15:52.99,sign_generic,Sign,0000,0000,0000,,{\c&HDCD96F&\3c&HBDB375&\b1\bord1\fs32\pos(327.111,70.889)\frz336.4\fade(233,0)}Sob
+Dialogue: 0,0:15:50.42,0:15:51.65,Default,Higa,0000,0000,0000,,OkiTsura!
+Dialogue: 0,0:15:50.61,0:15:52.99,Title,Midepisode Eyecatch,0000,0000,0000,,{\fs22\bord1.5\pos(240.6,284.4)}OkiTsura
+Dialogue: 0,0:15:55.37,0:15:56.92,Default,Kyan,0000,0000,0000,,Trees blowing in the wind...
+Dialogue: 0,0:15:57.64,0:15:59.38,Default,Kyan,0000,0000,0000,,Dark blue waves...
+Dialogue: 0,0:15:59.91,0:16:03.41,Default,Kyan,0000,0000,0000,,Gekkitsu flowers blooming...
+Dialogue: 0,0:16:03.75,0:16:04.91,Default,Kyan,0000,0000,0000,,Chun...
+Dialogue: 0,0:16:05.14,0:16:06.55,Default,Kyan,0000,0000,0000,,Chundo...
+Dialogue: 0,0:16:06.79,0:16:08.02,Default,Kyan,0000,0000,0000,,He's...
+Dialogue: 0,0:16:08.80,0:16:10.12,Default,Kyan,0000,0000,0000,,He's chun!
+Dialogue: 0,0:16:10.13,0:16:11.30,sign_generic,Sign,0000,0000,0000,,{\c&HFFFEFF&\bord0\b1\fs32\frz341\pos(108.444,204.222)\fade(150,0)}Flash!
+Dialogue: 0,0:16:11.53,0:16:14.56,Default,Higa,0000,0000,0000,,Oh, the typhoon? Yeah, that's a typhoon.
+Dialogue: 0,0:16:14.56,0:16:17.70,top,Kyan,0000,0000,0000,,Typhoon #5 is coming!
+Dialogue: 0,0:16:14.84,0:16:19.31,sign_generic,Sign,0000,0000,0000,,{\c&H020101&\b1\fnTimes New Roman\fs20\bord0\pos(320,295.778)\fade(320,0)}Chun = Come
+Dialogue: 0,0:16:15.55,0:16:17.43,Uchinaaguchi_dark_blue,Sign,0000,0000,0000,,{\fs36\pos(320,150)}Yasayaa! 5-goo guwaagachun!
+Dialogue: 0,0:16:17.70,0:16:19.30,italicstop,Teru,0000,0000,0000,,"Chun" is cute...
+Dialogue: 0,0:16:19.81,0:16:21.06,sign_generic,Sign,0000,0000,0000,,{\c&HCDBCFA&\3c&H453E57&\bord3\b1\fs32\pos(226.667,142)}Chun
+Dialogue: 1,0:16:19.81,0:16:21.06,sign_generic,Sign,0000,0000,0000,,{\c&HCDBCFA&\3c&HF1EEF8&\b1\bord1\fs32\pos(226.667,142)}Chun
+Dialogue: 0,0:16:19.81,0:16:21.06,sign_generic,Sign,0000,0000,0000,,{\c&HCDBCFA&\3c&H453E57&\bord3\b1\fs32\frz342.2\pos(411.556,154.444)}Chun
+Dialogue: 1,0:16:19.81,0:16:21.06,sign_generic,Sign,0000,0000,0000,,{\c&HCDBCFA&\3c&HF1EEF8&\b1\bord1\fs32\frz342.2\pos(411.556,154.444)}Chun
+Dialogue: 0,0:16:21.41,0:16:25.72,italics,Teru,0000,0000,0000,,This is my first Okinawan \Ntyphoon, so I'm kinda excited!
+Dialogue: 0,0:16:26.19,0:16:29.02,Default,Teru,0000,0000,0000,,Is it gonna be really big?
+Dialogue: 0,0:16:26.19,0:16:32.07,sign_generic,Sign,0000,0000,0000,,{\c&HCAD2D8&\bord0.25\shad0.25\pos(317.333,255.778)\frx12\fry2\frz1.558}Gushikawa Community Center
+Dialogue: 0,0:16:29.02,0:16:32.08,Default,Higa,0000,0000,0000,,No, it's supposed to go \Noff-course, so not really.
+Dialogue: 0,0:16:32.08,0:16:35.83,Default,Higa,0000,0000,0000,,It's going to be 960 hectopascals, I heard.
+Dialogue: 0,0:16:35.83,0:16:40.67,Default,Kyan,0000,0000,0000,,Last year's was crazy.\NIt was 950 hectopascals.
+Dialogue: 0,0:16:40.67,0:16:42.69,Default,Suzu,0000,0000,0000,,950 is crazy...
+Dialogue: 0,0:16:43.62,0:16:46.08,memo,Sign,0000,0000,0000,,{\an1\c&HF8FCF9&\3c&H000100&\bord2\fs15\pos(28,335)}Okinawa gets 7.4 typhoons\Non average a year, so\NOkinawans know how to\Nmeasure their size in\Nhectopascals.
+Dialogue: 0,0:16:43.62,0:16:46.08,memo,Sign,0000,0000,0000,,{\c&HF8FCF9&\bord0\fs20\pos(66,40)}Okinawa Memo 28
+Dialogue: 0,0:16:46.09,0:16:48.56,Default,Kids,0000,0000,0000,,We need to buy bread before they run out.
+Dialogue: 0,0:16:48.56,0:16:50.35,Default,Kids,0000,0000,0000,,And tuna and soomin noodles, too!
+Dialogue: 0,0:16:50.35,0:16:53.70,Default,Kids,0000,0000,0000,,Uh-oh! We'll be busy!
+Dialogue: 0,0:16:55.06,0:16:57.89,Default,Kyan,0000,0000,0000,,Aw, they're imitating their parents.
+Dialogue: 0,0:16:57.89,0:17:01.10,italics,Teru,0000,0000,0000,,But typhoons never actually hit.
+Dialogue: 0,0:17:01.37,0:17:05.48,Default,Suzu,0000,0000,0000,,Nee-nee! We need to hurry!
+Dialogue: 0,0:17:05.48,0:17:06.51,Default,Higa,0000,0000,0000,,Dakarane.
+Dialogue: 0,0:17:06.84,0:17:09.46,italics,Teru,0000,0000,0000,,Are the Higa sisters going to \Nstock up on something, too?
+Dialogue: 0,0:17:09.46,0:17:11.94,italics,Teru,0000,0000,0000,,They're both so mature.
+Dialogue: 0,0:17:11.94,0:17:13.36,Default,Higa,0000,0000,0000,,Let's go.
+Dialogue: 0,0:17:13.36,0:17:14.78,Default,Both,0000,0000,0000,,To the Tsutaya.
+Dialogue: 0,0:17:15.97,0:17:17.78,Default,Kyan,0000,0000,0000,,Teeruu, you didn't know?
+Dialogue: 0,0:17:18.60,0:17:23.01,Default,Kyan,0000,0000,0000,,Before a typhoon hits Okinawa, \Nthere are lines at the Tsutaya.
+Dialogue: 0,0:17:23.01,0:17:24.92,italics,Teru,0000,0000,0000,,Lines at the Tsutaya?!
+Dialogue: 0,0:17:24.87,0:17:26.50,memo,Sign,0000,0000,0000,,{\bord1\fs40\pos(320,117)}Okinawa Memo 29
+Dialogue: 0,0:17:26.51,0:17:31.21,italics,Narrator,0000,0000,0000,,Just before a typhoon hits Okinawa, \Nthe DVD rental places are packed.
+Dialogue: 0,0:17:31.51,0:17:35.49,italics,Narrator,0000,0000,0000,,Lately, you can watch most \Nthings on streaming services,
+Dialogue: 0,0:17:35.49,0:17:39.76,italics,Narrator,0000,0000,0000,,but DVDs can be watched during a \Npower outage, so they're still popular.
+Dialogue: 0,0:17:39.76,0:17:44.15,Default,Shisa,0000,0000,0000,,Even with the power out, you can \Nsee them on a portable DVD player!
+Dialogue: 0,0:17:40.01,0:17:40.14,sign_generic,Sign,0000,0000,0000,,{\c&HF9FAF8&\bord0\b1\fs14\pos(634.667,161.557)\frz345.1}Shisa's First Love
+Dialogue: 0,0:17:40.14,0:17:44.52,sign_generic,Sign,0000,0000,0000,,{\c&HF9FAF8&\bord0\b1\fs14\pos(552.889,99.334)\frx6\fry12\frz20.18}Shisa's First Love
+Dialogue: 0,0:17:45.95,0:17:48.90,Default,Teru,0000,0000,0000,,Is that bar really packed?
+Dialogue: 0,0:17:48.90,0:17:52.43,Default,Kyan,0000,0000,0000,,Bars get really packed on typhoon days, too.
+Dialogue: 0,0:17:52.88,0:17:56.86,Default,Higa,0000,0000,0000,,People who get off work 'cause of\Nthe typhoon are usually drinking.
+Dialogue: 0,0:17:56.86,0:18:00.28,Default,Teru,0000,0000,0000,,Okinawans really like their alcohol, huh?
+Dialogue: 0,0:18:00.28,0:18:03.93,Default,Men,0000,0000,0000,,Ee, Hiinaa! Kids need to be off the streets.
+Dialogue: 0,0:18:03.93,0:18:05.07,Default,Men,0000,0000,0000,,It's dangerous!
+Dialogue: 0,0:18:05.07,0:18:08.17,Default,Kyan,0000,0000,0000,,Hassa! You guys are getting drunk, though.
+Dialogue: 0,0:18:08.17,0:18:09.89,Default,Men,0000,0000,0000,,Don't go down to the beach.
+Dialogue: 0,0:18:09.89,0:18:13.05,Default,Kyan,0000,0000,0000,,I'm not going to the beach on a day like this!
+Dialogue: 0,0:18:13.05,0:18:16.40,Default,Teru,0000,0000,0000,,Okinawan typhoons seem like lots of fun!
+Dialogue: 0,0:18:17.25,0:18:18.65,Default,Kyan,0000,0000,0000,,Teeruu!
+Dialogue: 0,0:18:18.92,0:18:20.76,top,Kyan,0000,0000,0000,,Take care on your way home!
+Dialogue: 0,0:18:18.93,0:18:21.30,Uchinaaguchi_dark_blue,Sign,0000,0000,0000,,{\fs36\pos(320,240)}Kiichikitekeeraa!
+Dialogue: 0,0:18:21.30,0:18:25.31,sign_generic,Sign,0000,0000,0000,,{\c&H331510&\bord0\fnTimes New Roman\fs32\pos(409.778,210.444)}Nakamura
+Dialogue: 0,0:18:22.21,0:18:25.31,Default,Teru,0000,0000,0000,,Huh? You're still on Ishigaki Island, Dad?
+Dialogue: 0,0:18:25.64,0:18:26.86,Default,Teru,0000,0000,0000,,You're at a hotel?
+Dialogue: 0,0:18:27.87,0:18:31.05,Default,Teru,0000,0000,0000,,Oh, the typhoon shut down the airport.
+Dialogue: 0,0:18:32.07,0:18:33.81,Default,Teru,0000,0000,0000,,Yeah, I'm fine.
+Dialogue: 0,0:18:33.81,0:18:35.06,Default,Teru,0000,0000,0000,,Take care.
+Dialogue: 0,0:18:37.10,0:18:39.02,Default,Teru,0000,0000,0000,,I hope Dad'll be okay.
+Dialogue: 0,0:18:39.47,0:18:41.71,Default,Teru,0000,0000,0000,,Well, I guess he'll be fine if he's at a hotel.
+Dialogue: 0,0:18:42.91,0:18:46.84,italics,Teru,0000,0000,0000,,So it's just me at home today...
+Dialogue: 0,0:18:48.31,0:18:50.82,italics,Teru,0000,0000,0000,,Time to do {\i0}that{\i1}!
+Dialogue: 0,0:18:50.83,0:18:52.08,sign_generic,Sign,0000,0000,0000,,{\c&HF4FDF5&\3c&HA8652E&\b1\bord1.5\frz323.7\frx24\fry6\pos(554.666,204.223)}Lightly Salted
+Dialogue: 0,0:18:54.10,0:18:57.69,italics,Narrator,0000,0000,0000,,Teeruu's banquet is about to begin!
+Dialogue: 0,0:18:57.69,0:18:59.85,Default,Teru,0000,0000,0000,,Yes!
+Dialogue: 0,0:18:59.84,0:19:06.35,sign_generic,Sign,0000,0000,0000,,{\an1\c&HF5F6F2&\3c&H2B221A&\b1\pos(19.556,165.111)}Beautiful Class 3, No Class 4\N{\c&H06170A&\3c&H7FFF90&\b1}My dad's stuck on Ishigaki Island!\NHe can't come back home!\NBut he's fine! So I'm glad, yeah!\NOh, man... it's time for... a home party!\NA typhoon party!\NYay!
+Dialogue: 0,0:18:59.85,0:19:01.28,italics,Narrator,0000,0000,0000,,Allow me to explain!
+Dialogue: 0,0:19:01.28,0:19:06.35,italics,Narrator,0000,0000,0000,,On days when his dad doesn't come \Nhome, Teeruu gets a bit excited!
+Dialogue: 0,0:19:06.67,0:19:08.88,Default,Teru,0000,0000,0000,,I wonder what everyone else is up to.
+Dialogue: 0,0:19:08.88,0:19:11.65,Default,Teru,0000,0000,0000,,I guess I can have snacks for dinner tonight!
+Dialogue: 0,0:19:13.98,0:19:15.60,italics,Teru,0000,0000,0000,,No one's responding.
+Dialogue: 1,0:19:18.61,0:19:21.11,sign_generic,Sign,0000,0000,0000,,{\c&H6FFFCB&\3c&H5F796D&\bord0.5\b1\fs36\pos(157.333,48.667)}Lazy
+Dialogue: 0,0:19:18.61,0:19:21.11,sign_generic,Sign,0000,0000,0000,,{\c&H6FFFCB&\3c&HE8F0F1&\bord2\b1\fs36\pos(157.333,48.667)}Lazy
+Dialogue: 0,0:19:21.11,0:19:23.87,italics,Teru,0000,0000,0000,,I can be as lazy as I want,\Nand nobody gets mad...
+Dialogue: 0,0:19:23.87,0:19:26.03,italics,Teru,0000,0000,0000,,This is paradise.
+Dialogue: 0,0:19:26.36,0:19:31.01,italics,Teru,0000,0000,0000,,If I had everyone come over... \NI bet it'd be a lot of fun...
+Dialogue: 0,0:19:35.23,0:19:37.63,italics,Teru,0000,0000,0000,,Oh, I fell asleep.
+Dialogue: 0,0:19:40.27,0:19:42.38,italics,Teru,0000,0000,0000,,What's that sound?
+Dialogue: 0,0:19:46.06,0:19:47.68,Default,Teru,0000,0000,0000,,This is incredible!
+Dialogue: 0,0:19:47.68,0:19:49.27,Default,Teru,0000,0000,0000,,There are flying trees! Flying trees!
+Dialogue: 0,0:19:49.85,0:19:52.39,italics,Teru,0000,0000,0000,,Wait, this is bad...
+Dialogue: 0,0:19:53.30,0:19:54.27,Default,Teru,0000,0000,0000,,A power outage?!
+Dialogue: 0,0:19:54.27,0:19:56.56,Default,Teru,0000,0000,0000,,Why? There was no lightning.
+Dialogue: 0,0:19:57.33,0:19:58.81,Default,Teru,0000,0000,0000,,Is everyone okay?
+Dialogue: 0,0:19:59.28,0:20:02.03,sign_generic,Sign,0000,0000,0000,,{\c&H271D19&\3c&HF6F3EE&\blur1\fs15\frx16\fry0\frz14.57\pos(303.112,311.777)}Teeruu, you okay on your own?
+Dialogue: 0,0:19:59.28,0:20:02.03,sign_generic,Sign,0000,0000,0000,,{\c&H271D19&\3c&HF6F3EE&\blur1\fs15\frx16\fry0\frz14.57\pos(213.334,82.444)}Typhoons are an adventure, after all.
+Dialogue: 0,0:19:59.28,0:20:02.03,sign_generic,Sign,0000,0000,0000,,{\c&H271D19&\3c&HF6F3EE&\blur1\fs15\frx16\fry0\frz14.57\pos(251.557,113.555)}The Hachamecha is closing in!
+Dialogue: 0,0:19:59.28,0:20:02.03,sign_generic,Sign,0000,0000,0000,,{\c&H271D19&\3c&HF6F3EE&\blur1\fs15\frx16\fry0\frz14.57\pos(256,193.556)}Grandma's house is ready for the storm!
+Dialogue: 0,0:19:59.28,0:20:02.03,sign_generic,Sign,0000,0000,0000,,{\c&H271D19&\3c&HF6F3EE&\blur1\fs15\frx16\fry0\frz14.57\pos(222.223,246)}Great!
+Dialogue: 0,0:19:59.28,0:20:02.03,sign_generic,Sign,0000,0000,0000,,{\c&H271D19&\3c&HF6F3EE&\blur1\fs15\frx16\fry0\frz14.57\pos(238.223,281.555)}Now just wait it out.
+Dialogue: 0,0:19:59.28,0:20:02.03,sign_generic,Sign,0000,0000,0000,,{\c&H49392B&\3c&HF6F3EE&\bord0\fs15\frx16\fry0\frz13.88\pos(129.779,58.443)}Agnea
+Dialogue: 0,0:19:59.28,0:20:02.03,sign_generic,Sign,0000,0000,0000,,{\c&H49392B&\3c&HF6F3EE&\bord0\fs15\frx16\fry0\frz13.88\pos(192.001,338.443)}Hina
+Dialogue: 0,0:19:59.28,0:20:02.03,sign_generic,Sign,0000,0000,0000,,{\c&H271D19&\3c&HF6F3EE&\blur1\fs15\frx16\fry0\frz13.88\pos(256.89,28.221)}Teeruu looks like he's having fun lol
+Dialogue: 0,0:19:59.28,0:20:02.03,sign_generic,Sign,0000,0000,0000,,{\c&H271D19&\3c&HF6F3EE&\blur1\fs15\frx16\fry0\frz14.57\pos(310.223,144.666)}We just finished!
+Dialogue: 1,0:19:59.56,0:20:01.79,Default,Teru,0000,0000,0000,,Oh, there's a ton of messages.
+Dialogue: 0,0:20:02.18,0:20:03.21,italics,Teru,0000,0000,0000,,"Oh, no."
+Dialogue: 0,0:20:03.21,0:20:04.68,italics,Teru,0000,0000,0000,,"The power's out."
+Dialogue: 0,0:20:04.68,0:20:05.82,italics,Teru,0000,0000,0000,,"Is everyone okay"?
+Dialogue: 0,0:20:06.19,0:20:08.21,Default,Teru,0000,0000,0000,,Oh! My battery died!
+Dialogue: 0,0:20:08.21,0:20:09.40,Default,Teru,0000,0000,0000,,Why?!
+Dialogue: 0,0:20:09.96,0:20:11.31,Default,Teru,0000,0000,0000,,Gotta charge it...
+Dialogue: 0,0:20:12.15,0:20:13.93,Default,Teru,0000,0000,0000,,I can't! The power's out!
+Dialogue: 0,0:20:14.29,0:20:16.47,Default,Teru,0000,0000,0000,,And no water, either?!
+Dialogue: 0,0:20:16.47,0:20:18.00,Default,Teru,0000,0000,0000,,Then the toilet...
+Dialogue: 0,0:20:20.48,0:20:23.03,italics,Teru,0000,0000,0000,,How long is the power gonna be out?
+Dialogue: 0,0:20:23.03,0:20:24.66,italics,Teru,0000,0000,0000,,Didn't Kyan-san say...
+Dialogue: 0,0:20:25.52,0:20:30.81,flashback,Kyan,0000,0000,0000,,The typhoon two years ago knocked the \Npower out for five days. It was deeji!
+Dialogue: 0,0:20:30.81,0:20:33.68,flashback,Teru,0000,0000,0000,,Huh? The power goes out?
+Dialogue: 0,0:20:33.68,0:20:36.82,italics,Teru,0000,0000,0000,,Wait, is this gonna last until tomorrow?
+Dialogue: 0,0:20:37.12,0:20:39.20,italics,Teru,0000,0000,0000,,Am I in trouble?
+Dialogue: 0,0:20:39.57,0:20:42.94,italics,Teru,0000,0000,0000,,I thought it would be just a little bit \Nworse than the typhoons in Kanto,
+Dialogue: 0,0:20:42.94,0:20:43.96,italics,Teru,0000,0000,0000,,but I was wrong!
+Dialogue: 0,0:20:44.20,0:20:46.95,sign_generic,Sign,0000,0000,0000,,{\an8\c&H0100AB&\3c&HF5FEF7&\b1\fnTimes New Roman\fs40\t(0,1814,\fs36)\fade(0,1311)}Okinawa Memo 30
+Dialogue: 0,0:20:46.78,0:20:49.89,italics,Teru,0000,0000,0000,,I've never heard the wind get this loud!
+Dialogue: 0,0:20:50.18,0:20:53.17,italics,Narrator,0000,0000,0000,,Okinawan typhoons are bad.
+Dialogue: 0,0:20:53.17,0:20:58.94,italics,Narrator,0000,0000,0000,,The strongest typhoon ever recorded \Nin Tokyo had a wind speed of 46.7 m/s,
+Dialogue: 0,0:20:58.94,0:21:02.80,italics,Narrator,0000,0000,0000,,but Okinawa's highest recorded is 73.6 m/s.
+Dialogue: 0,0:21:03.22,0:21:07.46,italics,Narrator,0000,0000,0000,,It's strong enough to knock down many trees.
+Dialogue: 0,0:21:07.81,0:21:10.48,Default,Teru,0000,0000,0000,,F-For now, I'll use my flashlight...
+Dialogue: 0,0:21:12.26,0:21:13.50,Default,Teru,0000,0000,0000,,Something...
+Dialogue: 0,0:21:16.74,0:21:19.44,Default,Teru,0000,0000,0000,,Something's being dragged up there!
+Dialogue: 0,0:21:19.44,0:21:21.11,sign_generic,Sign,0000,0000,0000,,{\an1\c&H010301&\3c&HFDFFFD&\b1\fnTimes New Roman\fs22\pos(316.445,316.222)}On the top floor,\Nthat's what it\Nsounds like.
+Dialogue: 0,0:21:23.54,0:21:26.16,Default,Teru,0000,0000,0000,,What's that sound?
+Dialogue: 0,0:21:31.60,0:21:32.83,Default,Teru,0000,0000,0000,,Something was there!
+Dialogue: 0,0:21:32.83,0:21:34.88,Default,Teru,0000,0000,0000,,Something was there just now!
+Dialogue: 0,0:21:34.91,0:21:36.87,sign_generic,Sign,0000,0000,0000,,{\c&H171C07&\3c&HE6EAE9&\b1\fnImpact\fs40\frz338.5\fade(278,0)\move(529.777,139.333,340.444,139.333,0,1947)}Slam
+Dialogue: 0,0:21:35.23,0:21:36.87,sign_generic,Sign,0000,0000,0000,,{\c&H171C07&\3c&HE6EAE9&\b1\fnImpact\fs40\frz338.5\fade(250,0)\move(367.999,227.333,240,227.333,250,1627)}Slam
+Dialogue: 0,0:21:36.88,0:21:38.27,Default,Teru,0000,0000,0000,,Now what?
+Dialogue: 0,0:21:38.27,0:21:39.85,Default,Teru,0000,0000,0000,,What's that sound?!
+Dialogue: 0,0:21:42.75,0:21:44.46,Default,Teru,0000,0000,0000,,Is someone... here?
+Dialogue: 0,0:21:45.83,0:21:47.09,Default,Teru,0000,0000,0000,,Who could it be?
+Dialogue: 0,0:21:47.74,0:21:48.82,Default,Teru,0000,0000,0000,,Is it...
+Dialogue: 0,0:21:55.22,0:21:56.66,Default,Teru,0000,0000,0000,,Higa-san?!
+Dialogue: 0,0:23:26.03,0:23:41.04,Title,Title,0000,0000,0000,,{\fs40\t(0,15000,\fs24)\move(452,291.6,379.2,240,0,15000)}OkiTsura
+Dialogue: 0,0:23:26.51,0:23:28.56,Default,Kyan,0000,0000,0000,,Ai Teeruu! Hassamoo!
+Dialogue: 0,0:23:28.56,0:23:31.33,Default,Kyan,0000,0000,0000,,Chicchicchi! Chaganjuu ni naru wakesaa!
+Dialogue: 0,0:23:31.33,0:23:33.05,Default,Kyan,0000,0000,0000,,Yukushii! Daaru yonee!
+Dialogue: 0,0:23:33.05,0:23:34.96,Default,Kyan,0000,0000,0000,,Sonna hicchii! Yasayaa!
+Dialogue: 0,0:23:34.96,0:23:37.06,Default,Kyan,0000,0000,0000,,Daa matteyoo! Majunkamanaa!
+Dialogue: 0,0:23:37.06,0:23:38.04,Default,Kyan,0000,0000,0000,,Eehyaguwaa!
+Dialogue: 0,0:23:38.04,0:23:38.90,Default,Kyan,0000,0000,0000,,Hassa!
+Dialogue: 0,0:23:38.90,0:23:40.83,Default,Kyan,0000,0000,0000,,Agijabiyoo!
+

@@ -1,0 +1,410 @@
+[Script Info]
+Title: English (US)
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,75,75,20,1
+Style: DefaultItalics,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,-1,0,0,100,100,0,0,1,1.2,0.5,2,75,75,20,1
+Style: DefaultTop,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,8,75,75,20,1
+Style: DefaultItalicsTop,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,-1,0,0,100,100,0,0,1,1.2,0.5,8,75,75,20,1
+Style: Flashback,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,75,75,20,1
+Style: FlashbackItalics,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,-1,0,0,100,100,0,0,1,1.2,0.5,2,75,75,20,1
+Style: FlashbackTop,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,8,75,75,20,1
+Style: FlashbackItalicsTop,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,-1,0,0,100,100,0,0,1,1.2,0.5,8,75,75,20,1
+Style: Narration,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,-1,0,0,100,100,0,0,1,1.2,0.5,2,75,75,20,1
+Style: Signs,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,30,30,10,0
+Style: Signs_Boxed,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,3,0,0,8,30,30,10,0
+Style: Signs_PhoneW,Arial,18,&H00222222,&H000000FF,&H00F3F6F3,&H00000000,0,0,0,0,100,100,0,0,1,3,0,7,30,30,10,0
+Style: Signs_PhoneG,Arial,18,&H00253325,&H000000FF,&H0086FF84,&H00000000,0,0,0,0,100,100,0,0,1,3,0,7,30,30,10,0
+Style: Signs_BText,Times New Roman,20,&H001E2B4B,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,8,30,30,10,0
+Style: Signs_EpTitle,Times New Roman,20,&H004C556C,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,1,0,1,0,0,8,30,30,10,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.06,0:00:02.37,DefaultItalics,YUKI,0,0,0,,All right.
+Dialogue: 0,0:00:02.87,0:00:06.92,DefaultItalics,YUKI,0,0,0,,Time to make a sign language \Nguide for Itsuomi-san!
+Dialogue: 0,0:00:10.71,0:00:15.89,DefaultItalics,YUKI,0,0,0,,The day I realized that \Nthe emotion I felt for him was love...
+Dialogue: 0,0:00:16.05,0:00:18.39,Signs_PhoneW,SIGN,0,0,0,,{\fs16\fad(277,1)\frz359.4\pos(195,164)\c&H635A59&}If you want to learn sign language,\NI can teach you
+Dialogue: 0,0:00:16.05,0:00:18.39,Signs,SIGN,0,0,0,,{\b0\fs12\fad(277,1)\frz359.4\c&H5BC4C4&\pos(213,71)}Notes
+Dialogue: 0,0:00:18.72,0:00:21.68,Flashback,ITSUOMI,0,0,0,,Ooh... Thanks.
+Dialogue: 0,0:00:23.44,0:00:27.06,DefaultItalics,YUKI,0,0,0,,It'd be nice if I could hand it to him \Nwhen I visit the bar with Rin-chan.
+Dialogue: 0,0:00:27.06,0:00:29.14,DefaultItalics,YUKI,0,0,0,,But I need to figure out the right time.
+Dialogue: 0,0:00:29.14,0:00:31.60,DefaultItalics,YUKI,0,0,0,,If it seems like a bother, \NI'll put it away immediately.
+Dialogue: 0,0:00:32.46,0:00:33.15,DefaultItalics,YUKI,0,0,0,,Huh?
+Dialogue: 0,0:00:33.15,0:00:37.16,Signs,SIGN,0,0,0,,{\blur0.2\fs30\fnComic Sans MS\c&H343742&\frz8.534\fax-0.04\pos(434.5,137.5)}Thank you
+Dialogue: 0,0:00:33.96,0:00:37.16,DefaultItalics,YUKI,0,0,0,,Drawing sign language \Nis harder than I expected.
+Dialogue: 0,0:00:37.64,0:00:40.01,DefaultItalics,YUKI,0,0,0,,The right hand goes like this, so...
+Dialogue: 0,0:00:40.55,0:00:41.66,DefaultItalics,YUKI,0,0,0,,Hmm?
+Dialogue: 0,0:00:42.07,0:00:43.23,Default,YUKIMOM,0,0,0,,Yuki!
+Dialogue: 0,0:00:43.23,0:00:44.93,Default,YUKIMOM,0,0,0,,Sorry, but could you go get...
+Dialogue: 0,0:00:45.91,0:00:48.20,Default,YUKIMOM,0,0,0,,That's a peculiar dance.
+Dialogue: 0,0:02:21.03,0:02:22.51,Default,RIN,0,0,0,,Hello!
+Dialogue: 0,0:02:22.86,0:02:25.90,Default,KYOUYA,0,0,0,,Welcome. Have a seat wherever you like.
+Dialogue: 0,0:02:25.90,0:02:27.02,Default,RIN,0,0,0,,Thank you.
+Dialogue: 0,0:02:27.31,0:02:30.67,DefaultItalics,YUKI,0,0,0,,Rin-chan's less nervous than last time.
+Dialogue: 0,0:02:31.34,0:02:33.90,DefaultItalics,YUKI,0,0,0,,Meanwhile, I'm way more tense.
+Dialogue: 0,0:02:51.70,0:02:53.07,Default,RIN,0,0,0,,It's ringing.
+Dialogue: 0,0:02:55.50,0:02:57.30,Default,ITSUOMI,0,0,0,,What's that noise?
+Dialogue: 0,0:02:57.46,0:02:59.80,Signs,SIGN,0,0,0,,{\blur0.2\an7\fnComic Sans MS\c&H464C55&\pos(212,301)}The hearing aids give off feedback\Nwhen they're not worn snugly
+Dialogue: 0,0:03:00.13,0:03:01.87,Default,KYOUYA,0,0,0,,Huh...
+Dialogue: 0,0:03:01.87,0:03:04.68,Default,RIN,0,0,0,,Happens during class sometimes, too.
+Dialogue: 0,0:03:04.97,0:03:07.26,Signs,SIGN,0,0,0,,{\fad(235,1)\fs26\blur0.2\an8\fnComic Sans MS\c&H464C55&\frz10.69\fax0.05\pos(297.5,177)}How much can you hear right now?
+Dialogue: 0,0:03:08.28,0:03:11.79,DefaultItalics,YUKI,0,0,0,,I've never heard actual sounds before...
+Dialogue: 0,0:03:12.69,0:03:15.02,Signs,SIGN,0,0,0,,{\fs25\blur0.2\an7\fnComic Sans MS\c&H373F46&\pos(196.5,54)}It feels like all the sounds (?)\Nare mixed into one big mess
+Dialogue: 0,0:03:15.19,0:03:18.03,Signs,SIGN,0,0,0,,{\fad(442,1)\fs25\blur0.2\an7\fnComic Sans MS\c&H373F46&\pos(166,44.5)}I can't tell which sounds are coming from where, or what they are
+Dialogue: 0,0:03:19.08,0:03:20.35,Default,ITSUOMI,0,0,0,,From birth?
+Dialogue: 0,0:03:22.03,0:03:24.66,Signs,SIGN,0,0,0,,{\fad(525,1)\fs28\blur0.2\an7\fnComic Sans MS\c&H3B444B&\pos(133,27.5)}And I can't hear anything\Nwhen I take off my hearing aids
+Dialogue: 0,0:03:29.16,0:03:30.16,Default,KYOUYA,0,0,0,,Hey!
+Dialogue: 0,0:03:30.48,0:03:32.86,Default,KYOUYA,0,0,0,,Sorry about Itsu and all his questions.
+Dialogue: 0,0:03:32.86,0:03:34.94,Default,KYOUYA,0,0,0,,Here, clean all this up.
+Dialogue: 0,0:03:34.94,0:03:35.88,Default,ITSUOMI,0,0,0,,Sure.
+Dialogue: 0,0:03:36.94,0:03:40.64,Default,KYOUYA,0,0,0,,He always tries to get \Nall up in people's business.
+Dialogue: 0,0:03:40.64,0:03:44.05,Default,RIN,0,0,0,,Yeah, he does do that, doesn't he?
+Dialogue: 0,0:03:44.05,0:03:46.68,DefaultItalics,YUKI,0,0,0,,Is it interest? Or plain curiosity?
+Dialogue: 0,0:03:47.04,0:03:48.88,DefaultItalics,YUKI,0,0,0,,It makes me happy either way.
+Dialogue: 0,0:03:50.03,0:03:53.44,Default,RIN,0,0,0,,I wonder if being born overseas \Nhas something to do with it.
+Dialogue: 0,0:03:53.44,0:03:56.56,Default,KYOUYA,0,0,0,,Who knows? I think Itsu's \Na little unique regardless.
+Dialogue: 0,0:03:59.32,0:04:01.78,Signs,SIGN,0,0,0,,{\fad(525,1)\fs24\blur0.2\an7\fnComic Sans MS\c&H3B444B&\frz-16.39\fax-0.27\pos(324,163.5)}Sign Language Guide
+Dialogue: 0,0:04:00.31,0:04:01.78,Default,RIN,0,0,0,,A sign language guide?
+Dialogue: 0,0:04:02.31,0:04:04.66,Default,KYOUYA,0,0,0,,Did you make that, Yuki-chan?
+Dialogue: 0,0:04:04.66,0:04:07.76,Default,RIN,0,0,0,,Hey, can I see, too?
+Dialogue: 0,0:04:07.76,0:04:08.41,Default,KYOUYA,0,0,0,,Whoa!
+Dialogue: 0,0:04:08.41,0:04:12.45,Signs,SIGN,0,0,0,,{\fad(1,971)\alpha&H33&\an7\bord0\blur0.2\p1\c&HE7F5F5&\pos(474.5,20.5)\fscx149\fscy122}m 0 0 l 100 0 100 100 0 100
+Dialogue: 0,0:04:08.41,0:04:12.45,Signs,SIGN,0,0,0,,{\fad(1,971)\fs14\fnComic Sans MS\3c&HE7F5F5&\c&H9682D7&\pos(549.5,28.5)\bord2}Note: These are\N{\c&H7CA6DA&}right-handed{\c&H9682D7&} signs.\NIf you're {\c&H7CA6DA&}left-handed{\c&H9682D7&},\Nflip these {\c&H7CA6DA&}horizontally{\c&H9682D7&}!\N\N{\u1}Point!{\u0} It's recommended\Nto practice sign language\Nin front of a mirror!!
+Dialogue: 0,0:04:08.82,0:04:10.35,Default,RIN,0,0,0,,Oh, wow!
+Dialogue: 0,0:04:10.35,0:04:13.22,Default,KYOUYA,0,0,0,,That's so much info! Writing all this down \Nmust've been a lot of effort!
+Dialogue: 0,0:04:12.58,0:04:15.17,Signs,SIGN,0,0,0,,{\fad(1110,1)\fs18\fnComic Sans MS\c&H59636D&\3c&HDFEDED&\bord3\pos(313,32.5)\frz349.2}Finger Syllables Chart
+Dialogue: 0,0:04:13.22,0:04:15.17,Default,RIN,0,0,0,,The drawings are so cute!
+Dialogue: 0,0:04:15.50,0:04:17.95,Default,RIN,0,0,0,,Great job, Yuki!
+Dialogue: 0,0:04:18.67,0:04:20.34,Default,ITSUOMI,0,0,0,,My name...
+Dialogue: 0,0:04:20.34,0:04:21.23,Default,ITSUOMI,0,0,0,,"I"...
+Dialogue: 0,0:04:22.26,0:04:23.17,Default,ITSUOMI,0,0,0,,"Tsu"...
+Dialogue: 0,0:04:24.82,0:04:26.18,Default,ITSUOMI,0,0,0,,I don't get it.
+Dialogue: 0,0:04:26.81,0:04:28.10,Default,ITSUOMI,0,0,0,,Is this how you sign "tsu"?
+Dialogue: 0,0:04:28.10,0:04:30.06,DefaultItalics,YUKI,0,0,0,,Oh, "tsu" is...
+Dialogue: 0,0:04:36.41,0:04:39.86,DefaultItalics,YUKI,0,0,0,,Itsuomi-san's fingers are so long.
+Dialogue: 0,0:04:43.90,0:04:47.45,Default,ITSUOMI,0,0,0,,Wow, you're as red as the souvenir \NI got you from Laos.
+Dialogue: 0,0:04:47.45,0:04:48.70,DefaultItalics,YUKI,0,0,0,,That thing?!
+Dialogue: 0,0:04:49.42,0:04:50.70,Default,ITSUOMI,0,0,0,,Thanks for this.
+Dialogue: 0,0:04:51.11,0:04:53.31,Default,ITSUOMI,0,0,0,,Though I dunno if I'll use it.
+Dialogue: 0,0:04:53.31,0:04:54.16,DefaultItalics,YUKI,0,0,0,,What?!
+Dialogue: 0,0:04:54.16,0:04:55.58,Default,ITSUOMI,0,0,0,,I won't get it just with drawings.
+Dialogue: 0,0:04:56.46,0:04:58.96,Default,ITSUOMI,0,0,0,,Teach me in person, Yuki.
+Dialogue: 0,0:05:00.38,0:05:02.59,Default,ITSUOMI,0,0,0,,What signs do you use often?
+Dialogue: 0,0:05:03.09,0:05:06.97,Signs,SIGN,0,0,0,,{\fad(775,1)\fs36\fnComic Sans MS\c&H3C434B&\fax-0.3\frz352.4\pos(346,120)}Cute\N\NThank you
+Dialogue: 0,0:05:04.46,0:05:06.30,Default,ITSUOMI,0,0,0,,"Cute," huh?
+Dialogue: 0,0:05:08.38,0:05:10.04,DefaultItalics,YUKI,0,0,0,,Itsuomi-san's signing...
+Dialogue: 0,0:05:10.73,0:05:15.98,DefaultItalics,YUKI,0,0,0,,It feels reassuring, like it'll embrace \Nanything and everything in stride.
+Dialogue: 0,0:05:25.35,0:05:26.24,Default,ITSUOMI,0,0,0,,What's up?
+Dialogue: 0,0:05:28.24,0:05:31.79,Default,RIN,0,0,0,,Oh. Sudden contact can make \Nher jump, apparently.
+Dialogue: 0,0:05:31.79,0:05:32.76,Default,ITSUOMI,0,0,0,,Huh?
+Dialogue: 0,0:05:32.76,0:05:33.71,Default,ITSUOMI,0,0,0,,Sorry.
+Dialogue: 0,0:05:35.49,0:05:37.95,DefaultItalics,YUKI,0,0,0,,My heart is leaping out of my chest.
+Dialogue: 0,0:05:37.95,0:05:39.69,DefaultItalics,YUKI,0,0,0,,I hope they can't hear it.
+Dialogue: 0,0:05:39.17,0:05:45.51,Signs,SIGN,0,0,0,,{\fad(1857,1)\an9\fnComic Sans MS\c&H655860&\frz15.83\pos(357,106.5)}It's okay if it's you,\N\N\N\NItsuomi-san
+Dialogue: 0,0:05:40.90,0:05:45.51,DefaultItalics,YUKI,0,0,0,,There's a girl here who's \Nmadly in love with you.
+Dialogue: 0,0:05:46.13,0:05:51.37,DefaultItalics,YUKI,0,0,0,,What should I do, \Nnow that I've fallen for you?
+Dialogue: 0,0:05:54.00,0:05:56.14,Default,SHIN,0,0,0,,Yay!
+Dialogue: 0,0:05:57.34,0:05:58.73,Default,EMMA,0,0,0,,We're here.
+Dialogue: 0,0:05:59.12,0:06:00.96,Default,ITSUOMI,0,0,0,,How long have you been barhopping?
+Dialogue: 0,0:06:00.96,0:06:03.27,Default,SHIN,0,0,0,,This is only our second one.
+Dialogue: 0,0:06:05.93,0:06:07.19,Default,SHIN,0,0,0,,Sorry about that.
+Dialogue: 0,0:06:07.70,0:06:09.49,DefaultItalics,YUKI,0,0,0,,That gave me a start.
+Dialogue: 0,0:06:09.49,0:06:12.07,Default,EMMA,0,0,0,,You okay, Shinshin?
+Dialogue: 0,0:06:13.82,0:06:16.85,Default,EMMA,0,0,0,,Sowwy, did that stawtle you?
+Dialogue: 0,0:06:16.85,0:06:17.41,DefaultItalics,YUKI,0,0,0,,Whoa.
+Dialogue: 0,0:06:18.28,0:06:20.17,DefaultItalics,YUKI,0,0,0,,This girl's pretty.
+Dialogue: 0,0:06:20.63,0:06:22.50,DefaultItalics,YUKI,0,0,0,,Her hair's so silky.
+Dialogue: 0,0:06:22.50,0:06:26.50,Default,SHIN,0,0,0,,What the... You're so pwetty, miss.
+Dialogue: 0,0:06:26.50,0:06:28.92,Default,SHIN,0,0,0,,You in the market for a hairstyle change?
+Dialogue: 0,0:06:28.92,0:06:33.92,Default,EMMA,0,0,0,,Y'see, he's a really good stylist.
+Dialogue: 0,0:06:33.92,0:06:35.68,Default,SHIN,0,0,0,,You're laying it on thick!
+Dialogue: 0,0:06:36.20,0:06:40.10,DefaultItalics,YUKI,0,0,0,,Okay... I have no idea what they're saying.
+Dialogue: 0,0:06:40.10,0:06:44.06,Default,SHIN,0,0,0,,Short hair will probably look great on you.
+Dialogue: 0,0:06:44.41,0:06:50.18,Default,SHIN,0,0,0,,Or you could try a different color! \NMaybe some highlights, too?
+Dialogue: 0,0:06:50.18,0:06:50.61,Default,ITSUOMI,0,0,0,,Shin.
+Dialogue: 0,0:06:51.43,0:06:52.57,Default,ITSUOMI,0,0,0,,You're coming over here.
+Dialogue: 0,0:06:52.98,0:06:54.02,Default,ITSUOMI,0,0,0,,You too, Emma.
+Dialogue: 0,0:06:54.02,0:06:55.12,Default,EMMA,0,0,0,,Okay!
+Dialogue: 0,0:06:56.49,0:06:58.12,Default,ITSUOMI,0,0,0,,Sorry about that, Yuki.
+Dialogue: 0,0:06:58.56,0:07:02.48,DefaultItalics,YUKI,0,0,0,,Does he know him? Are they friends?
+Dialogue: 0,0:06:59.59,0:07:03.38,DefaultTop,ITSUOMI,0,0,0,,Take off your coats. And sit here.
+Dialogue: 0,0:07:03.85,0:07:05.63,DefaultTop,SHIN,0,0,0,,I'll have a beer, Itsu-kun.
+Dialogue: 0,0:07:05.63,0:07:07.46,DefaultTop,EMMA,0,0,0,,And I'll take a glass of red wine!
+Dialogue: 0,0:07:07.46,0:07:09.45,DefaultTop,ITSUOMI,0,0,0,,All you're getting is water, you drunks.
+Dialogue: 0,0:07:09.02,0:07:12.48,Default,KYOUYA,0,0,0,,They're Itsu's classmates from high school.
+Dialogue: 0,0:07:09.86,0:07:11.65,DefaultTop,SHIN,0,0,0,,Don't want water.
+Dialogue: 0,0:07:11.65,0:07:13.64,DefaultTop,EMMA,0,0,0,,Red wine!
+Dialogue: 0,0:07:12.48,0:07:13.64,Default,RIN,0,0,0,,Oh?
+Dialogue: 0,0:07:14.24,0:07:16.35,DefaultTop,SHIN,0,0,0,,Itsu-kun's such a meanie.
+Dialogue: 0,0:07:14.49,0:07:18.97,Default,KYOUYA,0,0,0,,The dude in the sunglasses is actually \Nthe cool, standoffish type when sober.
+Dialogue: 0,0:07:16.35,0:07:21.16,DefaultTop,SHIN,0,0,0,,Always acting like I'm some kind of alcoholic.\NI'm not drunk at all, okay?
+Dialogue: 0,0:07:19.90,0:07:22.80,DefaultItalics,YUKI,0,0,0,,Alcohol can be scary, huh?
+Dialogue: 0,0:07:24.15,0:07:28.15,Default,EMMA,0,0,0,,Hey, Itsu-kun, are you gonna be \Nsticking around for a while?
+Dialogue: 0,0:07:28.15,0:07:29.33,Default,ITSUOMI,0,0,0,,Why?
+Dialogue: 0,0:07:29.33,0:07:31.15,Default,EMMA,0,0,0,,I just wanna know!
+Dialogue: 0,0:07:31.50,0:07:34.36,Default,EMMA,0,0,0,,Why do you keep going \Nabroad at the drop of a hat?
+Dialogue: 0,0:07:34.62,0:07:36.97,DefaultItalics,YUKI,0,0,0,,Huh? She was really clinging to him.
+Dialogue: 0,0:07:37.37,0:07:39.87,DefaultItalics,YUKI,0,0,0,,I get that she may be drunk,
+Dialogue: 0,0:07:40.55,0:07:43.69,DefaultItalics,YUKI,0,0,0,,but even then, the way she's looking at him...
+Dialogue: 0,0:07:44.30,0:07:47.20,Default,RIN,0,0,0,,Wha? Why now?!
+Dialogue: 0,0:07:47.20,0:07:48.21,Default,KYOUYA,0,0,0,,What's wrong?
+Dialogue: 0,0:07:48.21,0:07:52.70,Default,RIN,0,0,0,,My mom just texted me, \N"I'm at your place, Rin."
+Dialogue: 0,0:07:52.70,0:07:55.49,Default,RIN,0,0,0,,Sorry, Yuki, I gotta go.
+Dialogue: 0,0:07:55.49,0:07:57.64,Default,RIN,0,0,0,,Yuki? Yuki?
+Dialogue: 0,0:07:58.47,0:08:00.39,DefaultItalics,YUKI,0,0,0,,What are they to each other?
+Dialogue: 0,0:08:03.26,0:08:05.45,Default,KYOUYA,0,0,0,,Did you say you're from Fukuoka, Rin-chan?
+Dialogue: 0,0:08:05.97,0:08:07.95,DefaultTop,KYOUYA,0,0,0,,I couldn't tell from your accent at all.
+Dialogue: 0,0:08:07.95,0:08:13.03,DefaultTop,RIN,0,0,0,,Well, I tried really hard to fix it \Nover my first year here.
+Dialogue: 0,0:08:09.45,0:08:11.15,DefaultItalics,YUKI,0,0,0,,It's eating away at me.
+Dialogue: 0,0:08:13.50,0:08:15.16,DefaultItalics,YUKI,0,0,0,,She's clinging to him again?!
+Dialogue: 0,0:08:15.16,0:08:17.14,Default,RIN,0,0,0,,Whoa, what's with them?
+Dialogue: 0,0:08:17.14,0:08:17.92,Default,KYOUYA,0,0,0,,Huh?
+Dialogue: 0,0:08:18.46,0:08:20.12,Default,KYOUYA,0,0,0,,Oh, Emma-chan?
+Dialogue: 0,0:08:20.74,0:08:22.87,Signs_PhoneW,SIGN,0,0,0,,{\fad(155,1)\pos(410.5,66)}Are those two going out?
+Dialogue: 0,0:08:26.97,0:08:30.16,Default,KYOUYA,0,0,0,,They're not going out. Just friends.
+Dialogue: 0,0:08:30.56,0:08:33.38,Default,KYOUYA,0,0,0,,I don't think there's any chance they'll \Nget together in the future, either.
+Dialogue: 0,0:08:33.38,0:08:35.25,Default,RIN,0,0,0,,Huh? Why's that?
+Dialogue: 0,0:08:35.63,0:08:38.68,Default,KYOUYA,0,0,0,,That's not something I should be telling you.
+Dialogue: 0,0:08:39.38,0:08:41.77,DefaultItalics,YUKI,0,0,0,,Hearing that just makes me feel
+Dialogue: 0,0:08:42.10,0:08:46.27,DefaultItalics,YUKI,0,0,0,,like their relationship is a special one.
+Dialogue: 0,0:08:47.92,0:08:48.89,Default,KYOUYA,0,0,0,,Yuki-chan?
+Dialogue: 0,0:08:49.62,0:08:52.77,Default,KYOUYA,0,0,0,,I think he's serious about \Nlearning sign language.
+Dialogue: 0,0:08:52.77,0:08:54.06,Default,KYOUYA,0,0,0,,Teach him, okay?
+Dialogue: 0,0:08:54.06,0:08:56.58,Default,ITSUOMI,0,0,0,,Kyou, where's the wine opener?
+Dialogue: 0,0:08:56.58,0:08:58.01,Default,KYOUYA,0,0,0,,Coming.
+Dialogue: 0,0:08:59.13,0:09:01.29,Default,KYOUYA,0,0,0,,Bye. Feel free to come back anytime.
+Dialogue: 0,0:09:04.95,0:09:08.29,DefaultItalics,YUKI,0,0,0,,"Be careful... on your way home."
+Dialogue: 0,0:09:13.30,0:09:17.88,DefaultItalics,YUKI,0,0,0,,I should trust what the boss says \Nabout his relationship with that girl.
+Dialogue: 0,0:09:17.88,0:09:22.86,Default,RIN,0,0,0,,Man, I had a fun time \Nchatting with him tonight!
+Dialogue: 0,0:09:22.86,0:09:26.31,Default,RIN,0,0,0,,I gotta put my best foot forward so that \Nthings with Kyouya-san go smoothly.
+Dialogue: 0,0:09:26.31,0:09:27.95,Default,RIN,0,0,0,,Right, Yuki?
+Dialogue: 0,0:09:32.53,0:09:37.96,DefaultItalics,YUKI,0,0,0,,At some point, my race had \Nalready begun. I just didn't know it.
+Dialogue: 0,0:09:38.64,0:09:42.91,DefaultItalics,YUKI,0,0,0,,I should put my best foot \Nforward, too. I want to.
+Dialogue: 0,0:09:48.33,0:09:51.34,Signs_PhoneW,SIGN,0,0,0,,{\fs10\pos(25,20)}I had lots of fun, too!\NYou two make the place\Na lot brighter just with\Nyour presence.\NHope you have a good\Nday at college tomorrow.
+Dialogue: 0,0:09:48.33,0:09:51.34,Signs_PhoneG,SIGN,0,0,0,,{\an9\fs10\pos(178,90)}Thank you, Kyouya-san!\NHope you have a good\Nday at work, too!
+Dialogue: 0,0:09:48.33,0:09:51.34,Signs_PhoneG,SIGN,0,0,0,,{\fnComic Sans MS\an9\bord2\b1\fs12\c&HBF8F5E&\3c&HFAFBFF&\pos(177,129)}Good night
+Dialogue: 0,0:09:48.33,0:09:51.34,Signs_PhoneG,SIGN,0,0,0,,{\fnComic Sans MS\an7\bord2\b1\fs12\c&H9D9A9E&\3c&HFAFBFF&\pos(25,147)}Night~
+Dialogue: 0,0:09:56.09,0:09:59.34,Signs_PhoneG,SIGN,0,0,0,,{\fs12\frz28.29\fax0.1\pos(279,143)}Thanks for last night.\N\hI'd be happy to teach\N\h\hyou sign language\N\h\hagain anytime.
+Dialogue: 0,0:09:56.09,0:09:59.34,Signs_PhoneW,SIGN,0,0,0,,{\fs12\frz28.29\fax0.1\pos(207,219.5)}Sure
+Dialogue: 0,0:09:56.09,0:09:59.34,Signs_PhoneW,SIGN,0,0,0,,{\fs12\frz28.29\fax0.1\pos(230.5,254.5)}Night
+Dialogue: 0,0:09:56.09,0:09:59.34,Signs_PhoneG,SIGN,0,0,0,,{\fs12\frz28.29\fax0.1\pos(364,223.5)}Good night
+Dialogue: 0,0:10:31.85,0:10:33.62,DefaultItalics,YUKI,0,0,0,,It's been four days.
+Dialogue: 0,0:10:33.62,0:10:37.57,DefaultItalics,YUKI,0,0,0,,I haven't texted Itsuomi-san or met him.
+Dialogue: 0,0:10:37.57,0:10:39.76,DefaultItalics,YUKI,0,0,0,,Maybe he's overseas again.
+Dialogue: 0,0:10:41.06,0:10:42.59,DefaultItalics,YUKI,0,0,0,,Or maybe...
+Dialogue: 0,0:10:45.05,0:10:46.65,DefaultItalics,YUKI,0,0,0,,I won't let it eat away at me!
+Dialogue: 0,0:10:49.39,0:10:51.14,Signs_PhoneW,SIGN,0,0,0,,{\frz16.44\fax0.08\pos(169.5,69)}Night
+Dialogue: 0,0:10:49.39,0:10:51.14,Signs_PhoneG,SIGN,0,0,0,,{\frz16.44\fax0.08\pos(341,62.5)}Good night
+Dialogue: 0,0:10:49.39,0:10:51.14,Signs_PhoneW,SIGN,0,0,0,,{\frz16.44\fax0.08\pos(177.5,156)}Hello\NAre you in Japan?
+Dialogue: 0,0:10:51.19,0:10:52.15,Signs_PhoneW,SIGN,0,0,0,,{\fad(105,1)\frz16.44\fax0.08\c&HEAE5DF&\3c&H9C968C&\pos(254.5,43)}Today
+Dialogue: 0,0:10:51.23,0:10:52.15,Signs_PhoneG,SIGN,0,0,0,,{\fad(65,1)\frz16.44\fax0.08\pos(318,50.5)}Hello\NAre you in Japan?
+Dialogue: 0,0:10:52.45,0:10:54.24,DefaultItalics,YUKI,0,0,0,,I texted him...
+Dialogue: 0,0:10:54.24,0:10:55.95,DefaultItalics,YUKI,0,0,0,,I hope that was okay.
+Dialogue: 0,0:10:57.90,0:10:59.57,Signs_PhoneW,SIGN,0,0,0,,{\bord4\fs25\frz16.03\pos(147.5,58.5)}I'm at the laundromat\Nnear college now
+Dialogue: 0,0:10:57.90,0:10:59.60,DefaultItalics,YUKI,0,0,0,,He replied instantly!
+Dialogue: 0,0:10:59.57,0:11:01.28,Signs_PhoneW,SIGN,0,0,0,,{\fad(109,1)\bord4\fs25\frz16.03\pos(157,92)}Want to meet up?\NOr do you not?
+Dialogue: 0,0:11:06.62,0:11:07.37,Default,YUKIMOM,0,0,0,,Oh?
+Dialogue: 0,0:11:09.78,0:11:11.16,Default,YUKIMOM,0,0,0,,Are you going out?
+Dialogue: 0,0:11:11.86,0:11:13.13,Default,YUKIMOM,0,0,0,,"For a bit"?
+Dialogue: 0,0:11:13.78,0:11:15.79,Default,YUKIMOM,0,0,0,,Be home by curfew!
+Dialogue: 0,0:11:16.41,0:11:19.63,DefaultItalics,YUKI,0,0,0,,I have less than two hours.
+Dialogue: 0,0:11:20.05,0:11:23.89,DefaultItalics,YUKI,0,0,0,,I've never met anyone out at this time.
+Dialogue: 0,0:11:24.21,0:11:25.63,DefaultItalics,YUKI,0,0,0,,This is a first!
+Dialogue: 0,0:11:28.93,0:11:29.82,Default,OUSHI,0,0,0,,Hey!
+Dialogue: 0,0:11:29.82,0:11:31.06,DefaultItalics,YUKI,0,0,0,,Ow!
+Dialogue: 0,0:11:31.93,0:11:34.02,DefaultItalics,YUKI,0,0,0,,Tissues? Why?
+Dialogue: 0,0:11:34.02,0:11:36.06,Default,OUSHI,0,0,0,,Where are you going at this hour?!
+Dialogue: 0,0:11:34.06,0:11:37.82,Signs,SIGN,0,0,0,,{\fs24\fnGeorgia\an4\c&H4D272A&\3c&H98327E&\bord2\blur2\frz288.3\move(436.5,96.5,318,-260)\iclip(m 421 361 l 413 135 430 111 453 101 490 109 510 133 506 165 570 360)}screeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+Dialogue: 0,0:11:36.06,0:11:37.82,DefaultItalics,YUKI,0,0,0,,O-O-O-Oushi-kun?!
+Dialogue: 0,0:11:39.27,0:11:41.95,DefaultItalics,YUKI,0,0,0,,I gotta go. See you.
+Dialogue: 0,0:11:43.74,0:11:46.54,DefaultItalics,YUKI,0,0,0,,How many packs of tissues does he have?!
+Dialogue: 0,0:11:46.54,0:11:50.02,DefaultItalics,OUSHI,0,0,0,,What, you meeting someone right now?
+Dialogue: 0,0:11:50.02,0:11:51.71,DefaultItalics,YUKI,0,0,0,,Yeah, why?
+Dialogue: 0,0:11:53.59,0:11:55.46,DefaultItalics,OUSHI,0,0,0,,It's not some guy, is it?
+Dialogue: 0,0:11:56.89,0:11:57.88,Default,OUSHI,0,0,0,,Wha?!
+Dialogue: 0,0:11:58.29,0:12:01.14,DefaultItalics,OUSHI,0,0,0,,He called you out this late?
+Dialogue: 0,0:12:01.14,0:12:04.89,DefaultItalics,YUKI,0,0,0,,I told my mom I'm going out. \NI'll be home by curfew, too.
+Dialogue: 0,0:12:05.64,0:12:07.89,Default,OUSHI,0,0,0,,Is it that silver-haired dude?
+Dialogue: 0,0:12:10.12,0:12:12.51,DefaultItalics,OUSHI,0,0,0,,Meeting him alone is a bad idea.
+Dialogue: 0,0:12:13.04,0:12:16.56,DefaultItalics,OUSHI,0,0,0,,He's probably just having fun \Nmessing with you.
+Dialogue: 0,0:12:16.56,0:12:19.36,DefaultItalics,YUKI,0,0,0,,Don't talk about him like that.
+Dialogue: 0,0:12:20.49,0:12:22.36,DefaultItalics,OUSHI,0,0,0,,If that ain't it...
+Dialogue: 0,0:12:22.69,0:12:25.86,Default,OUSHI,0,0,0,,He's just jerking himself off \Nover how nice he is!
+Dialogue: 0,0:12:27.77,0:12:30.62,DefaultItalics,YUKI,0,0,0,,My race has already begun.
+Dialogue: 0,0:12:31.14,0:12:34.19,DefaultItalics,YUKI,0,0,0,,And now that it has, I won't look back.
+Dialogue: 0,0:13:11.14,0:13:12.09,Default,ITSUOMI,0,0,0,,Want a drink?
+Dialogue: 0,0:13:12.57,0:13:14.56,Default,ITSUOMI,0,0,0,,Oh, no need to pay me back.
+Dialogue: 0,0:13:17.59,0:13:21.29,Default,ITSUOMI,0,0,0,,Yuki, do you have 10 yen on you? \NI want a drink, too.
+Dialogue: 0,0:13:21.92,0:13:23.67,Signs,SIGN,0,0,0,,{\fnTimes New Roman\bord2\c&H65CEC8&\3c&H46715A&\fax0.2\fry20\pos(297,49)\frz342}Green Tea
+Dialogue: 0,0:13:21.92,0:13:23.67,Signs,SIGN,0,0,0,,{\bord2\c&HD8F4FE&\fry30\fay0.05\fax-0.05\3c&H2E95EA&\pos(319,301)}Hot
+Dialogue: 0,0:13:25.30,0:13:26.28,Default,ITSUOMI,0,0,0,,Thanks.
+Dialogue: 0,0:13:27.42,0:13:29.69,Default,ITSUOMI,0,0,0,,Do you want this? Or do you not?
+Dialogue: 0,0:13:29.69,0:13:31.30,Default,ITSUOMI,0,0,0,,Think it's worth around 10 yen.
+Dialogue: 0,0:13:31.80,0:13:33.90,Default,ITSUOMI,0,0,0,,Can't really use it in Japan, though.
+Dialogue: 0,0:13:34.81,0:13:36.31,DefaultItalics,YUKI,0,0,0,,I've never seen this before.
+Dialogue: 0,0:13:36.98,0:13:39.18,DefaultItalics,YUKI,0,0,0,,Which country is it from?
+Dialogue: 0,0:13:40.06,0:13:42.02,Signs_PhoneG,SIGN,0,0,0,,{\fad(155,1)\pos(40,75.5)}Kuna. I got it in Croatia
+Dialogue: 0,0:13:42.45,0:13:45.32,Default,ITSUOMI,0,0,0,,Wanna see some others? Or do you not?
+Dialogue: 0,0:13:45.57,0:13:49.49,Signs_PhoneG,SIGN,0,0,0,,{\fs20\fad(155,142)\pos(389,198.5)}You have more?
+Dialogue: 0,0:13:47.15,0:13:49.49,Signs_PhoneG,SIGN,0,0,0,,{\fs20\fad(155,142)\pos(462.5,257)}I'd love to see!
+Dialogue: 0,0:13:49.32,0:13:51.95,Signs_PhoneW,SIGN,0,0,0,,{\fs20\fad(155,1)\pos(62,154.5)}Well, I don't have any\Non me right now
+Dialogue: 0,0:13:50.82,0:13:51.95,Signs_PhoneW,SIGN,0,0,0,,{\fs20\fad(155,1)\pos(61.5,257.5)}But some other time, sure
+Dialogue: 0,0:13:55.70,0:13:57.21,Signs_PhoneG,SIGN,0,0,0,,{\fs20\fad(155,1)\pos(453,136)}By the way
+Dialogue: 0,0:13:57.46,0:14:00.21,Signs_PhoneG,SIGN,0,0,0,,{\bord4\fs25\fad(155,1)\pos(305,182)}Why do you go\Noverseas so often?
+Dialogue: 0,0:13:59.03,0:14:00.21,Default,ITSUOMI,0,0,0,,Oh...
+Dialogue: 0,0:14:00.58,0:14:01.84,Signs_PhoneG,SIGN,0,0,0,,{\fs20\fad(155,1)\pos(298,194)}I'll tell you when\Nwe're a little closer
+Dialogue: 0,0:14:01.84,0:14:04.59,Signs_PhoneG,SIGN,0,0,0,,{\fs20\pos(298,194)\clip(m 281 182 l 396 183 390 196 377 209 363 220 353 241 276 242)}I'll tell you when\Nwe're a little closer
+Dialogue: 0,0:14:01.90,0:14:04.59,DefaultItalics,YUKI,0,0,0,,He doesn't feel like explaining, huh?!
+Dialogue: 0,0:14:05.96,0:14:06.72,Signs_PhoneG,SIGN,0,0,0,,{\fad(155,1)\fs30\3c&H8AFF8C&\frz19.49\fax0.35\pos(181.5,208)}I want us to be closer
+Dialogue: 0,0:14:10.78,0:14:12.10,Default,ITSUOMI,0,0,0,,You're so cute.
+Dialogue: 0,0:14:12.10,0:14:16.00,DefaultItalics,YUKI,0,0,0,,That's the sign I taught him last time.
+Dialogue: 0,0:14:17.48,0:14:21.48,Signs_PhoneG,SIGN,0,0,0,,{\fs20\fad(155,1)\pos(367,100.5)}There are several different\Ngestures for "cute."
+Dialogue: 0,0:14:17.77,0:14:20.88,DefaultItalics,YUKI,0,0,0,,There are several different \Ngestures for "cute."
+Dialogue: 0,0:14:20.88,0:14:21.48,Default,ITSUOMI,0,0,0,,Mmm.
+Dialogue: 0,0:14:22.09,0:14:23.48,DefaultItalics,YUKI,0,0,0,,Such as "cute,"
+Dialogue: 0,0:14:24.06,0:14:26.23,DefaultItalics,YUKI,0,0,0,,and "cute."
+Dialogue: 0,0:14:26.23,0:14:29.48,Default,ITSUOMI,0,0,0,,Wow... Any others?
+Dialogue: 0,0:14:31.26,0:14:32.57,DefaultItalics,YUKI,0,0,0,,Well...
+Dialogue: 0,0:14:33.29,0:14:35.74,DefaultItalics,YUKI,0,0,0,,It's, uh...
+Dialogue: 0,0:14:35.74,0:14:39.50,Signs_PhoneW,SIGN,0,0,0,,{\fs14\bord2\pos(249.5,138)}Patting the head
+Dialogue: 0,0:14:36.18,0:14:39.50,DefaultItalics,YUKI,0,0,0,,The thing you always do...
+Dialogue: 0,0:14:44.36,0:14:47.38,Default,ITSUOMI,0,0,0,,The world of sign language is fascinating.
+Dialogue: 0,0:14:51.62,0:14:53.92,Default,ITSUOMI,0,0,0,,When I first met you
+Dialogue: 0,0:14:54.64,0:14:57.14,Default,ITSUOMI,0,0,0,,and I saw you signing,
+Dialogue: 0,0:14:57.85,0:15:01.90,Default,ITSUOMI,0,0,0,,it felt like the world I'd lived in so far \Nhad been flipped upside down.
+Dialogue: 0,0:15:03.15,0:15:05.90,Default,ITSUOMI,0,0,0,,I used to live overseas,
+Dialogue: 0,0:15:06.46,0:15:09.77,Default,ITSUOMI,0,0,0,,and I naturally gained an interest \Nin cultures and languages.
+Dialogue: 0,0:15:10.74,0:15:13.82,Default,ITSUOMI,0,0,0,,They became my driving force in life,
+Dialogue: 0,0:15:14.47,0:15:16.88,Default,ITSUOMI,0,0,0,,and I kept looking at goals \Nfar away in the distance.
+Dialogue: 0,0:15:17.81,0:15:21.16,Default,ITSUOMI,0,0,0,,But you helped me realize \Nthat there were things close by, too.
+Dialogue: 0,0:15:25.14,0:15:27.91,DefaultItalics,YUKI,0,0,0,,Huh? Was he saying something?
+Dialogue: 0,0:15:27.91,0:15:29.85,Default,ITSUOMI,0,0,0,,Do you want to get to know me better?
+Dialogue: 0,0:15:31.97,0:15:35.22,Signs_PhoneG,SIGN,0,0,0,,{\fs18\fad(155,183)\pos(59,188)}Yes! I want us to be closer,\Nmuch more than now
+Dialogue: 0,0:15:34.41,0:15:35.98,Default,ITSUOMI,0,0,0,,What's the sign for "more"?
+Dialogue: 0,0:15:43.45,0:15:44.75,DefaultItalics,YUKI,0,0,0,,More.
+Dialogue: 0,0:15:47.30,0:15:48.57,DefaultItalics,YUKI,0,0,0,,More...
+Dialogue: 0,0:15:50.09,0:15:51.19,DefaultItalics,YUKI,0,0,0,,and more...
+Dialogue: 0,0:15:52.14,0:15:53.45,DefaultItalics,YUKI,0,0,0,,and more...
+Dialogue: 0,0:15:53.45,0:15:54.35,DefaultItalics,YUKI,0,0,0,,and mo—
+Dialogue: 0,0:16:07.70,0:16:10.42,Default,ITSUOMI,0,0,0,,Okay, I hear ya.
+Dialogue: 0,0:16:13.26,0:16:18.93,DefaultItalics,YUKI,0,0,0,,While he holds my hands, I feel like \NI'm dancing upon the palm of his.
+Dialogue: 0,0:16:19.56,0:16:23.94,DefaultItalics,YUKI,0,0,0,,His carefree attitude only makes \Nmy heart race even more.
+Dialogue: 0,0:16:25.02,0:16:25.88,DefaultItalics,YUKI,0,0,0,,Wha?
+Dialogue: 0,0:16:26.55,0:16:27.84,DefaultItalics,YUKI,0,0,0,,Why?
+Dialogue: 0,0:16:28.86,0:16:30.83,Default,ITSUOMI,0,0,0,,Du bist süß.
+Dialogue: 0,0:16:40.84,0:16:44.08,DefaultItalics,YUKI,0,0,0,,H-He's messing with me to see how I'll react?!
+Dialogue: 0,0:16:45.50,0:16:49.59,DefaultItalics,YUKI,0,0,0,,But that's fine, as long as it makes him smile.
+Dialogue: 0,0:16:50.92,0:16:57.21,DefaultItalics,YUKI,0,0,0,,Itsuomi-san's fingers hold on to me, \Nas though to say they won't let me go.
+Dialogue: 0,0:16:57.93,0:17:01.74,DefaultItalics,YUKI,0,0,0,,And all I can do is cling on to them tight.
+Dialogue: 0,0:17:02.49,0:17:05.63,DefaultItalics,YUKI,0,0,0,,It's almost painful, \Nbut it still doesn't feel real.
+Dialogue: 0,0:17:07.24,0:17:10.76,DefaultItalics,YUKI,0,0,0,,A little over an hour until curfew.
+Dialogue: 0,0:17:11.99,0:17:15.95,DefaultItalics,YUKI,0,0,0,,The snow falling outside seemed \Nto freeze in place for a moment,
+Dialogue: 0,0:17:16.74,0:17:18.81,DefaultItalics,YUKI,0,0,0,,but that was only wishful thinking on my part.
+Dialogue: 0,0:17:24.76,0:17:26.83,Default,ITSUOMI,0,0,0,,Still snowing, huh?
+Dialogue: 0,0:17:27.62,0:17:28.88,Signs_PhoneG,SIGN,0,0,0,,{\fs18\fad(155,1)\pos(134.5,105.5)}I love the snow
+Dialogue: 0,0:17:32.14,0:17:33.72,Default,ITSUOMI,0,0,0,,Is that the sign for snow?
+Dialogue: 0,0:17:34.46,0:17:36.01,Default,ITSUOMI,0,0,0,,I love it too, just like you.
+Dialogue: 0,0:17:36.01,0:17:42.01,Signs,SIGNS,0,0,0,,{\blur0.2\fs30\fnArial Black\c&H8AF1CE&\fax-0.1\pos(209.5,7)}I love it just like you
+Dialogue: 0,0:17:36.35,0:17:39.20,DefaultItalics,YUKI,0,0,0,,I know he's not talking about loving me!
+Dialogue: 0,0:17:39.78,0:17:41.26,Default,ITSUOMI,0,0,0,,What's the sign language for "love"?
+Dialogue: 0,0:17:45.92,0:17:48.32,Default,ITSUOMI,0,0,0,,This? I'll use it someday.
+Dialogue: 0,0:17:48.32,0:17:49.18,DefaultItalics,YUKI,0,0,0,,Huh?!
+Dialogue: 0,0:17:52.44,0:17:54.53,Signs_PhoneG,SIGN,0,0,0,,{\fad(155,1)\pos(345,62)}On whom?
+Dialogue: 0,0:17:52.89,0:17:54.53,Default,ITSUOMI,0,0,0,,Oh, I mean, like,
+Dialogue: 0,0:17:55.04,0:17:57.03,Default,ITSUOMI,0,0,0,,"I love traveling" and stuff.
+Dialogue: 0,0:17:57.03,0:18:03.54,Signs,SIGN,0,0,0,,{\fs16\bord4\c&HB0F0EC&\3c&H4AAEED&\pos(368.5,30)}Clean  {\3c&H5190E3&}Easy  {\3c&H6766EA&}Convenient     {\c&H338EB1&\3c&H42D6DD&\bord2}From washing to drying, non-stop!!
+Dialogue: 0,0:17:57.03,0:18:03.54,Signs,SIGN,0,0,0,,{\fs36\bord2\fnArial Black\c&HCCB4AA&\3c&HE2F5F6&\pos(361.5,111)}Laundromat
+Dialogue: 0,0:17:59.16,0:18:01.36,Default,ITSUOMI,0,0,0,,I'll walk you. Which way to your home?
+Dialogue: 0,0:18:15.58,0:18:17.30,DefaultItalics,YUKI,0,0,0,,The pedestrian side...
+Dialogue: 0,0:18:18.07,0:18:19.28,Default,ITSUOMI,0,0,0,,Don't get run over.
+Dialogue: 0,0:18:23.30,0:18:26.62,DefaultItalics,YUKI,0,0,0,,It may feel like he's got me \Nwrapped around his fingers,
+Dialogue: 0,0:18:26.62,0:18:29.20,DefaultItalics,YUKI,0,0,0,,but right now, he makes me feel safe.
+Dialogue: 0,0:18:29.78,0:18:34.27,DefaultItalics,YUKI,0,0,0,,Anyone would fall for him \Nif he treated them this way.
+Dialogue: 0,0:18:36.57,0:18:39.99,Signs_PhoneG,SIGN,0,0,0,,{\fad(155,1)\pos(121,68.5)}Is the lady who came\Nto your bar the other\Nnight your girlfriend?
+Dialogue: 0,0:18:37.53,0:18:38.19,Default,ITSUOMI,0,0,0,,Hm?
+Dialogue: 0,0:18:39.13,0:18:39.99,Default,ITSUOMI,0,0,0,,Who?
+Dialogue: 0,0:18:42.70,0:18:45.70,Signs_PhoneG,SIGN,0,0,0,,{\fad(155,1)\pos(150.5,29)}Two people came in really\Ndrunk, and the guy with her\Nwas wearing sunglasses
+Dialogue: 0,0:18:43.69,0:18:45.70,Default,ITSUOMI,0,0,0,,Oh, them?
+Dialogue: 0,0:18:46.18,0:18:49.42,DefaultItalics,YUKI,0,0,0,,Why are you supposed to make \Neye contact at times like these?
+Dialogue: 0,0:18:49.42,0:18:51.23,DefaultItalics,YUKI,0,0,0,,It's almost cruel.
+Dialogue: 0,0:18:54.49,0:18:57.38,Default,ITSUOMI,0,0,0,,I don't have a girlfriend. \NEmma's just a friend.
+Dialogue: 0,0:18:59.34,0:19:00.38,DefaultItalics,YUKI,0,0,0,,But...
+Dialogue: 0,0:19:01.10,0:19:03.66,DefaultItalics,YUKI,0,0,0,,I'm sure she thinks differently.
+Dialogue: 0,0:19:05.10,0:19:06.14,Default,ITSUOMI,0,0,0,,How about you?
+Dialogue: 0,0:19:06.64,0:19:10.67,Default,ITSUOMI,0,0,0,,What about that guy I saw you \Nsigning happily with at college?
+Dialogue: 0,0:19:11.07,0:19:12.15,DefaultItalics,YUKI,0,0,0,,Wait...
+Dialogue: 0,0:19:12.94,0:19:15.02,DefaultItalics,YUKI,0,0,0,,He saw us back then?
+Dialogue: 0,0:19:15.27,0:19:19.11,Signs_PhoneG,SIGN,0,0,0,,{\fad(155,155)\pos(87.5,72.5)}Just a childhood friend
+Dialogue: 0,0:19:17.03,0:19:19.15,Signs_PhoneG,SIGN,0,0,0,,{\fad(155,155)\pos(85.5,225)}We just somehow ended up\Ngoing to the same school\Nand college
+Dialogue: 0,0:19:19.11,0:19:22.66,Signs_PhoneG,SIGN,0,0,0,,{\fad(155,1)\pos(83.5,231.5)}He picked up sign language\Nfrom his older sister,\Nwho was learning it
+Dialogue: 0,0:19:19.83,0:19:22.66,Default,ITSUOMI,0,0,0,,Huh... When was that?
+Dialogue: 0,0:19:22.91,0:19:26.66,Signs_PhoneG,SIGN,0,0,0,,{\fad(155,1)\pos(184.5,201.5)}The first thing he ever\Nsigned to me was\N"You fool!" It was back\Nin 2nd grade.
+Dialogue: 0,0:19:22.94,0:19:24.91,FlashbackItalics,OUSHI,0,0,0,,You fool!
+Dialogue: 0,0:19:28.30,0:19:29.15,Default,ITSUOMI,0,0,0,,Oh.
+Dialogue: 0,0:19:29.66,0:19:33.37,Signs_PhoneG,SIGN,0,0,0,,{\fad(155,1)\pos(379.5,138.5)}We usually don't ever interact.
+Dialogue: 0,0:19:31.61,0:19:33.66,Default,ITSUOMI,0,0,0,,Enough of this topic.
+Dialogue: 0,0:19:33.66,0:19:35.67,DefaultItalics,YUKI,0,0,0,,Whimsical as ever, I see.
+Dialogue: 0,0:19:35.67,0:19:36.00,Signs_PhoneG,SIGN,0,0,0,,{\fad(1,97)\fs20\3c&HAEFC94&\frz11.6\pos(139.5,127)}We usually don't ever interact.
+Dialogue: 0,0:19:35.96,0:19:37.55,Signs_PhoneG,SIGN,0,0,0,,{\fad(193,1)\fs20\3c&HAEFC94&\frz11.6\pos(174.5,151.5)}When can I see you next?
+Dialogue: 0,0:19:38.55,0:19:42.30,Default,ITSUOMI,0,0,0,,Hmm... Rockin' Robin is closed on Mondays.
+Dialogue: 0,0:19:44.44,0:19:46.80,Default,ITSUOMI,0,0,0,,Let me guess. Does that mean "promise"?
+Dialogue: 0,0:19:57.27,0:19:57.57,Signs,SIGN,0,0,0,,{\bord2\fs30\fnComic Sans MS\c&HE5D3EB&\3c&HC58CBE&\pos(346.5,80)}swing
+Dialogue: 0,0:19:57.69,0:19:57.98,Signs,SIGN,0,0,0,,{\bord2\fs30\fnComic Sans MS\c&HE6DDFD&\3c&HC990C0&\pos(525,141.5)}swing
+Dialogue: 0,0:19:58.11,0:19:58.40,Signs,SIGN,0,0,0,,{\bord2\fs30\fnComic Sans MS\c&HE5D8F4&\3c&HCA97C8&\pos(147.5,21)}swing
+Dialogue: 0,0:19:58.52,0:19:58.82,Signs,SIGN,0,0,0,,{\bord2\fs30\fnComic Sans MS\c&HE5D8F4&\3c&HCA97C8&\pos(563,33.5)}swing
+Dialogue: 0,0:19:58.94,0:19:59.23,Signs,SIGN,0,0,0,,{\bord2\fs30\fnComic Sans MS\c&HE3D7FA&\3c&HCA91C5&\pos(86.5,93.5)}swing
+Dialogue: 0,0:19:59.36,0:19:59.61,Signs,SIGN,0,0,0,,{\bord2\fs30\fnComic Sans MS\c&HE3D7FA&\3c&HCA91C5&\pos(553,212.5)}swing
+Dialogue: 0,0:20:05.58,0:20:06.57,Default,ITSUOMI,0,0,0,,Let's go home.
+Dialogue: 0,0:20:11.14,0:20:13.36,DefaultItalics,YUKI,0,0,0,,Snow fills the sky above.
+Dialogue: 0,0:20:13.91,0:20:16.10,DefaultItalics,YUKI,0,0,0,,It blows with the wind,
+Dialogue: 0,0:20:16.10,0:20:19.05,DefaultItalics,YUKI,0,0,0,,just like my heart letting off steam right now.
+Dialogue: 0,0:20:20.04,0:20:22.36,DefaultItalics,YUKI,0,0,0,,How childish can I be?
+Dialogue: 0,0:20:23.46,0:20:25.36,DefaultItalics,YUKI,0,0,0,,I don't want to say goodbye.
+Dialogue: 0,0:20:32.71,0:20:34.80,Default,ITSUOMI,0,0,0,,Uh, how long have you been there?
+Dialogue: 0,0:20:34.80,0:20:36.90,Default,EMMA,0,0,0,,Just got here. And I bought some booze.
+Dialogue: 0,0:20:37.69,0:20:40.15,Default,EMMA,0,0,0,,Itsu-kun, let me stay the night.
+Dialogue: 0,0:20:43.68,0:20:46.43,Default,ITSUOMI,0,0,0,,I only let you stay last time \Nbecause Shin was there, too.
+Dialogue: 0,0:20:46.43,0:20:47.82,Default,EMMA,0,0,0,,I know that.
+Dialogue: 0,0:20:50.98,0:20:54.31,Default,EMMA,0,0,0,,You get where I'm going with this, don't you?
+Dialogue: 0,0:20:54.31,0:20:55.79,Default,ITSUOMI,0,0,0,,Get off of me.
+Dialogue: 0,0:21:01.51,0:21:02.57,Default,ITSUOMI,0,0,0,,Come in, I guess.
+Dialogue: 0,0:21:08.26,0:21:10.30,Default,EMMA,0,0,0,,What'll you have?
+Dialogue: 0,0:21:10.30,0:21:11.14,Default,ITSUOMI,0,0,0,,I'm good.
+Dialogue: 0,0:21:11.14,0:21:12.24,Default,EMMA,0,0,0,,Huh?
+Dialogue: 0,0:21:12.24,0:21:14.89,Default,ITSUOMI,0,0,0,,Feel free to use whatever.
+Dialogue: 0,0:21:15.26,0:21:18.02,Default,ITSUOMI,0,0,0,,Spare key's by the entrance. \NDo not give it to Shin.
+Dialogue: 0,0:21:18.02,0:21:19.15,Default,EMMA,0,0,0,,Wait!
+Dialogue: 0,0:21:21.16,0:21:23.17,Default,EMMA,0,0,0,,Where are you going?
+Dialogue: 0,0:21:23.17,0:21:26.58,Default,ITSUOMI,0,0,0,,It's late and it's snowing, so stay inside.
+Dialogue: 0,0:21:26.58,0:21:28.91,Default,EMMA,0,0,0,,Are you that put off by my showing up?
+Dialogue: 0,0:21:29.61,0:21:31.41,Default,ITSUOMI,0,0,0,,Don't pull this crap anymore.
+Dialogue: 0,0:21:31.41,0:21:32.99,Default,EMMA,0,0,0,,What...
+Dialogue: 0,0:21:33.32,0:21:35.70,Default,EMMA,0,0,0,,I'm only doing this because it's you!
+Dialogue: 0,0:21:35.70,0:21:36.65,Default,ITSUOMI,0,0,0,,Emma.
+Dialogue: 0,0:21:37.42,0:21:41.05,Default,ITSUOMI,0,0,0,,Don't wail by my front door. \NYou'll bother the neighbors.
+Dialogue: 0,0:21:41.05,0:21:42.42,Default,EMMA,0,0,0,,Meanie!
+Dialogue: 0,0:21:43.50,0:21:47.85,Default,EMMA,0,0,0,,Sheesh! Who leaves a girl alone in their home?!
+Dialogue: 0,0:21:47.85,0:21:51.26,Default,EMMA,0,0,0,,Yeah, yeah, I'll leave! \NOnce I finish this drink...
+Dialogue: 0,0:21:53.01,0:21:56.57,Default,EMMA,0,0,0,,Itsu-kun, you jerk!
+Dialogue: 0,0:21:56.57,0:21:57.66,Default,EMMA,0,0,0,,Ah!
+Dialogue: 0,0:21:58.52,0:22:00.52,Signs,SIGN,0,0,0,,{\fs14\fnComic Sans MS\c&H222133&\fax-0.1\frz358.3\pos(367,116)}Sign
+Dialogue: 0,0:22:03.02,0:22:06.03,Signs,SIGN,0,0,0,,{\fnComic Sans MS\c&H222133&\frz-5.04\fax-0.1\pos(408,154)}Sign Language Guide
+Dialogue: 0,0:22:03.77,0:22:05.63,Default,EMMA,0,0,0,,"Sign Language Guide"?
+Dialogue: 0,0:22:06.45,0:22:08.48,Default,EMMA,0,0,0,,What... is this?
+Dialogue: 0,0:23:15.05,0:23:30.28,Signs_EpTitle,EP TITLE,0,0,0,,{\bord1\3a&H66&\blur1\pos(516,327.5)}What Kind of Voice
+
+
+
