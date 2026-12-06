@@ -1,0 +1,428 @@
+[Script Info]
+Title: English (US)
+Original Script: kadokawapictures  [http://www.crunchyroll.com/user/kadokawapictures]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+YCbCr Matrix: TV.709
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: italicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashback italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashbacktop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0018,0
+Style: flashbackitalicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: overlaptop,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap italics,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: sign_generic,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0010,1
+Style: high,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0050,1
+Style: highitalics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0050,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:02.00,0:00:04.00,sign_generic,Sign,0000,0000,0000,,{\3c&H9F7964&\fs12\fade(605,0)\b1\fnTimes New Roman\frz270\pos(508.667,-8)}The Battle for Control of the Natural World Begins Now!
+Dialogue: 0,0:00:02.00,0:00:04.00,sign_generic,Sign,0000,0000,0000,,{\c&HD0F0FF&\3c&H6E6EE6&\bord1.5\blur1.5\fs15\fnTimes New Roman\b1\fade(605,0)\pos(328,45.333)}Chivalry
+Dialogue: 0,0:00:02.00,0:00:04.00,sign_generic,Sign,0000,0000,0000,,{\c&H38ADE6&\bord1.5\shad1.5\fnTimes New Roman\b1\\frz8.878\pos(322,262)\fade(605,0)}Otokogi Koala Fighters!!!
+Dialogue: 0,0:00:05.57,0:00:07.87,italics,Game,0000,0000,0000,,Round one! Fight!
+Dialogue: 0,0:00:21.82,0:00:23.01,italics,Game,0000,0000,0000,,K.O.!
+Dialogue: 0,0:00:27.45,0:00:29.55,Default,Glasses Guy,0000,0000,0000,,Hey, man! Go easy!
+Dialogue: 0,0:00:29.55,0:00:31.57,Default,Brown-Haired Guy,0000,0000,0000,,Huh? But Senpai,
+Dialogue: 0,0:00:31.57,0:00:34.65,Default,Brown-Haired Guy,0000,0000,0000,,didn't you say that guys who hold back at \Nthe game center aren't fit to be gamers?
+Dialogue: 0,0:00:34.65,0:00:38.78,Default,Glasses Guy,0000,0000,0000,,You idiot! Guys who make girls \Ncry aren't even fit to be human!
+Dialogue: 0,0:00:38.78,0:00:41.07,Default,Brown-Haired Guy,0000,0000,0000,,A-All right.
+Dialogue: 0,0:00:41.81,0:00:43.79,italics,Brown-Haired Guy,0000,0000,0000,,But how do I do that?
+Dialogue: 0,0:00:43.79,0:00:48.04,italics,Brown-Haired Guy,0000,0000,0000,,She's a total noob! All I can do is \Napproach slowly with my guard down!
+Dialogue: 0,0:00:48.47,0:00:49.30,italics,Cat,0000,0000,0000,,Meow!
+Dialogue: 0,0:00:49.56,0:00:51.35,Default,Glasses Guy,0000,0000,0000,,Good! That should work.
+Dialogue: 0,0:00:54.39,0:00:56.67,Default,Glasses Guy,0000,0000,0000,,She can tell you're half-assing it!
+Dialogue: 0,0:00:56.87,0:00:58.53,Default,Glasses Guy,0000,0000,0000,,Switch with me!
+Dialogue: 0,0:00:58.53,0:00:59.18,Default,Brown-Haired Guy,0000,0000,0000,,Huh?
+Dialogue: 0,0:00:59.57,0:01:02.18,Default,Glasses Guy,0000,0000,0000,,I'll show you how to \Nhalf-ass it the right way!
+Dialogue: 0,0:01:02.44,0:01:05.21,italics,Glasses Guy,0000,0000,0000,,Throw a super move but let the \Nopponent think they dodged it,
+Dialogue: 0,0:01:05.21,0:01:08.35,italics,Glasses Guy,0000,0000,0000,,and then make it look like you got \Nhit naturally by the counterattack!
+Dialogue: 0,0:01:08.35,0:01:09.47,italics,Glasses Guy,0000,0000,0000,,Because then...
+Dialogue: 0,0:01:13.21,0:01:15.27,Default,Lily,0000,0000,0000,,Huh? Otokogi mode?
+Dialogue: 0,0:01:17.40,0:01:18.24,italics,Glasses Guy,0000,0000,0000,,There.
+Dialogue: 0,0:01:27.39,0:01:31.66,italics,Glasses Guy,0000,0000,0000,,She looks invigorated, like she \Njust broke a sweat! Success!
+Dialogue: 0,0:01:33.51,0:01:35.02,Default,Glasses Guy,0000,0000,0000,,I'm glad it worked.
+Dialogue: 0,0:01:35.02,0:01:36.72,Default,Brown-Haired Guy,0000,0000,0000,,Me too.
+Dialogue: 0,0:01:37.13,0:01:38.80,high,Lily,0000,0000,0000,,Renji, did you see that?!
+Dialogue: 0,0:03:32.73,0:03:35.25,Default,Renji,0000,0000,0000,,Um... Is something the matter?
+Dialogue: 0,0:03:34.72,0:03:35.25,Default,Momoko,0000,0000,0000,,Huh?
+Dialogue: 0,0:03:35.49,0:03:39.10,Default,Momoko,0000,0000,0000,,N-No! Please, I'm not doing anything \Nwrong! You have to believe me!
+Dialogue: 0,0:03:39.10,0:03:41.01,Default,Renji,0000,0000,0000,,P-Please calm down!
+Dialogue: 0,0:03:43.40,0:03:46.39,Default,Renji,0000,0000,0000,,If that happens, just \Nask the staff for help.
+Dialogue: 0,0:03:46.74,0:03:47.49,Default,Renji,0000,0000,0000,,Here.
+Dialogue: 0,0:03:47.49,0:03:50.53,Default,Momoko,0000,0000,0000,,Th-Thank you. I really appreciate it.
+Dialogue: 0,0:03:50.53,0:03:50.89,Default,Momoko,0000,0000,0000,,Oh!
+Dialogue: 0,0:03:51.19,0:03:51.89,Default,Renji,0000,0000,0000,,Huh?
+Dialogue: 0,0:03:52.56,0:03:55.39,Default,Renji,0000,0000,0000,,Oh, hey...
+Dialogue: 0,0:03:55.69,0:03:58.69,Default,Renji,0000,0000,0000,,Aren't you Mochizuki Momoko \Nfrom my department?
+Dialogue: 0,0:04:00.71,0:04:02.10,Default,Momoko,0000,0000,0000,,You got the wrong guy.
+Dialogue: 0,0:04:02.10,0:04:04.41,Default,Renji,0000,0000,0000,,Why would you tell such an obvious lie?!
+Dialogue: 0,0:04:05.22,0:04:07.63,Default,Momoko,0000,0000,0000,,You won't spread rumors at college
+Dialogue: 0,0:04:07.63,0:04:10.71,Default,Momoko,0000,0000,0000,,that you caught me sneaking around, \Nhunting for dropped coins, will you?
+Dialogue: 0,0:04:10.71,0:04:11.65,Default,Renji,0000,0000,0000,,Of course not!
+Dialogue: 0,0:04:12.15,0:04:14.48,Default,Renji,0000,0000,0000,,What kind of guy do you think I am anyway?
+Dialogue: 0,0:04:14.48,0:04:16.30,Default,Momoko,0000,0000,0000,,Thank goodness.
+Dialogue: 0,0:04:16.30,0:04:18.97,Default,Momoko,0000,0000,0000,,But what're you doing here, Kusakabe-kun?
+Dialogue: 0,0:04:20.17,0:04:22.13,Default,Renji,0000,0000,0000,,I work here part-time.
+Dialogue: 0,0:04:22.13,0:04:23.17,Default,Momoko,0000,0000,0000,,Work?!
+Dialogue: 0,0:04:23.50,0:04:26.93,Default,Momoko,0000,0000,0000,,I suppose that explains why \Nyou haven't joined any clubs.
+Dialogue: 0,0:04:27.91,0:04:31.05,Default,Renji,0000,0000,0000,,How did you know I'm not in any clubs?
+Dialogue: 0,0:04:31.92,0:04:34.32,Default,Momoko,0000,0000,0000,,N-No! That was just, um, w-well...
+Dialogue: 0,0:04:34.32,0:04:36.22,Default,Momoko,0000,0000,0000,,See ya later!
+Dialogue: 0,0:04:36.22,0:04:37.18,Default,Renji,0000,0000,0000,,Huh?
+Dialogue: 0,0:04:38.83,0:04:40.77,Default,Renji,0000,0000,0000,,The heck was that all about?
+Dialogue: 0,0:04:57.05,0:04:58.95,italics,Momoko,0000,0000,0000,,Kusakabe-kun...
+Dialogue: 0,0:04:58.95,0:05:01.79,italics,Momoko,0000,0000,0000,,He actually remembered my name.
+Dialogue: 0,0:05:11.07,0:05:12.69,italics,Momoko,0000,0000,0000,,Sneak...
+Dialogue: 0,0:05:25.21,0:05:26.97,Default,Female Customer,0000,0000,0000,,Oh my gosh.
+Dialogue: 0,0:05:26.97,0:05:27.95,Default,Renji,0000,0000,0000,,Here, let me help.
+Dialogue: 0,0:05:27.95,0:05:29.24,Default,Female Customer,0000,0000,0000,,I've got it.
+Dialogue: 0,0:05:31.51,0:05:32.96,Default,Renji,0000,0000,0000,,It's no trouble at all.
+Dialogue: 0,0:05:53.13,0:05:53.87,flashback,Renji,0000,0000,0000,,Here.
+Dialogue: 0,0:05:54.26,0:05:56.01,flashback,Renji,0000,0000,0000,,This is everything, right?
+Dialogue: 0,0:06:00.08,0:06:02.30,flashback,Renji,0000,0000,0000,,Uh...
+Dialogue: 0,0:06:02.30,0:06:05.89,flashback,Momoko,0000,0000,0000,,S-S-Sorry! Thank you very much!
+Dialogue: 0,0:06:08.40,0:06:10.60,flashback,Renji,0000,0000,0000,,Sure. Well, take care.
+Dialogue: 0,0:06:19.47,0:06:22.55,italics,Momoko,0000,0000,0000,,I couldn't stop thinkin' about him,
+Dialogue: 0,0:06:24.01,0:06:27.23,italics,Momoko,0000,0000,0000,,but he never talked to me again after that.
+Dialogue: 0,0:06:28.92,0:06:32.86,italics,Momoko,0000,0000,0000,,What a surprise that I ran into \Nhim at some random game center!
+Dialogue: 0,0:06:33.42,0:06:38.00,italics,Momoko,0000,0000,0000,,If I start spendin' time here, maybe \Nwe can get to know each other better!
+Dialogue: 0,0:06:43.11,0:06:47.65,italics,Momoko,0000,0000,0000,,Huh? I was sure someone \Nwas just watchin' me.
+Dialogue: 0,0:06:49.70,0:06:51.70,sign_generic,Sign,0000,0000,0000,,{\3c&H7961B0&\fnTimes New Roman\b1\bord1\fs15\t(0,2000,\fs17)\frz29.49\frx34\fry6\move(340.666,209.333,338.667,211.333,0,1981)}Chivalry
+Dialogue: 0,0:06:51.93,0:06:53.77,italics,Momoko,0000,0000,0000,,That stuffed animal is...
+Dialogue: 0,0:07:02.97,0:07:07.71,italics,Momoko,0000,0000,0000,,This is so hard. I reckon if there's \Nsome kind of trick to gettin' it.
+Dialogue: 0,0:07:07.71,0:07:12.48,italics,Momoko,0000,0000,0000,,Oh! Maybe if I ask Kusakabe-kun, \Nhe can teach me how to do it.
+Dialogue: 0,0:07:12.63,0:07:13.76,high,Lily,0000,0000,0000,,Can I have a go?
+Dialogue: 0,0:07:18.44,0:07:20.48,Default,Momoko,0000,0000,0000,,P-Pardon me!
+Dialogue: 0,0:07:28.03,0:07:31.99,italics,Momoko,0000,0000,0000,,I can see it. I can see somethin' \Nlike an aura surroundin' her!
+Dialogue: 0,0:07:32.24,0:07:33.71,italics,Momoko,0000,0000,0000,,I'm sure of one thing.
+Dialogue: 0,0:07:34.19,0:07:36.74,italics,Momoko,0000,0000,0000,,This girl must be some \Nkind of game center...
+Dialogue: 0,0:07:36.74,0:07:37.48,italics,Momoko,0000,0000,0000,,pro!
+Dialogue: 0,0:08:04.03,0:08:05.54,italics,Momoko,0000,0000,0000,,That girl...
+Dialogue: 0,0:08:08.62,0:08:11.87,italics,Momoko,0000,0000,0000,,What was that all about anyway?
+Dialogue: 0,0:08:16.66,0:08:19.62,sign_generic,Sign,0000,0000,0000,,{\an1\c&H92F0FA&\3c&H61BCDA&\bord0.5\b1\fnImpact\fs8\frz13.01\frx12\fry328\fade(2275,0)\pos(358,196)}Games, Print Club, Prizes,\NMedal Games, Cosplay, etc...
+Dialogue: 0,0:08:19.62,0:08:23.04,sign_generic,Sign,0000,0000,0000,,{\3c&H373C30&\b1\fnComic Sans MS\fs24\frz320.6\frx16\fry16\pos(164,332.667)}Lose
+Dialogue: 0,0:08:19.62,0:08:23.04,sign_generic,Sign,0000,0000,0000,,{\3c&H373C30&\b1\fnComic Sans MS\fs24\frx16\fry16\frz43.8\pos(514,298.001)}Tie
+Dialogue: 0,0:08:19.62,0:08:23.08,sign_generic,Sign,0000,0000,0000,,{\c&H55BCEF&\3c&H356187&\bord1\fs18\b1\frz3.866\frx14\fry6\pos(281.334,33.333)\fade(0,16)}Janken King
+Dialogue: 0,0:08:19.62,0:08:23.08,sign_generic,Sign,0000,0000,0000,,{\3c&H525055&\b1\fnComic Sans MS\fs24\frz320.6\frx16\fry16\pos(462,86.667)\fade(0,16)}Win
+Dialogue: 0,0:08:19.62,0:08:23.08,sign_generic,Sign,0000,0000,0000,,{\3c&H525055&\b1\fnComic Sans MS\fs24\frz42.06\pos(118,105.334)\frx354\fry2\fade(0,16)}Win
+Dialogue: 0,0:08:20.00,0:08:21.59,italics,Janken Game,0000,0000,0000,,Rock, paper, scissors!
+Dialogue: 0,0:08:22.03,0:08:23.40,italics,Janken Game,0000,0000,0000,,You lose!
+Dialogue: 0,0:08:23.04,0:08:26.79,sign_generic,Sign,0000,0000,0000,,{\3c&H373C30&\b1\fnComic Sans MS\fs24\frz320.6\frx16\fry16\move(161.333,323.334,164.667,114.667,24,316)}Lose
+Dialogue: 0,0:08:23.04,0:08:26.79,sign_generic,Sign,0000,0000,0000,,{\3c&H373C30&\b1\fnComic Sans MS\fs24\frx16\fry16\frz43.8\move(516,288.667,515.333,82,24,316)}Tie
+Dialogue: 0,0:08:24.96,0:08:26.66,italics,Janken Game,0000,0000,0000,,Rock, paper, scissors!
+Dialogue: 0,0:08:26.79,0:08:28.63,sign_generic,Sign,0000,0000,0000,,{\3c&H373C30&\b1\fnComic Sans MS\fs24\frz320.6\frx16\fry16\move(163.333,123.334,162,332,27,361)}Lose
+Dialogue: 0,0:08:26.79,0:08:28.63,sign_generic,Sign,0000,0000,0000,,{\3c&H373C30&\b1\fnComic Sans MS\fs24\frx16\fry16\frz43.8\move(514.667,89.334,514,300,27,319)}Tie
+Dialogue: 0,0:08:26.96,0:08:28.63,sign_generic,Sign,0000,0000,0000,,{\3c&H525055&\b1\fnComic Sans MS\fs24\frz320.6\frx16\fry16\pos(462,86.667)\fade(149,0)}Win
+Dialogue: 0,0:08:26.96,0:08:28.63,sign_generic,Sign,0000,0000,0000,,{\3c&H525055&\b1\fnComic Sans MS\fs24\frz42.06\pos(118,105.334)\frx354\fry2\fade(149,0)}Win
+Dialogue: 0,0:08:27.04,0:08:28.63,sign_generic,Sign,0000,0000,0000,,{\c&H55BCEF&\3c&H356187&\bord1\fs18\b1\frz3.866\frx14\fry6\pos(281.334,33.333)\fade(69,0)}Janken King
+Dialogue: 0,0:08:27.13,0:08:28.63,italics,Janken Game,0000,0000,0000,,You lose!
+Dialogue: 0,0:08:28.99,0:08:30.61,italics,Janken Game,0000,0000,0000,,Rock, paper, scissors!
+Dialogue: 0,0:08:31.47,0:08:33.53,italics,Janken Game,0000,0000,0000,,One more time!
+Dialogue: 0,0:08:33.53,0:08:35.01,italics,Janken Game,0000,0000,0000,,You lose!
+Dialogue: 0,0:08:38.83,0:08:40.65,Default,Renji,0000,0000,0000,,She's getting crushed.
+Dialogue: 0,0:08:40.65,0:08:44.33,Default,Aoi,0000,0000,0000,,Um, Lily-chan? Did you run \Nout of tokens already?
+Dialogue: 0,0:08:44.33,0:08:45.40,Default,Lily,0000,0000,0000,,Mm-hmm.
+Dialogue: 0,0:08:45.76,0:08:46.43,Default,Renji,0000,0000,0000,,Oh.
+Dialogue: 0,0:08:47.53,0:08:50.00,Default,Renji,0000,0000,0000,,Looks like you've won a \Nbunch of tokens there.
+Dialogue: 0,0:08:50.90,0:08:55.38,Default,Aoi,0000,0000,0000,,W-Well, yeah. It's not a big \Ndeal if you know the trick.
+Dialogue: 0,0:08:55.38,0:08:58.66,italics,Aoi,0000,0000,0000,,Well, it's actually because \NI looked it up online.
+Dialogue: 0,0:09:01.76,0:09:05.28,Default,Aoi,0000,0000,0000,,Oh! That doesn't mean you're \Nbad at it though, Lily-chan!
+Dialogue: 0,0:09:05.28,0:09:08.54,Default,Aoi,0000,0000,0000,,Let's go get some more. Okay?
+Dialogue: 0,0:09:08.54,0:09:09.71,Default,Lily,0000,0000,0000,,Mm-hmm.
+Dialogue: 0,0:09:09.71,0:09:12.32,Default,Momoko,0000,0000,0000,,Um, can I get some help, please?
+Dialogue: 0,0:09:16.09,0:09:20.71,Default,Aoi,0000,0000,0000,,I know you always play crane games, \Nbut token games can be fun too.
+Dialogue: 0,0:09:20.71,0:09:21.36,Default,Lily,0000,0000,0000,,Mm-hmm.
+Dialogue: 0,0:09:21.36,0:09:23.90,Default,Aoi,0000,0000,0000,,You can play a bunch with \Njust a hundred yen.
+Dialogue: 0,0:09:23.90,0:09:28.81,Default,Lily,0000,0000,0000,,Uh-huh. And that lets you stay in the game \Ncenter a little longer, which is nice.
+Dialogue: 0,0:09:30.11,0:09:32.81,Default,Lily,0000,0000,0000,,It also means I can spend \Nmore time with you, Aoi.
+Dialogue: 0,0:09:32.81,0:09:33.76,italics,Aoi,0000,0000,0000,,Squee!
+Dialogue: 0,0:09:34.31,0:09:37.08,Default,Aoi,0000,0000,0000,,I'm die, thank you forever!
+Dialogue: 0,0:09:37.08,0:09:38.01,Default,Lily,0000,0000,0000,,Uh, what?
+Dialogue: 0,0:09:38.01,0:09:41.33,Default,Aoi,0000,0000,0000,,I'm so happy I get to hang \Nout with you, Lily-chan!
+Dialogue: 0,0:09:41.33,0:09:44.08,Default,Lily,0000,0000,0000,,I'm happy too, Aoi!
+Dialogue: 0,0:09:44.08,0:09:45.82,Default,Aoi,0000,0000,0000,,Happy, happy!
+Dialogue: 0,0:09:46.29,0:09:47.07,Default,Aoi,0000,0000,0000,,Huh?
+Dialogue: 0,0:09:48.27,0:09:49.08,Default,Renji,0000,0000,0000,,Man...
+Dialogue: 0,0:09:49.08,0:09:50.59,Default,Aoi,0000,0000,0000,,Isn't that...
+Dialogue: 0,0:09:50.59,0:09:51.64,Default,Aoi,0000,0000,0000,,Ah!
+Dialogue: 0,0:09:50.96,0:09:51.04,sign_generic,Sign,0000,0000,0000,,{\c&H2811D7&\3c&H79617C&\b1\fnImpact\bord0.5\frz24.27\pos(184,258)}Boff
+Dialogue: 0,0:09:51.04,0:09:51.13,sign_generic,Sign,0000,0000,0000,,{\c&H2811D7&\3c&H79617C&\b1\fs22\fnImpact\bord0.5\frz24.27\pos(184,255.333)}Boff
+Dialogue: 0,0:09:51.13,0:09:51.21,sign_generic,Sign,0000,0000,0000,,{\c&H2811D7&\3c&H79617C&\b1\fnImpact\bord0.5\frz24.27\pos(184,258)}Boff
+Dialogue: 0,0:09:51.21,0:09:51.29,sign_generic,Sign,0000,0000,0000,,{\c&H2811D7&\3c&H79617C&\b1\fs22\fnImpact\bord0.5\frz24.27\pos(184,255.333)}Boff
+Dialogue: 0,0:09:51.29,0:09:51.38,sign_generic,Sign,0000,0000,0000,,{\c&H2811D7&\3c&H79617C&\b1\fnImpact\bord0.5\frz24.27\pos(186.667,259.333)}Boff
+Dialogue: 0,0:09:51.38,0:09:51.46,sign_generic,Sign,0000,0000,0000,,{\c&H2811D7&\3c&H79617C&\b1\fs22\fnImpact\bord0.5\frz24.27\pos(184,255.333)}Boff
+Dialogue: 0,0:09:51.46,0:09:51.54,sign_generic,Sign,0000,0000,0000,,{\c&H2811D7&\3c&H79617C&\b1\fnImpact\bord0.5\frz24.27\pos(186.667,259.333)}Boff
+Dialogue: 0,0:09:51.54,0:09:51.63,sign_generic,Sign,0000,0000,0000,,{\c&H2811D7&\3c&H79617C&\b1\fs22\fnImpact\bord0.5\frz24.27\pos(184,255.333)}Boff
+Dialogue: 0,0:09:51.63,0:09:51.71,sign_generic,Sign,0000,0000,0000,,{\c&H2811D7&\3c&H79617C&\b1\fnImpact\bord0.5\frz24.27\pos(186.667,259.333)}Boff
+Dialogue: 0,0:09:51.71,0:09:51.79,sign_generic,Sign,0000,0000,0000,,{\c&H2811D7&\3c&H79617C&\b1\fs22\fnImpact\bord0.5\frz24.27\pos(184,255.333)}Boff
+Dialogue: 0,0:09:51.79,0:09:51.88,sign_generic,Sign,0000,0000,0000,,{\c&H2811D7&\3c&H79617C&\b1\fnImpact\bord0.5\frz24.27\pos(186.667,259.333)}Boff
+Dialogue: 0,0:09:51.88,0:09:51.96,sign_generic,Sign,0000,0000,0000,,{\c&H2811D7&\3c&H79617C&\b1\fs22\fnImpact\bord0.5\frz24.27\pos(184,255.333)}Boff
+Dialogue: 0,0:09:51.96,0:09:52.04,sign_generic,Sign,0000,0000,0000,,{\c&H2811D7&\3c&H79617C&\b1\fnImpact\bord0.5\frz24.27\pos(186.667,259.333)}Boff
+Dialogue: 0,0:09:52.04,0:09:52.11,sign_generic,Sign,0000,0000,0000,,{\c&H2811D7&\3c&H79617C&\b1\fs22\fnImpact\bord0.5\frz24.27\pos(184,255.333)}Boff
+Dialogue: 0,0:09:52.08,0:09:56.59,Default,Aoi,0000,0000,0000,,Lily-chan, interacting with customers \Nis part of the staff's job!
+Dialogue: 0,0:09:56.94,0:10:01.10,Default,Lily,0000,0000,0000,,I heard that person goes to \Nthe same college as him.
+Dialogue: 0,0:10:06.38,0:10:08.39,Default,Aoi,0000,0000,0000,,Oh. She does?
+Dialogue: 0,0:10:09.85,0:10:15.40,italics,Aoi,0000,0000,0000,,Doesn't that mean she might \Nbecome Lily's rival in love?
+Dialogue: 0,0:10:15.40,0:10:18.37,italics,Aoi,0000,0000,0000,,The gap in womanly artillery doesn't \Nleave much room for hope, though.
+Dialogue: 0,0:10:22.18,0:10:24.48,Default,Aoi,0000,0000,0000,,Wah! Sh-She's coming over here!
+Dialogue: 0,0:10:24.48,0:10:25.26,Default,Lily,0000,0000,0000,,Ah.
+Dialogue: 0,0:10:26.24,0:10:26.83,Default,Momoko,0000,0000,0000,,Oh.
+Dialogue: 0,0:10:26.83,0:10:27.87,Default,Aoi,0000,0000,0000,,What're you?!
+Dialogue: 0,0:10:28.17,0:10:30.90,Default,Momoko,0000,0000,0000,,Hey, aren't you the girl...
+Dialogue: 0,0:10:30.90,0:10:34.61,italics,Momoko,0000,0000,0000,,that I thought was a game center \Npro but actually wasn't at all?
+Dialogue: 0,0:10:35.27,0:10:38.25,Default,Momoko,0000,0000,0000,,Um, can I help you with something?
+Dialogue: 0,0:10:42.93,0:10:45.43,high,Lily,0000,0000,0000,,What exactly is your relationship with him?
+Dialogue: 0,0:10:45.89,0:10:50.14,high,Lily,0000,0000,0000,,Just so you know, we've been on a date and \NI've popped over to his house before.
+Dialogue: 0,0:10:50.23,0:10:50.48,sign_generic,Sign,0000,0000,0000,,{\an1\c&HD0B85B&\3c&HEFF7EB&\4c&HB7CFC3&\b1\fnImpact\shad2.5\fs40\frz24.73\pos(114.667,171.334)}Take
+Dialogue: 0,0:10:50.48,0:10:51.65,sign_generic,Sign,0000,0000,0000,,{\an1\c&HD0B85B&\3c&HEFF7EB&\4c&HB7CFC3&\b1\fnImpact\shad2.5\fs40\frz24.73\pos(114.667,171.334)}Take that!
+Dialogue: 0,0:10:51.64,0:10:56.16,italics,Aoi,0000,0000,0000,,Huh?! Has Lily's relationship \Nwith him already gone that far?
+Dialogue: 0,0:10:56.45,0:10:59.18,italics,Aoi,0000,0000,0000,,That makes this feel more like...
+Dialogue: 0,0:11:00.95,0:11:02.41,Default,Momoko,0000,0000,0000,,Uh...
+Dialogue: 0,0:11:03.53,0:11:06.66,Default,Momoko,0000,0000,0000,,I kyan notto supeak Engulishoo.
+Dialogue: 0,0:11:06.66,0:11:08.79,italics,Aoi,0000,0000,0000,,She didn't even understand her!
+Dialogue: 0,0:11:10.42,0:11:11.25,italics,Lily,0000,0000,0000,,Side-eye.
+Dialogue: 0,0:11:11.91,0:11:15.92,italics,Aoi,0000,0000,0000,,What does that look mean?\NDoes she want me to interpret for her?!
+Dialogue: 0,0:11:16.17,0:11:18.10,italics,Lily,0000,0000,0000,,Glare.
+Dialogue: 0,0:11:26.44,0:11:28.68,Default,Aoi,0000,0000,0000,,Um...
+Dialogue: 0,0:11:28.68,0:11:32.21,Default,Aoi,0000,0000,0000,,She just wants to ask if you'd \Nplay some token games with her.
+Dialogue: 0,0:11:32.21,0:11:32.69,Default,Lily,0000,0000,0000,,Huh?
+Dialogue: 0,0:11:33.00,0:11:36.82,Default,Momoko,0000,0000,0000,,Really? I was getting lonely \Nplaying alone, so thank you!
+Dialogue: 0,0:11:41.45,0:11:45.53,high,Lily,0000,0000,0000,,I see. You mean we should \Nsettle this with games.
+Dialogue: 0,0:11:45.67,0:11:47.84,Default,Lily,0000,0000,0000,,Nice move as always, Aoi-chan.
+Dialogue: 0,0:11:47.84,0:11:49.46,italics,Aoi,0000,0000,0000,,I pulled it off!
+Dialogue: 0,0:11:50.48,0:11:51.74,Default,Lily,0000,0000,0000,,Follow me.
+Dialogue: 0,0:11:51.74,0:11:52.53,Default,Momoko,0000,0000,0000,,Okay!
+Dialogue: 0,0:11:53.58,0:11:55.43,Default,Aoi,0000,0000,0000,,Ugh.
+Dialogue: 0,0:11:55.43,0:11:57.17,Default,Aoi,0000,0000,0000,,I wanna go home.
+Dialogue: 0,0:11:58.50,0:11:59.31,Default,Aoi,0000,0000,0000,,Hmm?
+Dialogue: 0,0:11:59.96,0:12:01.29,Default,Aoi,0000,0000,0000,,Lily-chan?
+Dialogue: 0,0:12:01.75,0:12:03.27,Default,Aoi,0000,0000,0000,,That way is...
+Dialogue: 0,0:12:03.97,0:12:08.97,sign_generic,Sign,0000,0000,0000,,{\c&H55BCEF&\3c&H356187&\bord1\fs15\b1\fade(0,16)\frx14\fry26\frz352.4\pos(248.001,92.666)}Janken King
+Dialogue: 0,0:12:03.97,0:12:08.97,sign_generic,Sign,0000,0000,0000,,{\3c&H525055&\b1\fnComic Sans MS\fs12\bord1.5\frz320.6\fade(0,16)\frx20\fry24\pos(314,132.667)}Win
+Dialogue: 0,0:12:03.97,0:12:08.97,sign_generic,Sign,0000,0000,0000,,{\3c&H525055&\b1\fnComic Sans MS\fs12\bord1.5\frz42.06\frx354\fry2\fade(0,16)\pos(186.667,112.001)}Win
+Dialogue: 0,0:12:03.97,0:12:08.97,sign_generic,Sign,0000,0000,0000,,{\3c&H373C30&\b1\fnComic Sans MS\fs12\bord1.5\frz320.6\frx28\fry12\pos(218.667,237.334)}Lose
+Dialogue: 0,0:12:03.97,0:12:08.97,sign_generic,Sign,0000,0000,0000,,{\3c&H373C30&\b1\fnComic Sans MS\fs12\bord1.5\frx16\fry16\frz43.8\pos(347.333,248.001)}Tie
+Dialogue: 0,0:12:03.97,0:12:08.97,sign_generic,Sign,0000,0000,0000,,{\c&H55BCEF&\3c&H356187&\bord1\fs15\b1\fade(0,16)\frz352.4\pos(476.001,136.666)\frx14\fry26}Janken King
+Dialogue: 0,0:12:03.97,0:12:08.97,sign_generic,Sign,0000,0000,0000,,{\3c&H525055&\b1\fnComic Sans MS\fs12\bord1.5\frz320.6\fade(0,16)\frx20\fry24\pos(536,174.667)}Win
+Dialogue: 0,0:12:03.97,0:12:08.97,sign_generic,Sign,0000,0000,0000,,{\3c&H525055&\b1\fnComic Sans MS\fs12\bord1.5\frz42.06\frx354\fry2\fade(0,16)\pos(428,155.334)}Win
+Dialogue: 0,0:12:03.97,0:12:08.97,sign_generic,Sign,0000,0000,0000,,{\3c&H373C30&\b1\fnComic Sans MS\fs12\bord1.5\frz320.6\frx28\fry12\pos(457.334,273.334)}Lose
+Dialogue: 0,0:12:03.97,0:12:08.97,sign_generic,Sign,0000,0000,0000,,{\3c&H373C30&\b1\fnComic Sans MS\fs12\bord1.5\frx16\fry16\frz43.8\pos(568,282.001)}Tie
+Dialogue: 0,0:12:14.20,0:12:15.86,Default,Lily,0000,0000,0000,,Let's get started!
+Dialogue: 0,0:12:16.24,0:12:17.11,Default,Momoko,0000,0000,0000,,Yeah!
+Dialogue: 0,0:12:17.77,0:12:19.78,italics,Janken Game,0000,0000,0000,,Rock, paper, scissors!
+Dialogue: 0,0:12:19.78,0:12:21.56,italics,Janken Game,0000,0000,0000,,One more time!
+Dialogue: 0,0:12:21.98,0:12:23.43,italics,Janken Game,0000,0000,0000,,You lose!
+Dialogue: 0,0:12:24.31,0:12:28.37,Default,Aoi,0000,0000,0000,,It's like they've started some \Nkind of really bizarre catfight.
+Dialogue: 0,0:12:28.37,0:12:31.87,sign_generic,Sign,0000,0000,0000,,{\c&H55BCEF&\3c&H356187&\bord1\fs18\b1\frz3.866\frx14\fry6\fade(0,16)\pos(282.001,35.333)}Janken King
+Dialogue: 0,0:12:28.37,0:12:31.87,sign_generic,Sign,0000,0000,0000,,{\3c&H525055&\b1\fnComic Sans MS\fs24\frz320.6\frx16\fry16\fade(0,16)\pos(463.333,90.667)}Win
+Dialogue: 0,0:12:28.37,0:12:31.87,sign_generic,Sign,0000,0000,0000,,{\3c&H525055&\b1\fnComic Sans MS\fs24\frz42.06\frx354\fry2\fade(0,16)\pos(120.667,108.001)}Win
+Dialogue: 0,0:12:28.37,0:12:31.87,sign_generic,Sign,0000,0000,0000,,{\3c&H373C30&\b1\fnComic Sans MS\fs24\frz320.6\frx16\fry16\pos(164,332.667)}Lose
+Dialogue: 0,0:12:28.37,0:12:31.87,sign_generic,Sign,0000,0000,0000,,{\3c&H373C30&\b1\fnComic Sans MS\fs24\frx16\fry16\frz43.8\pos(514,298.001)}Tie
+Dialogue: 0,0:12:28.89,0:12:30.67,italics,Janken Game,0000,0000,0000,,Rock, paper, scissors!
+Dialogue: 0,0:12:30.67,0:12:31.87,italics,Janken Game,0000,0000,0000,,You lose!
+Dialogue: 0,0:12:32.46,0:12:35.34,italics,Aoi,0000,0000,0000,,Whoa, they've both already \Nrun out of tokens?!
+Dialogue: 0,0:12:37.00,0:12:39.86,Default,Aoi,0000,0000,0000,,Why do you keep playing Rock, Paper, Scissors?!
+Dialogue: 0,0:12:39.86,0:12:41.77,Default,Lily,0000,0000,0000,,Um, well...
+Dialogue: 0,0:12:41.77,0:12:43.94,Default,Momoko,0000,0000,0000,,I thought it would be easy to win.
+Dialogue: 0,0:12:43.94,0:12:46.98,Default,Aoi,0000,0000,0000,,This janken game is ridiculously hard.\NIt won't let you win.
+Dialogue: 0,0:12:46.98,0:12:48.80,Default,Aoi,0000,0000,0000,,You've got to try something different!
+Dialogue: 0,0:12:48.80,0:12:49.39,Default,Lily,0000,0000,0000,,But...
+Dialogue: 0,0:12:49.72,0:12:52.88,Default,Aoi,0000,0000,0000,,If you want to win, you should \Ntry a coin pusher or something.
+Dialogue: 0,0:12:55.31,0:12:58.39,Default,Aoi,0000,0000,0000,,With these, there's a trick \Nto picking the right machine.
+Dialogue: 0,0:12:58.72,0:13:00.04,Default,Aoi,0000,0000,0000,,Well, just watch and learn.
+Dialogue: 0,0:13:00.04,0:13:02.23,Default,Momoko,0000,0000,0000,,P-Please educate us!
+Dialogue: 0,0:13:07.26,0:13:09.91,italics,Aoi,0000,0000,0000,,I won even more than I expected!
+Dialogue: 0,0:13:09.91,0:13:11.60,Default,Momoko,0000,0000,0000,,You're very good at this!
+Dialogue: 0,0:13:11.60,0:13:13.42,Default,Aoi,0000,0000,0000,,Well, I didn't exactly plan it.
+Dialogue: 0,0:13:13.77,0:13:15.42,Default,Renji,0000,0000,0000,,Wow. Nice one.
+Dialogue: 0,0:13:15.42,0:13:16.53,italics,Aoi,0000,0000,0000,,When did you show up?
+Dialogue: 0,0:13:16.53,0:13:18.67,Default,Aoi,0000,0000,0000,,I got a little lucky. That's all.
+Dialogue: 0,0:13:18.91,0:13:21.63,Default,Renji,0000,0000,0000,,Well, luck is just another kind of skill.
+Dialogue: 0,0:13:21.63,0:13:23.43,Default,Renji,0000,0000,0000,,That's pretty impressive.
+Dialogue: 0,0:13:25.35,0:13:27.66,Default,Aoi,0000,0000,0000,,D-Do you really think so?
+Dialogue: 0,0:13:31.43,0:13:34.29,Default,Aoi,0000,0000,0000,,No, Lily-chan, it's not what you think!
+Dialogue: 0,0:13:34.29,0:13:34.72,Default,Lily,0000,0000,0000,,Hmph.
+Dialogue: 0,0:13:34.72,0:13:37.69,Default,Aoi,0000,0000,0000,,Hey! Where are you going, Lily-chan?!
+Dialogue: 0,0:13:37.69,0:13:39.40,Default,Lily,0000,0000,0000,,To play the janken game.
+Dialogue: 0,0:13:39.40,0:13:42.19,Default,Aoi,0000,0000,0000,,I told you those won't let you win!
+Dialogue: 0,0:13:42.19,0:13:45.35,Default,Aoi,0000,0000,0000,,Aww, don't be grumpy, Lily-chan!
+Dialogue: 0,0:13:46.60,0:13:47.83,Default,Momoko,0000,0000,0000,,How cute.
+Dialogue: 0,0:13:48.68,0:13:49.97,Default,Renji,0000,0000,0000,,They sure are.
+Dialogue: 0,0:13:56.62,0:13:58.21,high,Lily,0000,0000,0000,,Be back in a bit!
+Dialogue: 0,0:13:59.25,0:14:00.87,Default,Aoi,0000,0000,0000,,Morning, Lily-chan.
+Dialogue: 0,0:14:00.87,0:14:02.38,Default,Lily,0000,0000,0000,,Good morning.
+Dialogue: 0,0:14:07.38,0:14:10.43,high,Lily,0000,0000,0000,,I'll be fine for today.\NI'm going with some mates!
+Dialogue: 0,0:14:12.60,0:14:13.96,high,Lily,0000,0000,0000,,It's all right!
+Dialogue: 0,0:14:15.81,0:14:17.73,Default,Aoi,0000,0000,0000,,I-Is everything okay?
+Dialogue: 0,0:14:17.73,0:14:18.64,Default,Lily,0000,0000,0000,,It's fine.
+Dialogue: 0,0:14:34.93,0:14:40.37,Default,Aoi,0000,0000,0000,,What a surprise that the game center guy has \Nsuch a beautiful classmate, right?
+Dialogue: 0,0:14:46.40,0:14:50.88,Default,Aoi,0000,0000,0000,,But it's okay! I'm sure that you'll \Ndefeat any rival who shows up!
+Dialogue: 0,0:14:51.30,0:14:55.14,Default,Aoi,0000,0000,0000,,I know you've got \Na lot of good qualities!
+Dialogue: 0,0:14:56.75,0:14:58.07,Default,Lily,0000,0000,0000,,Aoi...
+Dialogue: 0,0:14:58.83,0:15:03.56,Default,Aoi,0000,0000,0000,,Listen, this is when you gotta play it \Ncool and show off some feminine charm!
+Dialogue: 0,0:15:03.56,0:15:04.39,Default,Lily,0000,0000,0000,,Mm-hmm!
+Dialogue: 0,0:15:04.66,0:15:06.90,Default,Aoi,0000,0000,0000,,I'm cheear foh you!
+Dialogue: 0,0:15:06.90,0:15:08.39,Default,Lily,0000,0000,0000,,Thanks!
+Dialogue: 0,0:15:09.69,0:15:11.40,high,Lily,0000,0000,0000,,I'll try fighting for him!
+Dialogue: 0,0:15:11.59,0:15:13.42,Default,Aoi,0000,0000,0000,,Yes! Fight on!
+Dialogue: 0,0:15:13.42,0:15:14.47,Default,Lily,0000,0000,0000,,On!
+Dialogue: 0,0:15:13.88,0:15:15.19,top,Aoi,0000,0000,0000,,On!
+Dialogue: 0,0:15:26.11,0:15:28.06,Default,Renji,0000,0000,0000,,You have to stop, Lily-chan!
+Dialogue: 0,0:15:28.06,0:15:30.54,Default,Renji,0000,0000,0000,,Your body can't take any more of this!
+Dialogue: 0,0:15:33.39,0:15:35.49,high,Lily,0000,0000,0000,,Don't stop me, Renji.
+Dialogue: 0,0:15:36.55,0:15:38.93,high,Lily,0000,0000,0000,,I can't lose...
+Dialogue: 0,0:15:38.93,0:15:40.70,high,Lily,0000,0000,0000,,this battle!
+Dialogue: 0,0:15:50.39,0:15:54.18,italics,Aoi,0000,0000,0000,,Aren't you fighting the \Nwrong opponent, Lily-chan?
+Dialogue: 0,0:15:55.20,0:16:01.21,sign_generic,Sign,0000,0000,0000,,{\c&H9D5EEE&\3cH&FFFFFF&\b1\fnImpact\pos(119.333,171.333)\frz7.035\frx354\fry4}Whack-a-Mole
+Dialogue: 0,0:15:55.20,0:16:01.21,sign_generic,Sign,0000,0000,0000,,{\3c&H7B7A76&\fs15\bord1\b1\frx0\fry10\frz92.64\pos(109.334,219.333)}Points
+Dialogue: 0,0:15:56.06,0:15:58.90,Default,Renji,0000,0000,0000,,Lily-chan, you really should give up.
+Dialogue: 0,0:15:59.20,0:16:02.46,high,Lily,0000,0000,0000,,No, I can't give up.
+Dialogue: 0,0:16:02.46,0:16:03.86,high,Lily,0000,0000,0000,,Because...
+Dialogue: 0,0:16:04.21,0:16:07.34,sign_generic,Sign,0000,0000,0000,,{\3c&H806DE8&\b1\fs15\fade(398,0)\pos(466,53.333)}Score 70+ Points
+Dialogue: 0,0:16:04.21,0:16:07.34,sign_generic,Sign,0000,0000,0000,,{\c&H7E67E6&\3c&HFFFFFF&\b1\fs15\fade(398,0)\pos(463.333,178)}Anyone Can Win
+Dialogue: 0,0:16:04.21,0:16:07.34,sign_generic,Sign,0000,0000,0000,,{\c&H313D43&\bord0\fnTimes New Roman\b1\fs10\fade(398,0)\pos(291.333,268.667)\frz339.5}Chivalry
+Dialogue: 1,0:16:04.21,0:16:07.34,sign_generic,Sign,0000,0000,0000,,{\an1\fade(398,0)\c&HD9FF2B&\fs15\b1\3c&HFFFFFF&\pos(100.667,42.667)}Limited Edition\NOtokogi Koala Keychain
+Dialogue: 0,0:16:04.21,0:16:07.34,sign_generic,Sign,0000,0000,0000,,{\an1\fade(398,0)\c&HD9FF2B&\fs15\b1\3c&HB4D180&\bord4\pos(100.667,42.667)}Limited Edition\NOtokogi Koala Keychain
+Dialogue: 1,0:16:04.96,0:16:07.33,high,Lily,0000,0000,0000,,I absolutely have to have that!
+Dialogue: 0,0:16:08.52,0:16:10.91,italics,Renji,0000,0000,0000,,I know how you feel...
+Dialogue: 0,0:16:12.09,0:16:17.10,sign_generic,Sign,0000,0000,0000,,{\c&HF1F7F2&\3c&H616762&\fs32\bord1.5\b1\frz90\move(67.334,170,127.333,170,0,3654)}Record
+Dialogue: 0,0:16:12.48,0:16:16.11,italics,Renji,0000,0000,0000,,But your score isn't even close yet.
+Dialogue: 0,0:16:17.25,0:16:20.86,Default,Aoi,0000,0000,0000,,Hmm. It's gonna be tough to clear \Nthat seventy-point hurdle.
+Dialogue: 0,0:16:20.86,0:16:24.39,Default,Renji,0000,0000,0000,,I wish I could help you, but \NI can't while I'm working.
+Dialogue: 0,0:16:24.39,0:16:25.59,Default,Lily,0000,0000,0000,,Aww.
+Dialogue: 0,0:16:26.23,0:16:27.98,Default,Momoko,0000,0000,0000,,Is something the matter?
+Dialogue: 0,0:16:28.85,0:16:30.48,Default,Renji,0000,0000,0000,,Oh, Mochizuki-san.
+Dialogue: 0,0:16:30.80,0:16:32.99,italics,Aoi,0000,0000,0000,,It's her!
+Dialogue: 0,0:16:32.99,0:16:33.74,italics,Aoi,0000,0000,0000,,Oh!
+Dialogue: 0,0:16:33.98,0:16:36.50,Default,Lily,0000,0000,0000,,Mo... Mots... Motzu...
+Dialogue: 0,0:16:36.50,0:16:39.11,Default,Lily,0000,0000,0000,,Mo... Mo? Mo-Mochi? Zoo?
+Dialogue: 0,0:16:39.64,0:16:42.76,Default,Momoko,0000,0000,0000,,You can call me Momoko, Lily-chan.
+Dialogue: 0,0:16:43.76,0:16:45.12,Default,Lily,0000,0000,0000,,Momoko!
+Dialogue: 0,0:16:45.53,0:16:47.62,Default,Momoko,0000,0000,0000,,Yes, Lily-chan!
+Dialogue: 0,0:16:49.02,0:16:50.08,italics,Aoi,0000,0000,0000,,Huh?
+Dialogue: 0,0:16:51.21,0:16:58.01,sign_generic,Sign,0000,0000,0000,,{\3c&H806DE8&\b1\fs15\fade(445,0)\frz15.41\pos(410.666,20.666)\frx12\fry326}Score 70+ Points
+Dialogue: 0,0:16:51.21,0:16:58.01,sign_generic,Sign,0000,0000,0000,,{\fade(445,0)\c&H7E67E6&\3c&HFFFFFF&\b1\fs15\frz9.73\frx8\fry328\pos(407.333,130.668)}Anyone Can Win
+Dialogue: 0,0:16:51.21,0:16:58.01,sign_generic,Sign,0000,0000,0000,,{\fade(445,0)\frx12\fry326\c&H313D43&\bord0\fnTimes New Roman\b1\fs10\frz344.3\pos(303.999,233.332)}Chivalry
+Dialogue: 1,0:16:51.21,0:16:58.01,sign_generic,Sign,0000,0000,0000,,{\fade(445,0)\fs12\frz15.41\an1\c&HD9FF2B&\b1\3c&HFFFFFF&\pos(200,94.667)\frx14\fry318}Limited Edition\NOtokogi Koala Keychain
+Dialogue: 0,0:16:51.21,0:16:58.01,sign_generic,Sign,0000,0000,0000,,{\fade(445,0)\fs12\frz15.41\an1\c&HD9FF2B&\b1\bord4\3cHB4D180\pos(200,94.667)\frx14\fry318}Limited Edition\NOtokogi Koala Keychain
+Dialogue: 0,0:16:51.21,0:16:58.01,sign_generic,Sign,0000,0000,0000,,{\fade(445,0)\fs8\an2\3c&HD9FF2B&\b1\c&HFFFFFF&\frx14\fry318\frz6.949\pos(230.667,348.668)}Limited Acrylic\NKeychain
+Dialogue: 1,0:16:52.54,0:16:54.28,Default,Renji,0000,0000,0000,,So that's what's up.
+Dialogue: 1,0:16:54.65,0:16:58.00,Default,Momoko,0000,0000,0000,,I see. So that's why she was upset.
+Dialogue: 0,0:16:58.32,0:17:01.34,Default,Momoko,0000,0000,0000,,If it's okay with you, would \Nyou mind if I helped?
+Dialogue: 0,0:17:02.03,0:17:04.89,italics,Aoi,0000,0000,0000,,The love rival is extending a helping hand.
+Dialogue: 0,0:17:04.89,0:17:07.37,italics,Aoi,0000,0000,0000,,Well, what will you do, Lily-chan?
+Dialogue: 0,0:17:07.37,0:17:09.14,Default,Lily,0000,0000,0000,,Honto? Arigato!
+Dialogue: 0,0:17:09.14,0:17:11.09,italics,Aoi,0000,0000,0000,,She went with it!
+Dialogue: 0,0:17:11.09,0:17:12.67,Default,Renji,0000,0000,0000,,Isn't that nice of her, Lily-chan?
+Dialogue: 0,0:17:12.67,0:17:14.65,Default,Lily,0000,0000,0000,,Mm-hmm! Please, Momoko!
+Dialogue: 0,0:17:15.00,0:17:16.94,Default,Momoko,0000,0000,0000,,Yup! I'll do what I can, okay?
+Dialogue: 0,0:17:16.94,0:17:18.21,Default,Lily,0000,0000,0000,,Yay!
+Dialogue: 0,0:17:19.70,0:17:23.25,italics,Aoi,0000,0000,0000,,What happened to this morning's \Ndeclaration of war?
+Dialogue: 0,0:17:24.94,0:17:27.03,Default,Momoko,0000,0000,0000,,Well, here I go.
+Dialogue: 0,0:17:27.04,0:17:30.04,sign_generic,Sign,0000,0000,0000,,{\fs12\c&H9D5EEE&\3cH&FFFFFF&\b1\fnImpact\iclip(167,145,192,165)\t(0,401,\iclip(192,165,192,165))\pos(142.667,160.667)}Whack-a-Mole
+Dialogue: 0,0:17:30.33,0:17:33.59,italics,Aoi,0000,0000,0000,,Uh... That ain't gonna work.
+Dialogue: 0,0:17:34.33,0:17:36.18,Default,Glasses Guy,0000,0000,0000,,You might be wrong about that.
+Dialogue: 0,0:17:36.18,0:17:37.05,Default,Aoi,0000,0000,0000,,Who are you?!
+Dialogue: 0,0:17:37.05,0:17:38.90,Default,Brown-Haired Guy,0000,0000,0000,,Huh? You sure?
+Dialogue: 0,0:17:38.90,0:17:39.81,Default,Glasses Guy,0000,0000,0000,,Umm-humm.
+Dialogue: 0,0:17:40.69,0:17:43.62,Default,Glasses Guy,0000,0000,0000,,She took a "left-forward, \Ntwo-handed" posture.
+Dialogue: 0,0:17:45.14,0:17:46.32,Default,Glasses Guy,0000,0000,0000,,In other words,
+Dialogue: 0,0:17:46.70,0:17:47.91,Default,Glasses Guy,0000,0000,0000,,it's kendo!
+Dialogue: 0,0:17:48.76,0:17:50.57,italics,Game,0000,0000,0000,,Game start!
+Dialogue: 0,0:17:51.31,0:17:52.82,Default,Momoko,0000,0000,0000,,Head!
+Dialogue: 0,0:18:02.33,0:18:04.74,sign_generic,Sign,0000,0000,0000,,{\c&H4C524E&\3c&HDBE1DC&\fnTimes New Roman\b1\bord0.75\frx358\fry6\frz7.727\t(0,1898,\fs18)\fade(0,54)\move(64,140,107.333,113.333,0,1898)}Otokogi!!
+Dialogue: 0,0:18:02.33,0:18:04.74,sign_generic,Sign,0000,0000,0000,,{\c&H9D5EEE&\3cH&FFFFFF&\b1\fnImpact\frz7.035\frx354\fry4\t(0,1898,\fs18)\fade(0,54)\move(59.333,200,91.333,164.667,0,1898)}Whack-a-Mole
+Dialogue: 0,0:18:02.71,0:18:04.93,Default,Momoko,0000,0000,0000,,Head, head! Head!
+Dialogue: 0,0:18:04.58,0:18:06.84,top,Renji,0000,0000,0000,,Please don't break the machine!
+Dialogue: 0,0:18:05.27,0:18:06.83,Default,Momoko,0000,0000,0000,,Head! Head! Head!
+Dialogue: 0,0:18:06.84,0:18:08.65,Default,Momoko,0000,0000,0000,,Head! Head!
+Dialogue: 0,0:18:30.07,0:18:34.03,Default,Momoko,0000,0000,0000,,Head, head, head! Head, head! Head!
+Dialogue: 0,0:18:35.61,0:18:38.53,sign_generic,Sign,0000,0000,0000,,{\c&HF1F7F2&\3c&H7D7570&\fs32\bord1.5\b1\frz90\pos(156.667,159.333)}Record
+Dialogue: 0,0:18:36.43,0:18:38.54,Default,Renji,0000,0000,0000,,P-Perfect?!
+Dialogue: 0,0:18:39.38,0:18:40.65,Default,Aoi,0000,0000,0000,,Amazing.
+Dialogue: 0,0:18:40.65,0:18:44.28,Default,Renji,0000,0000,0000,,Mochizuki-san, exactly who are you, anyway?
+Dialogue: 0,0:18:44.28,0:18:49.58,Default,Momoko,0000,0000,0000,,My family runs a kendo hall. \NI was trained by my father.
+Dialogue: 0,0:18:49.58,0:18:51.30,Default,Renji,0000,0000,0000,,N-No wonder.
+Dialogue: 0,0:18:51.30,0:18:53.81,Default,Brown-Haired Guy,0000,0000,0000,,Now {\i1}that{\i0} was something to see!
+Dialogue: 0,0:18:53.81,0:18:54.81,Default,Glasses Guy,0000,0000,0000,,Hmm.
+Dialogue: 0,0:18:54.81,0:18:57.78,Default,Glasses Guy,0000,0000,0000,,I suppose every game has its champion.
+Dialogue: 0,0:18:58.42,0:19:00.13,Default,Renji,0000,0000,0000,,I'd better get your prize.
+Dialogue: 0,0:19:00.69,0:19:01.54,Default,Renji,0000,0000,0000,,Here.
+Dialogue: 0,0:19:04.59,0:19:07.71,Default,Momoko,0000,0000,0000,,Um, please give it to Lily-chan.
+Dialogue: 0,0:19:07.71,0:19:10.18,Default,Lily,0000,0000,0000,,Huh? Oh...
+Dialogue: 0,0:19:12.54,0:19:14.14,Default,Renji,0000,0000,0000,,All right, then. Here.
+Dialogue: 0,0:19:21.30,0:19:22.93,italics,Momoko,0000,0000,0000,,My oh my.
+Dialogue: 0,0:19:24.30,0:19:27.06,italics,Aoi,0000,0000,0000,,You gotta show off your \Nfeminine charm, meow!
+Dialogue: 0,0:19:29.17,0:19:29.86,Default,Momoko,0000,0000,0000,,Huh?
+Dialogue: 0,0:19:30.46,0:19:34.71,Default,Lily,0000,0000,0000,,This one was got all thank to \Nyou, so I lets you keep its.
+Dialogue: 0,0:19:35.57,0:19:37.75,Default,Renji,0000,0000,0000,,Huh? Are you sure, Lily-chan?
+Dialogue: 0,0:19:37.75,0:19:39.03,Default,Lily,0000,0000,0000,,Of course!
+Dialogue: 0,0:19:39.03,0:19:40.20,Default,Momoko,0000,0000,0000,,Well...
+Dialogue: 0,0:19:40.97,0:19:42.34,Default,Renji,0000,0000,0000,,I guess it's okay.
+Dialogue: 0,0:19:43.61,0:19:46.59,italics,Aoi,0000,0000,0000,,Is that the best way to \Nshow your feminine charm?
+Dialogue: 0,0:19:48.01,0:19:51.89,Default,Momoko,0000,0000,0000,,In that case, I'll keep it \Nas a memento for today.
+Dialogue: 0,0:19:51.89,0:19:55.64,Default,Lily,0000,0000,0000,,Ah... But is it okay if \NI take one more look?
+Dialogue: 0,0:19:55.64,0:19:57.61,Default,Momoko,0000,0000,0000,,Sure. That's perfectly okay.
+Dialogue: 0,0:19:58.44,0:20:01.38,high,Lily,0000,0000,0000,,Yeah. Definitely a limited edition.
+Dialogue: 0,0:20:01.63,0:20:04.93,high,Lily,0000,0000,0000,,I can tell Mr. Koala's eyes \Nare more gallant than usual.
+Dialogue: 0,0:20:05.07,0:20:08.58,top,Lily,0000,0000,0000,,It's different and I see \Nit. It's not mine, though.
+Dialogue: 0,0:20:06.39,0:20:07.94,Default,Aoi,0000,0000,0000,,She really can't let it go.
+Dialogue: 0,0:20:09.52,0:20:11.09,Default,Lily,0000,0000,0000,,Domo arigato.
+Dialogue: 0,0:20:11.09,0:20:12.77,Default,Momoko,0000,0000,0000,,You're very welcome.
+Dialogue: 0,0:20:14.86,0:20:16.88,Default,Renji,0000,0000,0000,,Huh? You're gonna keep playing?
+Dialogue: 0,0:20:20.26,0:20:21.25,Default,Momoko,0000,0000,0000,,Hmm?
+Dialogue: 0,0:20:22.59,0:20:24.49,high,Lily,0000,0000,0000,,I'm not gonna lose.
+Dialogue: 0,0:20:34.76,0:20:35.48,Default,Renji,0000,0000,0000,,Hah?
+Dialogue: 0,0:20:35.52,0:20:36.11,Default,Aoi,0000,0000,0000,,Hah?
+Dialogue: 0,0:20:36.11,0:20:36.88,Default,Brown-Haired Guy,0000,0000,0000,,Huh?
+Dialogue: 0,0:20:36.11,0:20:36.88,top,Glasses Guy,0000,0000,0000,,Huh?
+Dialogue: 0,0:20:36.88,0:20:37.96,Default,Momoko,0000,0000,0000,,My!
+Dialogue: 0,0:20:38.33,0:20:40.27,italics,Game,0000,0000,0000,,Game start!
+Dialogue: 0,0:20:41.31,0:20:42.52,Default,Lily,0000,0000,0000,,Men!
+Dialogue: 0,0:20:42.52,0:20:47.02,top,Lily,0000,0000,0000,,Men! Men! Men!
+Dialogue: 0,0:20:44.27,0:20:46.14,Default,Renji,0000,0000,0000,,Yeah, that's not gonna work!
+Dialogue: 0,0:20:46.14,0:20:47.78,Default,Momoko,0000,0000,0000,,Lily-chan, good luck!
+Dialogue: 0,0:20:48.65,0:20:53.28,Default,Lily,0000,0000,0000,,Aww, bloody hell! Men! Men! Men!
+Dialogue: 0,0:20:53.28,0:20:56.09,top,Lily,0000,0000,0000,,Men! Men! Men!
+Dialogue: 0,0:20:53.29,0:21:03.30,sign_generic,Sign,0000,0000,0000,,{\c&HF1F7F2&\3c&H7D7570&\fs32\bord1.5\b1\frz90\move(106,400,106,178,0,5570)}Record
+Dialogue: 0,0:20:55.21,0:21:00.64,italics,Narrator,0000,0000,0000,,After that, Momoko played one more \Ntime and won a second prize.
+Dialogue: 0,0:21:00.97,0:21:02.42,Default,Lily,0000,0000,0000,,Men!
+Dialogue: 0,0:21:07.28,0:21:09.17,Default,Momoko,0000,0000,0000,,Yeah, for sure!
+Dialogue: 0,0:21:09.17,0:21:12.80,Default,Momoko,0000,0000,0000,,Just the cutest little darling!\NShe's like a doll!
+Dialogue: 0,0:21:12.80,0:21:14.81,italics,Momoko's Mom,0000,0000,0000,,Well you don't say.
+Dialogue: 0,0:21:12.81,0:21:20.02,sign_generic,Sign,0000,0000,0000,,{\c&HC1CBE7&\3c&H29227F&\fnTimes New Roman\b1\bord1\fs15\frz28.18\frx30\fry2\fade(0,222)\pos(266.666,280)}Chivalry
+Dialogue: 0,0:21:14.81,0:21:17.84,italics,Momoko's Mom,0000,0000,0000,,It sure sounds like you're gettin' \Nalong 'round those parts.
+Dialogue: 0,0:21:17.84,0:21:20.44,Default,Momoko,0000,0000,0000,,Mm-hmm! I'm havin' a fine time.
+Dialogue: 0,0:21:23.30,0:21:26.18,Default,Momoko,0000,0000,0000,,Say, could you put Tomozo on the phone?
+Dialogue: 0,0:21:26.18,0:21:30.01,italics,Momoko's Mom,0000,0000,0000,,I'll be darned.\NYou sure love that Tomozo, yeah?
+Dialogue: 0,0:21:32.10,0:21:32.95,italics,Tomozo,0000,0000,0000,,Woof!
+Dialogue: 0,0:21:32.95,0:21:35.01,Default,Momoko,0000,0000,0000,,Tomozo! Long time no see!
+Dialogue: 0,0:21:35.01,0:21:36.45,Default,Momoko,0000,0000,0000,,How ya been?
+Dialogue: 0,0:21:36.73,0:21:39.52,Default,Momoko,0000,0000,0000,,Would you look at this fella? \NAin't he Tomozo's spittin' image?
+Dialogue: 0,0:21:39.52,0:21:40.32,italics,Tomozo,0000,0000,0000,,Woof?
+Dialogue: 0,0:21:40.56,0:21:42.17,italics,Momoko's Mom,0000,0000,0000,,Sure is, sure is!
+Dialogue: 0,0:21:42.17,0:21:45.36,Default,Momoko,0000,0000,0000,,That surprise you, Tomozo?\NSorry, sorry!
+Dialogue: 0,0:21:47.26,0:21:50.18,italics,Momoko,0000,0000,0000,,But it really does look just like
+Dialogue: 0,0:21:50.18,0:21:52.20,italics,Momoko,0000,0000,0000,,Tomozo and Kusakabe-kun.
+Dialogue: 0,0:21:54.35,0:21:55.98,Default,Renji,0000,0000,0000,,Bwoof-achoo!
+
