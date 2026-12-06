@@ -1,0 +1,368 @@
+[Script Info]
+Title: English (US)
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: main,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: sign_generic,Arial,20,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,10,10,10,1
+Style: italicstop,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: flashback,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: flashback italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: flashbacktop,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: flashbackitalicstop,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: overlap,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: overlaptop,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: overlap italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: Narration,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.81,0:00:05.77,sign_generic,EPTITLE,0,0,0,,{\fnTimes New Roman\blur1\bord1\3c&HD8D8DC&\c&H0A0909&\fs23\fade(450,1)\c&H1F1D14&\an7\pos(370.8,286.01)}Night {\c&H56A24D&}6{\c&H0A0909&}:\h\h\h\hThe First {\c&H56A24D&}Princess
+Dialogue: 0,0:00:19.89,0:00:24.64,Default,HIKAMI,0,0,0,,Prince Sett, what business do you \Nhave with the princess at this hour?
+Dialogue: 0,0:00:25.16,0:00:29.49,Default,HIKAMI,0,0,0,,Her wound festers, and she has a fever, \Nbut there's nothing to worry about.
+Dialogue: 0,0:00:29.90,0:00:32.38,Default,HIKAMI,0,0,0,,Though it will leave a bit of a scar.
+Dialogue: 0,0:00:33.88,0:00:35.65,Default,SETT,0,0,0,,I didn't ask.
+Dialogue: 0,0:00:36.23,0:00:38.68,Default,SETT,0,0,0,,Not only are you rude, but \Nyou're impudent, too.
+Dialogue: 0,0:00:39.26,0:00:42.40,Default,SETT,0,0,0,,Weren't you taught to kneel before royalty?
+Dialogue: 0,0:00:42.40,0:00:44.27,Default,HIKAMI,0,0,0,,Forgive me.
+Dialogue: 0,0:00:44.27,0:00:47.17,Default,HIKAMI,0,0,0,,I'd like to change her bandages. \NIf you'll excuse me.
+Dialogue: 0,0:00:47.63,0:00:50.69,Default,SETT,0,0,0,,You're not originally from Fortna.
+Dialogue: 0,0:00:50.69,0:00:53.36,Default,SETT,0,0,0,,Are you from Lindorm or Starbia?
+Dialogue: 0,0:00:54.96,0:00:59.14,italics,SETT/ID,0,0,0,,When her eyes are closed, she looks \Nlike a cute little creature.
+Dialogue: 0,0:01:00.07,0:01:02.31,Default,SETT,0,0,0,,She's an unusual princess.
+Dialogue: 0,0:01:02.76,0:01:09.06,Default,HIKAMI,0,0,0,,She was raised within the Astral Villa \Nsince before she could remember.
+Dialogue: 0,0:01:09.45,0:01:12.29,Default,HIKAMI,0,0,0,,She's a bit unacquainted \Nwith the ways of the world.
+Dialogue: 0,0:01:12.76,0:01:17.66,Default,HIKAMI,0,0,0,,After all, she is the messenger of \NFortna's God of Stars who governs fate.
+Dialogue: 0,0:01:18.03,0:01:19.96,Default,HIKAMI,0,0,0,,It makes her a bit reckless.
+Dialogue: 0,0:01:22.05,0:01:26.58,Default,SETT,0,0,0,,Governs fate, huh? How presumptuous.
+Dialogue: 0,0:01:27.04,0:01:30.10,Default,SETT,0,0,0,,Even a shallow cut can kill.
+Dialogue: 0,0:01:30.88,0:01:33.09,Default,SETT,0,0,0,,The God of the Underworld is fair.
+Dialogue: 0,0:01:33.53,0:01:34.95,Default,SETT,0,0,0,,You'd better pray for her.
+Dialogue: 0,0:03:12.23,0:03:15.48,Default,NINA,0,0,0,,Take this, Sett!
+Dialogue: 0,0:03:15.94,0:03:17.35,Default,NINA,0,0,0,,Ouch...
+Dialogue: 0,0:03:17.35,0:03:18.98,Default,HIKAMI,0,0,0,,What are you doing?
+Dialogue: 0,0:03:18.98,0:03:22.99,Default,NINA,0,0,0,,I wouldn't be satisfied unless I did that.
+Dialogue: 0,0:03:23.23,0:03:27.14,Default,HIKAMI,0,0,0,,Your wound has closed, but it \Nhasn't healed completely yet.
+Dialogue: 0,0:03:27.14,0:03:28.99,Default,NINA,0,0,0,,I'm fine.
+Dialogue: 0,0:03:29.30,0:03:32.95,Default,NINA,0,0,0,,I'm going to see Sett with this \Ninjury I traded for his word!
+Dialogue: 0,0:03:32.95,0:03:35.50,Default,HIKAMI,0,0,0,,Prince Sett will be gone for a while.
+Dialogue: 0,0:03:36.19,0:03:38.24,Default,HIKAMI,0,0,0,,He's off to conduct a purge.
+Dialogue: 0,0:03:38.24,0:03:44.92,Default,HIKAMI,0,0,0,,The two other potential brides fled back \Nto their home nations, so heads will roll.
+Dialogue: 0,0:03:45.76,0:03:48.20,italics,NINA/ID,0,0,0,,Their attendants...
+Dialogue: 0,0:03:49.23,0:03:51.14,Default,NINA,0,0,0,,Wait, everyone?
+Dialogue: 0,0:03:51.14,0:03:57.44,Default,ANNE,0,0,0,,Yes. Apparently, every princess who has come \Nhere to get married suffered emotionally.
+Dialogue: 0,0:03:57.44,0:03:59.94,Default,ANNE,0,0,0,,Everyone felt sorry for them \Nand couldn't bear to watch.
+Dialogue: 0,0:04:01.25,0:04:06.48,Default,ANNE,0,0,0,,The princess who died turned a blade \Nagainst Prince Sett, so she was...
+Dialogue: 0,0:04:07.03,0:04:11.24,Default,ANNE,0,0,0,,So you really should be \Ncareful, Princess Alisha.
+Dialogue: 0,0:04:11.24,0:04:13.54,Default,ANNE,0,0,0,,If anything like that \Nwere to happen again...
+Dialogue: 0,0:04:13.78,0:04:16.88,Default,NINA,0,0,0,,I'm fine. I'm all better now.
+Dialogue: 0,0:04:16.88,0:04:18.92,Default,NINA,0,0,0,,I'm actually tougher than most.
+Dialogue: 0,0:04:19.15,0:04:24.77,Default,COURT LADY 1,0,0,0,,Anne, I told you not to go out by \Nyourself while Prince Sett is gone!
+Dialogue: 0,0:04:25.53,0:04:27.80,Default,NINA,0,0,0,,While he's gone? Why not?
+Dialogue: 0,0:04:28.78,0:04:31.48,Default,COURT LADY 1,0,0,0,,It's nothing.
+Dialogue: 0,0:04:31.48,0:04:32.88,Default,COURT LADY 2,0,0,0,,Forgive me!
+Dialogue: 0,0:04:33.43,0:04:36.56,Default,GUARD CAPTAIN,0,0,0,,Come along. I'll punish you.
+Dialogue: 0,0:04:37.80,0:04:41.26,italics,NINA,0,0,0,,That's that depraved guard captain!
+Dialogue: 0,0:04:42.25,0:04:43.82,Default,GUARD CAPTAIN,0,0,0,,That's it, cry!
+Dialogue: 0,0:04:43.82,0:04:46.23,Default,NINA,0,0,0,,Oh, no. We need to stop him.
+Dialogue: 0,0:04:44.23,0:04:46.79,top,GUARD CAPTAIN,0,0,0,,Go on, cry more!
+Dialogue: 0,0:04:46.79,0:04:48.41,italics,NINA/ID,0,0,0,,Huh? What?
+Dialogue: 0,0:04:49.10,0:04:50.83,italics,NINA/ID,0,0,0,,They're pretending not to see?
+Dialogue: 0,0:04:50.02,0:04:51.83,top,GUARD CAPTAIN,0,0,0,,Come on! I said come!
+Dialogue: 0,0:04:51.83,0:04:56.58,Default,COURT LADY 1,0,0,0,,The guard captain is a highborn man.
+Dialogue: 0,0:04:56.58,0:04:57.33,italics,NINA/ID,0,0,0,,What?
+Dialogue: 0,0:04:57.33,0:04:58.97,italics,NINA/ID,0,0,0,,So no one's going to help?
+Dialogue: 0,0:04:58.97,0:05:00.48,Default,GUARD CAPTAIN,0,0,0,,This way.
+Dialogue: 0,0:05:03.09,0:05:06.59,Default,NINA,0,0,0,,Argh! Ow!
+Dialogue: 0,0:05:06.59,0:05:09.60,Default,NINA,0,0,0,,The cut Prince Sett gave me!
+Dialogue: 0,0:05:10.05,0:05:11.85,Default,NINA,0,0,0,,Hey, you!
+Dialogue: 0,0:05:11.85,0:05:14.17,Default,NINA,0,0,0,,Take me to my room!
+Dialogue: 0,0:05:14.17,0:05:18.05,Default,NINA,0,0,0,,I need to go right now or I'll die!
+Dialogue: 0,0:05:20.78,0:05:23.11,Default,HIKAMI,0,0,0,,I don't know what to say.
+Dialogue: 0,0:05:23.50,0:05:25.69,Default,NINA,0,0,0,,I didn't have a choice.
+Dialogue: 0,0:05:25.69,0:05:29.91,Default,NINA,0,0,0,,That guard captain is \Nclearly a dangerous guy.
+Dialogue: 0,0:05:29.91,0:05:31.90,Default,NINA,0,0,0,,Isn't there anything I can do?
+Dialogue: 0,0:05:36.12,0:05:39.40,Default,HIKAMI,0,0,0,,You should be worrying about yourself.
+Dialogue: 0,0:05:40.04,0:05:44.63,Default,HIKAMI,0,0,0,,If you upset Prince Sett again...
+Dialogue: 0,0:05:44.63,0:05:47.27,Default,NINA,0,0,0,,After everything I've heard \Nabout him, I wonder.
+Dialogue: 0,0:05:47.27,0:05:50.89,Default,NINA,0,0,0,,Maybe Sett has some rules for himself.
+Dialogue: 0,0:05:51.34,0:05:56.89,Default,NINA,0,0,0,,It wouldn't have been odd if he'd \Nkilled me then, but he didn't.
+Dialogue: 0,0:05:57.11,0:06:00.39,Default,NINA,0,0,0,,Sett certainly threatens it,
+Dialogue: 0,0:06:00.39,0:06:04.40,Default,NINA,0,0,0,,but the only person he's killed is the \Nprincess who turned a blade against him.
+Dialogue: 0,0:06:05.05,0:06:07.63,Default,NINA,0,0,0,,Maybe he only kills people \Nwho try to kill him,
+Dialogue: 0,0:06:07.63,0:06:12.78,Default,NINA,0,0,0,,and he's specifically chosen \Nprincesses to do it.
+Dialogue: 0,0:06:12.78,0:06:16.53,Default,NINA,0,0,0,,So I think this might be \Na contest of patience.
+Dialogue: 0,0:06:18.07,0:06:19.67,Default,HIKAMI,0,0,0,,Can you beat him?
+Dialogue: 0,0:06:19.67,0:06:23.42,Default,NINA,0,0,0,,I don't have to. I just have to not lose.
+Dialogue: 0,0:06:23.42,0:06:26.58,Default,HIKAMI,0,0,0,,I doubt he's that soft.
+Dialogue: 0,0:06:27.74,0:06:32.30,italics,HIKAMI/ID,0,0,0,,How can she be so brave \Nafter what happened to her?
+Dialogue: 0,0:06:32.77,0:06:34.83,italics,HIKAMI/ID,0,0,0,,Doesn't she value her life?
+Dialogue: 0,0:06:36.17,0:06:41.36,flashback,FORMER KING,0,0,0,,Hikami, I'm counting on \Nyou to figure things out.
+Dialogue: 0,0:06:42.01,0:06:43.73,italics,HIKAMI/ID,0,0,0,,Your Majesty,
+Dialogue: 0,0:06:44.35,0:06:47.43,italics,HIKAMI/ID,0,0,0,,I cannot understand this impostor.
+Dialogue: 0,0:06:47.43,0:06:51.95,Default,NINA,0,0,0,,How important do you suppose the foreign \Nprincesses are in this castle?
+Dialogue: 0,0:06:52.33,0:06:54.86,Default,HIKAMI,0,0,0,,I'll teach you how to protect yourself.
+Dialogue: 0,0:06:55.79,0:07:00.23,italics,HIKAMI/ID,0,0,0,,She's not a fool, but she's brash.
+Dialogue: 0,0:07:01.05,0:07:06.63,Default,HIKAMI,0,0,0,,If you won't change your ways, \Nthen it should come in useful.
+Dialogue: 0,0:07:11.47,0:07:12.87,Default,NINA,0,0,0,,All right.
+Dialogue: 0,0:07:12.87,0:07:16.22,Default,NINA,0,0,0,,It's a bit loose, but it's \Neasier to move this way.
+Dialogue: 0,0:07:16.50,0:07:18.75,Default,ANNE,0,0,0,,Princess Alisha? Um...
+Dialogue: 0,0:07:18.75,0:07:21.23,Default,NINA,0,0,0,,Were you able to get my clothes on, Anne?
+Dialogue: 0,0:07:21.23,0:07:24.23,Default,ANNE,0,0,0,,I can't close these buttons on the chest.
+Dialogue: 0,0:07:26.23,0:07:30.75,top,NINA,0,0,0,,Stare...
+Dialogue: 0,0:07:26.70,0:07:28.69,Default,ANNE,0,0,0,,I'm sorry.
+Dialogue: 0,0:07:28.69,0:07:32.43,Default,ANNE,0,0,0,,I can button the others, but \Nit's tight around the chest.
+Dialogue: 0,0:07:33.62,0:07:37.23,Default,ANNE,0,0,0,,Princess Alisha, what \Nare you planning to do?
+Dialogue: 0,0:07:37.86,0:07:41.37,Default,NINA,0,0,0,,This may be valuable, but it's \Nworthless if we don't use it.
+Dialogue: 0,0:07:41.37,0:07:42.10,Default,NINA,0,0,0,,Yoink.
+Dialogue: 0,0:07:44.33,0:07:46.53,Default,NINA,0,0,0,,We're killing two birds with one stone.
+Dialogue: 0,0:07:48.58,0:07:51.29,Default,GUARD CAPTAIN,0,0,0,,If I say you can't, then you can't!
+Dialogue: 0,0:07:53.16,0:07:54.97,italics,GUARD CAPTAIN/ID,0,0,0,,That feels good.
+Dialogue: 0,0:07:56.39,0:07:59.69,italics,GUARD CAPTAIN/ID,0,0,0,,But it needs to be a woman.
+Dialogue: 0,0:08:02.25,0:08:03.89,italics,GUARD CAPTAIN/ID,0,0,0,,I've never seen this lady-in-waiting before.
+Dialogue: 0,0:08:03.89,0:08:06.90,Default,NINA,0,0,0,,My, what a beautiful feather.
+Dialogue: 0,0:08:08.40,0:08:10.36,Default,GUARD CAPTAIN,0,0,0,,Hey, you!
+Dialogue: 0,0:08:11.13,0:08:15.41,Default,GUARD CAPTAIN,0,0,0,,Touching Prince Sett's \Npossessions is a serious crime!
+Dialogue: 0,0:08:15.41,0:08:17.36,Default,GUARD CAPTAIN,0,0,0,,I'll punish you!
+Dialogue: 0,0:08:17.36,0:08:19.16,Default,NINA,0,0,0,,Oh, no! Someone help!
+Dialogue: 0,0:08:19.16,0:08:21.06,Default,GUARD CAPTAIN,0,0,0,,No one will help you.
+Dialogue: 0,0:08:21.06,0:08:23.16,Default,GUARD CAPTAIN,0,0,0,,There isn't anyone here who would defy—
+Dialogue: 0,0:08:23.16,0:08:25.92,Default,NINA,0,0,0,,Oh, but there is, you rude man.
+Dialogue: 0,0:08:26.77,0:08:29.42,italics,GUARD CAPTAIN/ID,0,0,0,,Blue eyes? Princess Alisha!
+Dialogue: 0,0:08:29.42,0:08:33.42,Default,NINA,0,0,0,,Someone help! This man attacked a princess!
+Dialogue: 0,0:08:33.77,0:08:35.87,Default,GUARD CAPTAIN,0,0,0,,I made a mistake.
+Dialogue: 0,0:08:35.87,0:08:37.83,Default,NINA,0,0,0,,You call this a mistake?
+Dialogue: 0,0:08:37.83,0:08:40.18,Default,NINA,0,0,0,,Look. This handprint is as clear as day.
+Dialogue: 0,0:08:40.40,0:08:46.56,Default,NINA,0,0,0,,Didn't you saying touching Prince Sett's \Npossessions is a serious crime?
+Dialogue: 0,0:08:40.68,0:08:42.18,top,ANNE,0,0,0,,Over here!
+Dialogue: 0,0:08:46.76,0:08:49.10,Default,NINA,0,0,0,,You'll have to be punished, won't you?
+Dialogue: 0,0:08:49.57,0:08:52.82,Default,GUARD CAPTAIN,0,0,0,,You're just the princess of a tiny nation.
+Dialogue: 0,0:08:53.05,0:08:56.86,Default,NINA,0,0,0,,Does a guard captain rank \Nhigher than a princess?
+Dialogue: 0,0:08:58.49,0:08:59.32,Default,GUARD CAPTAIN,0,0,0,,Damn you...
+Dialogue: 0,0:08:59.70,0:09:01.83,Default,GUARD CAPTAIN,0,0,0,,Damn you, girl!
+Dialogue: 0,0:09:02.60,0:09:04.87,flashback,HIKAMI,0,0,0,,You don't need to be strong.
+Dialogue: 0,0:09:05.69,0:09:08.58,italics,NINA/ID,0,0,0,,Use your opponent's strength. Turn.
+Dialogue: 0,0:09:09.24,0:09:12.23,flashback,HIKAMI,0,0,0,,This will allow you to easily \Ndefeat your enemies.
+Dialogue: 0,0:09:12.65,0:09:14.38,flashback,HIKAMI,0,0,0,,Focus your attention on specific points.
+Dialogue: 0,0:09:15.60,0:09:17.84,flashback,HIKAMI,0,0,0,,All people share the same weaknesses.
+Dialogue: 0,0:09:18.48,0:09:22.47,flashback,HIKAMI,0,0,0,,Even with your light body, if you\Nstrike precisely at a single point...
+Dialogue: 0,0:09:28.98,0:09:31.72,Default,ALL,0,0,0,,What?!
+Dialogue: 0,0:09:31.72,0:09:36.24,Default,NINA,0,0,0,,Guards, please throw this man \Ninto the dungeon while you can.
+Dialogue: 0,0:09:36.24,0:09:40.24,Default,GUARD 1,0,0,0,,But what will Prince Sett \Nsay when he returns?
+Dialogue: 0,0:09:40.46,0:09:42.58,Default,NINA,0,0,0,,It will be delightful.
+Dialogue: 0,0:09:42.58,0:09:46.00,Default,NINA,0,0,0,,I'm not allowed to speak to him first, so I \Nwas wondering what I should do.
+Dialogue: 0,0:09:46.23,0:09:48.51,Default,NINA,0,0,0,,Now I have a reason to speak with him.
+Dialogue: 0,0:09:48.51,0:09:51.50,Default,NINA,0,0,0,,Even this depraved guard \Ncaptain has proven useful.
+Dialogue: 0,0:09:51.50,0:09:54.46,Default,NINA,0,0,0,,Make sure you report all \Nof this to Prince Sett.
+Dialogue: 0,0:09:56.26,0:09:59.11,italics,GUARD/ID,0,0,0,,Maybe this princess is different.
+Dialogue: 0,0:09:59.42,0:10:01.26,italics,COURT LADY/ID,0,0,0,,Even if we befriend her while serving her...
+Dialogue: 0,0:10:01.50,0:10:05.77,italics,GUARD 2/ID,0,0,0,,...perhaps we won't have to \Nwatch her sink into despair.
+Dialogue: 0,0:10:06.01,0:10:08.55,Default,COURT LADY 1,0,0,0,,Princess Alisha, you should get changed.
+Dialogue: 0,0:10:08.97,0:10:10.65,Default,COURT LADY 2,0,0,0,,I'll prepare some tea.
+Dialogue: 0,0:10:10.65,0:10:12.52,Default,COURT LADY 2,0,0,0,,Do you enjoy baked treats?
+Dialogue: 0,0:10:12.52,0:10:18.78,Default,ALL,0,0,0,,Princess Alisha! Princess \NAlisha! Princess Alisha!
+Dialogue: 0,0:10:17.06,0:10:17.84,top,NINA,0,0,0,,Yes.
+Dialogue: 0,0:10:24.74,0:10:27.75,Default,GUARDS,0,0,0,,Welcome back, Prince Sett.
+Dialogue: 0,0:10:29.35,0:10:32.25,Default,SETT,0,0,0,,Did something unusual happen?
+Dialogue: 0,0:10:32.65,0:10:34.62,Default,SETT,0,0,0,,The atmosphere in the castle is different.
+Dialogue: 0,0:10:34.62,0:10:36.63,Default,ATTENDANT 1,0,0,0,,Well, actually...
+Dialogue: 0,0:10:38.87,0:10:39.74,Default,SETT,0,0,0,,What?
+Dialogue: 0,0:10:41.29,0:10:43.80,Default,GUARD 1,0,0,0,,There was a bit of a skirmish \Nin the Cousk Region.
+Dialogue: 0,0:10:43.80,0:10:44.83,Default,GUARD 2,0,0,0,,Really?
+Dialogue: 0,0:10:46.97,0:10:48.71,Default,SETT,0,0,0,,What's your excuse?
+Dialogue: 0,0:10:48.71,0:10:52.09,Default,SETT,0,0,0,,You used my name to throw \Na man in the dungeon.
+Dialogue: 0,0:10:52.40,0:10:54.80,Default,SETT,0,0,0,,Do you fancy yourself the \Nlady of this castle?
+Dialogue: 0,0:10:57.36,0:10:59.56,Default,NINA,0,0,0,,It was necessary.
+Dialogue: 0,0:10:59.56,0:11:01.26,Default,NINA,0,0,0,,He was bothering everyone.
+Dialogue: 0,0:11:01.26,0:11:03.53,Default,SETT,0,0,0,,Everyone? Whose castle is this?
+Dialogue: 0,0:11:03.76,0:11:06.54,Default,NINA,0,0,0,,It's your fault for letting \Nhim do as he pleases!
+Dialogue: 0,0:11:07.81,0:11:09.78,Default,SETT,0,0,0,,I'll cut you to the bone next time.
+Dialogue: 0,0:11:11.83,0:11:14.54,italics,NINA/ID,0,0,0,,Calm down. Don't tremble.
+Dialogue: 0,0:11:14.98,0:11:16.63,Default,NINA,0,0,0,,That won't happen.
+Dialogue: 0,0:11:17.01,0:11:19.91,Default,NINA,0,0,0,,After all, I won't hurt you.
+Dialogue: 0,0:11:20.23,0:11:21.16,Default,SETT,0,0,0,,What do you—
+Dialogue: 0,0:11:21.16,0:11:22.30,Default,NEENA,0,0,0,,Sett!
+Dialogue: 0,0:11:22.30,0:11:25.46,Default,NEENA,0,0,0,,Sett! Sett! Neena!
+Dialogue: 0,0:11:25.46,0:11:26.81,Default,NINA,0,0,0,,You again!
+Dialogue: 0,0:11:26.81,0:11:30.57,Default,NINA,0,0,0,,Okay, okay! At least stick to here!
+Dialogue: 0,0:11:33.54,0:11:37.52,italics,SETT/ID,0,0,0,,The divine messenger's blue eyes...
+Dialogue: 0,0:11:38.57,0:11:41.00,Default,NINA,0,0,0,,Sheesh. Ow, ow.
+Dialogue: 0,0:11:41.00,0:11:43.57,Default,SETT,0,0,0,,I'm making you responsible for Neena's care.
+Dialogue: 0,0:11:43.57,0:11:44.32,Default,NINA,0,0,0,,What?
+Dialogue: 0,0:11:44.66,0:11:47.00,Default,SETT,0,0,0,,I'm saying I'll keep you near me.
+Dialogue: 0,0:11:47.68,0:11:51.10,Default,SETT,0,0,0,,You may refuse if you wish. What'll it be?
+Dialogue: 0,0:11:52.99,0:11:54.61,italics,NINA/ID,0,0,0,,This is a challenge.
+Dialogue: 0,0:11:55.40,0:11:58.40,Default,NINA,0,0,0,,I would love to.
+Dialogue: 0,0:12:00.96,0:12:02.26,italics,NINA/ID,0,0,0,,He won't beat me!
+Dialogue: 0,0:12:05.15,0:12:07.47,Default,NINA,0,0,0,,Sett is a jerk.
+Dialogue: 0,0:12:07.47,0:12:10.47,Default,NEENA,0,0,0,,Nina is a jerk.
+Dialogue: 0,0:12:10.47,0:12:12.79,Default,NINA,0,0,0,,I said, "Sett is a jerk!"
+Dialogue: 0,0:12:12.79,0:12:15.10,Default,NEENA,0,0,0,,Nina is a jerk!
+Dialogue: 0,0:12:15.36,0:12:18.00,Default,NINA,0,0,0,,It ticks me off that it's not "Neena."
+Dialogue: 0,0:12:18.00,0:12:19.63,Default,NINA,0,0,0,,It feels intentional.
+Dialogue: 0,0:12:20.25,0:12:21.61,Default,NINA,0,0,0,,You love these seeds!
+Dialogue: 0,0:12:23.09,0:12:24.11,Default,NINA,0,0,0,,You want this?
+Dialogue: 0,0:12:27.39,0:12:28.93,Default,NINA,0,0,0,,Ow, ow, ow!
+Dialogue: 0,0:12:28.93,0:12:32.79,Default,NINA,0,0,0,,I was just kidding! I didn't eat it, see?
+Dialogue: 0,0:12:32.79,0:12:35.87,Default,SETT,0,0,0,,Silence. I can't nap like this.
+Dialogue: 0,0:12:36.13,0:12:38.50,Default,NINA,0,0,0,,It's your little birdie who's noisy.
+Dialogue: 0,0:12:38.50,0:12:39.38,Default,NEENA,0,0,0,,Sett.
+Dialogue: 0,0:12:40.49,0:12:42.75,Default,SETT,0,0,0,,Neena's voice is like a gentle breeze.
+Dialogue: 0,0:12:42.75,0:12:44.63,Default,SETT,0,0,0,,You're the noisy one.
+Dialogue: 0,0:12:49.19,0:12:50.76,Default,NEENA,0,0,0,,Sett sleep.
+Dialogue: 0,0:12:51.64,0:12:52.65,Default,SETT,0,0,0,,What is this?
+Dialogue: 0,0:12:53.64,0:12:55.61,Default,NINA,0,0,0,,You'll catch a cold.
+Dialogue: 0,0:12:55.61,0:12:59.16,Default,NINA,0,0,0,,I'm such a considerate queen, aren't I?
+Dialogue: 0,0:13:00.11,0:13:02.90,Default,SETT,0,0,0,,I see. You truly are a considerate servant.
+Dialogue: 0,0:13:03.40,0:13:05.92,italics,NINA/ID,0,0,0,,No progress today.
+Dialogue: 0,0:13:05.92,0:13:08.91,italics,NINA/ID,0,0,0,,I'm not losing, but I'm not winning either.
+Dialogue: 0,0:13:09.77,0:13:14.34,italics,NINA/ID,0,0,0,,I came here to become \Nqueen and protect Fortna.
+Dialogue: 0,0:13:15.76,0:13:22.31,italics,NINA/ID,0,0,0,,But Sett thinks of queens merely \Nas tools for justifying conquest.
+Dialogue: 0,0:13:23.37,0:13:28.43,italics,NINA/ID,0,0,0,,I was hoping this would \Nmake him change, but...
+Dialogue: 0,0:13:28.78,0:13:31.93,Default,SETT,0,0,0,,I don't like you looking \Nat me. Get out of here.
+Dialogue: 0,0:13:31.93,0:13:34.87,Default,NINA,0,0,0,,Yes, yes. Excuse me.
+Dialogue: 0,0:13:34.87,0:13:37.94,Default,NINA,0,0,0,,I'll be back. I'm responsible \Nfor your bird, after all.
+Dialogue: 0,0:13:37.94,0:13:40.68,italics,NINA/ID,0,0,0,,If only I had something else to work with.
+Dialogue: 0,0:13:40.68,0:13:43.29,Default,SETT,0,0,0,,Oh, right. I forgot to tell you.
+Dialogue: 0,0:13:44.25,0:13:48.07,Default,SETT,0,0,0,,We'll be going to Galgada for a while.
+Dialogue: 0,0:13:48.07,0:13:49.45,Default,SETT,0,0,0,,Get yourself ready.
+Dialogue: 0,0:13:49.45,0:13:50.31,Default,NINA,0,0,0,,Huh?
+Dialogue: 0,0:13:51.67,0:13:53.70,Default,NINA,0,0,0,,What?!
+Dialogue: 0,0:13:54.72,0:13:56.96,Default,COURT LADY 1,0,0,0,,That's fantastic news!
+Dialogue: 0,0:13:56.96,0:14:00.18,Default,COURT LADY 1,0,0,0,,No one has been to Galgada before.
+Dialogue: 0,0:14:00.18,0:14:03.21,Default,COURT LADY 3,0,0,0,,Perhaps Prince Sett has finally \Ntaken a liking to you.
+Dialogue: 0,0:14:04.21,0:14:05.71,Default,NINA,0,0,0,,You think so?
+Dialogue: 0,0:14:05.71,0:14:07.35,Default,COURT LADY 1,0,0,0,,Oh, yes.
+Dialogue: 0,0:14:07.35,0:14:09.47,Default,COURT LADY 3,0,0,0,,We knew you could do it, Princess Alisha.
+Dialogue: 0,0:14:11.54,0:14:15.41,italics,NINA/ID,0,0,0,,It doesn't feel like Sett likes me yet.
+Dialogue: 0,0:14:16.45,0:14:18.12,Default,HIKAMI,0,0,0,,Your wedding is in the spring.
+Dialogue: 0,0:14:18.51,0:14:23.62,Default,HIKAMI,0,0,0,,If you've been invited at this time, then \Nperhaps they're curious to see you.
+Dialogue: 0,0:14:23.62,0:14:26.34,Default,HIKAMI,0,0,0,,I'm sure they've received \Nall manner of reports.
+Dialogue: 0,0:14:26.74,0:14:29.85,italics,NINA/ID,0,0,0,,Hikami always means more than she says.
+Dialogue: 0,0:14:29.85,0:14:32.74,Default,ANNE,0,0,0,,The guard captain has been replaced as well.
+Dialogue: 0,0:14:33.02,0:14:35.74,Default,HIKAMI,0,0,0,,This may be a critical juncture for you.
+Dialogue: 0,0:14:36.53,0:14:38.21,Default,NINA,0,0,0,,Critical juncture?
+Dialogue: 0,0:14:39.69,0:14:43.00,Default,ANNE,0,0,0,,Parental approval is \Nessential to any marriage.
+Dialogue: 0,0:14:43.30,0:14:49.18,italics,NINA/ID,0,0,0,,Oh, right. It'll be easier to protect \NFortna if his family likes me.
+Dialogue: 0,0:14:50.55,0:14:51.28,Default,NINA,0,0,0,,All right.
+Dialogue: 0,0:14:51.51,0:14:53.91,Default,GUARD 1,0,0,0,,I heard the King of Galgada is a stern person
+Dialogue: 0,0:14:53.91,0:14:57.27,Default,GUARD 1,0,0,0,,who expanded the nation \Nand leads his people.
+Dialogue: 0,0:14:57.27,0:14:59.78,italics,NINA/ID,0,0,0,,Is he like Az's great-grandfather?
+Dialogue: 0,0:15:00.02,0:15:03.56,Default,COURT LADY 4,0,0,0,,Prince Sett must be special.
+Dialogue: 0,0:15:03.56,0:15:07.64,Default,COURT LADY 4,0,0,0,,He has two older brothers, but \Nhe's set to inherit the throne.
+Dialogue: 0,0:15:07.64,0:15:09.78,italics,NINA/ID,0,0,0,,So Sett is like Muhulum?
+Dialogue: 0,0:15:10.29,0:15:15.28,Default,GUARD 2,0,0,0,,Prince Sett's attendants \Nwould know better than us.
+Dialogue: 0,0:15:15.75,0:15:18.80,Default,ATTENDANT 1,0,0,0,,We can't say anything on the subject.
+Dialogue: 0,0:15:18.80,0:15:20.54,italics,NINA/ID,0,0,0,,Yeah, of course.
+Dialogue: 0,0:15:20.78,0:15:22.59,italics,NINA/ID,0,0,0,,In that case...
+Dialogue: 0,0:15:23.67,0:15:26.39,italics,NINA/ID,0,0,0,,I'll go straight to the source.
+Dialogue: 0,0:15:27.53,0:15:30.64,Default,NINA,0,0,0,,I'm so excited to go to Galgada.
+Dialogue: 0,0:15:30.64,0:15:34.02,Default,NINA,0,0,0,,I'm looking forward to meeting \Nthe king and his brothers.
+Dialogue: 0,0:15:35.14,0:15:37.40,Default,NINA,0,0,0,,I wonder what they're like.
+Dialogue: 0,0:15:38.65,0:15:40.58,Default,SETT,0,0,0,,Don't use Neena as an excuse to talk.
+Dialogue: 0,0:15:40.58,0:15:43.52,Default,NINA,0,0,0,,Oh, would you like to talk, Prince Sett?
+Dialogue: 0,0:15:43.52,0:15:45.06,Default,SETT,0,0,0,,Cunning girl.
+Dialogue: 0,0:15:45.56,0:15:48.37,Default,SETT,0,0,0,,Do you think this is a chance to \Ningratiate yourself to them?
+Dialogue: 0,0:15:48.25,0:15:51.07,sign_generic,SIGN,0,0,0,,{\bord0\b1\pos(540.571,287.143)\c&H13140E&}"Direct"
+Dialogue: 0,0:15:49.09,0:15:50.34,Default,NINA,0,0,0,,Yes.
+Dialogue: 0,0:15:50.34,0:15:51.07,sign_generic,SIGN,0,0,0,,{\bord0\b1\c&H13140E&\pos(116.571,316.857)}"Honest"
+Dialogue: 0,0:15:51.44,0:15:55.07,Default,SETT,0,0,0,,Well, you can't. They're not the \Nkind of people you think they are.
+Dialogue: 0,0:15:55.38,0:15:56.68,Default,NINA,0,0,0,,It's all right.
+Dialogue: 0,0:15:56.68,0:16:01.83,Default,NINA,0,0,0,,Both my father and great-grandfather \Nare eccentric people.
+Dialogue: 0,0:16:02.07,0:16:04.30,Default,NINA,0,0,0,,But most of all,
+Dialogue: 0,0:16:04.30,0:16:08.50,Default,NINA,0,0,0,,I'm looking forward to getting to know \Nyou better by meeting your family.
+Dialogue: 0,0:16:08.50,0:16:12.47,Default,NINA,0,0,0,,As your future queen, I'd \Nlike to get closer to you.
+Dialogue: 0,0:16:12.72,0:16:15.72,Default,SETT,0,0,0,,Family? For royalty?
+Dialogue: 0,0:16:15.72,0:16:17.03,Default,SETT,0,0,0,,Come closer.
+Dialogue: 0,0:16:18.63,0:16:19.94,Default,SETT,0,0,0,,Kneel there.
+Dialogue: 0,0:16:21.77,0:16:24.62,Default,SETT,0,0,0,,You were raised as a priestess \Ndespite being a princess.
+Dialogue: 0,0:16:24.62,0:16:25.97,Default,SETT,0,0,0,,At your nation's convenience,
+Dialogue: 0,0:16:25.97,0:16:28.65,Default,SETT,0,0,0,,you were suddenly sent off to \Nget married like a hostage.
+Dialogue: 0,0:16:29.19,0:16:32.45,Default,SETT,0,0,0,,You don't complain when \Nyour spouse is cold to you.
+Dialogue: 0,0:16:32.45,0:16:38.24,Default,SETT,0,0,0,,You continue to fulfill your duty to your \Nnation without resentment or worry.
+Dialogue: 0,0:16:38.68,0:16:40.99,Default,SETT,0,0,0,,You're so devoted that it makes me sick.
+Dialogue: 0,0:16:40.99,0:16:46.43,italics,NINA/ID,0,0,0,,Huh? Does he not like \Nhow royalty act either?
+Dialogue: 0,0:16:47.77,0:16:50.50,Default,NINA,0,0,0,,It's not devotion.
+Dialogue: 0,0:16:50.94,0:16:53.76,Default,NINA,0,0,0,,I chose this.
+Dialogue: 0,0:16:56.58,0:16:59.76,italics,SETT/ID,0,0,0,,Fearless and carefree.
+Dialogue: 0,0:16:59.76,0:17:01.88,italics,SETT/ID,0,0,0,,Untainted goodness.
+Dialogue: 0,0:17:02.78,0:17:06.27,italics,SETT/ID,0,0,0,,Priestess of God. Embodiment of God.
+Dialogue: 0,0:17:06.50,0:17:10.27,Default,SETT,0,0,0,,These are the things I \Nhate most in this world.
+Dialogue: 0,0:17:14.22,0:17:16.18,italics,SETT/ID,0,0,0,,They're meant to be tainted.
+Dialogue: 0,0:17:33.55,0:17:35.42,Default,SETT,0,0,0,,Have you grown up a little?
+Dialogue: 0,0:17:42.05,0:17:46.55,Default,NINA,0,0,0,,You jerk! You stupid jerk!
+Dialogue: 0,0:17:46.98,0:17:50.96,Default,NINA,0,0,0,,Have I grown up? Have you, you big baby?
+Dialogue: 0,0:17:50.96,0:17:53.54,Default,NINA,0,0,0,,You've never even fallen in \Nlove with anyone before!
+Dialogue: 0,0:17:56.04,0:17:58.95,italics,NINA/ID,0,0,0,,I screwed up. What am I going to do?
+Dialogue: 0,0:17:58.95,0:18:00.36,italics,NINA/ID,0,0,0,,I overreacted.
+Dialogue: 0,0:18:01.35,0:18:08.42,italics,NINA/ID,0,0,0,,More than angry or \Nfrustrated, it made me sad.
+Dialogue: 0,0:18:08.86,0:18:10.32,italics,NINA/ID,0,0,0,,But I won't cry.
+Dialogue: 0,0:18:14.86,0:18:17.50,italics,NINA/ID,0,0,0,,It takes about ten days to reach Galgada.
+Dialogue: 0,0:18:19.46,0:18:22.60,Default,ANNE,0,0,0,,Are you still tired, Princes Alisha?
+Dialogue: 0,0:18:22.84,0:18:23.60,Default,NINA,0,0,0,,Huh?
+Dialogue: 0,0:18:24.45,0:18:27.50,Default,ANNE,0,0,0,,You seem down lately, so...
+Dialogue: 0,0:18:27.50,0:18:30.10,Default,NINA,0,0,0,,That's not true. See?
+Dialogue: 0,0:18:33.01,0:18:37.21,Default,HIKAMI,0,0,0,,Watch your step. It's quite muddy.
+Dialogue: 0,0:18:37.21,0:18:39.86,Default,HIKAMI,0,0,0,,It was pouring rain until yesterday.
+Dialogue: 0,0:18:39.86,0:18:43.32,Default,HIKAMI,0,0,0,,Come. We'll be departing soon.
+Dialogue: 0,0:18:43.32,0:18:44.89,Default,NINA,0,0,0,,What? Already?
+Dialogue: 0,0:18:44.89,0:18:46.75,Default,HIKAMI,0,0,0,,We're taking a detour.
+Dialogue: 0,0:18:47.16,0:18:50.39,Default,HIKAMI,0,0,0,,There was a landslide on \Nthe road normally taken.
+Dialogue: 0,0:18:53.27,0:18:56.07,italics,NINA/ID,0,0,0,,I'm glad I have my own carriage.
+Dialogue: 0,0:18:58.74,0:19:02.75,italics,NINA/ID,0,0,0,,My mind's been cloudy, just like this sky.
+Dialogue: 0,0:19:07.23,0:19:12.40,Default,NINA,0,0,0,,It's okay. There's nothing to be afraid of.
+Dialogue: 0,0:19:12.65,0:19:15.42,Default,GUARD 2,0,0,0,,Careful or you'll slip!
+Dialogue: 0,0:19:15.90,0:19:19.40,italics,NINA/ID,0,0,0,,I hope Hikami and Anne are okay.
+Dialogue: 0,0:19:34.41,0:19:36.18,Default,NINA,0,0,0,,Ow...
+Dialogue: 0,0:19:38.34,0:19:41.44,Default,NINA,0,0,0,,Did I slide down?
+Dialogue: 0,0:19:42.84,0:19:46.35,Default,NINA,0,0,0,,I'm so lucky. Ow...
+Dialogue: 0,0:19:49.89,0:19:51.10,Default,NINA,0,0,0,,Neena!
+Dialogue: 0,0:19:51.39,0:19:52.49,italics,NINA/ID,0,0,0,,No way...
+Dialogue: 0,0:19:58.29,0:20:01.07,Default,NINA,0,0,0,,Neena! No! Come back!
+Dialogue: 0,0:20:01.61,0:20:05.26,Default,NINA,0,0,0,,Neena! Neena!
+Dialogue: 0,0:20:05.63,0:20:07.62,Default,NINA,0,0,0,,Where are you?
+Dialogue: 0,0:20:08.24,0:20:09.87,Default,NINA,0,0,0,,Ow...
+Dialogue: 0,0:20:10.48,0:20:12.41,italics,NINA/ID,0,0,0,,She must be scared.
+Dialogue: 0,0:20:12.72,0:20:15.13,italics,NINA/ID,0,0,0,,I need to tell her it's okay.
+Dialogue: 0,0:20:17.39,0:20:20.45,italics,NINA/ID,0,0,0,,Ugh, my dress is covered in mud.
+Dialogue: 0,0:20:20.45,0:20:22.38,italics,NINA/ID,0,0,0,,Hikami will be angry.
+Dialogue: 0,0:20:22.94,0:20:26.47,italics,NINA/ID,0,0,0,,I wonder if Anne is worried.
+Dialogue: 0,0:20:27.15,0:20:28.89,italics,NINA/ID,0,0,0,,My shoulder hurts.
+Dialogue: 0,0:20:29.23,0:20:31.39,italics,NINA/ID,0,0,0,,Why is this happening?
+Dialogue: 0,0:20:33.57,0:20:35.27,Default,NINA,0,0,0,,It's a bit cold.
+Dialogue: 0,0:20:35.27,0:20:38.15,italics,NINA/ID,0,0,0,,Have I done something bad?
+Dialogue: 0,0:20:38.85,0:20:41.40,Default,NINA,0,0,0,,My body feels heavy.
+Dialogue: 0,0:20:41.40,0:20:44.40,italics,NINA/ID,0,0,0,,Is God punishing me?
+Dialogue: 0,0:20:47.78,0:20:49.26,italics,NINA/ID,0,0,0,,For thinking I could be a queen?
+Dialogue: 0,0:20:50.16,0:20:54.05,Default,NINA,0,0,0,,Ow... ow...
+Dialogue: 0,0:20:54.60,0:20:57.72,italics,NINA/ID,0,0,0,,For lying to Him?
+Dialogue: 0,0:20:58.36,0:21:01.47,Default,NINA,0,0,0,,Which way did I come from?
+Dialogue: 0,0:21:03.17,0:21:06.55,italics,NINA/ID,0,0,0,,No one's coming to help me.
+Dialogue: 0,0:21:10.18,0:21:14.34,italics,NINA/ID,0,0,0,,After all, I'm not the real Alisha.
+Dialogue: 0,0:21:14.98,0:21:19.07,italics,NINA/ID,0,0,0,,Maybe I'll die out here without a name.
+Dialogue: 0,0:21:20.76,0:21:22.69,italics,NINA/ID,0,0,0,,I want to go home to Fortna.
+Dialogue: 0,0:21:24.91,0:21:28.43,italics,NINA/ID,0,0,0,,I want to go home. I want to go back.
+Dialogue: 0,0:21:29.97,0:21:32.64,italics,NINA/ID,0,0,0,,Will he forgive me?
+Dialogue: 0,0:21:33.57,0:21:37.46,italics,NINA/ID,0,0,0,,His heart is all I need, so please...
+Dialogue: 0,0:21:38.96,0:21:40.81,Default,NINA,0,0,0,,Huh? What?
+Dialogue: 0,0:21:41.76,0:21:44.21,Default,NINA,0,0,0,,There's something there.
+Dialogue: 0,0:21:46.58,0:21:48.05,italics,NINA/ID,0,0,0,,Golden eyes.
+Dialogue: 0,0:21:57.92,0:21:58.98,italics,NINA/ID,0,0,0,,Az!
+Dialogue: 0,0:23:36.07,0:23:38.95,italics,NINA/NA,0,0,0,,"Night 7: The Great Nation's Dream."
+Dialogue: 0,0:23:36.39,0:23:40.27,sign_generic,SIGN,0,0,0,,{\fnTimes New Roman\blur1\bord1\3c&HD3D3D5&\fs23\fade(450,1)\c&H1F1D14&\pos(322.8,139.381)}Night {\c&H4061C4&}7{\c&H1F1D14&}:\N The Great Nation's {\c&H4061C4&}Dream
+

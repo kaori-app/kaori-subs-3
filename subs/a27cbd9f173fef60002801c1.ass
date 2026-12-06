@@ -1,0 +1,396 @@
+[Script Info]
+Title: English (US)
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: main,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: italicstop,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: flashback,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: flashback italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: flashbacktop,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: flashbackitalicstop,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: overlap,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: overlaptop,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: overlap italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: Narration,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: sign_generic,Arial,20,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.06,0:00:06.02,sign_generic,EPTITLE,0,0,0,,{\fnTimes New Roman\blur1\bord1.5\3c&HD8D8DC&\c&H0A0909&\fs18\fade(450,1)\c&H1F1D14&\an7\pos(420.133,292.676)}Night {\c&H250C76&}8{\c&H0A0909&}:\h\h\h\hMemories of {\c&H250C76&}Blood
+Dialogue: 0,0:00:01.95,0:00:05.59,italicstop,NINA/NA,0,0,0,,The Palace of Galgada is \Nseparated into five wings.
+Dialogue: 0,0:00:06.02,0:00:11.13,italics,NINA/NA,0,0,0,,Centered around the king's Red Wing are the \Nprinces' wings, each in their own color.
+Dialogue: 0,0:00:11.47,0:00:15.26,italics,NINA/NA,0,0,0,,The walls and floors \Nfeature the wing's color.
+Dialogue: 0,0:00:16.14,0:00:18.61,italics,NINA/NA,0,0,0,,And this is the White Wing.
+Dialogue: 0,0:00:18.61,0:00:21.27,Default,COURT LADY,0,0,0,,We've prepared separate bedchambers for you.
+Dialogue: 0,0:00:21.27,0:00:23.76,Default,COURT LADY,0,0,0,,Starting tonight, you'll sleep there.
+Dialogue: 0,0:00:24.28,0:00:27.20,Default,NINA,0,0,0,,Hey! What do you mean, separate?
+Dialogue: 0,0:00:27.20,0:00:28.56,Default,NEENA,0,0,0,,Hey!
+Dialogue: 0,0:00:28.56,0:00:30.52,Default,SETT,0,0,0,,Did you want to sleep together that badly?
+Dialogue: 0,0:00:30.52,0:00:34.65,Default,NINA,0,0,0,,No, but I'd want to know why, obviously.
+Dialogue: 0,0:00:34.96,0:00:36.63,Default,SETT,0,0,0,,They're the king's orders.
+Dialogue: 0,0:00:36.63,0:00:41.54,Default,SETT,0,0,0,,It's not official yet, but he's scrapping \Nthe current line of succession.
+Dialogue: 0,0:00:41.54,0:00:42.74,Default,NINA,0,0,0,,Scrapping it?
+Dialogue: 0,0:00:42.74,0:00:45.29,italics,NINA/ID,0,0,0,,So Sett won't be the first prince anymore?
+Dialogue: 0,0:00:45.29,0:00:47.76,Default,NINA,0,0,0,,What does that have to do with our rooms?
+Dialogue: 0,0:00:47.76,0:00:49.64,Default,SETT,0,0,0,,Whichever of the four princes
+Dialogue: 0,0:00:49.64,0:00:53.36,Default,SETT,0,0,0,,acquires the Princess of Fortna \Nwill become the next king.
+Dialogue: 0,0:00:53.36,0:00:55.05,Default,NINA,0,0,0,,What?!
+Dialogue: 0,0:02:25.53,0:02:27.20,Default,GUARD 1,0,0,0,,You may pass.
+Dialogue: 0,0:02:28.03,0:02:30.51,Default,ANNE,0,0,0,,You mustn't leave the White Wing.
+Dialogue: 0,0:02:30.51,0:02:33.27,Default,NINA,0,0,0,,I'll be fine. I'm just going \Nto take a look around.
+Dialogue: 0,0:02:33.70,0:02:37.78,Default,NINA,0,0,0,,It makes me so mad that they made that \Ndecision without asking me first.
+Dialogue: 0,0:02:38.09,0:02:40.21,Default,NINA,0,0,0,,Sett acted like it wasn't his business, too.
+Dialogue: 0,0:02:40.64,0:02:42.78,Default,NINA,0,0,0,,Doesn't he care about inheriting the throne?
+Dialogue: 0,0:02:42.78,0:02:47.30,Default,ANNE,0,0,0,,But whoever you choose \Nwill become king, right?
+Dialogue: 0,0:02:47.30,0:02:49.40,Default,ANNE,0,0,0,,That's incredible.
+Dialogue: 0,0:02:49.71,0:02:52.25,italics,NINA/ID,0,0,0,,Now that she mentions it, that's true...
+Dialogue: 0,0:02:52.69,0:02:55.04,italics,NINA/ID,0,0,0,,but I still don't feel great about it.
+Dialogue: 0,0:02:55.04,0:02:59.15,Default,ANNE,0,0,0,,I wonder what the other princes will do.
+Dialogue: 0,0:03:03.33,0:03:05.11,Default,HUNK 1,0,0,0,,We've come to meet you.
+Dialogue: 0,0:03:06.43,0:03:07.78,Default,YOR,0,0,0,,I'm glad you came.
+Dialogue: 0,0:03:07.78,0:03:10.60,Default,YOR,0,0,0,,I am Yor Att, prince of the Black Wing.
+Dialogue: 0,0:03:12.35,0:03:13.44,Default,NINA,0,0,0,,Uh huh...
+Dialogue: 0,0:03:13.44,0:03:15.62,italics,NINA/ID,0,0,0,,I was brought here by force.
+Dialogue: 0,0:03:15.62,0:03:18.00,Default,NINA,0,0,0,,Thank you for the invitation.
+Dialogue: 0,0:03:19.01,0:03:22.02,Default,YOR,0,0,0,,I will allow you to spend \Ntime in the Black Wing.
+Dialogue: 0,0:03:24.20,0:03:28.22,Default,NINA,0,0,0,,Oh, I couldn't. I have \Nanimals to look after,
+Dialogue: 0,0:03:28.22,0:03:30.58,Default,NINA,0,0,0,,and I must ask Prince Sett about it first.
+Dialogue: 0,0:03:30.58,0:03:32.91,Default,YOR,0,0,0,,You don't need Sett's permission.
+Dialogue: 0,0:03:32.91,0:03:36.59,Default,YOR,0,0,0,,You're free to visit any wing now.
+Dialogue: 0,0:03:36.83,0:03:39.65,italics,NINA/ID,0,0,0,,So that's why the guards didn't stop me.
+Dialogue: 0,0:03:40.06,0:03:44.22,italics,NINA/ID,0,0,0,,Which means Sett really isn't \Nthe first prince anymore?
+Dialogue: 0,0:03:44.22,0:03:47.97,Default,YOR,0,0,0,,You will become my queen, and \Nthe throne will be mine.
+Dialogue: 0,0:03:47.97,0:03:50.47,italics,NINA/ID,0,0,0,,So this guy wants the throne.
+Dialogue: 0,0:03:50.47,0:03:52.73,Default,YOR,0,0,0,,I won't allow Sett to take the throne.
+Dialogue: 0,0:03:52.73,0:03:55.48,italics,NINA/ID,0,0,0,,That's not his biggest reason \Nfor wanting it, right?
+Dialogue: 0,0:03:55.92,0:04:01.24,Default,HUNK 2,0,0,0,,Prince Sett's mother had relations \Nas a priestess. She was impure.
+Dialogue: 0,0:04:01.76,0:04:04.25,italics,NINA/ID,0,0,0,,As a priestess?
+Dialogue: 0,0:04:04.25,0:04:07.24,italics,NINA/ID,0,0,0,,Does that mean she didn't return \Nto secular life, unlike Alisha?
+Dialogue: 0,0:04:07.24,0:04:10.59,Default,YOR,0,0,0,,I have a luxurious room prepared for you.
+Dialogue: 0,0:04:10.59,0:04:11.62,Default,NINA,0,0,0,,What?!
+Dialogue: 0,0:04:12.49,0:04:16.63,Default,NINA,0,0,0,,Um, does that mean we'll be \Nsharing our bedchambers?
+Dialogue: 0,0:04:16.93,0:04:19.25,Default,YOR,0,0,0,,I have no intention of sleeping with a woman!
+Dialogue: 0,0:04:19.25,0:04:22.18,italics,NINA/ID,0,0,0,,Oh, so he wants a beard.
+Dialogue: 0,0:04:22.76,0:04:26.63,Default,NINA,0,0,0,,The people you keep around \Nyou certainly are beautiful.
+Dialogue: 0,0:04:26.63,0:04:29.94,Default,NINA,0,0,0,,Why don't we speak a little closer?
+Dialogue: 0,0:04:29.94,0:04:30.89,Default,YOR,0,0,0,,Stay away from me!
+Dialogue: 0,0:04:30.89,0:04:32.92,Default,HUNK 4,0,0,0,,Prince Yor and women don't exactly...
+Dialogue: 0,0:04:33.24,0:04:35.89,Default,NINA,0,0,0,,Oh, so he hates women.
+Dialogue: 0,0:04:35.89,0:04:37.77,Default,YOR,0,0,0,,What did you say?!
+Dialogue: 0,0:04:38.35,0:04:39.65,italics,NINA/ID,0,0,0,,He doesn't?!
+Dialogue: 0,0:04:41.94,0:04:43.26,italics,NINA/ID,0,0,0,,I made him angry.
+Dialogue: 0,0:04:44.95,0:04:46.78,italics,NINA/ID,0,0,0,,The third floor, huh?
+Dialogue: 0,0:04:48.31,0:04:53.08,italics,NINA/ID,0,0,0,,Sett never told me what he wanted.
+Dialogue: 0,0:04:53.77,0:04:56.44,italics,NINA/ID,0,0,0,,He doesn't seem to care.
+Dialogue: 0,0:04:57.95,0:05:01.05,italics,NINA/ID,0,0,0,,Huh? Do I feel a little lonely?
+Dialogue: 0,0:05:01.49,0:05:04.55,italics,NINA/ID,0,0,0,,That's odd. Well, I mean...
+Dialogue: 0,0:05:05.14,0:05:09.66,italics,NINA/ID,0,0,0,,I did think we were starting \Nto understand each other.
+Dialogue: 0,0:05:15.91,0:05:18.06,Default,HANDSOME BOY,0,0,0,,I've brought you dinner.
+Dialogue: 0,0:05:21.69,0:05:24.31,italics,NINA/ID,0,0,0,,Yeah, his build is perfect.
+Dialogue: 0,0:05:27.70,0:05:29.32,Default,YOR,0,0,0,,She escaped?
+Dialogue: 0,0:05:29.75,0:05:32.27,Default,YOR,0,0,0,,Did she seduce him? I underestimated her.
+Dialogue: 0,0:05:32.27,0:05:34.33,Default,HUNK 1,0,0,0,,Actually, he said she hit him.
+Dialogue: 0,0:05:35.07,0:05:36.46,Default,YOR,0,0,0,,Bring her back here!
+Dialogue: 0,0:05:36.70,0:05:38.34,italics,NINA/ID,0,0,0,,I need to get back.
+Dialogue: 0,0:05:41.31,0:05:44.96,italics,NINA/ID,0,0,0,,Is there any point in returning? \NI doubt Sett wants that.
+Dialogue: 0,0:05:46.37,0:05:48.98,italics,NINA/ID,0,0,0,,And wouldn't I be fine \Nwith anyone else, too?
+Dialogue: 0,0:05:49.34,0:05:52.75,italics,NINA/ID,0,0,0,,My goal is to protect Fortna.
+Dialogue: 0,0:05:53.82,0:05:54.54,Default,HUNK 3,0,0,0,,Have you found her?
+Dialogue: 0,0:05:54.54,0:05:55.35,Default,HUNK 4,0,0,0,,No.
+Dialogue: 0,0:05:59.35,0:06:03.86,italics,NINA/ID,0,0,0,,I'm just going back because I have \Nto take care of Neena and Meva.
+Dialogue: 0,0:06:03.86,0:06:06.37,italics,NINA/ID,0,0,0,,Yeah, that's all.
+Dialogue: 0,0:06:09.22,0:06:12.49,Default,SHIGAN,0,0,0,,It's clear that she was taken by Prince Yor.
+Dialogue: 0,0:06:12.49,0:06:15.32,Default,SHIGAN,0,0,0,,Her attendants are worried about her, as well.
+Dialogue: 0,0:06:16.59,0:06:19.36,Default,HIKAMI,0,0,0,,I'll pay him a visit and accept whatever \Npunishment that comes with it,
+Dialogue: 0,0:06:19.72,0:06:24.01,Default,HIKAMI,0,0,0,,but does this mean you don't need Alisha?
+Dialogue: 0,0:06:24.87,0:06:27.35,Default,HIKAMI,0,0,0,,That you won't compete for the throne?
+Dialogue: 0,0:06:28.60,0:06:31.48,Default,SETT,0,0,0,,The throne isn't worth fighting over.
+Dialogue: 0,0:06:31.82,0:06:34.43,Default,SETT,0,0,0,,It'll fall into my hands \Neven if I don't want it.
+Dialogue: 0,0:06:35.72,0:06:37.65,italics,SETT/ID,0,0,0,,The blood to become king...
+Dialogue: 0,0:06:38.19,0:06:41.90,italics,SETT/ID,0,0,0,,Royal blood flows deep within me.
+Dialogue: 0,0:06:43.41,0:06:48.51,italics,SETT/ID,0,0,0,,This blood joined me on every battlefield, \Nbut not a drop was ever spilled.
+Dialogue: 0,0:06:49.06,0:06:51.78,italics,SETT/ID,0,0,0,,That must be my fate.
+Dialogue: 0,0:06:52.48,0:06:55.34,italics,SETT/ID,0,0,0,,To live in eternal emptiness.
+Dialogue: 0,0:06:57.23,0:06:59.08,Default,NINA,0,0,0,,Don't say it's fate!
+Dialogue: 0,0:07:02.09,0:07:04.99,Default,NEENA,0,0,0,,Sett! Sett!
+Dialogue: 0,0:07:03.95,0:07:05.36,top,SETT,0,0,0,,Neena.
+Dialogue: 0,0:07:08.31,0:07:09.23,Default,SETT,0,0,0,,Nina.
+Dialogue: 0,0:07:11.18,0:07:14.43,italics,NINA/ID,0,0,0,,Hikami and Anne are probably worried.
+Dialogue: 0,0:07:17.18,0:07:20.20,Default,BIDOH,0,0,0,,Congratulations on your escape, Princess.
+Dialogue: 0,0:07:21.44,0:07:23.44,Default,BIDOH,0,0,0,,Remember me?
+Dialogue: 0,0:07:23.44,0:07:26.32,italics,NINA/ID,0,0,0,,He's the brother, the third prince.
+Dialogue: 0,0:07:26.32,0:07:28.94,Default,BIDOH,0,0,0,,I am Bidoh Tahha.
+Dialogue: 0,0:07:28.94,0:07:32.82,Default,NINA,0,0,0,,I'd like to return to the White Wing.
+Dialogue: 0,0:07:33.15,0:07:36.34,Default,BIDOH,0,0,0,,Shouldn't you get to know us better?
+Dialogue: 0,0:07:36.34,0:07:39.67,Default,BIDOH,0,0,0,,You heard about the throne, right?
+Dialogue: 0,0:07:40.09,0:07:43.21,Default,BIDOH,0,0,0,,I'll tell you more, so let's \Ngo to the Purple Wing.
+Dialogue: 0,0:07:45.21,0:07:48.71,Default,YOR,0,0,0,,Let her go. This is the Black Wing.
+Dialogue: 0,0:07:50.13,0:07:53.09,Default,YOR,0,0,0,,We're forbidden from invading \Neach other's wings.
+Dialogue: 0,0:07:53.09,0:07:55.59,Default,YOR,0,0,0,,Don't complain if you get cut down.
+Dialogue: 0,0:07:55.89,0:07:56.97,Default,BIDOH,0,0,0,,Yeah, yeah.
+Dialogue: 0,0:07:56.97,0:08:00.35,Default,YOR,0,0,0,,Woman, how dare you make a mockery of me?
+Dialogue: 0,0:08:00.35,0:08:02.63,Default,NINA,0,0,0,,I didn't do that.
+Dialogue: 0,0:08:02.63,0:08:05.60,Default,NINA,0,0,0,,I told you, I have animals to look after.
+Dialogue: 0,0:08:05.89,0:08:08.12,Default,YOR,0,0,0,,Seize her! You'll be punished!
+Dialogue: 0,0:08:08.12,0:08:11.75,Default,NINA,0,0,0,,Why? It's your fault for trying to trap me!
+Dialogue: 0,0:08:12.07,0:08:13.53,Default,YOR,0,0,0,,Cut off her leg.
+Dialogue: 0,0:08:13.53,0:08:17.24,Default,YOR,0,0,0,,The loss of a single leg won't prevent \Nher from performing her role.
+Dialogue: 0,0:08:18.24,0:08:20.13,Default,BIDOH,0,0,0,,Are you stupid? That'll kill her!
+Dialogue: 0,0:08:20.13,0:08:20.99,Default,YOR,0,0,0,,Do it!
+Dialogue: 0,0:08:20.99,0:08:23.50,Default,NINA,0,0,0,,What? No!
+Dialogue: 0,0:08:24.04,0:08:26.00,italics,NINA/ID,0,0,0,,No way! Is he serious?
+Dialogue: 0,0:08:26.63,0:08:28.50,Default,YOR,0,0,0,,Apologize.
+Dialogue: 0,0:08:28.50,0:08:30.70,italics,NINA/ID,0,0,0,,Apologize? Why?
+Dialogue: 0,0:08:31.13,0:08:34.01,italics,NINA/ID,0,0,0,,I don't want to be cut or apologize!
+Dialogue: 0,0:08:37.34,0:08:38.45,Default,NINA,0,0,0,,Sett!
+Dialogue: 0,0:08:39.85,0:08:42.58,italics,NINA/ID,0,0,0,,Did he come to save me?
+Dialogue: 0,0:08:43.05,0:08:45.38,italics,NINA/ID,0,0,0,,But Neena isn't here this time.
+Dialogue: 0,0:08:46.84,0:08:47.95,Default,YOR,0,0,0,,How?
+Dialogue: 0,0:08:47.95,0:08:50.17,Default,SETT,0,0,0,,They let me through when I told them to.
+Dialogue: 0,0:08:50.48,0:08:54.11,Default,YOR,0,0,0,,You know what happens if you \Ninterfere in another's wing!
+Dialogue: 0,0:08:55.52,0:08:58.74,Default,SETT,0,0,0,,Go ahead. Call all the guards you want.
+Dialogue: 0,0:09:01.94,0:09:03.83,Default,SETT,0,0,0,,What's the matter? Let's go.
+Dialogue: 0,0:09:08.29,0:09:09.84,Default,NINA,0,0,0,,Okay.
+Dialogue: 0,0:09:09.84,0:09:12.04,Default,BIDOH,0,0,0,,You know, Sett,
+Dialogue: 0,0:09:12.04,0:09:14.63,Default,BIDOH,0,0,0,,you're not the only one who has the right \Nto the Princess of Fortna.
+Dialogue: 0,0:09:15.59,0:09:19.64,Default,SETT,0,0,0,,I know. You, Yor, and Toat \Nhave that right as well.
+Dialogue: 0,0:09:19.64,0:09:23.81,Default,SETT,0,0,0,,But this already belongs to me.
+Dialogue: 0,0:09:23.81,0:09:24.39,Default,NINA,0,0,0,,What?
+Dialogue: 0,0:09:26.09,0:09:27.39,Default,NINA,0,0,0,,Hey, wait!
+Dialogue: 0,0:09:27.80,0:09:29.40,Default,NINA,0,0,0,,Stop!
+Dialogue: 0,0:09:30.90,0:09:34.45,Default,SETT,0,0,0,,This scar that runs across \Nher chest is my mark.
+Dialogue: 0,0:09:34.82,0:09:36.70,Default,SETT,0,0,0,,I won't let anyone else have her.
+Dialogue: 0,0:09:42.06,0:09:44.08,Default,NINA,0,0,0,,Get off of me!
+Dialogue: 0,0:09:44.59,0:09:47.59,Default,NINA,0,0,0,,I still haven't forgiven you, you know!
+Dialogue: 0,0:09:48.83,0:09:50.08,Default,SETT,0,0,0,,Did I do something?
+Dialogue: 0,0:09:50.08,0:09:53.09,Default,NINA,0,0,0,,You did! You tore off my clothes \Nin front of all those people!
+Dialogue: 0,0:09:54.10,0:09:57.09,Default,SETT,0,0,0,,Only a little. I didn't show them everything.
+Dialogue: 0,0:09:57.09,0:09:58.23,Default,NINA,0,0,0,,You jerk!
+Dialogue: 0,0:09:58.23,0:10:00.33,Default,NINA,0,0,0,,Well, I don't appreciate it, \Neven if it's only a little!
+Dialogue: 0,0:10:00.33,0:10:01.35,Default,NEENA,0,0,0,,Jerk! Jerk!
+Dialogue: 0,0:10:01.35,0:10:04.85,Default,SETT,0,0,0,,I won't do it again. Isn't that good enough?
+Dialogue: 0,0:10:08.48,0:10:10.93,italics,NINA/ID,0,0,0,,There's nothing good about \Nthis attitude of his.
+Dialogue: 0,0:10:10.93,0:10:13.14,italics,NINA/ID,0,0,0,,I nearly forgave him for a second.
+Dialogue: 0,0:10:13.52,0:10:18.09,italics,NINA/ID,0,0,0,,But he did come to save me, so \Nmaybe I should treat him better.
+Dialogue: 0,0:10:20.09,0:10:21.99,Default,NINA,0,0,0,,Stop squeezing me!
+Dialogue: 0,0:10:21.99,0:10:22.88,Default,NINA,0,0,0,,Take this!
+Dialogue: 0,0:10:23.74,0:10:27.56,Default,ANNE,0,0,0,,Princess Alisha and Prince \NSett have grown quite close.
+Dialogue: 0,0:10:27.56,0:10:29.06,Default,HIKAMI,0,0,0,,It certainly seems that way.
+Dialogue: 0,0:10:30.00,0:10:32.29,Default,ANNE,0,0,0,,You don't seem too happy about it.
+Dialogue: 0,0:10:32.29,0:10:33.77,Default,HIKAMI,0,0,0,,That's not true.
+Dialogue: 0,0:10:33.77,0:10:35.00,Default,ANNE,0,0,0,,Really?
+Dialogue: 0,0:10:35.97,0:10:40.01,italics,ANNE/ID,0,0,0,,Hikami is always looking at Princess Alisha,
+Dialogue: 0,0:10:40.01,0:10:45.76,italics,ANNE/ID,0,0,0,,but not in the way a servant should look at \Ntheir mistress. There's a coldness. It scares me.
+Dialogue: 0,0:10:45.76,0:10:48.18,Default,NINA,0,0,0,,Anne!
+Dialogue: 0,0:10:48.18,0:10:49.27,Default,ANNE,0,0,0,,Princess Alisha.
+Dialogue: 0,0:10:49.27,0:10:51.96,Default,NINA,0,0,0,,Sett won't let go of me! He's scaring me!
+Dialogue: 0,0:10:51.96,0:10:54.15,Default,ANNE,0,0,0,,That's a good thing.
+Dialogue: 0,0:10:54.15,0:10:55.82,Default,NINA,0,0,0,,I know, but...
+Dialogue: 0,0:10:55.82,0:10:56.54,Default,SETT,0,0,0,,Nina.
+Dialogue: 0,0:10:57.93,0:10:59.72,Default,SETT,0,0,0,,Don't leave my sight.
+Dialogue: 0,0:11:00.57,0:11:03.28,italics,NINA/ID,0,0,0,,What does that mean?
+Dialogue: 0,0:11:09.07,0:11:12.96,Default,SOLDIER 1,0,0,0,,Princess Alisha, some men from the \NBlack Wing have come to see you.
+Dialogue: 0,0:11:13.54,0:11:16.18,Default,HUNK 1,0,0,0,,Please forgive Prince Yor.
+Dialogue: 0,0:11:16.18,0:11:18.83,Default,HUNK 2,0,0,0,,He wasn't really going to cut off your leg.
+Dialogue: 0,0:11:18.83,0:11:21.11,Default,HUNK 2,0,0,0,,He hates the sight of blood.
+Dialogue: 0,0:11:21.11,0:11:23.03,Default,HUNK 3,0,0,0,,He's just a bit short-temp—
+Dialogue: 0,0:11:23.03,0:11:25.62,Default,HUNK 3,0,0,0,,I mean, he was just postur—
+Dialogue: 0,0:11:25.62,0:11:28.56,Default,HUNK 3,0,0,0,,I mean, he's full of youthful vigor.
+Dialogue: 0,0:11:28.99,0:11:31.42,italics,NINA/ID,0,0,0,,They must really love him.
+Dialogue: 0,0:11:31.42,0:11:34.31,italics,NINA/ID,0,0,0,,It makes me willing to let this go.
+Dialogue: 0,0:11:34.31,0:11:37.82,Default,HUNK 3,0,0,0,,Please grant Prince Yor the \Nchance to become king.
+Dialogue: 0,0:11:37.82,0:11:39.94,italics,NINA/ID,0,0,0,,They're so overbearingly sparkly.
+Dialogue: 0,0:11:40.57,0:11:43.46,italics,NINA/ID,0,0,0,,A chance to become king?
+Dialogue: 0,0:11:44.17,0:11:46.60,italics,NINA/ID,0,0,0,,It just doesn't make sense.
+Dialogue: 0,0:11:46.60,0:11:50.14,italics,NINA/ID,0,0,0,,Whoever makes me their queen \Nwill inherit the throne?
+Dialogue: 0,0:11:50.14,0:11:52.38,italics,NINA/ID,0,0,0,,What is the king thinking?
+Dialogue: 0,0:11:53.59,0:11:56.26,italics,NINA/ID,0,0,0,,He won't even arrange an audience with me.
+Dialogue: 0,0:11:57.76,0:11:59.84,Default,ANNE,0,0,0,,Princess Alisha, where are you going?
+Dialogue: 0,0:12:00.08,0:12:02.22,Default,NINA,0,0,0,,I'm going to get some fresh air.
+Dialogue: 0,0:12:04.08,0:12:07.26,italics,NINA/ID,0,0,0,,I don't understand what's going on.\NThis is so frustrating.
+Dialogue: 0,0:12:07.81,0:12:10.34,Default,TOAT,0,0,0,,Hello, Princess of Fortna.
+Dialogue: 0,0:12:10.34,0:12:15.10,Default,NINA,0,0,0,,Uh, aren't you the fourth prince...
+Dialogue: 0,0:12:15.10,0:12:16.64,Default,TOAT,0,0,0,,Toat Yugah.
+Dialogue: 0,0:12:17.06,0:12:19.30,italics,NINA/ID,0,0,0,,Does this prince want the throne, too?
+Dialogue: 0,0:12:19.30,0:12:21.70,Default,TOAT,0,0,0,,There's no need to be so guarded.
+Dialogue: 0,0:12:21.70,0:12:23.86,Default,TOAT,0,0,0,,I don't want the throne.
+Dialogue: 0,0:12:23.86,0:12:25.48,italics,NINA/ID,0,0,0,,Then what does he want?
+Dialogue: 0,0:12:26.67,0:12:29.37,Default,TOAT,0,0,0,,You're an incredible person.
+Dialogue: 0,0:12:29.37,0:12:31.87,Default,TOAT,0,0,0,,I've never seen Sett like that.
+Dialogue: 0,0:12:31.87,0:12:32.84,Default,NINA,0,0,0,,Like what?
+Dialogue: 0,0:12:32.84,0:12:37.35,Default,TOAT,0,0,0,,Oh, yes. He's never done anything \Nfor another person before.
+Dialogue: 0,0:12:37.35,0:12:39.38,Default,NINA,0,0,0,,You must know him well.
+Dialogue: 0,0:12:39.38,0:12:43.99,Default,TOAT,0,0,0,,Yes. That's why I'm worried... about you.
+Dialogue: 0,0:12:44.38,0:12:49.39,Default,TOAT,0,0,0,,My brother isn't normal. He's \Nonly interested in battles.
+Dialogue: 0,0:12:49.39,0:12:51.52,Default,TOAT,0,0,0,,He fought his first battle when he was 12,
+Dialogue: 0,0:12:51.89,0:12:54.52,Default,TOAT,0,0,0,,and he apparently slaughtered \Nhundreds of foes.
+Dialogue: 0,0:12:54.88,0:12:56.90,italics,NINA/ID,0,0,0,,Twelve? Hundreds?
+Dialogue: 0,0:12:57.15,0:13:00.91,Default,TOAT,0,0,0,,He led the vanguard with no fear of death.
+Dialogue: 0,0:13:00.91,0:13:04.40,Default,TOAT,0,0,0,,At the time, he still \Nlooked somewhat boyish,
+Dialogue: 0,0:13:05.20,0:13:09.93,Default,TOAT,0,0,0,,but they say his long hair resembled the \Nscythe of a servant of the underworld.
+Dialogue: 0,0:13:10.92,0:13:16.01,Default,TOAT,0,0,0,,Everyone says he'll become a \Nking who kills for no reason.
+Dialogue: 0,0:13:16.01,0:13:20.42,Default,TOAT,0,0,0,,Not only that, but he's cursed \Nby the Temple of Blood.
+Dialogue: 0,0:13:21.38,0:13:27.05,Default,TOAT,0,0,0,,Bidoh and Yor have their flaws, \Nbut they're still better choices.
+Dialogue: 0,0:13:27.57,0:13:31.68,Default,TOAT,0,0,0,,Whatever you do, you mustn't \Nchoose Sett. He'd sully you.
+Dialogue: 0,0:13:31.68,0:13:33.01,Default,NINA,0,0,0,,Sully me?
+Dialogue: 0,0:13:33.68,0:13:39.08,italics,NINA/ID,0,0,0,,The more I hear about him from others, \Nthe less true those stories seem.
+Dialogue: 0,0:13:34.28,0:13:37.95,top,TOAT,0,0,0,,Oh, right. I should tell you \Nabout the Temple of Blood.
+Dialogue: 0,0:13:37.95,0:13:39.94,top,TOAT,0,0,0,,Sett was raised there until \Nhe turned nine, and—
+Dialogue: 0,0:13:39.94,0:13:43.25,Default,NINA,0,0,0,,Oh, I appreciate it, but that's all right.
+Dialogue: 0,0:13:43.25,0:13:47.45,Default,NINA,0,0,0,,But you shouldn't spread rumors \Nyou heard like they're true.
+Dialogue: 0,0:13:49.45,0:13:50.95,Default,NINA,0,0,0,,Excuse me.
+Dialogue: 0,0:13:57.08,0:14:00.93,italics,NINA/ID,0,0,0,,I understand the fourth prince the least.
+Dialogue: 0,0:14:00.93,0:14:02.16,Default,SETT,0,0,0,,There you are.
+Dialogue: 0,0:14:02.84,0:14:04.07,Default,NINA,0,0,0,,Sett.
+Dialogue: 0,0:14:04.07,0:14:06.10,Default,SETT,0,0,0,,You didn't leave the White Wing, did you?
+Dialogue: 0,0:14:06.10,0:14:07.09,Default,NEENA,0,0,0,,Did you?
+Dialogue: 0,0:14:07.75,0:14:10.59,Default,NINA,0,0,0,,Hey, what's the Temple of Blood?
+Dialogue: 0,0:14:10.81,0:14:12.25,Default,NINA,0,0,0,,Were you raised there?
+Dialogue: 0,0:14:13.10,0:14:15.50,Default,SETT,0,0,0,,Why do you want to know?
+Dialogue: 0,0:14:15.50,0:14:18.30,Default,SETT,0,0,0,,If someone already told you,\Nthen that's all you need to know.
+Dialogue: 0,0:14:18.30,0:14:22.23,Default,NINA,0,0,0,,I'm sure they'd tell me if I asked,
+Dialogue: 0,0:14:22.55,0:14:26.36,Default,NINA,0,0,0,,but I won't know the truth unless I ask you.
+Dialogue: 0,0:14:26.36,0:14:29.48,Default,NINA,0,0,0,,Whatever you tell me is your truth.
+Dialogue: 0,0:14:30.84,0:14:34.08,Default,NINA,0,0,0,,If you don't want to talk about it,\Nthen I can't force you.
+Dialogue: 0,0:14:34.08,0:14:37.52,Default,NINA,0,0,0,,I want to hear about you from you, though.
+Dialogue: 0,0:14:39.69,0:14:41.63,Default,SETT,0,0,0,,Very well. I'm in the mood to tell you.
+Dialogue: 0,0:14:43.00,0:14:45.03,Default,SETT,0,0,0,,I'll tell you if you want to know.
+Dialogue: 0,0:14:50.66,0:14:52.65,italics,NINA/ID,0,0,0,,A ruined temple?
+Dialogue: 0,0:14:53.18,0:14:54.37,italics,NINA/ID,0,0,0,,It's so cold.
+Dialogue: 0,0:14:55.18,0:14:58.39,Default,SETT,0,0,0,,Ten years ago, right in this place...
+Dialogue: 0,0:15:00.27,0:15:03.02,Default,SETT,0,0,0,,the temple's head priest leapt \Nfrom the roof to his death.
+Dialogue: 0,0:15:04.02,0:15:08.81,Default,SETT,0,0,0,,It was a dreadful sight and the reason \Nit's called the Temple of Blood.
+Dialogue: 0,0:15:10.32,0:15:14.65,Default,SETT,0,0,0,,I was raised within this temple, \Nhidden from the royal family.
+Dialogue: 0,0:15:15.03,0:15:16.35,Default,NINA,0,0,0,,Hidden?
+Dialogue: 0,0:15:16.93,0:15:20.08,Default,SETT,0,0,0,,A woman who brought shame upon herself \Nby having an affair with the king
+Dialogue: 0,0:15:20.60,0:15:24.28,Default,SETT,0,0,0,,as a priestess wanted to eliminate \Nher pregnancy entirely.
+Dialogue: 0,0:15:25.57,0:15:29.64,Default,SETT,0,0,0,,She was apparently an unforgettable beauty,
+Dialogue: 0,0:15:30.60,0:15:32.44,Default,SETT,0,0,0,,but I don't remember, so I don't know.
+Dialogue: 0,0:15:32.80,0:15:36.24,Default,NINA,0,0,0,,Was the head priest who leapt\Nlike a parent to you?
+Dialogue: 0,0:15:36.24,0:15:37.09,Default,SETT,0,0,0,,A parent?
+Dialogue: 0,0:15:38.64,0:15:40.18,Default,SETT,0,0,0,,Is that what you'd call a parent?
+Dialogue: 0,0:15:40.90,0:15:45.81,Default,SETT,0,0,0,,He looked after me because he was blindly \Nin love with the woman who birthed me.
+Dialogue: 0,0:15:46.76,0:15:50.01,italics,SETT/ID,0,0,0,,But sometimes he treated me like \Nthe child of the woman he adored,
+Dialogue: 0,0:15:50.44,0:15:53.18,italics,SETT/ID,0,0,0,,and other times he treated me like \Nthe detestable child of the king
+Dialogue: 0,0:15:53.18,0:15:54.82,italics,SETT/ID,0,0,0,,who tarnished the priestess.
+Dialogue: 0,0:15:55.33,0:15:59.96,italics,SETT/ID,0,0,0,,I feared the door opening and finding \Nout which it would be that day.
+Dialogue: 0,0:16:01.19,0:16:03.90,italics,SETT/ID,0,0,0,,I prayed daily for forgiveness.
+Dialogue: 0,0:16:05.18,0:16:08.06,italics,SETT/ID,0,0,0,,Then, one time, I was abandoned \Nfor several days.
+Dialogue: 0,0:16:08.06,0:16:09.84,italics,SETT/ID,0,0,0,,I nearly died of hunger.
+Dialogue: 0,0:16:10.48,0:16:13.36,italics,SETT/ID,0,0,0,,I thought I'd perish amidst the stench of filth.
+Dialogue: 0,0:16:14.27,0:16:17.28,flashback italics,YOUNG SETT,0,0,0,,Just a little longer, and it'll all be over.
+Dialogue: 0,0:16:20.37,0:16:23.68,flashback,HEAD PRIEST,0,0,0,,Oh, God! I'm glad you're all right!
+Dialogue: 0,0:16:24.08,0:16:25.82,flashback,HEAD PRIEST,0,0,0,,I'm so sorry!
+Dialogue: 0,0:16:25.82,0:16:28.71,flashback,HEAD PRIEST,0,0,0,,The late Mejeh would be so sad!
+Dialogue: 0,0:16:28.71,0:16:30.53,flashback italics,YOUNG SETT/ID,0,0,0,,I wasn't forgiven.
+Dialogue: 0,0:16:30.53,0:16:31.54,italics,SETT/ID,0,0,0,,I prayed for death.
+Dialogue: 0,0:16:32.48,0:16:33.77,flashback italics,YOUNG SETT/ID,0,0,0,,It's pointless.
+Dialogue: 0,0:16:33.77,0:16:34.80,italics,SETT/ID,0,0,0,,Now...
+Dialogue: 0,0:16:36.57,0:16:38.71,italics,SETT/ID,0,0,0,,Prayer makes me feel nothing.
+Dialogue: 0,0:16:49.59,0:16:51.35,flashback,HEAD PRIEST,0,0,0,,Do you like birds?
+Dialogue: 0,0:16:51.91,0:16:53.97,flashback,HEAD PRIEST,0,0,0,,Would you like to fly with them?
+Dialogue: 0,0:16:54.55,0:16:56.94,italics,SETT/ID,0,0,0,,Before winter arrived that year,
+Dialogue: 0,0:16:57.90,0:17:01.29,italics,SETT/ID,0,0,0,,it all came to light when someone from \Nthe temple tipped off the palace.
+Dialogue: 0,0:17:01.29,0:17:03.09,italics,SETT/ID,0,0,0,,They sent guards to get me.
+Dialogue: 0,0:17:03.88,0:17:05.26,flashback,SOLDIER 2,0,0,0,,You'll be safe now.
+Dialogue: 0,0:17:05.26,0:17:06.54,flashback,HEAD PRIEST,0,0,0,,Don't go!
+Dialogue: 0,0:17:07.41,0:17:09.36,flashback,HEAD PRIEST,0,0,0,,My dear Prince Sett!
+Dialogue: 0,0:17:11.00,0:17:15.54,flashback,HEAD PRIEST,0,0,0,,A curse upon the king who \Ntook everything from me!
+Dialogue: 0,0:17:15.99,0:17:18.47,flashback,HEAD PRIEST,0,0,0,,Behold, Prince Sett!
+Dialogue: 0,0:17:19.59,0:17:23.21,italics,SETT/ID,0,0,0,,Love, desire, attachment.
+Dialogue: 0,0:17:23.86,0:17:26.00,italics,SETT/ID,0,0,0,,All the ugly things of this world.
+Dialogue: 0,0:17:27.89,0:17:29.89,italics,SETT/ID,0,0,0,,The temple was abandoned.
+Dialogue: 0,0:17:33.25,0:17:37.16,Default,SETT,0,0,0,,People can't fly. They're \Njust lumps of flesh.
+Dialogue: 0,0:17:37.91,0:17:39.49,Default,SETT,0,0,0,,Everything is a lie.
+Dialogue: 0,0:17:39.98,0:17:42.34,Default,SETT,0,0,0,,Thoughts and feelings vanish like sea foam.
+Dialogue: 0,0:17:43.54,0:17:48.38,italics,NINA/ID,0,0,0,,That's Sett's truth?
+Dialogue: 0,0:17:48.91,0:17:51.12,Default,SETT,0,0,0,,Why are you looking at me like that?
+Dialogue: 0,0:17:51.12,0:17:55.28,Default,SETT,0,0,0,,Is that worth crying over? \NIt's meaningless nonsense.
+Dialogue: 0,0:17:55.28,0:17:57.14,Default,NINA,0,0,0,,It's not meaningless!
+Dialogue: 0,0:17:57.69,0:17:59.94,Default,NINA,0,0,0,,How can you talk about it like it's nothing?
+Dialogue: 0,0:18:00.25,0:18:02.48,Default,NINA,0,0,0,,You should be saying how \Ndifficult it was for you!
+Dialogue: 0,0:18:02.48,0:18:03.91,Default,SETT,0,0,0,,I don't understand.
+Dialogue: 0,0:18:04.74,0:18:08.90,Default,SETT,0,0,0,,Such emotions are unnecessary, \Nand they're gone now.
+Dialogue: 0,0:18:09.97,0:18:14.36,Default,SETT,0,0,0,,I haven't been here in a long \Ntime, and I feel nothing.
+Dialogue: 0,0:18:15.29,0:18:18.00,Default,SETT,0,0,0,,There's no smell. There's no bloodstain.
+Dialogue: 0,0:18:18.63,0:18:20.43,Default,SETT,0,0,0,,It's like it was a dream.
+Dialogue: 0,0:18:21.28,0:18:24.39,italics,NINA/ID,0,0,0,,Sett's heart is buried here.
+Dialogue: 0,0:18:25.21,0:18:29.23,italics,NINA/ID,0,0,0,,Feeling nothing is his salvation, \Nand death would make him happy.
+Dialogue: 0,0:18:29.94,0:18:33.75,italics,NINA/ID,0,0,0,,That's not right! Such sadness is wrong!
+Dialogue: 0,0:18:35.26,0:18:39.62,Default,SETT,0,0,0,,But... I wonder why I brought you here.
+Dialogue: 0,0:18:42.28,0:18:44.91,italics,NINA/ID,0,0,0,,What can I do for you?
+Dialogue: 0,0:18:45.33,0:18:53.48,Default,NINA,0,0,0,,I'm not smart, so I don't know what \Nto say, but doesn't this feel warm?
+Dialogue: 0,0:18:54.34,0:18:56.79,Default,NINA,0,0,0,,This warmth isn't a lie.
+Dialogue: 0,0:18:57.18,0:19:00.54,Default,NINA,0,0,0,,You can't do this alone. \NYou get that, don't you?
+Dialogue: 0,0:19:01.57,0:19:04.89,italics,NINA/ID,0,0,0,,It doesn't matter if you're \Na pauper or royalty.
+Dialogue: 0,0:19:05.25,0:19:07.41,italics,NINA/ID,0,0,0,,You can't do it anymore once you're dead.
+Dialogue: 0,0:19:07.41,0:19:09.00,italics,NINA/ID,0,0,0,,It's a happy thing.
+Dialogue: 0,0:19:10.14,0:19:13.35,italics,NINA/ID,0,0,0,,I want him to understand. \NI hope he understands.
+Dialogue: 0,0:19:15.08,0:19:16.20,italics,NINA,0,0,0,,Please understand.
+Dialogue: 0,0:19:17.18,0:19:19.43,Default,NINA,0,0,0,,I'll teach you what happiness is!
+Dialogue: 0,0:19:20.36,0:19:22.66,Default,NINA,0,0,0,,I'll treasure you for life!
+Dialogue: 0,0:19:24.80,0:19:25.63,Default,SETT,0,0,0,,What are you...
+Dialogue: 0,0:19:31.24,0:19:34.07,Default,NINA,0,0,0,,Huh? There's white stuff in the air.
+Dialogue: 0,0:19:34.07,0:19:35.38,Default,SETT,0,0,0,,Don't touch me!
+Dialogue: 0,0:19:36.48,0:19:37.44,Default,NINA,0,0,0,,It's gone.
+Dialogue: 0,0:19:39.36,0:19:41.51,Default,SETT,0,0,0,,It's a flurry.
+Dialogue: 0,0:19:41.51,0:19:42.38,Default,NINA,0,0,0,,Of flowers?
+Dialogue: 0,0:19:42.84,0:19:43.74,Default,SETT,0,0,0,,Of snow.
+Dialogue: 0,0:19:44.15,0:19:46.45,Default,SETT,0,0,0,,It drifts in on the wind \Nfrom snowy peaks.
+Dialogue: 0,0:19:46.90,0:19:48.77,Default,SETT,0,0,0,,We're near the mountains here.
+Dialogue: 0,0:19:48.77,0:19:50.22,Default,NINA,0,0,0,,Wow.
+Dialogue: 0,0:19:50.89,0:19:52.22,Default,NINA,0,0,0,,Look.
+Dialogue: 0,0:19:52.90,0:19:54.67,Default,NINA,0,0,0,,It's so pretty.
+Dialogue: 0,0:19:57.72,0:19:59.47,Default,NINA,0,0,0,,This is a beautiful place.
+Dialogue: 0,0:20:03.97,0:20:07.95,Default,SETT,0,0,0,,Impossible. This place \Nshouldn't be this beautiful.
+Dialogue: 0,0:20:13.29,0:20:15.98,italics,SETT/ID,0,0,0,,That's the world she sees.
+Dialogue: 0,0:20:24.04,0:20:26.32,italics,SETT/ID,0,0,0,,It's enough to paint over everything.
+Dialogue: 0,0:20:26.69,0:20:29.18,Default,NINA,0,0,0,,You want to warm up already?
+Dialogue: 0,0:20:39.07,0:20:46.07,italics,NINA/ID,0,0,0,,Will I have to keep lying to this \Nman about being Alisha forever?
+Dialogue: 0,0:20:47.25,0:20:50.82,italics,NINA/ID,0,0,0,,No way... I'd rather die.
+Dialogue: 0,0:20:54.78,0:20:55.77,Default,HIKAMI,0,0,0,,Princess Alisha!
+Dialogue: 0,0:20:55.77,0:20:56.58,Default,SHIGAN,0,0,0,,Prince Sett!
+Dialogue: 0,0:20:56.58,0:20:59.59,Default,SETT,0,0,0,,What's all the noise about? What happened?
+Dialogue: 0,0:20:59.59,0:21:01.42,Default,SHIGAN,0,0,0,,Messengers have arrived from Fortna.
+Dialogue: 0,0:21:01.74,0:21:04.59,Default,SHIGAN,0,0,0,,A new king has taken the throne, and \Nthey'd like an audience in the spring.
+Dialogue: 0,0:21:04.59,0:21:09.10,Default,SETT,0,0,0,,That's the first I've heard of that. When?
+Dialogue: 0,0:21:09.10,0:21:12.26,Default,SHIGAN,0,0,0,,The coronation itself took place \Nabout a month and a half ago.
+Dialogue: 0,0:21:12.26,0:21:14.13,Default,SETT,0,0,0,,What have our spies been doing?
+Dialogue: 0,0:21:14.13,0:21:17.75,Default,GUARD 2,0,0,0,,They were probably forced \Nto make false reports.
+Dialogue: 0,0:21:17.75,0:21:19.11,Default,SETT,0,0,0,,By Fortna?
+Dialogue: 0,0:21:19.36,0:21:21.23,italics,NINA/ID,0,0,0,,A new king?
+Dialogue: 0,0:21:21.23,0:21:22.98,italics,NINA/ID,0,0,0,,What happened?
+Dialogue: 0,0:21:21.61,0:21:23.77,top,SETT,0,0,0,,The first prince is still young.
+Dialogue: 0,0:21:24.22,0:21:26.53,Default,SETT,0,0,0,,Did that fool of a king suddenly keel over?
+Dialogue: 0,0:21:26.53,0:21:29.40,Default,GUARD 2,0,0,0,,You'll have to ask the \Nmessengers for details.
+Dialogue: 0,0:21:29.40,0:21:30.62,Default,GUARD 2,0,0,0,,However, the throne was taken...
+Dialogue: 0,0:21:30.86,0:21:31.61,italics,NINA/ID,0,0,0,,Is Az—
+Dialogue: 0,0:21:31.61,0:21:34.97,Default,GUARD 2,0,0,0,,...by the second prince, Azure Seth.
+Dialogue: 0,0:21:37.54,0:21:38.64,Default,HIKAMI,0,0,0,,Are you all right?
+Dialogue: 0,0:21:39.10,0:21:40.72,Default,NINA,0,0,0,,What do you think happened?
+Dialogue: 0,0:21:40.72,0:21:42.33,Default,HIKAMI,0,0,0,,There's no way to know.
+Dialogue: 0,0:21:42.33,0:21:44.53,Default,HIKAMI,0,0,0,,No, perhaps...
+Dialogue: 0,0:21:44.53,0:21:47.76,Default,SHIGAN,0,0,0,,The messengers will be passing \Nthrough the White Wing.
+Dialogue: 0,0:21:50.39,0:21:52.51,italics,NINA/ID,0,0,0,,Az is king now?
+Dialogue: 0,0:21:52.73,0:21:54.02,italics,NINA/ID,0,0,0,,What happened?
+Dialogue: 0,0:21:54.42,0:21:55.85,italics,NINA/ID,0,0,0,,What's going on?
+Dialogue: 0,0:21:57.09,0:22:02.74,italics,NINA/ID,0,0,0,,Who's that messenger in the back?
+Dialogue: 0,0:23:35.64,0:23:40.27,sign_generic,SIGN,0,0,0,,{\fnTimes New Roman\blur1\bord1\3c&HD3D3D5&\fs23\fade(450,1)\c&H1F1D14&\pos(476.133,144.048)}Night {\c&H982A57&}9{\c&H1F1D14&}: \NThe Window of {\c&H982A57&}Love
+Dialogue: 0,0:23:36.02,0:23:38.94,italics,NINA/NA,0,0,0,,"Night 9: The Window of Love."
+
